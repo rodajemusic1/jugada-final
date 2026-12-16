@@ -1,15 +1,15 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T01:53:31.174Z",
+ "actualizado": "2026-12-16T02:50:04.015Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Huiqui y su origen: entre el campo, los camiones y el futbol",
-   "resumen": "Las raíces de Joel Huiqui y Cruz Azul son similares, con un fuerte vínculo con la cultura del esfuerzo y la clase trabajadora.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17645102/joel-huiqui-cruz-azul-origen-sinaloa-indigena-yoreme",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T01:35:17.000Z",
-   "imagen": null
+   "deporte": "beisbol",
+   "titulo": "Gregory Polanco siente que debió dar más en las Ligas Mayores",
+   "resumen": "Atribuye a las lesiones el no haber demostrado todo su talento en el béisbol de las Grandes Ligas.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/gregory-polanco-siente-debio-dar-mas-ligas-mayores_933973.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T02:24:27.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg"
   },
   {
    "deporte": "beisbol",
@@ -19,60 +19,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T01:20:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Damian Lillard, evaluado por posible nuevo coágulo",
-   "resumen": "Damian Lillard es evaluado por el comité médico de la NBA para determinar si existe la posibilidad un nuevo coágulo en la pantorrilla derecha",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17644398/damian-lillard-evaluacion-posible-aparicion-coagulo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T01:18:08.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Joshua vs. Fury, 200 millones de dólares tirados a la basura",
-   "resumen": "El boxeo quedó golpeado con la pobre presentación de Joshua y Fury, Benavidez entra a la puja por el Estadio Azteca y Lara resucita a los 43 años.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17640469/anthony-joshua-vs-tyson-fury-200-millones-basura-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T01:14:32.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dueño del Como sobre Nico Paz y Real Madrid",
-   "resumen": "El futuro del argentino de cara a la próxima temporada es incierto, ante un gran número de interesados en incorporarlo.",
-   "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17642453/como-nico-paz-dueno-real-madrid-derecho-recomprarlo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T01:14:20.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brian Gutiérrez dejaría Chivas para jugar en la MLS",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T00:42:25.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Diego Alonso, opción para reemplazar a Mohamed",
-   "resumen": "El equipo que participó en la Copa Intercontinental prioriza el contratar a un técnico que ya conozca la Liga Mx, por eso buscarían al uruguayo.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17643659/toluca-diego-alonso-principal-opcion-remplazar-mohamed",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T00:42:25.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
-   "resumen": "El Barcelona no tuvo dificultades para superar al Real Zaragoza e instalarse en los Octavos de Final de la Copa del Rey que se jugarán en enero.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644374/barcelona-zaragoza-copa-rey-diecisaisavos-de-final-claves",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T23:39:39.000Z",
-   "imagen": null
   },
   {
    "deporte": "futbol",
@@ -156,42 +102,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6"
   },
   {
-   "deporte": "futbol",
-   "titulo": "Pochettino contempla dobles sesiones para evitar el descenso del United",
-   "resumen": "El técnico argentino busca aprovechar la semana sin partidos para mejorar el rendimiento del Manchester United, penúltimo de la Premier League",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17640619/pochettino-manchester-united-evitar-descenso",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:47:06.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cómo está la Premier League: Arsenal se despega y Manchester United se hunde",
-   "resumen": "La liga inglesa va tomando forma con el paso de los partidos.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17639444/premier-league-2026-27-tabla-posiciones",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:47:06.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de pases 2027 en Europa: Endrick, Garnacho y otros 10 jugadores a tener en cuenta",
-   "resumen": "El mercado de enero promete movimientos importantes, con varios futbolistas que buscan recuperar protagonismo y clubes necesitados de refuerzos.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17639812/mercado-de-pases-europa-2027-endrick-garnacho-lisandro-martinez-balogun-foden-cherki",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:46:55.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Mourinho toma una decisión con Pitarch para el mercado de enero",
-   "resumen": "El juvenil jugó apenas su segundo partido de la temporada en el 5-0 sobre Osasuna.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639783/real-madrid-mourinho-decision-pitarch-mercado-enero",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:46:35.000Z",
-   "imagen": null
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Mazazo al Madrid",
    "resumen": "Los blancos pierden en casa con un Bayern que se exhibe en los triples (18 de 32) y se quedan ya a cuatro victorias del líder. Cuarta derrota en seis jornadas. Entre Maledon y Campazzo, 69 de…",
@@ -228,6 +138,33 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg"
   },
   {
+   "deporte": "futbol",
+   "titulo": "Redención de Cherki… y del City",
+   "resumen": "Con tres asistencias, un gol y una actuación excelente, el atacante francés lideró al City hacia las semifinales de la Copa de la Liga. Los celestes golearon al Bradford City, de tercera división, con…",
+   "enlace": "https://as.com/futbol/internacional/redencion-de-cherki-y-del-city-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T22:02:54.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250040_221233_still.0000001.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
+   "resumen": "El ex delantero de Boca Juniors recordó la final de la Copa Libertadores 2018 y su enfrentamiento en cancha de Racing con su compañero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15T21:47:22.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DEILAHVIV5HRTDYWB3CDNTD6J4.png?auth=ac11b68bbb819b3730a22dabf0d2718714fc9c46551e21dd3d4928a14314b24a&smart=true&width=2752&height=1536"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Manchester City golea 5-0 al Bradford y pasa a semis de la Copa",
+   "resumen": "El Manchester City se clasificó sin problemas este martes a semifinales de la Copa de la Liga inglesa tras golear 5-0 al Bradford , de la tercera categoría del fútbol inglés. Titular en un once…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa/3750703",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T21:47:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa-6b41069d-focus-0.24-0.5-400-300.jpg"
+  },
+  {
    "deporte": "baloncesto",
    "titulo": "El Unicaja evita otro mal trago",
    "resumen": "Los malagueños ponen fin a una racha de tres derrotas consecutivas y certifican el liderato de grupo con sufrimiento (perdían 73-69 a un minuto del final). 21-15 de Willy.",
@@ -244,6 +181,15 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T21:39:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21b34c4628a.r_d.485-254-0.webp"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barcelona cumple con autoridad en Zaragoza",
+   "resumen": "Sin sorpresas en el Ibercaja Estadio . El FC Barcelona pasó por encima del Real Zaragoza ( 3-0 ), este martes en dieciseisavos de Copa del Rey , una ronda en la que Villarreal y Málaga dijeron adiós…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-barcelona-cumple-con-autoridad-en-zaragoza/3750689",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T21:25:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-barcelona-cumple-con-autoridad-en-zaragoza-f5232266-focus-0.02-0.63-400-300.jpg"
   },
   {
    "deporte": "baloncesto",
@@ -271,6 +217,51 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T21:14:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barça derrota al Jaén FS y recupera la segunda plaza",
+   "resumen": "Los de Javi Rodríguez superan al equipo andaluz y escalan un puesto en la tabla. El Palma, líder, a un paso de conquistar el Torneo Apertura.",
+   "enlace": "https://as.com/masdeporte/el-barca-derrota-al-jaen-fs-y-recupera-la-segunda-plaza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T21:06:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AYQWTVIUJFE3HDWTREC4LVDABU.jpg?auth=28ad9a7c39bfb15db4fc5b5c0249a1f75eb7d59f9f1c784248a80e3169641f0d"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Terré detiene, Bea Ortiz golea y España saborea la Superfinal",
+   "resumen": "La Selección lidera su grupo, a falta de medirse con Rusia, tras doblegar a la campeona del mundo, Grecia, con 11 paradas de la portera, y cuatro goles y tres asistencias de la capitana.",
+   "enlace": "https://as.com/masdeporte/terre-detiene-bea-ortiz-golea-y-espana-saborea-la-superfinal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:53:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIT7R5N5HZED5ILQJNW5LKR5ZE.webp?auth=083ceaffdba29369da22704b67eaa34e682a94721768c5fd06dae80e4621c7c6"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El autobús del Barcelona acaba con un par de lunas rotas",
+   "resumen": "Varios aficionados zaragocistas lanzaron objetos al autocar azulgrana a su llegada al Ibercaja Estadio. El Real Zaragoza ha condenado estos actos vandálicos.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-autobus-del-barcelona-acaba-con-un-par-de-lunas-rotas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:30:56.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249983_185744_still.0000001.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pellegrini: “Todo fue positivo”",
+   "resumen": "El técnico del Betis celebra el pase a los octavos de la Copa mientras Fidalgo muestra su felicidad: “Hay jugadores superlativos en mi posición”.",
+   "enlace": "https://as.com/futbol/copa_del_rey/pellegrini-todo-fue-positivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:30:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DMCVVFULVNJVP54KYEWJEL7HI.jpg?auth=c6cb121dabcabed9b223a5fbdb06503516d445a69287e52c1e66b9bb1220602b"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Europa en estado de Gràcia, el Málaga en desgracia",
+   "resumen": "Un gol de Khalid da el pase a octavos de final al Europa ante un Málaga que se sigue arrastrando por esos campos. Fiesta grande en el barrio de Gràcia.",
+   "enlace": "https://as.com/futbol/el-europa-en-estado-de-gracia-el-malaga-en-desgracia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:23:29.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250042_222900_still.0000001.jpg"
   },
   {
    "deporte": "beisbol",
@@ -307,15 +298,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T19:16:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2190ff6d45d.webp"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Knicks, Heat y Lakers, los ganadores de la jornada en la NBA, mientras los Sixers se hunden",
-   "resumen": "Además, en la jornada del lunes vencieron Celtics, Nets, Mavericks, Grizzlies, Suns, Timberwolves y Hornets.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17642516/resumen-nba-lunes-knicks-heat-lakers-ganadores-mientras-sixers-se-hunde",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T16:45:52.000Z",
-   "imagen": null
   },
   {
    "deporte": "beisbol",
@@ -361,6 +343,24 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T12:31:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQURYRDRG5A7DHVSQLWWBKTL5Y.jpg?auth=1ef150a5d35b3dbb8ffec2d2105ae1c436eb6388cffbd57563c26067d52f66e5"
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Scariolo, rumbo a Israel",
+   "resumen": "El ex seleccionador nacional viajará el viernes para cerrar los últimos flecos de su contrato con el Hapoel. El anuncio de su nombramiento como entrenador podría ser oficial domingo o lunes.",
+   "enlace": "https://as.com/baloncesto/euroliga/scariolo-rumbo-a-israel-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T12:09:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VUVERZORCZMZ3JTS2UVZML4MMI.jpg?auth=63034fece69592dc1e698341a4f393d41deb6f028dafd095f6142bd45023e448"
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bridges anota 30, Towns 17 con 13 rebotes y Knicks vencen a los Rockets",
+   "resumen": "Fue apenas la segunda victoria en ocho partidos para los Knicks después de que los campeones defensores de la NBA arrancaron con marca de 12-6.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/bridges-anota-30-towns-17-13-rebotes-knicks-vencen-rockets_933822.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-15T11:21:56.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2122a9084a2.webp"
   },
   {
    "deporte": "beisbol",
@@ -417,15 +417,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/pasaje-a-playoffs-via-dominio-completo-a-la-mejor-ofensiva-a548a624-focus-0.08-0.49-400-300.jpg"
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Lidom: ¿Otra vez JMV sin postemporada? Simón en ruta repetir hazaña",
-   "resumen": "Ronny Simón ya escribió una página única en Lidom y esta vez puede agregar otra igual de especial. En la campaña 2023-24 se convirtió en el primer ganador del premio al Jugador Más Valioso con un…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/14/lidom-otra-vez-jmv-sin-postemporada-simon-en-ruta-repetir-hazana/3749360",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-14T23:59:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-otra-vez-jmv-sin-postemporada-simon-en-ruta-repetir-hazana-30359dab-focus-min0.32-0.28-400-300.jpg"
-  },
-  {
    "deporte": "boxeo",
    "titulo": "La increíble pelea de boxeo en vivo entre Oscar Ruggeri y Federico Bulos: “El Cabezón es una bestia”",
    "resumen": "Como anticipo de la cuarta edición de Párense de Manos, Luquita Rodríguez y su equipo aparecieron en los estudios del programa F90 y le dieron el marco a un combate inesperado",
@@ -463,6 +454,222 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-lidom-851533",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-15T23:30:00Z",
+   "titulo": "Jonrón de Marco Luciano impulsa a las Estrellas Orientales sobre las Águilas Cibaeñas",
+   "entradilla": "Las Estrellas Orientales derrotaron 4-1 a las Águilas Cibaeñas el martes 15 de diciembre en el Estadio Cibao.",
+   "parrafos": [
+    "Marco Luciano se fue de 3-1 con un jonrón y dos impulsadas. También destacaron Oscar Gonzalez (4-2, una impulsada). Las Estrellas Orientales conectaron seis imparables por 5 de las Águilas Cibaeñas.",
+    "El racimo decisivo llegó en la cuarta entrada, cuando las Estrellas Orientales fabricaron dos carreras.",
+    "Oscar De La Cruz se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cinco bateadores. Luis García se apuntó el salvamento. La derrota fue para Devin Smeltzer (tres entradas y dos tercios, dos carreras limpias).",
+    "Por las Águilas Cibaeñas, Ezequiel Duran se fue de 4-2 con un doble. Las Águilas Cibaeñas cometieron un error a la defensiva.",
+    "Con este resultado, las Estrellas Orientales quedan con récord de 28-16, mientras que las Águilas Cibaeñas caen a 21-23."
+   ],
+   "marcador": {
+    "visita": "Estrellas Orientales",
+    "vc": 4,
+    "local": "Águilas Cibaeñas",
+    "lc": 1
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Estrellas Orientales",
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      0,
+      0,
+      0,
+      4,
+      6,
+      0
+     ],
+     [
+      "Águilas Cibaeñas",
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      5,
+      1
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851417",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-15T23:30:00Z",
+   "titulo": "Los Tigres del Licey remontan y vencen 8-2 a los Toros del Este",
+   "entradilla": "Los Tigres del Licey derrotaron 8-2 a los Toros del Este el martes 15 de diciembre en el Estadio Francisco Micheli.",
+   "parrafos": [
+    "Estevan Florial se fue de 4-4 con tres impulsadas. También destacaron Angel Feliz (5-3, dos dobles, dos impulsadas) y Lourdes Gurriel Jr. (5-3, un doble). Los Tigres del Licey conectaron 15 imparables por 7 de los Toros del Este.",
+    "Tras ir abajo en el marcador, el racimo decisivo llegó en la séptima entrada, cuando los Tigres del Licey fabricaron cinco carreras.",
+    "Carlos Vargas se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a tres bateadores. La derrota fue para Julian Fernández (dos tercios, cuatro carreras limpias).",
+    "Por los Toros del Este, Jordan Beck se fue de 3-3. Los Toros del Este cometieron dos errores a la defensiva.",
+    "Con este resultado, los Tigres del Licey quedan con récord de 23-21, mientras que los Toros del Este caen a 16-28."
+   ],
+   "marcador": {
+    "visita": "Tigres del Licey",
+    "vc": 8,
+    "local": "Toros del Este",
+    "lc": 2
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Tigres del Licey",
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      0,
+      2,
+      8,
+      15,
+      0
+     ],
+     [
+      "Toros del Este",
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      7,
+      2
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851472",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-15T23:15:00Z",
+   "titulo": "Los Leones del Escogido remontan y vencen 7-2 a los Gigantes del Cibao",
+   "entradilla": "Los Leones del Escogido derrotaron 7-2 a los Gigantes del Cibao el martes 15 de diciembre en el Estadio Quisqueya Juan Marichal.",
+   "parrafos": [
+    "Gregory Polanco se fue de 4-1 con un jonrón y tres impulsadas. También destacaron José Marmolejos (4-1, un jonrón, una impulsada) y Erik González (4-2, una impulsada). Los Leones del Escogido conectaron nueve imparables por 5 de los Gigantes del Cibao.",
+    "Tras ir abajo en el marcador, el racimo decisivo llegó en la octava entrada, cuando los Leones del Escogido fabricaron cinco carreras.",
+    "Matt Foster se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. La derrota fue para Yovanny Cruz (un tercio, tres carreras limpias).",
+    "Por los Gigantes del Cibao, Julio Carreras se fue de 2-1 con un jonrón y una impulsada. Los Gigantes del Cibao cometieron un error a la defensiva.",
+    "Con este resultado, los Leones del Escogido quedan con récord de 24-20, mientras que los Gigantes del Cibao caen a 20-24."
+   ],
+   "marcador": {
+    "visita": "Gigantes del Cibao",
+    "vc": 2,
+    "local": "Leones del Escogido",
+    "lc": 7
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Gigantes del Cibao",
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      5,
+      1
+     ],
+     [
+      "Leones del Escogido",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      "X",
+      7,
+      9,
+      1
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
   {
    "id": "c-nba-401910114",
    "tipo": "cronica",
@@ -1061,8 +1268,7 @@ window.DATOS = {
     "Raimel Tapia se fue de 4-4 con un doble y una impulsada. También destacaron Robinson Canó (4-3, un doble, una impulsada) y Rodolfo Castro (4-3). Las Estrellas Orientales conectaron 14 imparables por 7 de los Gigantes del Cibao.",
     "El racimo decisivo llegó en la cuarta entrada, cuando las Estrellas Orientales fabricaron dos carreras.",
     "Trevor Bauer se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cuatro bateadores. La derrota fue para Antonio Santos (cuatro entradas, dos carreras limpias).",
-    "Por los Gigantes del Cibao, Luis García Jr. se fue de 4-4 con un jonrón, dos dobles y dos impulsadas. Los Gigantes del Cibao cometieron un error a la defensiva.",
-    "Con este resultado, las Estrellas Orientales quedan con récord de 27-16, mientras que los Gigantes del Cibao caen a 20-23."
+    "Por los Gigantes del Cibao, Luis García Jr. se fue de 4-4 con un jonrón, dos dobles y dos impulsadas. Los Gigantes del Cibao cometieron un error a la defensiva."
    ],
    "marcador": {
     "visita": "Gigantes del Cibao",
@@ -1133,8 +1339,7 @@ window.DATOS = {
     "Thayron Liranzo se fue de 5-3 con dos dobles y cinco impulsadas. También destacaron Ronny Simon (4-3, un triple, tres impulsadas) y Jordan Beck (4-2, dos impulsadas). Los Toros del Este conectaron 14 imparables por 4 de los Leones del Escogido.",
     "El racimo decisivo llegó en la quinta entrada, cuando los Toros del Este fabricaron cuatro carreras.",
     "Roansy Contreras se llevó la victoria tras lanzar cinco entradas, en las que permitió una carrera limpia y ponchó a cuatro bateadores. La derrota fue para Sauryn Lao (cuatro entradas, cuatro carreras limpias).",
-    "Por los Leones del Escogido, Marco Hernández se fue de 5-1 con un doble y una impulsada. Los Leones del Escogido cometieron dos errores a la defensiva.",
-    "Con este resultado, los Toros del Este quedan con récord de 16-27, mientras que los Leones del Escogido caen a 23-20."
+    "Por los Leones del Escogido, Marco Hernández se fue de 5-1 con un doble y una impulsada. Los Leones del Escogido cometieron dos errores a la defensiva."
    ],
    "marcador": {
     "visita": "Toros del Este",
@@ -1205,8 +1410,7 @@ window.DATOS = {
     "Ezequiel Duran se fue de 4-2 con cuatro impulsadas. También destacaron Steward Berroa (2-2). Las Águilas Cibaeñas conectaron siete imparables por 7 de los Tigres del Licey.",
     "Tras ir abajo en el marcador, el racimo decisivo llegó en la tercera entrada, cuando las Águilas Cibaeñas fabricaron cuatro carreras.",
     "Luis Pena se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cinco bateadores. Erick Mejia se apuntó el salvamento. La derrota fue para Adonis Medina (dos entradas y un tercio, cuatro carreras limpias).",
-    "Por los Tigres del Licey, Triston Casas se fue de 5-2 con un jonrón y una impulsada.",
-    "Con este resultado, las Águilas Cibaeñas quedan con récord de 21-22, mientras que los Tigres del Licey caen a 22-21."
+    "Por los Tigres del Licey, Triston Casas se fue de 5-2 con un jonrón y una impulsada."
    ],
    "marcador": {
     "visita": "Tigres del Licey",
@@ -1842,15 +2046,15 @@ window.DATOS = {
  ],
  "partidos": [
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-15T23:15:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Gigantes del Cibao",
-   "lc": 7,
-   "vc": 2,
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-16T01:00Z",
+   "local": "Cavaliers",
+   "visita": "Spurs",
+   "lc": 73,
+   "vc": 69,
    "vivo": true,
-   "estado": "Baja 8ª"
+   "estado": "7:10 - 3rd"
   },
   {
    "deporte": "beisbol",
@@ -1860,8 +2064,8 @@ window.DATOS = {
    "visita": "Estrellas Orientales",
    "lc": 1,
    "vc": 4,
-   "vivo": true,
-   "estado": "Baja 7ª"
+   "estado": "Final",
+   "cid": "c-lidom-851533"
   },
   {
    "deporte": "beisbol",
@@ -1869,21 +2073,21 @@ window.DATOS = {
    "fecha": "2026-12-15T23:30:00Z",
    "local": "Toros del Este",
    "visita": "Tigres del Licey",
-   "lc": 1,
-   "vc": 4,
-   "vivo": true,
-   "estado": "Alta 7ª"
+   "lc": 2,
+   "vc": 8,
+   "estado": "Final",
+   "cid": "c-lidom-851417"
   },
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-16T01:00Z",
-   "local": "Cavaliers",
-   "visita": "Spurs",
-   "lc": 40,
-   "vc": 40,
-   "vivo": true,
-   "estado": "9:02 - 2nd"
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-15T23:15:00Z",
+   "local": "Leones del Escogido",
+   "visita": "Gigantes del Cibao",
+   "lc": 7,
+   "vc": 2,
+   "estado": "Final",
+   "cid": "c-lidom-851472"
   },
   {
    "deporte": "baloncesto",
@@ -2196,45 +2400,45 @@ window.DATOS = {
      "filas": [
       [
        "Estrellas Orientales",
-       27,
+       28,
        16,
-       ".628",
+       ".636",
        "-"
       ],
       [
        "Leones del Escogido",
-       23,
+       24,
        20,
-       ".535",
+       ".545",
        "4.0"
       ],
       [
        "Tigres del Licey",
-       22,
+       23,
        21,
-       ".512",
+       ".523",
        "5.0"
       ],
       [
        "Águilas Cibaeñas",
        21,
-       22,
-       ".488",
-       "6.0"
+       23,
+       ".477",
+       "7.0"
       ],
       [
        "Gigantes del Cibao",
        20,
-       23,
-       ".465",
-       "7.0"
+       24,
+       ".455",
+       "8.0"
       ],
       [
        "Toros del Este",
        16,
-       27,
-       ".372",
-       "11.0"
+       28,
+       ".364",
+       "12.0"
       ]
      ]
     }
@@ -2701,11 +2905,11 @@ window.DATOS = {
      [
       "Ronny Simon",
       "Toros del Este",
-      39,
+      40,
       51,
       4,
-      27,
-      0.349
+      28,
+      0.342
      ],
      [
       "Felix Reyes",
@@ -2719,74 +2923,83 @@ window.DATOS = {
      [
       "Luis Liberato",
       "Águilas Cibaeñas",
-      33,
-      42,
+      34,
+      43,
       0,
-      19,
-      0.313
-     ],
-     [
-      "Steward Berroa",
-      "Águilas Cibaeñas",
-      35,
-      34,
-      3,
-      17,
-      0.312
-     ],
-     [
-      "Aderlin Rodríguez",
-      "Águilas Cibaeñas",
-      31,
-      34,
-      3,
-      21,
+      20,
       0.312
      ],
      [
       "Erik González",
       "Leones del Escogido",
-      39,
-      47,
+      40,
+      49,
       0,
-      15,
-      0.299
+      16,
+      0.304
      ],
      [
-      "Gustavo Nunez",
-      "Tigres del Licey",
+      "Steward Berroa",
+      "Águilas Cibaeñas",
       36,
-      41,
-      0,
-      12,
-      0.295
+      34,
+      3,
+      17,
+      0.301
      ],
      [
-      "Noelvi Marte",
-      "Gigantes del Cibao",
-      39,
-      47,
-      8,
-      25,
-      0.294
+      "Aderlin Rodríguez",
+      "Águilas Cibaeñas",
+      32,
+      34,
+      3,
+      21,
+      0.301
      ],
      [
       "Carlos Jorge",
       "Gigantes del Cibao",
-      32,
-      29,
+      33,
+      30,
+      2,
+      12,
+      0.288
+     ],
+     [
+      "Noelvi Marte",
+      "Gigantes del Cibao",
+      40,
+      47,
+      8,
+      25,
+      0.288
+     ],
+     [
+      "Vidal Bruján",
+      "Leones del Escogido",
+      28,
+      28,
       2,
       11,
-      0.29
+      0.286
      ],
      [
       "Harold Ramírez",
       "Estrellas Orientales",
-      42,
-      45,
+      43,
+      46,
       1,
       11,
-      0.287
+      0.286
+     ],
+     [
+      "Gustavo Nunez",
+      "Tigres del Licey",
+      37,
+      41,
+      0,
+      12,
+      0.285
      ],
      [
       "Deyvison De Los Santos",
@@ -2800,20 +3013,11 @@ window.DATOS = {
      [
       "Marco Luciano",
       "Estrellas Orientales",
-      38,
-      40,
-      5,
-      26,
-      0.282
-     ],
-     [
-      "José Marmolejos",
-      "Leones del Escogido",
-      42,
-      40,
-      5,
-      25,
-      0.28
+      39,
+      41,
+      6,
+      28,
+      0.283
      ],
      [
       "Jesús Sánchez",
@@ -2883,6 +3087,15 @@ window.DATOS = {
       38.1,
       42,
       3.05
+     ],
+     [
+      "Oscar De La Cruz",
+      "Estrellas Orientales",
+      2,
+      1,
+      39.1,
+      30,
+      3.2
      ],
      [
       "Vladimir Gutierrez",

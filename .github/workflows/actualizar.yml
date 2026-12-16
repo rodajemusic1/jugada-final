@@ -1,0 +1,48 @@
+# Actualiza y publica la página en los servidores de GitHub (gratis en repositorios públicos).
+# Cada 2 horas: corre el robot, guarda data/datos.js y publica la página en GitHub Pages.
+name: Actualizar y publicar
+
+on:
+  schedule:
+    - cron: "15 */2 * * *"   # cada 2 horas (hora UTC)
+  workflow_dispatch:          # botón «Run workflow» para actualizar a mano
+  push:
+    branches: [main]          # también al subir cambios de diseño
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Descargar datos
+        # Si el robot falla, se publica la página con los datos anteriores
+        run: node robot/actualizar.js || echo "El robot falló; se mantienen los datos anteriores."
+      - name: Guardar datos nuevos
+        run: |
+          git config user.name "jugada-final-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/datos.js
+          git diff --cached --quiet || git commit -m "Actualización automática $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publicar en GitHub Pages
+        id: publicar
+        uses: actions/deploy-pages@v4

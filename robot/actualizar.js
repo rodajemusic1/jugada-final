@@ -1,0 +1,276 @@
+// Robot de Jugada Final: descarga noticias, resultados y estadísticas
+// de fuentes gratuitas y escribe data/datos.js. No necesita instalar nada:
+// solo Node 20 o más nuevo.  Uso:  node robot/actualizar.js
+//
+// Fuentes:
+//  - Noticias: RSS públicos de medios (se guarda título, un resumen corto y el enlace al medio).
+//  - Béisbol LIDOM: API pública de MLB (statsapi.mlb.com), uso personal / no comercial.
+//  - Fútbol (LaLiga, Champions) y NBA: API pública de ESPN (no oficial).
+//  - Boxeo: no hay fuente gratuita de resultados; solo noticias.
+
+const fs = require("fs");
+const path = require("path");
+
+const SALIDA = path.join(__dirname, "..", "data", "datos.js");
+const ZONA = "America/Santo_Domingo";
+const UA = "Mozilla/5.0 (compatible; JugadaFinalBot/1.0)";
+
+// ---------- utilidades ----------
+// Los RSS reciben el nombre del robot; las API de datos, la identificación estándar de Node
+// (la API de ESPN rechaza los nombres con «bot»).
+async function pedir(url, tipo = "json") {
+  const headers = tipo === "json" ? {} : { "User-Agent": UA };
+  const r = await fetch(url, { headers, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error(`${r.status} ${url}`);
+  return tipo === "json" ? r.json() : r.text();
+}
+const diaRD = (desplazamiento = 0) => {
+  const d = new Date(Date.now() + desplazamiento * 864e5);
+  return new Intl.DateTimeFormat("en-CA", { timeZone: ZONA }).format(d); // AAAA-MM-DD
+};
+const horaRD = (iso) => new Date(iso).toLocaleTimeString("es-DO", { timeZone: ZONA, hour: "numeric", minute: "2-digit" });
+const fechaCorta = (iso) => new Date(iso).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "short", day: "numeric" });
+const avisos = [];
+async function intentar(nombre, fn, respaldo) {
+  try { return await fn(); }
+  catch (e) { avisos.push(`${nombre}: ${e.message}`); return respaldo; }
+}
+
+// ---------- NOTICIAS (RSS) ----------
+const FEEDS = [
+  { url: "https://www.diariolibre.com/rss/deportes.xml", fuente: "Diario Libre" },
+  { url: "https://listindiario.com/rss/el-deporte.xml", fuente: "Listín Diario" },
+  { url: "https://espndeportes.espn.com/espn/rss/news", fuente: "ESPN Deportes" },
+  { url: "https://www.mundodeportivo.com/feed/rss/mas-deporte", fuente: "Mundo Deportivo" },
+  { url: "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/", fuente: "Infobae" },
+  { url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/masdeporte/portada/", fuente: "AS" },
+  { url: "https://e00-marca.uecdn.es/rss/futbol.xml", fuente: "Marca", deporte: "futbol" },
+  { url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/", fuente: "AS", deporte: "futbol" },
+  { url: "https://e00-marca.uecdn.es/rss/baloncesto/nba.xml", fuente: "Marca", deporte: "baloncesto" },
+  { url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/baloncesto/portada/", fuente: "AS", deporte: "baloncesto" }
+];
+
+// Para medios generales se adivina el deporte por palabras clave (en este orden).
+const CLAVES = [
+  ["boxeo", /\b(boxeo|boxeador|p[uú]gil|nocaut|pesaje|pesos? (pesados?|pluma|ligeros?|welter|medianos?|supermedianos?|mosca|gallo|crucero)|knock ?out|cintur[oó]n (ligero|pluma|welter|mediano|gallo|mosca|pesado|completo)|campe[oó]n (mundial )?(del )?(cmb|amb|omb|fib)|\bcmb\b|\bamb\b|\bomb\b|\bfib\b|cuadril[aá]tero)/i],
+  ["beisbol", /\b(b[eé]isbol|lidom|\bmlb\b|licey|escogido|[aá]guilas|estrellas orientales|toros del este|gigantes del cibao|jonr[oó]n|lanzador|pitcher|grandes ligas|serie del caribe|bateo|ponch|cuadrangular|carreras limpias|mánager|manager)/i],
+  ["baloncesto", /\b(baloncesto|\bnba\b|basket|canasta|euroliga|\blnb\b|\bacb\b|triple doble|rebotes)/i],
+  ["futbol", /\b(f[uú]tbol|futbolista|\bgol(es)?\b|champions|laliga|la liga|premier league|mundial 2026|fifa|real madrid|barcelona|bar[cç]a|atl[eé]tico de madrid|messi|cristiano ronaldo|mbapp[eé]|serie a|bundesliga|copa del rey|liga mx)/i]
+];
+const adivina = (texto) => (CLAVES.find(([, re]) => re.test(texto)) || [])[0];
+
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+const deco = (s) => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, c) =>
+  c[0] === "#" ? String.fromCodePoint(c[1].toLowerCase() === "x" ? parseInt(c.slice(2), 16) : +c.slice(1)) : (ENT[c.toLowerCase()] ?? m));
+const sinCdata = (s) => s.replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, "$1");
+const etiqueta = (xml, nombre) => { const m = xml.match(new RegExp(`<${nombre}(?:\\s[^>]*)?>([\\s\\S]*?)</${nombre}>`, "i")); return m ? sinCdata(m[1]).trim() : ""; };
+const texto = (html) => deco(deco(html).replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+const recorta = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n)).replace(/[,;:.\s]+$/, "") + "…";
+
+function imagenDe(item) {
+  const pats = [
+    /<media:content[^>]*url="([^"]+)"[^>]*medium="image"/i,
+    /<media:content[^>]*url="([^"]+\.(?:jpe?g|png|webp)[^"]*)"/i,
+    /<media:content[^>]*url="([^"]+)"/i,
+    /<enclosure[^>]*url="([^"]+)"[^>]*type="image/i,
+    /<enclosure[^>]*url="([^"]+\.(?:jpe?g|png|webp)[^"]*)"/i,
+    /<media:thumbnail[^>]*url="([^"]+)"/i,
+    /<img[^>]*src=["']([^"']+)["']/i,
+    /&lt;img[^&]*src=(?:&quot;|")([^&"]+)/i
+  ];
+  const esVideo = (u) => /\.(mp4|m3u8|mov|webm|mp3)(\?|$)/i.test(u);
+  for (const p of pats) {
+    const re = new RegExp(p.source, "gi");
+    for (const m of item.matchAll(re)) {
+      const u = deco(m[1]);
+      if (/^https?:/.test(u) && !esVideo(u) && !/medium="video"/i.test(m[0])) return u;
+    }
+  }
+  return null;
+}
+
+async function leerFeed(f) {
+  const xml = await pedir(f.url, "text");
+  const items = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || [];
+  return items.slice(0, 100).map((it) => {
+    const titulo = texto(etiqueta(it, "title"));
+    const resumen = recorta(texto(etiqueta(it, "description") || etiqueta(it, "content:encoded")), 200);
+    const enlace = deco(etiqueta(it, "link") || etiqueta(it, "guid"));
+    const fecha = new Date(etiqueta(it, "pubDate") || etiqueta(it, "dc:date") || Date.now());
+    const deporte = f.deporte || adivina(titulo + " " + resumen);
+    return { deporte, titulo, resumen: resumen === titulo ? "" : resumen, enlace, fuente: f.fuente, fecha: isNaN(fecha) ? new Date().toISOString() : fecha.toISOString(), imagen: imagenDe(it) };
+  }).filter((n) => n.deporte && n.titulo && /^https?:/.test(n.enlace));
+}
+
+async function noticias() {
+  const listas = await Promise.all(FEEDS.map((f) => intentar("RSS " + f.fuente, () => leerFeed(f), [])));
+  const vistas = new Set();
+  const todas = listas.flat()
+    .filter((n) => { const k = n.titulo.toLowerCase().slice(0, 60); if (vistas.has(k)) return false; vistas.add(k); return true; })
+    .filter((n) => Date.now() - new Date(n.fecha) < 4 * 864e5) // solo de los últimos 4 días
+    .sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+  // Máximo 15 por deporte, para que ninguno tape a los demás
+  const cuenta = {};
+  return todas.filter((n) => (cuenta[n.deporte] = (cuenta[n.deporte] || 0) + 1) <= 15);
+}
+
+// ---------- BÉISBOL: LIDOM (API de MLB) ----------
+const LIDOM = 131;
+const NOMBRES = { "Aguilas Cibaenas": "Águilas Cibaeñas", "Aguilas": "Águilas", Tigres: "Tigres del Licey", Leones: "Leones del Escogido", Estrellas: "Estrellas Orientales", Toros: "Toros del Este", Gigantes: "Gigantes del Cibao" };
+const nom = (n) => NOMBRES[n] || n;
+const temporadaLidom = () => { const d = new Date(); return d.getMonth() >= 8 ? d.getFullYear() : d.getFullYear() - 1; };
+
+async function lidomPartidos() {
+  const j = await pedir(`https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=${LIDOM}&startDate=${diaRD(-3)}&endDate=${diaRD(0)}&hydrate=linescore`);
+  return j.dates.flatMap((d) => d.games).map((g) => {
+    const est = g.status.abstractGameState; // Preview | Live | Final
+    const ls = g.linescore || {};
+    const p = { deporte: "beisbol", liga: "LIDOM", fecha: g.gameDate, local: nom(g.teams.home.team.name), visita: nom(g.teams.away.team.name), lc: g.teams.home.score ?? null, vc: g.teams.away.score ?? null };
+    if (g.status.detailedState === "Postponed") p.estado = "Pospuesto";
+    else if (est === "Final") p.estado = "Final";
+    else if (est === "Live") { p.vivo = true; const parte = { Top: "Alta", Bottom: "Baja", Middle: "Mitad", End: "Fin" }[ls.inningState] || "";
+      p.estado = ls.currentInning ? `${parte} ${ls.currentInning}ª`.trim() : "En juego"; }
+    else p.estado = horaRD(g.gameDate);
+    return p;
+  });
+}
+
+async function lidomPosiciones() {
+  const j = await pedir(`https://statsapi.mlb.com/api/v1/standings?leagueId=${LIDOM}&season=${temporadaLidom()}&hydrate=team`);
+  const equipos = j.records[0].teamRecords.sort((a, b) => b.winningPercentage - a.winningPercentage);
+  const lider = equipos[0];
+  // Diferencia de juegos respecto al líder (la API la da respecto a la zona de clasificación)
+  const dif = (t) => { const d = ((lider.wins - t.wins) + (t.losses - lider.losses)) / 2; return d === 0 ? "-" : d.toFixed(1); };
+  const filas = equipos.map((t) => [nom(t.team.name), t.wins, t.losses, t.winningPercentage, dif(t)]);
+  return { titulo: "Posiciones · LIDOM", columnas: ["G", "P", "PCT", "DIF"], grupos: [{ filas }] };
+}
+
+async function lidomJugadores() {
+  const base = `https://statsapi.mlb.com/api/v1/stats?stats=season&sportId=17&leagueId=${LIDOM}&season=${temporadaLidom()}&playerPool=qualified&limit=15`;
+  const [bat, pit] = await Promise.all([
+    pedir(base + "&group=hitting&sortStat=battingAverage&order=desc"),
+    pedir(base + "&group=pitching&sortStat=earnedRunAverage&order=asc")
+  ]);
+  return [
+    { nombre: "Bateo", titulo: "Líderes de bateo · LIDOM",
+      columnas: [["JJ", "Juegos"], ["H", "Hits"], ["HR", "Jonrones"], ["CI", "Carreras impulsadas"], ["AVG", "Promedio de bateo", 3]],
+      filas: bat.stats[0].splits.map((s) => [s.player.fullName, nom(s.team.name), s.stat.gamesPlayed, s.stat.hits, s.stat.homeRuns, s.stat.rbi, +s.stat.avg]) },
+    { nombre: "Pitcheo", titulo: "Líderes de pitcheo · LIDOM",
+      columnas: [["G", "Ganados"], ["P", "Perdidos", 0, true], ["IP", "Entradas lanzadas", 1], ["SO", "Ponches"], ["EFE", "Efectividad (carreras limpias por 9 entradas)", 2, true]],
+      filas: pit.stats[0].splits.map((s) => [s.player.fullName, nom(s.team.name), s.stat.wins, s.stat.losses, +s.stat.inningsPitched, s.stat.strikeOuts, +s.stat.era]) }
+  ];
+}
+
+// ---------- ESPN: fútbol y NBA ----------
+const ESPN = "https://site.api.espn.com/apis/site/v2/sports";
+function partidoEspn(e, deporte, liga) {
+  const c = e.competitions[0];
+  const casa = c.competitors.find((x) => x.homeAway === "home");
+  const fuera = c.competitors.find((x) => x.homeAway === "away");
+  const st = e.status.type;
+  const p = { deporte, liga, fecha: e.date, local: casa.team.shortDisplayName || casa.team.displayName, visita: fuera.team.shortDisplayName || fuera.team.displayName,
+    lc: st.state === "pre" ? null : +casa.score, vc: st.state === "pre" ? null : +fuera.score };
+  if (st.state === "post") p.estado = st.name === "STATUS_POSTPONED" ? "Pospuesto" : "Final";
+  else if (st.state === "in") { p.vivo = true; p.estado = (e.status.displayClock && deporte === "futbol") ? e.status.displayClock : st.shortDetail.replace(/Quarter|Qtr/i, "C"); }
+  else p.estado = horaRD(e.date);
+  return p;
+}
+async function espnDias(rutaLiga, deporte, liga, dias) {
+  const res = await Promise.all(dias.map((d) => pedir(`${ESPN}/${rutaLiga}/scoreboard?dates=${diaRD(d).replace(/-/g, "")}`)));
+  return res.flatMap((j) => j.events || []).map((e) => partidoEspn(e, deporte, liga));
+}
+
+async function futbolPosiciones() {
+  const j = await pedir("https://site.api.espn.com/apis/v2/sports/soccer/esp.1/standings");
+  const val = (en, n) => +(en.stats.find((s) => s.name === n)?.value ?? 0);
+  const filas = j.children[0].standings.entries
+    .map((en) => [en.team.shortDisplayName || en.team.displayName, val(en, "gamesPlayed"), val(en, "wins"), val(en, "ties"), val(en, "losses"), val(en, "pointDifferential"), val(en, "points")])
+    .sort((a, b) => b[6] - a[6] || b[5] - a[5]);
+  return { titulo: "Posiciones · LaLiga", columnas: ["PJ", "G", "E", "P", "DG", "PTS"], grupos: [{ filas }] };
+}
+
+async function futbolJugadores() {
+  const j = await pedir(`${ESPN}/soccer/esp.1/statistics`);
+  const tabla = (nombreStat, etiqueta) => {
+    const s = j.stats.find((x) => x.name === nombreStat);
+    return (s?.leaders || []).slice(0, 15).map((l) => {
+      const n = (re) => +((l.displayValue.match(re) || [])[1] || 0);
+      return [l.athlete.displayName, l.athlete.team?.displayName || "", n(/Matches:\s*(\d+)/), n(new RegExp(etiqueta + ":\\s*(\\d+)"))];
+    });
+  };
+  return [
+    { nombre: "Goleadores", titulo: "Goleadores · LaLiga", columnas: [["PJ", "Partidos jugados"], ["G", "Goles"]], filas: tabla("goalsLeaders", "Goals") },
+    { nombre: "Asistencias", titulo: "Asistencias · LaLiga", columnas: [["PJ", "Partidos jugados"], ["A", "Asistencias"]], filas: tabla("assistsLeaders", "Assists") }
+  ];
+}
+
+async function nbaPosiciones() {
+  const j = await pedir("https://site.api.espn.com/apis/v2/sports/basketball/nba/standings");
+  const val = (en, n) => en.stats.find((s) => s.name === n);
+  const grupos = j.children.map((conf) => ({
+    nombre: conf.name.replace("Eastern Conference", "Conferencia Este").replace("Western Conference", "Conferencia Oeste"),
+    filas: conf.standings.entries
+      .map((en) => [en.team.displayName, +val(en, "wins").value, +val(en, "losses").value, val(en, "winPercent").displayValue, val(en, "gamesBehind").displayValue])
+      .sort((a, b) => b[1] / (b[1] + b[2] || 1) - a[1] / (a[1] + a[2] || 1))
+  }));
+  return { titulo: "Posiciones · NBA", columnas: ["G", "P", "PCT", "DIF"], grupos };
+}
+
+async function nbaJugadores() {
+  const d = new Date();
+  const temporada = d.getMonth() >= 8 ? d.getFullYear() + 1 : d.getFullYear();
+  const j = await pedir(`https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/statistics/byathlete?limit=15&sort=offensive.avgPoints:desc&season=${temporada}&seasontype=2`);
+  const idx = Object.fromEntries(j.categories.map((c) => [c.name, c.names]));
+  const v = (a, cat, n) => +a.categories.find((c) => c.name === cat).values[idx[cat].indexOf(n)];
+  return [{ nombre: "Promedios", titulo: "Líderes de anotación · NBA",
+    columnas: [["PJ", "Partidos"], ["PTS", "Puntos por partido", 1], ["REB", "Rebotes por partido", 1], ["AST", "Asistencias por partido", 1], ["ROB", "Robos por partido", 1], ["TAP", "Tapones por partido", 1]],
+    filas: j.athletes.map((a) => [a.athlete.displayName, a.athlete.teamName || a.athlete.teamShortName || "",
+      v(a, "general", "gamesPlayed"), v(a, "offensive", "avgPoints"), v(a, "general", "avgRebounds"), v(a, "offensive", "avgAssists"), v(a, "defensive", "avgSteals"), v(a, "defensive", "avgBlocks")]) }];
+}
+
+// ---------- todo junto ----------
+(async () => {
+  let anterior = {};
+  try { anterior = JSON.parse(fs.readFileSync(SALIDA, "utf8").replace(/^[\s\S]*?window\.DATOS\s*=\s*/, "").replace(/;\s*$/, "")); } catch {}
+  const prev = (ruta, porDefecto) => ruta.split(".").reduce((o, k) => o?.[k], anterior) ?? porDefecto;
+
+  const [lista, lp, lpos, ljug, fut1, fut2, fpos, fjug, nba, npos, njug] = await Promise.all([
+    noticias(),
+    intentar("LIDOM partidos", lidomPartidos, null),
+    intentar("LIDOM posiciones", lidomPosiciones, prev("posiciones.beisbol")),
+    intentar("LIDOM jugadores", lidomJugadores, prev("jugadores.beisbol")),
+    intentar("LaLiga partidos", () => espnDias("soccer/esp.1", "futbol", "LaLiga", [-3, -2, -1, 0]), null),
+    intentar("Champions partidos", () => espnDias("soccer/uefa.champions", "futbol", "Champions", [-3, -2, -1, 0]), null),
+    intentar("LaLiga posiciones", futbolPosiciones, prev("posiciones.futbol")),
+    intentar("LaLiga jugadores", futbolJugadores, prev("jugadores.futbol")),
+    intentar("NBA partidos", () => espnDias("basketball/nba", "baloncesto", "NBA", [-1, 0]), null),
+    intentar("NBA posiciones", nbaPosiciones, prev("posiciones.baloncesto")),
+    intentar("NBA jugadores", nbaJugadores, prev("jugadores.baloncesto"))
+  ]);
+
+  if (lista.length < 5) { console.error("Casi no llegaron noticias; no se toca el archivo.\n" + avisos.join("\n")); process.exit(1); }
+
+  // Partidos: los en vivo primero, luego los terminados más recientes, luego los de hoy por jugar
+  const orden = (p) => (p.vivo ? 0 : p.estado === "Final" ? 1 : 2);
+  const prevPartidos = (dep) => (anterior.partidos || []).filter((p) => p.deporte === dep);
+  const partidos = [
+    ...(lp ?? prevPartidos("beisbol")),
+    ...(fut1 || fut2 ? [...(fut1 || []), ...(fut2 || [])] : prevPartidos("futbol")),
+    ...(nba ?? prevPartidos("baloncesto"))
+  ].sort((a, b) => orden(a) - orden(b) || (orden(a) === 1 ? new Date(b.fecha) - new Date(a.fecha) : new Date(a.fecha) - new Date(b.fecha)));
+
+  const datos = {
+    actualizado: new Date().toISOString(),
+    noticias: lista,
+    partidos,
+    posiciones: { beisbol: lpos, futbol: fpos, baloncesto: npos },
+    jugadores: { beisbol: ljug, futbol: fjug, baloncesto: njug }
+  };
+  const js = "// Archivo generado por robot/actualizar.js — no editar a mano.\nwindow.DATOS = " + JSON.stringify(datos, null, 1) + ";\n";
+  fs.mkdirSync(path.dirname(SALIDA), { recursive: true });
+  fs.writeFileSync(SALIDA, js);
+
+  const porDep = lista.reduce((o, n) => ((o[n.deporte] = (o[n.deporte] || 0) + 1), o), {});
+  console.log(`Listo: ${lista.length} noticias ${JSON.stringify(porDep)}, ${partidos.length} partidos.`);
+  if (avisos.length) console.log("Avisos (se usaron los datos anteriores):\n - " + avisos.join("\n - "));
+})();

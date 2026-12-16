@@ -193,7 +193,7 @@
     // Total de visitas a la vista de todos
     fetch(`https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json`)
       .then((r) => r.ok ? r.json() : null)
-      .then((j) => { if (j && j.count) { $("visitas").textContent = `👁 ${j.count} visitas · `; $("visitas").hidden = false; } })
+      .then((j) => { if (j && j.count) { $("visitas").textContent = `👁 ${j.count} ${j.count === "1" ? "visita" : "visitas"} · `; $("visitas").hidden = false; } })
       .catch(() => {});
   }
 })();

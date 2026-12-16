@@ -1,7 +1,50 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T15:52:51.537Z",
+ "actualizado": "2026-12-16T16:55:13.231Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "PSG le gana 1-0 al Mamelodi Sundowns por la final de la Copa Intercontinental",
+   "resumen": "El combinado francés se impone al elenco sudafricano gracias a un gol de Ferrán Torres",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/psg-se-enfrenta-a-mamelodi-sundowns-por-la-final-de-la-copa-intercontinental/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T16:49:42.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5PTGNX366BDK3B23XW7AYCGEFU.JPG?auth=94e0b2417ab76ba1aafaab3a5a63cb6bd964145bf488fae6824b745729ae4e23&smart=true&width=4143&height=2898",
+   "calor": 15.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FIFA confirmó cómo repartirá las plazas entre las federaciones para el Mundial 2030 y anunció un cambio clave para clasificar al certamen",
+   "resumen": "Habrá 46 seleccionados que sellarán su boleto, incluidos los seis anfitriones, y dos que lo harán a través de un repechaje internacional",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/fifa-confirmo-como-repartira-las-plazas-entre-las-federaciones-para-el-mundial-2030-y-anuncio-un-cambio-clave-para-clasificar-al-certamen/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T16:36:30.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/LSTTMMCMBZC6PHYQAK5MCOFYMU.JPG?auth=a59476eee4e4046992c3d694a0ef999ad901fe7c0338c88a8df7aa4ea21d6ca2&smart=true&width=5993&height=3371",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La amenaza de los ultras de extrema derecha del Lazio a Verón por tener un tatuaje del Che Guevara: lamentable",
+   "resumen": "La misma sección ultra que ahora celebra brazo derecho en alto los goles del bisnieto de Mussolini quisieron amedrentar de esta manera a uno de los fichajes estrella de su equipo en los 90 de esta…",
+   "enlace": "https://as.com/futbol/videos/lo-que-los-ultras-de-extrema-derecha-del-lazio-le-dijeron-a-veron-que-tenia-que-hacer-por-tener-un-tatuaje-del-che-guevara-lamentable-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T16:34:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HMV4PJVOGBDHDFNELM7WENLG3Q.png?auth=82982ad3f144fd87ea15f3d66a12a41338f9a778a629bc30557e0bdadb398048",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Maxi Moralez reveló el diálogo sobre Racing que derivó en un tenso cruce con Rodrigo De Paul y Lionel Messi",
+   "resumen": "El mediocampista de New York City FC recortó su altercado con los campeones del mundo en un enfrentamiento ante Inter Miami",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/maxi-moralez-revelo-el-dialogo-sobre-racing-que-derivo-en-un-tenso-cruce-con-rodrigo-de-paul-y-lionel-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T16:09:44.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WU77BVR2YJDHVEVQ5BGCBFXFNU.JPG?auth=77eba1874506e29343489861213ae9fa0703eb81f203a3d71b1821f499ee5887&smart=true&width=4499&height=2999",
+   "calor": 11.1,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Oficial: Shulga sale cedido del Madrid",
@@ -10,18 +53,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T15:26:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El serio aviso de Mourinho ante un posible escenario de batacazo en Ávila: la frase final es demoledora",
-   "resumen": "El entrenador portugués del Real Madrid se puso serio a la hora de valorar la eliminatoria copera ante el Real Ávila, un escenario que se presupone muy favorable para los blancos, pero la competición…",
-   "enlace": "https://as.com/futbol/videos/el-serio-aviso-de-mourinho-ante-un-posible-escenario-de-batacazo-en-avila-la-frase-final-es-demoledora-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T14:54:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EAKEGZOKNJETXBWL2SFAAJSBA4.png?auth=6064bcff8bafb150f696a5dfffd929f24db04be7dd9e1d81f7931876812d5c47",
-   "calor": 11,
-   "medios": 2
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -31,7 +63,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:47:35.000Z",
    "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
-   "calor": 7
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -41,7 +73,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T14:41:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4OMO7LCG6ZGU7CL5PPHM7Y2JFI.jpg?auth=2794830e2a928480da5b0c5c74e0507d23833dd1736d3f96e9119fa9987385b3&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -51,7 +83,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:40:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FILPLXYH2ZFKLNJTUFGG4T6H5U.jpg?auth=9231bf9cd58a91ab68b1db8e38ce86b5fcbb0bb87767b066a94518005a304525",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -62,7 +94,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:32:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5J4ZLF6LDJNFJFODU4KZZJVK4E.jpg?auth=dd6d7cdc1d787609fe78a7d4fdf57a71e6f08e5cccc279e88bb19b2356292679",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -73,7 +105,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:21:24.000Z",
    "imagen": "https://www.youtube.com/watch?v=Ouo5AexRHqg",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -84,7 +116,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T14:06:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DEVO4QSLLVDELJPHSHD7N6ACHU.jpg?auth=044c199a87d7557ed0162ff753a868359ae6a9f4c7e537103faa296ddb4c5aad&smart=true&width=1920&height=1080",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -95,7 +127,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -105,7 +137,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:47:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -115,7 +147,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:46:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNBK4XVKHRGMFFT3NXAU2NKRFY.jpg?auth=e6d2ec195280f3bcd69cfb960cfbd319a628c750a517a7d4f2788fc79c1ee644",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -125,7 +157,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T13:26:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -135,7 +167,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:07:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KX3BBVEV4VGU3OOOBY2M2MZ4HU.jpg?auth=95594f30dde5dd995194761bef94d6edfa742f58fef16c2f600383b876c089d7",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -145,7 +177,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:59:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDVDAFWLENOIXPFW3WHWMWIFBI.jpg?auth=0d1e903b3337a7a03f0444e0fade7d02ff0ddb7579bd7a9f1cb579171e7e9477",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -155,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:35:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 5.9
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -165,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:30:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MX766UOICFFHNGMUVVEDT3PARI.jpeg?auth=c752f2d744b887079cb030d0a260d123a0bab5cadcb4fdd6df0015603d21b60f",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -175,7 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:23:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 5.8
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -185,18 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:07:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANZ4ZVJHQFDCJI2VS7XDQ7QAP4.jpeg?auth=9e59436222e174d7d4e211b619c51588b4337ff4b3bd4c77029206f9d663bff2",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La revelación de una figura de España sobre el diálogo que tuvo con Messi durante una de las jugadas polémicas en la final del Mundial",
-   "resumen": "Marc Cucurella habló del episodio que protagonizó con el capitán albiceleste en el que pudo haber sido expulsado",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-de-una-figura-de-espana-sobre-el-dialogo-que-tuvo-con-messi-durante-una-de-las-jugadas-polemicas-en-la-final-del-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T11:57:10.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ITYMC25ZPJAUNCSVDOFEQHLK6U.JPG?auth=041f451eb7e8e928c1390ffe1be7686c340bf04a84536eb4b3f6353f6df6c642&smart=true&width=2498&height=1405",
-   "calor": 9.5,
-   "medios": 2
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -206,28 +227,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T11:57:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 13.5,
+   "calor": 13,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El agente de Endrick: “Si al menos le dejaran jugar...”",
-   "resumen": "El jugador brasileño quedó fuera del top-3 del Golden Boy otorgado por Tuttosport, y Frederico Pena ensalzó su figura en Instagram. El primero fue Cubarsí, segundo Diomande y tercero Zaïre-Emery.",
-   "enlace": "https://as.com/futbol/internacional/el-agente-de-endrick-si-al-menos-le-dejaran-jugar-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T11:52:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MCXSYDS6QFEI3ASHVJDNKYW53A.jpg?auth=a35344ffc7a827ae24dafee9ccca530267bc8ffc2ad2eea23de07a8f8396314d",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Paco López, el entrenador que impulsa proyectos y hace crecer talento",
-   "resumen": "El técnico valenciano ha construido una trayectoria marcada por los ascensos, las permanencias en la élite y una acreditada capacidad para potenciar futbolistas que posteriormente alcanzaron la élite…",
-   "enlace": "https://as.com/futbol/paco-lopez-el-entrenador-que-impulsa-proyectos-y-hace-crecer-talento-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T11:37:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4EZQPHFXDBFXPJSUCDLAQVSUVE.jpg?auth=63fd3c2c8793b9e18c882150d5432e5480e62f41faf0f7b5eae528280e212ddb",
-   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -237,8 +238,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T10:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final-c97a5366-focus-0.12-0.11-400-300.jpg",
-   "calor": 10.8,
-   "medios": 2
+   "calor": 14.2,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -248,7 +249,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:23:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 4.8
+   "calor": 4.2
   },
   {
    "deporte": "boxeo",
@@ -258,7 +259,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -268,7 +269,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T09:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas-674b0dd8-focus-0-0-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "boxeo",
@@ -278,7 +279,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 11.8,
+   "calor": 11.3,
    "medios": 3
   },
   {
@@ -289,7 +290,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
-   "calor": 2.6
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -299,7 +300,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:52:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -310,7 +311,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:19:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -3532,12 +3533,12 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      24,
-      32.166668,
-      12.375,
-      3.25,
-      1.4583334,
-      3.6666667
+      25,
+      32.44,
+      12.36,
+      3.16,
+      1.48,
+      3.52
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -3580,16 +3581,6 @@ window.DATOS = {
       0.65217394
      ],
      [
-      "Jamal Murray",
-      "Nuggets",
-      22,
-      25.863636,
-      4.4545455,
-      5.2727275,
-      1.3181819,
-      1
-     ],
-     [
       "Cooper Flagg",
       "Mavericks",
       23,
@@ -3600,14 +3591,14 @@ window.DATOS = {
       0.9130435
      ],
      [
-      "Donovan Mitchell",
-      "Cavaliers",
-      24,
-      25.625,
-      4.4583335,
-      5.125,
-      1.5,
-      0.45833334
+      "Jamal Murray",
+      "Nuggets",
+      23,
+      25.608696,
+      4.347826,
+      5.130435,
+      1.3043479,
+      1
      ],
      [
       "Darius Acuff Jr.",
@@ -3618,6 +3609,16 @@ window.DATOS = {
       6.8333335,
       0.8333333,
       0.25
+     ],
+     [
+      "Donovan Mitchell",
+      "Cavaliers",
+      25,
+      25.52,
+      4.52,
+      5.2,
+      1.6,
+      0.44
      ],
      [
       "Jalen Brunson",

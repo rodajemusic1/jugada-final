@@ -1,7 +1,16 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T04:51:41.802Z",
+ "actualizado": "2026-12-16T07:02:17.333Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Cleveland tenía un plan; Wembanyama, otro",
+   "resumen": "Los Cavs casi se levantan a lo grande ante los Spurs, pero un final estratosférico del francés les deja con la miel en los labios.",
+   "enlace": "https://as.com/baloncesto/nba/cleveland-tenia-un-plan-wembanyama-otro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T04:52:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97"
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Baskonia - Barcelona: horario, TV y cómo ver la Euroliga 2026-27",
@@ -22,42 +31,6 @@ window.DATOS = {
   },
   {
    "deporte": "futbol",
-   "titulo": "Autobús del Barcelona sufrió actos vandálicos",
-   "resumen": "Las ventanillas del autobús del Barcelona fueron destrozadas por aficionados del Real Zaragoza previo al partido de Copa del Rey",
-   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645300/barcelona-autobus-vandalismo-copa-rey",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:55:19.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Vendió información de lesiones a apostadores",
-   "resumen": "Damon Jones, exentrenador asistente de la NBA, obtuvo información sobre lesiones de los Clippers y la vendió a apostadores.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17645371/damon-jones-informacion-apuestas",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:55:19.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dueño del Como sobre Nico Paz y Real Madrid",
-   "resumen": "El futuro del argentino de cara a la próxima temporada es incierto, ante un gran número de interesados en incorporarlo.",
-   "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17642453/como-nico-paz-dueno-real-madrid-derecho-recomprarlo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:55:19.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
-   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:42:51.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
    "titulo": "La revelación Vozinha luego de ser el arquero sensación del Mundial 2026: “Quisieron aprovecharse”",
    "resumen": "El caboverdiano, que acaba de ser campeón con el Colo Colo, afirmó que prioriza su integridad ante quienes buscaron beneficios comerciales por el estallido de su popularidad",
    "enlace": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-vozinha-luego-de-ser-el-arquero-sensacion-del-mundial-2026-quisieron-aprovecharse/",
@@ -73,33 +46,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:14:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Por qué expulsaron a Cancelo en la Copa del Rey?",
-   "resumen": "El portugués recibió la tarjeta roja durante el partido ante Zaragoza.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17645086/barcelona-expulsion-joao-cancelo-copa-del-rey",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:13:50.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cancelo ofrece disculpas tras ser expulsado por burlarse del árbitro",
-   "resumen": "João Cancelo, jugador del Barcelona, pidió disculpas al entrenador Hansi Flick tras ser expulsado por hacer un gesto de \"gafas\" como burla de una decisión arbitral.",
-   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645014/cancelo-barcelona-ofrece-disculpas",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:10:22.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Toronto FC sondea a Marcelo Flores de Tigres",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:09:20.000Z",
-   "imagen": null
   },
   {
    "deporte": "beisbol",
@@ -129,24 +75,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg"
   },
   {
-   "deporte": "futbol",
-   "titulo": "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
-   "resumen": "El Barcelona no tuvo dificultades para superar al Real Zaragoza e instalarse en los Octavos de Final de la Copa del Rey que se jugarán en enero.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644374/barcelona-zaragoza-copa-rey-diecisaisavos-de-final-claves",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T02:17:58.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Huiqui y su origen: entre el campo, los camiones y el futbol",
-   "resumen": "Las raíces de Joel Huiqui y Cruz Azul son similares, con un fuerte vínculo con la cultura del esfuerzo y la clase trabajadora.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17645102/joel-huiqui-cruz-azul-origen-sinaloa-indigena-yoreme",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T01:35:17.000Z",
-   "imagen": null
-  },
-  {
    "deporte": "beisbol",
    "titulo": "La MLB responde",
    "resumen": "¿Qué ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores que actúan en el Caribe si alguno de ellos se ve af",
@@ -156,22 +84,13 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg"
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Joshua vs. Fury, 200 millones de dólares tirados a la basura",
-   "resumen": "El boxeo quedó golpeado con la pobre presentación de Joshua y Fury, Benavidez entra a la puja por el Estadio Azteca y Lara resucita a los 43 años.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17640469/anthony-joshua-vs-tyson-fury-200-millones-basura-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T01:14:32.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Diego Alonso, opción para reemplazar a Mohamed",
-   "resumen": "El equipo que participó en la Copa Intercontinental prioriza el contratar a un técnico que ya conozca la Liga Mx, por eso buscarían al uruguayo.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17643659/toluca-diego-alonso-principal-opcion-remplazar-mohamed",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T00:42:25.000Z",
-   "imagen": null
+   "deporte": "beisbol",
+   "titulo": "Arizona pone cifras a las pérdidas por cierre en MLB",
+   "resumen": "Cuando los propietarios de las Grandes Ligas y el sindicato de peloteros se sientan en Nueva York a discutir sobre topes salariales y repartos de ingresos, el debate suele presentarse como una pugna…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb/3750704",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg"
   },
   {
    "deporte": "beisbol",
@@ -318,6 +237,15 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg"
   },
   {
+   "deporte": "futbol",
+   "titulo": "La sociedad de la niebla",
+   "resumen": "La conexión entre Cancelo y Gabriel Jesús resulta letal. El portugués acabó expulsado. Los catalanes superan una plaza exageradamente agresiva.",
+   "enlace": "https://as.com/futbol/copa_del_rey/la-sociedad-de-la-niebla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T22:22:17.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250045_224705_still.0000001.jpg"
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Leones del Escogido contratan al pitcher abridor Zach Plesac",
    "resumen": "El derecho trabajó este año en la American Association con el equipo Gary Southshore RailCats, donde tuvo efectividad de 2.40 en 15.0 innings que incluyeron 12 ponches y 0.80 de WHIP.",
@@ -325,6 +253,33 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T22:07:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Redención de Cherki… y del City",
+   "resumen": "Con tres asistencias, un gol y una actuación excelente, el atacante francés lideró al City hacia las semifinales de la Copa de la Liga. Los celestes golearon al Bradford City, de tercera división, con…",
+   "enlace": "https://as.com/futbol/internacional/redencion-de-cherki-y-del-city-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T22:02:54.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250040_221233_still.0000001.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
+   "resumen": "El ex delantero de Boca Juniors recordó la final de la Copa Libertadores 2018 y su enfrentamiento en cancha de Racing con su compañero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15T21:47:22.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DEILAHVIV5HRTDYWB3CDNTD6J4.png?auth=ac11b68bbb819b3730a22dabf0d2718714fc9c46551e21dd3d4928a14314b24a&smart=true&width=2752&height=1536"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Manchester City golea 5-0 al Bradford y pasa a semis de la Copa",
+   "resumen": "El Manchester City se clasificó sin problemas este martes a semifinales de la Copa de la Liga inglesa tras golear 5-0 al Bradford , de la tercera categoría del fútbol inglés. Titular en un once…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa/3750703",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T21:47:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa-6b41069d-focus-0.24-0.5-400-300.jpg"
   },
   {
    "deporte": "baloncesto",
@@ -343,6 +298,15 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T21:39:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21b34c4628a.r_d.485-254-0.webp"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barcelona cumple con autoridad en Zaragoza",
+   "resumen": "Sin sorpresas en el Ibercaja Estadio . El FC Barcelona pasó por encima del Real Zaragoza ( 3-0 ), este martes en dieciseisavos de Copa del Rey , una ronda en la que Villarreal y Málaga dijeron adiós…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-barcelona-cumple-con-autoridad-en-zaragoza/3750689",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T21:25:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-barcelona-cumple-con-autoridad-en-zaragoza-f5232266-focus-0.02-0.63-400-300.jpg"
   },
   {
    "deporte": "baloncesto",
@@ -370,6 +334,33 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T21:14:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barça derrota al Jaén FS y recupera la segunda plaza",
+   "resumen": "Los de Javi Rodríguez superan al equipo andaluz y escalan un puesto en la tabla. El Palma, líder, a un paso de conquistar el Torneo Apertura.",
+   "enlace": "https://as.com/masdeporte/el-barca-derrota-al-jaen-fs-y-recupera-la-segunda-plaza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T21:06:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AYQWTVIUJFE3HDWTREC4LVDABU.jpg?auth=28ad9a7c39bfb15db4fc5b5c0249a1f75eb7d59f9f1c784248a80e3169641f0d"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Terré detiene, Bea Ortiz golea y España saborea la Superfinal",
+   "resumen": "La Selección lidera su grupo, a falta de medirse con Rusia, tras doblegar a la campeona del mundo, Grecia, con 11 paradas de la portera, y cuatro goles y tres asistencias de la capitana.",
+   "enlace": "https://as.com/masdeporte/terre-detiene-bea-ortiz-golea-y-espana-saborea-la-superfinal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:53:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIT7R5N5HZED5ILQJNW5LKR5ZE.webp?auth=083ceaffdba29369da22704b67eaa34e682a94721768c5fd06dae80e4621c7c6"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El autobús del Barcelona acaba con un par de lunas rotas",
+   "resumen": "Varios aficionados zaragocistas lanzaron objetos al autocar azulgrana a su llegada al Ibercaja Estadio. El Real Zaragoza ha condenado estos actos vandálicos.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-autobus-del-barcelona-acaba-con-un-par-de-lunas-rotas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:30:56.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249983_185744_still.0000001.jpg"
   },
   {
    "deporte": "beisbol",
@@ -463,6 +454,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910116",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-16T04:00Z",
+   "titulo": "Nikola Jokic anota 30 y los Nuggets vencen a los Trail Blazers",
+   "entradilla": "Los Nuggets derrotaron 120-111 a los Trail Blazers el miércoles 16 de diciembre en el Moda Center.",
+   "parrafos": [
+    "Por los Nuggets, Nikola Jokic fue el máximo anotador con 30 puntos y Aaron Gordon capturó 8 rebotes.",
+    "El segundo cuarto marcó la diferencia: los Nuggets lo ganaron 32-19.",
+    "En los Trail Blazers, Deni Avdija fue el máximo anotador con 25 puntos y Donovan Clingan capturó 8 rebotes.",
+    "Los Nuggets quedan con récord de 14-10; los Trail Blazers, con 15-11."
+   ],
+   "marcador": {
+    "visita": "Nuggets",
+    "vc": 120,
+    "local": "Trail Blazers",
+    "lc": 111
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Nuggets",
+      24,
+      32,
+      34,
+      30,
+      120
+     ],
+     [
+      "Trail Blazers",
+      26,
+      19,
+      28,
+      38,
+      111
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910115",
    "tipo": "cronica",
@@ -2110,10 +2151,10 @@ window.DATOS = {
    "fecha": "2026-12-16T04:00Z",
    "local": "Trail Blazers",
    "visita": "Nuggets",
-   "lc": 31,
-   "vc": 39,
-   "vivo": true,
-   "estado": "8:13 - 2nd"
+   "lc": 111,
+   "vc": 120,
+   "estado": "Final",
+   "cid": "c-nba-401910116"
   },
   {
    "deporte": "baloncesto",
@@ -2821,13 +2862,6 @@ window.DATOS = {
        "4"
       ],
       [
-       "Portland Trail Blazers",
-       15,
-       10,
-       ".600",
-       "6"
-      ],
-      [
        "Dallas Mavericks",
        14,
        10,
@@ -2836,10 +2870,17 @@ window.DATOS = {
       ],
       [
        "Denver Nuggets",
-       13,
+       14,
        10,
-       ".565",
-       "7"
+       ".583",
+       "6.5"
+      ],
+      [
+       "Portland Trail Blazers",
+       15,
+       11,
+       ".577",
+       "6.5"
       ],
       [
        "Golden State Warriors",

@@ -1,36 +1,76 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T19:50:17.341Z",
+ "actualizado": "2026-12-16T20:53:46.466Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Girona - Alavés, en directo: Copa del Rey, en vivo hoy",
-   "resumen": "Sigue el Girona vs Alavés, hoy en vivo y en directo online, partido de dieciseisavos de la Copa del Rey, a través de AS.com.",
-   "enlace": "https://as.com/futbol/copa_del_rey/girona-alaves-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/",
+   "deporte": "baloncesto",
+   "titulo": "Baskonia – Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la decimoséptima jornada de la Euroliga, entre el Baskonia y el Barcelona hoy, a las 20:30, en As.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T19:41:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EJXEGTIBHBN57BGDKI45JSNZWQ.jpg?auth=0543ee20904447f82ad4ca5483a2513663651291553962d14b1cefee5bc1ad5f",
-   "calor": 7.4
+   "fecha": "2026-12-16T20:51:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSJXJ5TPYFMWDCTTVGKFGUOHPM.jpg?auth=7f167b3b463487c593147daeec40576f386c1d0767ac88e8dca9bf7dce1fd7c3",
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Reus FC Reddis - Real Sociedad, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
-   "resumen": "Sigue en directo el Reus FC Reddis - Real Sociedad, partido correspondiente a los dieciseisavos de final de la Copa del Rey que se juega hoy en el Estadio Municipal de Reus.",
-   "enlace": "https://as.com/futbol/copa_del_rey/reus-fc-reddis-real-sociedad-en-directo-dieciseisavos-de-la-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "titulo": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T19:41:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QBBRBEOXWZBPPJRZ4FLC2CJK5I.jpg?auth=69489171402c8f0eb536115e1d493c1bbde176ed6b5d172c66679fbbed6c8e25",
-   "calor": 7.4
+   "fecha": "2026-12-16T20:51:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2MKBPSXUQVCUZIND4GLGCHX2VE.jpg?auth=906545ac618662898732fdbb48d0906564f6a2980728caf8bcaf6f8c48eab55f",
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Castellón - Albacete, en directo: Copa del Rey, hoy en vivo",
-   "resumen": "Sigue en vivo y en directo el Castellón - Albacete, partido correspondiente a los dieciseisavos de final de la Copa del Rey.",
-   "enlace": "https://as.com/futbol/copa_del_rey/castellon-albacete-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "titulo": "Liverpool - Bournemouth, en directo: Carabao Cup hoy, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, el Liverpool contra el Bournemouth, en vivo y en directo online hoy, partido correspondiente a los cuartos de final de Carabao Cup, en As.com.",
+   "enlace": "https://as.com/futbol/internacional/liverpool-bournemouth-en-directo-carabao-cup-hoy-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T19:40:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KF5NI3JQ4ZDAPBR5VQNVI6V6PM.jpeg?auth=bb5a257eea8e210e31ccfd50069155a2436678f3751a80db6d1c5ff72e71adf5",
-   "calor": 7.4
+   "fecha": "2026-12-16T20:51:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6K7MNKI72RIBNCWEUMFLEG5PWM.jpg?auth=32a99a5b61eef67e9c23fa79ccef5d0d7d5974281bfecdb4554ff3e8c242d0e3",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "UE Sant Andreu - Valencia, hoy en directo: última hora de la Copa del Rey en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/copa_del_rey/ue-sant-andreu-valencia-hoy-en-directo-ultima-hora-de-la-copa-del-rey-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T20:50:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OXSOJXUTGRPFNMEUPCWD7PCTVA.jpg?auth=9b9e2fd910bd90ec753c412ee13c588c5640691ab2ac8c797412f0a76d23ae9a",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bayern - FC Barcelona en directo: UEFA Champions League Femenina hoy en vivo",
+   "resumen": "Sigue en directo el Bayern - Barça, partido correspondiente a la jornada 6 de la Fase Liga de UEFA Champions League Femenina que se juega este miércoles en el Uhlsport Park.",
+   "enlace": "https://as.com/futbol/femenino/bayern-fc-barcelona-en-directo-uefa-champions-league-femenina-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T20:50:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OJCNEUUBLFOHFLUHQTN74GJSBI.jpg?auth=f4e6db83fef70ffae6c8632ebabccdd7fb8749806917dadd9ba87a00bd722893",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rayo Majadahonda - Osasuna, en directo: Copa del Rey, hoy en vivo",
+   "resumen": "Sigue, en directo, el partido de Copa del Rey que mide al Rayo Majadahonda ante Osasuna en el Cerro del Espino aquí, en AS.",
+   "enlace": "https://as.com/futbol/copa_del_rey/rayo-majadahonda-osasuna-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T20:50:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GM372R53FFC2XDMUC46TAZCKHA.jpg?auth=5e37ba9b7485050356ef60b1f3e8298ed9f7d23fc71b39b46d56720dc7669b2e",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nápoles - Fiorentina en directo: Coppa Italia hoy, en vivo",
+   "resumen": "Sigue el Nápoles - Fiorentina, en vivo y en directo online hoy, partido correspondiente a octavos de final de la Coppa Italia.",
+   "enlace": "https://as.com/futbol/internacional/napoles-fiorentina-en-directo-coppa-italia-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T20:49:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KVU23S7MFRCWZLBQ7MRFNUEGV4.jpg?auth=38986a48d34eba13e68e20de6404a3a7935b611cb2493b9d0f511c70e6c857bd",
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -38,20 +78,73 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/arosa-atletico-de-madrid-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T19:40:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7RCOFHDC2RLWVD5WNQMT2HJYOM.jpg?auth=075849740632f980a817011a84447d8b23c8af7f1a9d4534964c18b32bc4f6c8",
+   "fecha": "2026-12-16T20:48:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2KWVHUBWNONRFD337KUFEVD6I.jpg?auth=d3f72e7e052cbfb4c46bbdd2318a09e567b38b2bb140d16ba36a25321fcf5f3a",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "De Lionel Messi a Harry Kane: quiénes son los 99 mejores atletas de los deportes colectivos en 2026",
+   "resumen": "Una reconocida publicación de Estados Unidos elaboró la clasificación con figuras de la NBA, la NFL, la MLB, la NHL, la WNBA y el fútbol mundial. La lista destaca a quienes marcaron el rumbo de sus…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/de-lionel-messi-a-harry-kane-quienes-son-los-99-mejores-atletas-de-los-deportes-colectivos-en-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T20:38:52.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
    "calor": 11.4,
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Baskonia – Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la decimoséptima jornada de la Euroliga, entre el Baskonia y el Barcelona hoy, a las 20:30, en As.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "deporte": "futbol",
+   "titulo": "Orgullo de país",
+   "resumen": "La Gala del COE reconoció a la Selección de fútbol, la de gimnasia rítmica o leyendas como Manel Estiarte, que pidió que el waterpolo no quede fuera de los Juegos.",
+   "enlace": "https://as.com/masdeporte/orgullo-de-pais-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-16T19:39:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BTOHOAT6UVF5HGXWHI55VB5ZYI.jpg?auth=0dbe24acaf5b7129cc36bc5294fd66fba478bf820b4a081e9fc06bddb707c3a5",
-   "calor": 7.4
+   "fecha": "2026-12-16T20:16:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZXDH3JMWZJBDFA26KKJGQRS4F4.jpeg?auth=2f96c68b1292407113a5b3ec796bbf56b3a7fe60ed286e50fa67bad08744475a",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del PSG vs. Mamelodi Sundowns, final de la Copa Intercontinental de la FIFA",
+   "resumen": "El PSG se hace con la victoria tras los goles de Ferrán Torres y Ndjantou. Tau se fue lesionado en la primera parte.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-psg-vs-mamelodi-sundowns-final-de-la-copa-intercontinental-de-la-fifa-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T20:09:38.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250416_195855_still.0000001.jpg",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El vigente campeón de Copa impone su ley en Reus",
+   "resumen": "La Real Sociedad remontó en la segunda parte el tanto de Pol Fernández con goles de Óskarsson y Aramburu y avanza a octavos tras un partido serio.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-vigente-campeon-de-copa-impone-su-ley-en-reus-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T20:06:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TUG4BL642JK6VFV5XWOBYUHFSI.jpg?auth=afb6bece8fdf6880d4a8f2ccb8fc65cd3f0452c122130a84f2940e3a00d701e6",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aleñá se gusta en Montilivi",
+   "resumen": "El centrocampista anotó dos goles y llevó la manija del equipo de Quique Sánchez Flores para pasar de ronda con facilidad.",
+   "enlace": "https://as.com/futbol/copa_del_rey/alena-se-gusta-en-montilivi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T19:52:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ONJRIKQHGZOXVE2GSNA67ZVXQY.jpg?auth=7a9da9108d24eb44d58883b605fe63f51a904e9037464b0350daca6c7d21250d",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
+   "resumen": "El luso brilló en el triunfo del Al Nassr por 4 a 2 sobre el Al Feiha",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T19:50:47.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DQ2LOOPULZDGRN5AWZZKSHABNI.JPG?auth=198d1a4d2c7da5f890e12cef6ee4cd4f2275ca1f1f18dcf16a3364a65c67b02a&smart=true&width=3826&height=2654",
+   "calor": 11,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +154,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T19:28:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 7.3
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Batalla, más cerca de dar batalla",
+   "resumen": "El guardameta ha vuelto a trabajar en el césped de la Ciudad Deportiva, después de haber tenido que pasar por el quirófano por una fractura en la tibia.",
+   "enlace": "https://as.com/futbol/primera/batalla-mas-cerca-de-dar-batalla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T19:15:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZKZFGD4USFDYLNNUBTKVCZYSMM.jpeg?auth=3b7899e363afe1f43cb5bb837edb9661509e5ebe8e8b793163c18f4df7415b82",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -71,8 +174,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T19:14:22.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/AIJM2XGPZFE53AINKTRS4RPKCQ.JPG?auth=a3ee556164a9db9b57daf59e2db65440d37e6a3dc0326a2598d1f65d0b48c112&smart=true&width=2300&height=1533",
-   "calor": 11.2,
-   "medios": 2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -82,8 +184,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T19:01:43.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZACWXKYVYJBDBETHTOLKYNF3LM.JPG?auth=b4e14e987a54fba16b3ac33890b4fab219e0e832b4fbb67650854441f4848a88&smart=true&width=4930&height=3252",
-   "calor": 11.1,
-   "medios": 2
+   "calor": 14.6,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -93,8 +195,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:55:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22de5cd937b.webp",
-   "calor": 11,
-   "medios": 2
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -104,18 +206,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 14.9,
+   "calor": 14.4,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cristiano lo va a conseguir",
-   "resumen": "El luso anotó un doblete y ya son 991. Quedan nueve para el histórico objetivo. Además, su contribución sirvió para que Al Nassr se coloque líder y sueñe en grande.",
-   "enlace": "https://as.com/futbol/internacional/cristiano-lo-va-a-conseguir-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T18:32:46.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250377_180610_still.0000001.jpg",
-   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -125,27 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Scheffler se une a Tiger: únicos en ganar 5 veces seguidas jugador del año del PGA Tour",
-   "resumen": "Comenzó el año con una victoria por cinco golpes en The American Express y lo terminó con un triunfo por tres golpes en el Tour Championship para conquistar la FedEx Cup por segunda vez.",
-   "enlace": "https://listindiario.com/el-deporte/golf/20261216/scheffler-une-tiger-unicos-ganar-5-veces-seguidas-jugador-ano-pga-tour_934013.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T18:31:41.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d8c827d18.webp",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así luce el campo del Ávila a 24h de recibir al Real Madrid: juzguen ustedes mismos",
-   "resumen": "Este es el estado en el que se encuentra el estadio Municipal Adolfo Suárez, feudo del Real Ávila, a pocas horas de que se dispute uno de los partidos más especiales de su historia. El Real Madrid…",
-   "enlace": "https://as.com/futbol/videos/asi-luce-el-estadio-del-avila-a-24-horas-de-recibir-al-madrid-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T18:31:06.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250362_173030_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -155,59 +227,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bordalás, sobre el incidente de Anoeta: “Ya está solucionado”",
-   "resumen": "El técnico del Getafe compareció en rueda de prensa junto al portero azulón.",
-   "enlace": "https://as.com/futbol/bordalas-sobre-el-incidente-de-anoeta-ya-esta-solucionado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T18:11:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QMYVT3C4PRIQ5K6FL5B2CDUC4U.jpg?auth=47d1b274cd056df53728f7cafccfeb9e72a0f48fa25943c4d652d245fd7acb5b",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cubarsí: “No nos hace falta Haaland…”",
-   "resumen": "“…Aunque los jugadores top tienen que jugar aquí y él encajaría bien”, asegura el central, que también deja claro en un acto de Adidas su deseo para 2027: “Salud…, y la Champions”.",
-   "enlace": "https://as.com/futbol/primera/cubarsi-no-nos-hace-falta-haaland-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T18:05:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ATYCFC6BLNI3BIICGMAWMKPN34.jpg?auth=200d100fdeb4405d4c7f0e9ddee019ba47f18dc74c3beeb16b2771489897e209",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Histórico Ferran",
-   "resumen": "El de Foios guía al PSG hacia el título de la Intercontinental y se convierte en el primer jugador que marca en un mismo año en la final del Mundial y la Intercontinental.",
-   "enlace": "https://as.com/futbol/internacional/historico-ferran-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T18:05:08.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250380_180832_still.0000001.jpg",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "FIFA rechaza plan de un Mundial 2030 de 64 equipos: serán 48 con cupos acordados",
-   "resumen": "El consejo rector de la FIFA se reunió el jueves en Doha y acordó las cuotas continentales para un torneo de 48 equipos en 2030.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261216/fifa-rechaza-plan-mundial-2030-64-equipos-seran-48-cupos-acordados_934007.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T17:55:13.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d01b63832.webp",
-   "calor": 14.5,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Rayo habilita la plataforma para la devolución del dinero del exilio",
-   "resumen": "Los abonados podrán solicitar (solo online) la parte proporcional a esos tres partidos en Butarque desde este miércoles, a las 18:30, hasta el sábado, a las 23:59.",
-   "enlace": "https://as.com/futbol/primera/el-rayo-habilita-la-plataforma-para-la-devolucion-del-dinero-del-exilio-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T17:52:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BD7F5M7LGJEFXPDFZAFAZSQOWQ.JPG?auth=d301d500deec3c70d348f2747774b98dbbd064fd56b59b02a9e2b445e2dab98e",
-   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +238,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +248,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:06:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +258,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T15:26:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -247,7 +268,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:47:35.000Z",
    "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
-   "calor": 5
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -257,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:47:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -267,7 +288,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T13:26:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -277,7 +298,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:35:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 3.9
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -287,7 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:23:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -297,7 +318,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T11:57:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 11.6,
+   "calor": 11,
    "medios": 3
   },
   {
@@ -308,7 +329,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T11:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": 3.3
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -318,7 +339,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T10:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final-c97a5366-focus-0.12-0.11-400-300.jpg",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -329,7 +350,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:23:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 2.8
+   "calor": 2.2
   },
   {
    "deporte": "boxeo",
@@ -339,7 +360,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -349,7 +370,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T09:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas-674b0dd8-focus-0-0-400-300.jpg",
-   "calor": 6.3,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -360,7 +381,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 13.8,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -486,16 +507,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T22:22:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Leones del Escogido contratan al pitcher abridor Zach Plesac",
-   "resumen": "El derecho trabajó este año en la American Association con el equipo Gary Southshore RailCats, donde tuvo efectividad de 2.40 en 15.0 innings que incluyeron 12 ponches y 0.80 de WHIP.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/leones-escogido-contratan-pitcher-abridor-zach-plesac_933926.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T22:07:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg",
    "calor": 3.5
   },
   {

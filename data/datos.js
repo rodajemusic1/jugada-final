@@ -1,36 +1,57 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T22:47:20.474Z",
+ "actualizado": "2026-12-16T23:45:16.352Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "El Barcelona deja ir el liderato al caer por goleada ante Bayern",
-   "resumen": "Las azulgranas perdieron el paso invicto en la última jornada de la fase de liga, pero ya estaban clasificadas.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401916972/barcelona-bayern-munich",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:40:05.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "titulo": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
+   "resumen": "El capitán del Al Nassr quedó envuelto en una controversia luego de que se difundiera un registro en el que se burla de un empleado del operativo de seguridad previo al partido ante el Al Fayha",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T23:12:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
+   "calor": 7.2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Celtics, por su séptimo triunfo al hilo",
-   "resumen": "Los flamantes campeones de la NBA Cup reciben a Wizards por segunda vez en tres días.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910117/wizards-celtics",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:38:39.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "deporte": "futbol",
+   "titulo": "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas...",
+   "resumen": "El técnico dará minutos a muchos no habituales en el debut en la Copa, aunque siempre dentro de la primera plantilla. Tras la visita a Coruña, el Madrid volverá al trabajo el 30 y el 31 recibirá a…",
+   "enlace": "https://as.com/futbol/primera/el-plan-navideno-de-mou-rotaciones-en-avila-paron-de-9-dias-puertas-abiertas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T23:04:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWS37ON7XZNG3M3IPMTUCOJ5ZM.jpg?auth=5dec0634e8a76f05167bda8bd8730977f3cb84febedc8b74e7514c14949220b8",
+   "calor": 7.2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Ránking NBA: George, Davis y las mejores nuevas adhesiones",
-   "resumen": "¿Qué fichajes realizados durante el receso entre temporadas están teniendo mayor impacto en la NBA?",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17640699/nba-lebron-giannis-lamelo-novatos-top-incorporaciones",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:38:39.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Sant Andreu vs. Valencia dieciseisavos de final Copa del Rey 26-27",
+   "resumen": "El doblete de Hugo Duro, con gol de penalti en el descuento, evita la sorpresa del Sant Andreu, que comenzó ganando el encuentro.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-sant-andreu-vs-valencia-dieciseisavos-de-final-copa-del-rey-26-27-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T23:01:18.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Simeone: “Arnau tiene gol, ojalá que también en Champions y Liga”",
+   "resumen": "El entrenador del Atlético atendió a los medios desde el césped de A Lomba para valorar el triunfo en Copa. El catalán hizo cuatro goles.",
+   "enlace": "https://as.com/futbol/copa_del_rey/simeone-arnau-tiene-gol-ojala-que-tambien-en-champions-y-liga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:58:39.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Athletico Paranaense, revelación desde la base",
+   "resumen": "El cuadro de Curitiba fortalece la formación de talento para abastecer al equipo profesional, gran sorpresa a lo largo del 2026.",
+   "enlace": "https://as.com/futbol/internacional/athletico-paranaense-revelacion-desde-la-base-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:42:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -40,61 +61,38 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T22:36:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
-   "calor": 15.4,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Vasco Aguirre y el Valencia avanzan a los 8vos de Copa del Rey",
-   "resumen": "El equipo del entrenador mexicano ganó gracias a dos goles de penalti de Hugo Duro.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17648252/vasco-aguirre-valencia-octavos-de-final-copa-del-rey",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:34:43.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mirandés 1 - 2 Deportivo: resumen, resultado y goles",
-   "resumen": "Resumen y goles del Mirandés 1 - 2 Deportivo: el Depor se abona a las remontadas y consigue el pase a octavos con un gol de Nsongo en el 91.",
-   "enlace": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:20:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T3MAZBLVIJKQBLK4LRZWBL2NUU.jpg?auth=7be42afcf80b98ce62d90860e21ee35e6f0e6c021d2eef4c76d68cf4541b275d",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Javier Aguirre sobre el Valencia: \"no hemos hecho nada aún\"",
-   "resumen": "El técnico mexicano ha conseguido buenos resultados con Valencia para ponerlo a cuatro puntos de distancia de los lugares de descenso en LaLiga.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17642953/javier-aguirre-valencia-no-hemos-hecho-nada-aun",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:20:05.000Z",
-   "imagen": null,
-   "calor": 9.8,
+   "calor": 10.9,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "CONCACAF tendrá hasta siete plazas para el Mundial 2030",
-   "resumen": "FIFA anunció que la confederación donde se encuentra México tendrá seis plazas directas a la próxima Copa del Mundo y una más se podría sumar a través del repechaje",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/16279797/mundial-2030-concacaf-mexico-anuncia-tendra-seis-siete-plazas-directas-repechaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:18:35.000Z",
-   "imagen": null,
-   "calor": 13.8,
-   "medios": 3
+   "titulo": "Aguirre apuesta por Hugo Duro: “Es un jugador muy útil, hay que aprovecharlo”",
+   "resumen": "El entrenador mexicano deja claro que cuenta con el delantero y hace autocrítica pese a la victoria: “No me gusta que se pierdan tantos duelos individuales”.",
+   "enlace": "https://as.com/futbol/copa_del_rey/aguirre-apuesta-por-hugo-duro-es-un-jugador-muy-util-hay-que-aprovecharlo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:29:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDFSWAPK5RGJDIOX2IVAMPF33E.jpeg?auth=2d39885dbda9201c24918190b17ba9f1dcc9c9a79a7be3669d3561db9629fb87",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
-   "titulo": "¿Cuántas plazas tendrá cada confederación para el Mundial 2030?",
-   "resumen": "El Consejo de la FIFA confirmó la distribución de plazas para el Mundial 2030, que ya tiene 6 clasificados.",
-   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17646587/mundial-2030-fifa-confirmo-las-plazas-para-cada-continente",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:18:35.000Z",
-   "imagen": null,
-   "calor": 17.8,
-   "medios": 4
+   "titulo": "Nsongo acaba con el sueño copero del Mirandés en el añadido",
+   "resumen": "El Deportivo tuvo que emplearse a fondo en Anduva para remontar el tanto inicial de Raúl. Adama y el delantero camerunés meten a los gallegos en octavos.",
+   "enlace": "https://as.com/futbol/copa_del_rey/nsongo-acaba-con-el-sueno-copero-del-mirandes-en-el-anadido-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:17:35.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250469_225451_still.0000001.jpg",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Gea es leyenda",
+   "resumen": "El meta español fue héroe absoluto en el pase de la Fiorentina a cuartos. Salvó varias durante el partido y se hizo gigante en la tanda. Mastantuono no tuvo minutos.",
+   "enlace": "https://as.com/futbol/internacional/de-gea-es-leyenda-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:17:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEZ3ASAL3FH2RHYPDW5YR3UQ2Y.jpg?auth=6d312b9d76263f53a457a1c16ded5275f157e46cdfcac6e441c383102ee1a572",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -104,18 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:16:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Rayo Majadahonda vs Osasuna, dieciseisavos de final Copa del Rey 26-27",
-   "resumen": "Locura en Majadahonda. Cayó Osasuna en un ejercicio de esfuerzo impresionante de los locales. Se medirán a uno de los grandes del fútbol español. Dura derrota para los de Arrasate.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-rayo-majadahonda-vs-osasuna-dieciseisavos-de-final-copa-del-rey-26-27-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:16:07.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
-   "calor": 15.2,
-   "medios": 3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -125,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -135,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:11:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WW3EMVKBXVNMHD5IJHB3KFA2LA.jpg?auth=459f1d8f6134d31c5ca5e6ae896009e8a1dcb4e8ac9cdf7b2eec9fb7a63f83bb",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -146,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:07:26.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -156,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2TQF76OGBKIPPBNYZPLMZ7EBI.jpg?auth=541355bfd2d76df177b92f4a8b397e59b2e59b6779fe150809df53dfbbc20b9f",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -165,9 +152,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/copa_del_rey/el-santo-fue-hugo-duro-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/46KDOCOTIJP4VPWDOLA7B3534Q.jpg?auth=272cbcb6ce30842c58544bedf4445c8d68186e54a72711f163234f6832227489",
-   "calor": 11.2,
-   "medios": 2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -177,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:05:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250452_220727_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -187,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -197,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:01:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OEYN63S3O5M2ZMTELR5MVFUG5I.jpg?auth=31dbf6a0f30f977c7af8e0a1e8aa4f7399352a8ee92336ff8e3ed171020889e4",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -207,17 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:59:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b2308cce88f1.webp",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Athenea rinde Roma, pero el Madrid se queda sin carambola",
-   "resumen": "Doblete y partidazo de la extremo cántabra para el primer triunfo de las blancas en territorio italiano. Primera vez que pasan a eliminatorias invictas.",
-   "enlace": "https://as.com/futbol/athenea-rinde-roma-pero-el-madrid-se-queda-sin-carambola-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:59:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250467_224102_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -227,17 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA otorgaría franquicias en Las Vegas y Seattle",
-   "resumen": "Se espera que la NBA adjudique los equipos de expansión de Las Vegas y a Seattle tras una reunón virtual de la Junta de Gobernadores.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648136/expansion-las-vegas-seattle",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T21:41:46.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -247,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "boxeo",
@@ -257,7 +223,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -267,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -277,7 +243,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -287,8 +253,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 14.4,
-   "medios": 3
+   "calor": 9.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -298,7 +264,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T19:28:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 5.8
+   "calor": 5.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bameso es premiado por Abadina como \"Club del Año\"",
+   "resumen": "La Asociación de Baloncesto del Distrito Nacional ( Abadina ) distinguió a Bameso como “ Club del Año ”, en la celebración de su tradicional almuerzo navideño, que estuvo dedicado al dirigente…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano/3751708",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T19:17:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano-7036a848-focus-0.04-0.47-400-300.jpg",
+   "calor": 5.3
   },
   {
    "deporte": "boxeo",
@@ -308,7 +284,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 13.4,
+   "calor": 12.9,
    "medios": 3
   },
   {
@@ -319,7 +295,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -329,8 +305,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 13.2,
-   "medios": 3
+   "calor": 8.8,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -340,8 +316,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T17:55:13.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d01b63832.webp",
-   "calor": 17.1,
-   "medios": 4
+   "calor": 12.6,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -351,7 +327,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -361,18 +337,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:06:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
-   "deporte": "futbol",
-   "titulo": "FIFA confirmó cómo repartirá las plazas entre las federaciones para el Mundial 2030 y anunció un cambio clave para clasificar al certamen",
-   "resumen": "Habrá 46 seleccionados que sellarán su boleto, incluidos los seis anfitriones, y dos que lo harán a través de un repechaje internacional",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/fifa-confirmo-como-repartira-las-plazas-entre-las-federaciones-para-el-mundial-2030-y-anuncio-un-cambio-clave-para-clasificar-al-certamen/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T16:36:30.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/LSTTMMCMBZC6PHYQAK5MCOFYMU.JPG?auth=a59476eee4e4046992c3d694a0ef999ad901fe7c0338c88a8df7aa4ea21d6ca2&smart=true&width=5993&height=3371",
-   "calor": 16.4,
-   "medios": 4
+   "deporte": "baloncesto",
+   "titulo": "Oficial: Shulga sale cedido del Madrid",
+   "resumen": "El Real Madrid ha alcanzado un acuerdo con uno de sus grandes rivales en la ACB, La Laguna Tenerife, para ceder allí a Max Shulga y que mejore prestaciones.",
+   "enlace": "https://as.com/baloncesto/acb/oficial-shulga-sale-cedido-del-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T15:26:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
+   "calor": 3.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Madrid no se atreve a salirse solo de la Euroliga",
+   "resumen": "La racha del París, el fichaje de Scariolo, la historia interminable entre el Real Madrid y la Euroliga y la NBA Europa... El baloncesto europeo no para.",
+   "enlace": "https://as.com/baloncesto/euroliga/cuanto-antes-mejor-el-madrid-esta-como-loco-por-la-nba-europa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T14:47:35.000Z",
+   "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -382,7 +367,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T11:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -414,16 +399,6 @@ window.DATOS = {
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
    "calor": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
-   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:42:51.000Z",
-   "imagen": null,
-   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -528,6 +503,16 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg",
+   "calor": 3.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Escogido realiza acto de entrega de anillos de campeones de la pasada campaña",
+   "resumen": "La sortija correspondiente a la corona 18 de los bicampeones nacionales fue recibida por directivos, peloteros, coaches y colaboradores en general del Escogido Baseball Club.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/escogido-realiza-acto-entrega-anillos-campeones-pasada-campana_933931.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-15T22:22:17.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg",
    "calor": 3.5
   },
   {
@@ -2257,6 +2242,39 @@ window.DATOS = {
  ],
  "partidos": [
   {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-16T23:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Leones del Escogido",
+   "lc": 2,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Baja 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-16T23:30:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Águilas Cibaeñas",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Mitad 1ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-16T23:30:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Toros del Este",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
+  {
    "deporte": "baloncesto",
    "liga": "NBA",
    "fecha": "2026-12-16T04:00Z",
@@ -2398,36 +2416,6 @@ window.DATOS = {
    "vc": 2,
    "estado": "Final",
    "cid": "c-laliga-401882776"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:00:00Z",
-   "local": "Gigantes del Cibao",
-   "visita": "Leones del Escogido",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:00 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:30:00Z",
-   "local": "Estrellas Orientales",
-   "visita": "Águilas Cibaeñas",
-   "lc": null,
-   "vc": null,
-   "estado": "7:30 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:30:00Z",
-   "local": "Tigres del Licey",
-   "visita": "Toros del Este",
-   "lc": null,
-   "vc": null,
-   "estado": "7:30 p. m."
   },
   {
    "deporte": "baloncesto",

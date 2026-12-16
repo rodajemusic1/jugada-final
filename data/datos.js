@@ -1,55 +1,15 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T20:53:46.466Z",
+ "actualizado": "2026-12-16T21:52:05.526Z",
  "noticias": [
-  {
-   "deporte": "baloncesto",
-   "titulo": "Baskonia – Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la decimoséptima jornada de la Euroliga, entre el Baskonia y el Barcelona hoy, a las 20:30, en As.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:51:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSJXJ5TPYFMWDCTTVGKFGUOHPM.jpg?auth=7f167b3b463487c593147daeec40576f386c1d0767ac88e8dca9bf7dce1fd7c3",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:51:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2MKBPSXUQVCUZIND4GLGCHX2VE.jpg?auth=906545ac618662898732fdbb48d0906564f6a2980728caf8bcaf6f8c48eab55f",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liverpool - Bournemouth, en directo: Carabao Cup hoy, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, el Liverpool contra el Bournemouth, en vivo y en directo online hoy, partido correspondiente a los cuartos de final de Carabao Cup, en As.com.",
-   "enlace": "https://as.com/futbol/internacional/liverpool-bournemouth-en-directo-carabao-cup-hoy-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:51:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6K7MNKI72RIBNCWEUMFLEG5PWM.jpg?auth=32a99a5b61eef67e9c23fa79ccef5d0d7d5974281bfecdb4554ff3e8c242d0e3",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "UE Sant Andreu - Valencia, hoy en directo: última hora de la Copa del Rey en vivo",
    "resumen": "",
    "enlace": "https://as.com/futbol/copa_del_rey/ue-sant-andreu-valencia-hoy-en-directo-ultima-hora-de-la-copa-del-rey-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T20:50:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OXSOJXUTGRPFNMEUPCWD7PCTVA.jpg?auth=9b9e2fd910bd90ec753c412ee13c588c5640691ab2ac8c797412f0a76d23ae9a",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bayern - FC Barcelona en directo: UEFA Champions League Femenina hoy en vivo",
-   "resumen": "Sigue en directo el Bayern - Barça, partido correspondiente a la jornada 6 de la Fase Liga de UEFA Champions League Femenina que se juega este miércoles en el Uhlsport Park.",
-   "enlace": "https://as.com/futbol/femenino/bayern-fc-barcelona-en-directo-uefa-champions-league-femenina-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:50:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OJCNEUUBLFOHFLUHQTN74GJSBI.jpg?auth=f4e6db83fef70ffae6c8632ebabccdd7fb8749806917dadd9ba87a00bd722893",
+   "fecha": "2026-12-16T21:51:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/46KDOCOTIJP4VPWDOLA7B3534Q.jpg?auth=272cbcb6ce30842c58544bedf4445c8d68186e54a72711f163234f6832227489",
    "calor": 7.5
   },
   {
@@ -58,8 +18,28 @@ window.DATOS = {
    "resumen": "Sigue, en directo, el partido de Copa del Rey que mide al Rayo Majadahonda ante Osasuna en el Cerro del Espino aquí, en AS.",
    "enlace": "https://as.com/futbol/copa_del_rey/rayo-majadahonda-osasuna-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T20:50:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GM372R53FFC2XDMUC46TAZCKHA.jpg?auth=5e37ba9b7485050356ef60b1f3e8298ed9f7d23fc71b39b46d56720dc7669b2e",
+   "fecha": "2026-12-16T21:51:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANNTP3P2DVMFHE5T36NAS2BNM4.jpg?auth=8d7a8ddb467d5640daec2c347bbb367088a04e5767f70ee1b01d7cf0f9fe7890",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Roma - Real Madrid, en directo: fase de liga de la Champions femenina hoy en vivo",
+   "resumen": "Siga en vivo y en directo el Roma - Real Madrid correspondiente a la fase liga de la Champions Femenina que se juega hoy a las 21:00.",
+   "enlace": "https://as.com/futbol/femenino/roma-real-madrid-en-directo-fase-de-liga-de-la-champions-femenina-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:51:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HJ3FNERNUBMMBJHTMQ7XHFSBVI.jpg?auth=c3e1642dcfc5fb9140329d856599ae73194cdc2b05551caa60180ca45b214eb2",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:51:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2MKBPSXUQVCUZIND4GLGCHX2VE.jpg?auth=906545ac618662898732fdbb48d0906564f6a2980728caf8bcaf6f8c48eab55f",
    "calor": 7.5
   },
   {
@@ -68,8 +48,18 @@ window.DATOS = {
    "resumen": "Sigue el Nápoles - Fiorentina, en vivo y en directo online hoy, partido correspondiente a octavos de final de la Coppa Italia.",
    "enlace": "https://as.com/futbol/internacional/napoles-fiorentina-en-directo-coppa-italia-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T20:49:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KVU23S7MFRCWZLBQ7MRFNUEGV4.jpg?auth=38986a48d34eba13e68e20de6404a3a7935b611cb2493b9d0f511c70e6c857bd",
+   "fecha": "2026-12-16T21:50:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLWHK3IGFROTNLSJT2VPTTUZ4I.jpg?auth=8d230d8a71b0e4a2cec705cfb1cc80e95e9bed68ebb0fbf07f86bb10372c4aba",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Liverpool - Bournemouth, en directo: Carabao Cup hoy, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, el Liverpool contra el Bournemouth, en vivo y en directo online hoy, partido correspondiente a los cuartos de final de Carabao Cup, en As.com.",
+   "enlace": "https://as.com/futbol/internacional/liverpool-bournemouth-en-directo-carabao-cup-hoy-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:50:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XSJNGPH5AFKIJLZUGOJC3ZCAMU.jpg?auth=7d0b4355065e39111683138035cb6dcfc2cb9f843559b1acbaf12c4b516f4323",
    "calor": 7.5
   },
   {
@@ -78,10 +68,71 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/arosa-atletico-de-madrid-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T20:48:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2KWVHUBWNONRFD337KUFEVD6I.jpg?auth=d3f72e7e052cbfb4c46bbdd2318a09e567b38b2bb140d16ba36a25321fcf5f3a",
+   "fecha": "2026-12-16T21:48:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V6YOXVGISBJY7LOFHEOAPYG7BY.jpg?auth=9b8e7a227d15eaf6020a50c2cd40179019db5e0de9d9aa5e5c3349c7767d33cc",
    "calor": 11.5,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baskonia – Barcelona, Euroliga 26/27 resumen y resultado (78-72)",
+   "resumen": "El Baskonia remontó al Barça y se llevó la victoria gracias a un Joksimovic decisivo en los últimos instantes del partido.",
+   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:35:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WW3EMVKBXVNMHD5IJHB3KFA2LA.jpg?auth=459f1d8f6134d31c5ca5e6ae896009e8a1dcb4e8ac9cdf7b2eec9fb7a63f83bb",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Le volaron la peluca en pleno combate, su rival y el árbitro se rieron, perdió y dejó escapar un premio de miles de dólares",
+   "resumen": "El protagonista fue Tommy Lee, un influencer que se dedica al boxeo y sufrió una serie de infortunios en una velada a beneficio",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/le-volaron-la-peluca-en-pleno-combate-su-rival-y-el-arbitro-se-rieron-perdio-y-dejo-escapar-un-premio-de-miles-de-dolares/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T21:18:05.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Muy feo y totalmente innecesario: eres de Primera y celebras así el gol que elimina a un equipo de Primera RFEF",
+   "resumen": "Aramburu marcó el 1-2 que remontaba el partido contra el Reus y, aunque pudiera haber recibido improperios de la grada, no fue nada edificante por parte del venezolano festejar el gol así.",
+   "enlace": "https://as.com/futbol/videos/muy-feo-y-totalmente-innecesario-eres-de-primera-y-celebras-asi-el-gol-que-elimina-a-un-equipo-de-primera-rfef-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:10:49.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250436_210739_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Joventut se salta el `play in’",
+   "resumen": "La Penya se impuso al Bonn con 18 triples y accederá directamente al Top-16 de la Champions. Laprovittola, 17 puntos y Ricky, 10 asistencias.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/el-joventut-se-salta-el-play-in-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:10:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA impone multas por incidentes del lunes entre los Bucks, Rockets y Mavericks",
+   "resumen": "Los castigados fueron el entrenador de los Rockets, el escolta de los Bucks de Milwaukee, Ryan Rollins, y el ala-pívot de los Mavericks de Dallas, P.J. Washington.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261216/nba-impone-multas-incidentes-lunes-bucks-rockets-mavericks_934034.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T21:03:20.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un futbolista de Boca Juniors pasó por el quirófano en plenas vacaciones y peligra su arranque de temporada",
+   "resumen": "El defensor resolvió mediante una cirugía la pubalgia que lo aquejó durante meses y su presencia en los primeros compromisos oficiales de 2027 quedó en duda",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/un-futbolista-de-boca-juniors-paso-por-el-quirofano-en-plenas-vacaciones-y-peligra-su-arranque-de-temporada/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T20:52:12.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/3DBAERGZFJAOLB55BCYP5LDWD4.JPG?auth=2dd39dad1efad7f6d9130f08c5495bbf92aaabd1a20f9b30a3599910978b2359&smart=true&width=5222&height=2937",
+   "calor": 7
   },
   {
    "deporte": "beisbol",
@@ -91,7 +142,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -102,18 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T20:16:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZXDH3JMWZJBDFA26KKJGQRS4F4.jpeg?auth=2f96c68b1292407113a5b3ec796bbf56b3a7fe60ed286e50fa67bad08744475a",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del PSG vs. Mamelodi Sundowns, final de la Copa Intercontinental de la FIFA",
-   "resumen": "El PSG se hace con la victoria tras los goles de Ferrán Torres y Ndjantou. Tau se fue lesionado en la primera parte.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-psg-vs-mamelodi-sundowns-final-de-la-copa-intercontinental-de-la-fifa-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:09:38.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250416_195855_still.0000001.jpg",
-   "calor": 15.1,
-   "medios": 3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -122,8 +162,18 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/copa_del_rey/el-vigente-campeon-de-copa-impone-su-ley-en-reus-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T20:06:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TUG4BL642JK6VFV5XWOBYUHFSI.jpg?auth=afb6bece8fdf6880d4a8f2ccb8fc65cd3f0452c122130a84f2940e3a00d701e6",
-   "calor": 7.1
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250432_210051_still.0000001.jpg",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Castellón vuelve a pasar el rodillo en Copa",
+   "resumen": "El cuadro orellut elimina al Albacete con polémica y con un hombre menos. El doblete de Álvaro García, clave.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-castellon-vuelve-a-pasar-el-rodillo-en-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T20:02:22.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250431_205624_still.0000001.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -132,8 +182,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/copa_del_rey/alena-se-gusta-en-montilivi-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T19:52:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ONJRIKQHGZOXVE2GSNA67ZVXQY.jpg?auth=7a9da9108d24eb44d58883b605fe63f51a904e9037464b0350daca6c7d21250d",
-   "calor": 7
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250430_205334_still.0000001.jpg",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -143,7 +193,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T19:50:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DQ2LOOPULZDGRN5AWZZKSHABNI.JPG?auth=198d1a4d2c7da5f890e12cef6ee4cd4f2275ca1f1f18dcf16a3364a65c67b02a&smart=true&width=3826&height=2654",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -154,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T19:28:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -164,39 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T19:15:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZKZFGD4USFDYLNNUBTKVCZYSMM.jpeg?auth=3b7899e363afe1f43cb5bb837edb9661509e5ebe8e8b793163c18f4df7415b82",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La furiosa crítica de una leyenda del Manchester United a siete futbolistas y el filoso mensaje a Mauricio Pochettino",
-   "resumen": "El máximo goleador histórico del club apuntó con nombre y apellido contra siete futbolistas tras la derrota ante Crystal Palace y advirtió que sin una limpieza profunda en el mercado de pases, al…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-furiosa-critica-de-una-leyenda-del-manchester-united-a-siete-futbolistas-y-el-filoso-mensaje-a-mauricio-pochettino/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T19:14:22.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/AIJM2XGPZFE53AINKTRS4RPKCQ.JPG?auth=a3ee556164a9db9b57daf59e2db65440d37e6a3dc0326a2598d1f65d0b48c112&smart=true&width=2300&height=1533",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "PSG venció 2-0 a Mamelodi Sundowns y se quedó con la Copa Intercontinental por segundo año consecutivo",
-   "resumen": "El combinado francés se impuso sin problemas en Qatar al elenco sudafricano gracias a los goles de Ferrán Torres y Quentin Ndjantou",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/psg-se-enfrenta-a-mamelodi-sundowns-por-la-final-de-la-copa-intercontinental/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T19:01:43.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ZACWXKYVYJBDBETHTOLKYNF3LM.JPG?auth=b4e14e987a54fba16b3ac33890b4fab219e0e832b4fbb67650854441f4848a88&smart=true&width=4930&height=3252",
-   "calor": 14.6,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "PSG vence a Mamelodi Sundowns y retiene la Copa Intercontinental",
-   "resumen": "La FIFA recuperó la Copa Intercontinental en 2024 tras reformar el Mundial de Clubes como un torneo de verano de 32 equipos.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261216/psg-vence-mamelodi-sundowns-retiene-copa-intercontinental_934014.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T18:55:10.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22de5cd937b.webp",
-   "calor": 14.5,
-   "medios": 3
+   "calor": 6.2
   },
   {
    "deporte": "boxeo",
@@ -206,7 +224,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 14.4,
+   "calor": 13.9,
    "medios": 3
   },
   {
@@ -217,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -227,7 +245,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 14.2,
+   "calor": 13.7,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FIFA rechaza plan de un Mundial 2030 de 64 equipos: serán 48 con cupos acordados",
+   "resumen": "El consejo rector de la FIFA se reunió el jueves en Doha y acordó las cuotas continentales para un torneo de 48 equipos en 2030.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261216/fifa-rechaza-plan-mundial-2030-64-equipos-seran-48-cupos-acordados_934007.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T17:55:13.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d01b63832.webp",
+   "calor": 13.5,
    "medios": 3
   },
   {
@@ -238,7 +267,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -248,7 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:06:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -258,7 +287,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T15:26:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -268,7 +297,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:47:35.000Z",
    "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -278,7 +307,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:47:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -288,7 +317,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T13:26:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -298,7 +327,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:35:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 3.3
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -308,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:23:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -318,7 +347,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T11:57:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 3
   },
   {
@@ -329,7 +358,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T11:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -339,18 +368,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T10:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final-c97a5366-focus-0.12-0.11-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "CaixaBank acerca la emoción del baloncesto a más de 3.500 personas vulnerables en su Grada Solidaria",
-   "resumen": "La entidad financiera ha organizado una veintena de Gradas Solidarias entre 2025 y 2026 en distintas ciudades de la geografía española.",
-   "enlace": "https://as.com/baloncesto/mas_baloncesto/caixabank-acerca-la-emocion-del-baloncesto-a-mas-de-3500-personas-vulnerables-en-su-grada-solidaria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T10:23:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 2.2
   },
   {
    "deporte": "boxeo",
@@ -360,18 +379,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 1.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La NBA frena el regreso de Damian Lillard a las canchas",
-   "resumen": "La NBA ha frenado el regreso de Damian Lillard a los Portland Trail Blazers mientras un comité médico evalúa un posible un coágulo sanguíneo en su pantorrilla derecha , según informaron este martes…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas/3751065",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T09:25:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas-674b0dd8-focus-0-0-400-300.jpg",
-   "calor": 5.8,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",

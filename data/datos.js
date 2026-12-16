@@ -1,16 +1,28 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T10:33:29.863Z",
+ "actualizado": "2026-12-16T11:57:02.460Z",
  "noticias": [
   {
-   "deporte": "baloncesto",
-   "titulo": "CaixaBank acerca la emoción del baloncesto a más de 3.500 personas vulnerables en su Grada Solidaria",
-   "resumen": "La entidad financiera ha organizado una veintena de Gradas Solidarias entre 2025 y 2026 en distintas ciudades de la geografía española.",
-   "enlace": "https://as.com/baloncesto/mas_baloncesto/caixabank-acerca-la-emocion-del-baloncesto-a-mas-de-3500-personas-vulnerables-en-su-grada-solidaria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T10:23:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 7.4
+   "deporte": "futbol",
+   "titulo": "Histórico: Conmebol podría tener hasta ocho selecciones en el Mundial 2030",
+   "resumen": "El Consejo de la FIFA que realizó su reunión en Qatar acordó sumar media plaza más a la región. Habrá seis boletos directos y otros dos por Repechaje",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/historico-conmebol-podria-tener-hasta-ocho-selecciones-en-el-mundial-2030/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T11:53:09.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DEVO4QSLLVDELJPHSHD7N6ACHU.jpg?auth=044c199a87d7557ed0162ff753a868359ae6a9f4c7e537103faa296ddb4c5aad&smart=true&width=1920&height=1080",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La revelación de una figura de España sobre el diálogo que tuvo con Messi durante una de las jugadas polémicas en la final del Mundial",
+   "resumen": "Marc Cucurella habló del episodio que protagonizó con el capitán albiceleste en el que pudo haber sido expulsado",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-de-una-figura-de-espana-sobre-el-dialogo-que-tuvo-con-messi-durante-una-de-las-jugadas-polemicas-en-la-final-del-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T11:42:36.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ITYMC25ZPJAUNCSVDOFEQHLK6U.JPG?auth=041f451eb7e8e928c1390ffe1be7686c340bf04a84536eb4b3f6353f6df6c642&smart=true&width=2498&height=1405",
+   "calor": 11.4,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -20,7 +32,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:20:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QBFU3OFDUNFQZGLHOD7K4XHNVY.jpg?auth=5ad21ea68857c28d565bc8ff99e342d3837025ca342c673c2b692fadf5588ef5",
-   "calor": 7.4
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -30,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:51:34.000Z",
    "imagen": "https://www.youtube.com/watch?v=_t5PceuSZI4",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "boxeo",
@@ -40,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 7.1
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -50,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:28:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DUSHVU2RRNRDE4UMB45MAVQLE.jpg?auth=669e84307fc0ea97ff4971559203872bd6aefc83c0c5a45fbb8004322961633d",
-   "calor": 7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -60,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:25:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3CZLQNM3JFBHBJPIATKSTLJOE.jpeg?auth=04c53e8c223468422b57e07de537a97590280d29194e1a41cce91c8a5b4ffa07",
-   "calor": 6.9
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -70,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:22:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFRHT4RPDZK3HNZ2G4SOASUJ3Q.jpg?auth=089d989e4ca23eeb86d82cfa1d09770bc3192d0ea3c7b32e808813813e1d8609",
-   "calor": 6.9
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -80,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:22:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QM4CXJQOF5LYLC2L2A26ANOGKQ.jpg?auth=a9341978dc2de0d2f24d1b3b01a0724a42d46e585d376324426e24a041f4daf7",
-   "calor": 6.9
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -90,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:34:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FT2W74A3EFESLJP46XY6XNL45Y.jpg?auth=25d577e97d92e267f51f98909a74dc2279223e45b3409f784f93e3f350092f76",
-   "calor": 6.5
+   "calor": 5.8
   },
   {
    "deporte": "boxeo",
@@ -100,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 14.4,
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -111,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ERX3HCEGEFI23HCI5OX7AKP72Y.jpg?auth=0dc7087350ec54cc12f01dbb51c56c70ed306c9c7f2f61a7b16a372eb61de88e",
-   "calor": 6.3
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -121,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T07:22:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTVRALUT4JEHNC65DQMPL6AMCA.jpg?auth=97148de26d9eb2359cdfe92cf207e90c2ff76ffbc2a08641aa4430b20608eb49",
-   "calor": 5.9
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -131,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T06:17:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5Y3EXLJVNIRBHLERYCRXOKLCU.jpg?auth=2fdc4f5c4e62281039e7481ace64580e9c77dda755d15b49095176627dbe9882",
-   "calor": 5.4
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -141,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T05:24:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA5XGY3C7JFGPG7ESHNPY4V5V4.jpg?auth=ee2767a42e8a611c32b9fd6e6d7c37d2ee6d1ff9a68bf19a99a8c4d25a6cfc45",
-   "calor": 4.9
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -151,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T05:22:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOEKPZR2AZMVZOP3YQSP4ZNVZU.jpg?auth=35f96050bc56c5e5c383cd63a5ac3c49bc4d36796268b3985a1efa9fdb7cd2eb",
-   "calor": 4.9
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -161,7 +173,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
-   "calor": 5.2
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -171,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:52:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
-   "calor": 4.7
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:22:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7ZOSYU72JNTHFP7P2PHXB3MNU.jpg?auth=c30231a62128afe8bfe522fd4234136baac15502e65105a004c5678f7734ff49",
-   "calor": 4.4
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:19:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 4.4
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -201,7 +213,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T03:24:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/THZQVCNGQ5DINHBTLX4AF5AOOA.jpg?auth=02117392856ba96c6b8574fe4c3f1f47692bc9a204f7e5d454116111b0c449cd&smart=true&width=1920&height=1080",
-   "calor": 3.9
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -211,7 +223,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:14:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
-   "calor": 9.8,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -222,19 +234,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:04:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
-   "calor": 9.8,
+   "calor": 9.1,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Barcelona golea 3-0 al Zaragoza en la Copa del Rey",
-   "resumen": "El resultado fue antecedido por un incidente en que aficionados rivales atacaron con piedras y botellas el autobús del Barcelona.",
-   "enlace": "https://listindiario.com/el-deporte/20261215/barcelona-golea-3-0-zaragoza-copa-rey_933966.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T03:02:35.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ddfa6a57d.jpeg",
-   "calor": 11.7,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -244,7 +245,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T02:24:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
-   "calor": 7.4,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -255,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T01:20:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
-   "calor": 2.9
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -265,17 +266,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg",
-   "calor": 2.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mateu, misión en Turín: Gustavo Varela y Sorloth",
-   "resumen": "El dirigente rojiblanco asistió al Juventus-Monza con el objetivo de preparar el camino en dos sentidos. Varela está subrayado en su agenda y la Juve mantiene el interés en Sorloth. Además, hay que…",
-   "enlace": "https://as.com/futbol/primera/mateu-mision-en-turin-gustavo-varela-y-sorloth-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T00:46:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RXPKQG4MAVN4RL464QQIRLWIWY.jpg?auth=4b8cb2708234307058aa054b2c85db3f9a8fe5ea2eefaa71a4f097e8df01bfd0",
-   "calor": 2.6
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -285,7 +276,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T00:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.11-0.65-400-300.jpg",
-   "calor": 4.5
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -295,7 +286,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar-62305be1-focus-min0.13-0.39-400-300.jpg",
-   "calor": 2.3
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -305,7 +296,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T23:32:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -315,7 +306,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion-90ecaccc-focus-min0.12-0.57-400-300.jpg",
-   "calor": 12,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -326,7 +317,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/lidom-polanco-y-marmolejos-la-sacan-del-parque-y-leones-vencen-7ac16a16-focus-0.11-0.67-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -337,7 +328,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -347,7 +338,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T23:09:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6X4LU5QKIBBS3DE2MGJBUK63EI.JPG?auth=703f8cae0ddad70667ff12d09bf25ed695afe8d9ca20bf41f58f232bcf106c41",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -357,7 +348,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T22:49:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -367,7 +358,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T22:48:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -494,6 +485,16 @@ window.DATOS = {
    "medios": 3
   },
   {
+   "deporte": "baloncesto",
+   "titulo": "Yabusele reclama su anillo de la NBA",
+   "resumen": "El francés confía en ser reconocido como campeón de los Knicks tras contribuir indirectamente al histórico título.",
+   "enlace": "https://as.com/baloncesto/nba/yabusele-reclama-su-anillo-de-la-nba-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T15:59:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3RHGRDVJ7FIZJEIC4IQKLMZR5I.jpg?auth=d8c23da36fe25e427bbd336efdc308ed33cbb36e1078cf6d546855517747539f",
+   "calor": 1.5
+  },
+  {
    "deporte": "boxeo",
    "titulo": "La increíble pelea de boxeo en vivo entre Oscar Ruggeri y Federico Bulos: “El Cabezón es una bestia”",
    "resumen": "Como anticipo de la cuarta edición de Párense de Manos, Luquita Rodríguez y su equipo aparecieron en los estudios del programa F90 y le dieron el marco a un combate inesperado",
@@ -514,16 +515,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/13/6b1eab5b1504e.webp",
    "calor": 3.5,
    "medios": 3
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "El brutal nocaut que sufrió un boxeador argentino en su primera pelea internacional: recibió un golpe en la cara y cayó inconsciente",
-   "resumen": "Ignacio Andino se enfrentó a Rafael Bombonatti en Brasil y perdió en el segundo round de un combate programado a seis",
-   "enlace": "https://www.infobae.com/deportes/2026/12/13/el-brutal-nocaut-que-sufrio-un-boxeador-argentino-en-su-primera-pelea-internacional-recibio-un-golpe-en-la-cara-y-cayo-inconsciente/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-13T12:03:55.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/HRP2NDKYBNA5RHOUN5SUTLUDWI.jpg?auth=3b50b434fe835570cd222309374c69ed6632ee329d704d679c67c966cf26159b&smart=true&width=1920&height=1080",
-   "calor": -4.5
   }
  ],
  "cronicas": [

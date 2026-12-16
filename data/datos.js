@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T10:32:59.420Z",
+ "actualizado": "2026-12-16T10:31:54.891Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -9,7 +9,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/mas_baloncesto/caixabank-acerca-la-emocion-del-baloncesto-a-mas-de-3500-personas-vulnerables-en-su-grada-solidaria-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T10:23:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -18,7 +19,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/bellingham-pega-un-subidon-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T10:20:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QBFU3OFDUNFQZGLHOD7K4XHNVY.jpg?auth=5ad21ea68857c28d565bc8ff99e342d3837025ca342c673c2b692fadf5588ef5"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QBFU3OFDUNFQZGLHOD7K4XHNVY.jpg?auth=5ad21ea68857c28d565bc8ff99e342d3837025ca342c673c2b692fadf5588ef5",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -27,7 +29,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/videos/en-directo-el-bar-flick-quiere-obrar-su-gran-obra-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-16T09:51:34.000Z",
-   "imagen": "https://www.youtube.com/watch?v=_t5PceuSZI4"
+   "imagen": "https://www.youtube.com/watch?v=_t5PceuSZI4",
+   "calor": 7.2
   },
   {
    "deporte": "boxeo",
@@ -36,7 +39,9 @@ window.DATOS = {
    "enlace": "https://as.com/masdeporte/polideportivo/el-joshua-fury-lo-vio-media-espana-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
+   "calor": 11.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -45,7 +50,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/copa_del_rey/negra-sombra-sobre-la-unidad-b-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T09:28:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DUSHVU2RRNRDE4UMB45MAVQLE.jpg?auth=669e84307fc0ea97ff4971559203872bd6aefc83c0c5a45fbb8004322961633d"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DUSHVU2RRNRDE4UMB45MAVQLE.jpg?auth=669e84307fc0ea97ff4971559203872bd6aefc83c0c5a45fbb8004322961633d",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -54,7 +60,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/mas_futbol/lunin-voloshyn-y-kravets-renovado-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T09:25:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3CZLQNM3JFBHBJPIATKSTLJOE.jpeg?auth=04c53e8c223468422b57e07de537a97590280d29194e1a41cce91c8a5b4ffa07"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3CZLQNM3JFBHBJPIATKSTLJOE.jpeg?auth=04c53e8c223468422b57e07de537a97590280d29194e1a41cce91c8a5b4ffa07",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -63,7 +70,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/mamelodi-sundowns-la-rebelion-contra-el-norte-de-africa-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T09:22:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFRHT4RPDZK3HNZ2G4SOASUJ3Q.jpg?auth=089d989e4ca23eeb86d82cfa1d09770bc3192d0ea3c7b32e808813813e1d8609"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFRHT4RPDZK3HNZ2G4SOASUJ3Q.jpg?auth=089d989e4ca23eeb86d82cfa1d09770bc3192d0ea3c7b32e808813813e1d8609",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -72,7 +80,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/la-profecia-de-fran-gonzalez-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T09:22:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QM4CXJQOF5LYLC2L2A26ANOGKQ.jpg?auth=a9341978dc2de0d2f24d1b3b01a0724a42d46e585d376324426e24a041f4daf7"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QM4CXJQOF5LYLC2L2A26ANOGKQ.jpg?auth=a9341978dc2de0d2f24d1b3b01a0724a42d46e585d376324426e24a041f4daf7",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -81,7 +90,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/manu-gonzalez-adelanta-a-diego-conde-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T08:34:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FT2W74A3EFESLJP46XY6XNL45Y.jpg?auth=25d577e97d92e267f51f98909a74dc2279223e45b3409f784f93e3f350092f76"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FT2W74A3EFESLJP46XY6XNL45Y.jpg?auth=25d577e97d92e267f51f98909a74dc2279223e45b3409f784f93e3f350092f76",
+   "calor": 6.5
   },
   {
    "deporte": "boxeo",
@@ -90,7 +100,9 @@ window.DATOS = {
    "enlace": "https://as.com/masdeporte/polideportivo/la-polemica-imane-khelif-tambien-gana-y-domina-en-su-primer-combate-de-boxeo-profesional-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -99,7 +111,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/el-futbol-al-limite-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T08:09:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ERX3HCEGEFI23HCI5OX7AKP72Y.jpg?auth=0dc7087350ec54cc12f01dbb51c56c70ed306c9c7f2f61a7b16a372eb61de88e"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ERX3HCEGEFI23HCI5OX7AKP72Y.jpg?auth=0dc7087350ec54cc12f01dbb51c56c70ed306c9c7f2f61a7b16a372eb61de88e",
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -108,7 +121,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/la-ruta-espanola-que-busca-cumplir-un-sueno-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T07:22:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTVRALUT4JEHNC65DQMPL6AMCA.jpg?auth=97148de26d9eb2359cdfe92cf207e90c2ff76ffbc2a08641aa4430b20608eb49"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTVRALUT4JEHNC65DQMPL6AMCA.jpg?auth=97148de26d9eb2359cdfe92cf207e90c2ff76ffbc2a08641aa4430b20608eb49",
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -117,7 +131,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/khalid-noureddine-el-antequera-ha-pasado-y-me-ha-jodido-como-les-toque-el-barca-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T06:17:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5Y3EXLJVNIRBHLERYCRXOKLCU.jpg?auth=2fdc4f5c4e62281039e7481ace64580e9c77dda755d15b49095176627dbe9882"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5Y3EXLJVNIRBHLERYCRXOKLCU.jpg?auth=2fdc4f5c4e62281039e7481ace64580e9c77dda755d15b49095176627dbe9882",
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -126,7 +141,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/el-papel-de-los-entrenadores-bomberos-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T05:24:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA5XGY3C7JFGPG7ESHNPY4V5V4.jpg?auth=ee2767a42e8a611c32b9fd6e6d7c37d2ee6d1ff9a68bf19a99a8c4d25a6cfc45"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA5XGY3C7JFGPG7ESHNPY4V5V4.jpg?auth=ee2767a42e8a611c32b9fd6e6d7c37d2ee6d1ff9a68bf19a99a8c4d25a6cfc45",
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -135,7 +151,18 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/juego-de-tronos-en-laliga-los-clubes-miden-fuerzas-y-apoyos-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T05:22:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOEKPZR2AZMVZOP3YQSP4ZNVZU.jpg?auth=35f96050bc56c5e5c383cd63a5ac3c49bc4d36796268b3985a1efa9fdb7cd2eb"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOEKPZR2AZMVZOP3YQSP4ZNVZU.jpg?auth=35f96050bc56c5e5c383cd63a5ac3c49bc4d36796268b3985a1efa9fdb7cd2eb",
+   "calor": 4.9
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Estrellas Orientales brillan en su aniversario 116",
+   "resumen": "\"Es difícil vencer a una persona que nunca se rinde.\" Babe Ruth “ Las Estrellas Orientales , con sede en San Pedro de Macorís , celebran desde ayer el 116 aniversario de su fundación, el 15 de…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/16/estrellas-orientales-brillan-en-su-aniversario-116/3750729",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T05:00:00.000Z",
+   "imagen": null,
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -153,7 +180,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/cleveland-tenia-un-plan-wembanyama-otro-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T04:52:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +190,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-horario-tv-y-como-ver-la-euroliga-2026-27-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T04:22:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7ZOSYU72JNTHFP7P2PHXB3MNU.jpg?auth=c30231a62128afe8bfe522fd4234136baac15502e65105a004c5678f7734ff49"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7ZOSYU72JNTHFP7P2PHXB3MNU.jpg?auth=c30231a62128afe8bfe522fd4234136baac15502e65105a004c5678f7734ff49",
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -171,7 +200,50 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/el-buesa-arena-tiene-memoria-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T04:19:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
+   "calor": 4.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Autobús del Barcelona sufrió actos vandálicos",
+   "resumen": "Las ventanillas del autobús del Barcelona fueron destrozadas por aficionados del Real Zaragoza previo al partido de Copa del Rey",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645300/barcelona-autobus-vandalismo-copa-rey",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:55:19.000Z",
+   "imagen": null,
+   "calor": 10.7,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Vendió información de lesiones a apostadores",
+   "resumen": "Damon Jones, exentrenador asistente de la NBA, obtuvo información sobre lesiones de los Clippers y la vendió a apostadores.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17645371/damon-jones-informacion-apuestas",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:55:19.000Z",
+   "imagen": null,
+   "calor": 2.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dueño del Como sobre Nico Paz y Real Madrid",
+   "resumen": "El futuro del argentino de cara a la próxima temporada es incierto, ante un gran número de interesados en incorporarlo.",
+   "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17642453/como-nico-paz-dueno-real-madrid-derecho-recomprarlo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:55:19.000Z",
+   "imagen": null,
+   "calor": 6.7,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
+   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:42:51.000Z",
+   "imagen": null,
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -180,7 +252,8 @@ window.DATOS = {
    "enlace": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-vozinha-luego-de-ser-el-arquero-sensacion-del-mundial-2026-quisieron-aprovecharse/",
    "fuente": "Infobae",
    "fecha": "2026-12-16T03:24:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/THZQVCNGQ5DINHBTLX4AF5AOOA.jpg?auth=02117392856ba96c6b8574fe4c3f1f47692bc9a204f7e5d454116111b0c449cd&smart=true&width=1920&height=1080"
+   "imagen": "https://www.infobae.com/resizer/v2/THZQVCNGQ5DINHBTLX4AF5AOOA.jpg?auth=02117392856ba96c6b8574fe4c3f1f47692bc9a204f7e5d454116111b0c449cd&smart=true&width=1920&height=1080",
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -189,7 +262,9 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/florial-feliz-lideran-ofensiva-licey-impone-toros-romana_933977.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:14:43.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg"
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
+   "calor": 9.9,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -198,7 +273,9 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/jonrones-marmolejos-polanco-escogido-remonta-supera-gigantes_933976.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:04:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
+   "calor": 9.8,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -207,7 +284,9 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/20261215/barcelona-golea-3-0-zaragoza-copa-rey_933966.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:02:35.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ddfa6a57d.jpeg"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ddfa6a57d.jpeg",
+   "calor": 15.8,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -216,7 +295,20 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/gregory-polanco-siente-debio-dar-mas-ligas-mayores_933973.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T02:24:27.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg"
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
+   "calor": 7.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
+   "resumen": "El Barcelona no tuvo dificultades para superar al Real Zaragoza e instalarse en los Octavos de Final de la Copa del Rey que se jugarán en enero.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644374/barcelona-zaragoza-copa-rey-diecisaisavos-de-final-claves",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T02:17:58.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -225,7 +317,19 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/mlb-responde_933968.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T01:20:41.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
+   "calor": 2.9
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Joshua vs. Fury, 200 millones de dólares tirados a la basura",
+   "resumen": "El boxeo quedó golpeado con la pobre presentación de Joshua y Fury, Benavidez entra a la puja por el Estadio Azteca y Lara resucita a los 43 años.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17640469/anthony-joshua-vs-tyson-fury-200-millones-basura-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T01:14:32.000Z",
+   "imagen": null,
+   "calor": 9.4,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -234,16 +338,8 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb/3750704",
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mateu, misión en Turín: Gustavo Varela y Sorloth",
-   "resumen": "El dirigente rojiblanco asistió al Juventus-Monza con el objetivo de preparar el camino en dos sentidos. Varela está subrayado en su agenda y la Juve mantiene el interés en Sorloth. Además, hay que…",
-   "enlace": "https://as.com/futbol/primera/mateu-mision-en-turin-gustavo-varela-y-sorloth-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T00:46:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RXPKQG4MAVN4RL464QQIRLWIWY.jpg?auth=4b8cb2708234307058aa054b2c85db3f9a8fe5ea2eefaa71a4f097e8df01bfd0"
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg",
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -252,7 +348,8 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey/3750816",
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T00:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.11-0.65-400-300.jpg"
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.11-0.65-400-300.jpg",
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -261,7 +358,8 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar/3750718",
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T00:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar-62305be1-focus-min0.13-0.39-400-300.jpg"
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar-62305be1-focus-min0.13-0.39-400-300.jpg",
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -270,7 +368,9 @@ window.DATOS = {
    "enlace": "https://as.com/videos/euroliga/resumen-del-real-madrid-vs-bayern-de-euroliga-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-15T23:32:17.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg"
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
+   "calor": 6,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -279,7 +379,9 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion/3750805",
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:32:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion-90ecaccc-focus-min0.12-0.57-400-300.jpg"
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion-90ecaccc-focus-min0.12-0.57-400-300.jpg",
+   "calor": 12,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -288,7 +390,9 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/lidom-polanco-y-marmolejos-la-sacan-del-parque-y-leones-vencen/3750781",
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:27:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/lidom-polanco-y-marmolejos-la-sacan-del-parque-y-leones-vencen-7ac16a16-focus-0.11-0.67-400-300.jpg"
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/lidom-polanco-y-marmolejos-la-sacan-del-parque-y-leones-vencen-7ac16a16-focus-0.11-0.67-400-300.jpg",
+   "calor": 8,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -297,7 +401,8 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/luciano-y-de-la-cruz-guian-a-las-estrellas-a-su-sexto-triunfo/3750777",
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:16:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg"
+   "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg",
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -306,7 +411,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/eurocup/demasiado-bahcesehir-en-manresa-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T23:09:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6X4LU5QKIBBS3DE2MGJBUK63EI.JPG?auth=703f8cae0ddad70667ff12d09bf25ed695afe8d9ca20bf41f58f232bcf106c41"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6X4LU5QKIBBS3DE2MGJBUK63EI.JPG?auth=703f8cae0ddad70667ff12d09bf25ed695afe8d9ca20bf41f58f232bcf106c41",
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -315,7 +421,9 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-hoy-hemos-hecho-una-mala-actuacion-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T22:49:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
+   "calor": 5.6,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -324,7 +432,19 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/el-fortin-del-palacio-se-resquebraja-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T22:48:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6",
+   "calor": 1.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid: Mourinho toma una decisión con Pitarch para el mercado de enero",
+   "resumen": "El juvenil jugó apenas su segundo partido de la temporada en el 5-0 sobre Osasuna.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639783/real-madrid-mourinho-decision-pitarch-mercado-enero",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T22:46:35.000Z",
+   "imagen": null,
+   "calor": 8.1,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -333,7 +453,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/mazazo-al-madrid-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T22:36:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg"
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -342,7 +463,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/escogido-realiza-acto-entrega-anillos-campeones-pasada-campana_933931.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T22:22:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg",
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -351,7 +473,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/leones-escogido-contratan-pitcher-abridor-zach-plesac_933926.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T22:07:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg",
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -360,7 +483,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/el-unicaja-evita-otro-mal-trago-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T21:40:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3AVQY676ZGU5JG26UEAVGNEN4.jpg?auth=b320adc505f075c3d9d29a7dfee04cc51546f308fe944a9d5e7195a42999c6c5"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3AVQY676ZGU5JG26UEAVGNEN4.jpg?auth=b320adc505f075c3d9d29a7dfee04cc51546f308fe944a9d5e7195a42999c6c5",
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -369,7 +493,20 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/olimpismo/20261215/beisbol-golf-karate-disciplinas-juegan-presencia-olimpiadas-2032_933914.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T21:39:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21b34c4628a.r_d.485-254-0.webp"
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21b34c4628a.r_d.485-254-0.webp",
+   "calor": 5.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barcelona cumple con autoridad en Zaragoza",
+   "resumen": "Sin sorpresas en el Ibercaja Estadio . El FC Barcelona pasó por encima del Real Zaragoza ( 3-0 ), este martes en dieciseisavos de Copa del Rey , una ronda en la que Villarreal y Málaga dijeron adiós…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-barcelona-cumple-con-autoridad-en-zaragoza/3750689",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T21:25:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-barcelona-cumple-con-autoridad-en-zaragoza-f5232266-focus-0.02-0.63-400-300.jpg",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -378,7 +515,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/ciclon-taronja-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T21:22:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZGARPRAJOEDAN46AGKQYJ6VE.jpg?auth=da59a3671c542eb93e45e170cd74db31ca40848a685ec32d788f52db742e4d1f"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZGARPRAJOEDAN46AGKQYJ6VE.jpg?auth=da59a3671c542eb93e45e170cd74db31ca40848a685ec32d788f52db742e4d1f",
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -387,7 +525,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/valencia-basket-dubai-en-directo-euroliga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T21:18:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VNBKABCMJNM4XJESWVEAYQXYMM.jpg?auth=1f6762054c80c489fb12c7732cfcabd7d05778f5cc3127ce682523c2990bcefc"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VNBKABCMJNM4XJESWVEAYQXYMM.jpg?auth=1f6762054c80c489fb12c7732cfcabd7d05778f5cc3127ce682523c2990bcefc",
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -396,16 +535,20 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/15/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut/3750679",
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T21:14:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg"
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg",
+   "calor": 5.5,
+   "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Los Gigantes del Cibao contratan al inicialista Luken Baker",
-   "resumen": "La incorporación de Baker fortalece el potencial ofensivo de los Gigantes, que continúan realizando movimientos con el objetivo de presentar un equipo competitivo en el béisbol invernal dominicano.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/gigantes-cibao-contratan-inicialista-luken-baker_933881.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T19:41:43.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2197c07dbee.jpeg"
+   "deporte": "futbol",
+   "titulo": "El autobús del Barcelona acaba con un par de lunas rotas",
+   "resumen": "Varios aficionados zaragocistas lanzaron objetos al autocar azulgrana a su llegada al Ibercaja Estadio. El Real Zaragoza ha condenado estos actos vandálicos.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-autobus-del-barcelona-acaba-con-un-par-de-lunas-rotas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:30:56.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249983_185744_still.0000001.jpg",
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -414,7 +557,9 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/nba-mantendra-estados-unidos-mundo-juego-estrellas_933888.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T19:23:32.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21933aa19ba.webp"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21933aa19ba.webp",
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -423,7 +568,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-17-horarios-tv-partidos-y-clasificacion-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-15T19:23:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -432,7 +578,64 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/brunson-llevar-knicks-primer-titulo-1973-gana-atleta-ano-ap_933886.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T19:16:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2190ff6d45d.webp"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2190ff6d45d.webp",
+   "calor": 9.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lionel Messi ganó por tercera vez seguida el MVP de la MLS e hizo historia en el fútbol de Estados Unidos",
+   "resumen": "A los 39 años, el capitán de Inter Miami CF arrasó en la votación y se convirtió en el primer jugador en conquistar el premio de manera consecutiva",
+   "enlace": "https://www.infobae.com/deportes/2026/12/15/lionel-messi-gano-por-tercera-vez-seguida-el-mvp-de-la-mls-e-hizo-historia-en-el-futbol-de-estados-unidos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15T16:41:26.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/4H4AQ2BYZJBCLIABPEJ6EL4XE4.jpg?auth=abd1b6000fad61ca793de576613cf90b01018bb90802733480dffa1c06759a48&smart=true&width=1920&height=1080",
+   "calor": 13.5,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El presidente del Atlético de Madrid habló sobre el \"calvario\" de Julián Álvarez tras su pase frustrado al Barcelona: \"Sigue pasándolo\"",
+   "resumen": "Enrique Cerezo defendió la decisión de retener al delantero argentino, pero admitió que la forma en que se manejó la situación le generó un costo personal al delantero de la selección argentina",
+   "enlace": "https://www.infobae.com/deportes/2026/12/15/el-presidente-del-atletico-de-madrid-hablo-sobre-el-calvario-de-julian-alvarez-tras-su-pase-frustrado-al-barcelona-sigue-pasandolo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15T13:14:53.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/YQN4SJ4ZWRAMXF5RGMRSJ3ODDU.jpg?auth=e589c08e06388b17a958a85b6ea412bc610de016ce1c17a9246ec2933494f1fb&smart=true&width=1791&height=1008",
+   "calor": 9.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi vs. Beckham, Mundial en Estados Unidos y otras claves del comisionado de la MLS",
+   "resumen": "Don Garber repasó el crecimiento de la MLS, el impacto de Messi y Beckham y el futuro del fútbol estadounidense.",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17642656/messi-vs-beckham-mundial-en-estados-unidos-y-otras-claves-del-comisionado-de-la-mls",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T13:00:55.000Z",
+   "imagen": null,
+   "calor": 8,
+   "medios": 3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Sindicato de Peloteros MLB exigiría respeto a contratos de jugadores lesionados en Lidom",
+   "resumen": "La respuesta viene dada a Listín Diario ante la presencia de jugadores relevantes actuando en Lidom, el paro que vive la MLB actualmente y la pregunta de qué pasaría con los contratos de algunos de…",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/sindicato-peloteros-mlb-exigiria-respeto-contratos-jugadores-lesionados-lidom_933813.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-15T10:27:56.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21161901c3b.jpeg",
+   "calor": 11.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Sabías que estos grandes jugadores militaron en el Real Zaragoza y el Barcelona?",
+   "resumen": "Un histórico, ahora en Primera RFEF, como el Real Zaragoza se enfrenta al Barcelona en la eliminatoria de Copa del Rey. Ambos clubes tienen una inmensa historia en común y en este fotorrelato…",
+   "enlace": "https://as.com/futbol/fotorrelato/sabias-que-estos-grandes-jugadores-militaron-en-el-real-zaragoza-y-el-barcelona-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T07:21:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RZHM3SDYYJFTTCR6QH6NYLLYKA.jpg?auth=9f51ccba9c1f8ae8e9bffb323fefd9eebac33ca0c1907174f253fe30781d69af",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "boxeo",
@@ -441,7 +644,20 @@ window.DATOS = {
    "enlace": "https://www.infobae.com/deportes/2026/12/14/la-increible-pelea-de-boxeo-en-vivo-entre-oscar-ruggeri-y-federico-bulos-el-cabezon-es-una-bestia/",
    "fuente": "Infobae",
    "fecha": "2026-12-14T23:27:43.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/3HD262SMD5AXRJVXO2BG6JXOBI.png?auth=7a877a0e5dd0f1775a69475a0483a1bd7cf7fd1d32d3e4f1a63c702096e4e446&smart=true&width=1920&height=1080"
+   "imagen": "https://www.infobae.com/resizer/v2/3HD262SMD5AXRJVXO2BG6JXOBI.png?auth=7a877a0e5dd0f1775a69475a0483a1bd7cf7fd1d32d3e4f1a63c702096e4e446&smart=true&width=1920&height=1080",
+   "calor": -0.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Atlético Vega Real hace historia: se corona campeón del torneo apertura LDF 2026-2027",
+   "resumen": "El Atlético Vega Real alcanzó la gloria máxima del fútbol dominicano al vencer 2-1 al Moca FC en la final de vuelta del torneo Apertura, log",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261213/atletico-vega-real-historia-corona-campeon-torneo-apertura-ldf-2026-2027_933664.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-14T00:17:04.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/13/6b1f355e448af.jpeg",
+   "calor": 13.5,
+   "medios": 5
   },
   {
    "deporte": "boxeo",
@@ -450,7 +666,9 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/boxeo/20261213/boxeadora-imane-khelif-prueba-genetica-coi-probar-feminidad_933600.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-13T15:14:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/13/6b1eab5b1504e.webp"
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/13/6b1eab5b1504e.webp",
+   "calor": 3.5,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -459,7 +677,9 @@ window.DATOS = {
    "enlace": "https://www.infobae.com/deportes/2026/12/13/el-brutal-nocaut-que-sufrio-un-boxeador-argentino-en-su-primera-pelea-internacional-recibio-un-golpe-en-la-cara-y-cayo-inconsciente/",
    "fuente": "Infobae",
    "fecha": "2026-12-13T12:03:55.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/HRP2NDKYBNA5RHOUN5SUTLUDWI.jpg?auth=3b50b434fe835570cd222309374c69ed6632ee329d704d679c67c966cf26159b&smart=true&width=1920&height=1080"
+   "imagen": "https://www.infobae.com/resizer/v2/HRP2NDKYBNA5RHOUN5SUTLUDWI.jpg?auth=3b50b434fe835570cd222309374c69ed6632ee329d704d679c67c966cf26159b&smart=true&width=1920&height=1080",
+   "calor": -0.5,
+   "medios": 2
   }
  ],
  "cronicas": [

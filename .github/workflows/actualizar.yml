@@ -4,7 +4,7 @@ name: Actualizar y publicar
 
 on:
   schedule:
-    - cron: "15 */2 * * *"   # cada 2 horas (hora UTC)
+    - cron: "15 * * * *"   # cada hora (hora UTC)
   workflow_dispatch:          # botón «Run workflow» para actualizar a mano
   push:
     branches: [main]          # también al subir cambios de diseño

@@ -67,12 +67,15 @@
     const articulos = filtra(ARTICULOS);
     const lista = [...articulos, ...filtra(D.noticias)].sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
     if (!lista.length) { $("destacada").innerHTML = '<p class="vacio">No hay noticias recientes de esta sección.</p>'; $("ultimas").innerHTML = ""; $("noticias").innerHTML = ""; return; }
-    // Portada: tu artículo marcado como destacado (3 días), si no tu artículo de hoy, si no la noticia más nueva con foto
+    // Portada: la noticia MÁS CALIENTE del día (la que más medios cubren, reciente y con foto).
+    // Tu artículo solo la reemplaza si lo marcas «Poner en la portada» (durante 24 horas).
     const reciente = (n, h) => Date.now() - new Date(n.fecha) < h * 3600e3;
-    const p = articulos.find((n) => n.destacado && reciente(n, 72)) || articulos.find((n) => reciente(n, 24)) || lista.find((n) => n.imagen) || lista[0];
+    const masCaliente = filtra(D.noticias).filter((n) => n.imagen).sort((a, b) => (b.calor || 0) - (a.calor || 0))[0];
+    const p = articulos.find((n) => n.destacado && reciente(n, 24)) || masCaliente || lista.find((n) => n.imagen) || lista[0];
+    const etiqueta = p === masCaliente ? `<span class="caliente">🔥 Lo más caliente del día${p.medios > 1 ? ` · ${p.medios} medios hablan de esto` : ""}</span>` : "";
     const resto = lista.filter((n) => n !== p);
     $("destacada").innerHTML = enlace(p, "", `${foto(p, 0)}
-        <span class="antetitulo">${NOMBRE[p.deporte]}</span>
+        ${etiqueta}<span class="antetitulo">${NOMBRE[p.deporte]}</span>
         <h1>${esc(p.titulo)}</h1>
         <p>${esc(p.resumen || p.entradilla)}</p>${firma(p)}`);
     $("ultimas").innerHTML = resto.slice(0, 5).map((n) =>

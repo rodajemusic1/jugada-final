@@ -214,3 +214,4 @@ a.partido.con-cronica:hover { border-color: var(--tinta); }
   .partidos { grid-template-columns: 1fr; }
   .menu button { padding: .65rem .7rem; font-size: .72rem; }
 }
+.caliente { display: inline-block; background: var(--rojo); color: #fff; font: 800 .72rem var(--sans); text-transform: uppercase; letter-spacing: .06em; padding: .25rem .55rem; margin: .2rem .6rem .4rem 0; }

@@ -111,9 +111,44 @@ async function noticias() {
     .filter((n) => { const k = n.titulo.toLowerCase().slice(0, 60); if (vistas.has(k)) return false; vistas.add(k); return true; })
     .filter((n) => Date.now() - new Date(n.fecha) < 4 * 864e5) // solo de los últimos 4 días
     .sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
-  // Máximo 15 por deporte, para que ninguno tape a los demás
+  calentar(todas);
+  // Máximo 15 por deporte, para que ninguno tape a los demás (las más calientes se quedan siempre)
   const cuenta = {};
-  return todas.filter((n) => (cuenta[n.deporte] = (cuenta[n.deporte] || 0) + 1) <= 15);
+  const top = new Set([...todas].sort((a, b) => b.calor - a.calor).slice(0, 3));
+  return todas.filter((n) => (cuenta[n.deporte] = (cuenta[n.deporte] || 0) + 1) <= 15 || top.has(n));
+}
+
+// ---------- LA NOTICIA MÁS CALIENTE ----------
+// Una noticia está "caliente" cuando varios medios distintos hablan de lo mismo en las últimas horas.
+// Se puntúa: medios que la cubren + lo reciente que es + foto + si es del béisbol/deporte dominicano.
+const VACIAS = new Set("para como pero porque sobre entre tras desde hasta contra cuando donde este esta estos estas tiene tienen sera fueron puede hace hacia todo todos toda todas otra otro otros mas muy sin ante ellos ellas segun luego aunque tambien despues antes durante partido equipo juego temporada liga anos dias tras gran nuevo nueva".split(" "));
+const palabras = (t) => new Set(t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ ]/g, " ").split(/\s+/).filter((w) => w.length >= 4 && !VACIAS.has(w)));
+const LOCAL = /lidom|licey|escogido|aguilas|águilas|estrellas orientales|toros del este|gigantes del cibao|dominican|dominicano|quisqueya|santo domingo|santiago/i;
+
+function calentar(lista) {
+  const ahora = Date.now();
+  const recientes = lista.filter((n) => ahora - new Date(n.fecha) < 36 * 3600e3);
+  const pal = new Map(lista.map((n) => [n, palabras(n.titulo + " " + (n.resumen || "").slice(0, 120))]));
+  for (const n of lista) {
+    const horas = (ahora - new Date(n.fecha)) / 3600e3;
+    // Medios distintos que cuentan la misma historia (comparten al menos 2 palabras importantes del titular)
+    const propias = palabras(n.titulo);
+    const medios = new Set([n.fuente]);
+    for (const o of recientes) {
+      if (o === n || o.fuente === n.fuente) continue;
+      let comunes = 0;
+      for (const w of propias) if (pal.get(o).has(w)) comunes++;
+      if (comunes >= 2) medios.add(o.fuente);
+    }
+    const otrosMedios = medios.size - 1;
+    let calor = otrosMedios * 4                      // varios medios = tema caliente
+      + Math.max(0, 12 - horas) / 2                  // lo de las últimas 12 horas pesa más
+      + (n.imagen ? 1.5 : 0)                         // con foto luce en portada
+      + (LOCAL.test(n.titulo + " " + n.resumen) ? 2 : 0); // lo dominicano interesa más a tus lectores
+    if (horas > 30) calor -= 6;                       // lo de ayer ya no es lo más caliente
+    n.calor = Math.round(calor * 10) / 10;
+    if (otrosMedios) n.medios = otrosMedios + 1;
+  }
 }
 
 // ---------- BÉISBOL: LIDOM (API de MLB) ----------

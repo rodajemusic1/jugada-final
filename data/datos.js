@@ -1,77 +1,131 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T21:52:05.526Z",
+ "actualizado": "2026-12-16T22:47:20.474Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "UE Sant Andreu - Valencia, hoy en directo: última hora de la Copa del Rey en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/copa_del_rey/ue-sant-andreu-valencia-hoy-en-directo-ultima-hora-de-la-copa-del-rey-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:51:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/46KDOCOTIJP4VPWDOLA7B3534Q.jpg?auth=272cbcb6ce30842c58544bedf4445c8d68186e54a72711f163234f6832227489",
-   "calor": 7.5
+   "titulo": "El Barcelona deja ir el liderato al caer por goleada ante Bayern",
+   "resumen": "Las azulgranas perdieron el paso invicto en la última jornada de la fase de liga, pero ya estaban clasificadas.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401916972/barcelona-bayern-munich",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:40:05.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Celtics, por su séptimo triunfo al hilo",
+   "resumen": "Los flamantes campeones de la NBA Cup reciben a Wizards por segunda vez en tres días.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910117/wizards-celtics",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:38:39.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Ránking NBA: George, Davis y las mejores nuevas adhesiones",
+   "resumen": "¿Qué fichajes realizados durante el receso entre temporadas están teniendo mayor impacto en la NBA?",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17640699/nba-lebron-giannis-lamelo-novatos-top-incorporaciones",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:38:39.000Z",
+   "imagen": null,
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
-   "titulo": "Rayo Majadahonda - Osasuna, en directo: Copa del Rey, hoy en vivo",
-   "resumen": "Sigue, en directo, el partido de Copa del Rey que mide al Rayo Majadahonda ante Osasuna en el Cerro del Espino aquí, en AS.",
-   "enlace": "https://as.com/futbol/copa_del_rey/rayo-majadahonda-osasuna-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:51:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANNTP3P2DVMFHE5T36NAS2BNM4.jpg?auth=8d7a8ddb467d5640daec2c347bbb367088a04e5767f70ee1b01d7cf0f9fe7890",
-   "calor": 7.5
+   "titulo": "Salto y cabezazo preciso: el tanto del Cuti Romero que abrió la goleada del Atlético de Madrid en su debut por la Copa del Rey",
+   "resumen": "El Colchonero se impuso por 5-0 ante el Arosa y el defensor argentino fue el autor del primer grito",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/salto-y-cabezazo-preciso-el-tanto-del-cuti-romero-que-abrio-la-goleada-del-atletico-de-madrid-en-su-debut-por-la-copa-del-rey/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T22:36:50.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
+   "calor": 15.4,
+   "medios": 3
   },
   {
    "deporte": "futbol",
-   "titulo": "Roma - Real Madrid, en directo: fase de liga de la Champions femenina hoy en vivo",
-   "resumen": "Siga en vivo y en directo el Roma - Real Madrid correspondiente a la fase liga de la Champions Femenina que se juega hoy a las 21:00.",
-   "enlace": "https://as.com/futbol/femenino/roma-real-madrid-en-directo-fase-de-liga-de-la-champions-femenina-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:51:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HJ3FNERNUBMMBJHTMQ7XHFSBVI.jpg?auth=c3e1642dcfc5fb9140329d856599ae73194cdc2b05551caa60180ca45b214eb2",
-   "calor": 7.5
+   "titulo": "El Vasco Aguirre y el Valencia avanzan a los 8vos de Copa del Rey",
+   "resumen": "El equipo del entrenador mexicano ganó gracias a dos goles de penalti de Hugo Duro.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17648252/vasco-aguirre-valencia-octavos-de-final-copa-del-rey",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:34:43.000Z",
+   "imagen": null,
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
-   "titulo": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
-   "resumen": "",
+   "titulo": "Mirandés 1 - 2 Deportivo: resumen, resultado y goles",
+   "resumen": "Resumen y goles del Mirandés 1 - 2 Deportivo: el Depor se abona a las remontadas y consigue el pase a octavos con un gol de Nsongo en el 91.",
    "enlace": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T21:51:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2MKBPSXUQVCUZIND4GLGCHX2VE.jpg?auth=906545ac618662898732fdbb48d0906564f6a2980728caf8bcaf6f8c48eab55f",
-   "calor": 7.5
+   "fecha": "2026-12-16T22:20:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T3MAZBLVIJKQBLK4LRZWBL2NUU.jpg?auth=7be42afcf80b98ce62d90860e21ee35e6f0e6c021d2eef4c76d68cf4541b275d",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Nápoles - Fiorentina en directo: Coppa Italia hoy, en vivo",
-   "resumen": "Sigue el Nápoles - Fiorentina, en vivo y en directo online hoy, partido correspondiente a octavos de final de la Coppa Italia.",
-   "enlace": "https://as.com/futbol/internacional/napoles-fiorentina-en-directo-coppa-italia-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:50:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLWHK3IGFROTNLSJT2VPTTUZ4I.jpg?auth=8d230d8a71b0e4a2cec705cfb1cc80e95e9bed68ebb0fbf07f86bb10372c4aba",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liverpool - Bournemouth, en directo: Carabao Cup hoy, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, el Liverpool contra el Bournemouth, en vivo y en directo online hoy, partido correspondiente a los cuartos de final de Carabao Cup, en As.com.",
-   "enlace": "https://as.com/futbol/internacional/liverpool-bournemouth-en-directo-carabao-cup-hoy-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:50:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XSJNGPH5AFKIJLZUGOJC3ZCAMU.jpg?auth=7d0b4355065e39111683138035cb6dcfc2cb9f843559b1acbaf12c4b516f4323",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arosa - Atlético de Madrid, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/arosa-atletico-de-madrid-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:48:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V6YOXVGISBJY7LOFHEOAPYG7BY.jpg?auth=9b8e7a227d15eaf6020a50c2cd40179019db5e0de9d9aa5e5c3349c7767d33cc",
-   "calor": 11.5,
+   "titulo": "Javier Aguirre sobre el Valencia: \"no hemos hecho nada aún\"",
+   "resumen": "El técnico mexicano ha conseguido buenos resultados con Valencia para ponerlo a cuatro puntos de distancia de los lugares de descenso en LaLiga.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17642953/javier-aguirre-valencia-no-hemos-hecho-nada-aun",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:20:05.000Z",
+   "imagen": null,
+   "calor": 9.8,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "CONCACAF tendrá hasta siete plazas para el Mundial 2030",
+   "resumen": "FIFA anunció que la confederación donde se encuentra México tendrá seis plazas directas a la próxima Copa del Mundo y una más se podría sumar a través del repechaje",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/16279797/mundial-2030-concacaf-mexico-anuncia-tendra-seis-siete-plazas-directas-repechaje",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:18:35.000Z",
+   "imagen": null,
+   "calor": 13.8,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cuántas plazas tendrá cada confederación para el Mundial 2030?",
+   "resumen": "El Consejo de la FIFA confirmó la distribución de plazas para el Mundial 2030, que ya tiene 6 clasificados.",
+   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17646587/mundial-2030-fifa-confirmo-las-plazas-para-cada-continente",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:18:35.000Z",
+   "imagen": null,
+   "calor": 17.8,
+   "medios": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Baskonia vs. Barcelona de Euroliga",
+   "resumen": "El Baskonia consigue la victoria en el Fernando Buesa tras un final de infarto. Duarte fue el máximo anotador de los locales.",
+   "enlace": "https://as.com/videos/euroliga/resumen-del-baskonia-vs-barcelona-de-euroliga-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:16:34.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Rayo Majadahonda vs Osasuna, dieciseisavos de final Copa del Rey 26-27",
+   "resumen": "Locura en Majadahonda. Cayó Osasuna en un ejercicio de esfuerzo impresionante de los locales. Se medirán a uno de los grandes del fútbol español. Dura derrota para los de Arrasate.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-rayo-majadahonda-vs-osasuna-dieciseisavos-de-final-copa-del-rey-26-27-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:16:07.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
+   "calor": 15.2,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic: “Fue un partido muy extraño y difícil de jugar”",
+   "resumen": "El técnico azulgrana lamentó los errores ofensivos y reconoció que su equipo estuvo más nervioso durante la segunda mitad del encuentro.",
+   "enlace": "https://as.com/baloncesto/euroliga/sekulic-fue-un-partido-muy-extrano-y-dificil-de-jugar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:15:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
+   "calor": 7.2
   },
   {
    "deporte": "baloncesto",
@@ -79,10 +133,121 @@ window.DATOS = {
    "resumen": "El Baskonia remontó al Barça y se llevó la victoria gracias a un Joksimovic decisivo en los últimos instantes del partido.",
    "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T21:35:25.000Z",
+   "fecha": "2026-12-16T22:11:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WW3EMVKBXVNMHD5IJHB3KFA2LA.jpg?auth=459f1d8f6134d31c5ca5e6ae896009e8a1dcb4e8ac9cdf7b2eec9fb7a63f83bb",
-   "calor": 11.4,
+   "calor": 11.2,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Osasuna, décimo Primera que cae",
+   "resumen": "El Rayo Majadahonda se suma a la rebelión de los modestos en un partido que sonroja a los navarros y siembra dudas en el proyecto de Arrasate.",
+   "enlace": "https://as.com/futbol/el-rayo-majadahonda-elimina-a-osasuna-y-hace-historia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:07:26.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Respira Jorginho: cuatro meses de sanción por dopaje",
+   "resumen": "El centrocampista italiano de Flamengo deberá estar apartado de los terrenos de juego después de haber sido castigado por el uso de un diurético.",
+   "enlace": "https://as.com/futbol/internacional/respira-jorginho-cuatro-meses-de-sancion-por-dopaje-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:06:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2TQF76OGBKIPPBNYZPLMZ7EBI.jpg?auth=541355bfd2d76df177b92f4a8b397e59b2e59b6779fe150809df53dfbbc20b9f",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El santo fue Hugo Duro",
+   "resumen": "El instinto del delantero clasifica al Valencia para los octavos de final ante un Sant Andreu que vendió cara su piel.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-santo-fue-hugo-duro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:06:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/46KDOCOTIJP4VPWDOLA7B3534Q.jpg?auth=272cbcb6ce30842c58544bedf4445c8d68186e54a72711f163234f6832227489",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Víctor Muñoz pone a Anfield en pie",
+   "resumen": "Iraola ganó a su exequipo, el Bournemouth, con más problemas de lo esperado después de que los suyos se pusieran 4-0 por delante a falta de media hora. Muñoz condujo al Liverpool a las semifinales de…",
+   "enlace": "https://as.com/futbol/internacional/munoz-devuelve-la-sonrisa-a-iraola-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:05:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250452_220727_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Van Beck rescata al Tenerife en Roma",
+   "resumen": "La Laguna perdía por 11, pero el escolta anotó 13 puntos en la recta final para darle el noveno triunfo europeo a su equipo.",
+   "enlace": "https://as.com/baloncesto/eurocup/van-beck-rescata-al-tenerife-en-roma-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:04:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al mal césped, buena cantera",
+   "resumen": "El póker de Arnau Ortiz y el debut de Jorge Castillo alegran la goleada del Atlético en A Lomba. La Copa es el torneo de la ilusión.",
+   "enlace": "https://as.com/opinion/al-mal-cesped-buena-cantera-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:01:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OEYN63S3O5M2ZMTELR5MVFUG5I.jpg?auth=31dbf6a0f30f977c7af8e0a1e8aa4f7399352a8ee92336ff8e3ed171020889e4",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Márquez a Quintana, varios destacados deportistas dicen adiós",
+   "resumen": "El futbolista Christian Eriksen y los basquetbolistas Chris Paul y Dwight Howard figuran entre los deportistas más destacados que se retiraron en 2026.",
+   "enlace": "https://listindiario.com/el-deporte/olimpismo/20261216/marquez-quintana-destacados-deportistas-dicen-adios_934037.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T21:59:38.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b2308cce88f1.webp",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Athenea rinde Roma, pero el Madrid se queda sin carambola",
+   "resumen": "Doblete y partidazo de la extremo cántabra para el primer triunfo de las blancas en territorio italiano. Primera vez que pasan a eliminatorias invictas.",
+   "enlace": "https://as.com/futbol/athenea-rinde-roma-pero-el-madrid-se-queda-sin-carambola-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:59:32.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250467_224102_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Baskonia de Perasovic sigue en racha",
+   "resumen": "Por contra, el Barcelona de Sekulic sigue dejando destellos de irregularidad y se mete en problemas. Sexta derrota consecutiva culé en Europa.",
+   "enlace": "https://as.com/baloncesto/euroliga/el-baskonia-de-perasovic-sigue-en-racha-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:54:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA otorgaría franquicias en Las Vegas y Seattle",
+   "resumen": "Se espera que la NBA adjudique los equipos de expansión de Las Vegas y a Seattle tras una reunón virtual de la Junta de Gobernadores.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648136/expansion-las-vegas-seattle",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T21:41:46.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Hapoel no da opción al Burgos",
+   "resumen": "El San Pablo aguantó el primer cuarto (20-19), pero después encajó un parcial de 54-33.",
+   "enlace": "https://as.com/baloncesto/eurocup/el-hapoel-no-da-opcion-al-burgos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T21:28:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
+   "calor": 6.8
   },
   {
    "deporte": "boxeo",
@@ -92,17 +257,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Muy feo y totalmente innecesario: eres de Primera y celebras así el gol que elimina a un equipo de Primera RFEF",
-   "resumen": "Aramburu marcó el 1-2 que remontaba el partido contra el Reus y, aunque pudiera haber recibido improperios de la grada, no fue nada edificante por parte del venezolano festejar el gol así.",
-   "enlace": "https://as.com/futbol/videos/muy-feo-y-totalmente-innecesario-eres-de-primera-y-celebras-asi-el-gol-que-elimina-a-un-equipo-de-primera-rfef-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:10:49.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250436_210739_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +267,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -122,17 +277,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un futbolista de Boca Juniors pasó por el quirófano en plenas vacaciones y peligra su arranque de temporada",
-   "resumen": "El defensor resolvió mediante una cirugía la pubalgia que lo aquejó durante meses y su presencia en los primeros compromisos oficiales de 2027 quedó en duda",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/un-futbolista-de-boca-juniors-paso-por-el-quirofano-en-plenas-vacaciones-y-peligra-su-arranque-de-temporada/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T20:52:12.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/3DBAERGZFJAOLB55BCYP5LDWD4.JPG?auth=2dd39dad1efad7f6d9130f08c5495bbf92aaabd1a20f9b30a3599910978b2359&smart=true&width=5222&height=2937",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "beisbol",
@@ -142,59 +287,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 10.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Orgullo de país",
-   "resumen": "La Gala del COE reconoció a la Selección de fútbol, la de gimnasia rítmica o leyendas como Manel Estiarte, que pidió que el waterpolo no quede fuera de los Juegos.",
-   "enlace": "https://as.com/masdeporte/orgullo-de-pais-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:16:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZXDH3JMWZJBDFA26KKJGQRS4F4.jpeg?auth=2f96c68b1292407113a5b3ec796bbf56b3a7fe60ed286e50fa67bad08744475a",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El vigente campeón de Copa impone su ley en Reus",
-   "resumen": "La Real Sociedad remontó en la segunda parte el tanto de Pol Fernández con goles de Óskarsson y Aramburu y avanza a octavos tras un partido serio.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-vigente-campeon-de-copa-impone-su-ley-en-reus-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:06:33.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250432_210051_still.0000001.jpg",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Castellón vuelve a pasar el rodillo en Copa",
-   "resumen": "El cuadro orellut elimina al Albacete con polémica y con un hombre menos. El doblete de Álvaro García, clave.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-castellon-vuelve-a-pasar-el-rodillo-en-copa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T20:02:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250431_205624_still.0000001.jpg",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aleñá se gusta en Montilivi",
-   "resumen": "El centrocampista anotó dos goles y llevó la manija del equipo de Quique Sánchez Flores para pasar de ronda con facilidad.",
-   "enlace": "https://as.com/futbol/copa_del_rey/alena-se-gusta-en-montilivi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T19:52:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250430_205334_still.0000001.jpg",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
-   "resumen": "El luso brilló en el triunfo del Al Nassr por 4 a 2 sobre el Al Feiha",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T19:50:47.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DQ2LOOPULZDGRN5AWZZKSHABNI.JPG?auth=198d1a4d2c7da5f890e12cef6ee4cd4f2275ca1f1f18dcf16a3364a65c67b02a&smart=true&width=3826&height=2654",
-   "calor": 10.5,
-   "medios": 2
+   "calor": 14.4,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -204,17 +298,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T19:28:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Batalla, más cerca de dar batalla",
-   "resumen": "El guardameta ha vuelto a trabajar en el césped de la Ciudad Deportiva, después de haber tenido que pasar por el quirófano por una fractura en la tibia.",
-   "enlace": "https://as.com/futbol/primera/batalla-mas-cerca-de-dar-batalla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T19:15:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZKZFGD4USFDYLNNUBTKVCZYSMM.jpeg?auth=3b7899e363afe1f43cb5bb837edb9661509e5ebe8e8b793163c18f4df7415b82",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "boxeo",
@@ -224,7 +308,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 13.9,
+   "calor": 13.4,
    "medios": 3
   },
   {
@@ -235,7 +319,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -245,7 +329,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
@@ -256,8 +340,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T17:55:13.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d01b63832.webp",
-   "calor": 13.5,
-   "medios": 3
+   "calor": 17.1,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -267,7 +351,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 5.3
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -277,78 +361,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:06:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Oficial: Shulga sale cedido del Madrid",
-   "resumen": "El Real Madrid ha alcanzado un acuerdo con uno de sus grandes rivales en la ACB, La Laguna Tenerife, para ceder allí a Max Shulga y que mejore prestaciones.",
-   "enlace": "https://as.com/baloncesto/acb/oficial-shulga-sale-cedido-del-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T15:26:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
-   "calor": 4.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Madrid no se atreve a salirse solo de la Euroliga",
-   "resumen": "La racha del París, el fichaje de Scariolo, la historia interminable entre el Real Madrid y la Euroliga y la NBA Europa... El baloncesto europeo no para.",
-   "enlace": "https://as.com/baloncesto/euroliga/cuanto-antes-mejor-el-madrid-esta-como-loco-por-la-nba-europa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T14:47:35.000Z",
-   "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
-   "calor": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Muere Jim Fox, uno de los NBA del Real Madrid",
-   "resumen": "Jim Fox, estadounidense que empezó su carrera profesional en el baloncesto en España con el Madrid, ha fallecido a los 83 años de edad.",
-   "enlace": "https://as.com/baloncesto/acb/muere-jim-fox-uno-de-los-nba-del-real-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T13:47:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
-   "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Una patada en los testículos desató una tensa pelea entre Nikola Jokic y Ja Morant en la NBA: ambos fueron expulsados",
-   "resumen": "El altercado ocurrió sobre el cierre del triunfo de los Denver Nuggets ante los Portland Trail Blazers por 120-111",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/una-patada-en-los-testiculos-desato-una-tensa-pelea-entre-nikola-jokic-y-ja-morant-en-la-nba-ambos-fueron-expulsados/",
+   "deporte": "futbol",
+   "titulo": "FIFA confirmó cómo repartirá las plazas entre las federaciones para el Mundial 2030 y anunció un cambio clave para clasificar al certamen",
+   "resumen": "Habrá 46 seleccionados que sellarán su boleto, incluidos los seis anfitriones, y dos que lo harán a través de un repechaje internacional",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/fifa-confirmo-como-repartira-las-plazas-entre-las-federaciones-para-el-mundial-2030-y-anuncio-un-cambio-clave-para-clasificar-al-certamen/",
    "fuente": "Infobae",
-   "fecha": "2026-12-16T13:26:06.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
-   "calor": 3.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Fiebre por el derbi gallego: sin entradas para el Obradoiro-Leyma",
-   "resumen": "El domingo los dos equipos gallegos se ven las caras por primera vez en Liga Endesa. Se agotaron todas las localidades y el Fontes do Sar estará hasta la bandera.",
-   "enlace": "https://as.com/baloncesto/acb/fiebre-por-el-derbi-gallego-sin-entradas-para-el-obradoiro-leyma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T12:35:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 2.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Real Madrid, en la encrucijada",
-   "resumen": "El club sigue sin considerar óptimo el plan de la Euroliga al margen de la vía NBA/FIBA y lo dejó claro en el ‘board’ de Barcelona. En enero llegarán pasos definitivos.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-real-madrid-en-la-encrucijada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T12:23:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 2.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Victor Wembanyama y Spurs remontan para vencer a los Cavaliers en la NBA",
-   "resumen": "James Harden anotó 24 puntos y Mitchell agregó 23 por los Cavaliers, que han perdido ocho de sus últimos nueve partidos y cinco seguidos en casa.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261216/victor-wembanyama-spurs-remontan-vencer-cavaliers-nba_933978.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T11:57:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 10.5,
-   "medios": 3
+   "fecha": "2026-12-16T16:36:30.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/LSTTMMCMBZC6PHYQAK5MCOFYMU.JPG?auth=a59476eee4e4046992c3d694a0ef999ad901fe7c0338c88a8df7aa4ea21d6ca2&smart=true&width=5993&height=3371",
+   "calor": 16.4,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -358,18 +382,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T11:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": 2.2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Abasaro: La Joya gana el primero de la serie final",
-   "resumen": "El Club Deportivo La Joya derrotó con pizarra de 85-75 a los vigentes campeones, Guerreros de Pueblo Arriba , en el primer partido de la Gran Final del XXV Torneo de Baloncesto Superior de Santiago…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final/3751140",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T10:25:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final-c97a5366-focus-0.12-0.11-400-300.jpg",
-   "calor": 7.8,
-   "medios": 2
+   "calor": 1.8
   },
   {
    "deporte": "boxeo",
@@ -401,6 +414,16 @@ window.DATOS = {
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
    "calor": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
+   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:42:51.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -505,16 +528,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Escogido realiza acto de entrega de anillos de campeones de la pasada campaña",
-   "resumen": "La sortija correspondiente a la corona 18 de los bicampeones nacionales fue recibida por directivos, peloteros, coaches y colaboradores en general del Escogido Baseball Club.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/escogido-realiza-acto-entrega-anillos-campeones-pasada-campana_933931.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T22:22:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg",
    "calor": 3.5
   },
   {
@@ -2392,8 +2405,8 @@ window.DATOS = {
    "fecha": "2026-12-16T23:00:00Z",
    "local": "Gigantes del Cibao",
    "visita": "Leones del Escogido",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:00 p. m."
   },
   {

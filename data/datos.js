@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T01:23:47.989Z",
+ "actualizado": "2026-12-16T01:25:58.635Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -454,7 +454,7 @@ window.DATOS = {
    "lc": 1,
    "vc": 2,
    "vivo": true,
-   "estado": "Mitad 7ª"
+   "estado": "Baja 7ª"
   },
   {
    "deporte": "beisbol",
@@ -463,7 +463,7 @@ window.DATOS = {
    "local": "Águilas Cibaeñas",
    "visita": "Estrellas Orientales",
    "lc": 0,
-   "vc": 3,
+   "vc": 4,
    "vivo": true,
    "estado": "Alta 6ª"
   },
@@ -476,7 +476,7 @@ window.DATOS = {
    "lc": 1,
    "vc": 1,
    "vivo": true,
-   "estado": "Mitad 6ª"
+   "estado": "Baja 6ª"
   },
   {
    "deporte": "baloncesto",
@@ -484,10 +484,10 @@ window.DATOS = {
    "fecha": "2026-12-16T01:00Z",
    "local": "Cavaliers",
    "visita": "Spurs",
-   "lc": 16,
+   "lc": 18,
    "vc": 15,
    "vivo": true,
-   "estado": "7:14 - 1st"
+   "estado": "6:29 - 1st"
   },
   {
    "deporte": "baloncesto",

@@ -1,7 +1,124 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T02:50:04.015Z",
+ "actualizado": "2026-12-16T04:51:41.802Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baskonia - Barcelona: horario, TV y cómo ver la Euroliga 2026-27",
+   "resumen": "Conoce el horario y cómo ver el partido de la jornada 17 de la Euroliga 2026-27 entre Kosner Baskonia y Barça. Este miércoles, 16 de diciembre, a las 20:30 horas.",
+   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-horario-tv-y-como-ver-la-euroliga-2026-27-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T04:22:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7ZOSYU72JNTHFP7P2PHXB3MNU.jpg?auth=c30231a62128afe8bfe522fd4234136baac15502e65105a004c5678f7734ff49"
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Buesa Arena tiene memoria",
+   "resumen": "El Baskonia, en su mejor momento de la temporada, recibe a un Barça bajo mínimos que en verano le quitó a Xevi Pujol y lo intentó con Paolo Galbiati.",
+   "enlace": "https://as.com/baloncesto/euroliga/el-buesa-arena-tiene-memoria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T04:19:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Autobús del Barcelona sufrió actos vandálicos",
+   "resumen": "Las ventanillas del autobús del Barcelona fueron destrozadas por aficionados del Real Zaragoza previo al partido de Copa del Rey",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645300/barcelona-autobus-vandalismo-copa-rey",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:55:19.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Vendió información de lesiones a apostadores",
+   "resumen": "Damon Jones, exentrenador asistente de la NBA, obtuvo información sobre lesiones de los Clippers y la vendió a apostadores.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17645371/damon-jones-informacion-apuestas",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:55:19.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dueño del Como sobre Nico Paz y Real Madrid",
+   "resumen": "El futuro del argentino de cara a la próxima temporada es incierto, ante un gran número de interesados en incorporarlo.",
+   "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17642453/como-nico-paz-dueno-real-madrid-derecho-recomprarlo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:55:19.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
+   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:42:51.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La revelación Vozinha luego de ser el arquero sensación del Mundial 2026: “Quisieron aprovecharse”",
+   "resumen": "El caboverdiano, que acaba de ser campeón con el Colo Colo, afirmó que prioriza su integridad ante quienes buscaron beneficios comerciales por el estallido de su popularidad",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-vozinha-luego-de-ser-el-arquero-sensacion-del-mundial-2026-quisieron-aprovecharse/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T03:24:03.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/THZQVCNGQ5DINHBTLX4AF5AOOA.jpg?auth=02117392856ba96c6b8574fe4c3f1f47692bc9a204f7e5d454116111b0c449cd&smart=true&width=1920&height=1080"
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Florial y Feliz lideran ofensiva, Licey se impone a los Toros en La Romana",
+   "resumen": "Estevan Florial encabezó la ofensiva azul al batear de 4-4 con tres carreras impulsadas y tres bases robadas, mientras que Angel Feliz conectó de 5-3 con dos dobles y dos remolcadas.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/florial-feliz-lideran-ofensiva-licey-impone-toros-romana_933977.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T03:14:43.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Por qué expulsaron a Cancelo en la Copa del Rey?",
+   "resumen": "El portugués recibió la tarjeta roja durante el partido ante Zaragoza.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17645086/barcelona-expulsion-joao-cancelo-copa-del-rey",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:13:50.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cancelo ofrece disculpas tras ser expulsado por burlarse del árbitro",
+   "resumen": "João Cancelo, jugador del Barcelona, pidió disculpas al entrenador Hansi Flick tras ser expulsado por hacer un gesto de \"gafas\" como burla de una decisión arbitral.",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645014/cancelo-barcelona-ofrece-disculpas",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:10:22.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Toronto FC sondea a Marcelo Flores de Tigres",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:09:20.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Con jonrones de Marmolejos y Polanco, el Escogido remonta y supera Gigantes",
+   "resumen": "Con un rally de cinco anotaciones en el octavo episodio, coronado por un cuadrangular de dos vueltas de Gregory Polanco, los Leones del Esco",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/jonrones-marmolejos-polanco-escogido-remonta-supera-gigantes_933976.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T03:04:51.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barcelona golea 3-0 al Zaragoza en la Copa del Rey",
+   "resumen": "El resultado fue antecedido por un incidente en que aficionados rivales atacaron con piedras y botellas el autobús del Barcelona.",
+   "enlace": "https://listindiario.com/el-deporte/20261215/barcelona-golea-3-0-zaragoza-copa-rey_933966.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T03:02:35.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ddfa6a57d.jpeg"
+  },
   {
    "deporte": "beisbol",
    "titulo": "Gregory Polanco siente que debió dar más en las Ligas Mayores",
@@ -12,6 +129,24 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg"
   },
   {
+   "deporte": "futbol",
+   "titulo": "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
+   "resumen": "El Barcelona no tuvo dificultades para superar al Real Zaragoza e instalarse en los Octavos de Final de la Copa del Rey que se jugarán en enero.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644374/barcelona-zaragoza-copa-rey-diecisaisavos-de-final-claves",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T02:17:58.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Huiqui y su origen: entre el campo, los camiones y el futbol",
+   "resumen": "Las raíces de Joel Huiqui y Cruz Azul son similares, con un fuerte vínculo con la cultura del esfuerzo y la clase trabajadora.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17645102/joel-huiqui-cruz-azul-origen-sinaloa-indigena-yoreme",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T01:35:17.000Z",
+   "imagen": null
+  },
+  {
    "deporte": "beisbol",
    "titulo": "La MLB responde",
    "resumen": "¿Qué ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores que actúan en el Caribe si alguno de ellos se ve af",
@@ -19,6 +154,42 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T01:20:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg"
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Joshua vs. Fury, 200 millones de dólares tirados a la basura",
+   "resumen": "El boxeo quedó golpeado con la pobre presentación de Joshua y Fury, Benavidez entra a la puja por el Estadio Azteca y Lara resucita a los 43 años.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17640469/anthony-joshua-vs-tyson-fury-200-millones-basura-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T01:14:32.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Diego Alonso, opción para reemplazar a Mohamed",
+   "resumen": "El equipo que participó en la Copa Intercontinental prioriza el contratar a un técnico que ya conozca la Liga Mx, por eso buscarían al uruguayo.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17643659/toluca-diego-alonso-principal-opcion-remplazar-mohamed",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T00:42:25.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Vladimir Guerrero Jr., un bate de US$500 millones en roster del Licey",
+   "resumen": "El pelotero de los 500 millones de dólares está cada vez más cerca de regresar al campeonato de béisbol dominicano , aunque todavía quedan aspectos por resolver antes de que Vladimir Guerrero Jr…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey/3750816",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T00:30:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.11-0.65-400-300.jpg"
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Los Gigantes apelan a más ofensiva para clasificar",
+   "resumen": "El primer equipo en sobrepasar la barrera de los 50 jonrones (llevan 52 ) en casi dos décadas apela a asegurar su clasificación con más palos. Luken Baker , la nueva contratación de los Gigantes…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar/3750718",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T00:15:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar-62305be1-focus-min0.13-0.39-400-300.jpg"
   },
   {
    "deporte": "futbol",
@@ -37,6 +208,33 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T23:32:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg"
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Licey recupera el paso con triunfo 8-2, Toros al borde de eliminación",
+   "resumen": "Después de cuatro derrotas , los Tigres del Licey encontraron alivio en La Romana con un triunfo 8-2 frente a los Toros del Este este martes en el Estadio Francisco Micheli , un resultado que acerca a…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion/3750805",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T23:32:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion-90ecaccc-focus-min0.12-0.57-400-300.jpg"
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Polanco y Marmolejos la sacan del parque y Leones vencen",
+   "resumen": "Con un rally de cinco anotaciones en el octavo episodio, coronado por un cuadrangular de dos vueltas de Gregory Polanco , los Leones del Escogido rompieron un empate para vencer 7-2 a los Gigantes del…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/lidom-polanco-y-marmolejos-la-sacan-del-parque-y-leones-vencen/3750781",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T23:27:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/lidom-polanco-y-marmolejos-la-sacan-del-parque-y-leones-vencen-7ac16a16-focus-0.11-0.67-400-300.jpg"
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Luciano y De la Cruz guían a las Estrellas a su sexto triunfo",
+   "resumen": "Con el poder de Marco Luciano y la solidez monticular de Oscar de la Cruz , las Estrellas Orientales superaron 4-1 a las Águilas Cibaeñas en el Estadio Cibao, para extender a seis su cadena de…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/luciano-y-de-la-cruz-guian-a-las-estrellas-a-su-sexto-triunfo/3750777",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-15T23:16:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg"
   },
   {
    "deporte": "futbol",
@@ -120,15 +318,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg"
   },
   {
-   "deporte": "futbol",
-   "titulo": "La sociedad de la niebla",
-   "resumen": "La conexión entre Cancelo y Gabriel Jesús resulta letal. El portugués acabó expulsado. Los catalanes superan una plaza exageradamente agresiva.",
-   "enlace": "https://as.com/futbol/copa_del_rey/la-sociedad-de-la-niebla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:22:17.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250045_224705_still.0000001.jpg"
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Leones del Escogido contratan al pitcher abridor Zach Plesac",
    "resumen": "El derecho trabajó este año en la American Association con el equipo Gary Southshore RailCats, donde tuvo efectividad de 2.40 en 15.0 innings que incluyeron 12 ponches y 0.80 de WHIP.",
@@ -136,33 +325,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T22:07:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Redención de Cherki… y del City",
-   "resumen": "Con tres asistencias, un gol y una actuación excelente, el atacante francés lideró al City hacia las semifinales de la Copa de la Liga. Los celestes golearon al Bradford City, de tercera división, con…",
-   "enlace": "https://as.com/futbol/internacional/redencion-de-cherki-y-del-city-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:02:54.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250040_221233_still.0000001.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
-   "resumen": "El ex delantero de Boca Juniors recordó la final de la Copa Libertadores 2018 y su enfrentamiento en cancha de Racing con su compañero",
-   "enlace": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15T21:47:22.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DEILAHVIV5HRTDYWB3CDNTD6J4.png?auth=ac11b68bbb819b3730a22dabf0d2718714fc9c46551e21dd3d4928a14314b24a&smart=true&width=2752&height=1536"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Manchester City golea 5-0 al Bradford y pasa a semis de la Copa",
-   "resumen": "El Manchester City se clasificó sin problemas este martes a semifinales de la Copa de la Liga inglesa tras golear 5-0 al Bradford , de la tercera categoría del fútbol inglés. Titular en un once…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa/3750703",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T21:47:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa-6b41069d-focus-0.24-0.5-400-300.jpg"
   },
   {
    "deporte": "baloncesto",
@@ -181,15 +343,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T21:39:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21b34c4628a.r_d.485-254-0.webp"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Barcelona cumple con autoridad en Zaragoza",
-   "resumen": "Sin sorpresas en el Ibercaja Estadio . El FC Barcelona pasó por encima del Real Zaragoza ( 3-0 ), este martes en dieciseisavos de Copa del Rey , una ronda en la que Villarreal y Málaga dijeron adiós…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-barcelona-cumple-con-autoridad-en-zaragoza/3750689",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T21:25:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-barcelona-cumple-con-autoridad-en-zaragoza-f5232266-focus-0.02-0.63-400-300.jpg"
   },
   {
    "deporte": "baloncesto",
@@ -217,51 +370,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T21:14:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Barça derrota al Jaén FS y recupera la segunda plaza",
-   "resumen": "Los de Javi Rodríguez superan al equipo andaluz y escalan un puesto en la tabla. El Palma, líder, a un paso de conquistar el Torneo Apertura.",
-   "enlace": "https://as.com/masdeporte/el-barca-derrota-al-jaen-fs-y-recupera-la-segunda-plaza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T21:06:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AYQWTVIUJFE3HDWTREC4LVDABU.jpg?auth=28ad9a7c39bfb15db4fc5b5c0249a1f75eb7d59f9f1c784248a80e3169641f0d"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Terré detiene, Bea Ortiz golea y España saborea la Superfinal",
-   "resumen": "La Selección lidera su grupo, a falta de medirse con Rusia, tras doblegar a la campeona del mundo, Grecia, con 11 paradas de la portera, y cuatro goles y tres asistencias de la capitana.",
-   "enlace": "https://as.com/masdeporte/terre-detiene-bea-ortiz-golea-y-espana-saborea-la-superfinal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:53:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIT7R5N5HZED5ILQJNW5LKR5ZE.webp?auth=083ceaffdba29369da22704b67eaa34e682a94721768c5fd06dae80e4621c7c6"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El autobús del Barcelona acaba con un par de lunas rotas",
-   "resumen": "Varios aficionados zaragocistas lanzaron objetos al autocar azulgrana a su llegada al Ibercaja Estadio. El Real Zaragoza ha condenado estos actos vandálicos.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-autobus-del-barcelona-acaba-con-un-par-de-lunas-rotas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:30:56.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249983_185744_still.0000001.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pellegrini: “Todo fue positivo”",
-   "resumen": "El técnico del Betis celebra el pase a los octavos de la Copa mientras Fidalgo muestra su felicidad: “Hay jugadores superlativos en mi posición”.",
-   "enlace": "https://as.com/futbol/copa_del_rey/pellegrini-todo-fue-positivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:30:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DMCVVFULVNJVP54KYEWJEL7HI.jpg?auth=c6cb121dabcabed9b223a5fbdb06503516d445a69287e52c1e66b9bb1220602b"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Europa en estado de Gràcia, el Málaga en desgracia",
-   "resumen": "Un gol de Khalid da el pase a octavos de final al Europa ante un Málaga que se sigue arrastrando por esos campos. Fiesta grande en el barrio de Gràcia.",
-   "enlace": "https://as.com/futbol/el-europa-en-estado-de-gracia-el-malaga-en-desgracia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:23:29.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250042_222900_still.0000001.jpg"
   },
   {
    "deporte": "beisbol",
@@ -318,105 +426,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3RHGRDVJ7FIZJEIC4IQKLMZR5I.jpg?auth=d8c23da36fe25e427bbd336efdc308ed33cbb36e1078cf6d546855517747539f"
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Guerrero Jr. ya juega en la liga paralela y entra al roster del Licey",
-   "resumen": "El debut de Vladimir Guerrero Jr. con los Tigres del Licey en la actual temporada 2026-27 de la Lidom parece cuestión de días —o incluso de horas—, luego de que la propia organización azul divulgara…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/guerrero-jr-ya-juega-en-la-liga-paralela-y-entra-al-roster-del-licey/3750330",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T15:38:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/guerrero-jr-ya-juega-en-la-liga-paralela-y-su-debut-es-inminente-4701bb44-focus-0-0-400-300.jpg"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "La sabermetría, una epistemología del deporte",
-   "resumen": "La sabermetría nació de una pregunta sencilla: ¿qué sabemos del béisbol y con cuánta certeza? Bill James y quienes lo siguieron propusieron",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/sabermetria-epistemologia-deporte_933827.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T12:57:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2025/10/12/68ec2dcc4da1f.jpeg"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Oficial: Dain Dainja jugará en el Barça",
-   "resumen": "El equipo azulgrana ya tiene su decimotercer fichaje, una necesidad dados los problemas en un juego interior que está sin Josh Nebo y Yoan Makoundou.",
-   "enlace": "https://as.com/baloncesto/acb/oficial-dain-dainja-jugara-en-el-barca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T12:31:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQURYRDRG5A7DHVSQLWWBKTL5Y.jpg?auth=1ef150a5d35b3dbb8ffec2d2105ae1c436eb6388cffbd57563c26067d52f66e5"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Scariolo, rumbo a Israel",
-   "resumen": "El ex seleccionador nacional viajará el viernes para cerrar los últimos flecos de su contrato con el Hapoel. El anuncio de su nombramiento como entrenador podría ser oficial domingo o lunes.",
-   "enlace": "https://as.com/baloncesto/euroliga/scariolo-rumbo-a-israel-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T12:09:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VUVERZORCZMZ3JTS2UVZML4MMI.jpg?auth=63034fece69592dc1e698341a4f393d41deb6f028dafd095f6142bd45023e448"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Bridges anota 30, Towns 17 con 13 rebotes y Knicks vencen a los Rockets",
-   "resumen": "Fue apenas la segunda victoria en ocho partidos para los Knicks después de que los campeones defensores de la NBA arrancaron con marca de 12-6.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/bridges-anota-30-towns-17-13-rebotes-knicks-vencen-rockets_933822.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T11:21:56.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2122a9084a2.webp"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Sindicato de Peloteros MLB exigiría respeto a contratos de jugadores lesionados en Lidom",
-   "resumen": "La respuesta viene dada a Listín Diario ante la presencia de jugadores relevantes actuando en Lidom, el paro que vive la MLB actualmente y la pregunta de qué pasaría con los contratos de algunos de…",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/sindicato-peloteros-mlb-exigiria-respeto-contratos-jugadores-lesionados-lidom_933813.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T10:27:56.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21161901c3b.jpeg"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Estrellas, al round robin sin presión",
-   "resumen": "\"El béisbol no se trata de ser mejor que los demás, sino ser mejor de lo que fuiste ayer\" Ken Griffey Jr. “ Las Estrellas se clasificaron para la serie semifinal , logrado con una mezcla de efectivo…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/15/lidom-estrellas-al-round-robin-sin-presion/3749636",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T05:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-estrellas-al-round-robin-sin-presion-d9c9096b-focus-min0.11-0.61-400-300.jpg"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Tres miniseries cruciales abren el último tramo de Lidom",
-   "resumen": "La Liga Dominicana de Béisbol (Lidom) reanudará este martes su calendario de competencia con apenas siete partidos por disputar en la serie",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/tres-miniseries-cruciales-abren-ultimo-tramo-lidom_933814.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T04:00:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/14/6b20a47e97509.jpeg"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "El Licey VIP Lounge , encuentro de amigos entre tragos y buen béisbol",
-   "resumen": "El nuevo espacio inaugurado en el actual torneo por el club Atlético Licey recibe a más de 200 personas diario y tiene vendidas por todo el evento",
-   "enlace": "https://listindiario.com/el-deporte/20261214/licey-vip-lounge-encuentro-amigos-tragos-buen-beisbol_933817.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T02:32:42.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/14/6b20a5d2152b9.jpeg"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Las canciones de los peloteros de Lidom: motivación, identidad y más",
-   "resumen": "Cuando suenan los saxofones de El lápiz , de Los Hermanos Rosario , el estadio Quisqueya ya sabe quién viene al plato. Bonifacio , el protagonista de la canción , es también el apellido del número 64…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/las-canciones-de-los-peloteros-de-lidom-motivacion-identidad-y-mas/3742354",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/07/swing-mas-lento-los-bateadores-de-lidom-sus-canciones-y-su-impacto-65414344-focus-0.08-0.47-400-300.jpg"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Estrellas llegan a playoffs vía dominio a la mejor ofensiva",
-   "resumen": "El Escogido de la temporada 1998-99 atropellada por el huracán Georges y que se jugó sin los equipos del Este ganó los 20 partidos frente al los modestos Gigantes, un curso donde los duartianos…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/estrellas-llegan-a-playoffs-via-dominio-a-la-mejor-ofensiva/3749540",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T00:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/pasaje-a-playoffs-via-dominio-completo-a-la-mejor-ofensiva-a548a624-focus-0.08-0.49-400-300.jpg"
-  },
-  {
    "deporte": "boxeo",
    "titulo": "La increíble pelea de boxeo en vivo entre Oscar Ruggeri y Federico Bulos: “El Cabezón es una bestia”",
    "resumen": "Como anticipo de la cuarta edición de Párense de Manos, Luquita Rodríguez y su equipo aparecieron en los estudios del programa F90 y le dieron el marco a un combate inesperado",
@@ -454,6 +463,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910115",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-16T01:00Z",
+   "titulo": "Victor Wembanyama anota 39 y los Spurs vencen a los Cavaliers",
+   "entradilla": "Los Spurs derrotaron 117-113 a los Cavaliers el martes 15 de diciembre en el Rocket Arena.",
+   "parrafos": [
+    "Por los Spurs, Victor Wembanyama fue el máximo anotador con 39 puntos y 12 rebotes y Stephon Castle repartió 14 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Spurs lo ganaron 31-25.",
+    "En los Cavaliers, James Harden fue el máximo anotador con 24 puntos y Jarrett Allen capturó 12 rebotes.",
+    "Los Spurs quedan con récord de 22-5; los Cavaliers, con 10-16."
+   ],
+   "marcador": {
+    "visita": "Spurs",
+    "vc": 117,
+    "local": "Cavaliers",
+    "lc": 113
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Spurs",
+      34,
+      31,
+      24,
+      28,
+      117
+     ],
+     [
+      "Cavaliers",
+      34,
+      25,
+      28,
+      26,
+      113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-lidom-851533",
    "tipo": "cronica",
@@ -2048,13 +2107,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-16T04:00Z",
+   "local": "Trail Blazers",
+   "visita": "Nuggets",
+   "lc": 31,
+   "vc": 39,
+   "vivo": true,
+   "estado": "8:13 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-16T01:00Z",
    "local": "Cavaliers",
    "visita": "Spurs",
-   "lc": 73,
-   "vc": 69,
-   "vivo": true,
-   "estado": "7:10 - 3rd"
+   "lc": 113,
+   "vc": 117,
+   "estado": "Final",
+   "cid": "c-nba-401910115"
   },
   {
    "deporte": "beisbol",
@@ -2088,127 +2158,6 @@ window.DATOS = {
    "vc": 2,
    "estado": "Final",
    "cid": "c-lidom-851472"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T03:00Z",
-   "local": "Lakers",
-   "visita": "Pelicans",
-   "lc": 111,
-   "vc": 103,
-   "estado": "Final",
-   "cid": "c-nba-401910114"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T02:00Z",
-   "local": "Suns",
-   "visita": "Hawks",
-   "lc": 124,
-   "vc": 106,
-   "estado": "Final",
-   "cid": "c-nba-401910112"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T02:00Z",
-   "local": "Jazz",
-   "visita": "Timberwolves",
-   "lc": 115,
-   "vc": 119,
-   "estado": "Final",
-   "cid": "c-nba-401910113"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T01:30Z",
-   "local": "Rockets",
-   "visita": "Knicks",
-   "lc": 107,
-   "vc": 113,
-   "estado": "Final",
-   "cid": "c-nba-401910111"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T01:00Z",
-   "local": "Bulls",
-   "visita": "Heat",
-   "lc": 120,
-   "vc": 125,
-   "estado": "Final",
-   "cid": "c-nba-401910108"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T01:00Z",
-   "local": "Mavericks",
-   "visita": "Bucks",
-   "lc": 119,
-   "vc": 104,
-   "estado": "Final",
-   "cid": "c-nba-401910109"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T01:00Z",
-   "local": "Grizzlies",
-   "visita": "Warriors",
-   "lc": 135,
-   "vc": 129,
-   "estado": "Final",
-   "cid": "c-nba-401910110"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T00:30Z",
-   "local": "Celtics",
-   "visita": "Wizards",
-   "lc": 134,
-   "vc": 103,
-   "estado": "Final",
-   "cid": "c-nba-401910107"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T00:00Z",
-   "local": "Hornets",
-   "visita": "Raptors",
-   "lc": 110,
-   "vc": 99,
-   "estado": "Final",
-   "cid": "c-nba-401910104"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T00:00Z",
-   "local": "Pistons",
-   "visita": "Nets",
-   "lc": 106,
-   "vc": 108,
-   "estado": "Final",
-   "cid": "c-nba-401910105"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T00:00Z",
-   "local": "Magic",
-   "visita": "76ers",
-   "lc": 133,
-   "vc": 101,
-   "estado": "Final",
-   "cid": "c-nba-401910106"
   },
   {
    "deporte": "futbol",
@@ -2301,89 +2250,162 @@ window.DATOS = {
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
-   "fecha": "2026-12-12T23:30:00Z",
-   "local": "Toros del Este",
-   "visita": "Estrellas Orientales",
-   "lc": 6,
-   "vc": 9,
-   "estado": "Final",
-   "cid": "c-lidom-851420"
+   "fecha": "2026-12-16T23:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Leones del Escogido",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
   },
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
-   "fecha": "2026-12-12T22:00:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Gigantes del Cibao",
-   "lc": 8,
-   "vc": 6,
-   "estado": "Final",
-   "cid": "c-lidom-851547"
+   "fecha": "2026-12-16T23:30:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Águilas Cibaeñas",
+   "lc": null,
+   "vc": null,
+   "estado": "7:30 p. m."
   },
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
-   "fecha": "2026-12-12T20:00:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Tigres del Licey",
-   "lc": 7,
-   "vc": 6,
-   "estado": "Final",
-   "cid": "c-lidom-851467"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T20:00Z",
-   "local": "Betis",
-   "visita": "Racing",
-   "lc": 1,
-   "vc": 1,
-   "estado": "Final",
-   "cid": "c-laliga-401882775"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T17:30Z",
-   "local": "Málaga",
-   "visita": "Barcelona",
-   "lc": 0,
-   "vc": 6,
-   "estado": "Final",
-   "cid": "c-laliga-401882770"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T15:15Z",
-   "local": "Villarreal",
-   "visita": "Rayo",
-   "lc": 2,
-   "vc": 0,
-   "estado": "Final",
-   "cid": "c-laliga-401882767"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T13:00Z",
-   "local": "Levante",
-   "visita": "Alavés",
-   "lc": 3,
-   "vc": 3,
-   "estado": "Final",
-   "cid": "c-laliga-401882771"
+   "fecha": "2026-12-16T23:30:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Toros del Este",
+   "lc": null,
+   "vc": null,
+   "estado": "7:30 p. m."
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-16T04:00Z",
-   "local": "Trail Blazers",
-   "visita": "Nuggets",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Celtics",
+   "visita": "Wizards",
    "lc": null,
    "vc": null,
-   "estado": "12:00 a. m."
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Hornets",
+   "visita": "Clippers",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Pistons",
+   "visita": "Suns",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Pacers",
+   "visita": "Warriors",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Magic",
+   "visita": "Cavaliers",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:30Z",
+   "local": "Nets",
+   "visita": "Mavericks",
+   "lc": null,
+   "vc": null,
+   "estado": "8:30 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:30Z",
+   "local": "Raptors",
+   "visita": "Spurs",
+   "lc": null,
+   "vc": null,
+   "estado": "8:30 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Bulls",
+   "visita": "Jazz",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Grizzlies",
+   "visita": "Heat",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Pelicans",
+   "visita": "Knicks",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Thunder",
+   "visita": "Kings",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:30Z",
+   "local": "Rockets",
+   "visita": "Bucks",
+   "lc": null,
+   "vc": null,
+   "estado": "9:30 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T02:30Z",
+   "local": "Timberwolves",
+   "visita": "Lakers",
+   "lc": null,
+   "vc": null,
+   "estado": "10:30 p. m."
   }
  ],
  "posiciones": {
@@ -2710,13 +2732,6 @@ window.DATOS = {
        "7.5"
       ],
       [
-       "Cleveland Cavaliers",
-       10,
-       15,
-       ".400",
-       "7.5"
-      ],
-      [
        "Chicago Bulls",
        10,
        15,
@@ -2729,6 +2744,13 @@ window.DATOS = {
        15,
        ".400",
        "7.5"
+      ],
+      [
+       "Cleveland Cavaliers",
+       10,
+       16,
+       ".385",
+       "8"
       ],
       [
        "Brooklyn Nets",
@@ -2765,9 +2787,9 @@ window.DATOS = {
      "filas": [
       [
        "San Antonio Spurs",
-       21,
+       22,
        5,
-       ".808",
+       ".815",
        "-"
       ],
       [
@@ -2775,98 +2797,98 @@ window.DATOS = {
        19,
        6,
        ".760",
-       "1.5"
+       "2"
       ],
       [
        "Minnesota Timberwolves",
        20,
        7,
        ".741",
-       "1.5"
+       "2"
       ],
       [
        "Houston Rockets",
        19,
        7,
        ".731",
-       "2"
+       "2.5"
       ],
       [
        "Memphis Grizzlies",
        18,
        9,
        ".667",
-       "3.5"
+       "4"
       ],
       [
        "Portland Trail Blazers",
        15,
        10,
        ".600",
-       "5.5"
+       "6"
       ],
       [
        "Dallas Mavericks",
        14,
        10,
        ".583",
-       "6"
+       "6.5"
       ],
       [
        "Denver Nuggets",
        13,
        10,
        ".565",
-       "6.5"
+       "7"
       ],
       [
        "Golden State Warriors",
        14,
        11,
        ".560",
-       "6.5"
+       "7"
       ],
       [
        "Oklahoma City Thunder",
        13,
        12,
        ".520",
-       "7.5"
+       "8"
       ],
       [
        "Phoenix Suns",
        11,
        14,
        ".440",
-       "9.5"
+       "10"
       ],
       [
        "New Orleans Pelicans",
        8,
        19,
        ".296",
-       "13.5"
+       "14"
       ],
       [
        "Utah Jazz",
        7,
        20,
        ".259",
-       "14.5"
+       "15"
       ],
       [
        "LA Clippers",
        5,
        19,
        ".208",
-       "15"
+       "15.5"
       ],
       [
        "Sacramento Kings",
        3,
        21,
        ".125",
-       "17"
+       "17.5"
       ]
      ]
     }

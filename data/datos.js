@@ -1,7 +1,88 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T09:02:20.492Z",
+ "actualizado": "2026-12-16T10:32:59.420Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "CaixaBank acerca la emoción del baloncesto a más de 3.500 personas vulnerables en su Grada Solidaria",
+   "resumen": "La entidad financiera ha organizado una veintena de Gradas Solidarias entre 2025 y 2026 en distintas ciudades de la geografía española.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/caixabank-acerca-la-emocion-del-baloncesto-a-mas-de-3500-personas-vulnerables-en-su-grada-solidaria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T10:23:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bellingham pega un subidón",
+   "resumen": "El inglés eleva su valor hasta los 200 millones y ya es el tercero a nivel mundial. Mbappé mantiene el tipo y Vinicius se desploma.",
+   "enlace": "https://as.com/futbol/primera/bellingham-pega-un-subidon-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T10:20:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QBFU3OFDUNFQZGLHOD7K4XHNVY.jpg?auth=5ad21ea68857c28d565bc8ff99e342d3837025ca342c673c2b692fadf5588ef5"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En directo, El Bar: Flick quiere obrar su gran obra",
+   "resumen": "Sique Rodríguez y el resto de expertos de la Cadena SER analizan la ronda de dieciseisavos de final de Copa del Rey, con el primer triunfo del Barça en Zaragoza (0-3). Real Madrid y Atlético, entran…",
+   "enlace": "https://as.com/futbol/videos/en-directo-el-bar-flick-quiere-obrar-su-gran-obra-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T09:51:34.000Z",
+   "imagen": "https://www.youtube.com/watch?v=_t5PceuSZI4"
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "El Joshua - Fury lo vio ‘media España’",
+   "resumen": "Joshua ganó en los puntos uno de los combates que más expectación creó a los aficionados del boxeo. La pelea fue seguida por millones de espectadores.",
+   "enlace": "https://as.com/masdeporte/polideportivo/el-joshua-fury-lo-vio-media-espana-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T09:40:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Negra sombra sobre la unidad B",
+   "resumen": "El Atlético afronta un partido trampa en su peor momento. Día para rotar... pero con miedo a hacerlo. Hjulmand, fichaje más caro, lleva 17 de los últimos 360 minutos.",
+   "enlace": "https://as.com/futbol/copa_del_rey/negra-sombra-sobre-la-unidad-b-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T09:28:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DUSHVU2RRNRDE4UMB45MAVQLE.jpg?auth=669e84307fc0ea97ff4971559203872bd6aefc83c0c5a45fbb8004322961633d"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lunin, Voloshyn... y Kravets: renovado",
+   "resumen": "El Madrid acuerda un nuevo contrato hasta 2028 con el prometedor portero de 16 años. Nacido en Madrid, es internacional con Ucrania Sub-16. Comenzó jugando como extremo.",
+   "enlace": "https://as.com/futbol/mas_futbol/lunin-voloshyn-y-kravets-renovado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T09:25:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3CZLQNM3JFBHBJPIATKSTLJOE.jpeg?auth=04c53e8c223468422b57e07de537a97590280d29194e1a41cce91c8a5b4ffa07"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mamelodi Sundowns: la rebelión contra el norte de África",
+   "resumen": "El equipo sudafricano se llevó la última Champions del continente tras nueve temporadas en las que Egipto, Túnez y Marruecos arrasaron. Eliminó a Palmeiras en la semifinal de la Intercontinental.",
+   "enlace": "https://as.com/futbol/internacional/mamelodi-sundowns-la-rebelion-contra-el-norte-de-africa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T09:22:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFRHT4RPDZK3HNZ2G4SOASUJ3Q.jpg?auth=089d989e4ca23eeb86d82cfa1d09770bc3192d0ea3c7b32e808813813e1d8609"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La profecía de Fran González",
+   "resumen": "El héroe del Sevilla en Cartagonova: “Llevaba 4 años sin parar un penalti, pero le decía a mis amigos que el día que lo lograra iba a ser importante”. El Madrid conserva control sobre él.",
+   "enlace": "https://as.com/futbol/primera/la-profecia-de-fran-gonzalez-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T09:22:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QM4CXJQOF5LYLC2L2A26ANOGKQ.jpg?auth=a9341978dc2de0d2f24d1b3b01a0724a42d46e585d376324426e24a041f4daf7"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Manu González adelanta a Diego Conde",
+   "resumen": "El portero canterano debutó con nota con el primer equipo en la Copa del Rey, torneo que hasta ahora había sido propiedad del meta cedido por el Villarreal",
+   "enlace": "https://as.com/futbol/manu-gonzalez-adelanta-a-diego-conde-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T08:34:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FT2W74A3EFESLJP46XY6XNL45Y.jpg?auth=25d577e97d92e267f51f98909a74dc2279223e45b3409f784f93e3f350092f76"
+  },
   {
    "deporte": "boxeo",
    "titulo": "La polémica Imane Khelif también gana y domina en su primer combate de boxeo profesional",
@@ -19,15 +100,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ERX3HCEGEFI23HCI5OX7AKP72Y.jpg?auth=0dc7087350ec54cc12f01dbb51c56c70ed306c9c7f2f61a7b16a372eb61de88e"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Gabriel Jesus lleva nueve goles, ¿te gustaría darle más minutos?“: la contestación de Flick va a salir en todos los informativos",
-   "resumen": "El entrenador alemán del Barça dio este pequeño ‘zasca’ a un periodista por su pregunta, aunque luego matizó sus palabras y dejó una respuesta más reflexiva.",
-   "enlace": "https://as.com/futbol/videos/gabriel-jesus-lleva-nueve-goles-te-gustaria-darle-mas-minutos-la-contestacion-de-flick-va-a-salir-en-todos-los-informativos-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T07:28:42.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250125_072427_still.0000001.jpg"
   },
   {
    "deporte": "futbol",
@@ -64,6 +136,15 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T05:22:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOEKPZR2AZMVZOP3YQSP4ZNVZU.jpg?auth=35f96050bc56c5e5c383cd63a5ac3c49bc4d36796268b3985a1efa9fdb7cd2eb"
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Estrellas Orientales brillan en su aniversario 116",
+   "resumen": "\"Es difícil vencer a una persona que nunca se rinde.\" Babe Ruth “ Las Estrellas Orientales , con sede en San Pedro de Macorís , celebran desde ayer el 116 aniversario de su fundación, el 15 de…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/16/estrellas-orientales-brillan-en-su-aniversario-116/3750729",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T05:00:00.000Z",
+   "imagen": null
   },
   {
    "deporte": "baloncesto",
@@ -162,34 +243,7 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/mateu-mision-en-turin-gustavo-varela-y-sorloth-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T00:46:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TENVYZQA25MZVI4HFR665ACQB4.jpg?auth=1bad19bc900724bfbd7ea738df2c4797e16aeb96aedc526c983fae50bec93d8a"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Vilagarcía de Arousa, ¿el origen del fútbol en España?",
-   "resumen": "Según diversas investigaciones, el primer partido en territorio nacional se jugó en la localidad pontevedresa por marineros ingleses. Este miércoles llega allí el Atlético para jugar contra el Arosa…",
-   "enlace": "https://as.com/futbol/copa_del_rey/vilagarcia-de-arousa-el-origen-del-futbol-en-espana-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T00:45:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NELBFR5NNFMS7EARL7RYJY73HE.jpg?auth=0c1aebf110e05874e061aea34f7bb1ab7a4ead87c9a0f882bbbc1272b2fc3f8c"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Xavi Jaime: “Los valores de Oyarzabal como jugador y persona son un ejemplo”",
-   "resumen": "El capitán del Reus afronta ilusionado el duelo copero ante el vigente campeón, la Real Sociedad, tras agotar las entradas, y sueña con dar la campanada.",
-   "enlace": "https://as.com/futbol/copa_del_rey/xavi-jaime-los-valores-de-oyarzabal-como-jugador-y-persona-son-un-ejemplo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T00:43:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EPHTKQD62ZHLXDXBS4AEWA5PS4.jpeg?auth=97a8f6fff17db4f7bb7d07bb47a07031b6e5a2d29d41ae413282bd8692cc9048"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Geli: “Este partido es muy especial para mí”",
-   "resumen": "La eliminatoria entre Alavés y Girona desata la nostalgia del exalbiazul, ahora presidente del conjunto de Montilivi.",
-   "enlace": "https://as.com/futbol/copa_del_rey/geli-este-partido-es-muy-especial-para-mi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T00:41:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALCZ37SIKBC5RBP5R6KO75SFJE.jpeg?auth=20ed289d18574ab476f814078ee5fedff38e46523d9d6f679c621a81ec974532"
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RXPKQG4MAVN4RL464QQIRLWIWY.jpg?auth=4b8cb2708234307058aa054b2c85db3f9a8fe5ea2eefaa71a4f097e8df01bfd0"
   },
   {
    "deporte": "beisbol",
@@ -208,15 +262,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar-62305be1-focus-min0.13-0.39-400-300.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Iñigo: “Cuando se produce esto año tras año seguramente haya un patrón de conducta”",
-   "resumen": "El técnico del Villarreal ofreció sus impresiones después del batacazo de su equipo, en Copa del Rey, contra el Antequera.",
-   "enlace": "https://as.com/futbol/inigo-cuando-se-produce-esto-ano-tras-ano-seguramente-haya-un-patron-de-conducta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T23:33:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6WRYSBUZDZIE7K73DXHLDL4DNI.jpg?auth=02a1effaf76be467b5db0cacf48abaf45036685c8cef14e4d0403744828c8064"
   },
   {
    "deporte": "baloncesto",
@@ -255,15 +300,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg"
   },
   {
-   "deporte": "futbol",
-   "titulo": "Ni fútbol ni retirada",
-   "resumen": "Se cumple un año del último partido oficial que jugó Sergio Ramos con el Rayados de Monterrey. El jugador no deja de trabajar.",
-   "enlace": "https://as.com/futbol/primera/ni-futbol-ni-retirada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T23:09:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WL3TRHMY4VDD7CUTYKAKFVYIH4.jpg?auth=0c14f1bc0420e038a4ac098c4c17c6a0f52ba054c826dc5af243de2a75a0a195"
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Demasiado Bahçesehir en Manresa",
    "resumen": "Los turcos ya ganaban por 18 al descanso (26-44). La reacción del tercer cuarto (23-11), insuficiente.",
@@ -271,15 +307,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T23:09:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6X4LU5QKIBBS3DE2MGJBUK63EI.JPG?auth=703f8cae0ddad70667ff12d09bf25ed695afe8d9ca20bf41f58f232bcf106c41"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "García Plaza: “Hay que dar valor a esto”",
-   "resumen": "El técnico del Sevilla destaca la importancia del pase a octavos, halaga a Fran González y teme por Peque: “Creemos que puede ser algo serio”.",
-   "enlace": "https://as.com/futbol/copa_del_rey/garcia-plaza-hay-que-dar-valor-a-esto-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T23:07:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VLFOX35E6RJXRB7UDN7ZNM6R4Y.jpg?auth=5df72b335c718a0b4ee5df66c8b81507c463f3c2f285d91cb49aecfffa8b379d"
   },
   {
    "deporte": "baloncesto",
@@ -406,24 +433,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T19:16:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2190ff6d45d.webp"
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "El Licey aceita su ofensiva con Guerrero Jr. y retorno de Alcántara",
-   "resumen": "Los Tigres del Licey ejecutaron este martes una profunda reestructuración en su roster semanal al anunciar la activación de siete jugadores , encabezados por el estelar toletero de Grandes Ligas…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/el-licey-aceita-su-ofensiva-con-guerrero-jr-y-retorno-de-alcantara/3750399",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T16:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/el-licey-aceita-su-ofensiva-con-guerrero-jr-y-retorno-de-alcantara-a0f2a287-focus-0-0-400-300.jpg"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Yabusele reclama su anillo de la NBA",
-   "resumen": "El francés confía en ser reconocido como campeón de los Knicks tras contribuir indirectamente al histórico título.",
-   "enlace": "https://as.com/baloncesto/nba/yabusele-reclama-su-anillo-de-la-nba-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T15:59:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3RHGRDVJ7FIZJEIC4IQKLMZR5I.jpg?auth=d8c23da36fe25e427bbd336efdc308ed33cbb36e1078cf6d546855517747539f"
   },
   {
    "deporte": "boxeo",

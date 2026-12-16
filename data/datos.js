@@ -1,47 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T17:47:03.301Z",
+ "actualizado": "2026-12-16T18:57:39.563Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "PSG - Mamelodi Sundowns, en directo: final Copa Intercontinental de la FIFA, hoy en vivo",
+   "titulo": "Arosa - Atlético de Madrid, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
    "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/psg-mamelodi-sundowns-en-directo-final-copa-intercontinental-de-la-fifa-hoy-en-vivo-f202612-d/",
+   "enlace": "https://as.com/futbol/arosa-atletico-de-madrid-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T17:46:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SPX7CCNMUJNZDAPLSKHMUNUYXQ.jpg?auth=408d76f3a313adba3c6330e40b392140c59dfe268047ca0b30c20bf8c7b523d3",
-   "calor": 11.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al Fayha - Al Nassr, en directo: Saudi Pro League, en vivo hoy",
-   "resumen": "Sigue en directo, en vivo y online, el Al Fayha contra Al Nassr, correspondiente a la jornada 16 de la Saudi Pro League, a través de AS.com.",
-   "enlace": "https://as.com/futbol/internacional/al-fayha-al-nassr-en-directo-saudi-pro-league-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T17:45:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZPAMCD7E2RI25DYJMHA3U34ZS4.jpg?auth=db3a2988f0d11687fe97b2b4c22d2571ba2acc9c13ac38a9aff16a2ebb5f1d68",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "PSG le gana 1-0 al Mamelodi Sundowns por la final de la Copa Intercontinental",
-   "resumen": "El combinado francés se impone al elenco sudafricano gracias a un gol de Ferrán Torres",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/psg-se-enfrenta-a-mamelodi-sundowns-por-la-final-de-la-copa-intercontinental/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T17:45:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/N5NP7ZLSXZBQFA3H2MLUBGERPU.JPG?auth=5084ff022f00ee2daaa0be3668cbeccf5df993d4f29cb5ea97eb960ec4397f81&smart=true&width=1690&height=1168",
+   "fecha": "2026-12-16T18:56:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QSUJEHH4UVA3XDL7ML5CCX4GQ4.jpg?auth=b9634554723ca4fbb37e04211aea854ec3ce7a826be7f43c8bc65487b33a0fd5",
    "calor": 15.5,
    "medios": 3
   },
   {
    "deporte": "futbol",
-   "titulo": "Castellón - Albacete, en directo: Copa del Rey, hoy en vivo",
-   "resumen": "Sigue en vivo y en directo el Castellón - Albacete, partido correspondiente a los dieciseisavos de final de la Copa del Rey.",
-   "enlace": "https://as.com/futbol/copa_del_rey/castellon-albacete-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "titulo": "Girona - Alavés, en directo: Copa del Rey, en vivo hoy",
+   "resumen": "Sigue el Girona vs Alavés, hoy en vivo y en directo online, partido de dieciseisavos de la Copa del Rey, a través de AS.com.",
+   "enlace": "https://as.com/futbol/copa_del_rey/girona-alaves-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T17:45:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDY2URZKLRHQXEQ7NRZORBYXTI.jpg?auth=5d6a78d85cccdebd88a58723135eca552eb838fd3b350363668019e6e9a3942b",
+   "fecha": "2026-12-16T18:56:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GLXK5ACGSNJL7BWKKUFVNEAHCM.jpg?auth=daab5f8bb0b129172fb6177a0a314b8c106c70569ee1e323aa4001096601eb91",
    "calor": 7.5
   },
   {
@@ -50,19 +29,200 @@ window.DATOS = {
    "resumen": "Sigue en directo el Reus FC Reddis - Real Sociedad, partido correspondiente a los dieciseisavos de final de la Copa del Rey que se juega hoy en el Estadio Municipal de Reus.",
    "enlace": "https://as.com/futbol/copa_del_rey/reus-fc-reddis-real-sociedad-en-directo-dieciseisavos-de-la-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T17:45:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5ARX7G3S65LRHLCUV2SAP5ZPXE.jpg?auth=b754d3349d2ce196491f1115fee683287692c0f48324358a9d86c671316eee6a",
+   "fecha": "2026-12-16T18:55:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5LH5TAGIXNLT5AW5YWPMJOBDRA.jpg?auth=de7151d1dccaa04d8ab0f6b2f96c8448487a24207b6816a7a40f179577e1c3e4",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Castellón - Albacete, en directo: Copa del Rey, hoy en vivo",
+   "resumen": "Sigue en vivo y en directo el Castellón - Albacete, partido correspondiente a los dieciseisavos de final de la Copa del Rey.",
+   "enlace": "https://as.com/futbol/copa_del_rey/castellon-albacete-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T18:53:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDY2URZKLRHQXEQ7NRZORBYXTI.jpg?auth=5d6a78d85cccdebd88a58723135eca552eb838fd3b350363668019e6e9a3942b",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Girona - Alavés, en directo: Copa del Rey, en vivo hoy",
-   "resumen": "Sigue el Girona vs Alavés, hoy en vivo y en directo online, partido de dieciseisavos de la Copa del Rey, a través de AS.com.",
-   "enlace": "https://as.com/futbol/copa_del_rey/girona-alaves-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/",
+   "titulo": "Javier Aguirre sobre el Valencia: \"no hemos hecho nada aún\"",
+   "resumen": "El técnico mexicano ha conseguido buenos resultados con Valencia para ponerlo a cuatro puntos de distancia de los lugares de descenso en LaLiga.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17642953/javier-aguirre-valencia-no-hemos-hecho-nada-aun",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:52:46.000Z",
+   "imagen": null,
+   "calor": 10,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Chivas recibe oferta por Brian Gutiérrez del NY Red Bulls",
+   "resumen": "Chivas analiza la oferta para dejar salir a un futbolista que fue clave en la final contra Cruz Azul, del Apertura 2026.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17646689/chivas-brian-gutierrez-recibe-oferta-new-york-red-bulls",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:51:22.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jorge Ruvalcaba cerca de convertirse refuerzo del Toluca",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:51:22.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "CONCACAF tendrá hasta siete plazas para el Mundial 2030",
+   "resumen": "FIFA anunció que la confederación donde se encuentra México tendrá seis plazas directas a la próxima Copa del Mundo y una más se podría sumar a través del repechaje",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/16279797/mundial-2030-concacaf-mexico-anuncia-tendra-seis-siete-plazas-directas-repechaje",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:48:27.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cuántas plazas tendrá cada confederación para el Mundial 2030?",
+   "resumen": "El Consejo de la FIFA confirmó la distribución de plazas para el Mundial 2030, que ya tiene 6 clasificados.",
+   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17646587/mundial-2030-fifa-confirmo-las-plazas-para-cada-continente",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:48:27.000Z",
+   "imagen": null,
+   "calor": 17.9,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "PSG volvió a conquistar el mundo: bicampeón de la Intercontinental",
+   "resumen": "El equipo de Luis Enrique se impuso en la final disputada en Doha con goles de Ferran y Quentin Ndjantou. Así, el conjunto parisino revalidó el título conseguido en 2025 ante Flamengo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17640695/psg-vs-mamelodi-sundowns-en-vivo-final-copa-intercontinental",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:42:31.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cristiano Ronaldo, doblete, está a 9 de los mil",
+   "resumen": "El portugués fue decisivo en la victoria 4-2 ante Al-Fayha y llegó a los 991 goles en su carrera. Está a solo nueve de alcanzar una cifra histórica.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17647325/cristiano-ronaldo-marco-un-doblete-con-al-nassr-y-esta-muy-de-cerca-1000-goles",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:40:31.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi y Cucurella qué se dijeron en la final 2026",
+   "resumen": "El rosarino intentó provocar la expulsión del español, pero el árbitro Slavko Vincic hizo caso omiso.",
+   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17645730/messi-cucurella-mundial-2026-que-se-dijeron-disputa",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:40:31.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Autobús del Barcelona sufrió actos vandálicos",
+   "resumen": "Las ventanillas del autobús del Barcelona fueron destrozadas por aficionados del Real Zaragoza previo al partido de Copa del Rey",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645300/barcelona-autobus-vandalismo-copa-rey",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:40:31.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Vendió información de lesiones a apostadores",
+   "resumen": "Damon Jones, exentrenador asistente de la NBA, obtuvo información sobre lesiones de los Clippers y la vendió a apostadores.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17645371/damon-jones-informacion-apuestas",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:40:31.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dueño del Como sobre Nico Paz y Real Madrid",
+   "resumen": "El futuro del argentino de cara a la próxima temporada es incierto, ante un gran número de interesados en incorporarlo.",
+   "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17642453/como-nico-paz-dueno-real-madrid-derecho-recomprarlo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:40:31.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Posibilidades en la Champions femenina: clasificados, eliminados y más",
+   "resumen": "De cara a la última jornada a disputarse de forma simultánea el miércoles 16 de diciembre conoce el panorama de los equipos rumbo a la fase de eliminación directa.",
+   "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17643065/uefa-womens-champions-league-ultima-jornada-posibilidades-clasificados",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T18:40:19.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Polémica por el nocaut de Imane Khelif, la boxeadora que generó un debate en los Juegos Olímpicos por su género: “Ira, tristeza e injusticia”",
+   "resumen": "La boxeadora que dio de qué hablar tras ganar el oro en 2024 se impuso ante la francesa Elsa Hemat en un combate profesional",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/polemica-por-el-nocaut-de-imane-khelif-la-boxeadora-que-genero-un-debate-en-los-juegos-olimpicos-por-su-genero-ira-tristeza-e-injusticia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T18:38:55.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baskonia – Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la decimoséptima jornada de la Euroliga, entre el Baskonia y el Barcelona hoy, a las 20:30, en As.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T17:45:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFNQBBIGPFB6TDZ3Y4OZ733CUA.jpg?auth=e1850bdb3aaab0ad80e3e4da45c2c72f3e48f8eca28e3800fcdb32a32d02bb7d",
-   "calor": 7.5
+   "fecha": "2026-12-16T18:36:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4CFHDK4DJRMUPCPRTEYRZQNI6A.jpg?auth=a54e04872d36a00687819008123f3e10d3fb4d1384a2f8b319cf514054c589a4",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Oficial: Nemanja Nedovic, al Unicaja",
+   "resumen": "El escolta serbio, de 35 años y que lleva seis meses sin competir, regresa al conjunto malagueño ocho años y medio después de su marcha. Firma hasta final de temporada.",
+   "enlace": "https://as.com/baloncesto/oficial-nemanja-nedovic-al-unicaja-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T18:31:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Fanáticos creen importante el tope salarial en las Grandes Ligas, según sondeo",
+   "resumen": "La encuesta de Ipsos Sports consultó a más de 1.000 adultos de Estados Unidos, incluidos aproximadamente 300 aficionados al béisbol, poco después de que comenzara el cierre patronal.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/fanaticos-creen-importante-tope-salarial-grandes-ligas-sondeo_934010.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T18:15:46.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
+   "calor": 19.2,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FIFA rechaza plan de un Mundial 2030 de 64 equipos: serán 48 con cupos acordados",
+   "resumen": "El consejo rector de la FIFA se reunió el jueves en Doha y acordó las cuotas continentales para un torneo de 48 equipos en 2030.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261216/fifa-rechaza-plan-mundial-2030-64-equipos-seran-48-cupos-acordados_934007.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T17:55:13.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d01b63832.webp",
+   "calor": 19,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -72,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -82,27 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:06:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¡Otro de Ferran para ser Campeón del Mundo: golazo!",
-   "resumen": "El jugador del PSG debloqueó una primera parte mala con esta diana que suena a definitiva para que el equipo francés se lleve la Copa Intercontinental.",
-   "enlace": "https://as.com/futbol/videos/otro-gol-de-ferran-para-ser-campeon-del-mundo-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T16:54:01.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250342_165318_still.0000001.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Huijsen, adiós hasta enero",
-   "resumen": "Sufre un esguince en el ligamento lateral externo de la rodilla derecha. No estará ni en Ávila, ni en A Coruña. Su regreso se espera ante el Getafe, en el primer partido del 2027.",
-   "enlace": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T16:52:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CZP75626AJHBVD3SO5SDRYHTDI.JPG?auth=f257a59567315b5f81545ab3e79ad4846a3aaba1f82b3d5c75601f1cc87afa71",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -112,39 +252,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T16:36:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/LSTTMMCMBZC6PHYQAK5MCOFYMU.JPG?auth=a59476eee4e4046992c3d694a0ef999ad901fe7c0338c88a8df7aa4ea21d6ca2&smart=true&width=5993&height=3371",
-   "calor": 10.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oficial: Mundial con 48 equipos... ¡y ya hay 6 clasificadas!",
-   "resumen": "La FIFA hizo oficiales los cupos de cada Confederación para el torneo. España, igual que Marruecos y Portugal, está clasificada. También las tres sudamericanas de los partidos inaugurales. Se amplía…",
-   "enlace": "https://as.com/futbol/internacional/oficial-mundial-con-48-equipos-y-ya-hay-6-clasificadas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T16:35:07.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250332_163743_still.0000001.jpg",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Maxi Moralez reveló el diálogo sobre Racing que derivó en un tenso cruce con Rodrigo De Paul y Lionel Messi",
-   "resumen": "El mediocampista de New York City FC recortó su altercado con los campeones del mundo en un enfrentamiento ante Inter Miami",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/maxi-moralez-revelo-el-dialogo-sobre-racing-que-derivo-en-un-tenso-cruce-con-rodrigo-de-paul-y-lionel-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T16:09:44.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WU77BVR2YJDHVEVQ5BGCBFXFNU.JPG?auth=77eba1874506e29343489861213ae9fa0703eb81f203a3d71b1821f499ee5887&smart=true&width=4499&height=2999",
-   "calor": 10.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Monchi: “El penalti de Puado me dejó un móvil nuevo; lo rompí”",
-   "resumen": "El director general deportivo del Espanyol se muestra “optimista” con Sarabia, admite que abordarán fichajes, y alguna salida, en enero pero no espera una venta indeseada.",
-   "enlace": "https://as.com/futbol/primera/monchi-el-penalti-de-puado-me-dejo-un-movil-nuevo-lo-rompi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T15:57:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQ6DDRD2PNJCTCRCUDS4Z54NXY.jpg?auth=48c9d7ff5d3c3565b65a3649e26a63f482ebba113105c1da1886af758c9a9fea",
-   "calor": 6.6
+   "calor": 18.3,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -154,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T15:26:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -164,39 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:47:35.000Z",
    "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La decisión de Boca Juniors con los futbolistas que vuelven de los préstamos en otros clubes",
-   "resumen": "Riquelme y Arruabarrena definen la conformación del plantel xeneize de cara al 2027",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-decision-de-boca-juniors-con-los-futbolistas-que-vuelven-de-los-prestamos-en-otros-clubes/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T14:41:07.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/4OMO7LCG6ZGU7CL5PPHM7Y2JFI.jpg?auth=2794830e2a928480da5b0c5c74e0507d23833dd1736d3f96e9119fa9987385b3&smart=true&width=1920&height=1080",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tebas: “Si sigue Infantino, la final del Mundial no se va a jugar en España”",
-   "resumen": "El presidente de LaLiga habló sobre las últimas polémicas en la Federación, con la sombra de Rubiales, y también los conflictos con el Real Madrid.",
-   "enlace": "https://as.com/futbol/primera/tebas-si-sigue-infantino-la-final-del-mundial-no-se-va-a-jugar-en-espana-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T14:40:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FILPLXYH2ZFKLNJTUFGG4T6H5U.jpg?auth=9231bf9cd58a91ab68b1db8e38ce86b5fcbb0bb87767b066a94518005a304525",
-   "calor": 9.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La plantilla del Málaga se enteró por las redes sociales del fichaje de Paco López",
-   "resumen": "Einar Galilea desveló tras la eliminación copera ante el Europa cómo conocieron los futbolistas la llegada del nuevo entrenador, que ya ha tomado las riendas del equipo.",
-   "enlace": "https://as.com/futbol/primera/la-plantilla-del-malaga-se-entero-por-las-redes-sociales-del-fichaje-de-paco-lopez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T14:32:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5J4ZLF6LDJNFJFODU4KZZJVK4E.jpg?auth=dd6d7cdc1d787609fe78a7d4fdf57a71e6f08e5cccc279e88bb19b2356292679",
-   "calor": 9.9,
-   "medios": 2
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +283,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:47:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
-   "calor": 5.5
+   "calor": 8.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -216,7 +294,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T13:26:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
-   "calor": 5.3
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:35:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -236,7 +314,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:23:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 4.8
+   "calor": 8.2,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +325,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T11:57:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 12.6,
+   "calor": 12,
    "medios": 3
   },
   {
@@ -257,7 +336,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T11:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -267,8 +346,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T10:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final-c97a5366-focus-0.12-0.11-400-300.jpg",
-   "calor": 13.8,
-   "medios": 3
+   "calor": 9.2,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -278,7 +357,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:23:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "boxeo",
@@ -288,7 +367,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 3.4
+   "calor": 6.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -298,7 +378,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T09:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas-674b0dd8-focus-0-0-400-300.jpg",
-   "calor": 7.3,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -309,8 +389,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 10.8,
-   "medios": 3
+   "calor": 14.2,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -323,25 +403,14 @@ window.DATOS = {
    "calor": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Cleveland tenía un plan; Wembanyama, otro",
-   "resumen": "Los Cavs casi se levantan a lo grande ante los Spurs, pero un final estratosférico del francés les deja con la miel en los labios.",
-   "enlace": "https://as.com/baloncesto/nba/cleveland-tenia-un-plan-wembanyama-otro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T04:52:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Buesa Arena tiene memoria",
-   "resumen": "El Baskonia, en su mejor momento de la temporada, recibe a un Barça bajo mínimos que en verano le quitó a Xevi Pujol y lo intentó con Paolo Galbiati.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-buesa-arena-tiene-memoria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T04:19:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 1.5
+   "deporte": "beisbol",
+   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
+   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T03:42:51.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -379,12 +448,23 @@ window.DATOS = {
   {
    "deporte": "beisbol",
    "titulo": "La MLB responde",
-   "resumen": "¿Qué ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores que actúan en el Caribe si alguno de ellos se ve af",
+   "resumen": "Lo que ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/mlb-responde_933968.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T01:20:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
    "calor": 1.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Joshua vs. Fury, 200 millones de dólares tirados a la basura",
+   "resumen": "El boxeo quedó golpeado con la pobre presentación de Joshua y Fury, Benavidez entra a la puja por el Estadio Azteca y Lara resucita a los 43 años.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17640469/anthony-joshua-vs-tyson-fury-200-millones-basura-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T01:14:32.000Z",
+   "imagen": null,
+   "calor": 8,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -395,17 +475,6 @@ window.DATOS = {
    "fecha": "2026-12-16T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Víctor Wenbanyama acaba con los Cleveland Cavaliers",
-   "resumen": "El astro Victor Wembanyama se despertó en el segundo tiempo y protagonizó una deslumbrante exhibición anotadora este martes, para que los San Antonio Spurs vencieran 117-111 a los Cleveland Cavaliers…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/nba-victor-wenbanyama-acaba-con-los-cleveland-cavaliers/3751161",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T00:50:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/nba-victor-wenbanyama-acaba-con-los-cleveland-cavaliers-ba64b683-focus-0.29-0.49-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -470,27 +539,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Leones del Escogido contratan al pitcher abridor Zach Plesac",
-   "resumen": "El derecho trabajó este año en la American Association con el equipo Gary Southshore RailCats, donde tuvo efectividad de 2.40 en 15.0 innings que incluyeron 12 ponches y 0.80 de WHIP.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/leones-escogido-contratan-pitcher-abridor-zach-plesac_933926.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T22:07:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Béisbol, golf y karate entre disciplinas se juegan su presencia en olimpíadas 2032",
-   "resumen": "La edición australiana contará en total con 47 disciplinas —definidas como deportes que requieren una instalación específica.",
-   "enlace": "https://listindiario.com/el-deporte/olimpismo/20261215/beisbol-golf-karate-disciplinas-juegan-presencia-olimpiadas-2032_933914.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T21:39:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21b34c4628a.r_d.485-254-0.webp",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Tras la controversia por su género, Imane Khelif gana en su debut",
    "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat , en su primer…",
@@ -498,8 +546,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T21:14:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -520,8 +568,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-13T15:14:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/13/6b1eab5b1504e.webp",
-   "calor": 3.5,
-   "medios": 3
+   "calor": 7.5,
+   "medios": 4
   }
  ],
  "cronicas": [
@@ -3533,12 +3581,12 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      24,
-      32.166668,
-      12.375,
-      3.25,
-      1.4583334,
-      3.6666667
+      25,
+      32.44,
+      12.36,
+      3.16,
+      1.48,
+      3.52
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -3581,16 +3629,6 @@ window.DATOS = {
       0.65217394
      ],
      [
-      "Jamal Murray",
-      "Nuggets",
-      22,
-      25.863636,
-      4.4545455,
-      5.2727275,
-      1.3181819,
-      1
-     ],
-     [
       "Cooper Flagg",
       "Mavericks",
       23,
@@ -3601,14 +3639,14 @@ window.DATOS = {
       0.9130435
      ],
      [
-      "Donovan Mitchell",
-      "Cavaliers",
-      24,
-      25.625,
-      4.4583335,
-      5.125,
-      1.5,
-      0.45833334
+      "Jamal Murray",
+      "Nuggets",
+      23,
+      25.608696,
+      4.347826,
+      5.130435,
+      1.3043479,
+      1
      ],
      [
       "Darius Acuff Jr.",
@@ -3619,6 +3657,16 @@ window.DATOS = {
       6.8333335,
       0.8333333,
       0.25
+     ],
+     [
+      "Donovan Mitchell",
+      "Cavaliers",
+      25,
+      25.52,
+      4.52,
+      5.2,
+      1.6,
+      0.44
      ],
      [
       "Jalen Brunson",

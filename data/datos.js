@@ -1,16 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T11:57:02.460Z",
+ "actualizado": "2026-12-16T13:11:23.023Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Fiebre por el derbi gallego: sin entradas para el Obradoiro-Leyma",
+   "resumen": "El domingo los dos equipos gallegos se ven las caras por primera vez en Liga Endesa. Se agotaron todas las localidades y el Fontes do Sar estará hasta la bandera.",
+   "enlace": "https://as.com/baloncesto/acb/fiebre-por-el-derbi-gallego-sin-entradas-para-el-obradoiro-leyma-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T12:35:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Real Madrid, en la encrucijada",
+   "resumen": "El club sigue sin considerar óptimo el plan de la Euroliga al margen de la vía NBA/FIBA y lo dejó claro en el ‘board’ de Barcelona. En enero llegarán pasos definitivos.",
+   "enlace": "https://as.com/baloncesto/euroliga/el-real-madrid-en-la-encrucijada-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T12:23:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "Histórico: Conmebol podría tener hasta ocho selecciones en el Mundial 2030",
-   "resumen": "El Consejo de la FIFA que realizó su reunión en Qatar acordó sumar media plaza más a la región. Habrá seis boletos directos y otros dos por Repechaje",
+   "resumen": "El Consejo de la FIFA, que realizó su reunión en Qatar, acordó sumar media plaza más a la región. Habrá seis boletos directos y otros dos por Repechaje",
    "enlace": "https://www.infobae.com/deportes/2026/12/16/historico-conmebol-podria-tener-hasta-ocho-selecciones-en-el-mundial-2030/",
    "fuente": "Infobae",
-   "fecha": "2026-12-16T11:53:09.000Z",
+   "fecha": "2026-12-16T12:19:25.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DEVO4QSLLVDELJPHSHD7N6ACHU.jpg?auth=044c199a87d7557ed0162ff753a868359ae6a9f4c7e537103faa296ddb4c5aad&smart=true&width=1920&height=1080",
-   "calor": 11.5,
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ni en 100 intentos adivinan lo que estaba haciendo Rodri antes del partido en el estadio del Zaragoza: viral total",
+   "resumen": "El medio ‘SportyTV’ captó esto sobre el césped del Ibercaja de Zaragoza cuando los futbolistas culés saltaron a ‘inspeccionar’ el césped.",
+   "enlace": "https://as.com/futbol/videos/rodri-se-hace-viral-en-la-previa-del-zaragoza-barca-por-esto-que-hace-no-lo-adivinan-en-100-intentos-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T12:04:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250222_120124_still.0000001.jpg",
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -19,10 +50,31 @@ window.DATOS = {
    "resumen": "Marc Cucurella habló del episodio que protagonizó con el capitán albiceleste en el que pudo haber sido expulsado",
    "enlace": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-de-una-figura-de-espana-sobre-el-dialogo-que-tuvo-con-messi-durante-una-de-las-jugadas-polemicas-en-la-final-del-mundial/",
    "fuente": "Infobae",
-   "fecha": "2026-12-16T11:42:36.000Z",
+   "fecha": "2026-12-16T11:57:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ITYMC25ZPJAUNCSVDOFEQHLK6U.JPG?auth=041f451eb7e8e928c1390ffe1be7686c340bf04a84536eb4b3f6353f6df6c642&smart=true&width=2498&height=1405",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Victor Wembanyama y Spurs remontan para vencer a los Cavaliers en la NBA",
+   "resumen": "James Harden anotó 24 puntos y Mitchell agregó 23 por los Cavaliers, que han perdido ocho de sus últimos nueve partidos y cinco seguidos en casa.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261216/victor-wembanyama-spurs-remontan-vencer-cavaliers-nba_933978.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T11:57:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
+   "calor": 10.9,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "CaixaBank acerca la emoción del baloncesto a más de 3.500 personas vulnerables en su Grada Solidaria",
+   "resumen": "La entidad financiera ha organizado una veintena de Gradas Solidarias entre 2025 y 2026 en distintas ciudades de la geografía española.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/caixabank-acerca-la-emocion-del-baloncesto-a-mas-de-3500-personas-vulnerables-en-su-grada-solidaria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T10:23:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -32,17 +84,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:20:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QBFU3OFDUNFQZGLHOD7K4XHNVY.jpg?auth=5ad21ea68857c28d565bc8ff99e342d3837025ca342c673c2b692fadf5588ef5",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En directo, El Bar: Flick quiere obrar su gran obra",
-   "resumen": "Sique Rodríguez y el resto de expertos de la Cadena SER analizan la ronda de dieciseisavos de final de Copa del Rey, con el primer triunfo del Barça en Zaragoza (0-3). Real Madrid y Atlético, entran…",
-   "enlace": "https://as.com/futbol/videos/en-directo-el-bar-flick-quiere-obrar-su-gran-obra-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T09:51:34.000Z",
-   "imagen": "https://www.youtube.com/watch?v=_t5PceuSZI4",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "boxeo",
@@ -52,7 +94,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 6.4
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -62,7 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:28:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DUSHVU2RRNRDE4UMB45MAVQLE.jpg?auth=669e84307fc0ea97ff4971559203872bd6aefc83c0c5a45fbb8004322961633d",
-   "calor": 6.3
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -72,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:25:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3CZLQNM3JFBHBJPIATKSTLJOE.jpeg?auth=04c53e8c223468422b57e07de537a97590280d29194e1a41cce91c8a5b4ffa07",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -82,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:22:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFRHT4RPDZK3HNZ2G4SOASUJ3Q.jpg?auth=089d989e4ca23eeb86d82cfa1d09770bc3192d0ea3c7b32e808813813e1d8609",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -92,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:22:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QM4CXJQOF5LYLC2L2A26ANOGKQ.jpg?auth=a9341978dc2de0d2f24d1b3b01a0724a42d46e585d376324426e24a041f4daf7",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -102,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:34:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FT2W74A3EFESLJP46XY6XNL45Y.jpg?auth=25d577e97d92e267f51f98909a74dc2279223e45b3409f784f93e3f350092f76",
-   "calor": 5.8
+   "calor": 5.2
   },
   {
    "deporte": "boxeo",
@@ -112,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 13.7,
+   "calor": 13.1,
    "medios": 3
   },
   {
@@ -123,7 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ERX3HCEGEFI23HCI5OX7AKP72Y.jpg?auth=0dc7087350ec54cc12f01dbb51c56c70ed306c9c7f2f61a7b16a372eb61de88e",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -133,7 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T07:22:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTVRALUT4JEHNC65DQMPL6AMCA.jpg?auth=97148de26d9eb2359cdfe92cf207e90c2ff76ffbc2a08641aa4430b20608eb49",
-   "calor": 5.2
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -143,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T06:17:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5Y3EXLJVNIRBHLERYCRXOKLCU.jpg?auth=2fdc4f5c4e62281039e7481ace64580e9c77dda755d15b49095176627dbe9882",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -153,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T05:24:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA5XGY3C7JFGPG7ESHNPY4V5V4.jpg?auth=ee2767a42e8a611c32b9fd6e6d7c37d2ee6d1ff9a68bf19a99a8c4d25a6cfc45",
-   "calor": 4.2
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -163,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T05:22:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOEKPZR2AZMVZOP3YQSP4ZNVZU.jpg?auth=35f96050bc56c5e5c383cd63a5ac3c49bc4d36796268b3985a1efa9fdb7cd2eb",
-   "calor": 4.2
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -173,7 +215,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -183,17 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:52:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
-   "calor": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Baskonia - Barcelona: horario, TV y cómo ver la Euroliga 2026-27",
-   "resumen": "Conoce el horario y cómo ver el partido de la jornada 17 de la Euroliga 2026-27 entre Kosner Baskonia y Barça. Este miércoles, 16 de diciembre, a las 20:30 horas.",
-   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-horario-tv-y-como-ver-la-euroliga-2026-27-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T04:22:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7ZOSYU72JNTHFP7P2PHXB3MNU.jpg?auth=c30231a62128afe8bfe522fd4234136baac15502e65105a004c5678f7734ff49",
-   "calor": 3.7
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:19:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 3.7
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -213,7 +245,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T03:24:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/THZQVCNGQ5DINHBTLX4AF5AOOA.jpg?auth=02117392856ba96c6b8574fe4c3f1f47692bc9a204f7e5d454116111b0c449cd&smart=true&width=1920&height=1080",
-   "calor": 3.2
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -223,18 +255,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:14:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
-   "calor": 9.1,
+   "calor": 8.5,
    "medios": 2
   },
   {
    "deporte": "beisbol",
    "titulo": "Con jonrones de Marmolejos y Polanco, el Escogido remonta y supera Gigantes",
-   "resumen": "Con un rally de cinco anotaciones en el octavo episodio, coronado por un cuadrangular de dos vueltas de Gregory Polanco, los Leones del Esco",
+   "resumen": "Tras el partido, los bicampeones nacionales mejoran su récord a 24-20, mientras que los cibaeños se colocan con 20-24",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/jonrones-marmolejos-polanco-escogido-remonta-supera-gigantes_933976.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:04:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
-   "calor": 9.1,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -245,7 +277,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T02:24:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
-   "calor": 6.7,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -256,7 +288,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T01:20:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
-   "calor": 2.2
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -266,7 +298,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -276,7 +308,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T00:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.11-0.65-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -286,7 +318,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar-62305be1-focus-min0.13-0.39-400-300.jpg",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -342,7 +374,7 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Pedro Martínez: “Hoy hemos hecho una mala actuación”",
+   "titulo": "Martínez: “Hoy hemos hecho una mala actuación”",
    "resumen": "El técnico madridista lamentó el mal arranque del encuentro, aunque destacó la reacción final y evitó hacer lecturas alarmistas.",
    "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-hoy-hemos-hecho-una-mala-actuacion-f202612-n/",
    "fuente": "AS",
@@ -358,6 +390,16 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T22:48:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6",
+   "calor": 1.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Real Madrid – Bayern, Euroliga 26/27 resumen y resultado (99-100)",
+   "resumen": "El Madrid remontó varias veces, llegó con opciones al final, pero un fallo de Campazzo en el último segundo dejó la victoria en manos del Bayern.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-bayern-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T22:39:18.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UKX45ZV4DNPWPBMCZI5GEBZVN4.jpg?auth=75422aa441723ec6619112130fd5d56266b969f9bab9190bb7473b93bd7bb78e",
    "calor": 1.5
   },
   {
@@ -422,16 +464,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Valencia Basket - Dubái, en directo: Euroliga, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/baloncesto/euroliga/valencia-basket-dubai-en-directo-euroliga-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T21:18:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VNBKABCMJNM4XJESWVEAYQXYMM.jpg?auth=1f6762054c80c489fb12c7732cfcabd7d05778f5cc3127ce682523c2990bcefc",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Tras la controversia por su género, Imane Khelif gana en su debut",
    "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat , en su primer…",
@@ -462,37 +494,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21933aa19ba.webp",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resultados Euroliga, jornada 17: horarios, TV, partidos y clasificación",
-   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 17. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
-   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-17-horarios-tv-partidos-y-clasificacion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T19:23:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Brunson, tras llevar a Knicks a primer título desde 1973, gana el atleta del año de AP",
-   "resumen": "Brunson se convirtió en apenas el sexto jugador de la NBA en ganar el galardón que se entrega anualmente desde 1931.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/brunson-llevar-knicks-primer-titulo-1973-gana-atleta-ano-ap_933886.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T19:16:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2190ff6d45d.webp",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Yabusele reclama su anillo de la NBA",
-   "resumen": "El francés confía en ser reconocido como campeón de los Knicks tras contribuir indirectamente al histórico título.",
-   "enlace": "https://as.com/baloncesto/nba/yabusele-reclama-su-anillo-de-la-nba-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T15:59:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3RHGRDVJ7FIZJEIC4IQKLMZR5I.jpg?auth=d8c23da36fe25e427bbd336efdc308ed33cbb36e1078cf6d546855517747539f",
-   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -3526,12 +3527,12 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      24,
-      32.166668,
-      12.375,
-      3.25,
-      1.4583334,
-      3.6666667
+      25,
+      32.44,
+      12.36,
+      3.16,
+      1.48,
+      3.52
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -3574,16 +3575,6 @@ window.DATOS = {
       0.65217394
      ],
      [
-      "Jamal Murray",
-      "Nuggets",
-      22,
-      25.863636,
-      4.4545455,
-      5.2727275,
-      1.3181819,
-      1
-     ],
-     [
       "Cooper Flagg",
       "Mavericks",
       23,
@@ -3594,14 +3585,14 @@ window.DATOS = {
       0.9130435
      ],
      [
-      "Donovan Mitchell",
-      "Cavaliers",
-      24,
-      25.625,
-      4.4583335,
-      5.125,
-      1.5,
-      0.45833334
+      "Jamal Murray",
+      "Nuggets",
+      23,
+      25.608696,
+      4.347826,
+      5.130435,
+      1.3043479,
+      1
      ],
      [
       "Darius Acuff Jr.",
@@ -3612,6 +3603,16 @@ window.DATOS = {
       6.8333335,
       0.8333333,
       0.25
+     ],
+     [
+      "Donovan Mitchell",
+      "Cavaliers",
+      25,
+      25.52,
+      4.52,
+      5.2,
+      1.6,
+      0.44
      ],
      [
       "Jalen Brunson",

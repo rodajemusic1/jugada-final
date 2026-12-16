@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T01:22:32.583Z",
+ "actualizado": "2026-12-16T01:23:47.989Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -463,7 +463,7 @@ window.DATOS = {
    "local": "Águilas Cibaeñas",
    "visita": "Estrellas Orientales",
    "lc": 0,
-   "vc": 2,
+   "vc": 3,
    "vivo": true,
    "estado": "Alta 6ª"
   },
@@ -476,7 +476,7 @@ window.DATOS = {
    "lc": 1,
    "vc": 1,
    "vivo": true,
-   "estado": "Alta 6ª"
+   "estado": "Mitad 6ª"
   },
   {
    "deporte": "baloncesto",

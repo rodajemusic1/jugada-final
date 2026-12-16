@@ -1,43 +1,7 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T00:54:52.950Z",
+ "actualizado": "2026-12-16T01:14:36.602Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Brian Gutiérrez dejaría Chivas para jugar en la MLS",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T00:42:25.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Diego Alonso, opción para reemplazar a Mohamed",
-   "resumen": "El equipo que participó en la Copa Intercontinental prioriza el contratar a un técnico que ya conozca la Liga Mx, por eso buscarían al uruguayo.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17643659/toluca-diego-alonso-principal-opcion-remplazar-mohamed",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T00:42:25.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dueño del Como sobre Nico Paz y Real Madrid",
-   "resumen": "El futuro del argentino de cara a la próxima temporada es incierto, ante un gran número de interesados en incorporarlo.",
-   "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17642453/como-nico-paz-dueno-real-madrid-derecho-recomprarlo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T23:52:48.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
-   "resumen": "El Barcelona no tuvo dificultades para superar al Real Zaragoza e instalarse en los Octavos de Final de la Copa del Rey que se jugarán en enero.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644374/barcelona-zaragoza-copa-rey-diecisaisavos-de-final-claves",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T23:39:39.000Z",
-   "imagen": null
-  },
   {
    "deporte": "futbol",
    "titulo": "Resumen y goles del Cartagena vs Sevilla, dieciseisavos de final Copa del Rey 24-25",
@@ -120,42 +84,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6"
   },
   {
-   "deporte": "futbol",
-   "titulo": "Pochettino contempla dobles sesiones para evitar el descenso del United",
-   "resumen": "El técnico argentino busca aprovechar la semana sin partidos para mejorar el rendimiento del Manchester United, penúltimo de la Premier League",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17640619/pochettino-manchester-united-evitar-descenso",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:47:06.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cómo está la Premier League: Arsenal se despega y Manchester United se hunde",
-   "resumen": "La liga inglesa va tomando forma con el paso de los partidos.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17639444/premier-league-2026-27-tabla-posiciones",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:47:06.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de pases 2027 en Europa: Endrick, Garnacho y otros 10 jugadores a tener en cuenta",
-   "resumen": "El mercado de enero promete movimientos importantes, con varios futbolistas que buscan recuperar protagonismo y clubes necesitados de refuerzos.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17639812/mercado-de-pases-europa-2027-endrick-garnacho-lisandro-martinez-balogun-foden-cherki",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:46:55.000Z",
-   "imagen": null
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Mourinho toma una decisión con Pitarch para el mercado de enero",
-   "resumen": "El juvenil jugó apenas su segundo partido de la temporada en el 5-0 sobre Osasuna.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639783/real-madrid-mourinho-decision-pitarch-mercado-enero",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T22:46:35.000Z",
-   "imagen": null
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Mazazo al Madrid",
    "resumen": "Los blancos pierden en casa con un Bayern que se exhibe en los triples (18 de 32) y se quedan ya a cuatro victorias del líder. Cuarta derrota en seis jornadas. Entre Maledon y Campazzo, 69 de…",
@@ -201,6 +129,15 @@ window.DATOS = {
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250040_221233_still.0000001.jpg"
   },
   {
+   "deporte": "futbol",
+   "titulo": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
+   "resumen": "El ex delantero de Boca Juniors recordó la final de la Copa Libertadores 2018 y su enfrentamiento en cancha de Racing con su compañero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-15T21:47:22.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DEILAHVIV5HRTDYWB3CDNTD6J4.png?auth=ac11b68bbb819b3730a22dabf0d2718714fc9c46551e21dd3d4928a14314b24a&smart=true&width=2752&height=1536"
+  },
+  {
    "deporte": "baloncesto",
    "titulo": "El Unicaja evita otro mal trago",
    "resumen": "Los malagueños ponen fin a una racha de tres derrotas consecutivas y certifican el liderato de grupo con sufrimiento (perdían 73-69 a un minuto del final). 21-15 de Willy.",
@@ -235,6 +172,69 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T21:18:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VNBKABCMJNM4XJESWVEAYQXYMM.jpg?auth=1f6762054c80c489fb12c7732cfcabd7d05778f5cc3127ce682523c2990bcefc"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barça derrota al Jaén FS y recupera la segunda plaza",
+   "resumen": "Los de Javi Rodríguez superan al equipo andaluz y escalan un puesto en la tabla. El Palma, líder, a un paso de conquistar el Torneo Apertura.",
+   "enlace": "https://as.com/masdeporte/el-barca-derrota-al-jaen-fs-y-recupera-la-segunda-plaza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T21:06:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AYQWTVIUJFE3HDWTREC4LVDABU.jpg?auth=28ad9a7c39bfb15db4fc5b5c0249a1f75eb7d59f9f1c784248a80e3169641f0d"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Terré detiene, Bea Ortiz golea y España saborea la Superfinal",
+   "resumen": "La Selección lidera su grupo, a falta de medirse con Rusia, tras doblegar a la campeona del mundo, Grecia, con 11 paradas de la portera, y cuatro goles y tres asistencias de la capitana.",
+   "enlace": "https://as.com/masdeporte/terre-detiene-bea-ortiz-golea-y-espana-saborea-la-superfinal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:53:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIT7R5N5HZED5ILQJNW5LKR5ZE.webp?auth=083ceaffdba29369da22704b67eaa34e682a94721768c5fd06dae80e4621c7c6"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El autobús del Barcelona acaba con un par de lunas rotas",
+   "resumen": "Varios aficionados zaragocistas lanzaron objetos al autocar azulgrana a su llegada al Ibercaja Estadio. El Real Zaragoza ha condenado estos actos vandálicos.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-autobus-del-barcelona-acaba-con-un-par-de-lunas-rotas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:30:56.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249983_185744_still.0000001.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pellegrini: “Todo fue positivo”",
+   "resumen": "El técnico del Betis celebra el pase a los octavos de la Copa mientras Fidalgo muestra su felicidad: “Hay jugadores superlativos en mi posición”.",
+   "enlace": "https://as.com/futbol/copa_del_rey/pellegrini-todo-fue-positivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:30:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DMCVVFULVNJVP54KYEWJEL7HI.jpg?auth=c6cb121dabcabed9b223a5fbdb06503516d445a69287e52c1e66b9bb1220602b"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Europa en estado de Gràcia, el Málaga en desgracia",
+   "resumen": "Un gol de Khalid da el pase a octavos de final al Europa ante un Málaga que se sigue arrastrando por esos campos. Fiesta grande en el barrio de Gràcia.",
+   "enlace": "https://as.com/futbol/el-europa-en-estado-de-gracia-el-malaga-en-desgracia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:23:29.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250042_222900_still.0000001.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Demasiado Betis para el Zamora",
+   "resumen": "La unidad B de Pellegrini basta para tumbar a un rival que demostró pasión y ambición. Fidalgo, Ruibal y Losada liquidan el paseo verdiblanco.",
+   "enlace": "https://as.com/futbol/copa_del_rey/demasiado-betis-para-el-zamora-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T20:02:49.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250041_222721_still.0000001.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El derbi canario peligra para Caro",
+   "resumen": "Se tuvo que retirar lesionado del partido contra el Celta Fortuna. Las Palmas confirma que sufre una rotura fibrilar en el isquiotibial izquierdo.",
+   "enlace": "https://as.com/futbol/segunda/el-derbi-canario-peligra-para-caro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-15T19:54:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSI3I25J4RAVBDMBVJYH33KDTY.jpg?auth=29ccaefa4470d58d105cf65262ad659a5dc900866a9268f28a5aca5155921e45"
   },
   {
    "deporte": "beisbol",
@@ -273,15 +273,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2190ff6d45d.webp"
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Knicks, Heat y Lakers, los ganadores de la jornada en la NBA, mientras los Sixers se hunden",
-   "resumen": "Además, en la jornada del lunes vencieron Celtics, Nets, Mavericks, Grizzlies, Suns, Timberwolves y Hornets.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17642516/resumen-nba-lunes-knicks-heat-lakers-ganadores-mientras-sixers-se-hunde",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T16:45:52.000Z",
-   "imagen": null
-  },
-  {
    "deporte": "beisbol",
    "titulo": "El Licey aceita su ofensiva con Guerrero Jr. y retorno de Alcántara",
    "resumen": "Los Tigres del Licey ejecutaron este martes una profunda reestructuración en su roster semanal al anunciar la activación de siete jugadores , encabezados por el estelar toletero de Grandes Ligas…",
@@ -318,15 +309,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2025/10/12/68ec2dcc4da1f.jpeg"
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Joshua vs. Fury, 200 millones de dólares tirados a la basura",
-   "resumen": "El boxeo quedó golpeado con la pobre presentación de Joshua y Fury, Benavidez entra a la puja por el Estadio Azteca y Lara resucita a los 43 años.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17640469/anthony-joshua-vs-tyson-fury-200-millones-basura-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-15T12:40:12.000Z",
-   "imagen": null
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Oficial: Dain Dainja jugará en el Barça",
    "resumen": "El equipo azulgrana ya tiene su decimotercer fichaje, una necesidad dados los problemas en un juego interior que está sin Josh Nebo y Yoan Makoundou.",
@@ -343,6 +325,15 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T12:09:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VUVERZORCZMZ3JTS2UVZML4MMI.jpg?auth=63034fece69592dc1e698341a4f393d41deb6f028dafd095f6142bd45023e448"
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bridges anota 30, Towns 17 con 13 rebotes y Knicks vencen a los Rockets",
+   "resumen": "Fue apenas la segunda victoria en ocho partidos para los Knicks después de que los campeones defensores de la NBA arrancaron con marca de 12-6.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/bridges-anota-30-towns-17-13-rebotes-knicks-vencen-rockets_933822.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-15T11:21:56.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2122a9084a2.webp"
   },
   {
    "deporte": "beisbol",
@@ -463,7 +454,7 @@ window.DATOS = {
    "lc": 1,
    "vc": 2,
    "vivo": true,
-   "estado": "Fin 5ª"
+   "estado": "Fin 6ª"
   },
   {
    "deporte": "beisbol",
@@ -474,7 +465,7 @@ window.DATOS = {
    "lc": 0,
    "vc": 2,
    "vivo": true,
-   "estado": "Alta 5ª"
+   "estado": "Alta 6ª"
   },
   {
    "deporte": "beisbol",
@@ -485,7 +476,18 @@ window.DATOS = {
    "lc": 1,
    "vc": 0,
    "vivo": true,
-   "estado": "Baja 4ª"
+   "estado": "Alta 6ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-16T01:00Z",
+   "local": "Cavaliers",
+   "visita": "Spurs",
+   "lc": 3,
+   "vc": 4,
+   "vivo": true,
+   "estado": "11:04 - 1st"
   },
   {
    "deporte": "baloncesto",
@@ -746,16 +748,6 @@ window.DATOS = {
    "lc": 3,
    "vc": 3,
    "estado": "Final"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-16T01:00Z",
-   "local": "Cavaliers",
-   "visita": "Spurs",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",

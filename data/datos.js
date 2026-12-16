@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T01:14:36.602Z",
+ "actualizado": "2026-12-16T01:21:25.161Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -454,7 +454,7 @@ window.DATOS = {
    "lc": 1,
    "vc": 2,
    "vivo": true,
-   "estado": "Fin 6ª"
+   "estado": "Alta 7ª"
   },
   {
    "deporte": "beisbol",
@@ -474,7 +474,7 @@ window.DATOS = {
    "local": "Toros del Este",
    "visita": "Tigres del Licey",
    "lc": 1,
-   "vc": 0,
+   "vc": 1,
    "vivo": true,
    "estado": "Alta 6ª"
   },
@@ -484,10 +484,10 @@ window.DATOS = {
    "fecha": "2026-12-16T01:00Z",
    "local": "Cavaliers",
    "visita": "Spurs",
-   "lc": 3,
-   "vc": 4,
+   "lc": 16,
+   "vc": 15,
    "vivo": true,
-   "estado": "11:04 - 1st"
+   "estado": "7:14 - 1st"
   },
   {
    "deporte": "baloncesto",

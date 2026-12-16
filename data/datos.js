@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T15:00:24.172Z",
+ "actualizado": "2026-12-16T15:52:51.537Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Oficial: Shulga sale cedido del Madrid",
+   "resumen": "El Real Madrid ha alcanzado un acuerdo con uno de sus grandes rivales en la ACB, La Laguna Tenerife, para ceder allí a Max Shulga y que mejore prestaciones.",
+   "enlace": "https://as.com/baloncesto/acb/oficial-shulga-sale-cedido-del-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T15:26:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
+   "calor": 7.3
+  },
   {
    "deporte": "futbol",
    "titulo": "El serio aviso de Mourinho ante un posible escenario de batacazo en Ávila: la frase final es demoledora",
@@ -10,8 +20,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EAKEGZOKNJETXBWL2SFAAJSBA4.png?auth=6064bcff8bafb150f696a5dfffd929f24db04be7dd9e1d81f7931876812d5c47",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Madrid no se atreve a salirse solo de la Euroliga",
+   "resumen": "La racha del París, el fichaje de Scariolo, la historia interminable entre el Real Madrid y la Euroliga y la NBA Europa... El baloncesto europeo no para.",
+   "enlace": "https://as.com/baloncesto/euroliga/cuanto-antes-mejor-el-madrid-esta-como-loco-por-la-nba-europa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T14:47:35.000Z",
+   "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -21,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T14:41:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4OMO7LCG6ZGU7CL5PPHM7Y2JFI.jpg?auth=2794830e2a928480da5b0c5c74e0507d23833dd1736d3f96e9119fa9987385b3&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -31,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:40:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FILPLXYH2ZFKLNJTUFGG4T6H5U.jpg?auth=9231bf9cd58a91ab68b1db8e38ce86b5fcbb0bb87767b066a94518005a304525",
-   "calor": 11.3,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -42,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:32:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5J4ZLF6LDJNFJFODU4KZZJVK4E.jpg?auth=dd6d7cdc1d787609fe78a7d4fdf57a71e6f08e5cccc279e88bb19b2356292679",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -53,7 +73,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:21:24.000Z",
    "imagen": "https://www.youtube.com/watch?v=Ouo5AexRHqg",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -64,7 +84,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T14:06:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DEVO4QSLLVDELJPHSHD7N6ACHU.jpg?auth=044c199a87d7557ed0162ff753a868359ae6a9f4c7e537103faa296ddb4c5aad&smart=true&width=1920&height=1080",
-   "calor": 11,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -75,7 +95,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -85,7 +105,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:47:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -95,7 +115,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:46:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNBK4XVKHRGMFFT3NXAU2NKRFY.jpg?auth=e6d2ec195280f3bcd69cfb960cfbd319a628c750a517a7d4f2788fc79c1ee644",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -105,7 +125,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T13:26:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -115,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:07:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KX3BBVEV4VGU3OOOBY2M2MZ4HU.jpg?auth=95594f30dde5dd995194761bef94d6edfa742f58fef16c2f600383b876c089d7",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -125,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:59:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDVDAFWLENOIXPFW3WHWMWIFBI.jpg?auth=0d1e903b3337a7a03f0444e0fade7d02ff0ddb7579bd7a9f1cb579171e7e9477",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -135,7 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:35:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -145,7 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:30:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MX766UOICFFHNGMUVVEDT3PARI.jpeg?auth=c752f2d744b887079cb030d0a260d123a0bab5cadcb4fdd6df0015603d21b60f",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -155,7 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:23:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -165,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:07:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANZ4ZVJHQFDCJI2VS7XDQ7QAP4.jpeg?auth=9e59436222e174d7d4e211b619c51588b4337ff4b3bd4c77029206f9d663bff2",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -175,7 +195,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T11:57:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ITYMC25ZPJAUNCSVDOFEQHLK6U.JPG?auth=041f451eb7e8e928c1390ffe1be7686c340bf04a84536eb4b3f6353f6df6c642&smart=true&width=2498&height=1405",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -186,8 +206,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T11:57:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 10,
-   "medios": 2
+   "calor": 13.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -197,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T11:52:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MCXSYDS6QFEI3ASHVJDNKYW53A.jpg?auth=a35344ffc7a827ae24dafee9ccca530267bc8ffc2ad2eea23de07a8f8396314d",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -207,7 +227,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T11:37:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4EZQPHFXDBFXPJSUCDLAQVSUVE.jpg?auth=63fd3c2c8793b9e18c882150d5432e5480e62f41faf0f7b5eae528280e212ddb",
-   "calor": 5.8
+   "calor": 5.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Abasaro: La Joya gana el primero de la serie final",
+   "resumen": "El Club Deportivo La Joya derrotó con pizarra de 85-75 a los vigentes campeones, Guerreros de Pueblo Arriba , en el primer partido de la Gran Final del XXV Torneo de Baloncesto Superior de Santiago…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final/3751140",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T10:25:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/abasaro-la-joya-gana-el-primero-de-la-serie-final-c97a5366-focus-0.12-0.11-400-300.jpg",
+   "calor": 10.8,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +248,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:23:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "boxeo",
@@ -227,7 +258,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +268,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T09:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas-674b0dd8-focus-0-0-400-300.jpg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "boxeo",
@@ -247,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 12.2,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -258,7 +289,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -268,7 +299,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:52:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
-   "calor": 2.4
+   "calor": 6,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -278,7 +310,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:19:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "beisbol",
@@ -288,7 +320,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:14:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -332,6 +364,17 @@ window.DATOS = {
    "fecha": "2026-12-16T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg",
    "calor": 1.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Víctor Wenbanyama acaba con los Cleveland Cavaliers",
+   "resumen": "El astro Victor Wembanyama se despertó en el segundo tiempo y protagonizó una deslumbrante exhibición anotadora este martes, para que los San Antonio Spurs vencieran 117-111 a los Cleveland Cavaliers…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/nba-victor-wenbanyama-acaba-con-los-cleveland-cavaliers/3751161",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T00:50:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/nba-victor-wenbanyama-acaba-con-los-cleveland-cavaliers-ba64b683-focus-0.29-0.49-400-300.jpg",
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -403,46 +446,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T23:09:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6X4LU5QKIBBS3DE2MGJBUK63EI.JPG?auth=703f8cae0ddad70667ff12d09bf25ed695afe8d9ca20bf41f58f232bcf106c41",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Martínez: “Hoy hemos hecho una mala actuación”",
-   "resumen": "El técnico madridista lamentó el mal arranque del encuentro, aunque destacó la reacción final y evitó hacer lecturas alarmistas.",
-   "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-hoy-hemos-hecho-una-mala-actuacion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:49:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El fortín del Palacio se resquebraja",
-   "resumen": "El Madrid sufre ante el Bayern su segunda derrota en casa en la Euroliga. El pasado curso solo perdió uno, contra el PAO, que también ganó en este.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-fortin-del-palacio-se-resquebraja-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:48:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Real Madrid – Bayern, Euroliga 26/27 resumen y resultado (99-100)",
-   "resumen": "El Madrid remontó varias veces, llegó con opciones al final, pero un fallo de Campazzo en el último segundo dejó la victoria en manos del Bayern.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-bayern-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:39:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UKX45ZV4DNPWPBMCZI5GEBZVN4.jpg?auth=75422aa441723ec6619112130fd5d56266b969f9bab9190bb7473b93bd7bb78e",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Mazazo al Madrid",
-   "resumen": "Los blancos pierden en casa con un Bayern que se exhibe en los triples (18 de 32) y se quedan ya a cuatro victorias del líder. Cuarta derrota en seis jornadas. Entre Maledon y Campazzo, 69 de…",
-   "enlace": "https://as.com/baloncesto/euroliga/mazazo-al-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:36:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
    "calor": 1.5
   },
   {
@@ -3529,12 +3532,12 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      25,
-      32.44,
-      12.36,
-      3.16,
-      1.48,
-      3.52
+      24,
+      32.166668,
+      12.375,
+      3.25,
+      1.4583334,
+      3.6666667
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -3577,6 +3580,16 @@ window.DATOS = {
       0.65217394
      ],
      [
+      "Jamal Murray",
+      "Nuggets",
+      22,
+      25.863636,
+      4.4545455,
+      5.2727275,
+      1.3181819,
+      1
+     ],
+     [
       "Cooper Flagg",
       "Mavericks",
       23,
@@ -3587,14 +3600,14 @@ window.DATOS = {
       0.9130435
      ],
      [
-      "Jamal Murray",
-      "Nuggets",
-      23,
-      25.608696,
-      4.347826,
-      5.130435,
-      1.3043479,
-      1
+      "Donovan Mitchell",
+      "Cavaliers",
+      24,
+      25.625,
+      4.4583335,
+      5.125,
+      1.5,
+      0.45833334
      ],
      [
       "Darius Acuff Jr.",
@@ -3605,16 +3618,6 @@ window.DATOS = {
       6.8333335,
       0.8333333,
       0.25
-     ],
-     [
-      "Donovan Mitchell",
-      "Cavaliers",
-      25,
-      25.52,
-      4.52,
-      5.2,
-      1.6,
-      0.44
      ],
      [
       "Jalen Brunson",

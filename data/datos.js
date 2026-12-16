@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T01:21:25.161Z",
+ "actualizado": "2026-12-16T01:22:32.583Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -454,7 +454,7 @@ window.DATOS = {
    "lc": 1,
    "vc": 2,
    "vivo": true,
-   "estado": "Alta 7ª"
+   "estado": "Mitad 7ª"
   },
   {
    "deporte": "beisbol",

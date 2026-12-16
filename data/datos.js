@@ -1,16 +1,70 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T14:10:07.104Z",
+ "actualizado": "2026-12-16T15:00:24.172Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "El serio aviso de Mourinho ante un posible escenario de batacazo en Ávila: la frase final es demoledora",
+   "resumen": "El entrenador portugués del Real Madrid se puso serio a la hora de valorar la eliminatoria copera ante el Real Ávila, un escenario que se presupone muy favorable para los blancos, pero la competición…",
+   "enlace": "https://as.com/futbol/videos/el-serio-aviso-de-mourinho-ante-un-posible-escenario-de-batacazo-en-avila-la-frase-final-es-demoledora-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T14:54:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EAKEGZOKNJETXBWL2SFAAJSBA4.png?auth=6064bcff8bafb150f696a5dfffd929f24db04be7dd9e1d81f7931876812d5c47",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La decisión de Boca Juniors con los futbolistas que vuelven de los préstamos en otros clubes",
+   "resumen": "Riquelme y Arruabarrena definen la conformación del plantel xeneize de cara al 2027",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-decision-de-boca-juniors-con-los-futbolistas-que-vuelven-de-los-prestamos-en-otros-clubes/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T14:41:07.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/4OMO7LCG6ZGU7CL5PPHM7Y2JFI.jpg?auth=2794830e2a928480da5b0c5c74e0507d23833dd1736d3f96e9119fa9987385b3&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tebas: “Si sigue Infantino, la final del Mundial no se va a jugar en España”",
+   "resumen": "El presidente de LaLiga habló sobre las últimas polémicas en la Federación, con la sombra de Rubiales, y también los conflictos con el Real Madrid.",
+   "enlace": "https://as.com/futbol/primera/tebas-si-sigue-infantino-la-final-del-mundial-no-se-va-a-jugar-en-espana-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T14:40:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FILPLXYH2ZFKLNJTUFGG4T6H5U.jpg?auth=9231bf9cd58a91ab68b1db8e38ce86b5fcbb0bb87767b066a94518005a304525",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La plantilla del Málaga se enteró por las redes sociales del fichaje de Paco López",
+   "resumen": "Einar Galilea desveló tras la eliminación copera ante el Europa cómo conocieron los futbolistas la llegada del nuevo entrenador, que ya ha tomado las riendas del equipo.",
+   "enlace": "https://as.com/futbol/primera/la-plantilla-del-malaga-se-entero-por-las-redes-sociales-del-fichaje-de-paco-lopez-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T14:32:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5J4ZLF6LDJNFJFODU4KZZJVK4E.jpg?auth=dd6d7cdc1d787609fe78a7d4fdf57a71e6f08e5cccc279e88bb19b2356292679",
+   "calor": 11.3,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Sigue en directo la rueda de prensa de Mourinho antes del Ávila-Real Madrid",
    "resumen": "",
    "enlace": "https://as.com/futbol/copa_del_rey/sigue-en-directo-la-rueda-de-prensa-de-mourinho-antes-del-avila-real-madrid-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-16T14:05:15.000Z",
+   "fecha": "2026-12-16T14:21:24.000Z",
    "imagen": "https://www.youtube.com/watch?v=Ouo5AexRHqg",
-   "calor": 11.5,
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Histórico: Conmebol podría tener hasta ocho selecciones en el Mundial 2030",
+   "resumen": "El Consejo de la FIFA, que realizó su reunión en Qatar, acordó sumar media plaza más a la región. Habrá seis boletos directos y otros dos por Repechaje",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/historico-conmebol-podria-tener-hasta-ocho-selecciones-en-el-mundial-2030/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T14:06:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DEVO4QSLLVDELJPHSHD7N6ACHU.jpg?auth=044c199a87d7557ed0162ff753a868359ae6a9f4c7e537103faa296ddb4c5aad&smart=true&width=1920&height=1080",
+   "calor": 11,
    "medios": 2
   },
   {
@@ -21,7 +75,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -31,7 +85,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:47:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -41,7 +95,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:46:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNBK4XVKHRGMFFT3NXAU2NKRFY.jpg?auth=e6d2ec195280f3bcd69cfb960cfbd319a628c750a517a7d4f2788fc79c1ee644",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +105,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T13:26:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -61,7 +115,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T13:07:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KX3BBVEV4VGU3OOOBY2M2MZ4HU.jpg?auth=95594f30dde5dd995194761bef94d6edfa742f58fef16c2f600383b876c089d7",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -71,7 +125,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:59:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDVDAFWLENOIXPFW3WHWMWIFBI.jpg?auth=0d1e903b3337a7a03f0444e0fade7d02ff0ddb7579bd7a9f1cb579171e7e9477",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:35:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -91,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:30:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MX766UOICFFHNGMUVVEDT3PARI.jpeg?auth=c752f2d744b887079cb030d0a260d123a0bab5cadcb4fdd6df0015603d21b60f",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -101,29 +155,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:23:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
-   "titulo": "Histórico: Conmebol podría tener hasta ocho selecciones en el Mundial 2030",
-   "resumen": "El Consejo de la FIFA, que realizó su reunión en Qatar, acordó sumar media plaza más a la región. Habrá seis boletos directos y otros dos por Repechaje",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/historico-conmebol-podria-tener-hasta-ocho-selecciones-en-el-mundial-2030/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T12:19:25.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DEVO4QSLLVDELJPHSHD7N6ACHU.jpg?auth=044c199a87d7557ed0162ff753a868359ae6a9f4c7e537103faa296ddb4c5aad&smart=true&width=1920&height=1080",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ni en 100 intentos adivinan lo que estaba haciendo Rodri antes del partido en el estadio del Zaragoza: viral total",
-   "resumen": "El medio ‘SportyTV’ captó esto sobre el césped del Ibercaja de Zaragoza cuando los futbolistas culés saltaron a ‘inspeccionar’ el césped.",
-   "enlace": "https://as.com/futbol/videos/rodri-se-hace-viral-en-la-previa-del-zaragoza-barca-por-esto-que-hace-no-lo-adivinan-en-100-intentos-f202612-v/",
+   "titulo": "César Jiménez: “El Madrid llamó y mi padre pensó que era una broma”",
+   "resumen": "El exfutbolista y entrenador abulense vive un partido que será particularmente especial por su pasado madridista. Atiende a AS en las víspera de la visita blanca a la ciudad amurallada.",
+   "enlace": "https://as.com/futbol/copa_del_rey/cesar-jimenez-el-madrid-llamo-y-mi-padre-pensaba-que-era-una-broma-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-16T12:04:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250222_120124_still.0000001.jpg",
-   "calor": 10.5,
-   "medios": 2
+   "fecha": "2026-12-16T12:07:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANZ4ZVJHQFDCJI2VS7XDQ7QAP4.jpeg?auth=9e59436222e174d7d4e211b619c51588b4337ff4b3bd4c77029206f9d663bff2",
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -133,7 +175,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T11:57:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ITYMC25ZPJAUNCSVDOFEQHLK6U.JPG?auth=041f451eb7e8e928c1390ffe1be7686c340bf04a84536eb4b3f6353f6df6c642&smart=true&width=2498&height=1405",
-   "calor": 10.4,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -144,7 +186,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T11:57:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 10.4,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -155,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T11:52:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MCXSYDS6QFEI3ASHVJDNKYW53A.jpg?auth=a35344ffc7a827ae24dafee9ccca530267bc8ffc2ad2eea23de07a8f8396314d",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -165,47 +207,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T11:37:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4EZQPHFXDBFXPJSUCDLAQVSUVE.jpg?auth=63fd3c2c8793b9e18c882150d5432e5480e62f41faf0f7b5eae528280e212ddb",
-   "calor": 10.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Óscar Sánchez amplía un año más",
-   "resumen": "El Valencia renueva el contrato al técnico del filial, que ejerció de interino entre Carlos Corberán y Javier Aguirre.",
-   "enlace": "https://as.com/futbol/primera/oscar-sanchez-amplia-un-ano-mas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T11:25:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TKIWOMFZXVC2XLDXKNJZAX5J7U.jpg?auth=77342c64edcff121310a0c9cc84d07235ee522dc5241d82a48258ae86ed0e0ab",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Peque, otro mártir para el Sevilla",
-   "resumen": "Pendiente de pruebas para conocer una lesión que puede ser seria. Duro peaje el de la Copa, porque deja KO a otra de las piezas de una plantilla golpeada por varias dolencias graves.",
-   "enlace": "https://as.com/futbol/primera/peque-otro-martir-para-el-sevilla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T11:18:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AX5HI6ZMFJOQ3ONHHDXQFMK4DI.jpg?auth=d59c354404577a225e5b9b7ba6a9258df68c965f5e1ac1551c2d8ab9ae597255",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Radu comparte una foto del atraco en su casa: “Vaya finde”",
-   "resumen": "El meta resume con ironía 48 horas en las que pasó de estar maniatado en su domicilio a ser el héroe del Celta en el RCDE Stadium.",
-   "enlace": "https://as.com/futbol/primera/radu-comparte-una-foto-del-atraco-en-su-casa-vaya-finde-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T11:02:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3YNQ5Z66GFFPJDPZSAILJOGZOU.webp?auth=b2a1e806f5d0878466efc2c5dc2112f28b05be58a33ff8ad426ffecd88e5210a",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los cuatro posibles debuts y dos repetidores del Atlético en Copa",
-   "resumen": "Romeo Hueso, Jorge Castillo, Marc Domenech y Esquivel viajan a Vilagarcía de Arousa. También Cubo y Domínguez, de vuelta del Mundial Sub-17.",
-   "enlace": "https://as.com/futbol/copa_del_rey/los-cuatro-posibles-debuts-y-dos-repetidores-del-atletico-en-copa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T10:50:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EXZYEP6KXFMPDFCSC7LIECRNWM.jpg?auth=088fa6df4d31749bc3677e5bd175a1773b5c496c1b53f8e1b12aa00668cbe3e6",
    "calor": 5.8
   },
   {
@@ -216,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:23:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "boxeo",
@@ -226,7 +227,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 5.3
+   "calor": 4.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La NBA frena el regreso de Damian Lillard a las canchas",
+   "resumen": "La NBA ha frenado el regreso de Damian Lillard a los Portland Trail Blazers mientras un comité médico evalúa un posible un coágulo sanguíneo en su pantorrilla derecha , según informaron este martes…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas/3751065",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T09:25:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/la-nba-frena-el-regreso-de-damian-lillard-a-las-canchas-674b0dd8-focus-0-0-400-300.jpg",
+   "calor": 4.7
   },
   {
    "deporte": "boxeo",
@@ -236,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 12.6,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -247,7 +258,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.4
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -257,7 +268,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:52:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -267,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:19:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 2.6
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -277,7 +288,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:14:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
-   "calor": 8,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -288,7 +299,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:04:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
-   "calor": 8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -299,7 +310,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T02:24:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -453,16 +464,6 @@ window.DATOS = {
    "fecha": "2026-12-15T22:07:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Unicaja evita otro mal trago",
-   "resumen": "Los malagueños ponen fin a una racha de tres derrotas consecutivas y certifican el liderato de grupo con sufrimiento (perdían 73-69 a un minuto del final). 21-15 de Willy.",
-   "enlace": "https://as.com/baloncesto/el-unicaja-evita-otro-mal-trago-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T21:40:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3AVQY676ZGU5JG26UEAVGNEN4.jpg?auth=b320adc505f075c3d9d29a7dfee04cc51546f308fe944a9d5e7195a42999c6c5",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",

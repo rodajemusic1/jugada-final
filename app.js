@@ -180,4 +180,20 @@
     if (!boxeo) { pintarPartidos(); pintarPosiciones(); pintarJugadores(); }
   }
   pintarTodo();
+
+  // ---------- contador de visitas (GoatCounter, gratis y sin cookies) ----------
+  // Panel con el flujo de visitas: https://<CODIGO>.goatcounter.com
+  const GOATCOUNTER = "jugadafinal";   // cuenta de GoatCounter
+  if (GOATCOUNTER) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://gc.zgo.at/count.js";
+    s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+    document.head.appendChild(s);
+    // Total de visitas a la vista de todos
+    fetch(`https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json`)
+      .then((r) => r.ok ? r.json() : null)
+      .then((j) => { if (j && j.count) { $("visitas").textContent = `👁 ${j.count} visitas · `; $("visitas").hidden = false; } })
+      .catch(() => {});
+  }
 })();

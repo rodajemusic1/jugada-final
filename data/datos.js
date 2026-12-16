@@ -1,7 +1,78 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T13:11:23.023Z",
+ "actualizado": "2026-12-16T14:10:07.104Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Sigue en directo la rueda de prensa de Mourinho antes del Ávila-Real Madrid",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/copa_del_rey/sigue-en-directo-la-rueda-de-prensa-de-mourinho-antes-del-avila-real-madrid-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T14:05:15.000Z",
+   "imagen": "https://www.youtube.com/watch?v=Ouo5AexRHqg",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Doble alerta amarilla para el derbi gallego",
+   "resumen": "Marcos Alonso y Javi Rueda se perderán el duelo con el Deportivo si son amonestados este domingo ante el Atlético de Madrid.",
+   "enlace": "https://as.com/futbol/primera/doble-alerta-amarilla-para-el-derbi-gallego-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T13:55:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Muere Jim Fox, uno de los NBA del Real Madrid",
+   "resumen": "Jim Fox, estadounidense que empezó su carrera profesional en el baloncesto en España con el Madrid, ha fallecido a los 83 años de edad.",
+   "enlace": "https://as.com/baloncesto/acb/muere-jim-fox-uno-de-los-nba-del-real-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T13:47:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BACX6R2MPRH5NAMCOCTMVQH2IQ.jpg?auth=bb684946c1f1378b33fded58498ba88fc3e1e521c89bf8314fc3d35359ae4ab5",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cuando Bordalás se hizo leyenda",
+   "resumen": "Getafe y Ajax se enfrentan casi siete años después de una eliminatoria histórica. Xabi Etxeita, Markel Bergara y Bruno Varela repasan en AS el mecherazo a Deyverson o la tensión entre Ten Hag y…",
+   "enlace": "https://as.com/futbol/uefa/cuando-bordalas-se-hizo-leyenda-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T13:46:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNBK4XVKHRGMFFT3NXAU2NKRFY.jpg?auth=e6d2ec195280f3bcd69cfb960cfbd319a628c750a517a7d4f2788fc79c1ee644",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Una patada en los testículos desató una tensa pelea entre Nikola Jokic y Ja Morant en la NBA: ambos fueron expulsados",
+   "resumen": "El altercado ocurrió sobre el cierre del triunfo de los Denver Nuggets ante los Portland Trail Blazers por 120-111",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/una-patada-en-los-testiculos-desato-una-tensa-pelea-entre-nikola-jokic-y-ja-morant-en-la-nba-ambos-fueron-expulsados/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T13:26:06.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VOWXPCCQCREEDCWGBLKIB7XD5Y.jpg?auth=3bac638733d6d81661ca0a0523942cc2b53e503eb83ace155f9bf38925e06813&smart=true&width=1920&height=1080",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cancelo, para lo bueno y para lo malo",
+   "resumen": "El portugués dio las tres asistencias de los tres goles y fue expulsado con roja directa por menospreciar al árbitro.",
+   "enlace": "https://as.com/futbol/copa_del_rey/cancelo-para-lo-bueno-y-para-lo-malo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T13:07:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KX3BBVEV4VGU3OOOBY2M2MZ4HU.jpg?auth=95594f30dde5dd995194761bef94d6edfa742f58fef16c2f600383b876c089d7",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jardim: “El Mónaco se olvidó de renovar el contrato de Mbappé”",
+   "resumen": "Leo Jardim, entrenador del francés en el Mónaco, desveló en ‘Record’ detalles ocultos de una conversación con la madre del delantero.",
+   "enlace": "https://as.com/futbol/internacional/jardim-el-monaco-se-olvido-de-renovar-el-contrato-de-mbappe-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T12:59:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDVDAFWLENOIXPFW3WHWMWIFBI.jpg?auth=0d1e903b3337a7a03f0444e0fade7d02ff0ddb7579bd7a9f1cb579171e7e9477",
+   "calor": 6.9
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Fiebre por el derbi gallego: sin entradas para el Obradoiro-Leyma",
@@ -10,7 +81,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:35:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UPGR4JV6YFMVPLAGN67BDPLTAY.jpg?auth=b005d1e3ba54cffad33c7157db09d90eb51f5721e9431351e514fbe414fcba10",
-   "calor": 7.2
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Giro de guion para Vitor Roque",
+   "resumen": "Palmeiras no descarta vender a Vitor Roque en la próxima ventana de fichajes. Piden unos 40 millones de euros, según ‘ESPN Brasil’.",
+   "enlace": "https://as.com/futbol/giro-de-guion-para-vitor-roque-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T12:30:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MX766UOICFFHNGMUVVEDT3PARI.jpeg?auth=c752f2d744b887079cb030d0a260d123a0bab5cadcb4fdd6df0015603d21b60f",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:23:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KHMHSX25FN7VC3BIREPOCYOJE.jpg?auth=fad3f3c5b011e1b5d5d89c221c0a290bc0e7507b4927a57bb5d87dc36e9dbe21",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +111,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T12:19:25.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DEVO4QSLLVDELJPHSHD7N6ACHU.jpg?auth=044c199a87d7557ed0162ff753a868359ae6a9f4c7e537103faa296ddb4c5aad&smart=true&width=1920&height=1080",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -41,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T12:04:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250222_120124_still.0000001.jpg",
-   "calor": 10.9,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -52,7 +133,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T11:57:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ITYMC25ZPJAUNCSVDOFEQHLK6U.JPG?auth=041f451eb7e8e928c1390ffe1be7686c340bf04a84536eb4b3f6353f6df6c642&smart=true&width=2498&height=1405",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -63,8 +144,69 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T11:57:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b227c51625d8.webp",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El agente de Endrick: “Si al menos le dejaran jugar...”",
+   "resumen": "El jugador brasileño quedó fuera del top-3 del Golden Boy otorgado por Tuttosport, y Frederico Pena ensalzó su figura en Instagram. El primero fue Cubarsí, segundo Diomande y tercero Zaïre-Emery.",
+   "enlace": "https://as.com/futbol/internacional/el-agente-de-endrick-si-al-menos-le-dejaran-jugar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T11:52:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MCXSYDS6QFEI3ASHVJDNKYW53A.jpg?auth=a35344ffc7a827ae24dafee9ccca530267bc8ffc2ad2eea23de07a8f8396314d",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Paco López, el entrenador que impulsa proyectos y hace crecer talento",
+   "resumen": "El técnico valenciano ha construido una trayectoria marcada por los ascensos, las permanencias en la élite y una acreditada capacidad para potenciar futbolistas que posteriormente alcanzaron la élite…",
+   "enlace": "https://as.com/futbol/paco-lopez-el-entrenador-que-impulsa-proyectos-y-hace-crecer-talento-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T11:37:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4EZQPHFXDBFXPJSUCDLAQVSUVE.jpg?auth=63fd3c2c8793b9e18c882150d5432e5480e62f41faf0f7b5eae528280e212ddb",
+   "calor": 10.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Óscar Sánchez amplía un año más",
+   "resumen": "El Valencia renueva el contrato al técnico del filial, que ejerció de interino entre Carlos Corberán y Javier Aguirre.",
+   "enlace": "https://as.com/futbol/primera/oscar-sanchez-amplia-un-ano-mas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T11:25:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TKIWOMFZXVC2XLDXKNJZAX5J7U.jpg?auth=77342c64edcff121310a0c9cc84d07235ee522dc5241d82a48258ae86ed0e0ab",
+   "calor": 6.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Peque, otro mártir para el Sevilla",
+   "resumen": "Pendiente de pruebas para conocer una lesión que puede ser seria. Duro peaje el de la Copa, porque deja KO a otra de las piezas de una plantilla golpeada por varias dolencias graves.",
+   "enlace": "https://as.com/futbol/primera/peque-otro-martir-para-el-sevilla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T11:18:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AX5HI6ZMFJOQ3ONHHDXQFMK4DI.jpg?auth=d59c354404577a225e5b9b7ba6a9258df68c965f5e1ac1551c2d8ab9ae597255",
+   "calor": 6.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Radu comparte una foto del atraco en su casa: “Vaya finde”",
+   "resumen": "El meta resume con ironía 48 horas en las que pasó de estar maniatado en su domicilio a ser el héroe del Celta en el RCDE Stadium.",
+   "enlace": "https://as.com/futbol/primera/radu-comparte-una-foto-del-atraco-en-su-casa-vaya-finde-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T11:02:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3YNQ5Z66GFFPJDPZSAILJOGZOU.webp?auth=b2a1e806f5d0878466efc2c5dc2112f28b05be58a33ff8ad426ffecd88e5210a",
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los cuatro posibles debuts y dos repetidores del Atlético en Copa",
+   "resumen": "Romeo Hueso, Jorge Castillo, Marc Domenech y Esquivel viajan a Vilagarcía de Arousa. También Cubo y Domínguez, de vuelta del Mundial Sub-17.",
+   "enlace": "https://as.com/futbol/copa_del_rey/los-cuatro-posibles-debuts-y-dos-repetidores-del-atletico-en-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T10:50:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EXZYEP6KXFMPDFCSC7LIECRNWM.jpg?auth=088fa6df4d31749bc3677e5bd175a1773b5c496c1b53f8e1b12aa00668cbe3e6",
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -74,17 +216,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T10:23:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5MUNXZXYYBHGJCUMACCQR7QBSQ.jpg?auth=02588faf132f0da9a06934eebe3923ebb11a4e2e0ee1655dca2ba60b691c89cd",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bellingham pega un subidón",
-   "resumen": "El inglés eleva su valor hasta los 200 millones y ya es el tercero a nivel mundial. Mbappé mantiene el tipo y Vinicius se desploma.",
-   "enlace": "https://as.com/futbol/primera/bellingham-pega-un-subidon-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T10:20:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QBFU3OFDUNFQZGLHOD7K4XHNVY.jpg?auth=5ad21ea68857c28d565bc8ff99e342d3837025ca342c673c2b692fadf5588ef5",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "boxeo",
@@ -94,57 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Negra sombra sobre la unidad B",
-   "resumen": "El Atlético afronta un partido trampa en su peor momento. Día para rotar... pero con miedo a hacerlo. Hjulmand, fichaje más caro, lleva 17 de los últimos 360 minutos.",
-   "enlace": "https://as.com/futbol/copa_del_rey/negra-sombra-sobre-la-unidad-b-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T09:28:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DUSHVU2RRNRDE4UMB45MAVQLE.jpg?auth=669e84307fc0ea97ff4971559203872bd6aefc83c0c5a45fbb8004322961633d",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lunin, Voloshyn... y Kravets: renovado",
-   "resumen": "El Madrid acuerda un nuevo contrato hasta 2028 con el prometedor portero de 16 años. Nacido en Madrid, es internacional con Ucrania Sub-16. Comenzó jugando como extremo.",
-   "enlace": "https://as.com/futbol/mas_futbol/lunin-voloshyn-y-kravets-renovado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T09:25:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3CZLQNM3JFBHBJPIATKSTLJOE.jpeg?auth=04c53e8c223468422b57e07de537a97590280d29194e1a41cce91c8a5b4ffa07",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mamelodi Sundowns: la rebelión contra el norte de África",
-   "resumen": "El equipo sudafricano se llevó la última Champions del continente tras nueve temporadas en las que Egipto, Túnez y Marruecos arrasaron. Eliminó a Palmeiras en la semifinal de la Intercontinental.",
-   "enlace": "https://as.com/futbol/internacional/mamelodi-sundowns-la-rebelion-contra-el-norte-de-africa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T09:22:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFRHT4RPDZK3HNZ2G4SOASUJ3Q.jpg?auth=089d989e4ca23eeb86d82cfa1d09770bc3192d0ea3c7b32e808813813e1d8609",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La profecía de Fran González",
-   "resumen": "El héroe del Sevilla en Cartagonova: “Llevaba 4 años sin parar un penalti, pero le decía a mis amigos que el día que lo lograra iba a ser importante”. El Madrid conserva control sobre él.",
-   "enlace": "https://as.com/futbol/primera/la-profecia-de-fran-gonzalez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T09:22:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QM4CXJQOF5LYLC2L2A26ANOGKQ.jpg?auth=a9341978dc2de0d2f24d1b3b01a0724a42d46e585d376324426e24a041f4daf7",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Manu González adelanta a Diego Conde",
-   "resumen": "El portero canterano debutó con nota con el primer equipo en la Copa del Rey, torneo que hasta ahora había sido propiedad del meta cedido por el Villarreal",
-   "enlace": "https://as.com/futbol/manu-gonzalez-adelanta-a-diego-conde-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T08:34:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FT2W74A3EFESLJP46XY6XNL45Y.jpg?auth=25d577e97d92e267f51f98909a74dc2279223e45b3409f784f93e3f350092f76",
-   "calor": 5.2
+   "calor": 5.3
   },
   {
    "deporte": "boxeo",
@@ -154,58 +236,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El fútbol, al límite",
-   "resumen": "Cinco meses después del Mundial con más selecciones de la historia y 104 partidos, jugadores de las cuatro semifinalistas pagan el desgaste con graves lesiones musculares y articulares.",
-   "enlace": "https://as.com/futbol/internacional/el-futbol-al-limite-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T08:09:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ERX3HCEGEFI23HCI5OX7AKP72Y.jpg?auth=0dc7087350ec54cc12f01dbb51c56c70ed306c9c7f2f61a7b16a372eb61de88e",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La ruta española que busca cumplir un sueño",
-   "resumen": "Cada vez más jugadores españoles optan por emprender el camino hacia el fútbol profesional extranjero. AS habla con algunos de los protagonistas que se han hecho un nombre lejos de sus casas.",
-   "enlace": "https://as.com/futbol/la-ruta-espanola-que-busca-cumplir-un-sueno-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T07:22:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTVRALUT4JEHNC65DQMPL6AMCA.jpg?auth=97148de26d9eb2359cdfe92cf207e90c2ff76ffbc2a08641aa4430b20608eb49",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Khalid Noureddine: “El Antequera ha pasado y me ha jodido, como les toque el Barça...”",
-   "resumen": "Tras eliminar al Málaga con un gol suyo, Khalid Norueddine, pichichi de Copa, volvió a pedirse al Barça. “Pasaríamos seguro”.",
-   "enlace": "https://as.com/futbol/khalid-noureddine-el-antequera-ha-pasado-y-me-ha-jodido-como-les-toque-el-barca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T06:17:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5Y3EXLJVNIRBHLERYCRXOKLCU.jpg?auth=2fdc4f5c4e62281039e7481ace64580e9c77dda755d15b49095176627dbe9882",
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El papel de los entrenadores ‘bomberos’",
-   "resumen": "En ocasiones, el entrenador tiene que rescatar a un equipo que se precipita hacia el descenso. Manolo Jiménez, salvador del Zaragoza en 2012, atiende a AS para compartir su experiencia.",
-   "enlace": "https://as.com/futbol/primera/el-papel-de-los-entrenadores-bomberos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T05:24:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA5XGY3C7JFGPG7ESHNPY4V5V4.jpg?auth=ee2767a42e8a611c32b9fd6e6d7c37d2ee6d1ff9a68bf19a99a8c4d25a6cfc45",
-   "calor": 3.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Juego de Tronos en LaLiga: los clubes miden fuerzas y apoyos",
-   "resumen": "Los clubes de Primera se encuentran divididos en dos bloques para elegir vicepresidente. Un pulso que sirve para calibrar lo que puede pasar en un año en las elecciones.",
-   "enlace": "https://as.com/futbol/primera/juego-de-tronos-en-laliga-los-clubes-miden-fuerzas-y-apoyos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T05:22:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOEKPZR2AZMVZOP3YQSP4ZNVZU.jpg?auth=35f96050bc56c5e5c383cd63a5ac3c49bc4d36796268b3985a1efa9fdb7cd2eb",
-   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -215,7 +247,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +257,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:52:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK6IRY5BANI7DCIIVENTTSGEWY.jpg?auth=b764c4cccf9be904320e8f6ed0181450729b7f0c67367e36483246133b004f97",
-   "calor": 3.3
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -235,16 +267,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T04:19:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 3.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La revelación Vozinha luego de ser el arquero sensación del Mundial 2026: “Quisieron aprovecharse”",
-   "resumen": "El caboverdiano, que acaba de ser campeón con el Colo Colo, afirmó que prioriza su integridad ante quienes buscaron beneficios comerciales por el estallido de su popularidad",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-revelacion-vozinha-luego-de-ser-el-arquero-sensacion-del-mundial-2026-quisieron-aprovecharse/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T03:24:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/THZQVCNGQ5DINHBTLX4AF5AOOA.jpg?auth=02117392856ba96c6b8574fe4c3f1f47692bc9a204f7e5d454116111b0c449cd&smart=true&width=1920&height=1080",
    "calor": 2.6
   },
   {
@@ -255,7 +277,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:14:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -266,7 +288,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T03:04:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
-   "calor": 8.4,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -277,7 +299,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T02:24:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
-   "calor": 6.1,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -288,7 +310,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T01:20:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -454,16 +476,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Ciclón taronja",
-   "resumen": "TJ Shorts volvió a liderar el rodillo taronja que fue superior a Dubái desde el inicio.",
-   "enlace": "https://as.com/baloncesto/euroliga/ciclon-taronja-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T21:22:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZGARPRAJOEDAN46AGKQYJ6VE.jpg?auth=da59a3671c542eb93e45e170cd74db31ca40848a685ec32d788f52db742e4d1f",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Tras la controversia por su género, Imane Khelif gana en su debut",
    "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat , en su primer…",
@@ -483,17 +495,6 @@ window.DATOS = {
    "fecha": "2026-12-15T19:41:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2197c07dbee.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA mantendrá Estados Unidos contra el Mundo para el Juego de Estrellas",
-   "resumen": "El partido se llevará a cabo el domingo 21 de febrero en Phoenix y regresará al horario estelar esta temporada, a 8p.m., hora del Este.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/nba-mantendra-estados-unidos-mundo-juego-estrellas_933888.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T19:23:32.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21933aa19ba.webp",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",

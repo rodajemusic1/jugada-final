@@ -26,6 +26,8 @@ jobs:
       url: ${{ steps.publicar.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # siempre la última versión, también al relanzar
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -38,7 +40,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/datos.js
           git diff --cached --quiet || git commit -m "Actualización automática $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git push
+          # Ponerse al día con lo último de GitHub (gana el dato más nuevo) antes de subir
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

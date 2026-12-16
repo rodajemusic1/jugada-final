@@ -38,34 +38,81 @@
   const hoy = diaRD(Date.now());
   $("actualizado").textContent = "Actualizado: " + haceCuanto(D.actualizado).toLowerCase();
 
+  // ---------- contenido propio ----------
+  // Crónicas automáticas (las escribe el robot) y artículos propios (data/articulos.json)
+  const CRONICAS = D.cronicas || [];
+  let ARTICULOS = [];
+  let articulosCargados = false;
+  let ultimoContado = null;
+  const porId = () => Object.fromEntries([...CRONICAS, ...ARTICULOS].map((x) => [x.id, x]));
+  const propio = (n) => n.tipo === "articulo" || n.tipo === "cronica";
+
   // ---------- noticias ----------
   function foto(n, i) {
-    let src = n.imagen, credito = n.fuente;
-    if (!src) { const r = RESPALDO[n.deporte]; [src, credito] = r[i % r.length]; }
-    return `<div class="foto" data-icono="${ICONO[n.deporte]}">
+    let src = n.imagen, credito = n.tipo === "articulo" ? "Jugada Final" : n.fuente;
+    if (!src) { const r = RESPALDO[n.deporte] || RESPALDO.beisbol; [src, credito] = r[i % r.length]; }
+    return `<div class="foto" data-icono="${ICONO[n.deporte] || "📰"}">
       <img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('sin-imagen')">
       <span class="credito">Foto: ${esc(credito)}</span></div>`;
   }
-  const enlace = (n, clase, html) => `<a class="${clase}" href="${esc(n.enlace)}" target="_blank" rel="noopener">${html}</a>`;
-  const firma = (n) => `<div class="firma">${esc(n.fuente)} · ${haceCuanto(n.fecha)}</div>`;
+  // Lo propio se abre dentro de la página; lo de otros medios, en su web
+  const enlace = (n, clase, html) => propio(n)
+    ? `<a class="${clase}" href="#/n/${encodeURIComponent(n.id)}">${html}</a>`
+    : `<a class="${clase}" href="${esc(n.enlace)}" target="_blank" rel="noopener">${html}</a>`;
+  const firma = (n) => `<div class="firma">${n.tipo === "articulo" ? `<b class="sello">Jugada Final</b> · ${esc(n.autor || "Redacción")}` : esc(n.fuente)} · ${haceCuanto(n.fecha)}</div>`;
   const filtra = (lista) => deporte === "todos" ? lista : lista.filter((x) => x.deporte === deporte);
 
   function pintarNoticias() {
-    const lista = filtra(D.noticias);
+    // Artículos propios mezclados con las noticias, del más nuevo al más viejo
+    const articulos = filtra(ARTICULOS);
+    const lista = [...articulos, ...filtra(D.noticias)].sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
     if (!lista.length) { $("destacada").innerHTML = '<p class="vacio">No hay noticias recientes de esta sección.</p>'; $("ultimas").innerHTML = ""; $("noticias").innerHTML = ""; return; }
-    const p = lista.find((n) => n.imagen) || lista[0];
+    // Portada: tu artículo marcado como destacado (3 días), si no tu artículo de hoy, si no la noticia más nueva con foto
+    const reciente = (n, h) => Date.now() - new Date(n.fecha) < h * 3600e3;
+    const p = articulos.find((n) => n.destacado && reciente(n, 72)) || articulos.find((n) => reciente(n, 24)) || lista.find((n) => n.imagen) || lista[0];
     const resto = lista.filter((n) => n !== p);
     $("destacada").innerHTML = enlace(p, "", `${foto(p, 0)}
         <span class="antetitulo">${NOMBRE[p.deporte]}</span>
         <h1>${esc(p.titulo)}</h1>
-        <p>${esc(p.resumen)}</p>${firma(p)}`);
+        <p>${esc(p.resumen || p.entradilla)}</p>${firma(p)}`);
     $("ultimas").innerHTML = resto.slice(0, 5).map((n) =>
       `<li>${enlace(n, "", `<span class="antetitulo">${NOMBRE[n.deporte]}</span><div class="t">${esc(n.titulo)}</div>${firma(n)}`)}</li>`).join("");
     $("noticias").innerHTML = resto.slice(5, 29).map((n, i) => enlace(n, "tarjeta", `${foto(n, i + 1)}
         <span class="antetitulo">${NOMBRE[n.deporte]}</span>
         <h3>${esc(n.titulo)}</h3>
-        <p>${esc(n.resumen)}</p>${firma(n)}`)).join("") || '<p class="vacio">No hay más noticias por ahora.</p>';
+        <p>${esc(n.resumen || n.entradilla)}</p>${firma(n)}`)).join("") || '<p class="vacio">No hay más noticias por ahora.</p>';
   }
+
+  // ---------- crónicas de los partidos ----------
+  let cronicasVisibles = 8;
+  const miniMarcador = (c) => {
+    const m = c.marcador, gV = m.vc > m.lc, gL = m.lc > m.vc;
+    return `<div class="mini-marcador ${c.deporte}">
+      <span class="mm-liga">${ICONO[c.deporte]} ${esc(c.liga)} · Final</span>
+      <span class="mm-fila ${gV ? "gana" : ""}"><span>${esc(m.visita)}</span><b>${m.vc}</b></span>
+      <span class="mm-fila ${gL ? "gana" : ""}"><span>${esc(m.local)}</span><b>${m.lc}</b></span>
+    </div>`;
+  };
+  // En Portada se alternan los deportes (béisbol, fútbol, NBA…) para que no lo tape uno solo
+  function alternar(lista) {
+    const grupos = {};
+    lista.forEach((c) => (grupos[c.deporte] ||= []).push(c));
+    const colas = ["beisbol", "futbol", "baloncesto"].map((d) => grupos[d] || []);
+    const out = [];
+    while (colas.some((q) => q.length)) colas.forEach((q) => q.length && out.push(q.shift()));
+    return out;
+  }
+  function pintarCronicas() {
+    const lista = deporte === "todos" ? alternar(CRONICAS) : filtra(CRONICAS);
+    $("seccion-cronicas").hidden = !lista.length;
+    $("cronicas").innerHTML = lista.slice(0, cronicasVisibles).map((c) => `<a class="cronica-tarjeta" href="#/n/${encodeURIComponent(c.id)}">
+        ${miniMarcador(c)}
+        <h3>${esc(c.titulo)}</h3>
+        <div class="firma"><b class="sello">Crónica</b> · ${new Date(c.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric" }).replace(",", "")}</div>
+      </a>`).join("");
+    $("ver-mas-cronicas").hidden = lista.length <= cronicasVisibles;
+  }
+  $("ver-mas-cronicas").addEventListener("click", () => { cronicasVisibles += 12; pintarCronicas(); });
 
   // ---------- partidos ----------
   function estadoPartido(p) {
@@ -78,10 +125,10 @@
   function tarjetaPartido(p) {
     const fin = p.estado === "Final";
     const fila = (eq, c, otro) => `<div class="fila ${fin && c > otro ? "ganador" : ""}"><span>${esc(eq)}</span><span class="marcador">${c ?? ""}</span></div>`;
-    return `<div class="partido">
-      <div class="liga"><span>${ICONO[p.deporte]} ${esc(p.liga)}</span><span>${estadoPartido(p)}</span></div>
-      ${fila(p.visita, p.vc, p.lc)}${fila(p.local, p.lc, p.vc)}
-    </div>`;
+    const conCronica = p.cid && CRONICAS.some((c) => c.id === p.cid);
+    const dentro = `<div class="liga"><span>${ICONO[p.deporte]} ${esc(p.liga)}</span><span>${estadoPartido(p)}</span></div>
+      ${fila(p.visita, p.vc, p.lc)}${fila(p.local, p.lc, p.vc)}${conCronica ? '<div class="leer-cronica">Leer la crónica →</div>' : ""}`;
+    return conCronica ? `<a class="partido con-cronica" href="#/n/${encodeURIComponent(p.cid)}">${dentro}</a>` : `<div class="partido">${dentro}</div>`;
   }
   function pintarPartidos() {
     const lista = filtra(D.partidos).slice(0, deporte === "todos" ? 10 : 16);
@@ -167,8 +214,10 @@
     deporte = b.dataset.deporte;
     orden = { col: null, asc: false };
     tablaActiva = 0;
+    cronicasVisibles = 8;
     $("buscar").value = "";
     pintarTodo();
+    if (location.hash.startsWith("#/n/")) location.hash = "#/";
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
@@ -177,9 +226,104 @@
     document.querySelectorAll(".solo-datos").forEach((s) => (s.hidden = boxeo));
     $("nota-boxeo").hidden = !boxeo;
     pintarNoticias();
+    pintarCronicas();
     if (!boxeo) { pintarPartidos(); pintarPosiciones(); pintarJugadores(); }
   }
   pintarTodo();
+
+  // ---------- lector: crónicas y artículos dentro de la página ----------
+  // Texto de los artículos: párrafos separados por una línea en blanco,
+  // «## » para subtítulos, «> » para citas y **negrita**.
+  function formatoTexto(t) {
+    return String(t || "").split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean).map((b) => {
+      let h = esc(b).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
+      if (b.startsWith("## ")) return `<h2>${h.slice(3)}</h2>`;
+      if (b.startsWith("&gt; ") || b.startsWith("> ")) return `<blockquote>${h.replace(/^&gt; /, "")}</blockquote>`;
+      return `<p>${h}</p>`;
+    }).join("");
+  }
+  const fechaLarga = (iso) => new Date(iso).toLocaleString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit" });
+
+  function marcadorGrande(c) {
+    const m = c.marcador;
+    const lado = (eq, n, gana) => `<div class="mg-equipo ${gana ? "gana" : ""}"><span class="mg-nombre">${esc(eq)}</span><span class="mg-num">${n}</span></div>`;
+    let extra = "";
+    if (c.tabla) extra += `<div class="tabla-envoltura"><table class="tabla pizarra"><thead><tr>${c.tabla.cabeceras.map((x) => `<th>${esc(x)}</th>`).join("")}</tr></thead>
+      <tbody>${c.tabla.filas.map((f) => `<tr>${f.map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+    if (c.goles?.length) extra += `<ul class="goles">${c.goles.map((g) => `<li><b>${esc(g.min)}</b> ${esc(g.jugador)}${g.tipo ? ` (${esc(g.tipo)})` : ""} · ${esc(g.equipo)}</li>`).join("")}</ul>`;
+    return `<div class="marcador-grande ${c.deporte}">
+      <div class="mg-liga">${ICONO[c.deporte]} ${esc(c.liga)} · Final</div>
+      <div class="mg-equipos">${lado(m.visita, m.vc, m.vc > m.lc)}<span class="mg-guion">–</span>${lado(m.local, m.lc, m.lc > m.vc)}</div>
+    </div>${extra}`;
+  }
+
+  function abrirLector(id) {
+    const n = porId()[id];
+    if (!n) {
+      // Puede que los artículos aún se estén cargando
+      if (!articulosCargados) return;
+      $("lector").innerHTML = `<div class="lector-cuerpo"><a class="volver" href="#/">← Volver a la portada</a><p class="vacio">Esta noticia ya no está disponible.</p></div>`;
+    } else {
+      const esCronica = n.tipo === "cronica";
+      const cabecera = esCronica ? marcadorGrande(n) : (n.imagen ? `<figure class="lector-foto">${foto(n, 0)}${n.pie ? `<figcaption>${esc(n.pie)}</figcaption>` : ""}</figure>` : "");
+      const cuerpo = esCronica ? n.parrafos.map((p) => `<p>${esc(p)}</p>`).join("") : formatoTexto(n.cuerpo);
+      const firmaLarga = esCronica
+        ? `Crónica automática de <b>Jugada Final</b> con datos de ${esc(n.datos)} · Partido del ${new Date(n.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long" }).replace(",", "")}`
+        : `Por <b>${esc(n.autor || "Redacción Jugada Final")}</b> · ${fechaLarga(n.fecha)}`;
+      const url = location.href;
+      const relacionados = [...ARTICULOS, ...CRONICAS].filter((x) => x.id !== n.id && x.deporte === n.deporte)
+        .sort((a, b) => new Date(b.fecha) - new Date(a.fecha)).slice(0, 4);
+      $("lector").innerHTML = `<div class="lector-cuerpo">
+        <a class="volver" href="#/">← Volver a la portada</a>
+        <span class="antetitulo">${NOMBRE[n.deporte] || ""} · ${esCronica ? "Crónica" : "Jugada Final"}</span>
+        <h1>${esc(n.titulo)}</h1>
+        ${n.entradilla ? `<p class="entradilla">${esc(n.entradilla)}</p>` : ""}
+        <div class="firma">${firmaLarga}</div>
+        ${cabecera}
+        <div class="texto">${cuerpo}</div>
+        <div class="compartir">
+          <span>Compartir:</span>
+          <a href="https://wa.me/?text=${encodeURIComponent(n.titulo + " " + url)}" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(n.titulo)}&url=${encodeURIComponent(url)}" target="_blank" rel="noopener">X</a>
+          <button type="button" id="copiar-enlace">Copiar enlace</button>
+        </div>
+        ${relacionados.length ? `<h2 class="titulo-seccion">Más de ${NOMBRE[n.deporte] || "Jugada Final"}</h2>
+          <div class="relacionados">${relacionados.map((r) => `<a href="#/n/${encodeURIComponent(r.id)}"><span class="antetitulo">${r.tipo === "cronica" ? "Crónica" : "Jugada Final"}</span><b>${esc(r.titulo)}</b><span class="firma">${haceCuanto(r.fecha)}</span></a>`).join("")}</div>` : ""}
+      </div>`;
+      document.title = `${n.titulo} · Jugada Final`;
+      $("copiar-enlace").addEventListener("click", (e) => { navigator.clipboard?.writeText(url); e.target.textContent = "¡Copiado!"; });
+      // Contar la visita al artículo en GoatCounter
+      // (la primera carga directa ya la cuenta count.js; aquí se cuentan los cambios dentro de la página)
+      if (ultimoContado !== null && ultimoContado !== id && window.goatcounter?.count) window.goatcounter.count({ path: "/n/" + id, title: n.titulo });
+      ultimoContado = id;
+    }
+    $("lector").hidden = false;
+    $("portada-pagina").hidden = true;
+    window.scrollTo(0, 0);
+  }
+
+  function ruta() {
+    const m = location.hash.match(/^#\/n\/(.+)$/);
+    if (m) return abrirLector(decodeURIComponent(m[1]));
+    if (ultimoContado === null) ultimoContado = "";   // la portada ya la contó count.js
+    $("lector").hidden = true;
+    $("portada-pagina").hidden = false;
+    document.title = "Jugada Final · Noticias, resultados y estadísticas";
+  }
+  window.addEventListener("hashchange", ruta);
+  ruta();
+
+  // Artículos propios: se leen aparte para que aparezcan en cuanto se publican
+  fetch(`data/articulos.json?t=${Date.now()}`, { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : []))
+    .catch(() => [])
+    .then((lista) => {
+      ARTICULOS = (Array.isArray(lista) ? lista : []).map((a) => ({ ...a, tipo: "articulo" }));
+      articulosCargados = true;
+      pintarNoticias();
+      ruta();
+    });
 
   // ---------- contador de visitas (GoatCounter, gratis y sin cookies) ----------
   // Panel con el flujo de visitas: https://<CODIGO>.goatcounter.com
@@ -189,6 +333,9 @@
     s.async = true;
     s.src = "https://gc.zgo.at/count.js";
     s.dataset.goatcounter = `https://${GOATCOUNTER}.goatcounter.com/count`;
+    // Si se entra directo a un artículo (#/n/...), se cuenta como esa página
+    const m = location.hash.match(/^#\/n\/(.+)$/);
+    if (m) s.dataset.goatcounterSettings = JSON.stringify({ path: "/n/" + decodeURIComponent(m[1]) });
     document.head.appendChild(s);
     // Total de visitas a la vista de todos
     fetch(`https://${GOATCOUNTER}.goatcounter.com/counter/TOTAL.json`)

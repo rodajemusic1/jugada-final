@@ -10,6 +10,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { cronicaLidom, cronicaNba, cronicaFutbol } = require("./cronicas");
 
 const SALIDA = path.join(__dirname, "..", "data", "datos.js");
 const ZONA = "America/Santo_Domingo";
@@ -28,6 +29,7 @@ const diaRD = (desplazamiento = 0) => {
   const d = new Date(Date.now() + desplazamiento * 864e5);
   return new Intl.DateTimeFormat("en-CA", { timeZone: ZONA }).format(d); // AAAA-MM-DD
 };
+const diaRDde = (iso) => new Intl.DateTimeFormat("en-CA", { timeZone: ZONA }).format(new Date(iso));
 const horaRD = (iso) => new Date(iso).toLocaleTimeString("es-DO", { timeZone: ZONA, hour: "numeric", minute: "2-digit" });
 const fechaCorta = (iso) => new Date(iso).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "short", day: "numeric" });
 const avisos = [];
@@ -121,18 +123,21 @@ const nom = (n) => NOMBRES[n] || n;
 const temporadaLidom = () => { const d = new Date(); return d.getMonth() >= 8 ? d.getFullYear() : d.getFullYear() - 1; };
 
 async function lidomPartidos() {
-  const j = await pedir(`https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=${LIDOM}&startDate=${diaRD(-3)}&endDate=${diaRD(0)}&hydrate=linescore`);
-  return j.dates.flatMap((d) => d.games).map((g) => {
+  const j = await pedir(`https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=${LIDOM}&startDate=${diaRD(-3)}&endDate=${diaRD(0)}&hydrate=linescore,decisions,venue`);
+  return j.dates.flatMap((d) => d.games);
+}
+function partidoLidom(g) {
+  {
     const est = g.status.abstractGameState; // Preview | Live | Final
     const ls = g.linescore || {};
     const p = { deporte: "beisbol", liga: "LIDOM", fecha: g.gameDate, local: nom(g.teams.home.team.name), visita: nom(g.teams.away.team.name), lc: g.teams.home.score ?? null, vc: g.teams.away.score ?? null };
     if (g.status.detailedState === "Postponed") p.estado = "Pospuesto";
-    else if (est === "Final") p.estado = "Final";
+    else if (est === "Final") { p.estado = "Final"; p.cid = `c-lidom-${g.gamePk}`; }
     else if (est === "Live") { p.vivo = true; const parte = { Top: "Alta", Bottom: "Baja", Middle: "Mitad", End: "Fin" }[ls.inningState] || "";
       p.estado = ls.currentInning ? `${parte} ${ls.currentInning}ª`.trim() : "En juego"; }
     else p.estado = horaRD(g.gameDate);
     return p;
-  });
+  }
 }
 
 async function lidomPosiciones() {
@@ -170,14 +175,17 @@ function partidoEspn(e, deporte, liga) {
   const st = e.status.type;
   const p = { deporte, liga, fecha: e.date, local: casa.team.shortDisplayName || casa.team.displayName, visita: fuera.team.shortDisplayName || fuera.team.displayName,
     lc: st.state === "pre" ? null : +casa.score, vc: st.state === "pre" ? null : +fuera.score };
-  if (st.state === "post") p.estado = st.name === "STATUS_POSTPONED" ? "Pospuesto" : "Final";
+  if (st.state === "post") {
+    p.estado = st.name === "STATUS_POSTPONED" ? "Pospuesto" : "Final";
+    if (p.estado === "Final") p.cid = `c-${liga.toLowerCase()}-${e.id}`;
+  }
   else if (st.state === "in") { p.vivo = true; p.estado = (e.status.displayClock && deporte === "futbol") ? e.status.displayClock : st.shortDetail.replace(/Quarter|Qtr/i, "C"); }
   else p.estado = horaRD(e.date);
   return p;
 }
-async function espnDias(rutaLiga, deporte, liga, dias) {
+async function espnDias(rutaLiga, dias) {
   const res = await Promise.all(dias.map((d) => pedir(`${ESPN}/${rutaLiga}/scoreboard?dates=${diaRD(d).replace(/-/g, "")}`)));
-  return res.flatMap((j) => j.events || []).map((e) => partidoEspn(e, deporte, liga));
+  return res.flatMap((j) => j.events || []);
 }
 
 async function futbolPosiciones() {
@@ -234,16 +242,16 @@ async function nbaJugadores() {
   try { anterior = JSON.parse(fs.readFileSync(SALIDA, "utf8").replace(/^[\s\S]*?window\.DATOS\s*=\s*/, "").replace(/;\s*$/, "")); } catch {}
   const prev = (ruta, porDefecto) => ruta.split(".").reduce((o, k) => o?.[k], anterior) ?? porDefecto;
 
-  const [lista, lp, lpos, ljug, fut1, fut2, fpos, fjug, nba, npos, njug] = await Promise.all([
+  const [lista, juegosLidom, lpos, ljug, evLiga, evChamp, fpos, fjug, evNba, npos, njug] = await Promise.all([
     noticias(),
     intentar("LIDOM partidos", lidomPartidos, null),
     intentar("LIDOM posiciones", lidomPosiciones, prev("posiciones.beisbol")),
     intentar("LIDOM jugadores", lidomJugadores, prev("jugadores.beisbol")),
-    intentar("LaLiga partidos", () => espnDias("soccer/esp.1", "futbol", "LaLiga", [-3, -2, -1, 0]), null),
-    intentar("Champions partidos", () => espnDias("soccer/uefa.champions", "futbol", "Champions", [-3, -2, -1, 0]), null),
+    intentar("LaLiga partidos", () => espnDias("soccer/esp.1", [-3, -2, -1, 0]), null),
+    intentar("Champions partidos", () => espnDias("soccer/uefa.champions", [-3, -2, -1, 0]), null),
     intentar("LaLiga posiciones", futbolPosiciones, prev("posiciones.futbol")),
     intentar("LaLiga jugadores", futbolJugadores, prev("jugadores.futbol")),
-    intentar("NBA partidos", () => espnDias("basketball/nba", "baloncesto", "NBA", [-1, 0]), null),
+    intentar("NBA partidos", () => espnDias("basketball/nba", [-1, 0]), null),
     intentar("NBA posiciones", nbaPosiciones, prev("posiciones.baloncesto")),
     intentar("NBA jugadores", nbaJugadores, prev("jugadores.baloncesto"))
   ]);
@@ -254,14 +262,43 @@ async function nbaJugadores() {
   const orden = (p) => (p.vivo ? 0 : p.estado === "Final" ? 1 : 2);
   const prevPartidos = (dep) => (anterior.partidos || []).filter((p) => p.deporte === dep);
   const partidos = [
-    ...(lp ?? prevPartidos("beisbol")),
-    ...(fut1 || fut2 ? [...(fut1 || []), ...(fut2 || [])] : prevPartidos("futbol")),
-    ...(nba ?? prevPartidos("baloncesto"))
+    ...(juegosLidom ? juegosLidom.map(partidoLidom) : prevPartidos("beisbol")),
+    ...(evLiga || evChamp ? [...(evLiga || []).map((e) => partidoEspn(e, "futbol", "LaLiga")), ...(evChamp || []).map((e) => partidoEspn(e, "futbol", "Champions"))] : prevPartidos("futbol")),
+    ...(evNba ? evNba.map((e) => partidoEspn(e, "baloncesto", "NBA")) : prevPartidos("baloncesto"))
   ].sort((a, b) => orden(a) - orden(b) || (orden(a) === 1 ? new Date(b.fecha) - new Date(a.fecha) : new Date(a.fecha) - new Date(b.fecha)));
+
+  // ---------- crónicas propias de los partidos terminados ----------
+  const cronicas = [];
+  const ultimoDia = (fechas) => fechas.map((f) => diaRDde(f)).sort().pop();
+  // LIDOM (necesita el boxscore de cada juego)
+  const finLidom = (juegosLidom || []).filter((g) => g.status.abstractGameState === "Final" && g.teams.home.score != null);
+  const diaLidom = ultimoDia(finLidom.map((g) => g.gameDate));
+  const ctxLidom = Object.fromEntries((lpos?.grupos?.[0]?.filas || []).map((f) => [f[0], [f[1], f[2]]]));
+  const boxes = await Promise.all(finLidom.map((g) => intentar("LIDOM boxscore", () => pedir(`https://statsapi.mlb.com/api/v1/game/${g.gamePk}/boxscore`), null)));
+  finLidom.forEach((g, i) => {
+    if (!boxes[i]) return;
+    const r = intentar("Crónica LIDOM", async () => cronicaLidom(g, boxes[i], nom, diaRDde(g.gameDate) === diaLidom ? ctxLidom : null), null);
+    cronicas.push(r);
+  });
+  // Fútbol
+  const fin = (evs) => (evs || []).filter((e) => e.status.type.state === "post" && e.status.type.name !== "STATUS_POSTPONED");
+  const diaLiga = ultimoDia(fin(evLiga).map((e) => e.date));
+  const ctxLiga = Object.fromEntries((fpos?.grupos?.[0]?.filas || []).map((f, i) => [f[0], { pos: i + 1, pts: f[6] }]));
+  fin(evLiga).forEach((e) => cronicas.push(intentar("Crónica LaLiga", async () => cronicaFutbol(e, "LaLiga", diaRDde(e.date) === diaLiga ? ctxLiga : null), null)));
+  fin(evChamp).forEach((e) => cronicas.push(intentar("Crónica Champions", async () => cronicaFutbol(e, "Champions", null), null)));
+  // NBA
+  fin(evNba).forEach((e) => cronicas.push(intentar("Crónica NBA", async () => cronicaNba(e, null), null)));
+
+  const nuevas = (await Promise.all(cronicas)).filter(Boolean);
+  // Se conservan las crónicas de días anteriores (hasta 7 días) para que sus enlaces sigan funcionando
+  const ids = new Set(nuevas.map((c) => c.id));
+  const todasCronicas = [...nuevas, ...(anterior.cronicas || []).filter((c) => !ids.has(c.id) && Date.now() - new Date(c.fecha) < 7 * 864e5)]
+    .sort((a, b) => new Date(b.fecha) - new Date(a.fecha)).slice(0, 80);
 
   const datos = {
     actualizado: new Date().toISOString(),
     noticias: lista,
+    cronicas: todasCronicas,
     partidos,
     posiciones: { beisbol: lpos, futbol: fpos, baloncesto: npos },
     jugadores: { beisbol: ljug, futbol: fjug, baloncesto: njug }
@@ -271,6 +308,6 @@ async function nbaJugadores() {
   fs.writeFileSync(SALIDA, js);
 
   const porDep = lista.reduce((o, n) => ((o[n.deporte] = (o[n.deporte] || 0) + 1), o), {});
-  console.log(`Listo: ${lista.length} noticias ${JSON.stringify(porDep)}, ${partidos.length} partidos.`);
+  console.log(`Listo: ${lista.length} noticias ${JSON.stringify(porDep)}, ${partidos.length} partidos, ${todasCronicas.length} crónicas (${nuevas.length} de esta vuelta).`);
   if (avisos.length) console.log("Avisos (se usaron los datos anteriores):\n - " + avisos.join("\n - "));
 })();

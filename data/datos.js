@@ -1,7 +1,70 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T01:25:58.635Z",
+ "actualizado": "2026-12-16T01:35:21.184Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "La MLB responde",
+   "resumen": "¿Qué ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores que actúan en el Caribe si alguno de ellos se ve af",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/mlb-responde_933968.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T01:20:41.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg"
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Damian Lillard, evaluado por posible nuevo coágulo",
+   "resumen": "Damian Lillard es evaluado por el comité médico de la NBA para determinar si existe la posibilidad un nuevo coágulo en la pantorrilla derecha",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17644398/damian-lillard-evaluacion-posible-aparicion-coagulo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T01:18:08.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Joshua vs. Fury, 200 millones de dólares tirados a la basura",
+   "resumen": "El boxeo quedó golpeado con la pobre presentación de Joshua y Fury, Benavidez entra a la puja por el Estadio Azteca y Lara resucita a los 43 años.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17640469/anthony-joshua-vs-tyson-fury-200-millones-basura-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T01:14:32.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dueño del Como sobre Nico Paz y Real Madrid",
+   "resumen": "El futuro del argentino de cara a la próxima temporada es incierto, ante un gran número de interesados en incorporarlo.",
+   "enlace": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17642453/como-nico-paz-dueno-real-madrid-derecho-recomprarlo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T01:14:20.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brian Gutiérrez dejaría Chivas para jugar en la MLS",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T00:42:25.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Diego Alonso, opción para reemplazar a Mohamed",
+   "resumen": "El equipo que participó en la Copa Intercontinental prioriza el contratar a un técnico que ya conozca la Liga Mx, por eso buscarían al uruguayo.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17643659/toluca-diego-alonso-principal-opcion-remplazar-mohamed",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T00:42:25.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
+   "resumen": "El Barcelona no tuvo dificultades para superar al Real Zaragoza e instalarse en los Octavos de Final de la Copa del Rey que se jugarán en enero.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17644374/barcelona-zaragoza-copa-rey-diecisaisavos-de-final-claves",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T23:39:39.000Z",
+   "imagen": null
+  },
   {
    "deporte": "futbol",
    "titulo": "Resumen y goles del Cartagena vs Sevilla, dieciseisavos de final Copa del Rey 24-25",
@@ -84,6 +147,42 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/S32SKIISWZIC3M5F6VSQ4HJ2NU.jpg?auth=1c1510e450c5271c37601dd1f91ce849d0615ea97528753f29509bbfd11250b6"
   },
   {
+   "deporte": "futbol",
+   "titulo": "Pochettino contempla dobles sesiones para evitar el descenso del United",
+   "resumen": "El técnico argentino busca aprovechar la semana sin partidos para mejorar el rendimiento del Manchester United, penúltimo de la Premier League",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17640619/pochettino-manchester-united-evitar-descenso",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T22:47:06.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cómo está la Premier League: Arsenal se despega y Manchester United se hunde",
+   "resumen": "La liga inglesa va tomando forma con el paso de los partidos.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17639444/premier-league-2026-27-tabla-posiciones",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T22:47:06.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de pases 2027 en Europa: Endrick, Garnacho y otros 10 jugadores a tener en cuenta",
+   "resumen": "El mercado de enero promete movimientos importantes, con varios futbolistas que buscan recuperar protagonismo y clubes necesitados de refuerzos.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17639812/mercado-de-pases-europa-2027-endrick-garnacho-lisandro-martinez-balogun-foden-cherki",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T22:46:55.000Z",
+   "imagen": null
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid: Mourinho toma una decisión con Pitarch para el mercado de enero",
+   "resumen": "El juvenil jugó apenas su segundo partido de la temporada en el 5-0 sobre Osasuna.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639783/real-madrid-mourinho-decision-pitarch-mercado-enero",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T22:46:35.000Z",
+   "imagen": null
+  },
+  {
    "deporte": "baloncesto",
    "titulo": "Mazazo al Madrid",
    "resumen": "Los blancos pierden en casa con un Bayern que se exhibe en los triples (18 de 32) y se quedan ya a cuatro victorias del líder. Cuarta derrota en seis jornadas. Entre Maledon y Campazzo, 69 de…",
@@ -129,15 +228,6 @@ window.DATOS = {
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250040_221233_still.0000001.jpg"
   },
   {
-   "deporte": "futbol",
-   "titulo": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
-   "resumen": "El ex delantero de Boca Juniors recordó la final de la Copa Libertadores 2018 y su enfrentamiento en cancha de Racing con su compañero",
-   "enlace": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15T21:47:22.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DEILAHVIV5HRTDYWB3CDNTD6J4.png?auth=ac11b68bbb819b3730a22dabf0d2718714fc9c46551e21dd3d4928a14314b24a&smart=true&width=2752&height=1536"
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El Unicaja evita otro mal trago",
    "resumen": "Los malagueños ponen fin a una racha de tres derrotas consecutivas y certifican el liderato de grupo con sufrimiento (perdían 73-69 a un minuto del final). 21-15 de Willy.",
@@ -174,69 +264,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VNBKABCMJNM4XJESWVEAYQXYMM.jpg?auth=1f6762054c80c489fb12c7732cfcabd7d05778f5cc3127ce682523c2990bcefc"
   },
   {
-   "deporte": "futbol",
-   "titulo": "El Barça derrota al Jaén FS y recupera la segunda plaza",
-   "resumen": "Los de Javi Rodríguez superan al equipo andaluz y escalan un puesto en la tabla. El Palma, líder, a un paso de conquistar el Torneo Apertura.",
-   "enlace": "https://as.com/masdeporte/el-barca-derrota-al-jaen-fs-y-recupera-la-segunda-plaza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T21:06:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AYQWTVIUJFE3HDWTREC4LVDABU.jpg?auth=28ad9a7c39bfb15db4fc5b5c0249a1f75eb7d59f9f1c784248a80e3169641f0d"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Terré detiene, Bea Ortiz golea y España saborea la Superfinal",
-   "resumen": "La Selección lidera su grupo, a falta de medirse con Rusia, tras doblegar a la campeona del mundo, Grecia, con 11 paradas de la portera, y cuatro goles y tres asistencias de la capitana.",
-   "enlace": "https://as.com/masdeporte/terre-detiene-bea-ortiz-golea-y-espana-saborea-la-superfinal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:53:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIT7R5N5HZED5ILQJNW5LKR5ZE.webp?auth=083ceaffdba29369da22704b67eaa34e682a94721768c5fd06dae80e4621c7c6"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El autobús del Barcelona acaba con un par de lunas rotas",
-   "resumen": "Varios aficionados zaragocistas lanzaron objetos al autocar azulgrana a su llegada al Ibercaja Estadio. El Real Zaragoza ha condenado estos actos vandálicos.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-autobus-del-barcelona-acaba-con-un-par-de-lunas-rotas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:30:56.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249983_185744_still.0000001.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pellegrini: “Todo fue positivo”",
-   "resumen": "El técnico del Betis celebra el pase a los octavos de la Copa mientras Fidalgo muestra su felicidad: “Hay jugadores superlativos en mi posición”.",
-   "enlace": "https://as.com/futbol/copa_del_rey/pellegrini-todo-fue-positivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:30:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DMCVVFULVNJVP54KYEWJEL7HI.jpg?auth=c6cb121dabcabed9b223a5fbdb06503516d445a69287e52c1e66b9bb1220602b"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Europa en estado de Gràcia, el Málaga en desgracia",
-   "resumen": "Un gol de Khalid da el pase a octavos de final al Europa ante un Málaga que se sigue arrastrando por esos campos. Fiesta grande en el barrio de Gràcia.",
-   "enlace": "https://as.com/futbol/el-europa-en-estado-de-gracia-el-malaga-en-desgracia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:23:29.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250042_222900_still.0000001.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Demasiado Betis para el Zamora",
-   "resumen": "La unidad B de Pellegrini basta para tumbar a un rival que demostró pasión y ambición. Fidalgo, Ruibal y Losada liquidan el paseo verdiblanco.",
-   "enlace": "https://as.com/futbol/copa_del_rey/demasiado-betis-para-el-zamora-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:02:49.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250041_222721_still.0000001.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El derbi canario peligra para Caro",
-   "resumen": "Se tuvo que retirar lesionado del partido contra el Celta Fortuna. Las Palmas confirma que sufre una rotura fibrilar en el isquiotibial izquierdo.",
-   "enlace": "https://as.com/futbol/segunda/el-derbi-canario-peligra-para-caro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T19:54:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSI3I25J4RAVBDMBVJYH33KDTY.jpg?auth=29ccaefa4470d58d105cf65262ad659a5dc900866a9268f28a5aca5155921e45"
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Los Gigantes del Cibao contratan al inicialista Luken Baker",
    "resumen": "La incorporación de Baker fortalece el potencial ofensivo de los Gigantes, que continúan realizando movimientos con el objetivo de presentar un equipo competitivo en el béisbol invernal dominicano.",
@@ -271,6 +298,15 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T19:16:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2190ff6d45d.webp"
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Knicks, Heat y Lakers, los ganadores de la jornada en la NBA, mientras los Sixers se hunden",
+   "resumen": "Además, en la jornada del lunes vencieron Celtics, Nets, Mavericks, Grizzlies, Suns, Timberwolves y Hornets.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17642516/resumen-nba-lunes-knicks-heat-lakers-ganadores-mientras-sixers-se-hunde",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-15T16:45:52.000Z",
+   "imagen": null
   },
   {
    "deporte": "beisbol",
@@ -316,24 +352,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-15T12:31:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQURYRDRG5A7DHVSQLWWBKTL5Y.jpg?auth=1ef150a5d35b3dbb8ffec2d2105ae1c436eb6388cffbd57563c26067d52f66e5"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Scariolo, rumbo a Israel",
-   "resumen": "El ex seleccionador nacional viajará el viernes para cerrar los últimos flecos de su contrato con el Hapoel. El anuncio de su nombramiento como entrenador podría ser oficial domingo o lunes.",
-   "enlace": "https://as.com/baloncesto/euroliga/scariolo-rumbo-a-israel-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T12:09:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VUVERZORCZMZ3JTS2UVZML4MMI.jpg?auth=63034fece69592dc1e698341a4f393d41deb6f028dafd095f6142bd45023e448"
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Bridges anota 30, Towns 17 con 13 rebotes y Knicks vencen a los Rockets",
-   "resumen": "Fue apenas la segunda victoria en ocho partidos para los Knicks después de que los campeones defensores de la NBA arrancaron con marca de 12-6.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261215/bridges-anota-30-towns-17-13-rebotes-knicks-vencen-rockets_933822.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T11:21:56.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b2122a9084a2.webp"
   },
   {
    "deporte": "beisbol",
@@ -408,15 +426,6 @@ window.DATOS = {
    "imagen": "https://www.infobae.com/resizer/v2/3HD262SMD5AXRJVXO2BG6JXOBI.png?auth=7a877a0e5dd0f1775a69475a0483a1bd7cf7fd1d32d3e4f1a63c702096e4e446&smart=true&width=1920&height=1080"
   },
   {
-   "deporte": "beisbol",
-   "titulo": "El conjunto Malta Morena se corona campeón de la Liga Soprovis",
-   "resumen": "El poderoso bateador Víctor Fernández gana el Derby de Jonrones realizado previo a la premiación y la cena navideña de la entidad",
-   "enlace": "https://listindiario.com/el-deporte/olimpismo/20261214/conjunto-malta-morena-corona-campeon-liga-soprovis_933782.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-14T22:36:52.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/14/6b206d74ea03c.jpeg"
-  },
-  {
    "deporte": "boxeo",
    "titulo": "La boxeadora Imane Khelif, contra la prueba genética del COI para probar la feminidad",
    "resumen": "El organismo también indicó que atletas transgénero XY (hombres biológicos) y con trastornos del desarrollo sexual sensibles a los andrógenos deberán competir en categorías masculinas.",
@@ -444,6 +453,1384 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUFMR7D3EVHBFG4JWHARDKGLQY.jpeg?auth=11c1b385bc6e09b0b390208200ec6d8c6d9fa45efca8c858c8d68afc3d14bafe"
   }
  ],
+ "cronicas": [
+  {
+   "id": "c-nba-401910114",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T03:00Z",
+   "titulo": "Austin Reaves anota 31 y los Lakers vencen a los Pelicans",
+   "entradilla": "Los Lakers derrotaron 111-103 a los Pelicans el lunes 14 de diciembre en el crypto.com Arena.",
+   "parrafos": [
+    "Por los Lakers, Austin Reaves fue el máximo anotador con 31 puntos y Walker Kessler capturó 10 rebotes.",
+    "El último cuarto marcó la diferencia: los Lakers lo ganaron 32-22. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
+    "En los Pelicans, Zion Williamson fue el máximo anotador con 24 puntos, Yves Missi capturó 8 rebotes y Jeremiah Fears repartió 5 asistencias.",
+    "Los Lakers quedan con récord de 19-6; los Pelicans, con 8-19."
+   ],
+   "marcador": {
+    "visita": "Pelicans",
+    "vc": 103,
+    "local": "Lakers",
+    "lc": 111
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Pelicans",
+      30,
+      25,
+      26,
+      22,
+      103
+     ],
+     [
+      "Lakers",
+      28,
+      29,
+      22,
+      32,
+      111
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910112",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T02:00Z",
+   "titulo": "Devin Booker anota 33 y los Suns vencen a los Hawks",
+   "entradilla": "Los Suns derrotaron 124-106 a los Hawks el lunes 14 de diciembre en el Mortgage Matchup Center.",
+   "parrafos": [
+    "Por los Suns, Devin Booker fue el máximo anotador con 33 puntos, Khaman Maluach capturó 10 rebotes y Collin Gillespie repartió 4 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Suns lo ganaron 37-23.",
+    "En los Hawks, Onyeka Okongwu fue el máximo anotador con 18 puntos y Dyson Daniels capturó 15 rebotes.",
+    "Los Suns quedan con récord de 11-14; los Hawks, con 15-10."
+   ],
+   "marcador": {
+    "visita": "Hawks",
+    "vc": 106,
+    "local": "Suns",
+    "lc": 124
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Hawks",
+      31,
+      27,
+      23,
+      25,
+      106
+     ],
+     [
+      "Suns",
+      29,
+      35,
+      37,
+      23,
+      124
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910113",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T02:00Z",
+   "titulo": "Los Timberwolves vencen 119-115 a los Jazz",
+   "entradilla": "Los Timberwolves derrotaron 119-115 a los Jazz el lunes 14 de diciembre en el Delta Center.",
+   "parrafos": [
+    "Por los Timberwolves, LaMelo Ball fue el máximo anotador con 29 puntos y Jaden McDaniels capturó 13 rebotes.",
+    "El primer cuarto marcó la diferencia: los Timberwolves lo ganaron 35-23.",
+    "En los Jazz, Keyonte George fue el máximo anotador con 25 puntos y Jusuf Nurkic capturó 9 rebotes.",
+    "Los Timberwolves quedan con récord de 20-7; los Jazz, con 7-20."
+   ],
+   "marcador": {
+    "visita": "Timberwolves",
+    "vc": 119,
+    "local": "Jazz",
+    "lc": 115
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Timberwolves",
+      35,
+      26,
+      27,
+      31,
+      119
+     ],
+     [
+      "Jazz",
+      23,
+      19,
+      37,
+      36,
+      115
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910111",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T01:30Z",
+   "titulo": "Mikal Bridges anota 30 y los Knicks vencen a los Rockets",
+   "entradilla": "Los Knicks derrotaron 113-107 a los Rockets el lunes 14 de diciembre en el Toyota Center (Houston).",
+   "parrafos": [
+    "Por los Knicks, Mikal Bridges fue el máximo anotador con 30 puntos, Karl-Anthony Towns capturó 13 rebotes y Josh Hart repartió 9 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Knicks lo ganaron 37-23.",
+    "En los Rockets, Kevin Durant fue el máximo anotador con 27 puntos y Amen Thompson capturó 17 rebotes.",
+    "Los Knicks quedan con récord de 14-12; los Rockets, con 19-7."
+   ],
+   "marcador": {
+    "visita": "Knicks",
+    "vc": 113,
+    "local": "Rockets",
+    "lc": 107
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Knicks",
+      31,
+      24,
+      37,
+      21,
+      113
+     ],
+     [
+      "Rockets",
+      24,
+      32,
+      23,
+      28,
+      107
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910108",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T01:00Z",
+   "titulo": "Bam Adebayo anota 30 y los Heat vencen a los Bulls",
+   "entradilla": "Los Heat derrotaron 125-120 a los Bulls el lunes 14 de diciembre en el United Center.",
+   "parrafos": [
+    "Por los Heat, Bam Adebayo fue el máximo anotador con 30 puntos, Giannis Antetokounmpo capturó 13 rebotes y Davion Mitchell repartió 14 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Heat lo ganaron 47-24.",
+    "En los Bulls, Norman Powell fue el máximo anotador con 34 puntos y Josh Giddey capturó 8 rebotes.",
+    "Los Heat quedan con récord de 17-8; los Bulls, con 10-15."
+   ],
+   "marcador": {
+    "visita": "Heat",
+    "vc": 125,
+    "local": "Bulls",
+    "lc": 120
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Heat",
+      27,
+      47,
+      28,
+      23,
+      125
+     ],
+     [
+      "Bulls",
+      33,
+      24,
+      34,
+      29,
+      120
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910109",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T01:00Z",
+   "titulo": "Cooper Flagg anota 35 y los Mavericks vencen a los Bucks",
+   "entradilla": "Los Mavericks derrotaron 119-104 a los Bucks el lunes 14 de diciembre en el American Airlines Center.",
+   "parrafos": [
+    "Por los Mavericks, Cooper Flagg fue el máximo anotador con 35 puntos y Daniel Gafford capturó 11 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Mavericks lo ganaron 40-24.",
+    "En los Bucks, Ryan Rollins fue el máximo anotador con 24 puntos, Kel'el Ware capturó 8 rebotes y Tyler Herro repartió 5 asistencias.",
+    "Los Mavericks quedan con récord de 14-10; los Bucks, con 5-22."
+   ],
+   "marcador": {
+    "visita": "Bucks",
+    "vc": 104,
+    "local": "Mavericks",
+    "lc": 119
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Bucks",
+      26,
+      26,
+      24,
+      28,
+      104
+     ],
+     [
+      "Mavericks",
+      20,
+      28,
+      40,
+      31,
+      119
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910110",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T01:00Z",
+   "titulo": "Cedric Coward anota 44 y los Grizzlies vencen a los Warriors",
+   "entradilla": "Los Grizzlies derrotaron 135-129 a los Warriors el lunes 14 de diciembre en el FedExForum.",
+   "parrafos": [
+    "Por los Grizzlies, Cedric Coward fue el máximo anotador con 44 puntos, Isaiah Stewart capturó 8 rebotes y Javon Small repartió 7 asistencias.",
+    "El primer cuarto marcó la diferencia: los Grizzlies lo ganaron 43-34.",
+    "En los Warriors, Stephen Curry fue el máximo anotador con 40 puntos, Yaxel Lendeborg capturó 8 rebotes y Draymond Green repartió 7 asistencias.",
+    "Los Grizzlies quedan con récord de 18-9; los Warriors, con 14-11."
+   ],
+   "marcador": {
+    "visita": "Warriors",
+    "vc": 129,
+    "local": "Grizzlies",
+    "lc": 135
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Warriors",
+      34,
+      29,
+      35,
+      31,
+      129
+     ],
+     [
+      "Grizzlies",
+      43,
+      24,
+      34,
+      34,
+      135
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910107",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T00:30Z",
+   "titulo": "Los Celtics arrollan 134-103 a los Wizards",
+   "entradilla": "Los Celtics derrotaron 134-103 a los Wizards el lunes 14 de diciembre en el TD Garden.",
+   "parrafos": [
+    "Por los Celtics, Baylor Scheierman fue el máximo anotador con 25 puntos y 14 rebotes y Derrick White repartió 9 asistencias.",
+    "El primer cuarto marcó la diferencia: los Celtics lo ganaron 40-22.",
+    "En los Wizards, Anthony Davis fue el máximo anotador con 25 puntos y 13 rebotes y Trae Young repartió 6 asistencias.",
+    "Los Celtics quedan con récord de 18-8; los Wizards, con 9-17."
+   ],
+   "marcador": {
+    "visita": "Wizards",
+    "vc": 103,
+    "local": "Celtics",
+    "lc": 134
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Wizards",
+      22,
+      25,
+      29,
+      27,
+      103
+     ],
+     [
+      "Celtics",
+      40,
+      31,
+      33,
+      30,
+      134
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910104",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T00:00Z",
+   "titulo": "Los Hornets vencen 110-99 a los Raptors",
+   "entradilla": "Los Hornets derrotaron 110-99 a los Raptors el lunes 14 de diciembre en el Spectrum Center.",
+   "parrafos": [
+    "Por los Hornets, Brandon Miller fue el máximo anotador con 23 puntos, Moussa Diabate capturó 16 rebotes y Coby White repartió 6 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Hornets lo ganaron 30-21.",
+    "En los Raptors, Scottie Barnes fue el máximo anotador con 29 puntos y Jamison Battle capturó 11 rebotes.",
+    "Los Hornets quedan con récord de 7-17; los Raptors, con 10-15."
+   ],
+   "marcador": {
+    "visita": "Raptors",
+    "vc": 99,
+    "local": "Hornets",
+    "lc": 110
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Raptors",
+      28,
+      21,
+      29,
+      21,
+      99
+     ],
+     [
+      "Hornets",
+      23,
+      30,
+      29,
+      28,
+      110
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910105",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T00:00Z",
+   "titulo": "Los Nets remontan en el último cuarto y superan 108-106 a los Pistons",
+   "entradilla": "Los Nets derrotaron 108-106 a los Pistons el lunes 14 de diciembre en el Little Caesars Arena.",
+   "parrafos": [
+    "Por los Nets, Julius Randle fue el máximo anotador con 25 puntos y 11 rebotes y Mikel Brown Jr. repartió 8 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Nets lo ganaron 30-24. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
+    "En los Pistons, Daniss Jenkins fue el máximo anotador con 21 puntos, Ausar Thompson capturó 9 rebotes y Isaiah Joe repartió 7 asistencias.",
+    "Los Nets quedan con récord de 9-16; los Pistons, con 15-10."
+   ],
+   "marcador": {
+    "visita": "Nets",
+    "vc": 108,
+    "local": "Pistons",
+    "lc": 106
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Nets",
+      22,
+      30,
+      25,
+      31,
+      108
+     ],
+     [
+      "Pistons",
+      28,
+      24,
+      29,
+      25,
+      106
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910106",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-15T00:00Z",
+   "titulo": "Los Magic arrollan 133-101 a los 76ers",
+   "entradilla": "Los Magic derrotaron 133-101 a los 76ers el lunes 14 de diciembre en el Kia Center.",
+   "parrafos": [
+    "Por los Magic, Jalen Suggs fue el máximo anotador con 26 puntos y 10 rebotes y Anthony Black repartió 8 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Magic lo ganaron 34-23.",
+    "En los 76ers, Joel Embiid fue el máximo anotador con 26 puntos y 9 rebotes y LeBron James repartió 6 asistencias.",
+    "Los Magic quedan con récord de 13-11; los 76ers, con 18-9."
+   ],
+   "marcador": {
+    "visita": "76ers",
+    "vc": 101,
+    "local": "Magic",
+    "lc": 133
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "76ers",
+      29,
+      23,
+      23,
+      26,
+      101
+     ],
+     [
+      "Magic",
+      34,
+      34,
+      33,
+      32,
+      133
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882772",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-14T20:00Z",
+   "titulo": "Reparto de puntos: Espanyol 1, Celta Vigo 1",
+   "entradilla": "El Espanyol y el Celta Vigo empataron 1-1 el lunes 14 de diciembre en RCDE Stadium, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 16, un gol de Javi Hernandez abrió el marcador para el Espanyol (1-0). Al minuto 84, un gol de Ilaix Moriba puso el empate para el Celta Vigo (1-1).",
+    "Aleix Febas vio la tarjeta roja al minuto 90+4 y dejó al Celta Vigo con uno menos.",
+    "El Espanyol tuvo el 53% de la posesión y remató 21 veces (6 a puerta), frente a 13 remates (4 a puerta) del Celta Vigo.",
+    "En la clasificación, el Espanyol es 13º con 18 puntos, y el Celta Vigo es 16º con 14 puntos."
+   ],
+   "marcador": {
+    "visita": "Celta Vigo",
+    "vc": 1,
+    "local": "Espanyol",
+    "lc": 1
+   },
+   "goles": [
+    {
+     "min": "16'",
+     "jugador": "Javi Hernandez",
+     "equipo": "Espanyol",
+     "tipo": ""
+    },
+    {
+     "min": "84'",
+     "jugador": "Ilaix Moriba",
+     "equipo": "Celta Vigo",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-lidom-851510",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-13T21:00:00Z",
+   "titulo": "Trevor Bauer domina y las Estrellas Orientales vencen 6-2 a los Gigantes del Cibao",
+   "entradilla": "Las Estrellas Orientales derrotaron 6-2 a los Gigantes del Cibao el domingo 13 de diciembre en el Estadio Tetelo Vargas.",
+   "parrafos": [
+    "Raimel Tapia se fue de 4-4 con un doble y una impulsada. También destacaron Robinson Canó (4-3, un doble, una impulsada) y Rodolfo Castro (4-3). Las Estrellas Orientales conectaron 14 imparables por 7 de los Gigantes del Cibao.",
+    "El racimo decisivo llegó en la cuarta entrada, cuando las Estrellas Orientales fabricaron dos carreras.",
+    "Trevor Bauer se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cuatro bateadores. La derrota fue para Antonio Santos (cuatro entradas, dos carreras limpias).",
+    "Por los Gigantes del Cibao, Luis García Jr. se fue de 4-4 con un jonrón, dos dobles y dos impulsadas. Los Gigantes del Cibao cometieron un error a la defensiva.",
+    "Con este resultado, las Estrellas Orientales quedan con récord de 27-16, mientras que los Gigantes del Cibao caen a 20-23."
+   ],
+   "marcador": {
+    "visita": "Gigantes del Cibao",
+    "vc": 2,
+    "local": "Estrellas Orientales",
+    "lc": 6
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Gigantes del Cibao",
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      7,
+      1
+     ],
+     [
+      "Estrellas Orientales",
+      1,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      1,
+      "X",
+      6,
+      14,
+      0
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851466",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-13T21:00:00Z",
+   "titulo": "Paliza de los Toros del Este: 12-3 a los Leones del Escogido",
+   "entradilla": "Los Toros del Este derrotaron 12-3 a los Leones del Escogido el domingo 13 de diciembre en el Estadio Quisqueya Juan Marichal.",
+   "parrafos": [
+    "Thayron Liranzo se fue de 5-3 con dos dobles y cinco impulsadas. También destacaron Ronny Simon (4-3, un triple, tres impulsadas) y Jordan Beck (4-2, dos impulsadas). Los Toros del Este conectaron 14 imparables por 4 de los Leones del Escogido.",
+    "El racimo decisivo llegó en la quinta entrada, cuando los Toros del Este fabricaron cuatro carreras.",
+    "Roansy Contreras se llevó la victoria tras lanzar cinco entradas, en las que permitió una carrera limpia y ponchó a cuatro bateadores. La derrota fue para Sauryn Lao (cuatro entradas, cuatro carreras limpias).",
+    "Por los Leones del Escogido, Marco Hernández se fue de 5-1 con un doble y una impulsada. Los Leones del Escogido cometieron dos errores a la defensiva.",
+    "Con este resultado, los Toros del Este quedan con récord de 16-27, mientras que los Leones del Escogido caen a 23-20."
+   ],
+   "marcador": {
+    "visita": "Toros del Este",
+    "vc": 12,
+    "local": "Leones del Escogido",
+    "lc": 3
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Toros del Este",
+      0,
+      1,
+      2,
+      0,
+      4,
+      2,
+      0,
+      3,
+      0,
+      12,
+      14,
+      1
+     ],
+     [
+      "Leones del Escogido",
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      3,
+      4,
+      2
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851548",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-13T21:00:00Z",
+   "titulo": "Las Águilas Cibaeñas remontan y vencen 6-4 a los Tigres del Licey",
+   "entradilla": "Las Águilas Cibaeñas derrotaron 6-4 a los Tigres del Licey el domingo 13 de diciembre en el Estadio Cibao.",
+   "parrafos": [
+    "Ezequiel Duran se fue de 4-2 con cuatro impulsadas. También destacaron Steward Berroa (2-2). Las Águilas Cibaeñas conectaron siete imparables por 7 de los Tigres del Licey.",
+    "Tras ir abajo en el marcador, el racimo decisivo llegó en la tercera entrada, cuando las Águilas Cibaeñas fabricaron cuatro carreras.",
+    "Luis Pena se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cinco bateadores. Erick Mejia se apuntó el salvamento. La derrota fue para Adonis Medina (dos entradas y un tercio, cuatro carreras limpias).",
+    "Por los Tigres del Licey, Triston Casas se fue de 5-2 con un jonrón y una impulsada.",
+    "Con este resultado, las Águilas Cibaeñas quedan con récord de 21-22, mientras que los Tigres del Licey caen a 22-21."
+   ],
+   "marcador": {
+    "visita": "Tigres del Licey",
+    "vc": 4,
+    "local": "Águilas Cibaeñas",
+    "lc": 6
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Tigres del Licey",
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      4,
+      7,
+      0
+     ],
+     [
+      "Águilas Cibaeñas",
+      0,
+      0,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      "X",
+      6,
+      7,
+      5
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-laliga-401882769",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-13T20:00Z",
+   "titulo": "Goleada del Real Madrid: 5-0 al Osasuna",
+   "entradilla": "El Real Madrid derrotó 5-0 al Osasuna el domingo 13 de diciembre en Santiago Bernabéu, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 23, un penalti transformado por Kylian Mbappé abrió el marcador para el Real Madrid (1-0). Al minuto 51, un gol de Bernardo Silva amplió la ventaja del Real Madrid (2-0). Al minuto 69, un gol de Arda Güler aumentó la cuenta (3-0).",
+    "Al minuto 77, un gol de Vinícius Júnior hizo crecer la diferencia (4-0). Al minuto 87, un gol de Carlos Espí siguió agrandando el marcador (5-0).",
+    "El Real Madrid tuvo el 64% de la posesión y remató 29 veces (10 a puerta), frente a 7 remates (0 a puerta) del Osasuna.",
+    "Asistieron 68,106 espectadores."
+   ],
+   "marcador": {
+    "visita": "Osasuna",
+    "vc": 0,
+    "local": "Real Madrid",
+    "lc": 5
+   },
+   "goles": [
+    {
+     "min": "23'",
+     "jugador": "Kylian Mbappé",
+     "equipo": "Real Madrid",
+     "tipo": "pen."
+    },
+    {
+     "min": "51'",
+     "jugador": "Bernardo Silva",
+     "equipo": "Real Madrid",
+     "tipo": ""
+    },
+    {
+     "min": "69'",
+     "jugador": "Arda Güler",
+     "equipo": "Real Madrid",
+     "tipo": ""
+    },
+    {
+     "min": "77'",
+     "jugador": "Vinícius Júnior",
+     "equipo": "Real Madrid",
+     "tipo": ""
+    },
+    {
+     "min": "87'",
+     "jugador": "Carlos Espí",
+     "equipo": "Real Madrid",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882768",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-13T17:30Z",
+   "titulo": "La Real Sociedad derrota 2-0 al Getafe",
+   "entradilla": "La Real Sociedad derrotó 2-0 al Getafe el domingo 13 de diciembre en Reale Arena, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 36, un gol de Carlos Soler abrió el marcador para la Real Sociedad (1-0). Al minuto 63, un penalti transformado por Mikel Oyarzabal amplió la ventaja de la Real Sociedad (2-0).",
+    "Davinchi vio la tarjeta roja al minuto 88 y dejó al Getafe con uno menos.",
+    "La Real Sociedad tuvo el 72% de la posesión y remató 13 veces (5 a puerta), frente a 12 remates (3 a puerta) del Getafe."
+   ],
+   "marcador": {
+    "visita": "Getafe",
+    "vc": 0,
+    "local": "Real Sociedad",
+    "lc": 2
+   },
+   "goles": [
+    {
+     "min": "36'",
+     "jugador": "Carlos Soler",
+     "equipo": "Real Sociedad",
+     "tipo": ""
+    },
+    {
+     "min": "63'",
+     "jugador": "Mikel Oyarzabal",
+     "equipo": "Real Sociedad",
+     "tipo": "pen."
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882774",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-13T15:15Z",
+   "titulo": "Reparto de puntos: Deportivo 1, Athletic 1",
+   "entradilla": "El Deportivo y el Athletic empataron 1-1 el domingo 13 de diciembre en Riazor, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 19, un gol de Bil Nsongo abrió el marcador para el Deportivo (1-0). Al minuto 85, un autogol de Diego Villares puso el empate para el Athletic (1-1).",
+    "El Athletic tuvo el 71% de la posesión y remató 25 veces (4 a puerta), frente a 4 remates (1 a puerta) del Deportivo."
+   ],
+   "marcador": {
+    "visita": "Athletic",
+    "vc": 1,
+    "local": "Deportivo",
+    "lc": 1
+   },
+   "goles": [
+    {
+     "min": "19'",
+     "jugador": "Bil Nsongo",
+     "equipo": "Deportivo",
+     "tipo": ""
+    },
+    {
+     "min": "85'",
+     "jugador": "Diego Villares",
+     "equipo": "Athletic",
+     "tipo": "p.p."
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882776",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-13T13:00Z",
+   "titulo": "Reparto de puntos: Atlético 2, Valencia 2",
+   "entradilla": "El Atlético y el Valencia empataron 2-2 el domingo 13 de diciembre en Riyadh Air Metropolitano, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 18, un autogol de Copete abrió el marcador para el Atlético (1-0). Al minuto 29, un gol de Umar Sadiq puso el empate para el Valencia (1-1). Al minuto 34, un tiro libre de Alejandro Grimaldo adelantó al Atlético (2-1).",
+    "Al minuto 44, un gol de Arnaut Danjuma puso el empate para el Valencia (2-2).",
+    "Hugo Duro vio la tarjeta roja al minuto 87 y dejó al Valencia con uno menos.",
+    "El Atlético tuvo el 63% de la posesión y remató 12 veces (2 a puerta), frente a 4 remates (3 a puerta) del Valencia."
+   ],
+   "marcador": {
+    "visita": "Valencia",
+    "vc": 2,
+    "local": "Atlético",
+    "lc": 2
+   },
+   "goles": [
+    {
+     "min": "18'",
+     "jugador": "Copete",
+     "equipo": "Atlético",
+     "tipo": "p.p."
+    },
+    {
+     "min": "29'",
+     "jugador": "Umar Sadiq",
+     "equipo": "Valencia",
+     "tipo": ""
+    },
+    {
+     "min": "34'",
+     "jugador": "Alejandro Grimaldo",
+     "equipo": "Atlético",
+     "tipo": ""
+    },
+    {
+     "min": "44'",
+     "jugador": "Arnaut Danjuma",
+     "equipo": "Valencia",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-lidom-851420",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-12T23:30:00Z",
+   "titulo": "Jonrón de Leo Bernal impulsa a las Estrellas Orientales sobre los Toros del Este",
+   "entradilla": "Las Estrellas Orientales derrotaron 9-6 a los Toros del Este el sábado 12 de diciembre en el Estadio Francisco Micheli.",
+   "parrafos": [
+    "Leo Bernal se fue de 4-1 con un jonrón y cuatro impulsadas. También destacaron Robinson Canó (5-2, tres impulsadas) y Harold Ramírez (4-3, una impulsada). Las Estrellas Orientales conectaron diez imparables por 9 de los Toros del Este.",
+    "Tras ir abajo en el marcador, el racimo decisivo llegó en la quinta entrada, cuando las Estrellas Orientales fabricaron ocho carreras.",
+    "Geison Urbaez se llevó la victoria tras lanzar dos entradas, en las que permitió cero carreras limpias. Luis García se apuntó el salvamento. La derrota fue para Emailin Montilla (un tercio, cero carreras limpias).",
+    "Por los Toros del Este, Wilmer Difo se fue de 4-3. Los Toros del Este cometieron un error a la defensiva."
+   ],
+   "marcador": {
+    "visita": "Estrellas Orientales",
+    "vc": 9,
+    "local": "Toros del Este",
+    "lc": 6
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Estrellas Orientales",
+      0,
+      0,
+      0,
+      1,
+      8,
+      0,
+      0,
+      0,
+      0,
+      9,
+      10,
+      2
+     ],
+     [
+      "Toros del Este",
+      5,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      9,
+      1
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851547",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-12T22:00:00Z",
+   "titulo": "Las Águilas Cibaeñas dejan en el terreno a los Gigantes del Cibao",
+   "entradilla": "Las Águilas Cibaeñas derrotaron 8-6 a los Gigantes del Cibao el sábado 12 de diciembre en el Estadio Cibao.",
+   "parrafos": [
+    "Steward Berroa se fue de 5-2 con un jonrón y tres impulsadas. También destacaron Aderlin Rodríguez (4-2, un doble, dos impulsadas) y Adael Amador (4-2, un doble). Las Águilas Cibaeñas conectaron ocho imparables por 12 de los Gigantes del Cibao.",
+    "La carrera del triunfo llegó en la parte baja de la novena entrada, para delirio de la afición local.",
+    "Nathanael Heredia se llevó la victoria tras lanzar dos tercios, en las que permitió cero carreras limpias y ponchó a un bateador. La derrota fue para Anderson Pilar (un tercio, tres carreras limpias).",
+    "Por los Gigantes del Cibao, Luis García Jr. se fue de 4-2 con un jonrón, un doble y dos impulsadas. Los Gigantes del Cibao cometieron un error a la defensiva."
+   ],
+   "marcador": {
+    "visita": "Gigantes del Cibao",
+    "vc": 6,
+    "local": "Águilas Cibaeñas",
+    "lc": 8
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Gigantes del Cibao",
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      6,
+      12,
+      1
+     ],
+     [
+      "Águilas Cibaeñas",
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      3,
+      8,
+      8,
+      1
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851467",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-12T20:00:00Z",
+   "titulo": "Los Leones del Escogido dejan en el terreno a los Tigres del Licey",
+   "entradilla": "Los Leones del Escogido derrotaron 7-6 a los Tigres del Licey el sábado 12 de diciembre en el Estadio Quisqueya Juan Marichal.",
+   "parrafos": [
+    "Jesús  Báez se fue de 3-2 con dos impulsadas. También destacaron Carlos Santana (2-2, un doble, una impulsada) y Erik González (5-2, un triple, una impulsada). Los Leones del Escogido conectaron once imparables por 9 de los Tigres del Licey.",
+    "La carrera del triunfo llegó en la parte baja de la novena entrada, para delirio de la afición local.",
+    "Robinson Martínez se llevó la victoria tras lanzar una entrada, en las que permitió una carrera limpia y ponchó a dos bateadores. La derrota fue para Wander Suero (dos tercios, una carrera limpia).",
+    "Por los Tigres del Licey, Gustavo Nunez se fue de 5-3 con tres impulsadas."
+   ],
+   "marcador": {
+    "visita": "Tigres del Licey",
+    "vc": 6,
+    "local": "Leones del Escogido",
+    "lc": 7
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Tigres del Licey",
+      1,
+      0,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      1,
+      6,
+      9,
+      0
+     ],
+     [
+      "Leones del Escogido",
+      1,
+      3,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      7,
+      11,
+      2
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-laliga-401882775",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-12T20:00Z",
+   "titulo": "El Betis y el Racing empatan 1-1",
+   "entradilla": "El Betis y el Racing empataron 1-1 el sábado 12 de diciembre en Estadio La Cartuja, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 30, un gol de Yassir Zabiri abrió el marcador para el Racing (0-1). Al minuto 66, un gol de Isco puso el empate para el Betis (1-1).",
+    "El Betis tuvo el 60% de la posesión y remató 23 veces (6 a puerta), frente a 8 remates (4 a puerta) del Racing.",
+    "Asistieron 50,946 espectadores."
+   ],
+   "marcador": {
+    "visita": "Racing",
+    "vc": 1,
+    "local": "Betis",
+    "lc": 1
+   },
+   "goles": [
+    {
+     "min": "30'",
+     "jugador": "Yassir Zabiri",
+     "equipo": "Racing",
+     "tipo": ""
+    },
+    {
+     "min": "66'",
+     "jugador": "Isco",
+     "equipo": "Betis",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882770",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-12T17:30Z",
+   "titulo": "Doblete de Fermín López en la victoria del Barcelona ante el Málaga",
+   "entradilla": "El Barcelona derrotó 6-0 al Málaga el sábado 12 de diciembre en La Rosaleda, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 15, un gol de Fermín López abrió el marcador para el Barcelona (0-1). Al minuto 33, un cabezazo de Fermín López amplió la ventaja del Barcelona (0-2). Al minuto 45+4, un penalti transformado por Raphinha aumentó la cuenta (0-3).",
+    "Al minuto 76, un gol de Gabriel Jesus hizo crecer la diferencia (0-4). Al minuto 80, un gol de Gabriel Jesus siguió agrandando el marcador (0-5). Al minuto 85, un gol de Karim Adeyemi firmó otro tanto para el Barcelona (0-6).",
+    "El Barcelona tuvo el 80% de la posesión y remató 21 veces (12 a puerta), frente a 7 remates (2 a puerta) del Málaga.",
+    "Asistieron 29,554 espectadores."
+   ],
+   "marcador": {
+    "visita": "Barcelona",
+    "vc": 6,
+    "local": "Málaga",
+    "lc": 0
+   },
+   "goles": [
+    {
+     "min": "15'",
+     "jugador": "Fermín López",
+     "equipo": "Barcelona",
+     "tipo": ""
+    },
+    {
+     "min": "33'",
+     "jugador": "Fermín López",
+     "equipo": "Barcelona",
+     "tipo": ""
+    },
+    {
+     "min": "45'+4'",
+     "jugador": "Raphinha",
+     "equipo": "Barcelona",
+     "tipo": "pen."
+    },
+    {
+     "min": "76'",
+     "jugador": "Gabriel Jesus",
+     "equipo": "Barcelona",
+     "tipo": ""
+    },
+    {
+     "min": "80'",
+     "jugador": "Gabriel Jesus",
+     "equipo": "Barcelona",
+     "tipo": ""
+    },
+    {
+     "min": "85'",
+     "jugador": "Karim Adeyemi",
+     "equipo": "Barcelona",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882767",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-12T15:15Z",
+   "titulo": "El Villarreal se impone 2-0 ante el Rayo",
+   "entradilla": "El Villarreal derrotó 2-0 al Rayo el sábado 12 de diciembre en Estadio de la Cerámica, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 18, un gol de Nicolas Pépé abrió el marcador para el Villarreal (1-0). Al minuto 90+1, un gol de Pape Gueye amplió la ventaja del Villarreal (2-0).",
+    "Pedro Díaz vio la tarjeta roja al minuto 81 y dejó al Rayo con uno menos.",
+    "El Villarreal tuvo el 66% de la posesión y remató 23 veces (7 a puerta), frente a 13 remates (2 a puerta) del Rayo."
+   ],
+   "marcador": {
+    "visita": "Rayo",
+    "vc": 0,
+    "local": "Villarreal",
+    "lc": 2
+   },
+   "goles": [
+    {
+     "min": "18'",
+     "jugador": "Nicolas Pépé",
+     "equipo": "Villarreal",
+     "tipo": ""
+    },
+    {
+     "min": "90'+1'",
+     "jugador": "Pape Gueye",
+     "equipo": "Villarreal",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882771",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-12T13:00Z",
+   "titulo": "El Levante y el Alavés empatan 3-3",
+   "entradilla": "El Levante y el Alavés empataron 3-3 el sábado 12 de diciembre en Estadi Ciutat de València, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 5, un gol de Petar Ratkov abrió el marcador para el Levante (1-0). Al minuto 18, un gol de Petar Ratkov amplió la ventaja del Levante (2-0). Al minuto 51, un cabezazo de Petar Ratkov aumentó la cuenta (3-0).",
+    "Al minuto 56, un gol de Toni Martínez acortó distancias para el Alavés (3-1). Al minuto 64, un penalti transformado por Toni Martínez acortó distancias para el Alavés (3-2). Al minuto 90+12, un penalti transformado por Toni Martínez puso el empate para el Alavés (3-3).",
+    "Antonio Sivera vio la tarjeta roja al minuto 90+3 y dejó al Alavés con uno menos.",
+    "El Alavés tuvo el 57% de la posesión y remató 9 veces (4 a puerta), frente a 15 remates (5 a puerta) del Levante."
+   ],
+   "marcador": {
+    "visita": "Alavés",
+    "vc": 3,
+    "local": "Levante",
+    "lc": 3
+   },
+   "goles": [
+    {
+     "min": "5'",
+     "jugador": "Petar Ratkov",
+     "equipo": "Levante",
+     "tipo": ""
+    },
+    {
+     "min": "18'",
+     "jugador": "Petar Ratkov",
+     "equipo": "Levante",
+     "tipo": ""
+    },
+    {
+     "min": "51'",
+     "jugador": "Petar Ratkov",
+     "equipo": "Levante",
+     "tipo": ""
+    },
+    {
+     "min": "56'",
+     "jugador": "Toni Martínez",
+     "equipo": "Alavés",
+     "tipo": ""
+    },
+    {
+     "min": "64'",
+     "jugador": "Toni Martínez",
+     "equipo": "Alavés",
+     "tipo": "pen."
+    },
+    {
+     "min": "90'+12'",
+     "jugador": "Toni Martínez",
+     "equipo": "Alavés",
+     "tipo": "pen."
+    }
+   ],
+   "datos": "ESPN"
+  }
+ ],
  "partidos": [
   {
    "deporte": "beisbol",
@@ -451,10 +1838,10 @@ window.DATOS = {
    "fecha": "2026-12-15T23:15:00Z",
    "local": "Leones del Escogido",
    "visita": "Gigantes del Cibao",
-   "lc": 1,
+   "lc": 2,
    "vc": 2,
    "vivo": true,
-   "estado": "Baja 7ª"
+   "estado": "Alta 8ª"
   },
   {
    "deporte": "beisbol",
@@ -462,10 +1849,10 @@ window.DATOS = {
    "fecha": "2026-12-15T23:30:00Z",
    "local": "Águilas Cibaeñas",
    "visita": "Estrellas Orientales",
-   "lc": 0,
+   "lc": 1,
    "vc": 4,
    "vivo": true,
-   "estado": "Alta 6ª"
+   "estado": "Baja 6ª"
   },
   {
    "deporte": "beisbol",
@@ -484,10 +1871,10 @@ window.DATOS = {
    "fecha": "2026-12-16T01:00Z",
    "local": "Cavaliers",
    "visita": "Spurs",
-   "lc": 18,
-   "vc": 15,
+   "lc": 24,
+   "vc": 24,
    "vivo": true,
-   "estado": "6:29 - 1st"
+   "estado": "2:58 - 1st"
   },
   {
    "deporte": "baloncesto",
@@ -497,7 +1884,8 @@ window.DATOS = {
    "visita": "Pelicans",
    "lc": 111,
    "vc": 103,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910114"
   },
   {
    "deporte": "baloncesto",
@@ -507,7 +1895,8 @@ window.DATOS = {
    "visita": "Hawks",
    "lc": 124,
    "vc": 106,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910112"
   },
   {
    "deporte": "baloncesto",
@@ -517,7 +1906,8 @@ window.DATOS = {
    "visita": "Timberwolves",
    "lc": 115,
    "vc": 119,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910113"
   },
   {
    "deporte": "baloncesto",
@@ -527,7 +1917,8 @@ window.DATOS = {
    "visita": "Knicks",
    "lc": 107,
    "vc": 113,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910111"
   },
   {
    "deporte": "baloncesto",
@@ -537,7 +1928,8 @@ window.DATOS = {
    "visita": "Heat",
    "lc": 120,
    "vc": 125,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910108"
   },
   {
    "deporte": "baloncesto",
@@ -547,7 +1939,8 @@ window.DATOS = {
    "visita": "Bucks",
    "lc": 119,
    "vc": 104,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910109"
   },
   {
    "deporte": "baloncesto",
@@ -557,7 +1950,8 @@ window.DATOS = {
    "visita": "Warriors",
    "lc": 135,
    "vc": 129,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910110"
   },
   {
    "deporte": "baloncesto",
@@ -567,7 +1961,8 @@ window.DATOS = {
    "visita": "Wizards",
    "lc": 134,
    "vc": 103,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910107"
   },
   {
    "deporte": "baloncesto",
@@ -577,7 +1972,8 @@ window.DATOS = {
    "visita": "Raptors",
    "lc": 110,
    "vc": 99,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910104"
   },
   {
    "deporte": "baloncesto",
@@ -587,7 +1983,8 @@ window.DATOS = {
    "visita": "Nets",
    "lc": 106,
    "vc": 108,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910105"
   },
   {
    "deporte": "baloncesto",
@@ -597,7 +1994,8 @@ window.DATOS = {
    "visita": "76ers",
    "lc": 133,
    "vc": 101,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-nba-401910106"
   },
   {
    "deporte": "futbol",
@@ -607,7 +2005,8 @@ window.DATOS = {
    "visita": "Celta Vigo",
    "lc": 1,
    "vc": 1,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882772"
   },
   {
    "deporte": "beisbol",
@@ -617,7 +2016,8 @@ window.DATOS = {
    "visita": "Gigantes del Cibao",
    "lc": 6,
    "vc": 2,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-lidom-851510"
   },
   {
    "deporte": "beisbol",
@@ -627,7 +2027,8 @@ window.DATOS = {
    "visita": "Toros del Este",
    "lc": 3,
    "vc": 12,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-lidom-851466"
   },
   {
    "deporte": "beisbol",
@@ -637,7 +2038,8 @@ window.DATOS = {
    "visita": "Tigres del Licey",
    "lc": 6,
    "vc": 4,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-lidom-851548"
   },
   {
    "deporte": "futbol",
@@ -647,7 +2049,8 @@ window.DATOS = {
    "visita": "Osasuna",
    "lc": 5,
    "vc": 0,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882769"
   },
   {
    "deporte": "futbol",
@@ -657,7 +2060,8 @@ window.DATOS = {
    "visita": "Getafe",
    "lc": 2,
    "vc": 0,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882768"
   },
   {
    "deporte": "futbol",
@@ -667,7 +2071,8 @@ window.DATOS = {
    "visita": "Athletic",
    "lc": 1,
    "vc": 1,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882774"
   },
   {
    "deporte": "futbol",
@@ -677,7 +2082,8 @@ window.DATOS = {
    "visita": "Valencia",
    "lc": 2,
    "vc": 2,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882776"
   },
   {
    "deporte": "beisbol",
@@ -687,7 +2093,8 @@ window.DATOS = {
    "visita": "Estrellas Orientales",
    "lc": 6,
    "vc": 9,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-lidom-851420"
   },
   {
    "deporte": "beisbol",
@@ -697,7 +2104,8 @@ window.DATOS = {
    "visita": "Gigantes del Cibao",
    "lc": 8,
    "vc": 6,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-lidom-851547"
   },
   {
    "deporte": "beisbol",
@@ -707,7 +2115,8 @@ window.DATOS = {
    "visita": "Tigres del Licey",
    "lc": 7,
    "vc": 6,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-lidom-851467"
   },
   {
    "deporte": "futbol",
@@ -717,7 +2126,8 @@ window.DATOS = {
    "visita": "Racing",
    "lc": 1,
    "vc": 1,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882775"
   },
   {
    "deporte": "futbol",
@@ -727,7 +2137,8 @@ window.DATOS = {
    "visita": "Barcelona",
    "lc": 0,
    "vc": 6,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882770"
   },
   {
    "deporte": "futbol",
@@ -737,7 +2148,8 @@ window.DATOS = {
    "visita": "Rayo",
    "lc": 2,
    "vc": 0,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882767"
   },
   {
    "deporte": "futbol",
@@ -747,7 +2159,8 @@ window.DATOS = {
    "visita": "Alavés",
    "lc": 3,
    "vc": 3,
-   "estado": "Final"
+   "estado": "Final",
+   "cid": "c-laliga-401882771"
   },
   {
    "deporte": "baloncesto",

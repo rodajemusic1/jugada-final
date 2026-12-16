@@ -1,7 +1,70 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T07:02:17.333Z",
+ "actualizado": "2026-12-16T09:02:20.492Z",
  "noticias": [
+  {
+   "deporte": "boxeo",
+   "titulo": "La polémica Imane Khelif también gana y domina en su primer combate de boxeo profesional",
+   "resumen": "La boxeadora argelina, de quien se cuestionó su sexo en los Juegos Olímpicos de 2026, se impuso a Elsa Hemat por nocaut técnico en el sexto asalto.",
+   "enlace": "https://as.com/masdeporte/polideportivo/la-polemica-imane-khelif-tambien-gana-y-domina-en-su-primer-combate-de-boxeo-profesional-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T08:26:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El fútbol, al límite",
+   "resumen": "Cinco meses después del Mundial con más selecciones de la historia y 104 partidos, jugadores de las cuatro semifinalistas pagan el desgaste con graves lesiones musculares y articulares.",
+   "enlace": "https://as.com/futbol/internacional/el-futbol-al-limite-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T08:09:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ERX3HCEGEFI23HCI5OX7AKP72Y.jpg?auth=0dc7087350ec54cc12f01dbb51c56c70ed306c9c7f2f61a7b16a372eb61de88e"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Gabriel Jesus lleva nueve goles, ¿te gustaría darle más minutos?“: la contestación de Flick va a salir en todos los informativos",
+   "resumen": "El entrenador alemán del Barça dio este pequeño ‘zasca’ a un periodista por su pregunta, aunque luego matizó sus palabras y dejó una respuesta más reflexiva.",
+   "enlace": "https://as.com/futbol/videos/gabriel-jesus-lleva-nueve-goles-te-gustaria-darle-mas-minutos-la-contestacion-de-flick-va-a-salir-en-todos-los-informativos-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T07:28:42.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250125_072427_still.0000001.jpg"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La ruta española que busca cumplir un sueño",
+   "resumen": "Cada vez más jugadores españoles optan por emprender el camino hacia el fútbol profesional extranjero. AS habla con algunos de los protagonistas que se han hecho un nombre lejos de sus casas.",
+   "enlace": "https://as.com/futbol/la-ruta-espanola-que-busca-cumplir-un-sueno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T07:22:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTVRALUT4JEHNC65DQMPL6AMCA.jpg?auth=97148de26d9eb2359cdfe92cf207e90c2ff76ffbc2a08641aa4430b20608eb49"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Khalid Noureddine: “El Antequera ha pasado y me ha jodido, como les toque el Barça...”",
+   "resumen": "Tras eliminar al Málaga con un gol suyo, Khalid Norueddine, pichichi de Copa, volvió a pedirse al Barça. “Pasaríamos seguro”.",
+   "enlace": "https://as.com/futbol/khalid-noureddine-el-antequera-ha-pasado-y-me-ha-jodido-como-les-toque-el-barca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T06:17:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5Y3EXLJVNIRBHLERYCRXOKLCU.jpg?auth=2fdc4f5c4e62281039e7481ace64580e9c77dda755d15b49095176627dbe9882"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El papel de los entrenadores ‘bomberos’",
+   "resumen": "En ocasiones, el entrenador tiene que rescatar a un equipo que se precipita hacia el descenso. Manolo Jiménez, salvador del Zaragoza en 2012, atiende a AS para compartir su experiencia.",
+   "enlace": "https://as.com/futbol/primera/el-papel-de-los-entrenadores-bomberos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T05:24:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA5XGY3C7JFGPG7ESHNPY4V5V4.jpg?auth=ee2767a42e8a611c32b9fd6e6d7c37d2ee6d1ff9a68bf19a99a8c4d25a6cfc45"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Juego de Tronos en LaLiga: los clubes miden fuerzas y apoyos",
+   "resumen": "Los clubes de Primera se encuentran divididos en dos bloques para elegir vicepresidente. Un pulso que sirve para calibrar lo que puede pasar en un año en las elecciones.",
+   "enlace": "https://as.com/futbol/primera/juego-de-tronos-en-laliga-los-clubes-miden-fuerzas-y-apoyos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T05:22:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOEKPZR2AZMVZOP3YQSP4ZNVZU.jpg?auth=35f96050bc56c5e5c383cd63a5ac3c49bc4d36796268b3985a1efa9fdb7cd2eb"
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Cleveland tenía un plan; Wembanyama, otro",
@@ -93,6 +156,42 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg"
   },
   {
+   "deporte": "futbol",
+   "titulo": "Mateu, misión en Turín: Gustavo Varela y Sorloth",
+   "resumen": "El dirigente rojiblanco asistió al Juventus-Monza con el objetivo de preparar el camino en dos sentidos. Varela está subrayado en su agenda y la Juve mantiene el interés en Sorloth. Además, hay que…",
+   "enlace": "https://as.com/futbol/primera/mateu-mision-en-turin-gustavo-varela-y-sorloth-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T00:46:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TENVYZQA25MZVI4HFR665ACQB4.jpg?auth=1bad19bc900724bfbd7ea738df2c4797e16aeb96aedc526c983fae50bec93d8a"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vilagarcía de Arousa, ¿el origen del fútbol en España?",
+   "resumen": "Según diversas investigaciones, el primer partido en territorio nacional se jugó en la localidad pontevedresa por marineros ingleses. Este miércoles llega allí el Atlético para jugar contra el Arosa…",
+   "enlace": "https://as.com/futbol/copa_del_rey/vilagarcia-de-arousa-el-origen-del-futbol-en-espana-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T00:45:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NELBFR5NNFMS7EARL7RYJY73HE.jpg?auth=0c1aebf110e05874e061aea34f7bb1ab7a4ead87c9a0f882bbbc1272b2fc3f8c"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Xavi Jaime: “Los valores de Oyarzabal como jugador y persona son un ejemplo”",
+   "resumen": "El capitán del Reus afronta ilusionado el duelo copero ante el vigente campeón, la Real Sociedad, tras agotar las entradas, y sueña con dar la campanada.",
+   "enlace": "https://as.com/futbol/copa_del_rey/xavi-jaime-los-valores-de-oyarzabal-como-jugador-y-persona-son-un-ejemplo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T00:43:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EPHTKQD62ZHLXDXBS4AEWA5PS4.jpeg?auth=97a8f6fff17db4f7bb7d07bb47a07031b6e5a2d29d41ae413282bd8692cc9048"
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Geli: “Este partido es muy especial para mí”",
+   "resumen": "La eliminatoria entre Alavés y Girona desata la nostalgia del exalbiazul, ahora presidente del conjunto de Montilivi.",
+   "enlace": "https://as.com/futbol/copa_del_rey/geli-este-partido-es-muy-especial-para-mi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T00:41:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALCZ37SIKBC5RBP5R6KO75SFJE.jpeg?auth=20ed289d18574ab476f814078ee5fedff38e46523d9d6f679c621a81ec974532"
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Vladimir Guerrero Jr., un bate de US$500 millones en roster del Licey",
    "resumen": "El pelotero de los 500 millones de dólares está cada vez más cerca de regresar al campeonato de béisbol dominicano , aunque todavía quedan aspectos por resolver antes de que Vladimir Guerrero Jr…",
@@ -112,12 +211,12 @@ window.DATOS = {
   },
   {
    "deporte": "futbol",
-   "titulo": "Resumen y goles del Cartagena vs Sevilla, dieciseisavos de final Copa del Rey 24-25",
-   "resumen": "El Sevilla avanza en Copa gracias a un gigante Fran González que brilló sobremanera en la tanda de penaltis. Los de Luis García Plaza pasaron aprietos en Cartagena.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-cartagena-vs-sevilla-dieciseisavos-de-final-copa-del-rey-24-25-f202612-v/",
+   "titulo": "Iñigo: “Cuando se produce esto año tras año seguramente haya un patrón de conducta”",
+   "resumen": "El técnico del Villarreal ofreció sus impresiones después del batacazo de su equipo, en Copa del Rey, contra el Antequera.",
+   "enlace": "https://as.com/futbol/inigo-cuando-se-produce-esto-ano-tras-ano-seguramente-haya-un-patron-de-conducta-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-15T23:39:10.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250069_233619_still.0000001.jpg"
+   "fecha": "2026-12-15T23:33:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6WRYSBUZDZIE7K73DXHLDL4DNI.jpg?auth=02a1effaf76be467b5db0cacf48abaf45036685c8cef14e4d0403744828c8064"
   },
   {
    "deporte": "baloncesto",
@@ -183,24 +282,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VLFOX35E6RJXRB7UDN7ZNM6R4Y.jpg?auth=5df72b335c718a0b4ee5df66c8b81507c463f3c2f285d91cb49aecfffa8b379d"
   },
   {
-   "deporte": "futbol",
-   "titulo": "Gigante Fran González",
-   "resumen": "El portero ex del Madrid para dos penaltis y ‘espanta’ otros dos en la tanda para darle una sufrida clasificación al Sevilla. Jhafets, del Cartagena, también hizo un gran partido.",
-   "enlace": "https://as.com/futbol/copa_del_rey/gigante-fran-gonzalez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:55:31.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250069_233619_still.0000001.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¡Antequerazo en El Maulí!",
-   "resumen": "Fer Pérez detuvo un penalti en el partido y otro en la tanda para eliminar al Villarreal de la Copa.",
-   "enlace": "https://as.com/futbol/antequerazo-en-el-mauli-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:51:09.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250063_233031_still.0000001.jpg"
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Pedro Martínez: “Hoy hemos hecho una mala actuación”",
    "resumen": "El técnico madridista lamentó el mal arranque del encuentro, aunque destacó la reacción final y evitó hacer lecturas alarmistas.",
@@ -237,15 +318,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg"
   },
   {
-   "deporte": "futbol",
-   "titulo": "La sociedad de la niebla",
-   "resumen": "La conexión entre Cancelo y Gabriel Jesús resulta letal. El portugués acabó expulsado. Los catalanes superan una plaza exageradamente agresiva.",
-   "enlace": "https://as.com/futbol/copa_del_rey/la-sociedad-de-la-niebla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:22:17.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250045_224705_still.0000001.jpg"
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Leones del Escogido contratan al pitcher abridor Zach Plesac",
    "resumen": "El derecho trabajó este año en la American Association con el equipo Gary Southshore RailCats, donde tuvo efectividad de 2.40 en 15.0 innings que incluyeron 12 ponches y 0.80 de WHIP.",
@@ -253,33 +325,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T22:07:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21b9b2d3d02.jpeg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Redención de Cherki… y del City",
-   "resumen": "Con tres asistencias, un gol y una actuación excelente, el atacante francés lideró al City hacia las semifinales de la Copa de la Liga. Los celestes golearon al Bradford City, de tercera división, con…",
-   "enlace": "https://as.com/futbol/internacional/redencion-de-cherki-y-del-city-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T22:02:54.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250040_221233_still.0000001.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las confesiones de Benedetto: de la brutal frase sobre el gol de River “sacando del medio” a los detalles de su pelea con Zambrano",
-   "resumen": "El ex delantero de Boca Juniors recordó la final de la Copa Libertadores 2018 y su enfrentamiento en cancha de Racing con su compañero",
-   "enlace": "https://www.infobae.com/deportes/2026/12/15/las-confesiones-de-benedetto-de-la-brutal-frase-sobre-el-gol-de-river-sacando-del-medio-a-los-detalles-de-su-pelea-con-zambrano/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-15T21:47:22.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DEILAHVIV5HRTDYWB3CDNTD6J4.png?auth=ac11b68bbb819b3730a22dabf0d2718714fc9c46551e21dd3d4928a14314b24a&smart=true&width=2752&height=1536"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Manchester City golea 5-0 al Bradford y pasa a semis de la Copa",
-   "resumen": "El Manchester City se clasificó sin problemas este martes a semifinales de la Copa de la Liga inglesa tras golear 5-0 al Bradford , de la tercera categoría del fútbol inglés. Titular en un once…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa/3750703",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T21:47:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-manchester-city-golea-5-0-al-bradford-y-pasa-a-semis-de-la-copa-6b41069d-focus-0.24-0.5-400-300.jpg"
   },
   {
    "deporte": "baloncesto",
@@ -298,15 +343,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-15T21:39:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21b34c4628a.r_d.485-254-0.webp"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Barcelona cumple con autoridad en Zaragoza",
-   "resumen": "Sin sorpresas en el Ibercaja Estadio . El FC Barcelona pasó por encima del Real Zaragoza ( 3-0 ), este martes en dieciseisavos de Copa del Rey , una ronda en la que Villarreal y Málaga dijeron adiós…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/15/el-barcelona-cumple-con-autoridad-en-zaragoza/3750689",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T21:25:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/el-barcelona-cumple-con-autoridad-en-zaragoza-f5232266-focus-0.02-0.63-400-300.jpg"
   },
   {
    "deporte": "baloncesto",
@@ -334,33 +370,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T21:14:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Barça derrota al Jaén FS y recupera la segunda plaza",
-   "resumen": "Los de Javi Rodríguez superan al equipo andaluz y escalan un puesto en la tabla. El Palma, líder, a un paso de conquistar el Torneo Apertura.",
-   "enlace": "https://as.com/masdeporte/el-barca-derrota-al-jaen-fs-y-recupera-la-segunda-plaza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T21:06:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AYQWTVIUJFE3HDWTREC4LVDABU.jpg?auth=28ad9a7c39bfb15db4fc5b5c0249a1f75eb7d59f9f1c784248a80e3169641f0d"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Terré detiene, Bea Ortiz golea y España saborea la Superfinal",
-   "resumen": "La Selección lidera su grupo, a falta de medirse con Rusia, tras doblegar a la campeona del mundo, Grecia, con 11 paradas de la portera, y cuatro goles y tres asistencias de la capitana.",
-   "enlace": "https://as.com/masdeporte/terre-detiene-bea-ortiz-golea-y-espana-saborea-la-superfinal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:53:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIT7R5N5HZED5ILQJNW5LKR5ZE.webp?auth=083ceaffdba29369da22704b67eaa34e682a94721768c5fd06dae80e4621c7c6"
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El autobús del Barcelona acaba con un par de lunas rotas",
-   "resumen": "Varios aficionados zaragocistas lanzaron objetos al autocar azulgrana a su llegada al Ibercaja Estadio. El Real Zaragoza ha condenado estos actos vandálicos.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-autobus-del-barcelona-acaba-con-un-par-de-lunas-rotas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-15T20:30:56.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249983_185744_still.0000001.jpg"
   },
   {
    "deporte": "beisbol",
@@ -442,15 +451,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-13T12:03:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/HRP2NDKYBNA5RHOUN5SUTLUDWI.jpg?auth=3b50b434fe835570cd222309374c69ed6632ee329d704d679c67c966cf26159b&smart=true&width=1920&height=1080"
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Pepe Durán recibe un homenaje por el 50 aniversario de su corona mundial",
-   "resumen": "Su familia, la del boxeo, la de Vallecas y la del Rayo le sorprendieron con una “velada” repleta de cariño. Paralizó el país en su combate con Koichi Wajima.",
-   "enlace": "https://as.com/masdeporte/polideportivo/pepe-duran-recibe-un-homenaje-por-el-50-aniversario-de-su-corona-mundial-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-12T22:16:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUFMR7D3EVHBFG4JWHARDKGLQY.jpeg?auth=11c1b385bc6e09b0b390208200ec6d8c6d9fa45efca8c858c8d68afc3d14bafe"
   }
  ],
  "cronicas": [

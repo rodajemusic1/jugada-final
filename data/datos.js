@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T14:08:49.364Z",
+ "actualizado": "2026-12-17T14:58:20.582Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Susto en el Bayern: un encapuchado escala un mástil en pleno entrenamiento",
+   "resumen": "El individuo, que reclamó hablar con Kompany y Kimmich, obligó a movilizar a policía y a bomberos en la ciudad deportiva del conjunto muniqués.",
+   "enlace": "https://as.com/futbol/internacional/susto-en-el-bayern-un-encapuchado-escala-un-mastil-en-pleno-entrenamiento-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T14:27:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PZF47R2WLVMSVDTDEGUCDVJHNA.jpg?auth=da0a41dc8190cc00f0b7b79dafa07d9185b0753fc8a78defa9f8312867cd33a8",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Gobierno responde a Tebas",
+   "resumen": "El Consejo Superior de Deportes (CSD) ha emitido un comunicado contra el presidente de LaLiga. El dirigente había críticado al CSD por sus actuaciones, ya que habían elevado varias denuncias contra su…",
+   "enlace": "https://as.com/futbol/el-gobierno-responde-a-tebas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T14:15:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LT6VDALWXJJMNGIQRLVLXUTT3U.jpg?auth=cb6003ee2556dba0523f178b2534414c1d2cc3dfe79cd6531f2112dfbcfd6594",
+   "calor": 7.1
+  },
   {
    "deporte": "baloncesto",
    "titulo": "La NBA también irá a Catar",
@@ -10,7 +30,37 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 7.5
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Un año de crecimiento y sacrificio”",
+   "resumen": "El Betis brinda por su 2026 tras celebrar su tradicional jornada navideña. Los más pequeños vibraron junto a sus ídolos en La Cartuja.",
+   "enlace": "https://as.com/futbol/primera/un-ano-de-crecimiento-y-sacrificio-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T13:42:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WIDWGEYKSRDM5JWLLVZ7H7ZKV4.jpg?auth=4e1bb775868f344f6cbc74057f730d847e878febcb0815e238aa8ef8aa7347c9",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Asencio recae de la fisura de tibia y vuelve a ser operado",
+   "resumen": "El central del Real Madrid sufre una recaída de la fisura de tibia de la que fue operado en octubre y podría permanecer de baja hasta febrero.",
+   "enlace": "https://as.com/futbol/primera/nueva-recaida-de-asencio-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T13:41:11.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249820_134820_still.0000001.jpg",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Paco López: “No hay fórmulas mágicas, pero creo en los jugadores”",
+   "resumen": "El nuevo entrenador del Málaga reconoce el deterioro anímico de la plantilla y reclama un mayor nivel competitivo: “Aquí venimos para ayudarles, pero también para exigirles y mucho”.",
+   "enlace": "https://as.com/futbol/primera/paco-lopez-no-hay-formulas-magicas-pero-creo-en-los-jugadores-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T13:35:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BBJA6UDX7FBT7IJ5GGB2E2YIV4.jpg?auth=94242f8952c43839f10f17d99e706420a718a45eac4dc3b09010f9ba4e95865b",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -31,8 +81,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:12:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NGWCPSN2AZF4LD2Z3YOWXLP4NU.png?auth=6a3ea1553f07b2df283fc55863fb74c5201eef24fb3f888b6999dfa6bfb357aa",
-   "calor": 11,
+   "calor": 10.6,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "CVC avisa a clubes y LaLiga: “No puede haber un modelo con más distancia entre grandes y pequeños”",
+   "resumen": "El fondo de inversión hace balance de sus cinco años en la competición española. Tebas y De Jaime sacan pecho, pero apuntan a un reto de gobernanza.",
+   "enlace": "https://as.com/futbol/cvc-avisa-a-laliga-no-puede-haber-un-modelo-con-mas-distancia-entre-grandes-y-pequenos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T12:59:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FBVTXBNSFVOMTIBIEWODXWHKIU.jpg?auth=222ff78b5254d9409cc11a936614c8ea7c737576d9279a8b87b680c5f1d8887f",
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La autocrítica de Fuster: “Me hubiese gustado ayudar con más números para conseguir puntos”",
+   "resumen": "El centrocampista de la UD Las Palmas reconoció un 2026 de altibajos y reconoció que el objetivo para el 2027 es pelear por el ascenso a Primera.",
+   "enlace": "https://as.com/futbol/segunda/la-autocritica-de-fuster-me-hubiese-gustado-ayudar-con-mas-numeros-para-conseguir-puntos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T12:56:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/567TTNMUBRA2NHVRWN6YNFVIZ4.jpeg?auth=77f3f099e8c95c2c45423e9a62ad24bf01108f974f9277e76e97c3a11ff4bc13",
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -42,7 +112,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 6.9
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Nápoles perdió objetivos y paciencia",
+   "resumen": "Tras la eliminación del Nápoles de la Copa de Italia por manos de la Fiorentina, un grupo de aficionados del club se reunieron fuera del Estadio Maradona para protestar.",
+   "enlace": "https://as.com/futbol/internacional/el-napoles-perdio-objetivos-y-paciencia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T12:48:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O6HLS3BIJNKAFP2OLQMK4AQDEU.jpg?auth=a09a15b5aead2dc1e38199079d8b3c75d3382e27d808992983541f48e1caecea",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -52,8 +132,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:29:39.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BFP2N7SFUNF53NORTCRTJDCG7M.jpg?auth=035efa2a732ec5e0edaa1f1794bd639ff86ee060fb0829bd67282303ba8986ff&smart=true&width=1920&height=1080",
-   "calor": 10.7,
+   "calor": 10.3,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Manu Bueno: “Queremos cerrar el año como se merece”",
+   "resumen": "El canterano, capitán en la Copa del Rey, se une al discurso de Luis García Plaza de ir partido a partido y no se moja en preferencias en el sorteo copero",
+   "enlace": "https://as.com/futbol/manu-bueno-queremos-cerrar-el-ano-como-se-merece-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T12:13:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IWLVGZX3Q5HPXL5CQZA4JSXPSY.jpeg?auth=a805d76a861ebd8c569c49c1ca5388891a326d5446197b8aa2d7b53ff8717294",
+   "calor": 6.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nuevo revés para Olise",
+   "resumen": "La estrella del Bayern sigue sin superar sus problemas en el pie y apunta a ser baja en el cierre del año contra el Bremen.",
+   "enlace": "https://as.com/futbol/internacional/nuevo-reves-para-olise-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T12:10:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSYLNPP64ZK2TE4AITAE7JHJTE.jpg?auth=6ac298da4cbfa71075c4fc8cd618a20b93b9a07994a6f8016655f5cee80a5d0e",
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -63,7 +163,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:57:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -73,7 +173,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
-   "calor": 6.4
+   "calor": 6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nuevo robo en la casa de Koundé",
+   "resumen": "Según ha adelantado La Vanguardia, tres individuos allanaron el domicilio del francés.",
+   "enlace": "https://as.com/futbol/primera/nuevo-robo-en-la-casa-de-kounde-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T11:53:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ICYUWUBFXFJUJBFKVJ6KLVEFLQ.jpg?auth=af7048ee98db0aff7aa46258607a9b105bc1de9e437f3484a91da9c3b18ade61",
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -83,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 8.3
+   "calor": 7.9
   },
   {
    "deporte": "baloncesto",
@@ -93,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -103,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:10:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -113,117 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:08:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZI2R2ZFW27DXXGVCQ4TTDIIZ4.jpg?auth=0c02c9439a945b6fa67f451e407550f324228ef26986d25772c546139a91bb7e",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Supercopa de la discordia: “Volver a Las Rozas es un paso atrás”",
-   "resumen": "Atlético y Barcelona mostraron su desacuerdo por la disputa de las semifinales en la Ciudad del Fútbol. El año pasado el Madrid se posicionó en contra de llevarla a Miami.",
-   "enlace": "https://as.com/futbol/femenino/la-supercopa-de-la-discordia-volver-a-las-rozas-es-un-paso-atras-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T10:54:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NWTFGH2ALBCRXMH4Y7J5CXGGUQ.jpg?auth=4667716aa10cee6ea31a31c4f51000fddfd1a1e5a4d86970c7f507af05c59c57",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T10:52:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sarr, la perla del Real Ávila que desafía al Madrid",
-   "resumen": "El club abulense ve que el extremo senegalés puede seguir los pasos de Cissé, ahora en el Aston Villa. “90 minutos en el Adolfo Suárez también son largos”, dice el jugador.",
-   "enlace": "https://as.com/futbol/copa_del_rey/sarr-la-perla-del-real-avila-que-desafia-al-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T10:40:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JGLTP3JXWNE3NGMPZEPVPNKN4M.JPG?auth=9a432516928f066c28f6907fc2e3192f03655abdb1d8d04e887bc4a390701b9e",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Príncipe Guillermo: “Me aterra que Emery se marche del Aston Villa”",
-   "resumen": "El heredero a la corona británica habla de su afición por el Aston Villa y se deshace en elogios hacia el entrenador español.",
-   "enlace": "https://as.com/futbol/internacional/principe-guillermo-me-aterra-que-emery-se-marche-del-aston-villa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T10:35:59.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261210/1248045_121404_still.0000001.jpg",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El español Antonio, mejor jugador del mundo de fútbol sala",
-   "resumen": "El jiennense, pieza clave del Barça y de la selección, logró el galardón en la Gala Mundo do Futsal. Es el primer español que lo logra desde Sergio Lozano en 2013.",
-   "enlace": "https://as.com/masdeporte/polideportivo/el-espanol-antonio-mejor-jugador-del-mundo-de-futbol-sala-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T10:30:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6MXTLVJZTBJPHHD3RMDXWCTXEY.jpg?auth=1a2b282ac2bdbe8958886531e752303fac77fa19ff53bcad4d14bff6666bae43",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Barça versátil",
-   "resumen": "Trece de los 20 habituales de Flick se han desempeñado en varias posiciones durante la temporada. De Jong ha llegado a ser central y lateral; Gordon ha jugado en las tres posiciones de ataque y los…",
-   "enlace": "https://as.com/futbol/primera/el-barca-versatil-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T09:48:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AQTAI27WYFNAHF6GC3SQLM6RCI.jpg?auth=4f7bb8cd40b1842d0e90935d6dc2df3bf7156f207f2303643e7c076cd4702ef8",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Siempre nos llegan los roces del vestuario y nunca los besos",
-   "resumen": "Casos como el de Bordalás se cuentan con detalle y se repiten. Los de Fashanu, Kankto y Lejárraga se olvidan y no animan a que cunda el ejemplo.",
-   "enlace": "https://as.com/futbol/siempre-nos-llegan-los-roces-del-vestuario-y-nunca-los-besos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T09:45:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CTB24LIJB5A7BAKCVZX7X6HEBI.JPG?auth=d0f9ec458693068b789e664719b94a1950864dc17e167c2348a1fbdc9fcd37dc",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un mercado para Raúl",
-   "resumen": "El Oviedo busca central y delantero para suplir dos bajas básicas en el equipo.",
-   "enlace": "https://as.com/futbol/segunda/un-mercado-para-raul-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T09:41:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2LHPVVUPFPJVCQU46UNLZDOHI.jpg?auth=05da85b199f0d0fbdfd1a262c16d5c803756c55f60ea960e5f4a484eb4f54193",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Abde, el hombre de los 50 millones",
-   "resumen": "El marroquí, cuyo valor de mercado se elevó en los últimos meses, es uno de los jugadores que más atractivo despierta de cara al mercado invernal.",
-   "enlace": "https://as.com/futbol/primera/abde-el-hombre-de-los-50-millones-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T09:27:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arnau torbellino Ortiz",
-   "resumen": "El catalán consigue sus cuatro primeros goles para Simeone en el mismo partido. Una exhibición, un refuerzo y la nota más positiva en el avance copero.",
-   "enlace": "https://as.com/futbol/copa_del_rey/arnau-torbellino-ortiz-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T09:19:03.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¡80M€ por Endrick!",
-   "resumen": "El club italiano quería un traspaso con una opción de recompra ventajosa para el Madrid. El jugador ya se hace a la idea de que se queda.",
-   "enlace": "https://as.com/futbol/primera/el-milan-ofrece-80m-por-endrick-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T08:58:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 4.9
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +233,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T08:08:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-min0.01-0.28-400-300.jpg",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -253,7 +253,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -283,7 +283,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -293,7 +293,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -303,7 +303,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +313,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 2.6
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -323,7 +323,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -333,7 +333,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 8,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -344,7 +344,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 8,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -355,7 +355,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.7
+   "calor": 3.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "República Dominicana lidera el medallero del Championship Open Season 2026-2027 de esgrima",
+   "resumen": "La delegación de República Dominicana encabezó el medallero general al conquistar 14 preseas —tres de oro, cinco de plata y seis de bronce—",
+   "enlace": "https://listindiario.com/el-deporte/20261216/republica-dominicana-lidera-medallero-championship-open-season-2026-2027-esgrima_934079.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T02:29:55.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -509,7 +520,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 5.5,
+   "calor": -0.5,
    "medios": 2
   },
   {
@@ -4308,42 +4319,42 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      22,
-      36.136364,
-      6.6363635,
-      7.681818,
-      1.8181819,
-      0.54545456
+      21,
+      35.857143,
+      6.7619047,
+      7.857143,
+      1.9047619,
+      0.5714286
      ],
      [
       "Victor Wembanyama",
       "Spurs",
-      26,
-      32.192307,
-      12.538462,
-      3.1538463,
-      1.3846154,
-      3.6923077
+      25,
+      32.44,
+      12.36,
+      3.16,
+      1.48,
+      3.52
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      25,
-      31.16,
-      4.24,
-      5.2,
-      0.84,
-      0.8
+      24,
+      31.333334,
+      4.2083335,
+      5.2083335,
+      0.8333333,
+      0.8333333
      ],
      [
       "Scottie Barnes",
       "Raptors",
-      20,
-      28.05,
-      6.8,
-      5.55,
-      1.55,
-      1.15
+      19,
+      28.736841,
+      6.9473686,
+      5.6842103,
+      1.6315789,
+      1.1578947
      ],
      [
       "Giannis Antetokounmpo",
@@ -4358,22 +4369,22 @@ window.DATOS = {
      [
       "Jayson Tatum",
       "Celtics",
-      24,
-      27.125,
-      7.1666665,
-      6.8333335,
-      1,
-      0.625
+      23,
+      26.73913,
+      7.173913,
+      6.869565,
+      0.95652175,
+      0.65217394
      ],
      [
       "Cooper Flagg",
       "Mavericks",
-      24,
-      26.041666,
-      6.5833335,
-      7.4583335,
-      2.2083333,
-      0.9166667
+      23,
+      25.652174,
+      6.5652175,
+      7.2173915,
+      2.1304348,
+      0.9130435
      ],
      [
       "Jamal Murray",
@@ -4386,6 +4397,16 @@ window.DATOS = {
       1
      ],
      [
+      "Darius Acuff Jr.",
+      "Kings",
+      24,
+      25.541666,
+      3.7083333,
+      6.8333335,
+      0.8333333,
+      0.25
+     ],
+     [
       "Devin Booker",
       "Suns",
       26,
@@ -4396,24 +4417,14 @@ window.DATOS = {
       0.23076923
      ],
      [
-      "Austin Reaves",
-      "Lakers",
-      20,
-      25.35,
-      4.05,
-      4.9,
-      1.05,
-      0.2
-     ],
-     [
       "Jalen Brunson",
       "Knicks",
-      27,
-      25.25926,
-      2.925926,
-      6.111111,
-      0.8148148,
-      0.2962963
+      26,
+      25.26923,
+      3,
+      5.8846154,
+      0.84615386,
+      0.30769232
      ],
      [
       "Donovan Mitchell",
@@ -4426,14 +4437,14 @@ window.DATOS = {
       0.42307693
      ],
      [
-      "Darius Acuff Jr.",
-      "Kings",
-      25,
-      24.92,
-      3.68,
-      6.84,
-      0.84,
-      0.28
+      "Austin Reaves",
+      "Lakers",
+      19,
+      24.842106,
+      3.7368422,
+      4.9473686,
+      1.1052631,
+      0.21052632
      ],
      [
       "Anthony Davis",
@@ -4450,7 +4461,7 @@ window.DATOS = {
       "Magic",
       23,
       24.695652,
-      6.7826085,
+      6.7391305,
       7.695652,
       1.0869565,
       0.39130434

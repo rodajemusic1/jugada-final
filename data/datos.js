@@ -1,7 +1,79 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T10:54:43.058Z",
+ "actualizado": "2026-12-17T11:51:56.702Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Brunson brilla, Towns extiende racha de doble dobles y los Knicks vencen a Pelicans",
+   "resumen": "El dominicano Karl-Anthony Towns sumó 16 tantos y 11 rebotes, prolongando una racha de dobles-dobles que abarca los 25 partidos que ha disputado esta temporada.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261217/brunson-brilla-towns-extiende-racha-doble-dobles-knicks-vencen-pelicans_934098.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T11:41:18.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
+   "calor": 9.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Nick Smith agota la paciencia del Real Madrid",
+   "resumen": "El escolta jugó menos de tres minutos ante el Bayern y su futuro está en el aire. En el Madrid ya no descartan salir al mercado para buscar otro refuerzo.",
+   "enlace": "https://as.com/baloncesto/euroliga/nick-smith-agota-la-paciencia-del-real-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T11:20:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Haaland se disfraza de Papá Noel para sorprender a un fan del United: la secuencia es enternecedora",
+   "resumen": "El jugador del Manchester City sorprendió a un joven aficionado del Manchester United, dejando una escena memorable.",
+   "enlace": "https://as.com/futbol/videos/haaland-se-disfraza-de-papa-noel-para-sorprender-a-un-fan-del-united-la-secuencia-es-enternecedora-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T11:13:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/53VBPZ5CM5A65CPEK6R7TFDUNU.png?auth=a25f018bfe07bebf6c984df6745f56b42276c9af8966803f460655955d0a52a9",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mou quiere a Thiago en Ávila... y más allá",
+   "resumen": "El portugués cierra la puerta al canterano (“no se va a marchar”), que buscará exprimir cada oportunidad y se alineará con el club. Será titular en Copa y lo afrontará como punto de inflexión.",
+   "enlace": "https://as.com/futbol/copa_del_rey/mou-quiere-a-thiago-en-avila-y-mas-alla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T11:10:18.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Grave problema para el Barça: Didac dice adiós a la temporada",
+   "resumen": "El Barça anunció este jueves que el portero fue intervenido de una hernia discal cervical que le tendrá entre siete y nueve meses fuera de las pistas.",
+   "enlace": "https://as.com/masdeporte/polideportivo/grave-problema-para-el-barca-didac-dice-adios-a-la-temporada-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T11:08:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZI2R2ZFW27DXXGVCQ4TTDIIZ4.jpg?auth=0c02c9439a945b6fa67f451e407550f324228ef26986d25772c546139a91bb7e",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Supercopa de la discordia: “Volver a Las Rozas es un paso atrás”",
+   "resumen": "Atlético y Barcelona mostraron su desacuerdo por la disputa de las semifinales en la Ciudad del Fútbol. El año pasado el Madrid se posicionó en contra de llevarla a Miami.",
+   "enlace": "https://as.com/futbol/femenino/la-supercopa-de-la-discordia-volver-a-las-rozas-es-un-paso-atras-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T10:54:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NWTFGH2ALBCRXMH4Y7J5CXGGUQ.jpg?auth=4667716aa10cee6ea31a31c4f51000fddfd1a1e5a4d86970c7f507af05c59c57",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T10:52:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
+   "calor": 11,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Sarr, la perla del Real Ávila que desafía al Madrid",
@@ -10,7 +82,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:40:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JGLTP3JXWNE3NGMPZEPVPNKN4M.JPG?auth=9a432516928f066c28f6907fc2e3192f03655abdb1d8d04e887bc4a390701b9e",
-   "calor": 7.4
+   "calor": 10.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -20,17 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:35:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261210/1248045_121404_still.0000001.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T10:35:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -40,17 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:30:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6MXTLVJZTBJPHHD3RMDXWCTXEY.jpg?auth=1a2b282ac2bdbe8958886531e752303fac77fa19ff53bcad4d14bff6666bae43",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En directo, El Bar: el Madrid quiere hacer los deberes en Ávila y Bakero cara a cara",
-   "resumen": "Sique Rodríguez, Lluis Flaquer y el resto de expertos de la Cadena SER analizan la actualidad del fútbol en ‘El Bar’, una producción en directo de SER Catalunya que se emite en las plataformas de La…",
-   "enlace": "https://as.com/futbol/videos/en-directo-el-bar-el-madrid-quiere-hacer-los-deberes-en-avila-y-bakero-cara-a-cara-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T09:54:55.000Z",
-   "imagen": "https://www.youtube.com/watch?v=dPOese5BW8s",
-   "calor": 7
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -60,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AQTAI27WYFNAHF6GC3SQLM6RCI.jpg?auth=4f7bb8cd40b1842d0e90935d6dc2df3bf7156f207f2303643e7c076cd4702ef8",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -70,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:45:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CTB24LIJB5A7BAKCVZX7X6HEBI.JPG?auth=d0f9ec458693068b789e664719b94a1950864dc17e167c2348a1fbdc9fcd37dc",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -80,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:41:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2LHPVVUPFPJVCQU46UNLZDOHI.jpg?auth=05da85b199f0d0fbdfd1a262c16d5c803756c55f60ea960e5f4a484eb4f54193",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -90,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:27:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -100,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:19:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -110,18 +163,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T08:58:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
-   "titulo": "De Cestero a Liberto: los canteranos que pueden jugar con el Real Madrid en la Copa del Rey frente al Ávila",
-   "resumen": "Mourinho recluta a seis para la expedición al Adolfo Suárez. Cestero, el único de ellos que sabe lo que es debutar con el primer equipo. Focos para Naasei, fichaje de este verano.",
+   "titulo": "PSG volvió a conquistar el mundo: bicampeón de la Intercontinental",
+   "resumen": "El equipo de Luis Enrique se impuso en la final disputada en Doha con goles de Ferran y Quentin Ndjantou. Así, el conjunto parisino revalidó el título conseguido en 2025 ante Flamengo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17640695/psg-vs-mamelodi-sundowns-en-vivo-final-copa-intercontinental",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T08:41:34.000Z",
+   "imagen": null,
+   "calor": 4.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Cestero a Naasei: los canteranos que pueden jugar con el Real Madrid en la Copa del Rey frente al Ávila",
+   "resumen": "Mourinho recluta a cinco para la expedición al Adolfo Suárez. Cestero, el único de ellos que sabe lo que es debutar con el primer equipo. Focos para Óscar Naasei, fichaje de este verano.",
    "enlace": "https://as.com/futbol/de-cestero-a-liberto-los-canteranos-que-pueden-jugar-con-el-real-madrid-en-la-copa-del-rey-frente-al-avila-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T08:10:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/J6MPNWPZTVFHBDTQ5QUJ7GK3N4.jpg?auth=ff5c117fed9cb68181ec5715d9855e7cc8f3504bc3df8409a00361e3e03d61ea",
-   "calor": 10.1,
-   "medios": 2
+   "calor": 13.7,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -131,28 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El rompecabezas del poder: Sevilla-Celta; Tebas; Atlético-Madrid y el fair play",
-   "resumen": "El presidente del Sevilla ya ha presentado su candidatura para suceder a Gil Marín en LaLiga; la presidenta del Celta ultima la suya.",
-   "enlace": "https://as.com/futbol/primera/el-rompecabezas-del-poder-sevilla-celta-tebas-atletico-madrid-y-el-fair-play-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T07:48:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
-   "calor": 10,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gran día del Real Ávila",
-   "resumen": "El histórico partido contra el Real Madrid desata la locura en la ciudad abulense. Casi 9.000 aficionados llenarán el Adolfo Suárez.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-gran-dia-del-real-avila-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T07:46:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OUPMVH4BZBDS3HXU46GJZYG63Q.JPG?auth=6596ead553845556446b01bcb0102b79d909d772d420de1bc299a2c40194d335",
-   "calor": 5.9
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -162,17 +204,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 5.9
+   "calor": 5.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T06:54:01.000Z",
+   "imagen": null,
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Flick y el reto personal ante la Real Sociedad",
-   "resumen": "El técnico alemán puede alcanzar doce victorias consecutivas, cosa que todavía no ha logrado.",
-   "enlace": "https://as.com/futbol/primera/flick-y-el-reto-personal-ante-la-real-sociedad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T07:31:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EWHS6V6Z5JN7JEJTL5CLMBMUQ.jpg?auth=114424282607842f50fb0f40abb2714473e453b93384c8ffdd9f60369f0acf41",
-   "calor": 5.8
+   "titulo": "Real Madrid: Huijsen, baja en Copa del Rey",
+   "resumen": "Huijsen sufrió una lesión en la rodilla derecha que lo deja fuera del duelo ante Real Ávila en Copa del Rey.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17647113/real-madrid-copa-del-rey-huijsen-lesion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T06:54:01.000Z",
+   "imagen": null,
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -182,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -192,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -202,7 +255,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +285,48 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 4.1
+   "calor": 3.6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Celtics sufren pero ligan su séptimo triunfo",
+   "resumen": "Los flamantes campeones de la NBA Cup derrotaron a Wizards por segunda vez en tres días.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910117/wizards-celtics",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T04:01:53.000Z",
+   "imagen": null,
+   "calor": 2.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Ránking NBA: George, Davis y las mejores nuevas adhesiones",
+   "resumen": "¿Qué fichajes realizados durante el receso entre temporadas están teniendo mayor impacto en la NBA?",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17640699/nba-lebron-giannis-lamelo-novatos-top-incorporaciones",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T04:01:53.000Z",
+   "imagen": null,
+   "calor": 2.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA otorgaría franquicias en Las Vegas y Seattle",
+   "resumen": "Se espera que la NBA adjudique los equipos de expansión de Las Vegas y a Seattle tras una reunón virtual de la Junta de Gobernadores.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648136/expansion-las-vegas-seattle",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T03:56:31.000Z",
+   "imagen": null,
+   "calor": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Todo lo que sabemos sobre la expansión en Las Vegas y Seattle, además de los próximos movimientos",
+   "resumen": "Por primera vez desde la temporada 2004-05, la NBA se expande. Liga ha seleccionado a grupos propietarios en Las Vegas y Seattle.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648740/expansion-las-vegas-seattle",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T03:56:31.000Z",
+   "imagen": null,
+   "calor": 6,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -242,7 +336,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 9.6,
+   "calor": 9.2,
    "medios": 2
   },
   {
@@ -253,8 +347,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 9.6,
+   "calor": 9.2,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
+   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T03:02:18.000Z",
+   "imagen": null,
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -264,7 +368,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -274,7 +378,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -285,7 +389,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya-37e3111a-focus-0-0-400-300.jpg",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -295,7 +399,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -306,7 +410,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -316,7 +420,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -326,8 +430,19 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "CONCACAF tendrá hasta siete plazas para el Mundial 2030",
+   "resumen": "FIFA anunció que la confederación donde se encuentra México tendrá seis plazas directas a la próxima Copa del Mundo y una más se podría sumar a través del repechaje",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/16279797/mundial-2030-concacaf-mexico-anuncia-tendra-seis-siete-plazas-directas-repechaje",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-16T22:18:35.000Z",
+   "imagen": null,
+   "calor": 12,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -350,36 +465,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Van Beck rescata al Tenerife en Roma",
-   "resumen": "La Laguna perdía por 11, pero el escolta anotó 13 puntos en la recta final para darle el noveno triunfo europeo a su equipo.",
-   "enlace": "https://as.com/baloncesto/eurocup/van-beck-rescata-al-tenerife-en-roma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:04:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Baskonia de Perasovic sigue en racha",
-   "resumen": "Por contra, el Barcelona de Sekulic sigue dejando destellos de irregularidad y se mete en problemas. Sexta derrota consecutiva culé en Europa.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-baskonia-de-perasovic-sigue-en-racha-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:54:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Hapoel no da opción al Burgos",
-   "resumen": "El San Pablo aguantó el primer cuarto (20-19), pero después encajó un parcial de 54-33.",
-   "enlace": "https://as.com/baloncesto/eurocup/el-hapoel-no-da-opcion-al-burgos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:28:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Le volaron la peluca en pleno combate, su rival y el árbitro se rieron, perdió y dejó escapar un premio de miles de dólares",
    "resumen": "El protagonista fue Tommy Lee, un influencer que se dedica al boxeo y sufrió una serie de infortunios en una velada a beneficio",
@@ -390,26 +475,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Joventut se salta el `play in’",
-   "resumen": "La Penya se impuso al Bonn con 18 triples y accederá directamente al Top-16 de la Champions. Laprovittola, 17 puntos y Ricky, 10 asistencias.",
-   "enlace": "https://as.com/baloncesto/mas_baloncesto/el-joventut-se-salta-el-play-in-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T21:10:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA impone multas por incidentes del lunes entre los Bucks, Rockets y Mavericks",
-   "resumen": "Los castigados fueron el entrenador de los Rockets, el escolta de los Bucks de Milwaukee, Ryan Rollins, y el ala-pívot de los Mavericks de Dallas, P.J. Washington.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261216/nba-impone-multas-incidentes-lunes-bucks-rockets-mavericks_934034.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T21:03:20.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "De Lionel Messi a Harry Kane: quiénes son los 99 mejores atletas de los deportes colectivos en 2026",
    "resumen": "Una reconocida publicación de Estados Unidos elaboró la clasificación con figuras de la NBA, la NFL, la MLB, la NHL, la WNBA y el fútbol mundial. La lista destaca a quienes marcaron el rumbo de sus…",
@@ -417,7 +482,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -440,16 +506,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Bameso es premiado por Abadina como \"Club del Año\"",
-   "resumen": "La Asociación de Baloncesto del Distrito Nacional ( Abadina ) distinguió a Bameso como “ Club del Año ”, en la celebración de su tradicional almuerzo navideño, que estuvo dedicado al dirigente…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano/3751708",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T19:17:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano-7036a848-focus-0.04-0.47-400-300.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Polémica por el nocaut de Imane Khelif, la boxeadora que generó un debate en los Juegos Olímpicos por su género: “Ira, tristeza e injusticia”",
    "resumen": "La boxeadora que dio de qué hablar tras ganar el oro en 2024 se impuso ante la francesa Elsa Hemat en un combate profesional",
@@ -468,8 +524,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -501,16 +557,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Estrellas Orientales brillan en su aniversario 116",
-   "resumen": "\"Es difícil vencer a una persona que nunca se rinde.\" Babe Ruth “ Las Estrellas Orientales , con sede en San Pedro de Macorís , celebran desde ayer el 116 aniversario de su fundación, el 15 de…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/16/estrellas-orientales-brillan-en-su-aniversario-116/3750729",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T05:00:00.000Z",
-   "imagen": null,
-   "calor": 2
   },
   {
    "deporte": "boxeo",

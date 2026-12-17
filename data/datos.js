@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T03:54:21.287Z",
+ "actualizado": "2026-12-17T04:57:49.080Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Albert: “¿Pedro Martínez? La vida son ciclos y este se acabó”",
+   "resumen": "El entrenador del Valencia Basket, encargado de reconstruir el proyecto, se mide al que fue su jefe, hoy en el Real Madrid.",
+   "enlace": "https://as.com/baloncesto/euroliga/albert-pedro-martinez-la-vida-son-ciclos-y-este-se-acabo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T04:45:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Los Cavs capean el temporal sin Hezonja",
+   "resumen": "Ante críticas internas y externas, respuesta de los Cavaliers en Orlando. Partido soberbio para callar críticas. Aunque no todo es oro: Mario Hezonja no contribuye.",
+   "enlace": "https://as.com/baloncesto/nba/los-cavs-capean-el-temporal-sin-hezonja-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T04:25:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7FDLP46RJNQVJG73QSEGB5JXM.jpg?auth=77a64ae0c8b7d7485613cfefe9f1b6c37b7b1322464d0e3921bb9d34d2802ceb",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Wembanyama impone su ley en Toronto y los Raptors suman su tercera derrota consecutiva",
+   "resumen": "Victor Wembanyama registró 26 puntos, 16 rebotes y ocho bloqueos en la victoria de los Spurs por 106-93 ante los Toronto Raptors.",
+   "enlace": "https://as.com/us/baloncesto/wembanyama-impone-su-ley-en-toronto-y-los-raptors-suman-su-tercera-derrota-consecutiva-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T04:04:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
+   "resumen": "El delantero de 30 años vuelve al país luego cuatro años y medio",
+   "enlace": "https://www.infobae.com/deportes/2026/12/17/fue-multicampeon-en-boca-juniors-jugo-un-mundial-y-regresa-al-futbol-argentino-como-agente-libre/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17T03:53:40.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VVLQGKYUZVGN5ASDBMZ6HSKRP4.jpg?auth=d67aa2464793d2b7d7823621c355e2966a8353309b9cdc1c286abae3dd58c3ff&smart=true&width=1920&height=1396",
+   "calor": 7
+  },
   {
    "deporte": "beisbol",
    "titulo": "Licey elimina a los Toros y sube al segundo lugar en la tabla de posiciones",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 2
   },
   {
@@ -21,7 +61,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 2
   },
   {
@@ -32,8 +72,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 12.8,
-   "medios": 2
+   "calor": 8.3
   },
   {
    "deporte": "futbol",
@@ -43,8 +82,39 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:29:55.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 12.8,
+   "calor": 12.3,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "El Licey usa en el campocorto a Ángel Feliz, una joya de 19 años",
+   "resumen": "Ángel Feliz apenas tiene 19 años y las lágrimas brotan de sus pupilas por la emoción cuando sabe que sus padres están en el estadio al momento de conectar un hit. Desde el martes, cuando el Licey se…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/el-licey-usa-en-el-campocorto-a-angel-feliz-una-joya-de-19-anos-/3751811",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T00:15:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Carlos Santana, una carrera sin fecha de vencimiento",
+   "resumen": "Con 40 años , solo dos jugadores fueron mayor que Carlos Santana en la MLB de 2026 y, si bien apenas jugó 8 partidos con los Diamondbacks y 44 en todo el año, ha conseguido trabajo para volver a la…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento/3750629",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T23:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Canó acerca a Estrellas al título de la serie regular con triunfo 4-2",
+   "resumen": "Un sencillo de Robinson Canó en el octavo episodio encaminó a las Estrellas Orientales a una victoria 4-2 sobre las Águilas Cibaeñas este miércoles para en el Estadio Tetelo Vargas para su séptimo…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2/3751881",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T23:32:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -54,7 +124,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T23:12:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
-   "calor": 9.1,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -65,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T23:04:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWS37ON7XZNG3M3IPMTUCOJ5ZM.jpg?auth=5dec0634e8a76f05167bda8bd8730977f3cb84febedc8b74e7514c14949220b8",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -75,7 +145,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 11.1,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -86,7 +156,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T23:01:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 9.1,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -97,7 +167,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:58:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -107,7 +177,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -117,7 +187,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T22:36:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
-   "calor": 8.9,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -128,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:29:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDFSWAPK5RGJDIOX2IVAMPF33E.jpeg?auth=2d39885dbda9201c24918190b17ba9f1dcc9c9a79a7be3669d3561db9629fb87",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -138,7 +208,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250469_225451_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -148,7 +218,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEZ3ASAL3FH2RHYPDW5YR3UQ2Y.jpg?auth=6d312b9d76263f53a457a1c16ded5275f157e46cdfcac6e441c383102ee1a572",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -158,7 +228,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:16:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -169,7 +239,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -179,18 +249,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T22:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 4.7
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Baskonia – Barcelona, Euroliga 26/27 resumen y resultado (78-72)",
-   "resumen": "El Baskonia remontó al Barça y se llevó la victoria gracias a un Joksimovic decisivo en los últimos instantes del partido.",
-   "enlace": "https://as.com/baloncesto/euroliga/baskonia-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:11:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WW3EMVKBXVNMHD5IJHB3KFA2LA.jpg?auth=459f1d8f6134d31c5ca5e6ae896009e8a1dcb4e8ac9cdf7b2eec9fb7a63f83bb",
-   "calor": 12.6,
-   "medios": 3
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -200,7 +259,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:07:26.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -210,7 +269,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2TQF76OGBKIPPBNYZPLMZ7EBI.jpg?auth=541355bfd2d76df177b92f4a8b397e59b2e59b6779fe150809df53dfbbc20b9f",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -220,7 +279,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -230,7 +289,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:05:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250452_220727_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -240,17 +299,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al mal césped, buena cantera",
-   "resumen": "El póker de Arnau Ortiz y el debut de Jorge Castillo alegran la goleada del Atlético en A Lomba. La Copa es el torneo de la ilusión.",
-   "enlace": "https://as.com/opinion/al-mal-cesped-buena-cantera-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:01:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OEYN63S3O5M2ZMTELR5MVFUG5I.jpg?auth=31dbf6a0f30f977c7af8e0a1e8aa4f7399352a8ee92336ff8e3ed171020889e4",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -260,7 +309,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -270,7 +319,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "boxeo",
@@ -280,7 +329,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -290,7 +339,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -300,7 +349,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 4.1
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -310,7 +359,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 7.9,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -321,7 +370,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T20:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/boxeo-paul-promete-que-va-a-destrozar-en-el-ring-al-frances-doumbe-5e469fea-focus-0.01-0.39-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -331,17 +380,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/panam-u10-rd--avanza-a-semifinal-en-panama-0f18762d-focus-min0.08-0.24-400-300.jpg",
-   "calor": 5.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Buesa Arena tiene memoria",
-   "resumen": "El Baskonia, en su mejor momento de la temporada, recibe a un Barça bajo mínimos que en verano le quitó a Xevi Pujol y lo intentó con Paolo Galbiati.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-buesa-arena-tiene-memoria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T19:28:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 3.3
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -351,7 +390,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano-7036a848-focus-0.04-0.47-400-300.jpg",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "boxeo",
@@ -361,7 +400,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 10.9,
+   "calor": 10.3,
    "medios": 3
   },
   {
@@ -372,7 +411,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -382,7 +421,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 6.7,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -393,7 +432,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -403,17 +442,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:06:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Oficial: Shulga sale cedido del Madrid",
-   "resumen": "El Real Madrid ha alcanzado un acuerdo con uno de sus grandes rivales en la ACB, La Laguna Tenerife, para ceder allí a Max Shulga y que mejore prestaciones.",
-   "enlace": "https://as.com/baloncesto/acb/oficial-shulga-sale-cedido-del-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T15:26:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
-   "calor": 1.5
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -490,36 +519,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "La MLB responde",
-   "resumen": "Lo que ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/mlb-responde_933968.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T01:20:41.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Arizona pone cifras a las pérdidas por cierre en MLB",
-   "resumen": "Cuando los propietarios de las Grandes Ligas y el sindicato de peloteros se sientan en Nueva York a discutir sobre topes salariales y repartos de ingresos, el debate suele presentarse como una pugna…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb/3750704",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/arizona-pone-cifras-a-las-perdidas-por-cierre-en-mlb-33c4868e-focus-0-0-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Vladimir Guerrero Jr., un bate de US$500 millones en roster del Licey",
-   "resumen": "El pelotero de los 500 millones de dólares está cada vez más cerca de regresar al campeonato de béisbol dominicano , aunque todavía quedan aspectos por resolver antes de que Vladimir Guerrero Jr…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey/3750816",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T00:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.11-0.65-400-300.jpg",
-   "calor": 3.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Tras la controversia por su género, Imane Khelif gana en su debut",
    "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat , en su primer…",
@@ -554,6 +553,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910128",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:30Z",
+   "titulo": "Los Rockets vencen 122-111 a los Bucks",
+   "entradilla": "Los Rockets derrotaron 122-111 a los Bucks el miércoles 16 de diciembre en el Toyota Center (Houston).",
+   "parrafos": [
+    "Por los Rockets, Kevin Durant fue el máximo anotador con 21 puntos, Jabari Smith Jr. capturó 10 rebotes y Alperen Sengun repartió 5 asistencias.",
+    "El primer cuarto marcó la diferencia: los Rockets lo ganaron 35-18.",
+    "En los Bucks, Brayden Burries fue el máximo anotador con 18 puntos y Kel'el Ware capturó 9 rebotes.",
+    "Los Rockets quedan con récord de 20-7; los Bucks, con 5-23."
+   ],
+   "marcador": {
+    "visita": "Bucks",
+    "vc": 111,
+    "local": "Rockets",
+    "lc": 122
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Bucks",
+      18,
+      25,
+      23,
+      45,
+      111
+     ],
+     [
+      "Rockets",
+      35,
+      34,
+      33,
+      20,
+      122
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910124",
    "tipo": "cronica",
@@ -3011,24 +3060,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-17T01:30Z",
-   "local": "Rockets",
-   "visita": "Bucks",
+   "fecha": "2026-12-17T02:47Z",
+   "local": "Timberwolves",
+   "visita": "Lakers",
    "lc": 112,
-   "vc": 97,
+   "vc": 114,
    "vivo": true,
-   "estado": "2:16 - 4th"
+   "estado": "3:57 - 4th"
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-17T02:47Z",
-   "local": "Timberwolves",
-   "visita": "Lakers",
-   "lc": 57,
-   "vc": 67,
-   "vivo": true,
-   "estado": "Halftime"
+   "fecha": "2026-12-17T01:30Z",
+   "local": "Rockets",
+   "visita": "Bucks",
+   "lc": 122,
+   "vc": 111,
+   "estado": "Final",
+   "cid": "c-nba-401910128"
   },
   {
    "deporte": "baloncesto",
@@ -3185,28 +3234,6 @@ window.DATOS = {
    "cid": "c-lidom-851494"
   },
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-16T04:00Z",
-   "local": "Trail Blazers",
-   "visita": "Nuggets",
-   "lc": 111,
-   "vc": 120,
-   "estado": "Final",
-   "cid": "c-nba-401910116"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-16T01:00Z",
-   "local": "Cavaliers",
-   "visita": "Spurs",
-   "lc": 113,
-   "vc": 117,
-   "estado": "Final",
-   "cid": "c-nba-401910115"
-  },
-  {
    "deporte": "beisbol",
    "liga": "LIDOM",
    "fecha": "2026-12-15T23:30:00Z",
@@ -3251,81 +3278,34 @@ window.DATOS = {
    "cid": "c-laliga-401882772"
   },
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-13T21:00:00Z",
-   "local": "Estrellas Orientales",
-   "visita": "Gigantes del Cibao",
-   "lc": 6,
-   "vc": 2,
-   "estado": "Final",
-   "cid": "c-lidom-851510"
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-18T00:00Z",
+   "local": "Pacers",
+   "visita": "Trail Blazers",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
   },
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-13T21:00:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Toros del Este",
-   "lc": 3,
-   "vc": 12,
-   "estado": "Final",
-   "cid": "c-lidom-851466"
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-18T00:00Z",
+   "local": "76ers",
+   "visita": "Mavericks",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
   },
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-13T21:00:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Tigres del Licey",
-   "lc": 6,
-   "vc": 4,
-   "estado": "Final",
-   "cid": "c-lidom-851548"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T20:00Z",
-   "local": "Real Madrid",
-   "visita": "Osasuna",
-   "lc": 5,
-   "vc": 0,
-   "estado": "Final",
-   "cid": "c-laliga-401882769"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T17:30Z",
-   "local": "Real Sociedad",
-   "visita": "Getafe",
-   "lc": 2,
-   "vc": 0,
-   "estado": "Final",
-   "cid": "c-laliga-401882768"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T15:15Z",
-   "local": "Deportivo",
-   "visita": "Athletic",
-   "lc": 1,
-   "vc": 1,
-   "estado": "Final",
-   "cid": "c-laliga-401882774"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T13:00Z",
-   "local": "Atlético",
-   "visita": "Valencia",
-   "lc": 2,
-   "vc": 2,
-   "estado": "Final",
-   "cid": "c-laliga-401882776"
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-18T02:00Z",
+   "local": "Nuggets",
+   "visita": "Hawks",
+   "lc": null,
+   "vc": null,
+   "estado": "10:00 p. m."
   }
  ],
  "posiciones": {
@@ -3632,10 +3612,10 @@ window.DATOS = {
       ],
       [
        "New York Knicks",
-       14,
+       15,
        12,
-       ".538",
-       "4.5"
+       ".556",
+       "4"
       ],
       [
        "Orlando Magic",
@@ -3696,9 +3676,9 @@ window.DATOS = {
       [
        "Milwaukee Bucks",
        5,
-       22,
-       ".185",
-       "14"
+       23,
+       ".179",
+       "14.5"
       ]
      ]
     },
@@ -3728,10 +3708,10 @@ window.DATOS = {
       ],
       [
        "Houston Rockets",
-       19,
+       20,
        7,
-       ".731",
-       "3"
+       ".741",
+       "2.5"
       ],
       [
        "Memphis Grizzlies",
@@ -3785,9 +3765,9 @@ window.DATOS = {
       [
        "New Orleans Pelicans",
        8,
-       19,
-       ".296",
-       "14.5"
+       20,
+       ".286",
+       "15"
       ],
       [
        "Utah Jazz",

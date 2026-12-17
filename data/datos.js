@@ -1,7 +1,143 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T14:58:20.582Z",
+ "actualizado": "2026-12-17T15:52:57.155Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Más confianza de OKC en Aday Mara",
+   "resumen": "Aday Mara sigue dando pasos hacia delante en la NBA: ganando el duelo a Sabonis y todos los Kings y haciéndolo con más presencia en el poste bajo. Confían en él.",
+   "enlace": "https://as.com/baloncesto/nba/mas-confianza-de-okc-en-aday-mara-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T15:46:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
+   "calor": 7.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T15:45:40.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cancelo se disculpa tras y burlarse del árbitro",
+   "resumen": "João Cancelo, jugador del Barcelona, pidió disculpas al entrenador Hansi Flick tras ser expulsado por hacer un gesto de \"gafas\" como burla de una decisión arbitral.",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645014/cancelo-barcelona-ofrece-disculpas",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T15:45:40.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid: Huijsen, baja en Copa del Rey",
+   "resumen": "Huijsen sufrió una lesión en la rodilla derecha que lo deja fuera del duelo ante Real Ávila en Copa del Rey.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17647113/real-madrid-copa-del-rey-huijsen-lesion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T15:45:40.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Pedro Martínez, sancionado",
+   "resumen": "La Euroliga ha multado con 6.000 euros al entrenador del Madrid por “insultar y ser irrespetuoso” con los árbitros durante el partido frente al París.",
+   "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-sancionado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T15:45:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ferland Mendy es único: el vídeo que sube a redes para ‘presumir’ de lo que es capaz",
+   "resumen": "El lateral francés del Real Madrid ha compartido este vídeo en sus redes sociales en el que se le ve metiendo golazos con ambas piernas.",
+   "enlace": "https://as.com/futbol/videos/ferland-mendy-es-unico-el-video-que-sube-a-redes-para-presumir-de-lo-que-es-capaz-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T15:28:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KX5AJEV6J5C6PB6CWBUM3UOARM.png?auth=b4641ce410bb26e4e217f13edc599da9348ce90fed386225fd8d7550dffe63e4",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: ¿Qué equipo ganó en el traspaso entre Nuggets y Clippers?",
+   "resumen": "Analizamos el acuerdo que envió a Aaron Gordon, Zeke Nnaji y selecciones a los Clippers a cambio de Rui Hachimura, Derrick Jones Jr. y Kris Dunn.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17649913/nba-nuggets-clippers-traspaso-gordon-calificaciones",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T15:12:26.000Z",
+   "imagen": null,
+   "calor": 9.7,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Todos los acuerdos de la temporada 2026-27",
+   "resumen": "Aquí están todos los traspasos de la temporada 2026-27 antes de la fecha límite del 11 de febrero.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17594923/nba-traspasos-acuerdos-temporada-2026-27",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T15:12:26.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cristiano Ronaldo marcó un doblete con Al Nassr y está muy cerca de los 1000 goles",
+   "resumen": "El portugués fue decisivo en la victoria 4-2 ante Al-Fayha y llegó a los 991 goles en su carrera. Está a solo nueve de alcanzar una cifra histórica.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17647325/cristiano-ronaldo-marco-un-doblete-con-al-nassr-y-esta-muy-de-cerca-1000-goles",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T15:00:58.000Z",
+   "imagen": null,
+   "calor": 13.6,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cristiano Ronaldo: \"No puedo parar, no voy a parar\"",
+   "resumen": "El portugués necesita solo 9 tantos más para llegar al número redondo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17649716/cristiano-ronaldo-que-dijo-acercarse-gol-1000",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T15:00:57.000Z",
+   "imagen": null,
+   "calor": 13.6,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Chivas trabaja en propuesta de renovación de contrato para Milito",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T14:40:22.000Z",
+   "imagen": null,
+   "calor": 5.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Por qué Real Madrid rechazó una oferta de 80 millones de Milan por Endrick",
+   "resumen": "Desde el club merengue manifestaron en repetidas ocasiones su intención de que el brasileño permanezca en el equipo.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17649544/real-madrid-endrick-milan-rechazo-oferta-80-millones",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T14:27:49.000Z",
+   "imagen": null,
+   "calor": 9.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mourinho responde al agente de Endrick con duro mensaje",
+   "resumen": "El agente de Endrick publicó una foto del futbolista y escribiendo \"si al menos le dejaran jugar\", en referencia a su falta de minutos.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17646430/real-madrid-mourinho-endrick-agente-duro-mensaje",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T14:27:49.000Z",
+   "imagen": null,
+   "calor": 9.3,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Susto en el Bayern: un encapuchado escala un mástil en pleno entrenamiento",
@@ -10,7 +146,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:27:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PZF47R2WLVMSVDTDEGUCDVJHNA.jpg?auth=da0a41dc8190cc00f0b7b79dafa07d9185b0753fc8a78defa9f8312867cd33a8",
-   "calor": 7.2
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona y Real Madrid pueden cruzarse en cuartos de la UWCL",
+   "resumen": "El Real Madrid avanzó en quinto lugar y jugará octavos, mientras Barcelona se metió directo a cuartos.",
+   "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17648486/champions-femenil-octavos-final-barcelona-real-madrid",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T14:25:26.000Z",
+   "imagen": null,
+   "calor": 9.3,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -20,7 +167,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:15:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LT6VDALWXJJMNGIQRLVLXUTT3U.jpg?auth=cb6003ee2556dba0523f178b2534414c1d2cc3dfe79cd6531f2112dfbcfd6594",
-   "calor": 7.1
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Qué sigue para Cruz Azul después del bicampeonato?",
+   "resumen": "De cara al Clausura 2027, el bicampeón del futbol mexicano debe resolver temas con algunos jugadores que podrían dejar al club.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17644236/cruz-azul-que-sigue-despues-del-bicampeonato",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T14:12:01.000Z",
+   "imagen": null,
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,27 +197,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:42:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WIDWGEYKSRDM5JWLLVZ7H7ZKV4.jpg?auth=4e1bb775868f344f6cbc74057f730d847e878febcb0815e238aa8ef8aa7347c9",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Asencio recae de la fisura de tibia y vuelve a ser operado",
-   "resumen": "El central del Real Madrid sufre una recaída de la fisura de tibia de la que fue operado en octubre y podría permanecer de baja hasta febrero.",
-   "enlace": "https://as.com/futbol/primera/nueva-recaida-de-asencio-f202612-n/",
+   "titulo": "Asencio, operado de una nueva fisura en la tibia",
+   "resumen": "El central del Real Madrid ya fue operado en octubre de la misma lesión. En esta ocasión, podría permanecer de baja hasta febrero.",
+   "enlace": "https://as.com/futbol/primera/asencio-operado-de-una-nueva-fisura-en-la-tibia-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T13:41:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249820_134820_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Paco López: “No hay fórmulas mágicas, pero creo en los jugadores”",
-   "resumen": "El nuevo entrenador del Málaga reconoce el deterioro anímico de la plantilla y reclama un mayor nivel competitivo: “Aquí venimos para ayudarles, pero también para exigirles y mucho”.",
-   "enlace": "https://as.com/futbol/primera/paco-lopez-no-hay-formulas-magicas-pero-creo-en-los-jugadores-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T13:35:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BBJA6UDX7FBT7IJ5GGB2E2YIV4.jpg?auth=94242f8952c43839f10f17d99e706420a718a45eac4dc3b09010f9ba4e95865b",
-   "calor": 6.8
+   "titulo": "Huiqui y su origen: entre el campo, los camiones y el futbol",
+   "resumen": "Las raíces de Joel Huiqui y Cruz Azul son similares, con un fuerte vínculo con la cultura del esfuerzo y la clase trabajadora.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17645102/joel-huiqui-cruz-azul-origen-sinaloa-indigena-yoreme",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T13:36:19.000Z",
+   "imagen": null,
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -70,39 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 10.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La condición de Tebas para que España le gane el pulso del Mundial a Marruecos: juzguen ustedes mismos",
-   "resumen": "Javier Tebas ha declarado la condición que debería cumplir LaLiga, que si cumplen otras competiciones ligueras de Europa, para evitar que España pierda el Mundial en detrimento de Marruecos.",
-   "enlace": "https://as.com/futbol/videos/la-condicion-de-tebas-para-que-espana-le-gane-el-pulso-del-mundial-a-marruecos-juzguen-ustedes-mismos-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T13:12:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NGWCPSN2AZF4LD2Z3YOWXLP4NU.png?auth=6a3ea1553f07b2df283fc55863fb74c5201eef24fb3f888b6999dfa6bfb357aa",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "CVC avisa a clubes y LaLiga: “No puede haber un modelo con más distancia entre grandes y pequeños”",
-   "resumen": "El fondo de inversión hace balance de sus cinco años en la competición española. Tebas y De Jaime sacan pecho, pero apuntan a un reto de gobernanza.",
-   "enlace": "https://as.com/futbol/cvc-avisa-a-laliga-no-puede-haber-un-modelo-con-mas-distancia-entre-grandes-y-pequenos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:59:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FBVTXBNSFVOMTIBIEWODXWHKIU.jpg?auth=222ff78b5254d9409cc11a936614c8ea7c737576d9279a8b87b680c5f1d8887f",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La autocrítica de Fuster: “Me hubiese gustado ayudar con más números para conseguir puntos”",
-   "resumen": "El centrocampista de la UD Las Palmas reconoció un 2026 de altibajos y reconoció que el objetivo para el 2027 es pelear por el ascenso a Primera.",
-   "enlace": "https://as.com/futbol/segunda/la-autocritica-de-fuster-me-hubiese-gustado-ayudar-con-mas-numeros-para-conseguir-puntos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:56:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/567TTNMUBRA2NHVRWN6YNFVIZ4.jpeg?auth=77f3f099e8c95c2c45423e9a62ad24bf01108f974f9277e76e97c3a11ff4bc13",
-   "calor": 6.5
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -112,48 +237,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Nápoles perdió objetivos y paciencia",
-   "resumen": "Tras la eliminación del Nápoles de la Copa de Italia por manos de la Fiorentina, un grupo de aficionados del club se reunieron fuera del Estadio Maradona para protestar.",
-   "enlace": "https://as.com/futbol/internacional/el-napoles-perdio-objetivos-y-paciencia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:48:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O6HLS3BIJNKAFP2OLQMK4AQDEU.jpg?auth=a09a15b5aead2dc1e38199079d8b3c75d3382e27d808992983541f48e1caecea",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
-   "resumen": "El conjunto azulgrana continúa con el objetivo de reforzar la delantera con un jugador de renombre de cara a la temporada 2027",
-   "enlace": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17T12:29:39.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/BFP2N7SFUNF53NORTCRTJDCG7M.jpg?auth=035efa2a732ec5e0edaa1f1794bd639ff86ee060fb0829bd67282303ba8986ff&smart=true&width=1920&height=1080",
-   "calor": 10.3,
+   "calor": 10,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Manu Bueno: “Queremos cerrar el año como se merece”",
-   "resumen": "El canterano, capitán en la Copa del Rey, se une al discurso de Luis García Plaza de ir partido a partido y no se moja en preferencias en el sorteo copero",
-   "enlace": "https://as.com/futbol/manu-bueno-queremos-cerrar-el-ano-como-se-merece-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:13:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IWLVGZX3Q5HPXL5CQZA4JSXPSY.jpeg?auth=a805d76a861ebd8c569c49c1ca5388891a326d5446197b8aa2d7b53ff8717294",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nuevo revés para Olise",
-   "resumen": "La estrella del Bayern sigue sin superar sus problemas en el pie y apunta a ser baja en el cierre del año contra el Bremen.",
-   "enlace": "https://as.com/futbol/internacional/nuevo-reves-para-olise-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:10:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSYLNPP64ZK2TE4AITAE7JHJTE.jpg?auth=6ac298da4cbfa71075c4fc8cd618a20b93b9a07994a6f8016655f5cee80a5d0e",
-   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -163,7 +248,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:57:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -173,17 +258,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nuevo robo en la casa de Koundé",
-   "resumen": "Según ha adelantado La Vanguardia, tres individuos allanaron el domicilio del francés.",
-   "enlace": "https://as.com/futbol/primera/nuevo-robo-en-la-casa-de-kounde-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T11:53:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ICYUWUBFXFJUJBFKVJ6KLVEFLQ.jpg?auth=af7048ee98db0aff7aa46258607a9b105bc1de9e437f3484a91da9c3b18ade61",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -193,7 +268,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 7.9
+   "calor": 7.4
   },
   {
    "deporte": "baloncesto",
@@ -203,27 +278,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mou quiere a Thiago en Ávila... y más allá",
-   "resumen": "El portugués cierra la puerta al canterano (“no se va a marchar”), que buscará exprimir cada oportunidad y se alineará con el club. Será titular en Copa y lo afrontará como punto de inflexión.",
-   "enlace": "https://as.com/futbol/copa_del_rey/mou-quiere-a-thiago-en-avila-y-mas-alla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T11:10:18.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Grave problema para el Barça: Didac dice adiós a la temporada",
-   "resumen": "El Barça anunció este jueves que el portero fue intervenido de una hernia discal cervical que le tendrá entre siete y nueve meses fuera de las pistas.",
-   "enlace": "https://as.com/masdeporte/polideportivo/grave-problema-para-el-barca-didac-dice-adios-a-la-temporada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T11:08:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZI2R2ZFW27DXXGVCQ4TTDIIZ4.jpg?auth=0c02c9439a945b6fa67f451e407550f324228ef26986d25772c546139a91bb7e",
-   "calor": 5.6
+   "calor": 9.2,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +289,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T08:08:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-min0.01-0.28-400-300.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +299,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 4
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -253,7 +310,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +320,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -273,17 +330,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 3.4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Más confianza de OKC en Aday Mara",
-   "resumen": "Aday Mara sigue dando pasos hacia delante en la NBA: ganando el duelo a Sabonis y todos los Kings y haciéndolo con más presencia en el poste bajo. Confían en él.",
-   "enlace": "https://as.com/baloncesto/nba/mas-confianza-de-okc-en-aday-mara-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T05:36:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 2.8
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -293,37 +340,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": 4.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Albert: “¿Pedro Martínez? La vida son ciclos y este se acabó”",
-   "resumen": "El entrenador del Valencia Basket, encargado de reconstruir el proyecto, se mide al que fue su jefe, hoy en el Real Madrid.",
-   "enlace": "https://as.com/baloncesto/euroliga/albert-pedro-martinez-la-vida-son-ciclos-y-este-se-acabo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T04:45:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 2.4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Los Cavs capean el temporal sin Hezonja",
-   "resumen": "Ante críticas internas y externas, respuesta de los Cavaliers en Orlando. Partido soberbio para callar críticas. Aunque no todo es oro: Mario Hezonja no contribuye.",
-   "enlace": "https://as.com/baloncesto/nba/los-cavs-capean-el-temporal-sin-hezonja-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T04:25:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 2.2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Wembanyama impone su ley en Toronto y los Raptors suman su tercera derrota consecutiva",
-   "resumen": "Victor Wembanyama registró 26 puntos, 16 rebotes y ocho bloqueos en la victoria de los Spurs por 106-93 ante los Toronto Raptors.",
-   "enlace": "https://as.com/us/baloncesto/wembanyama-impone-su-ley-en-toronto-y-los-raptors-suman-su-tercera-derrota-consecutiva-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T04:04:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 2.1
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -333,7 +350,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -344,8 +361,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
+   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-17T03:02:18.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -356,17 +383,6 @@ window.DATOS = {
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "República Dominicana lidera el medallero del Championship Open Season 2026-2027 de esgrima",
-   "resumen": "La delegación de República Dominicana encabezó el medallero general al conquistar 14 preseas —tres de oro, cinco de plata y seis de bronce—",
-   "enlace": "https://listindiario.com/el-deporte/20261216/republica-dominicana-lidera-medallero-championship-open-season-2026-2027-esgrima_934079.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T02:29:55.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 11.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -397,8 +413,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -449,7 +464,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -490,17 +506,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB: Justin Turner dice ha recibido mensajes sobre LMB",
-   "resumen": "El exjugador dos veces seleccionado al Juego de Estrellas Justin Turner ha estado en contacto con peloteros de la MLB para que se unan a él en la Liga Mexicana de Béisbol durante el cierre patronal…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb/3751197",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T11:22:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -510,7 +517,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T09:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YDQV4EXFX5KP7JASXGBCOR67EE.jpg?auth=a5bfd8ad507c967d0334650b0cd2a0c9d6d958becb3eab9eebe36efbee312b25",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -533,17 +540,6 @@ window.DATOS = {
    "imagen": "https://www.infobae.com/resizer/v2/3HD262SMD5AXRJVXO2BG6JXOBI.png?auth=7a877a0e5dd0f1775a69475a0483a1bd7cf7fd1d32d3e4f1a63c702096e4e446&smart=true&width=1920&height=1080",
    "calor": -0.5,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "La boxeadora Imane Khelif, contra la prueba genética del COI para probar la feminidad",
-   "resumen": "El organismo también indicó que atletas transgénero XY (hombres biológicos) y con trastornos del desarrollo sexual sensibles a los andrógenos deberán competir en categorías masculinas.",
-   "enlace": "https://listindiario.com/el-deporte/boxeo/20261213/boxeadora-imane-khelif-prueba-genetica-coi-probar-feminidad_933600.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-13T15:14:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/13/6b1eab5b1504e.webp",
-   "calor": 3.5,
-   "medios": 3
   }
  ],
  "cronicas": [
@@ -4319,42 +4315,42 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      21,
-      35.857143,
-      6.7619047,
-      7.857143,
-      1.9047619,
-      0.5714286
+      22,
+      36.136364,
+      6.6363635,
+      7.681818,
+      1.8181819,
+      0.54545456
      ],
      [
       "Victor Wembanyama",
       "Spurs",
-      25,
-      32.44,
-      12.36,
-      3.16,
-      1.48,
-      3.52
+      26,
+      32.192307,
+      12.538462,
+      3.1538463,
+      1.3846154,
+      3.6923077
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      24,
-      31.333334,
-      4.2083335,
-      5.2083335,
-      0.8333333,
-      0.8333333
+      25,
+      31.16,
+      4.24,
+      5.2,
+      0.84,
+      0.8
      ],
      [
       "Scottie Barnes",
       "Raptors",
-      19,
-      28.736841,
-      6.9473686,
-      5.6842103,
-      1.6315789,
-      1.1578947
+      20,
+      28.05,
+      6.8,
+      5.55,
+      1.55,
+      1.15
      ],
      [
       "Giannis Antetokounmpo",
@@ -4369,22 +4365,22 @@ window.DATOS = {
      [
       "Jayson Tatum",
       "Celtics",
-      23,
-      26.73913,
-      7.173913,
-      6.869565,
-      0.95652175,
-      0.65217394
+      24,
+      27.125,
+      7.1666665,
+      6.8333335,
+      1,
+      0.625
      ],
      [
       "Cooper Flagg",
       "Mavericks",
-      23,
-      25.652174,
-      6.5652175,
-      7.2173915,
-      2.1304348,
-      0.9130435
+      24,
+      26.041666,
+      6.5833335,
+      7.4583335,
+      2.2083333,
+      0.9166667
      ],
      [
       "Jamal Murray",
@@ -4397,16 +4393,6 @@ window.DATOS = {
       1
      ],
      [
-      "Darius Acuff Jr.",
-      "Kings",
-      24,
-      25.541666,
-      3.7083333,
-      6.8333335,
-      0.8333333,
-      0.25
-     ],
-     [
       "Devin Booker",
       "Suns",
       26,
@@ -4417,14 +4403,24 @@ window.DATOS = {
       0.23076923
      ],
      [
+      "Austin Reaves",
+      "Lakers",
+      20,
+      25.35,
+      4.05,
+      4.9,
+      1.05,
+      0.2
+     ],
+     [
       "Jalen Brunson",
       "Knicks",
-      26,
-      25.26923,
-      3,
-      5.8846154,
-      0.84615386,
-      0.30769232
+      27,
+      25.25926,
+      2.925926,
+      6.111111,
+      0.8148148,
+      0.2962963
      ],
      [
       "Donovan Mitchell",
@@ -4437,14 +4433,14 @@ window.DATOS = {
       0.42307693
      ],
      [
-      "Austin Reaves",
-      "Lakers",
-      19,
-      24.842106,
-      3.7368422,
-      4.9473686,
-      1.1052631,
-      0.21052632
+      "Darius Acuff Jr.",
+      "Kings",
+      25,
+      24.92,
+      3.68,
+      6.84,
+      0.84,
+      0.28
      ],
      [
       "Anthony Davis",
@@ -4461,7 +4457,7 @@ window.DATOS = {
       "Magic",
       23,
       24.695652,
-      6.7391305,
+      6.7826085,
       7.695652,
       1.0869565,
       0.39130434

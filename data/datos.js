@@ -1,25 +1,15 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T19:49:28.652Z",
+ "actualizado": "2026-12-17T20:51:55.221Z",
  "noticias": [
   {
-   "deporte": "baloncesto",
-   "titulo": "Real Madrid - Valencia Basket, en directo: jornada 18 de la Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la jornada 18 de la Euroliga de baloncesto entre el Real Madrid y el Valencia; hoy, a las 20:45, en As.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T19:46:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5ROE4RHFOVLYVHGYIRBKMYXZAU.jpg?auth=56d87e016eb17e9c2446bb6b563ee5126d70b5db13e18f3f2377ed28a54df73f",
-   "calor": 7.5
-  },
-  {
    "deporte": "futbol",
-   "titulo": "Andorra - Tenerife, en directo: Copa del Rey, en vivo hoy",
-   "resumen": "Sigue el Andorra vs Tenerife, hoy en vivo y en directo online, partido de dieciseisavos de final de la Copa del Rey, a través de AS.com.",
-   "enlace": "https://as.com/futbol/copa_del_rey/andorra-tenerife-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/",
+   "titulo": "Ajax - Getafe, en directo: Conference League hoy en vivo",
+   "resumen": "Siga en vivo y en directo el Ajax - Getafe, encuentro correspondiente a la jornada 6 de la fase liga de la Conference League, que se disputa hoy a partir de las 21:00.",
+   "enlace": "https://as.com/futbol/ajax-getafe-en-directo-conference-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T19:46:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6SMDOM75ET7EAITMJPQHRFZI.jpg?auth=4d4e8836504a1075fe040df9e9d4b09f012b22d9bd94259820f664c2ff9f7ee5",
+   "fecha": "2026-12-17T20:51:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZBLBMXWARNXNJ3KQX23YB4YJE.jpg?auth=b755885dcf7edb2eedb951dbaa59597181d5c36efbafe30c88fb2d38f8bf5a86",
    "calor": 7.5
   },
   {
@@ -28,9 +18,91 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T19:45:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NLXAOUB3XZCOBG4BXMAB4BZTYM.JPG?auth=98981a9a4ca6a9993de6a851450d32195b72fafc5187348afa23ffd2fd4e9e42",
+   "fecha": "2026-12-17T20:51:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3W6YX4MKVIQXCSFBVA7K6Q34M.jpg?auth=5ad44263b1fe853bf4ae0a020f99b99373b3e73204a43b7d8af63bfa6cfbc8d6",
    "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Andorra 1 (1) - 1 (3) Tenerife: resumen, goles y resultado",
+   "resumen": "Gomis igualó el gol inicial de Rijkhoff y se decidió en los penaltis, donde emergió Gabri De Vuyst parando tres penaltis. Celebración en memoria de Jesús de Miguel.",
+   "enlace": "https://as.com/futbol/copa_del_rey/andorra-tenerife-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:50:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6SMDOM75ET7EAITMJPQHRFZI.jpg?auth=4d4e8836504a1075fe040df9e9d4b09f012b22d9bd94259820f664c2ff9f7ee5",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Granada - Athletic Club en directo: Copa del Rey hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/copa_del_rey/granada-athletic-club-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:50:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PQBL2L4JIZNDVJSJICS7S5LAPY.jpg?auth=9025acf7441f93e04dbb53785ad24838079c0e844b730bfe34d2110596730c33",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Polémica, análisis y reacciones del Real Ávila - Real Madrid de LaLiga EA Sports",
+   "resumen": "Sigue, en directo, todas las polémicas, reacciones y análisis que deriven de este partido de Copa del Rey que mide al Real Ávila y al Real Madrid, en AS.",
+   "enlace": "https://as.com/futbol/copa_del_rey/polemica-analisis-y-reacciones-del-real-avila-real-madrid-de-laliga-ea-sports-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:49:48.000Z",
+   "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Revelaron las causas de la muerte de un jugador de fútbol americano de 20 años que se desplomó en pleno partido",
+   "resumen": "El estadounidense MicahJo Barnett perdió el conocimiento en el primer cuarto, después de anotar un touchdown, y falleció tras ser trasladado a un hospital en agosto pasado",
+   "enlace": "https://www.infobae.com/deportes/2026/12/17/revelaron-las-causas-de-la-muerte-de-un-jugador-de-futbol-americano-de-20-anos-que-se-desplomo-en-pleno-partido/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17T20:48:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DELXN7ENWZHK7NBDMVCJEWCO54.jpg?auth=da923f3d51720e2a637a5adb7f48a123ec5e41e630101f83337329bcb507e09e&smart=true&width=1280&height=720",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Real Madrid - Valencia Basket, en directo: jornada 18 de la Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la jornada 18 de la Euroliga de baloncesto entre el Real Madrid y el Valencia; hoy, a las 20:45, en As.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:45:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KTAB3SS2NZOQ3MVLW3DLDNFIRM.jpg?auth=590fb424b305eb5d3fa521c59d41607deaf565433e85b1ca15ea7b4e713ae3b4",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gelabert y Casas resucitan al Sporting y le mandan a octavos",
+   "resumen": "Ambos jugadores lideraron la remontada de los de Lacarmón, en la prórroga. La expulsión de Borja Vázquez acabó con las opciones del Cádiz.",
+   "enlace": "https://as.com/futbol/gelabert-y-casas-resucitan-al-sporting-y-le-mandan-a-octavos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:36:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FEZOKAIOVHPHHKKXIS5YAJQE4.jpg?auth=27d3f9054974ddf52ec923d2665746b0f27de630771e0ab2fcead798f74a70af",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Real Sociedad aprueba sus cuentas y su gestión con holgada mayoría",
+   "resumen": "Aprobado con un 99,8% el presupuesto de esta temporada, que es de 156 millones de euros. El club cierra con un superávit de 15,7 millones.",
+   "enlace": "https://as.com/futbol/primera/la-real-sociedad-aprueba-sus-cuentas-y-su-gestion-con-holgada-mayoria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:36:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4NMJSQSO5KRXNETECLC5XLUVE.jpg?auth=3a6dbe38e56f45d1fecbe1573316b765b3663b64b8d83dea3444b5f5e4833e96",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El ‘muro’ español que vuela en Portugal",
+   "resumen": "José Fontán brilla en el Arouca, revelación de la liga portuguesa. Canterano del Celta, otrora internacional Sub-21, charla con AS para radiografiar su momento.",
+   "enlace": "https://as.com/futbol/internacional/el-muro-espanol-que-vuela-en-portugal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:14:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYT4BIROUBAK5OQOH727ZNG7BU.jpeg?auth=011c5ca95412735424456b0be03b9302a196a580ca4ee72980148930955826b6",
+   "calor": 11.2,
    "medios": 2
   },
   {
@@ -41,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +123,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:16:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 7.2
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Hjulmand, 20 días de baja",
+   "resumen": "El danés sufre una lesión leve en el muslo izquierdo y se calcula que estará de vuelta tras la Navidad.",
+   "enlace": "https://as.com/futbol/optimismo-con-hjulmand-se-le-espera-para-la-vuelta-de-navidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T19:10:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3K3VD77M5VCMPMAEJPAONVTQQU.jpg?auth=afe7f7bfa405895fe1e948cf81b62945afcfa31c0d00577d40167fa134f361e7",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Marañón debería ser presidente honorífico del Espanyol”",
+   "resumen": "Presentado ‘En el nombre del gol’, el libro biográfico sobre el máximo goleador en la historia del Espanyol, donde lo ha sido todo: entrenador, arquitecto de la ciudad deportiva, consejero...",
+   "enlace": "https://as.com/futbol/primera/maranon-deberia-ser-presidente-honorifico-del-espanyol-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T18:45:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXE535GZC5DXPKKBYREKATGYXY.jpeg?auth=7a8269faaa9dc77416578037bc685bd38f53ba5c1054582e009ce1392ee4fc51",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -61,7 +153,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T18:21:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250771_164326_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Indiscutible liderazgo de AS",
+   "resumen": "El medio deportivo de PRISA encabeza las audiencias en noviembre y amplía la distancia con sus competidores. También es líder en México, Chile y Colombia y registra datos notables en las plataformas…",
+   "enlace": "https://as.com/comunicacion/indiscutible-liderazgo-de-as-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T17:59:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X4IIJNB5TRHWNEOEUWGSOB5C4M.jpg?auth=6810824e183d62540863bb74112d9c7db13e2c8d86a09eb8ec763eb7bffe2472",
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -71,7 +173,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T17:22:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K7J2FKBJ25BATI4QNWOL3CD6TY.jpg?auth=2e6435a37f3c61a2cd8963809607b8366e320721586651910f9ffd07041a02d0&smart=true&width=1389&height=781",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -81,18 +183,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T16:46:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2411972b81d.webp",
-   "calor": 14,
+   "calor": 13.5,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Indignación en la Premier con los ‘fichajes’ del City",
-   "resumen": "Informa ‘BBC Sport’ que altos cargos de clubes ingleses consideran “un sinsentido” que los mancunianos, declarados culpables de irregularidades financieras, puedan fichar en enero.",
-   "enlace": "https://as.com/futbol/internacional/indignacion-en-la-premier-con-los-fichajes-del-city-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T16:15:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J5H4X3DXQ5CFRNBU3JEGEHHBCU.jpg?auth=da5f60d11de6c167a2e3e34914dad4530574728b21052702c448a3e43c27e795",
-   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:46:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -112,47 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:45:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Puigdemont, homenaje a Maragall y Marc Márquez en el Barça-Real Sociedad",
-   "resumen": "El club azulgrana ha detallado los actos que tendrán lugar en el último partido del año 2026.",
-   "enlace": "https://as.com/futbol/primera/puigdemont-homenaje-a-maragall-y-marc-marquez-en-el-barca-real-sociedad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T15:36:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R3GPBYONGFLSNMO7NI6KFDQ2R4.jpg?auth=7bb120d1f2e47dd899477d3ac4e33706b29258ff2e0c868528214cedd99c5700",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arnau Ortiz, rival y futurible",
-   "resumen": "El atacante del Atlético, que ayer marcó cuatro goles en A Lomba y el domingo visita Balaídos, está en el radar del Celta de cara al mercado estival.",
-   "enlace": "https://as.com/futbol/primera/arnau-ortiz-rival-y-futurible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T14:49:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LLX2TI4MA5LI5HF3MXEDGO6YQU.jpg?auth=54a1a496a4d69e6c6b29ed00971eb8dea66145496e285129484aedad4f1871a5",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Susto en el Bayern: un encapuchado escala un mástil en pleno entrenamiento",
-   "resumen": "El individuo, que reclamó hablar con Kompany y Kimmich, obligó a movilizar a policía y a bomberos en la ciudad deportiva del conjunto muniqués.",
-   "enlace": "https://as.com/futbol/internacional/susto-en-el-bayern-un-encapuchado-escala-un-mastil-en-pleno-entrenamiento-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T14:27:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PZF47R2WLVMSVDTDEGUCDVJHNA.jpg?auth=da0a41dc8190cc00f0b7b79dafa07d9185b0753fc8a78defa9f8312867cd33a8",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Gobierno responde a Tebas",
-   "resumen": "El Consejo Superior de Deportes (CSD) ha emitido un comunicado contra el presidente de LaLiga. El dirigente había críticado al CSD por sus actuaciones, ya que habían elevado varias denuncias contra su…",
-   "enlace": "https://as.com/futbol/el-gobierno-responde-a-tebas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T14:15:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LT6VDALWXJJMNGIQRLVLXUTT3U.jpg?auth=cb6003ee2556dba0523f178b2534414c1d2cc3dfe79cd6531f2112dfbcfd6594",
-   "calor": 4.7
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -162,37 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Un año de crecimiento y sacrificio”",
-   "resumen": "El Betis brinda por su 2026 tras celebrar su tradicional jornada navideña. Los más pequeños vibraron junto a sus ídolos en La Cartuja.",
-   "enlace": "https://as.com/futbol/primera/un-ano-de-crecimiento-y-sacrificio-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T13:42:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WIDWGEYKSRDM5JWLLVZ7H7ZKV4.jpg?auth=4e1bb775868f344f6cbc74057f730d847e878febcb0815e238aa8ef8aa7347c9",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Asencio, operado de una nueva fisura en la tibia",
-   "resumen": "El central del Real Madrid ya fue operado en octubre de la misma lesión. En esta ocasión, podría permanecer de baja hasta febrero.",
-   "enlace": "https://as.com/futbol/primera/asencio-operado-de-una-nueva-fisura-en-la-tibia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T13:41:11.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249820_134820_still.0000001.jpg",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Paco López: “No hay fórmulas mágicas, pero creo en los jugadores”",
-   "resumen": "El nuevo entrenador del Málaga reconoce el deterioro anímico de la plantilla y reclama un mayor nivel competitivo: “Aquí venimos para ayudarles, pero también para exigirles y mucho”.",
-   "enlace": "https://as.com/futbol/primera/paco-lopez-no-hay-formulas-magicas-pero-creo-en-los-jugadores-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T13:35:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BBJA6UDX7FBT7IJ5GGB2E2YIV4.jpg?auth=94242f8952c43839f10f17d99e706420a718a45eac4dc3b09010f9ba4e95865b",
-   "calor": 4.4
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -202,27 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "CVC avisa a clubes y LaLiga: “No puede haber un modelo con más distancia entre grandes y pequeños”",
-   "resumen": "El fondo de inversión hace balance de sus cinco años en la competición española. Tebas y De Jaime sacan pecho, pero apuntan a un reto de gobernanza.",
-   "enlace": "https://as.com/futbol/cvc-avisa-a-laliga-no-puede-haber-un-modelo-con-mas-distancia-entre-grandes-y-pequenos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:59:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FBVTXBNSFVOMTIBIEWODXWHKIU.jpg?auth=222ff78b5254d9409cc11a936614c8ea7c737576d9279a8b87b680c5f1d8887f",
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La autocrítica de Fuster: “Me hubiese gustado ayudar con más números para conseguir puntos”",
-   "resumen": "El centrocampista de la UD Las Palmas reconoció un 2026 de altibajos y reconoció que el objetivo para el 2027 es pelear por el ascenso a Primera.",
-   "enlace": "https://as.com/futbol/segunda/la-autocritica-de-fuster-me-hubiese-gustado-ayudar-con-mas-numeros-para-conseguir-puntos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:56:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/567TTNMUBRA2NHVRWN6YNFVIZ4.jpeg?auth=77f3f099e8c95c2c45423e9a62ad24bf01108f974f9277e76e97c3a11ff4bc13",
-   "calor": 4.1
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +234,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +244,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:57:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +264,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 3.3
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -282,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T08:08:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-min0.01-0.28-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -292,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -355,17 +357,6 @@ window.DATOS = {
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "República Dominicana lidera el medallero del Championship Open Season 2026-2027 de esgrima",
-   "resumen": "La delegación de República Dominicana encabezó el medallero general al conquistar 14 preseas —tres de oro, cinco de plata y seis de bronce—",
-   "enlace": "https://listindiario.com/el-deporte/20261216/republica-dominicana-lidera-medallero-championship-open-season-2026-2027-esgrima_934079.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T02:29:55.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 11.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -477,8 +468,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",

@@ -1,16 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T09:58:45.521Z",
+ "actualizado": "2026-12-17T10:54:43.058Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "En directo, El Bar: el Madrid quiere hacer los deberes en Ávila y Bakero cara a cara",
-   "resumen": "Sique Rodríguez, Lluis Flaquer y el resto de expertos de la Cadena SER analizan la actualidad del fútbol en ‘El Bar’, una producción en directo de SER Catalunya que se emite en las plataformas de La…",
-   "enlace": "https://as.com/futbol/videos/en-directo-el-bar-el-madrid-quiere-hacer-los-deberes-en-avila-y-bakero-cara-a-cara-f202612-v/",
+   "titulo": "Sarr, la perla del Real Ávila que desafía al Madrid",
+   "resumen": "El club abulense ve que el extremo senegalés puede seguir los pasos de Cissé, ahora en el Aston Villa. “90 minutos en el Adolfo Suárez también son largos”, dice el jugador.",
+   "enlace": "https://as.com/futbol/copa_del_rey/sarr-la-perla-del-real-avila-que-desafia-al-madrid-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-17T09:54:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4IFC2ZEF5BAHPJZQ5FNOW7OZQA.png?auth=75934448f97d6cb490893ad11261610f9d69efa4cb16fe51fc2c3b8171b77bca",
-   "calor": 7.5
+   "fecha": "2026-12-17T10:40:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JGLTP3JXWNE3NGMPZEPVPNKN4M.JPG?auth=9a432516928f066c28f6907fc2e3192f03655abdb1d8d04e887bc4a390701b9e",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Príncipe Guillermo: “Me aterra que Emery se marche del Aston Villa”",
+   "resumen": "El heredero a la corona británica habla de su afición por el Aston Villa y se deshace en elogios hacia el entrenador español.",
+   "enlace": "https://as.com/futbol/internacional/principe-guillermo-me-aterra-que-emery-se-marche-del-aston-villa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T10:35:59.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261210/1248045_121404_still.0000001.jpg",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -18,9 +28,29 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
    "fuente": "AS",
-   "fecha": "2026-12-17T09:49:35.000Z",
+   "fecha": "2026-12-17T10:35:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 7.4
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El español Antonio, mejor jugador del mundo de fútbol sala",
+   "resumen": "El jiennense, pieza clave del Barça y de la selección, logró el galardón en la Gala Mundo do Futsal. Es el primer español que lo logra desde Sergio Lozano en 2013.",
+   "enlace": "https://as.com/masdeporte/polideportivo/el-espanol-antonio-mejor-jugador-del-mundo-de-futbol-sala-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T10:30:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6MXTLVJZTBJPHHD3RMDXWCTXEY.jpg?auth=1a2b282ac2bdbe8958886531e752303fac77fa19ff53bcad4d14bff6666bae43",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En directo, El Bar: el Madrid quiere hacer los deberes en Ávila y Bakero cara a cara",
+   "resumen": "Sique Rodríguez, Lluis Flaquer y el resto de expertos de la Cadena SER analizan la actualidad del fútbol en ‘El Bar’, una producción en directo de SER Catalunya que se emite en las plataformas de La…",
+   "enlace": "https://as.com/futbol/videos/en-directo-el-bar-el-madrid-quiere-hacer-los-deberes-en-avila-y-bakero-cara-a-cara-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T09:54:55.000Z",
+   "imagen": "https://www.youtube.com/watch?v=dPOese5BW8s",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -30,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AQTAI27WYFNAHF6GC3SQLM6RCI.jpg?auth=4f7bb8cd40b1842d0e90935d6dc2df3bf7156f207f2303643e7c076cd4702ef8",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -40,7 +70,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:45:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CTB24LIJB5A7BAKCVZX7X6HEBI.JPG?auth=d0f9ec458693068b789e664719b94a1950864dc17e167c2348a1fbdc9fcd37dc",
-   "calor": 7.4
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un mercado para Raúl",
+   "resumen": "El Oviedo busca central y delantero para suplir dos bajas básicas en el equipo.",
+   "enlace": "https://as.com/futbol/segunda/un-mercado-para-raul-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T09:41:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2LHPVVUPFPJVCQU46UNLZDOHI.jpg?auth=05da85b199f0d0fbdfd1a262c16d5c803756c55f60ea960e5f4a484eb4f54193",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -50,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:27:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -60,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:19:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -70,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T08:58:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -79,8 +119,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/de-cestero-a-liberto-los-canteranos-que-pueden-jugar-con-el-real-madrid-en-la-copa-del-rey-frente-al-avila-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T08:10:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UR25ZPLG2FH2PEVW755PROZFGE.jpeg?auth=9022c891f6b5c30e1b4e2a269eea4abe3ba2c2afa8745fe351c8770e5e856742",
-   "calor": 10.6,
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J6MPNWPZTVFHBDTQ5QUJ7GK3N4.jpg?auth=ff5c117fed9cb68181ec5715d9855e7cc8f3504bc3df8409a00361e3e03d61ea",
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -91,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -101,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:48:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
-   "calor": 10.4,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -112,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:46:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OUPMVH4BZBDS3HXU46GJZYG63Q.JPG?auth=6596ead553845556446b01bcb0102b79d909d772d420de1bc299a2c40194d335",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -122,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -132,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:31:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EWHS6V6Z5JN7JEJTL5CLMBMUQ.jpg?auth=114424282607842f50fb0f40abb2714473e453b93384c8ffdd9f60369f0acf41",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -142,27 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Hugo Duro se resarce y cumple con Aguirre: “Confía mucho en mí”",
-   "resumen": "El delantero fue el artífice de la clasificación del Valencia para los octavos de final de la Copa del Rey.",
-   "enlace": "https://as.com/futbol/primera/hugo-duro-se-resarce-y-cumple-con-aguirre-confia-mucho-en-mi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T06:41:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LZLHORZ3PBOQ7DP7L3D5S4I32I.jpg?auth=94729881cb2b6c896fba8d252dad673baa84f1a7ba2dae20d701413cba215fde",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Quién es Frederico Pena? El agente de Endrick al que criticó Mourinho",
-   "resumen": "Nacido en São Paulo, es el representante de algunas de las mayores estrellas brasileñas. Ejerce de CEO de Roc Nation Sports en Brasil. Su post sobre Endrick provocó un incendio.",
-   "enlace": "https://as.com/futbol/primera/quien-es-frederico-pena-el-agente-de-endrick-al-que-critico-mourinho-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T06:31:59.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -182,17 +202,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Míchel: “No motivaré a mis jugadores hablándoles mal del Getafe”",
-   "resumen": "El entrenador del Ajax abre las puertas de su oficina en De Toekomst, la ciudad deportiva del gigante holandés, a AS para evaluar el proceso que lleva a cabo el club y valorar al Getafe.",
-   "enlace": "https://as.com/futbol/uefa/michel-no-motivare-a-mis-jugadores-hablandoles-mal-del-getafe-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T05:27:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GYJBANATNFGGBG4HOITGCNQ7UU.jpg?auth=fc57e40464aacdb687415b2265215c90c66db65531e597279c6f294bd8670cd6",
-   "calor": 5.2
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -202,7 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -222,17 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 4.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fue multicampeón en Boca Juniors, jugó un Mundial y regresa al fútbol argentino como agente libre",
-   "resumen": "El delantero de 30 años vuelve al país luego cuatro años y medio",
-   "enlace": "https://www.infobae.com/deportes/2026/12/17/fue-multicampeon-en-boca-juniors-jugo-un-mundial-y-regresa-al-futbol-argentino-como-agente-libre/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17T03:53:40.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VVLQGKYUZVGN5ASDBMZ6HSKRP4.jpg?auth=d67aa2464793d2b7d7823621c355e2966a8353309b9cdc1c286abae3dd58c3ff&smart=true&width=1920&height=1396",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -242,7 +242,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -253,7 +253,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -264,7 +264,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "beisbol",
@@ -274,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
-   "calor": 9.1,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -285,7 +285,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya-37e3111a-focus-0-0-400-300.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -295,7 +295,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 8.6,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -306,7 +306,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -316,7 +316,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -326,7 +326,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 8,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -337,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -347,7 +347,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T22:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",

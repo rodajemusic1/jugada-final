@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T16:56:16.317Z",
+ "actualizado": "2026-12-17T17:47:51.314Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Real Ávila-Real Madrid hoy, en directo: previa de la Copa del Rey, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T17:45:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I62EEUJ7KRH6TD6JYH2LZU3ETA.jpg?auth=20b787b0188f25c8dece084440ebbc120fb0adfaa32a79e02adb8cb370a4bb7f",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Andorra - Tenerife, en directo: Copa del Rey, en vivo hoy",
+   "resumen": "Sigue el Andorra vs Tenerife, hoy en vivo y en directo online, partido de dieciseisavos de final de la Copa del Rey, a través de AS.com.",
+   "enlace": "https://as.com/futbol/copa_del_rey/andorra-tenerife-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T17:45:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VOO7MFUSORDXVD7RJDBHDGDBX4.png?auth=50a0a4266bf5cc41a5f90e2193dec1e94120860865927c9b6f8b4be2ebc2a2e8",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Quisieron hacer una jugada preparada en el saque, pero terminó en un error viral: el insólito gol a los 7 segundos en la Copa de Portugal",
+   "resumen": "El arquero español Fran Vieites cometió un increíble fallo y el Marítimo de la Primera División comenzó abajo en el marcador ante el elenco de segunda. Sin embargo, revirtió el partido y se impuso 4-1",
+   "enlace": "https://www.infobae.com/deportes/2026/12/17/quisieron-hacer-una-jugada-preparada-en-el-saque-pero-termino-en-un-papelon-el-insolito-gol-a-los-7-segundos-en-la-copa-de-portugal/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17T17:22:36.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/K7J2FKBJ25BATI4QNWOL3CD6TY.jpg?auth=2e6435a37f3c61a2cd8963809607b8366e320721586651910f9ffd07041a02d0&smart=true&width=1389&height=781",
+   "calor": 7.3
+  },
   {
    "deporte": "futbol",
    "titulo": "Manchester United está al borde de caer al último lugar antes de la Navidad",
@@ -10,19 +41,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T16:46:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2411972b81d.webp",
-   "calor": 15.4,
+   "calor": 15,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Ávila-Real Madrid: Copa del Rey, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T16:45:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I62EEUJ7KRH6TD6JYH2LZU3ETA.jpg?auth=20b787b0188f25c8dece084440ebbc120fb0adfaa32a79e02adb8cb370a4bb7f",
-   "calor": 11.4,
-   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -32,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T16:26:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/45CWA5IMQVC2JDOXKF5XHVQ5QU.png?auth=768ce0f8b43cf6128abc3f2079b44354a0edb4cbd979f6652d42598eb539c8b7",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -42,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T16:15:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/J5H4X3DXQ5CFRNBU3JEGEHHBCU.jpg?auth=da5f60d11de6c167a2e3e34914dad4530574728b21052702c448a3e43c27e795",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -52,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:46:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:45:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -72,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:36:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R3GPBYONGFLSNMO7NI6KFDQ2R4.jpg?auth=7bb120d1f2e47dd899477d3ac4e33706b29258ff2e0c868528214cedd99c5700",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -82,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:49:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LLX2TI4MA5LI5HF3MXEDGO6YQU.jpg?auth=54a1a496a4d69e6c6b29ed00971eb8dea66145496e285129484aedad4f1871a5",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -92,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:27:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PZF47R2WLVMSVDTDEGUCDVJHNA.jpg?auth=da0a41dc8190cc00f0b7b79dafa07d9185b0753fc8a78defa9f8312867cd33a8",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -102,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:15:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LT6VDALWXJJMNGIQRLVLXUTT3U.jpg?auth=cb6003ee2556dba0523f178b2534414c1d2cc3dfe79cd6531f2112dfbcfd6594",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -122,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:42:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WIDWGEYKSRDM5JWLLVZ7H7ZKV4.jpg?auth=4e1bb775868f344f6cbc74057f730d847e878febcb0815e238aa8ef8aa7347c9",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -132,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:41:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249820_134820_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -142,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:35:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BBJA6UDX7FBT7IJ5GGB2E2YIV4.jpg?auth=94242f8952c43839f10f17d99e706420a718a45eac4dc3b09010f9ba4e95865b",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -152,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -162,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T12:59:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FBVTXBNSFVOMTIBIEWODXWHKIU.jpg?auth=222ff78b5254d9409cc11a936614c8ea7c737576d9279a8b87b680c5f1d8887f",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -172,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T12:56:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/567TTNMUBRA2NHVRWN6YNFVIZ4.jpeg?auth=77f3f099e8c95c2c45423e9a62ad24bf01108f974f9277e76e97c3a11ff4bc13",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -182,28 +202,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Nápoles perdió objetivos y paciencia",
-   "resumen": "Tras la eliminación del Nápoles de la Copa de Italia por manos de la Fiorentina, un grupo de aficionados del club se reunieron fuera del Estadio Maradona para protestar.",
-   "enlace": "https://as.com/futbol/internacional/el-napoles-perdio-objetivos-y-paciencia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T12:48:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O6HLS3BIJNKAFP2OLQMK4AQDEU.jpg?auth=a09a15b5aead2dc1e38199079d8b3c75d3382e27d808992983541f48e1caecea",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
-   "resumen": "El conjunto azulgrana continúa con el objetivo de reforzar la delantera con un jugador de renombre de cara a la temporada 2027",
-   "enlace": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17T12:29:39.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/BFP2N7SFUNF53NORTCRTJDCG7M.jpg?auth=035efa2a732ec5e0edaa1f1794bd639ff86ee060fb0829bd67282303ba8986ff&smart=true&width=1920&height=1080",
-   "calor": 9.3,
-   "medios": 2
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +212,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:57:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +232,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +252,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T08:08:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-min0.01-0.28-400-300.jpg",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -273,7 +272,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -283,7 +282,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -293,7 +292,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -303,7 +302,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -499,7 +498,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T11:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",

@@ -1,37 +1,138 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T22:46:19.454Z",
+ "actualizado": "2026-12-17T23:43:55.293Z",
  "noticias": [
   {
+   "deporte": "futbol",
+   "titulo": "La frase de Espí en pleno huracán de Endrick que no puede ser más antitética: va a henchir el pecho del madridista",
+   "resumen": "Mientras el brasileño expresaba sin tapujos su deseo de marcharse, el delantero blanco realizaba esta declaración sobre su situación en el Real Madrid.",
+   "enlace": "https://as.com/futbol/videos/la-frase-de-espi-en-pleno-huracan-de-endrick-que-no-puede-ser-mas-antitetica-va-a-henchir-el-pecho-del-madridista-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T23:18:05.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250949_231451_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
    "deporte": "baloncesto",
-   "titulo": "Real Madrid - Valencia Basket, en directo: jornada 18 de la Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la jornada 18 de la Euroliga de baloncesto entre el Real Madrid y el Valencia; hoy, a las 20:45, en As.com.",
+   "titulo": "Albert: “El arbitraje no es la razón de perder este partido”",
+   "resumen": "El entrenador del Valencia Basket habló en rueda de prensa tras la derrota frenta al Madrid en el Movistar Arena en la 18ª jornada de la Euroliga.",
+   "enlace": "https://as.com/baloncesto/euroliga/albert-el-arbitraje-no-es-la-razon-de-perder-este-partido-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T23:08:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Pedro Martínez, sancionado",
+   "resumen": "La Euroliga ha multado con 6.000 euros al entrenador del Madrid por “insultar y ser irrespetuoso” con los árbitros durante el partido frente al París.",
+   "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-sancionado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T23:08:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Pedro Martínez y la ausencia de Nick Smith: “Soy el máximo responsable”",
+   "resumen": "El entrenador del Real Madrid habló en rueda de prensa tras la victoria frenta al Valencia en el Movistar Arena en la 18ª jornada de la Euroliga.",
+   "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-y-la-ausencia-de-nick-smith-soy-el-maximo-responsable-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T23:07:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Madrid considera un pecado de juventud el acto de rebeldía de Endrick",
+   "resumen": "El brasileño asegura tras el partido de Ávila que quiere “salir”, pero la postura del Madrid es definitiva: Mourinho cuenta con él.",
+   "enlace": "https://as.com/futbol/el-madrid-considera-un-pecado-de-juventud-el-acto-de-rebeldia-de-endrick-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:54:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen y resultado del Real Madrid - Valencia: Euroliga 2026-27",
+   "resumen": "El Real Madrid rompe su racha de dos derrotas seguidas en la Euroliga tras doblegar a un combativo Valencia. Feliz y Brooks, los mejores del duelo.",
    "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T22:41:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A6BIFRG7FJJBCRQKJGS6SWX4A.jpg?auth=9cbc0b2da0fb7a40ed184bbf6dac84a972a5d25dc749ed369546f3016fdf5276",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Lugano vs. Sint-Truidense, dieciseisavos de Conference League",
-   "resumen": "Los tantos de Papadopoulos y Kokubo en propia puerta le valen al Lugano para llevarse el encuentro y la cuarta clasificación, inmediatanemente por encima del Sint-Truidense.",
-   "enlace": "https://as.com/videos/europa-league/resumen-y-goles-del-lugano-vs-sint-truidense-dieciseisavos-de-conference-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T22:39:55.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250920_221601_still.0000001.jpg",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Ávila-Real Madrid hoy, en directo: partido de la Copa del Rey, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T22:36:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250931_223733_still.0000001.jpg",
-   "calor": 11.4,
+   "fecha": "2026-12-17T22:50:04.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
+   "calor": 11.1,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Real Madrid vs. Valencia Basket de Euroliga",
+   "resumen": "El Real Madrid se impone por la mínima con un final de infarto en el Movistar Arena, a pesar de los 34 puntos anotados por Brook.",
+   "enlace": "https://as.com/videos/euroliga/resumen-del-real-madrid-vs-valencia-basket-de-euroliga-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:46:29.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "San José y Antonio Guzmán triunfan en el inicio de semifinales del TBS Higüey",
+   "resumen": "Luis Peña lideró la victoria de su equipo con 33 puntos; Luis Morel encestó 21 con 11 rebotes en el éxito del suyo.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261217/san-jose-antonio-guzman-triunfan-inicio-semifinales-tbs-higueey_934172.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T22:45:53.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bordalás: “No siempre voy a poder sacar las cosas adelante con poco”",
+   "resumen": "El técnico del Getafe habló tras el partido del Ajax volviendo a recalcar que necesita fichajes: “Todos sabemos las necesidades y estoy convencido de que el club lo sabe”.",
+   "enlace": "https://as.com/futbol/uefa/bordalas-no-siempre-voy-a-poder-sacar-las-cosas-adelante-con-poco-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:45:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGYF53FLXBJ6ZEB6UDBXR65TGY.jpg?auth=ffd65099bc5265d39c77a375474d8f3eb79372a4ba1bc74c67bb577b87bb33d2",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Feliz lidera un pulso salvaje",
+   "resumen": "El Madrid gana el primer cara a cara con el Valencia en un duelo espectacular. El base brilla con 24 puntos y Brooks (34) entra en trance. Gran labor de Maledon, Campazzo y Jantunen.",
+   "enlace": "https://as.com/baloncesto/euroliga/feliz-lidera-un-pulso-salvaje-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:42:02.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Endrick: “Quiero salir”",
+   "resumen": "El delantero brasileño del Real Madrid expresa su deseo de abandonar el club blanco y tener minutos tras el triunfo copero.",
+   "enlace": "https://as.com/futbol/copa_del_rey/endrick-quiero-salir-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:41:46.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sorteo de Copa del Rey 2026-27, octavos de final: equipos, normas, formato, condicionantes y cómo funciona",
+   "resumen": "Los bombos se completarán con cuatros equipos de la Supercopa, seis de Primera, tres de Segunda y tres de Primera RFEF. El sorteo, a las 13:00 horas.",
+   "enlace": "https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-octavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:39:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M6JXTBRJYJN4NLCVSKJ5YIXNIE.jpg?auth=d94ec740ad18aa96bbb5931e204673499ff77b083f3a29edf86fbe99562073b0",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ojo a lo que pasó justo antes de que Endrick soltara la bomba de que se quiere ir",
+   "resumen": "El jugador del Real Madrid atendió a los medios tras su buen partido contra el Ávila y las palabras de Mourinho. Expresó su deseo de esta manera en las entrañas del estadio abulense, pero sorprendió…",
+   "enlace": "https://as.com/futbol/videos/endrick-quiero-salir-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:30:50.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -41,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:20:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPSNJSGOBNPGXOZSLY4EMNOWC4.jpg?auth=f8dc8a90450c822fdac09af9f9d095a2354d557157bba90e9ce9dbf5658aaa53",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -51,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:14:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250917_221222_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -61,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:03:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250919_221410_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -71,27 +172,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:00:43.000Z",
    "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
-   "calor": 7.1
+   "calor": 10.6,
+   "medios": 2
   },
   {
    "deporte": "futbol",
    "titulo": "A octavos a lo bestia",
-   "resumen": "El equipo rojiblanco sigue siendo infalible ante rivales de categoría inferior. Set a un Granada abrumado.",
+   "resumen": "El Athletic sigue siendo infalible ante rivales de categoría inferior. Set en blanco a un Granada que no compareció.",
    "enlace": "https://as.com/futbol/el-athletic-no-esta-para-sorpresas-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T21:55:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ET7LBXSFNVIBLJB7KLAFKNVRHQ.jpg?auth=6cac6d642a0de792b69eab3d9c03e81e9e28922b3194dbae07bef83355f323c1",
-   "calor": 7.1
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250940_224828_still.0000001.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
    "titulo": "El Madrid no bromea en Ávila",
-   "resumen": "Sin brillo pero sin sufrimiento el equipo de Mourinho se mete en octavos con su equipo B. Goles de Dumfries, Espí y Vinicius.",
+   "resumen": "Sin brillo pero sin sufrimiento el equipo de Mourinho se mete en octavos con su equipo B. Goles de Dumfries, Espí y Vinicius. Asistencia de Endrick, que dice que quiere salir.",
    "enlace": "https://as.com/futbol/copa_del_rey/el-madrid-no-bromea-en-avila-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T21:50:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250915_221139_still.0000001.jpg",
-   "calor": 7
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250931_223733_still.0000001.jpg",
+   "calor": 10.6,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -101,8 +204,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 11,
-   "medios": 2
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -112,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:34:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LQJPV7J37JDFVHOVBDNO43NWIM.jpeg?auth=a0abb30a08b124e502fb22124d0ba209c8605d8d21737359cbbea21644d584bc",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -122,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:06:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -131,8 +234,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
    "fuente": "AS",
    "fecha": "2026-12-17T21:05:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 6.7
+   "imagen": "https://www.youtube.com/watch?v=sNNmjCFZxGI",
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -142,7 +245,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.6
+   "calor": 8.1
   },
   {
    "deporte": "futbol",
@@ -152,49 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T20:56:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250903_215436_still.0000001.jpg",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Revelaron las causas de la muerte de un jugador de fútbol americano de 20 años que se desplomó en pleno partido",
-   "resumen": "El estadounidense MicahJo Barnett perdió el conocimiento en el primer cuarto, después de anotar un touchdown, y falleció tras ser trasladado a un hospital en agosto pasado",
-   "enlace": "https://www.infobae.com/deportes/2026/12/17/revelaron-las-causas-de-la-muerte-de-un-jugador-de-futbol-americano-de-20-anos-que-se-desplomo-en-pleno-partido/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17T20:48:02.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DELXN7ENWZHK7NBDMVCJEWCO54.jpg?auth=da923f3d51720e2a637a5adb7f48a123ec5e41e630101f83337329bcb507e09e&smart=true&width=1280&height=720",
-   "calor": 10.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gelabert y Casas resucitan al Sporting y le mandan a octavos",
-   "resumen": "Ambos jugadores lideraron la remontada de los de Larcamón, en la prórroga. La expulsión de Borja Vázquez acabó con las opciones del Cádiz.",
-   "enlace": "https://as.com/futbol/gelabert-y-casas-resucitan-al-sporting-y-le-mandan-a-octavos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T20:36:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250895_212812_still.0000001.jpg",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Real Sociedad aprueba sus cuentas y su gestión con holgada mayoría",
-   "resumen": "Aprobado con un 99,8% el presupuesto de esta temporada, que es de 156 millones de euros. El club cierra con un superávit de 15,7 millones.",
-   "enlace": "https://as.com/futbol/primera/la-real-sociedad-aprueba-sus-cuentas-y-su-gestion-con-holgada-mayoria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T20:36:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4NMJSQSO5KRXNETECLC5XLUVE.jpg?auth=3a6dbe38e56f45d1fecbe1573316b765b3663b64b8d83dea3444b5f5e4833e96",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El ‘muro’ español que vuela en Portugal",
-   "resumen": "José Fontán brilla en el Arouca, revelación de la liga portuguesa. Canterano del Celta, otrora internacional Sub-21, charla con AS para radiografiar su momento.",
-   "enlace": "https://as.com/futbol/internacional/el-muro-espanol-que-vuela-en-portugal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T20:14:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYT4BIROUBAK5OQOH727ZNG7BU.jpeg?auth=011c5ca95412735424456b0be03b9302a196a580ca4ee72980148930955826b6",
-   "calor": 10.2,
-   "medios": 2
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -204,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:20:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +285,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:16:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 5.8
+   "calor": 5.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "MLB y peloteros se reunieron este jueves pero el cierre continúa",
+   "resumen": "Las Grandes Ligas de béisbol ( MLB ) y el sindicato de jugadores celebraron este jueves una segunda ronda de negociaciones desde que comenzó el cierre patronal el 2 de diciembre, pero sin abordar las…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/mlb-y-peloteros-se-reunieron-este-jueves-pero-el-cierre-continua/3752808",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T19:01:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
+   "calor": 5.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Kawhi Leonard se opera y estará al menos dos meses fuera de acción",
+   "resumen": "Kawhi Leonard , la estrella de los Toronto Raptors de la NBA , permanecerá como mínimo dos meses más de baja tras someterse a una cirugía en la rodilla izquierda , reportó este jueves la franquicia…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/17/kawhi-leonard-se-opera-y-estara-al-menos-dos-meses-fuera-de-accion/3752801",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T18:51:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2024/07/10/paris-2024-kawhi-leonard-queda-fuera-de-la-seleccion-por-lesion-focus-0.04-0.66-400-300.jpg",
+   "calor": 5.1
   },
   {
    "deporte": "beisbol",
@@ -234,7 +315,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T17:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -244,18 +325,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T16:46:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2411972b81d.webp",
-   "calor": 12.5,
+   "calor": 12,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Pedro Martínez, sancionado",
-   "resumen": "La Euroliga ha multado con 6.000 euros al entrenador del Madrid por “insultar y ser irrespetuoso” con los árbitros durante el partido frente al París.",
-   "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-sancionado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T15:45:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +336,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -275,7 +346,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -285,67 +356,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 2.6
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Oubre anota 33, los Pacers aplastan a Warriors sin Curry y Lendeborg marca 15",
-   "resumen": "Los Pacers cometieron 20 pérdidas de balón y capturaron apenas cuatro rebotes ofensivos, pero Oubre cargó con el equipo al acertar 12 de 18 tiros de campo.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261217/oubre-anota-33-pacers-aplastan-warriors-curry-lendeborg-marca-15_934099.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T11:57:03.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
    "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Tras Nedovic, Mike Tobey",
-   "resumen": "El Unicaja oficializa la incorporación del pívot, que firma hasta final de temporada y podría debutar el sábado ante el Joventut.",
-   "enlace": "https://as.com/baloncesto/tras-nedovic-mike-tobey-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T11:55:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Brunson brilla, Towns extiende racha de doble dobles y los Knicks vencen a Pelicans",
-   "resumen": "El dominicano Karl-Anthony Towns sumó 16 tantos y 11 rebotes, prolongando una racha de dobles-dobles que abarca los 25 partidos que ha disputado esta temporada.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261217/brunson-brilla-towns-extiende-racha-doble-dobles-knicks-vencen-pelicans_934098.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T11:41:18.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Nick Smith agota la paciencia del Real Madrid",
-   "resumen": "El escolta jugó menos de tres minutos ante el Bayern y su futuro está en el aire. En el Madrid ya no descartan salir al mercado para buscar otro refuerzo.",
-   "enlace": "https://as.com/baloncesto/euroliga/nick-smith-agota-la-paciencia-del-real-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T11:20:05.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 1.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Yaxel Lendeborg y 12 frases de las madres dominicanas",
-   "resumen": "Puedes salir de casa , independizarte, vivir en Estados Unidos y hasta convertirte en una estrella del baloncesto profesional. Pero, si eres hijo de una madre dominicana , probablemente todavía tengas…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/17/yaxel-lendeborg-y-12-frases-de-las-madres-dominicanas/3752112",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T08:08:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-min0.01-0.28-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Fin a los Nuggets como los conocíamos: Gordon, traspasado",
-   "resumen": "Los Nuggets acuerdan un traspaso con los Clippers antes del límite del 16 de diciembre en lo que es un guiño a que seguirán buscando cambiar su plantilla.",
-   "enlace": "https://as.com/baloncesto/nba/fin-a-los-nuggets-como-los-conociamos-gordon-traspasado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T07:58:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -469,16 +480,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "De Lionel Messi a Harry Kane: quiénes son los 99 mejores atletas de los deportes colectivos en 2026",
-   "resumen": "Una reconocida publicación de Estados Unidos elaboró la clasificación con figuras de la NBA, la NFL, la MLB, la NHL, la WNBA y el fútbol mundial. La lista destaca a quienes marcaron el rumbo de sus…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/de-lionel-messi-a-harry-kane-quienes-son-los-99-mejores-atletas-de-los-deportes-colectivos-en-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T20:38:52.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
    "calor": 1.5
   },
   {

@@ -1,88 +1,28 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T02:56:43.905Z",
+ "actualizado": "2026-12-17T03:54:21.287Z",
  "noticias": [
   {
-   "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:48:09.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "deporte": "beisbol",
+   "titulo": "Licey elimina a los Toros y sube al segundo lugar en la tabla de posiciones",
+   "resumen": "Los Tigres del Licey derrotaron 9-5 a los Toros del Este para de esa manera eliminar matemáticamente al conjunto romanense de la contienda p",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/licey-elimina-toros-sube-segundo-lugar-tabla-posiciones_934092.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T03:12:08.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
+   "calor": 13.1,
+   "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Cancelo se disculpa tras y burlarse del árbitro",
-   "resumen": "João Cancelo, jugador del Barcelona, pidió disculpas al entrenador Hansi Flick tras ser expulsado por hacer un gesto de \"gafas\" como burla de una decisión arbitral.",
-   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17645014/cancelo-barcelona-ofrece-disculpas",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:48:09.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mourinho responde fuerte al agente de Endrick",
-   "resumen": "El agente de Endrick publicó una foto del futbolista y escribiendo \"si al menos le dejaran jugar\", en referencia a su falta de minutos.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17646430/real-madrid-mourinho-endrick-agente-duro-mensaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:48:09.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Huijsen, baja en Copa del Rey",
-   "resumen": "Huijsen sufrió una lesión en la rodilla derecha que lo deja fuera del duelo ante Real Ávila en Copa del Rey.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17647113/real-madrid-copa-del-rey-huijsen-lesion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:48:09.000Z",
-   "imagen": null,
-   "calor": 13.9,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cristiano Ronaldo, doblete, está cerca de los 1,000",
-   "resumen": "El portugués fue decisivo en la victoria 4-2 ante Al-Fayha y llegó a los 991 goles en su carrera. Está a solo nueve de alcanzar una cifra histórica.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17647325/cristiano-ronaldo-marco-un-doblete-con-al-nassr-y-esta-muy-de-cerca-1000-goles",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:48:09.000Z",
-   "imagen": null,
-   "calor": 17.9,
-   "medios": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Celtics sufren pero ligan su séptimo triunfo",
-   "resumen": "Los flamantes campeones de la NBA Cup derrotaron a Wizards por segunda vez en tres días.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910117/wizards-celtics",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:47:54.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Ránking NBA: George, Davis y las mejores nuevas adhesiones",
-   "resumen": "¿Qué fichajes realizados durante el receso entre temporadas están teniendo mayor impacto en la NBA?",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17640699/nba-lebron-giannis-lamelo-novatos-top-incorporaciones",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:47:54.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Chivas trabaja en propuesta de renovación de contrato para Milito",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:40:09.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "deporte": "beisbol",
+   "titulo": "Marcell Ozuna pega dos jonrones y Gigantes aplastan 15-6 al Escogido para empatar en el cuarto lugar",
+   "resumen": "Marcell Ozuna disparó dos cuadrangulares e impulsó cuatro carreras para encabezar el miércoles la ofensiva de los Gigantes del Cibao en su v",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/marcell-ozuna-pega-dos-jonrones-gigantes-aplastan-15-6-escogido-empatar-cuarto-lugar_934093.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T03:10:37.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
+   "calor": 13.1,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -92,7 +32,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 2
   },
   {
@@ -103,120 +43,111 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:29:55.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Julián Quiñones marca su quinto 'hat trick' en Arabia",
-   "resumen": "El delantero mexicano llegó a nueve tantos en la temporada después de los tres goles que hizo ante el Al Hazem.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17643553/julian-quinones-marca-quinto-triplete-saudi-pro-league",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:27:24.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "titulo": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
+   "resumen": "El capitán del Al Nassr quedó envuelto en una controversia luego de que se difundiera un registro en el que se burla de un empleado del operativo de seguridad previo al partido ante el Al Fayha",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T23:12:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
+   "calor": 9.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Julián Quiñones llega a 47 goles en el 2026",
-   "resumen": "El delantero sigue sumando goles en el 2026, una marca histórica para el futbol mexicano.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17613478/julian-quinones-goles-2026-record-hugo-sanchez",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:27:24.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "titulo": "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas...",
+   "resumen": "El técnico dará minutos a muchos no habituales en el debut en la Copa, aunque siempre dentro de la primera plantilla. Tras la visita a Coruña, el Madrid volverá al trabajo el 30 y el 31 recibirá a…",
+   "enlace": "https://as.com/futbol/primera/el-plan-navideno-de-mou-rotaciones-en-avila-paron-de-9-dias-puertas-abiertas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T23:04:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWS37ON7XZNG3M3IPMTUCOJ5ZM.jpg?auth=5dec0634e8a76f05167bda8bd8730977f3cb84febedc8b74e7514c14949220b8",
+   "calor": 5.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Marcell Ozuna la saca dos veces, empatan en cuarto con las Águilas",
+   "resumen": "Con una ofensiva explosiva y Marcell Ozuna como principal artillero, los Gigantes del Cibao protagonizaron una contundente demostración de poder al derrotar 15-6 a los Leones del Escogido, en un…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas/3751851",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T23:02:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
+   "calor": 11.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Chivas recibe oferta por Brian Gutiérrez del NY Red Bulls",
-   "resumen": "Chivas analiza la oferta para dejar salir a un futbolista que fue clave en la final contra Cruz Azul, del Apertura 2026.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17646689/chivas-brian-gutierrez-recibe-oferta-new-york-red-bulls",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:00:58.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "titulo": "Resumen y goles del Sant Andreu vs. Valencia dieciseisavos de final Copa del Rey 26-27",
+   "resumen": "El doblete de Hugo Duro, con gol de penalti en el descuento, evita la sorpresa del Sant Andreu, que comenzó ganando el encuentro.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-sant-andreu-vs-valencia-dieciseisavos-de-final-copa-del-rey-26-27-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T23:01:18.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
+   "calor": 9.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "¿Qué sigue después del bicampeonato?",
-   "resumen": "De cara al Clausura 2027, el bicampeón del futbol mexicano debe resolver temas con algunos jugadores que podrían dejar al club.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17644236/cruz-azul-que-sigue-despues-del-bicampeonato",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:00:08.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "titulo": "Simeone: “Arnau tiene gol, ojalá que también en Champions y Liga”",
+   "resumen": "El entrenador del Atlético atendió a los medios desde el césped de A Lomba para valorar el triunfo en Copa. El catalán hizo cuatro goles.",
+   "enlace": "https://as.com/futbol/copa_del_rey/simeone-arnau-tiene-gol-ojala-que-tambien-en-champions-y-liga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:58:39.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
+   "calor": 5
   },
   {
    "deporte": "futbol",
-   "titulo": "Huiqui y su origen: entre el campo, los camiones y el futbol",
-   "resumen": "Las raíces de Joel Huiqui y Cruz Azul son similares, con un fuerte vínculo con la cultura del esfuerzo y la clase trabajadora.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17645102/joel-huiqui-cruz-azul-origen-sinaloa-indigena-yoreme",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T02:00:08.000Z",
-   "imagen": null,
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona y Real Madrid pueden cruzarse en cuartos de la UWCL",
-   "resumen": "El Real Madrid avanzó en quinto lugar y jugará octavos, mientras Barcelona se metió directo a cuartos.",
-   "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17648486/champions-femenil-octavos-final-barcelona-real-madrid",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T01:49:37.000Z",
-   "imagen": null,
-   "calor": 13.4,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona cierra la renovación de Bernal y acelera por Gerard Martín",
-   "resumen": "Una fuente del Barcelona explica a ESPN que la renovación se retrasó más de lo esperado porque se tuvieron que cambiar algunas cláusulas.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17646582/barcelona-cierra-renovacion-bernal-acelera-gerard-martin",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T00:50:43.000Z",
-   "imagen": null,
+   "titulo": "Athletico Paranaense, revelación desde la base",
+   "resumen": "El cuadro de Curitiba fortalece la formación de talento para abastecer al equipo profesional, gran sorpresa a lo largo del 2026.",
+   "enlace": "https://as.com/futbol/internacional/athletico-paranaense-revelacion-desde-la-base-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:42:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
    "calor": 4.9
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Todo lo que sabemos sobre la expansión en Las Vegas y Seattle, además de los próximos movimientos",
-   "resumen": "Por primera vez desde la temporada 2004-05, la NBA se expande. Liga ha seleccionado a grupos propietarios en Las Vegas y Seattle.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648740/expansion-las-vegas-seattle",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T00:36:41.000Z",
-   "imagen": null,
-   "calor": 8.8,
+   "deporte": "futbol",
+   "titulo": "Salto y cabezazo preciso: el tanto del Cuti Romero que abrió la goleada del Atlético de Madrid en su debut por la Copa del Rey",
+   "resumen": "El Colchonero se impuso por 5-0 ante el Arosa y el defensor argentino fue el autor del primer grito",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/salto-y-cabezazo-preciso-el-tanto-del-cuti-romero-que-abrio-la-goleada-del-atletico-de-madrid-en-su-debut-por-la-copa-del-rey/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T22:36:50.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
+   "calor": 8.9,
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "NBA otorgaría franquicias en Las Vegas y Seattle",
-   "resumen": "Se espera que la NBA adjudique los equipos de expansión de Las Vegas y a Seattle tras una reunón virtual de la Junta de Gobernadores.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648136/expansion-las-vegas-seattle",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T00:27:20.000Z",
-   "imagen": null,
+   "deporte": "futbol",
+   "titulo": "Aguirre apuesta por Hugo Duro: “Es un jugador muy útil, hay que aprovecharlo”",
+   "resumen": "El entrenador mexicano deja claro que cuenta con el delantero y hace autocrítica pese a la victoria: “No me gusta que se pierdan tantos duelos individuales”.",
+   "enlace": "https://as.com/futbol/copa_del_rey/aguirre-apuesta-por-hugo-duro-es-un-jugador-muy-util-hay-que-aprovecharlo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:29:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDFSWAPK5RGJDIOX2IVAMPF33E.jpeg?auth=2d39885dbda9201c24918190b17ba9f1dcc9c9a79a7be3669d3561db9629fb87",
    "calor": 4.8
   },
   {
    "deporte": "futbol",
-   "titulo": "El Vasco Aguirre y el Valencia avanzan a los 8vos de Copa del Rey",
-   "resumen": "El equipo del entrenador mexicano ganó gracias a dos goles de penalti de Hugo Duro.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17648252/vasco-aguirre-valencia-octavos-de-final-copa-del-rey",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T00:25:21.000Z",
-   "imagen": null,
-   "calor": 8.7,
-   "medios": 2
+   "titulo": "Nsongo acaba con el sueño copero del Mirandés en el añadido",
+   "resumen": "El Deportivo tuvo que emplearse a fondo en Anduva para remontar el tanto inicial de Raúl. Adama y el delantero camerunés meten a los gallegos en octavos.",
+   "enlace": "https://as.com/futbol/copa_del_rey/nsongo-acaba-con-el-sueno-copero-del-mirandes-en-el-anadido-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:17:35.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250469_225451_still.0000001.jpg",
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
-   "titulo": "Javier Aguirre: \"No estuvimos a la altura durante buena parte del partido\"",
-   "resumen": "El Vasco Aguirre hizo autocrítica ante la trabajada victoria del Valencia en la Copa del Rey.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17648743/valencia-vs-sant-andreu-copa-del-rey-aguirre-triunfo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T00:25:21.000Z",
-   "imagen": null,
+   "titulo": "De Gea es leyenda",
+   "resumen": "El meta español fue héroe absoluto en el pase de la Fiorentina a cuartos. Salvó varias durante el partido y se hizo gigante en la tanda. Mastantuono no tuvo minutos.",
+   "enlace": "https://as.com/futbol/internacional/de-gea-es-leyenda-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:17:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEZ3ASAL3FH2RHYPDW5YR3UQ2Y.jpg?auth=6d312b9d76263f53a457a1c16ded5275f157e46cdfcac6e441c383102ee1a572",
    "calor": 4.7
   },
   {
@@ -227,7 +158,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:16:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 9.2,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -238,7 +169,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -248,7 +179,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T22:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -258,8 +189,48 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:11:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WW3EMVKBXVNMHD5IJHB3KFA2LA.jpg?auth=459f1d8f6134d31c5ca5e6ae896009e8a1dcb4e8ac9cdf7b2eec9fb7a63f83bb",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Osasuna, décimo Primera que cae",
+   "resumen": "El Rayo Majadahonda se suma a la rebelión de los modestos en un partido que sonroja a los navarros y siembra dudas en el proyecto de Arrasate.",
+   "enlace": "https://as.com/futbol/el-rayo-majadahonda-elimina-a-osasuna-y-hace-historia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:07:26.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
+   "calor": 4.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Respira Jorginho: cuatro meses de sanción por dopaje",
+   "resumen": "El centrocampista italiano de Flamengo deberá estar apartado de los terrenos de juego después de haber sido castigado por el uso de un diurético.",
+   "enlace": "https://as.com/futbol/internacional/respira-jorginho-cuatro-meses-de-sancion-por-dopaje-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:06:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2TQF76OGBKIPPBNYZPLMZ7EBI.jpg?auth=541355bfd2d76df177b92f4a8b397e59b2e59b6779fe150809df53dfbbc20b9f",
+   "calor": 4.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El santo fue Hugo Duro",
+   "resumen": "El instinto del delantero clasifica al Valencia para los octavos de final ante un Sant Andreu que vendió cara su piel.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-santo-fue-hugo-duro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:06:31.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
+   "calor": 4.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Víctor Muñoz pone a Anfield en pie",
+   "resumen": "Iraola ganó a su exequipo, el Bournemouth, con más problemas de lo esperado después de que los suyos se pusieran 4-0 por delante a falta de media hora. Muñoz condujo al Liverpool a las semifinales de…",
+   "enlace": "https://as.com/futbol/internacional/munoz-devuelve-la-sonrisa-a-iraola-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:05:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250452_220727_still.0000001.jpg",
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -269,7 +240,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 5.1
+   "calor": 4.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al mal césped, buena cantera",
+   "resumen": "El póker de Arnau Ortiz y el debut de Jorge Castillo alegran la goleada del Atlético en A Lomba. La Copa es el torneo de la ilusión.",
+   "enlace": "https://as.com/opinion/al-mal-cesped-buena-cantera-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:01:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OEYN63S3O5M2ZMTELR5MVFUG5I.jpg?auth=31dbf6a0f30f977c7af8e0a1e8aa4f7399352a8ee92336ff8e3ed171020889e4",
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -279,18 +260,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cristiano Ronaldo alcanza los 991 goles, a nueve de los mil",
-   "resumen": "Cristiano Ronaldo redujo este miércoles a nueve tantos la distancia que le separa de los 1.000 goles en su carrera profesional después de alcanzar los 991 con un doblete durante el encuentro que…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/16/cristiano-ronaldo-alcanza-los-991-goles-a-nueve-de-los-mil/3751804",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T21:44:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2025/12/24/joao-felix-coman-y-cristiano-ronaldo-alargan-el-pleno-del-al-nassr-e122b7b6-focus-min0.4-0.73-400-300.jpg",
-   "calor": 16.9,
-   "medios": 4
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -300,7 +270,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "boxeo",
@@ -310,7 +280,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -320,7 +290,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -330,7 +300,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -340,8 +310,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 12.4,
-   "medios": 3
+   "calor": 7.9,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -351,18 +321,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T20:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/boxeo-paul-promete-que-va-a-destrozar-en-el-ring-al-frances-doumbe-5e469fea-focus-0.01-0.39-400-300.jpg",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los dos goles de Cristiano Ronaldo que lo dejaron a nueve de los 1000: la diferencia que le sacó en la batalla a Messi",
-   "resumen": "El luso brilló en el triunfo del Al Nassr por 4 a 2 sobre el Al Feiha",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/los-dos-goles-de-cristiano-ronaldo-que-lo-dejaron-a-nueve-de-los-1000-la-diferencia-que-le-saco-en-la-batalla-a-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T19:50:47.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DQ2LOOPULZDGRN5AWZZKSHABNI.JPG?auth=198d1a4d2c7da5f890e12cef6ee4cd4f2275ca1f1f18dcf16a3364a65c67b02a&smart=true&width=3826&height=2654",
-   "calor": 16,
-   "medios": 4
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -372,7 +331,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/panam-u10-rd--avanza-a-semifinal-en-panama-0f18762d-focus-min0.08-0.24-400-300.jpg",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -382,7 +341,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T19:28:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -392,7 +351,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano-7036a848-focus-0.04-0.47-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "boxeo",
@@ -402,8 +361,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Oficial: Nemanja Nedovic, al Unicaja",
+   "resumen": "El escolta serbio, de 35 años y que lleva seis meses sin competir, regresa al conjunto malagueño ocho años y medio después de su marcha. Firma hasta final de temporada.",
+   "enlace": "https://as.com/baloncesto/oficial-nemanja-nedovic-al-unicaja-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T18:31:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -413,8 +382,38 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 11.2,
-   "medios": 3
+   "calor": 6.7,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Dos posturas enfrentadas por la lesión de Lillard que investiga la NBA",
+   "resumen": "Damian Lillard habló después de que se filtrara que la NBA investiga una lesión, que podría ser un nuevo coágulo, a través de su política de bienestar.",
+   "enlace": "https://as.com/baloncesto/nba/dos-posturas-enfrentadas-por-la-lesion-de-lillard-que-investiga-la-nba-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T17:30:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
+   "calor": 2.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La batalla de los clones",
+   "resumen": "El Madrid recibe al Valencia. Pedro Martínez, al que era su ayudante en el Valencia Basket la temporada pasada: Xavi Albert. Duelo de estilo en el Movistar Arena.",
+   "enlace": "https://as.com/opinion/la-batalla-de-los-clones-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T17:06:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
+   "calor": 2.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Oficial: Shulga sale cedido del Madrid",
+   "resumen": "El Real Madrid ha alcanzado un acuerdo con uno de sus grandes rivales en la ACB, La Laguna Tenerife, para ceder allí a Max Shulga y que mejore prestaciones.",
+   "enlace": "https://as.com/baloncesto/acb/oficial-shulga-sale-cedido-del-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T15:26:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -456,16 +455,6 @@ window.DATOS = {
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
    "calor": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
-   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T03:42:51.000Z",
-   "imagen": null,
-   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -531,27 +520,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Los Gigantes apelan a más ofensiva para clasificar",
-   "resumen": "El primer equipo en sobrepasar la barrera de los 50 jonrones (llevan 52 ) en casi dos décadas apela a asegurar su clasificación con más palos. Luken Baker , la nueva contratación de los Gigantes…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar/3750718",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T00:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/los-gigantes-apelan-a-mas-ofensiva-para-clasificar-62305be1-focus-min0.13-0.39-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Licey recupera el paso con triunfo 8-2, Toros al borde de eliminación",
-   "resumen": "Después de cuatro derrotas , los Tigres del Licey encontraron alivio en La Romana con un triunfo 8-2 frente a los Toros del Este este martes en el Estadio Francisco Micheli , un resultado que acerca a…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/15/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion/3750805",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T23:32:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/licey-recupera-el-paso-con-triunfo-8-2-toros-al-borde-de-eliminacion-90ecaccc-focus-min0.12-0.57-400-300.jpg",
-   "calor": 11.5,
-   "medios": 3
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Tras la controversia por su género, Imane Khelif gana en su debut",
    "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat , en su primer…",
@@ -559,7 +527,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T21:14:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg",
-   "calor": 9.5,
+   "calor": 3.5,
    "medios": 3
   },
   {
@@ -586,6 +554,306 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910124",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "titulo": "Los Bulls arrollan 131-96 a los Jazz",
+   "entradilla": "Los Bulls derrotaron 131-96 a los Jazz el miércoles 16 de diciembre en el United Center.",
+   "parrafos": [
+    "Por los Bulls, Matas Buzelis fue el máximo anotador con 19 puntos, Josh Giddey capturó 10 rebotes y Tre Jones repartió 11 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Bulls lo ganaron 34-21.",
+    "En los Jazz, Keyonte George fue el máximo anotador con 17 puntos, Brice Sensabaugh capturó 13 rebotes y Cam Thomas repartió 7 asistencias.",
+    "Los Bulls quedan con récord de 11-15; los Jazz, con 7-21."
+   ],
+   "marcador": {
+    "visita": "Jazz",
+    "vc": 96,
+    "local": "Bulls",
+    "lc": 131
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Jazz",
+      30,
+      21,
+      20,
+      25,
+      96
+     ],
+     [
+      "Bulls",
+      38,
+      34,
+      26,
+      33,
+      131
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910125",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "titulo": "Los Grizzlies vencen 113-106 a los Heat",
+   "entradilla": "Los Grizzlies derrotaron 113-106 a los Heat el miércoles 16 de diciembre en el FedExForum.",
+   "parrafos": [
+    "Por los Grizzlies, Cedric Coward fue el máximo anotador con 27 puntos y 10 rebotes y Cam Spencer repartió 11 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Grizzlies lo ganaron 23-16.",
+    "En los Heat, Bam Adebayo fue el máximo anotador con 30 puntos, Giannis Antetokounmpo capturó 20 rebotes y Davion Mitchell repartió 10 asistencias.",
+    "Los Grizzlies quedan con récord de 19-9; los Heat, con 17-9."
+   ],
+   "marcador": {
+    "visita": "Heat",
+    "vc": 106,
+    "local": "Grizzlies",
+    "lc": 113
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Heat",
+      36,
+      23,
+      16,
+      31,
+      106
+     ],
+     [
+      "Grizzlies",
+      29,
+      28,
+      23,
+      33,
+      113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910126",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "titulo": "Los Knicks remontan en el último cuarto y superan 114-113 a los Pelicans",
+   "entradilla": "Los Knicks derrotaron 114-113 a los Pelicans el miércoles 16 de diciembre en el Smoothie King Center.",
+   "parrafos": [
+    "Por los Knicks, Jalen Brunson fue el máximo anotador con 25 puntos y Karl-Anthony Towns capturó 11 rebotes.",
+    "El primer cuarto marcó la diferencia: los Knicks lo ganaron 35-23. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
+    "En los Pelicans, Zion Williamson fue el máximo anotador con 28 puntos y 5 rebotes y Jalen Green repartió 6 asistencias.",
+    "Los Knicks quedan con récord de 15-12; los Pelicans, con 8-20."
+   ],
+   "marcador": {
+    "visita": "Knicks",
+    "vc": 114,
+    "local": "Pelicans",
+    "lc": 113
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Knicks",
+      35,
+      22,
+      31,
+      26,
+      114
+     ],
+     [
+      "Pelicans",
+      23,
+      25,
+      44,
+      21,
+      113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910127",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "titulo": "Los Thunder superan 113-102 a los Kings",
+   "entradilla": "Los Thunder derrotaron 113-102 a los Kings el miércoles 16 de diciembre en el Paycom Center.",
+   "parrafos": [
+    "Por los Thunder, Shai Gilgeous-Alexander fue el máximo anotador con 27 puntos y Aday Mara capturó 8 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Thunder lo ganaron 33-22.",
+    "En los Kings, De'Andre Hunter fue el máximo anotador con 14 puntos, Domantas Sabonis capturó 10 rebotes y Darius Acuff Jr. repartió 7 asistencias.",
+    "Los Thunder quedan con récord de 14-12; los Kings, con 3-22."
+   ],
+   "marcador": {
+    "visita": "Kings",
+    "vc": 102,
+    "local": "Thunder",
+    "lc": 113
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Kings",
+      25,
+      22,
+      22,
+      33,
+      102
+     ],
+     [
+      "Thunder",
+      26,
+      30,
+      33,
+      24,
+      113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910122",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:30Z",
+   "titulo": "Cooper Flagg anota 35 y los Mavericks vencen a los Nets",
+   "entradilla": "Los Mavericks derrotaron 124-118 a los Nets el miércoles 16 de diciembre en el Barclays Center.",
+   "parrafos": [
+    "Por los Mavericks, Cooper Flagg fue el máximo anotador con 35 puntos y Morez Johnson Jr. capturó 9 rebotes.",
+    "El primer cuarto marcó la diferencia: los Mavericks lo ganaron 35-17.",
+    "En los Nets, Julius Randle fue el máximo anotador con 28 puntos y Day'Ron Sharpe capturó 11 rebotes.",
+    "Los Mavericks quedan con récord de 15-10; los Nets, con 9-17."
+   ],
+   "marcador": {
+    "visita": "Mavericks",
+    "vc": 124,
+    "local": "Nets",
+    "lc": 118
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Mavericks",
+      35,
+      23,
+      30,
+      36,
+      124
+     ],
+     [
+      "Nets",
+      17,
+      44,
+      24,
+      33,
+      118
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910123",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:30Z",
+   "titulo": "Los Spurs se imponen 106-93 ante los Raptors",
+   "entradilla": "Los Spurs derrotaron 106-93 a los Raptors el miércoles 16 de diciembre en el Scotiabank Arena.",
+   "parrafos": [
+    "Por los Spurs, Victor Wembanyama fue el máximo anotador con 26 puntos y 16 rebotes y Stephon Castle repartió 8 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Spurs lo ganaron 33-22.",
+    "En los Raptors, Jakob Poeltl fue el máximo anotador con 24 puntos, Allen Graves capturó 7 rebotes y Jamal Shead repartió 8 asistencias.",
+    "Los Spurs quedan con récord de 23-5; los Raptors, con 10-16."
+   ],
+   "marcador": {
+    "visita": "Spurs",
+    "vc": 106,
+    "local": "Raptors",
+    "lc": 93
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Spurs",
+      23,
+      33,
+      31,
+      19,
+      106
+     ],
+     [
+      "Raptors",
+      28,
+      22,
+      23,
+      20,
+      93
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910117",
    "tipo": "cronica",
@@ -903,6 +1171,78 @@ window.DATOS = {
       4,
       5,
       3
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851443",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-16T23:30:00Z",
+   "titulo": "Los Tigres del Licey remontan y vencen 9-5 a los Toros del Este",
+   "entradilla": "Los Tigres del Licey derrotaron 9-5 a los Toros del Este el miércoles 16 de diciembre en el Estadio Quisqueya Juan Marichal.",
+   "parrafos": [
+    "Elier Hernandez se fue de 4-3 con dos impulsadas. También destacaron Bryan Lavastida (5-3, dos impulsadas) y Gustavo Nunez (5-3, una impulsada). Los Tigres del Licey conectaron 14 imparables por 11 de los Toros del Este.",
+    "Tras ir abajo en el marcador, el racimo decisivo llegó en la sexta entrada, cuando los Tigres del Licey fabricaron tres carreras.",
+    "Carlos Duran se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. La derrota fue para Justin Courtney (dos entradas y un tercio, tres carreras limpias).",
+    "Por los Toros del Este, Jordan Beck se fue de 4-3 con tres dobles y dos impulsadas. Los Toros del Este cometieron un error a la defensiva.",
+    "Con este resultado, los Tigres del Licey quedan con récord de 24-21, mientras que los Toros del Este caen a 16-29."
+   ],
+   "marcador": {
+    "visita": "Toros del Este",
+    "vc": 5,
+    "local": "Tigres del Licey",
+    "lc": 9
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Toros del Este",
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      5,
+      11,
+      1
+     ],
+     [
+      "Tigres del Licey",
+      1,
+      1,
+      2,
+      1,
+      0,
+      3,
+      0,
+      1,
+      "X",
+      9,
+      14,
+      1
      ]
     ]
    },
@@ -2669,15 +3009,70 @@ window.DATOS = {
  ],
  "partidos": [
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:30:00Z",
-   "local": "Tigres del Licey",
-   "visita": "Toros del Este",
-   "lc": 9,
-   "vc": 4,
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:30Z",
+   "local": "Rockets",
+   "visita": "Bucks",
+   "lc": 112,
+   "vc": 97,
    "vivo": true,
-   "estado": "Baja 8ª"
+   "estado": "2:16 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T02:47Z",
+   "local": "Timberwolves",
+   "visita": "Lakers",
+   "lc": 57,
+   "vc": 67,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Bulls",
+   "visita": "Jazz",
+   "lc": 131,
+   "vc": 96,
+   "estado": "Final",
+   "cid": "c-nba-401910124"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Grizzlies",
+   "visita": "Heat",
+   "lc": 113,
+   "vc": 106,
+   "estado": "Final",
+   "cid": "c-nba-401910125"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Pelicans",
+   "visita": "Knicks",
+   "lc": 113,
+   "vc": 114,
+   "estado": "Final",
+   "cid": "c-nba-401910126"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Thunder",
+   "visita": "Kings",
+   "lc": 113,
+   "vc": 102,
+   "estado": "Final",
+   "cid": "c-nba-401910127"
   },
   {
    "deporte": "baloncesto",
@@ -2685,10 +3080,10 @@ window.DATOS = {
    "fecha": "2026-12-17T00:30Z",
    "local": "Nets",
    "visita": "Mavericks",
-   "lc": 106,
-   "vc": 114,
-   "vivo": true,
-   "estado": "1:20 - 4th"
+   "lc": 118,
+   "vc": 124,
+   "estado": "Final",
+   "cid": "c-nba-401910122"
   },
   {
    "deporte": "baloncesto",
@@ -2698,74 +3093,8 @@ window.DATOS = {
    "visita": "Spurs",
    "lc": 93,
    "vc": 106,
-   "vivo": true,
-   "estado": "27.9 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Bulls",
-   "visita": "Jazz",
-   "lc": 98,
-   "vc": 71,
-   "vivo": true,
-   "estado": "End of 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Grizzlies",
-   "visita": "Heat",
-   "lc": 85,
-   "vc": 80,
-   "vivo": true,
-   "estado": "10:48 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Pelicans",
-   "visita": "Knicks",
-   "lc": 92,
-   "vc": 88,
-   "vivo": true,
-   "estado": "End of 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Thunder",
-   "visita": "Kings",
-   "lc": 89,
-   "vc": 68,
-   "vivo": true,
-   "estado": "27.2 - 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:30Z",
-   "local": "Rockets",
-   "visita": "Bucks",
-   "lc": 73,
-   "vc": 43,
-   "vivo": true,
-   "estado": "11:15 - 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T02:47Z",
-   "local": "Timberwolves",
-   "visita": "Lakers",
-   "lc": 8,
-   "vc": 15,
-   "vivo": true,
-   "estado": "8:11 - 1st"
+   "estado": "Final",
+   "cid": "c-nba-401910123"
   },
   {
    "deporte": "baloncesto",
@@ -2832,6 +3161,17 @@ window.DATOS = {
    "vc": 2,
    "estado": "Final",
    "cid": "c-lidom-851511"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-16T23:30:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Toros del Este",
+   "lc": 9,
+   "vc": 5,
+   "estado": "Final",
+   "cid": "c-lidom-851443"
   },
   {
    "deporte": "beisbol",
@@ -3016,10 +3356,10 @@ window.DATOS = {
       ],
       [
        "Tigres del Licey",
-       23,
+       24,
        21,
-       ".523",
-       "5.5"
+       ".533",
+       "5.0"
       ],
       [
        "Gigantes del Cibao",
@@ -3038,9 +3378,9 @@ window.DATOS = {
       [
        "Toros del Este",
        16,
-       28,
-       ".364",
-       "12.5"
+       29,
+       ".356",
+       "13.0"
       ]
      ]
     }
@@ -3263,18 +3603,18 @@ window.DATOS = {
        "-"
       ],
       [
-       "Miami Heat",
-       17,
-       8,
-       ".680",
-       "1"
-      ],
-      [
        "Philadelphia 76ers",
        18,
        9,
        ".667",
        "1"
+      ],
+      [
+       "Miami Heat",
+       17,
+       9,
+       ".654",
+       "1.5"
       ],
       [
        "Atlanta Hawks",
@@ -3305,6 +3645,13 @@ window.DATOS = {
        "5"
       ],
       [
+       "Chicago Bulls",
+       11,
+       15,
+       ".423",
+       "7.5"
+      ],
+      [
        "Indiana Pacers",
        11,
        15,
@@ -3321,23 +3668,16 @@ window.DATOS = {
       [
        "Toronto Raptors",
        10,
-       15,
-       ".400",
-       "8"
-      ],
-      [
-       "Chicago Bulls",
-       10,
-       15,
-       ".400",
-       "8"
+       16,
+       ".385",
+       "8.5"
       ],
       [
        "Brooklyn Nets",
        9,
-       16,
-       ".360",
-       "9"
+       17,
+       ".346",
+       "9.5"
       ],
       [
        "Washington Wizards",
@@ -3367,9 +3707,9 @@ window.DATOS = {
      "filas": [
       [
        "San Antonio Spurs",
-       22,
+       23,
        5,
-       ".815",
+       ".821",
        "-"
       ],
       [
@@ -3377,34 +3717,34 @@ window.DATOS = {
        19,
        6,
        ".760",
-       "2"
+       "2.5"
       ],
       [
        "Minnesota Timberwolves",
        20,
        7,
        ".741",
-       "2"
+       "2.5"
       ],
       [
        "Houston Rockets",
        19,
        7,
        ".731",
-       "2.5"
+       "3"
       ],
       [
        "Memphis Grizzlies",
-       18,
+       19,
        9,
-       ".667",
+       ".679",
        "4"
       ],
       [
        "Dallas Mavericks",
-       14,
+       15,
        10,
-       ".583",
+       ".600",
        "6.5"
       ],
       [
@@ -3412,27 +3752,27 @@ window.DATOS = {
        14,
        10,
        ".583",
-       "6.5"
+       "7"
       ],
       [
        "Portland Trail Blazers",
        15,
        11,
        ".577",
-       "6.5"
+       "7"
+      ],
+      [
+       "Oklahoma City Thunder",
+       14,
+       12,
+       ".538",
+       "8"
       ],
       [
        "Golden State Warriors",
        14,
        12,
        ".538",
-       "7.5"
-      ],
-      [
-       "Oklahoma City Thunder",
-       13,
-       12,
-       ".520",
        "8"
       ],
       [
@@ -3440,35 +3780,35 @@ window.DATOS = {
        12,
        14,
        ".462",
-       "9.5"
+       "10"
       ],
       [
        "New Orleans Pelicans",
        8,
        19,
        ".296",
-       "14"
+       "14.5"
       ],
       [
        "Utah Jazz",
        7,
-       20,
-       ".259",
-       "15"
+       21,
+       ".250",
+       "16"
       ],
       [
        "LA Clippers",
        5,
        20,
        ".200",
-       "16"
+       "16.5"
       ],
       [
        "Sacramento Kings",
        3,
-       21,
-       ".125",
-       "17.5"
+       22,
+       ".120",
+       "18.5"
       ]
      ]
     }
@@ -3507,11 +3847,11 @@ window.DATOS = {
      [
       "Ronny Simon",
       "Toros del Este",
-      40,
-      51,
+      41,
+      53,
       4,
       28,
-      0.342
+      0.346
      ],
      [
       "Luis Liberato",
@@ -3530,6 +3870,15 @@ window.DATOS = {
       0,
       16,
       0.305
+     ],
+     [
+      "Gustavo Nunez",
+      "Tigres del Licey",
+      38,
+      44,
+      0,
+      13,
+      0.295
      ],
      [
       "Noelvi Marte",
@@ -3557,15 +3906,6 @@ window.DATOS = {
       1,
       11,
       0.286
-     ],
-     [
-      "Gustavo Nunez",
-      "Tigres del Licey",
-      37,
-      41,
-      0,
-      12,
-      0.285
      ],
      [
       "Marco Luciano",
@@ -3606,11 +3946,11 @@ window.DATOS = {
      [
       "Gilberto Celestino",
       "Toros del Este",
-      34,
-      34,
+      35,
+      36,
       0,
-      14,
-      0.262
+      17,
+      0.267
      ],
      [
       "Marcell Ozuna",
@@ -3624,10 +3964,10 @@ window.DATOS = {
      [
       "Cristhian Adames",
       "Tigres del Licey",
-      34,
-      27,
+      35,
+      28,
       1,
-      13,
+      14,
       0.231
      ],
      [
@@ -3680,6 +4020,15 @@ window.DATOS = {
       40.2,
       22,
       3.76
+     ],
+     [
+      "Vladimir Gutierrez",
+      "Tigres del Licey",
+      2,
+      2,
+      42.2,
+      38,
+      4.01
      ],
      [
       "Enny Romero",

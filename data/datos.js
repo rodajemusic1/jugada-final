@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T21:51:03.648Z",
+ "actualizado": "2026-12-17T22:46:19.454Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -8,19 +8,19 @@ window.DATOS = {
    "resumen": "Sigue la retransmisión en directo de la jornada 18 de la Euroliga de baloncesto entre el Real Madrid y el Valencia; hoy, a las 20:45, en As.com.",
    "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T21:46:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E34ZG37XBREXFMSFQ5XTPO6X4Y.jpg?auth=5f5fb27e5a1c97cf7025741eb9585df9703b3d9947c10985edfe720403526626",
+   "fecha": "2026-12-17T22:41:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A6BIFRG7FJJBCRQKJGS6SWX4A.jpg?auth=9cbc0b2da0fb7a40ed184bbf6dac84a972a5d25dc749ed369546f3016fdf5276",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Ajax - Getafe, en directo: Conference League hoy en vivo",
-   "resumen": "Siga en vivo y en directo el Ajax - Getafe, encuentro correspondiente a la jornada 6 de la fase liga de la Conference League, que se disputa hoy a partir de las 21:00.",
-   "enlace": "https://as.com/futbol/ajax-getafe-en-directo-conference-league-hoy-en-vivo-f202612-d/",
+   "titulo": "Resumen y goles del Lugano vs. Sint-Truidense, dieciseisavos de Conference League",
+   "resumen": "Los tantos de Papadopoulos y Kokubo en propia puerta le valen al Lugano para llevarse el encuentro y la cuarta clasificación, inmediatanemente por encima del Sint-Truidense.",
+   "enlace": "https://as.com/videos/europa-league/resumen-y-goles-del-lugano-vs-sint-truidense-dieciseisavos-de-conference-league-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-17T21:46:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2VPXSCK4SFOPXHSMYPZQ36PK2Q.jpg?auth=43d1b045388436f4e026780d8cabb2120cfa09fb25a1d1e5a9cf91f606f193bd",
-   "calor": 7.5
+   "fecha": "2026-12-17T22:39:55.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250920_221601_still.0000001.jpg",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -28,41 +28,101 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T21:44:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GSBVGH2YJVI5ZP7TCY2YU3GPBM.jpg?auth=8d1918a840a6d80bb4aeb016c601bb875f1555067ba35ae8927adbf2aa236461",
+   "fecha": "2026-12-17T22:36:04.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250931_223733_still.0000001.jpg",
    "calor": 11.4,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Granada - Athletic Club en directo: Copa del Rey hoy, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/copa_del_rey/granada-athletic-club-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+   "titulo": "¿Cuándo es el sorteo del playoff de la Conference League para el Getafe, qué equipos participan y cuándo se disputan los partidos?",
+   "resumen": "El Getafe conocerá el rival que le toca en la eliminatoria en el sorteo de mediados de enero. Nordsjaelland o el Copenhague, el rival.",
+   "enlace": "https://as.com/futbol/internacional/cuando-es-el-sorteo-del-playoff-de-la-conference-league-para-el-getafe-que-equipos-participan-y-cuando-se-disputan-los-partidos-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-17T21:42:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XMBEYAA2SFPM7OCOUKCJIBZ3IE.jpg?auth=20a80797e01f6cfe2aaa8a9b59f65962eafde3eb0e9c659a9d1d47996834fd8e",
-   "calor": 7.4
+   "fecha": "2026-12-17T22:20:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPSNJSGOBNPGXOZSLY4EMNOWC4.jpg?auth=f8dc8a90450c822fdac09af9f9d095a2354d557157bba90e9ce9dbf5658aaa53",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Polémica, análisis y reacciones del Real Ávila - Real Madrid de LaLiga EA Sports",
-   "resumen": "Sigue, en directo, todas las polémicas, reacciones y análisis que deriven de este partido de Copa del Rey que mide al Real Ávila y al Real Madrid, en AS.",
+   "titulo": "Mourinho: “Respeto la Copa y a los pequeños: quieren jugar contra Vinicius, Bernardo...”",
+   "resumen": "El portugués destacó el compromiso de su equipo en Ávila y puso en valor el trabajo de Endrick, Vinicius... “Todo bien y para casa”, resumió.",
+   "enlace": "https://as.com/futbol/copa_del_rey/mourinho-respeto-la-copa-y-a-los-pequenos-quieren-jugar-contra-vinicius-bernardo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:14:04.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250917_221222_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bordalás, ¡qué leyenda!",
+   "resumen": "El Getafe se clasifica para playoff tras remontar al Ajax en el 83′ y el 87′. Tolu, delantero local, fue expulsado en el minuto 3. Romero marcó el tanto de la machada.",
+   "enlace": "https://as.com/futbol/bordalas-que-leyenda-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:03:46.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250919_221410_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Polémica, análisis y reacciones del Real Ávila 1-3 Real Madrid de LaLiga EA Sports",
+   "resumen": "El Real Madrid cumple en el Adolfo Suárez y estará en el sorteo de mañana de Copa del Rey. Buena cara del Real Ávila la mostrada.",
    "enlace": "https://as.com/futbol/copa_del_rey/polemica-analisis-y-reacciones-del-real-avila-real-madrid-de-laliga-ea-sports-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T21:40:45.000Z",
+   "fecha": "2026-12-17T22:00:43.000Z",
    "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
-   "calor": 7.4
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
-   "titulo": "Resumen y goles del Cádiz vs Real Sporting, 1/16 de final Copa del Rey 24-25",
-   "resumen": "Fue necesario llegar a la prórroga para que el Sporting consiguiese su clasificación a octavos de final. A pesar del 1-1 en el tiempo reglamentario, equipo rojiblanco acabó ganando con dos goles de…",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-cadiz-vs-real-sporting-116-de-final-copa-del-rey-24-25-f202612-v/",
+   "titulo": "A octavos a lo bestia",
+   "resumen": "El equipo rojiblanco sigue siendo infalible ante rivales de categoría inferior. Set a un Granada abrumado.",
+   "enlace": "https://as.com/futbol/el-athletic-no-esta-para-sorpresas-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-17T21:34:23.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250895_212812_still.0000001.jpg",
-   "calor": 11.4,
+   "fecha": "2026-12-17T21:55:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ET7LBXSFNVIBLJB7KLAFKNVRHQ.jpg?auth=6cac6d642a0de792b69eab3d9c03e81e9e28922b3194dbae07bef83355f323c1",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Madrid no bromea en Ávila",
+   "resumen": "Sin brillo pero sin sufrimiento el equipo de Mourinho se mete en octavos con su equipo B. Goles de Dumfries, Espí y Vinicius.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-madrid-no-bromea-en-avila-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T21:50:57.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250915_221139_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Grandes Ligas y sindicato vuelven a negociar, sin acuerdo a la vista",
+   "resumen": "Las conversaciones de este jueves versaron sobre varios temas no económicos, como las apuestas deportivas y los traspasos, según informó la MLB en un comunicado divulgado en su página web.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/grandes-ligas-sindicato-vuelven-negociar-acuerdo-vista_934171.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T21:45:49.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
+   "calor": 11,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aperribay: “No tenemos ninguna duda con la renovación de Oyarzabal”",
+   "resumen": "Aperribay evita hablar del mercado de invierno, asegura que le “encantaría” que siga Remiro y aborda la posible vuelta de Merino y Zubimendi a la Real.",
+   "enlace": "https://as.com/futbol/primera/aperribay-no-tenemos-ninguna-duda-con-la-renovacion-de-oyarzabal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T21:34:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LQJPV7J37JDFVHOVBDNO43NWIM.jpeg?auth=a0abb30a08b124e502fb22124d0ba209c8605d8d21737359cbbea21644d584bc",
+   "calor": 6.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resultados Euroliga, jornada 18: horarios, TV, partidos y clasificación",
+   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 18. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
+   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-18-horarios-tv-partidos-y-clasificacion-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T21:06:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -72,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:05:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "beisbol",
@@ -82,7 +142,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 9.1
+   "calor": 8.6
   },
   {
    "deporte": "futbol",
@@ -91,8 +151,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/copa_del_rey/de-vuyst-catapulta-al-tenerife-hacia-los-octavos-de-final-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T20:56:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCC2MSVXX5CRZEUOLMSJJEUCZY.jpg?auth=7625850392ca507ab0db2d38fc6109e71901992d09e32a942ca258a7dd04a3bd",
-   "calor": 7
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250903_215436_still.0000001.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -102,18 +162,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T20:48:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DELXN7ENWZHK7NBDMVCJEWCO54.jpg?auth=da923f3d51720e2a637a5adb7f48a123ec5e41e630101f83337329bcb507e09e&smart=true&width=1280&height=720",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
    "deporte": "futbol",
    "titulo": "Gelabert y Casas resucitan al Sporting y le mandan a octavos",
-   "resumen": "Ambos jugadores lideraron la remontada de los de Larcarmón, en la prórroga. La expulsión de Borja Vázquez acabó con las opciones del Cádiz.",
+   "resumen": "Ambos jugadores lideraron la remontada de los de Larcamón, en la prórroga. La expulsión de Borja Vázquez acabó con las opciones del Cádiz.",
    "enlace": "https://as.com/futbol/gelabert-y-casas-resucitan-al-sporting-y-le-mandan-a-octavos-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T20:36:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FEZOKAIOVHPHHKKXIS5YAJQE4.jpg?auth=27d3f9054974ddf52ec923d2665746b0f27de630771e0ab2fcead798f74a70af",
-   "calor": 6.9
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250895_212812_still.0000001.jpg",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -123,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T20:36:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4NMJSQSO5KRXNETECLC5XLUVE.jpg?auth=3a6dbe38e56f45d1fecbe1573316b765b3663b64b8d83dea3444b5f5e4833e96",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -133,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T20:14:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYT4BIROUBAK5OQOH727ZNG7BU.jpeg?auth=011c5ca95412735424456b0be03b9302a196a580ca4ee72980148930955826b6",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -144,7 +204,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 6.4
+   "calor": 6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Más confianza de OKC en Aday Mara",
+   "resumen": "Aday Mara sigue dando pasos hacia delante en la NBA: ganando el duelo a Sabonis y todos los Kings y haciéndolo con más presencia en el poste bajo. Confían en él.",
+   "enlace": "https://as.com/baloncesto/nba/mas-confianza-de-okc-en-aday-mara-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T19:20:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -154,47 +224,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:16:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
-   "deporte": "futbol",
-   "titulo": "Hjulmand, 20 días de baja",
-   "resumen": "El danés sufre una lesión leve en el muslo izquierdo y se calcula que estará de vuelta tras la Navidad.",
-   "enlace": "https://as.com/futbol/optimismo-con-hjulmand-se-le-espera-para-la-vuelta-de-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T19:10:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3K3VD77M5VCMPMAEJPAONVTQQU.jpg?auth=afe7f7bfa405895fe1e948cf81b62945afcfa31c0d00577d40167fa134f361e7",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Marañón debería ser presidente honorífico del Espanyol”",
-   "resumen": "Presentado ‘En el nombre del gol’, el libro biográfico sobre el máximo goleador en la historia del Espanyol, donde lo ha sido todo: entrenador, arquitecto de la ciudad deportiva, consejero...",
-   "enlace": "https://as.com/futbol/primera/maranon-deberia-ser-presidente-honorifico-del-espanyol-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T18:45:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXE535GZC5DXPKKBYREKATGYXY.jpeg?auth=7a8269faaa9dc77416578037bc685bd38f53ba5c1054582e009ce1392ee4fc51",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Indiscutible liderazgo de AS",
-   "resumen": "El medio deportivo de PRISA encabeza las audiencias en noviembre y amplía la distancia con sus competidores. También es líder en México, Chile y Colombia y registra datos notables en las plataformas…",
-   "enlace": "https://as.com/comunicacion/indiscutible-liderazgo-de-as-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T17:59:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X4IIJNB5TRHWNEOEUWGSOB5C4M.jpg?auth=6810824e183d62540863bb74112d9c7db13e2c8d86a09eb8ec763eb7bffe2472",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Quisieron hacer una jugada preparada en el saque, pero terminó en un error viral: el insólito gol a los 7 segundos en la Copa de Portugal",
-   "resumen": "El arquero español Fran Vieites cometió un increíble fallo y el Marítimo de la Primera División comenzó abajo en el marcador ante el elenco de segunda. Sin embargo, revirtió el partido y se impuso 4-1",
-   "enlace": "https://www.infobae.com/deportes/2026/12/17/quisieron-hacer-una-jugada-preparada-en-el-saque-pero-termino-en-un-papelon-el-insolito-gol-a-los-7-segundos-en-la-copa-de-portugal/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17T17:22:36.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/K7J2FKBJ25BATI4QNWOL3CD6TY.jpg?auth=2e6435a37f3c61a2cd8963809607b8366e320721586651910f9ffd07041a02d0&smart=true&width=1389&height=781",
-   "calor": 5.3
+   "deporte": "beisbol",
+   "titulo": "Gutiérrez pide disculpas a Urueta tras su reacción al ser removido",
+   "resumen": "El lanzador cubano Vladimir Gutiérrez ofreció disculpas públicas a su dirigente Luis Urueta , a sus compañeros de equipo y a la fanaticada luego del gesto de molestia que protagonizó el pasado…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido/3752731",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T17:42:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -204,18 +244,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T16:46:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2411972b81d.webp",
-   "calor": 13,
+   "calor": 12.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Más confianza de OKC en Aday Mara",
-   "resumen": "Aday Mara sigue dando pasos hacia delante en la NBA: ganando el duelo a Sabonis y todos los Kings y haciéndolo con más presencia en el poste bajo. Confían en él.",
-   "enlace": "https://as.com/baloncesto/nba/mas-confianza-de-okc-en-aday-mara-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T15:46:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:45:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -235,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -245,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -255,7 +285,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +295,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:57:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -275,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -285,7 +315,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -295,7 +325,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 2.2
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -326,16 +356,6 @@ window.DATOS = {
    "fecha": "2026-12-17T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El recital sin precedentes de Doncic para batir a Kobe Bryant: lo que hace es una absoluta locura",
-   "resumen": "El jugador de los Lakers anotó 31 puntos en el primer cuarto del partido ante los Timberwolves: acabó con 42 y la victoria.",
-   "enlace": "https://as.com/baloncesto/videos/el-recital-sin-precedentes-de-doncic-para-batir-a-kobe-bryant-lo-que-hace-es-una-absoluta-locura-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T07:41:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -472,16 +492,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Panam U10: RD avanza a semifinal en Panamá",
-   "resumen": "El zurdo Frankeli Spencer desde la lomita guió a la República Dominicana a obtener su boleto a la semifinal del XXV Campeonato Panamericano de Béisbol Sub-10 luego de vencer a Brasil en un encuentro…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/panam-u10-rd-avanza-a-semifinal-en-panama/3751735",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T19:49:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/panam-u10-rd--avanza-a-semifinal-en-panama-0f18762d-focus-min0.08-0.24-400-300.jpg",
-   "calor": 3.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Polémica por el nocaut de Imane Khelif, la boxeadora que generó un debate en los Juegos Olímpicos por su género: “Ira, tristeza e injusticia”",
    "resumen": "La boxeadora que dio de qué hablar tras ganar el oro en 2024 se impuso ante la francesa Elsa Hemat en un combate profesional",
@@ -489,16 +499,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Fanáticos creen importante el tope salarial en las Grandes Ligas, según sondeo",
-   "resumen": "La encuesta de Ipsos Sports consultó a más de 1.000 adultos de Estados Unidos, incluidos aproximadamente 300 aficionados al béisbol, poco después de que comenzara el cierre patronal.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/fanaticos-creen-importante-tope-salarial-grandes-ligas-sondeo_934010.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T18:15:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
    "calor": 1.5
   },
   {

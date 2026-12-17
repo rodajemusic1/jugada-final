@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T04:57:49.080Z",
+ "actualizado": "2026-12-17T05:54:35.362Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Más confianza de OKC en Aday Mara",
+   "resumen": "Aday Mara sigue dando pasos hacia delante en la NBA: ganando el duelo a Sabonis y todos los Kings y haciéndolo con más presencia en el poste bajo. Confían en él.",
+   "enlace": "https://as.com/baloncesto/nba/mas-confianza-de-okc-en-aday-mara-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T05:36:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Míchel: “No motivaré a mis jugadores hablándoles mal del Getafe”",
+   "resumen": "El entrenador del Ajax abre las puertas de su oficina en De Toekomst, la ciudad deportiva del gigante holandés, a AS para evaluar el proceso que lleva a cabo el club y valorar al Getafe.",
+   "enlace": "https://as.com/futbol/uefa/michel-no-motivare-a-mis-jugadores-hablandoles-mal-del-getafe-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T05:27:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GYJBANATNFGGBG4HOITGCNQ7UU.jpg?auth=fc57e40464aacdb687415b2265215c90c66db65531e597279c6f294bd8670cd6",
+   "calor": 7.3
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Albert: “¿Pedro Martínez? La vida son ciclos y este se acabó”",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7FDLP46RJNQVJG73QSEGB5JXM.jpg?auth=77a64ae0c8b7d7485613cfefe9f1b6c37b7b1322464d0e3921bb9d34d2802ceb",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T03:53:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VVLQGKYUZVGN5ASDBMZ6HSKRP4.jpg?auth=d67aa2464793d2b7d7823621c355e2966a8353309b9cdc1c286abae3dd58c3ff&smart=true&width=1920&height=1396",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -50,7 +70,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 12.6,
+   "calor": 12.1,
    "medios": 2
   },
   {
@@ -61,7 +81,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 12.6,
+   "calor": 12.1,
    "medios": 2
   },
   {
@@ -72,7 +92,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.3
+   "calor": 7.8
   },
   {
    "deporte": "futbol",
@@ -82,8 +102,29 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:29:55.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 12.3,
+   "calor": 11.8,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Licey vence a los Toros y regresan al segundo puesto",
+   "resumen": "Elier Hernández , Bryan Lavastida y Gustavo Núñez conectaron tres imparables cada uno y encabezaron otra gran noche ofensiva de los Tigres del Licey , que consiguieron su victoria número 24 de la…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto/3751918",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T01:13:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Congresistas quieren más explicaciones de proyecto del Quisqueya",
+   "resumen": "Los tiempos no van acorde al cronograma de los promotores para levantar un proyecto inmobiliario que incluya un nuevo parque de béisbol con standard Grandes Ligas en la parcela donde opera el Estadio…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya/3751787",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya-37e3111a-focus-0-0-400-300.jpg",
+   "calor": 7
   },
   {
    "deporte": "beisbol",
@@ -93,7 +134,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 11.1,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -104,7 +145,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -114,7 +155,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -124,7 +165,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T23:12:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
-   "calor": 8.6,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -135,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T23:04:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWS37ON7XZNG3M3IPMTUCOJ5ZM.jpg?auth=5dec0634e8a76f05167bda8bd8730977f3cb84febedc8b74e7514c14949220b8",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -145,7 +186,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 10.5,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -156,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T23:01:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 8.5,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -167,7 +208,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:58:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -177,7 +218,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -187,7 +228,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T22:36:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
-   "calor": 8.3,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -198,7 +239,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:29:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDFSWAPK5RGJDIOX2IVAMPF33E.jpeg?auth=2d39885dbda9201c24918190b17ba9f1dcc9c9a79a7be3669d3561db9629fb87",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -208,7 +249,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250469_225451_still.0000001.jpg",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -218,7 +259,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEZ3ASAL3FH2RHYPDW5YR3UQ2Y.jpg?auth=6d312b9d76263f53a457a1c16ded5275f157e46cdfcac6e441c383102ee1a572",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -228,7 +269,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:16:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -239,7 +280,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -249,7 +290,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T22:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -259,7 +300,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:07:26.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -269,7 +310,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2TQF76OGBKIPPBNYZPLMZ7EBI.jpg?auth=541355bfd2d76df177b92f4a8b397e59b2e59b6779fe150809df53dfbbc20b9f",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -279,17 +320,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Víctor Muñoz pone a Anfield en pie",
-   "resumen": "Iraola ganó a su exequipo, el Bournemouth, con más problemas de lo esperado después de que los suyos se pusieran 4-0 por delante a falta de media hora. Muñoz condujo al Liverpool a las semifinales de…",
-   "enlace": "https://as.com/futbol/internacional/munoz-devuelve-la-sonrisa-a-iraola-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:05:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250452_220727_still.0000001.jpg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -299,7 +330,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -309,7 +340,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -319,7 +350,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "boxeo",
@@ -329,7 +360,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -339,7 +370,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -349,7 +380,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 3.5
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -359,7 +390,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 7.3,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -370,7 +401,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T20:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/boxeo-paul-promete-que-va-a-destrozar-en-el-ring-al-frances-doumbe-5e469fea-focus-0.01-0.39-400-300.jpg",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -380,7 +411,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/panam-u10-rd--avanza-a-semifinal-en-panama-0f18762d-focus-min0.08-0.24-400-300.jpg",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -390,7 +421,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano-7036a848-focus-0.04-0.47-400-300.jpg",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "boxeo",
@@ -400,8 +431,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 10.3,
-   "medios": 3
+   "calor": 5.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -411,7 +442,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -421,7 +452,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 6.1,
+   "calor": 5.7,
    "medios": 2
   },
   {
@@ -432,17 +463,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 1.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La batalla de los clones",
-   "resumen": "El Madrid recibe al Valencia. Pedro Martínez, al que era su ayudante en el Valencia Basket la temporada pasada: Xavi Albert. Duelo de estilo en el Movistar Arena.",
-   "enlace": "https://as.com/opinion/la-batalla-de-los-clones-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T17:06:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -472,8 +493,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -497,39 +518,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Con jonrones de Marmolejos y Polanco, el Escogido remonta y supera Gigantes",
-   "resumen": "Tras el partido, los bicampeones nacionales mejoran su récord a 24-20, mientras que los cibaeños se colocan con 20-24",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/jonrones-marmolejos-polanco-escogido-remonta-supera-gigantes_933976.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T03:04:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Gregory Polanco siente que debió dar más en las Ligas Mayores",
-   "resumen": "Atribuye a las lesiones el no haber demostrado todo su talento en el béisbol de las Grandes Ligas.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/gregory-polanco-siente-debio-dar-mas-ligas-mayores_933973.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T02:24:27.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Tras la controversia por su género, Imane Khelif gana en su debut",
-   "resumen": "Más de dos años después de su título olímpico, la boxeadora argelina Imane Khelif regresó al ring en París con una victoria por detención del árbitro frente a la francesa Elsa Hemat , en su primer…",
-   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/15/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut/3750679",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-15T21:14:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/tras-la-controversia-por-su-genero-imane-khelif-gana-en-su-debut-778dd7b7-focus-0-0-400-300.jpg",
-   "calor": 3.5,
-   "medios": 3
-  },
-  {
    "deporte": "boxeo",
    "titulo": "La increíble pelea de boxeo en vivo entre Oscar Ruggeri y Federico Bulos: “El Cabezón es una bestia”",
    "resumen": "Como anticipo de la cuarta edición de Párense de Manos, Luquita Rodríguez y su equipo aparecieron en los estudios del programa F90 y le dieron el marco a un combate inesperado",
@@ -548,11 +536,61 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-13T15:14:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/13/6b1eab5b1504e.webp",
-   "calor": 7.5,
-   "medios": 4
+   "calor": 3.5,
+   "medios": 3
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910129",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T02:47Z",
+   "titulo": "Luka Doncic anota 42 y los Lakers vencen a los Timberwolves",
+   "entradilla": "Los Lakers derrotaron 121-118 a los Timberwolves el miércoles 16 de diciembre en el Target Center.",
+   "parrafos": [
+    "Por los Lakers, Luka Doncic fue el máximo anotador con 42 puntos y Walker Kessler capturó 12 rebotes.",
+    "El primer cuarto marcó la diferencia: los Lakers lo ganaron 49-30.",
+    "En los Timberwolves, Ayo Dosunmu fue el máximo anotador con 28 puntos y 10 rebotes y LaMelo Ball repartió 17 asistencias.",
+    "Los Lakers quedan con récord de 20-6; los Timberwolves, con 20-8."
+   ],
+   "marcador": {
+    "visita": "Lakers",
+    "vc": 121,
+    "local": "Timberwolves",
+    "lc": 118
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Lakers",
+      49,
+      18,
+      28,
+      26,
+      121
+     ],
+     [
+      "Timberwolves",
+      30,
+      27,
+      36,
+      25,
+      118
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910128",
    "tipo": "cronica",
@@ -3063,10 +3101,10 @@ window.DATOS = {
    "fecha": "2026-12-17T02:47Z",
    "local": "Timberwolves",
    "visita": "Lakers",
-   "lc": 112,
-   "vc": 114,
-   "vivo": true,
-   "estado": "3:57 - 4th"
+   "lc": 118,
+   "vc": 121,
+   "estado": "Final",
+   "cid": "c-nba-401910129"
   },
   {
    "deporte": "baloncesto",
@@ -3694,17 +3732,10 @@ window.DATOS = {
       ],
       [
        "Los Angeles Lakers",
-       19,
-       6,
-       ".760",
-       "2.5"
-      ],
-      [
-       "Minnesota Timberwolves",
        20,
-       7,
-       ".741",
-       "2.5"
+       6,
+       ".769",
+       "2"
       ],
       [
        "Houston Rockets",
@@ -3712,6 +3743,13 @@ window.DATOS = {
        7,
        ".741",
        "2.5"
+      ],
+      [
+       "Minnesota Timberwolves",
+       20,
+       8,
+       ".714",
+       "3"
       ],
       [
        "Memphis Grizzlies",

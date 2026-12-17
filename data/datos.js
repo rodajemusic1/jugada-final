@@ -1,16 +1,87 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T08:15:52.257Z",
+ "actualizado": "2026-12-17T09:58:45.521Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "En directo, El Bar: el Madrid quiere hacer los deberes en Ávila y Bakero cara a cara",
+   "resumen": "Sique Rodríguez, Lluis Flaquer y el resto de expertos de la Cadena SER analizan la actualidad del fútbol en ‘El Bar’, una producción en directo de SER Catalunya que se emite en las plataformas de La…",
+   "enlace": "https://as.com/futbol/videos/en-directo-el-bar-el-madrid-quiere-hacer-los-deberes-en-avila-y-bakero-cara-a-cara-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T09:54:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4IFC2ZEF5BAHPJZQ5FNOW7OZQA.png?auth=75934448f97d6cb490893ad11261610f9d69efa4cb16fe51fc2c3b8171b77bca",
+   "calor": 7.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
    "fuente": "AS",
-   "fecha": "2026-12-17T08:09:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MRPWFYVBO5JKNFRCMYVMCARSOM.jpg?auth=3a145becd6e89a91d02b52035563631e21b84cc9f239b0ce0c87ce8c1850c363",
+   "fecha": "2026-12-17T09:49:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barça versátil",
+   "resumen": "Trece de los 20 habituales de Flick se han desempeñado en varias posiciones durante la temporada. De Jong ha llegado a ser central y lateral; Gordon ha jugado en las tres posiciones de ataque y los…",
+   "enlace": "https://as.com/futbol/primera/el-barca-versatil-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T09:48:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AQTAI27WYFNAHF6GC3SQLM6RCI.jpg?auth=4f7bb8cd40b1842d0e90935d6dc2df3bf7156f207f2303643e7c076cd4702ef8",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Siempre nos llegan los roces del vestuario y nunca los besos",
+   "resumen": "Casos como el de Bordalás se cuentan con detalle y se repiten. Los de Fashanu, Kankto y Lejárraga se olvidan y no animan a que cunda el ejemplo.",
+   "enlace": "https://as.com/futbol/siempre-nos-llegan-los-roces-del-vestuario-y-nunca-los-besos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T09:45:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CTB24LIJB5A7BAKCVZX7X6HEBI.JPG?auth=d0f9ec458693068b789e664719b94a1950864dc17e167c2348a1fbdc9fcd37dc",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Abde, el hombre de los 50 millones",
+   "resumen": "El marroquí, cuyo valor de mercado se elevó en los últimos meses, es uno de los jugadores que más atractivo despierta de cara al mercado invernal.",
+   "enlace": "https://as.com/futbol/primera/abde-el-hombre-de-los-50-millones-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T09:27:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arnau torbellino Ortiz",
+   "resumen": "El catalán consigue sus cuatro primeros goles para Simeone en el mismo partido. Una exhibición, un refuerzo y la nota más positiva en el avance copero.",
+   "enlace": "https://as.com/futbol/copa_del_rey/arnau-torbellino-ortiz-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T09:19:03.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¡80M€ por Endrick!",
+   "resumen": "El club italiano quería un traspaso con una opción de recompra ventajosa para el Madrid. El jugador ya se hace a la idea de que se queda.",
+   "enlace": "https://as.com/futbol/primera/el-milan-ofrece-80m-por-endrick-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T08:58:43.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Cestero a Liberto: los canteranos que pueden jugar con el Real Madrid en la Copa del Rey frente al Ávila",
+   "resumen": "Mourinho recluta a seis para la expedición al Adolfo Suárez. Cestero, el único de ellos que sabe lo que es debutar con el primer equipo. Focos para Naasei, fichaje de este verano.",
+   "enlace": "https://as.com/futbol/de-cestero-a-liberto-los-canteranos-que-pueden-jugar-con-el-real-madrid-en-la-copa-del-rey-frente-al-avila-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T08:10:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UR25ZPLG2FH2PEVW755PROZFGE.jpeg?auth=9022c891f6b5c30e1b4e2a269eea4abe3ba2c2afa8745fe351c8770e5e856742",
+   "calor": 10.6,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 7.4
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -30,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:48:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
-   "calor": 11.3,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -41,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:46:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OUPMVH4BZBDS3HXU46GJZYG63Q.JPG?auth=6596ead553845556446b01bcb0102b79d909d772d420de1bc299a2c40194d335",
-   "calor": 7.3
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 7.2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -61,17 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:31:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EWHS6V6Z5JN7JEJTL5CLMBMUQ.jpg?auth=114424282607842f50fb0f40abb2714473e453b93384c8ffdd9f60369f0acf41",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brutal batalla campal entre ultras del Sant Andreu y Valencia: bengalas, lanzamiento de objetos, sillas volando...",
-   "resumen": "Ambos grupos de aficionados protagonizaron estas escenas antes de la disputa de la eliminatoria de Copa del Rey entre Sant Andreu y Valencia",
-   "enlace": "https://as.com/futbol/videos/brutal-batalla-campal-entre-ultras-del-sant-andreu-y-valencia-bengalas-lanzamiento-de-objetos-sillas-volando-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T07:23:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JUMTS54MWREC3ONWFNCZVC6WDU.png?auth=54bba47f8fddd08f897d916088c72820fae476e6fea34b53785378893ea0154b",
-   "calor": 7.1
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -91,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:41:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LZLHORZ3PBOQ7DP7L3D5S4I32I.jpg?auth=94729881cb2b6c896fba8d252dad673baa84f1a7ba2dae20d701413cba215fde",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -101,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:31:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +172,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 6.2
+   "calor": 5.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: En hits la Trilogía de Haina sin oposición",
+   "resumen": "\"La vida es tan hermosa que siempre nos da una nueva oportunidad\" Anónimo “ La Trilogía de Haina En lo que se define los tres acompañantes de las Estrellas Orientales , vamos al túnel del tiempo . La…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/17/lidom-en-hits-la-trilogia-de-haina-sin-oposicion/3751661",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T05:30:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -121,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:27:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GYJBANATNFGGBG4HOITGCNQ7UU.jpg?auth=fc57e40464aacdb687415b2265215c90c66db65531e597279c6f294bd8670cd6",
-   "calor": 6.1
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 5.7
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -141,7 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -151,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 5.4
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -161,7 +232,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T03:53:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VVLQGKYUZVGN5ASDBMZ6HSKRP4.jpg?auth=d67aa2464793d2b7d7823621c355e2966a8353309b9cdc1c286abae3dd58c3ff&smart=true&width=1920&height=1396",
-   "calor": 5.3
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -171,7 +242,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 11,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -182,7 +253,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 11,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -193,18 +264,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "República Dominicana lidera el medallero del Championship Open Season 2026-2027 de esgrima",
-   "resumen": "La delegación de República Dominicana encabezó el medallero general al conquistar 14 preseas —tres de oro, cinco de plata y seis de bronce—",
-   "enlace": "https://listindiario.com/el-deporte/20261216/republica-dominicana-lidera-medallero-championship-open-season-2026-2027-esgrima_934079.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T02:29:55.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 10.6,
-   "medios": 2
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -214,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
-   "calor": 10,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -225,7 +285,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya-37e3111a-focus-0-0-400-300.jpg",
-   "calor": 5.9
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -235,7 +295,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 9.5,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -246,7 +306,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 5.4
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -256,28 +316,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La grave acusación de un trabajador de la liga saudita a Cristiano Ronaldo y el video de la polémica: “No me lo esperaba de él”",
-   "resumen": "El capitán del Al Nassr quedó envuelto en una controversia luego de que se difundiera un registro en el que se burla de un empleado del operativo de seguridad previo al partido ante el Al Fayha",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/la-grave-acusacion-de-un-trabajador-de-la-liga-saudita-a-cristiano-ronaldo-y-el-video-de-la-polemica-no-me-lo-esperaba-de-el/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T23:12:02.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
-   "calor": 7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas...",
-   "resumen": "El técnico dará minutos a muchos no habituales en el debut en la Copa, aunque siempre dentro de la primera plantilla. Tras la visita a Coruña, el Madrid volverá al trabajo el 30 y el 31 recibirá a…",
-   "enlace": "https://as.com/futbol/primera/el-plan-navideno-de-mou-rotaciones-en-avila-paron-de-9-dias-puertas-abiertas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T23:04:50.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
-   "calor": 2.9
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -287,38 +326,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 8.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Simeone: “Arnau tiene gol, ojalá que también en Champions y Liga”",
-   "resumen": "El entrenador del Atlético atendió a los medios desde el césped de A Lomba para valorar el triunfo en Copa. El catalán hizo cuatro goles.",
-   "enlace": "https://as.com/futbol/copa_del_rey/simeone-arnau-tiene-gol-ojala-que-tambien-en-champions-y-liga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:58:39.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
-   "calor": 2.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Athletico Paranaense, revelación desde la base",
-   "resumen": "El cuadro de Curitiba fortalece la formación de talento para abastecer al equipo profesional, gran sorpresa a lo largo del 2026.",
-   "enlace": "https://as.com/futbol/internacional/athletico-paranaense-revelacion-desde-la-base-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:42:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
-   "calor": 2.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Salto y cabezazo preciso: el tanto del Cuti Romero que abrió la goleada del Atlético de Madrid en su debut por la Copa del Rey",
-   "resumen": "El Colchonero se impuso por 5-0 ante el Arosa y el defensor argentino fue el autor del primer grito",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/salto-y-cabezazo-preciso-el-tanto-del-cuti-romero-que-abrio-la-goleada-del-atletico-de-madrid-en-su-debut-por-la-copa-del-rey/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T22:36:50.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
-   "calor": 6.7,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -329,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 2.5
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -339,7 +347,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T22:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 2.5
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -349,7 +357,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 2.4
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -359,7 +367,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 2.3
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -369,7 +377,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 2.1
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -379,7 +387,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -389,7 +397,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -399,7 +407,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -409,7 +417,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -419,7 +427,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T20:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/boxeo-paul-promete-que-va-a-destrozar-en-el-ring-al-frances-doumbe-5e469fea-focus-0.01-0.39-400-300.jpg",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -503,17 +511,6 @@ window.DATOS = {
    "fecha": "2026-12-16T05:00:00.000Z",
    "imagen": null,
    "calor": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Florial y Feliz lideran ofensiva, Licey se impone a los Toros en La Romana",
-   "resumen": "Estevan Florial encabezó la ofensiva azul al batear de 4-4 con tres carreras impulsadas y tres bases robadas, mientras que Angel Feliz conectó de 5-3 con dos dobles y dos remolcadas.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/florial-feliz-lideran-ofensiva-licey-impone-toros-romana_933977.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T03:14:43.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",

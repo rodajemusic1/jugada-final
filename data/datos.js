@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T11:51:56.702Z",
+ "actualizado": "2026-12-17T13:06:51.411Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Histórico cambio en la NBA: sumaría un equipo en Las Vegas y el retorno de Seattle SuperSonics en una millonaria operación",
+   "resumen": "La liga estadounidense pasaría de 30 a 32 franquicias en la temporada 2029-2030",
+   "enlace": "https://www.infobae.com/deportes/2026/12/17/historico-cambio-en-la-nba-sumaria-un-equipo-en-las-vegas-y-el-retorno-de-seattle-supersonics-en-una-millonaria-operacion/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17T12:53:46.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
+   "resumen": "El conjunto azulgrana continúa con el objetivo de reforzar la delantera con un jugador de renombre de cara a la temporada 2027",
+   "enlace": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17T12:29:39.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/BFP2N7SFUNF53NORTCRTJDCG7M.jpg?auth=035efa2a732ec5e0edaa1f1794bd639ff86ee060fb0829bd67282303ba8986ff&smart=true&width=1920&height=1080",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Oubre anota 33, los Pacers aplastan a Warriors sin Curry y Lendeborg marca 15",
+   "resumen": "Los Pacers cometieron 20 pérdidas de balón y capturaron apenas cuatro rebotes ofensivos, pero Oubre cargó con el equipo al acertar 12 de 18 tiros de campo.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261217/oubre-anota-33-pacers-aplastan-warriors-curry-lendeborg-marca-15_934099.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T11:57:03.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
+   "calor": 6.9
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Brunson brilla, Towns extiende racha de doble dobles y los Knicks vencen a Pelicans",
@@ -10,7 +41,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 9.4
+   "calor": 8.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brutal tangana en Italia: tuvieron que intervenir los dos equipos al completo para separar",
+   "resumen": "McTominay y Viery tuvieron sus más y sus menos en el encuentro entre Nápoles y Fiorentina. Ambos fueron expulsados por conducta antideportiva justo antes de la prórroga.",
+   "enlace": "https://as.com/futbol/videos/brutal-tangana-en-italia-tuvieron-que-intervenir-los-dos-equipos-al-completo-para-separar-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T11:37:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PWRPB4K7IZD6ZHB6YDS2E7TCKY.png?auth=7f0c1c037cbac71fb43d3a0cfa0b9f4138eb5e15ae0a497f7905a8ab32c4ee98",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -19,19 +60,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/nick-smith-agota-la-paciencia-del-real-madrid-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 11.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Haaland se disfraza de Papá Noel para sorprender a un fan del United: la secuencia es enternecedora",
-   "resumen": "El jugador del Manchester City sorprendió a un joven aficionado del Manchester United, dejando una escena memorable.",
-   "enlace": "https://as.com/futbol/videos/haaland-se-disfraza-de-papa-noel-para-sorprender-a-un-fan-del-united-la-secuencia-es-enternecedora-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T11:13:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/53VBPZ5CM5A65CPEK6R7TFDUNU.png?auth=a25f018bfe07bebf6c984df6745f56b42276c9af8966803f460655955d0a52a9",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -41,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:10:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -51,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:08:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZI2R2ZFW27DXXGVCQ4TTDIIZ4.jpg?auth=0c02c9439a945b6fa67f451e407550f324228ef26986d25772c546139a91bb7e",
-   "calor": 7.1
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -61,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:54:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NWTFGH2ALBCRXMH4Y7J5CXGGUQ.jpg?auth=4667716aa10cee6ea31a31c4f51000fddfd1a1e5a4d86970c7f507af05c59c57",
-   "calor": 7
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -71,8 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:52:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 11,
-   "medios": 2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -82,8 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:40:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JGLTP3JXWNE3NGMPZEPVPNKN4M.JPG?auth=9a432516928f066c28f6907fc2e3192f03655abdb1d8d04e887bc4a390701b9e",
-   "calor": 10.9,
-   "medios": 2
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -93,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:35:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261210/1248045_121404_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -103,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:30:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6MXTLVJZTBJPHHD3RMDXWCTXEY.jpg?auth=1a2b282ac2bdbe8958886531e752303fac77fa19ff53bcad4d14bff6666bae43",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -113,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AQTAI27WYFNAHF6GC3SQLM6RCI.jpg?auth=4f7bb8cd40b1842d0e90935d6dc2df3bf7156f207f2303643e7c076cd4702ef8",
-   "calor": 6.5
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -123,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:45:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CTB24LIJB5A7BAKCVZX7X6HEBI.JPG?auth=d0f9ec458693068b789e664719b94a1950864dc17e167c2348a1fbdc9fcd37dc",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -133,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:41:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2LHPVVUPFPJVCQU46UNLZDOHI.jpg?auth=05da85b199f0d0fbdfd1a262c16d5c803756c55f60ea960e5f4a484eb4f54193",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -143,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:27:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -153,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:19:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -163,17 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T08:58:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "PSG volvió a conquistar el mundo: bicampeón de la Intercontinental",
-   "resumen": "El equipo de Luis Enrique se impuso en la final disputada en Doha con goles de Ferran y Quentin Ndjantou. Así, el conjunto parisino revalidó el título conseguido en 2025 ante Flamengo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17640695/psg-vs-mamelodi-sundowns-en-vivo-final-copa-intercontinental",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T08:41:34.000Z",
-   "imagen": null,
-   "calor": 4.4
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -183,8 +201,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T08:10:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/J6MPNWPZTVFHBDTQ5QUJ7GK3N4.jpg?auth=ff5c117fed9cb68181ec5715d9855e7cc8f3504bc3df8409a00361e3e03d61ea",
-   "calor": 13.7,
-   "medios": 3
+   "calor": 9,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Yaxel Lendeborg y 12 frases de las madres dominicanas",
+   "resumen": "Puedes salir de casa , independizarte, vivir en Estados Unidos y hasta convertirte en una estrella del baloncesto profesional. Pero, si eres hijo de una madre dominicana , probablemente todavía tengas…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/17/yaxel-lendeborg-y-12-frases-de-las-madres-dominicanas/3752112",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T08:08:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-min0.01-0.28-400-300.jpg",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -194,7 +222,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 5.6
+   "calor": 4.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El rompecabezas del poder: Sevilla-Celta; Tebas; Atlético-Madrid y el fair play",
+   "resumen": "El presidente del Sevilla ya ha presentado su candidatura para suceder a Gil Marín en LaLiga; la presidenta del Celta ultima la suya.",
+   "enlace": "https://as.com/futbol/primera/el-rompecabezas-del-poder-sevilla-celta-tebas-atletico-madrid-y-el-fair-play-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T07:48:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
+   "calor": 8.9,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Toros serán clave para Gigantes y Águilas",
+   "resumen": "Los Toros del Este quedaron eliminados de la contienda por la clasificación al round robin , pero tendrán un papel determinante en la lucha que libran los Gigantes del Cibao y las Águilas Cibaeñas por…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-toros-seran-clave-para-gigantes-y-aguilas/3752087",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T07:44:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -204,28 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 5.4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T06:54:01.000Z",
-   "imagen": null,
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Huijsen, baja en Copa del Rey",
-   "resumen": "Huijsen sufrió una lesión en la rodilla derecha que lo deja fuera del duelo ante Real Ávila en Copa del Rey.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17647113/real-madrid-copa-del-rey-huijsen-lesion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T06:54:01.000Z",
-   "imagen": null,
-   "calor": 11.5,
-   "medios": 3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -235,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 5
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -245,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 4.4
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -255,7 +283,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +293,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 3.9
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -275,7 +303,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -285,58 +313,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 3.6
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Celtics sufren pero ligan su séptimo triunfo",
-   "resumen": "Los flamantes campeones de la NBA Cup derrotaron a Wizards por segunda vez en tres días.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910117/wizards-celtics",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T04:01:53.000Z",
-   "imagen": null,
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Ránking NBA: George, Davis y las mejores nuevas adhesiones",
-   "resumen": "¿Qué fichajes realizados durante el receso entre temporadas están teniendo mayor impacto en la NBA?",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17640699/nba-lebron-giannis-lamelo-novatos-top-incorporaciones",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T04:01:53.000Z",
-   "imagen": null,
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA otorgaría franquicias en Las Vegas y Seattle",
-   "resumen": "Se espera que la NBA adjudique los equipos de expansión de Las Vegas y a Seattle tras una reunón virtual de la Junta de Gobernadores.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648136/expansion-las-vegas-seattle",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T03:56:31.000Z",
-   "imagen": null,
-   "calor": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Todo lo que sabemos sobre la expansión en Las Vegas y Seattle, además de los próximos movimientos",
-   "resumen": "Por primera vez desde la temporada 2004-05, la NBA se expande. Liga ha seleccionado a grupos propietarios en Las Vegas y Seattle.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17648740/expansion-las-vegas-seattle",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T03:56:31.000Z",
-   "imagen": null,
-   "calor": 6,
-   "medios": 2
+   "calor": 3
   },
   {
    "deporte": "beisbol",
    "titulo": "Licey elimina a los Toros y sube al segundo lugar en la tabla de posiciones",
-   "resumen": "Los Tigres del Licey derrotaron 9-5 a los Toros del Este para de esa manera eliminar matemáticamente al conjunto romanense de la contienda p",
+   "resumen": "Tigres del Licey derrotaron 9-5 a los Toros del Este para de esa manera eliminar matemáticamente al conjunto romanense",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/licey-elimina-toros-sube-segundo-lugar-tabla-posiciones_934092.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 9.2,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -347,18 +334,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 9.2,
+   "calor": 8.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Peloteros de MLB jugarían en Liga Mexicana de Béisbol",
-   "resumen": "Si cierre patronal de Grandes Ligas se alarga hasta marzo, jugadores de roster de 40 y agentes libres pueden firmar en Liga Mexicana de Béisbol.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17645287/peloteros-mlb-jugarian-liga-mexicana-de-beisbol-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T03:02:18.000Z",
-   "imagen": null,
-   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -368,7 +345,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.8
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -378,7 +355,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -389,7 +366,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya-37e3111a-focus-0-0-400-300.jpg",
-   "calor": 4.1
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -399,7 +376,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -410,7 +387,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -434,17 +411,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "CONCACAF tendrá hasta siete plazas para el Mundial 2030",
-   "resumen": "FIFA anunció que la confederación donde se encuentra México tendrá seis plazas directas a la próxima Copa del Mundo y una más se podría sumar a través del repechaje",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/16279797/mundial-2030-concacaf-mexico-anuncia-tendra-seis-siete-plazas-directas-repechaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-16T22:18:35.000Z",
-   "imagen": null,
-   "calor": 12,
-   "medios": 4
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Sekulic: “Fue un partido muy extraño y difícil de jugar”",
    "resumen": "El técnico azulgrana lamentó los errores ofensivos y reconoció que su equipo estuvo más nervioso durante la segunda mitad del encuentro.",
@@ -465,6 +431,16 @@ window.DATOS = {
    "calor": 1.5
   },
   {
+   "deporte": "baloncesto",
+   "titulo": "Van Beck rescata al Tenerife en Roma",
+   "resumen": "La Laguna perdía por 11, pero el escolta anotó 13 puntos en la recta final para darle el noveno triunfo europeo a su equipo.",
+   "enlace": "https://as.com/baloncesto/eurocup/van-beck-rescata-al-tenerife-en-roma-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-16T22:04:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
+   "calor": 1.5
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Le volaron la peluca en pleno combate, su rival y el árbitro se rieron, perdió y dejó escapar un premio de miles de dólares",
    "resumen": "El protagonista fue Tommy Lee, un influencer que se dedica al boxeo y sufrió una serie de infortunios en una velada a beneficio",
@@ -482,8 +458,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -524,8 +499,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -4354,72 +4328,72 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      21,
-      35.857143,
-      6.7619047,
-      7.857143,
-      1.9047619,
-      0.5714286
+      22,
+      36.136364,
+      6.6363635,
+      7.681818,
+      1.8181819,
+      0.54545456
      ],
      [
       "Victor Wembanyama",
       "Spurs",
-      25,
-      32.44,
-      12.36,
-      3.16,
-      1.48,
-      3.52
+      26,
+      32.192307,
+      12.538462,
+      3.1538463,
+      1.3846154,
+      3.6923077
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      24,
-      31.333334,
-      4.2083335,
-      5.2083335,
-      0.8333333,
-      0.8333333
+      25,
+      31.16,
+      4.24,
+      5.2,
+      0.84,
+      0.8
      ],
      [
       "Scottie Barnes",
       "Raptors",
-      19,
-      28.736841,
-      6.9473686,
-      5.6842103,
-      1.6315789,
-      1.1578947
+      20,
+      28.05,
+      6.8,
+      5.55,
+      1.55,
+      1.15
      ],
      [
       "Giannis Antetokounmpo",
       "Heat",
-      23,
-      27.869566,
-      12.652174,
-      5.4347825,
-      0.95652175,
-      1.173913
+      24,
+      27.208334,
+      12.958333,
+      5.3333335,
+      0.9583333,
+      1.2083334
      ],
      [
       "Jayson Tatum",
       "Celtics",
-      23,
-      26.73913,
-      7.173913,
-      6.869565,
-      0.95652175,
-      0.65217394
+      24,
+      27.125,
+      7.1666665,
+      6.8333335,
+      1,
+      0.625
      ],
      [
       "Cooper Flagg",
       "Mavericks",
-      23,
-      25.652174,
-      6.5652175,
-      7.2173915,
-      2.1304348,
-      0.9130435
+      24,
+      26.041666,
+      6.5833335,
+      7.4583335,
+      2.2083333,
+      0.9166667
      ],
      [
       "Jamal Murray",
@@ -4432,74 +4406,74 @@ window.DATOS = {
       1
      ],
      [
-      "Darius Acuff Jr.",
-      "Kings",
-      24,
-      25.541666,
-      3.7083333,
-      6.8333335,
-      0.8333333,
-      0.25
-     ],
-     [
-      "Donovan Mitchell",
-      "Cavaliers",
-      25,
-      25.52,
-      4.52,
-      5.2,
-      1.6,
-      0.44
-     ],
-     [
-      "Jalen Brunson",
-      "Knicks",
+      "Devin Booker",
+      "Suns",
       26,
-      25.26923,
-      3,
-      5.8846154,
-      0.84615386,
-      0.30769232
+      25.384615,
+      2.6538463,
+      5,
+      1.0384616,
+      0.23076923
      ],
      [
       "Austin Reaves",
       "Lakers",
-      19,
-      24.842106,
-      3.7368422,
-      4.9473686,
-      1.1052631,
-      0.21052632
+      20,
+      25.35,
+      4.05,
+      4.9,
+      1.05,
+      0.2
      ],
      [
-      "Devin Booker",
-      "Suns",
+      "Jalen Brunson",
+      "Knicks",
+      27,
+      25.25926,
+      2.925926,
+      6.111111,
+      0.8148148,
+      0.2962963
+     ],
+     [
+      "Donovan Mitchell",
+      "Cavaliers",
+      26,
+      25.23077,
+      4.4615383,
+      5.269231,
+      1.5769231,
+      0.42307693
+     ],
+     [
+      "Darius Acuff Jr.",
+      "Kings",
       25,
-      24.8,
-      2.6,
-      5.04,
-      1,
-      0.24
+      24.92,
+      3.68,
+      6.84,
+      0.84,
+      0.28
+     ],
+     [
+      "Anthony Davis",
+      "Wizards",
+      24,
+      24.75,
+      11.208333,
+      2.5416667,
+      1.1666666,
+      1.4583334
      ],
      [
       "Franz Wagner",
       "Magic",
       23,
       24.695652,
-      6.7391305,
+      6.7826085,
       7.695652,
       1.0869565,
       0.39130434
-     ],
-     [
-      "Anthony Davis",
-      "Wizards",
-      23,
-      24.47826,
-      10.869565,
-      2.5217392,
-      1.173913,
-      1.4782609
      ]
     ]
    }

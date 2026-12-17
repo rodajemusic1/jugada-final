@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T23:45:16.352Z",
+ "actualizado": "2026-12-17T01:14:33.171Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T23:12:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T23:04:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWS37ON7XZNG3M3IPMTUCOJ5ZM.jpg?auth=5dec0634e8a76f05167bda8bd8730977f3cb84febedc8b74e7514c14949220b8",
-   "calor": 7.2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T23:01:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 11.1,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -41,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:58:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -51,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -61,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T22:36:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
-   "calor": 10.9,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -72,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:29:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDFSWAPK5RGJDIOX2IVAMPF33E.jpeg?auth=2d39885dbda9201c24918190b17ba9f1dcc9c9a79a7be3669d3561db9629fb87",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -82,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250469_225451_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -92,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEZ3ASAL3FH2RHYPDW5YR3UQ2Y.jpg?auth=6d312b9d76263f53a457a1c16ded5275f157e46cdfcac6e441c383102ee1a572",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:16:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -122,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:11:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WW3EMVKBXVNMHD5IJHB3KFA2LA.jpg?auth=459f1d8f6134d31c5ca5e6ae896009e8a1dcb4e8ac9cdf7b2eec9fb7a63f83bb",
-   "calor": 10.7,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -133,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:07:26.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -143,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2TQF76OGBKIPPBNYZPLMZ7EBI.jpg?auth=541355bfd2d76df177b92f4a8b397e59b2e59b6779fe150809df53dfbbc20b9f",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -153,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:06:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -163,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:05:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250452_220727_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -173,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -183,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:01:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OEYN63S3O5M2ZMTELR5MVFUG5I.jpg?auth=31dbf6a0f30f977c7af8e0a1e8aa4f7399352a8ee92336ff8e3ed171020889e4",
-   "calor": 6.6
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -193,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:59:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b2308cce88f1.webp",
-   "calor": 6.6
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 6.4
+   "calor": 5.6
   },
   {
    "deporte": "boxeo",
@@ -223,7 +223,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 6.3
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 6.2
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +243,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -253,8 +253,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 9.9,
+   "calor": 9.2,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Panam U10: RD avanza a semifinal en Panamá",
+   "resumen": "El zurdo Frankeli Spencer desde la lomita guió a la República Dominicana a obtener su boleto a la semifinal del XXV Campeonato Panamericano de Béisbol Sub-10 luego de vencer a Brasil en un encuentro…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/panam-u10-rd-avanza-a-semifinal-en-panama/3751735",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-16T19:49:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/panam-u10-rd--avanza-a-semifinal-en-panama-0f18762d-focus-min0.08-0.24-400-300.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -264,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T19:28:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJBNRELC5BIA5LK3ODRV2PRAPQ.jpg?auth=48ad7d48a5737b34d3c1b1d8bda93651b234e2710d32ae46216ea885b21fa000",
-   "calor": 5.4
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -274,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano-7036a848-focus-0.04-0.47-400-300.jpg",
-   "calor": 5.3
+   "calor": 4.5
   },
   {
    "deporte": "boxeo",
@@ -284,7 +294,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 12.9,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -295,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 4.9
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -305,7 +315,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 8.8,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -316,7 +326,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T17:55:13.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d01b63832.webp",
-   "calor": 12.6,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -327,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 4.4
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -337,7 +347,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T17:06:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BDO4ADRPX5IG3I42GFPYZBI25A.jpg?auth=ed910452592446f340bbb96886bae9f3ba3156dfae157883bc26357884c02021",
-   "calor": 4.2
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -347,7 +357,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T15:26:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPAWLOHGBVLVLHXYXJHEYZ6VIE.jpg?auth=56d9764c8303d0ee595918cf100443e761611ca8616f0f23195a70848aab8a15",
-   "calor": 3.3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -357,7 +367,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T14:47:35.000Z",
    "imagen": "https://www.youtube.com/watch?v=TnnSu2E7fIU",
-   "calor": 3
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -503,16 +513,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-15T23:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/25/lidom-marco-luciano-dejo-en-el-terreno-a-los-gigantes-del-cibao-dfaaf839-focus-0.11-0.28-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Escogido realiza acto de entrega de anillos de campeones de la pasada campaña",
-   "resumen": "La sortija correspondiente a la corona 18 de los bicampeones nacionales fue recibida por directivos, peloteros, coaches y colaboradores en general del Escogido Baseball Club.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/escogido-realiza-acto-entrega-anillos-campeones-pasada-campana_933931.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T22:22:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg",
    "calor": 3.5
   },
   {
@@ -2247,10 +2247,10 @@ window.DATOS = {
    "fecha": "2026-12-16T23:00:00Z",
    "local": "Gigantes del Cibao",
    "visita": "Leones del Escogido",
-   "lc": 2,
-   "vc": 0,
+   "lc": 10,
+   "vc": 3,
    "vivo": true,
-   "estado": "Baja 2ª"
+   "estado": "Alta 6ª"
   },
   {
    "deporte": "beisbol",
@@ -2258,10 +2258,10 @@ window.DATOS = {
    "fecha": "2026-12-16T23:30:00Z",
    "local": "Estrellas Orientales",
    "visita": "Águilas Cibaeñas",
-   "lc": 0,
-   "vc": 0,
+   "lc": 1,
+   "vc": 1,
    "vivo": true,
-   "estado": "Mitad 1ª"
+   "estado": "Fin 5ª"
   },
   {
    "deporte": "beisbol",
@@ -2269,10 +2269,131 @@ window.DATOS = {
    "fecha": "2026-12-16T23:30:00Z",
    "local": "Tigres del Licey",
    "visita": "Toros del Este",
-   "lc": 0,
-   "vc": 0,
+   "lc": 5,
+   "vc": 2,
    "vivo": true,
-   "estado": "Alta 1ª"
+   "estado": "Alta 5ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Celtics",
+   "visita": "Wizards",
+   "lc": 57,
+   "vc": 53,
+   "vivo": true,
+   "estado": "4:05 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Hornets",
+   "visita": "Clippers",
+   "lc": 48,
+   "vc": 47,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Pistons",
+   "visita": "Suns",
+   "lc": 45,
+   "vc": 62,
+   "vivo": true,
+   "estado": "55.0 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Pacers",
+   "visita": "Warriors",
+   "lc": 63,
+   "vc": 53,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:00Z",
+   "local": "Magic",
+   "visita": "Cavaliers",
+   "lc": 43,
+   "vc": 61,
+   "vivo": true,
+   "estado": "35.4 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:30Z",
+   "local": "Nets",
+   "visita": "Mavericks",
+   "lc": 30,
+   "vc": 37,
+   "vivo": true,
+   "estado": "8:06 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T00:30Z",
+   "local": "Raptors",
+   "visita": "Spurs",
+   "lc": 28,
+   "vc": 23,
+   "vivo": true,
+   "estado": "11:09 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Bulls",
+   "visita": "Jazz",
+   "lc": 5,
+   "vc": 5,
+   "vivo": true,
+   "estado": "10:10 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Grizzlies",
+   "visita": "Heat",
+   "lc": 6,
+   "vc": 3,
+   "vivo": true,
+   "estado": "9:43 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Pelicans",
+   "visita": "Knicks",
+   "lc": 13,
+   "vc": 8,
+   "vivo": true,
+   "estado": "8:53 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-17T01:00Z",
+   "local": "Thunder",
+   "visita": "Kings",
+   "lc": 9,
+   "vc": 8,
+   "vivo": true,
+   "estado": "8:35 - 1st"
   },
   {
    "deporte": "baloncesto",
@@ -2416,116 +2537,6 @@ window.DATOS = {
    "vc": 2,
    "estado": "Final",
    "cid": "c-laliga-401882776"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T00:00Z",
-   "local": "Celtics",
-   "visita": "Wizards",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T00:00Z",
-   "local": "Hornets",
-   "visita": "Clippers",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T00:00Z",
-   "local": "Pistons",
-   "visita": "Suns",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T00:00Z",
-   "local": "Pacers",
-   "visita": "Warriors",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T00:00Z",
-   "local": "Magic",
-   "visita": "Cavaliers",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T00:30Z",
-   "local": "Nets",
-   "visita": "Mavericks",
-   "lc": null,
-   "vc": null,
-   "estado": "8:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T00:30Z",
-   "local": "Raptors",
-   "visita": "Spurs",
-   "lc": null,
-   "vc": null,
-   "estado": "8:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Bulls",
-   "visita": "Jazz",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Grizzlies",
-   "visita": "Heat",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Pelicans",
-   "visita": "Knicks",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-17T01:00Z",
-   "local": "Thunder",
-   "visita": "Kings",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",

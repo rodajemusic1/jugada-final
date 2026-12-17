@@ -1,15 +1,25 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T20:51:55.221Z",
+ "actualizado": "2026-12-17T21:51:03.648Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Real Madrid - Valencia Basket, en directo: jornada 18 de la Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la jornada 18 de la Euroliga de baloncesto entre el Real Madrid y el Valencia; hoy, a las 20:45, en As.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T21:46:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E34ZG37XBREXFMSFQ5XTPO6X4Y.jpg?auth=5f5fb27e5a1c97cf7025741eb9585df9703b3d9947c10985edfe720403526626",
+   "calor": 7.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Ajax - Getafe, en directo: Conference League hoy en vivo",
    "resumen": "Siga en vivo y en directo el Ajax - Getafe, encuentro correspondiente a la jornada 6 de la fase liga de la Conference League, que se disputa hoy a partir de las 21:00.",
    "enlace": "https://as.com/futbol/ajax-getafe-en-directo-conference-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T20:51:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZBLBMXWARNXNJ3KQX23YB4YJE.jpg?auth=b755885dcf7edb2eedb951dbaa59597181d5c36efbafe30c88fb2d38f8bf5a86",
+   "fecha": "2026-12-17T21:46:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2VPXSCK4SFOPXHSMYPZQ36PK2Q.jpg?auth=43d1b045388436f4e026780d8cabb2120cfa09fb25a1d1e5a9cf91f606f193bd",
    "calor": 7.5
   },
   {
@@ -18,20 +28,10 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T20:51:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3W6YX4MKVIQXCSFBVA7K6Q34M.jpg?auth=5ad44263b1fe853bf4ae0a020f99b99373b3e73204a43b7d8af63bfa6cfbc8d6",
-   "calor": 11.5,
+   "fecha": "2026-12-17T21:44:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GSBVGH2YJVI5ZP7TCY2YU3GPBM.jpg?auth=8d1918a840a6d80bb4aeb016c601bb875f1555067ba35ae8927adbf2aa236461",
+   "calor": 11.4,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Andorra 1 (1) - 1 (3) Tenerife: resumen, goles y resultado",
-   "resumen": "Gomis igualó el gol inicial de Rijkhoff y se decidió en los penaltis, donde emergió Gabri De Vuyst parando tres penaltis. Celebración en memoria de Jesús de Miguel.",
-   "enlace": "https://as.com/futbol/copa_del_rey/andorra-tenerife-en-directo-copa-del-rey-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T20:50:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6SMDOM75ET7EAITMJPQHRFZI.jpg?auth=4d4e8836504a1075fe040df9e9d4b09f012b22d9bd94259820f664c2ff9f7ee5",
-   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -39,9 +39,9 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/copa_del_rey/granada-athletic-club-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T20:50:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PQBL2L4JIZNDVJSJICS7S5LAPY.jpg?auth=9025acf7441f93e04dbb53785ad24838079c0e844b730bfe34d2110596730c33",
-   "calor": 7.5
+   "fecha": "2026-12-17T21:42:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XMBEYAA2SFPM7OCOUKCJIBZ3IE.jpg?auth=20a80797e01f6cfe2aaa8a9b59f65962eafde3eb0e9c659a9d1d47996834fd8e",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -49,9 +49,50 @@ window.DATOS = {
    "resumen": "Sigue, en directo, todas las polémicas, reacciones y análisis que deriven de este partido de Copa del Rey que mide al Real Ávila y al Real Madrid, en AS.",
    "enlace": "https://as.com/futbol/copa_del_rey/polemica-analisis-y-reacciones-del-real-avila-real-madrid-de-laliga-ea-sports-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-17T20:49:48.000Z",
+   "fecha": "2026-12-17T21:40:45.000Z",
    "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
-   "calor": 7.5
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Cádiz vs Real Sporting, 1/16 de final Copa del Rey 24-25",
+   "resumen": "Fue necesario llegar a la prórroga para que el Sporting consiguiese su clasificación a octavos de final. A pesar del 1-1 en el tiempo reglamentario, equipo rojiblanco acabó ganando con dos goles de…",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-cadiz-vs-real-sporting-116-de-final-copa-del-rey-24-25-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T21:34:23.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250895_212812_still.0000001.jpg",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T21:05:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
+   "calor": 7.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Múltiples premios de JMV en LIDOM",
+   "resumen": "Ronny Simon inicia la actividad de hoy de la Liga Dominicana como el líder en promedio de bateo (.346), OBP (.453), Slugging (.556), OPS (1.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/multiples-premios-jmv-lidom_934159.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T20:58:27.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": 9.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Vuyst catapulta al Tenerife hacia los octavos de final",
+   "resumen": "El portero del Tenerife, héroe al detener tres penaltis al Andorra en la tanda definitiva. En el partido, Gomis, en la segunda mitad, igualó el 1-0 que logró Rijkhoff en el minuto 10′.",
+   "enlace": "https://as.com/futbol/copa_del_rey/de-vuyst-catapulta-al-tenerife-hacia-los-octavos-de-final-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T20:56:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCC2MSVXX5CRZEUOLMSJJEUCZY.jpg?auth=7625850392ca507ab0db2d38fc6109e71901992d09e32a942ca258a7dd04a3bd",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -61,28 +102,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T20:48:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DELXN7ENWZHK7NBDMVCJEWCO54.jpg?auth=da923f3d51720e2a637a5adb7f48a123ec5e41e630101f83337329bcb507e09e&smart=true&width=1280&height=720",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Real Madrid - Valencia Basket, en directo: jornada 18 de la Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la jornada 18 de la Euroliga de baloncesto entre el Real Madrid y el Valencia; hoy, a las 20:45, en As.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T20:45:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KTAB3SS2NZOQ3MVLW3DLDNFIRM.jpg?auth=590fb424b305eb5d3fa521c59d41607deaf565433e85b1ca15ea7b4e713ae3b4",
-   "calor": 7.4
   },
   {
    "deporte": "futbol",
    "titulo": "Gelabert y Casas resucitan al Sporting y le mandan a octavos",
-   "resumen": "Ambos jugadores lideraron la remontada de los de Lacarmón, en la prórroga. La expulsión de Borja Vázquez acabó con las opciones del Cádiz.",
+   "resumen": "Ambos jugadores lideraron la remontada de los de Larcarmón, en la prórroga. La expulsión de Borja Vázquez acabó con las opciones del Cádiz.",
    "enlace": "https://as.com/futbol/gelabert-y-casas-resucitan-al-sporting-y-le-mandan-a-octavos-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T20:36:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FEZOKAIOVHPHHKKXIS5YAJQE4.jpg?auth=27d3f9054974ddf52ec923d2665746b0f27de630771e0ab2fcead798f74a70af",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -92,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T20:36:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4NMJSQSO5KRXNETECLC5XLUVE.jpg?auth=3a6dbe38e56f45d1fecbe1573316b765b3663b64b8d83dea3444b5f5e4833e96",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -102,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T20:14:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYT4BIROUBAK5OQOH727ZNG7BU.jpeg?auth=011c5ca95412735424456b0be03b9302a196a580ca4ee72980148930955826b6",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -113,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -123,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:16:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -133,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:10:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3K3VD77M5VCMPMAEJPAONVTQQU.jpg?auth=afe7f7bfa405895fe1e948cf81b62945afcfa31c0d00577d40167fa134f361e7",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -143,17 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T18:45:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXE535GZC5DXPKKBYREKATGYXY.jpeg?auth=7a8269faaa9dc77416578037bc685bd38f53ba5c1054582e009ce1392ee4fc51",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La promesa de un jugador del Ávila a su hermana si ganan al Real Madrid: no te lo esperas de un jugador 2ª RFEF",
-   "resumen": "Alex Muñiz, jugador del conjunto abulense, le ha hecho esta promesa a su hermana si consiguen la machada de eliminar a los merengues esta noche. Presten atención.",
-   "enlace": "https://as.com/futbol/videos/la-promesa-de-un-jugador-del-avila-a-su-hermana-si-ganan-al-real-madrid-no-te-lo-esperas-de-un-jugador-2-rfef-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T18:21:49.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250771_164326_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -163,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T17:59:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X4IIJNB5TRHWNEOEUWGSOB5C4M.jpg?auth=6810824e183d62540863bb74112d9c7db13e2c8d86a09eb8ec763eb7bffe2472",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -173,7 +194,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T17:22:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K7J2FKBJ25BATI4QNWOL3CD6TY.jpg?auth=2e6435a37f3c61a2cd8963809607b8366e320721586651910f9ffd07041a02d0&smart=true&width=1389&height=781",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -183,7 +204,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T16:46:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2411972b81d.webp",
-   "calor": 13.5,
+   "calor": 13,
    "medios": 3
   },
   {
@@ -194,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:46:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -204,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T15:45:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +255,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -244,7 +265,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:57:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -254,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:55:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -264,7 +285,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -274,7 +295,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -481,16 +502,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "MLB: Justin Turner dice ha recibido mensajes sobre LMB",
-   "resumen": "El exjugador dos veces seleccionado al Juego de Estrellas Justin Turner ha estado en contacto con peloteros de la MLB para que se unan a él en la Liga Mexicana de Béisbol durante el cierre patronal…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb/3751197",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T11:22:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/16/mlb-justin-turner-dice-ha-recibido-mensajes-sobre-lmb-11648494-focus-0.02-0.43-400-300.jpg",
-   "calor": -4.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "El Joshua - Fury lo vio ‘media España’",
    "resumen": "Joshua ganó en los puntos uno de los combates que más expectación creó a los aficionados del boxeo. La pelea fue seguida por millones de espectadores.",
@@ -519,8 +530,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-14T23:27:43.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3HD262SMD5AXRJVXO2BG6JXOBI.png?auth=7a877a0e5dd0f1775a69475a0483a1bd7cf7fd1d32d3e4f1a63c702096e4e446&smart=true&width=1920&height=1080",
-   "calor": -0.5,
-   "medios": 2
+   "calor": -4.5
   }
  ],
  "cronicas": [

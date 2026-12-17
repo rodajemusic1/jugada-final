@@ -1,7 +1,78 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T07:14:50.938Z",
+ "actualizado": "2026-12-17T08:15:52.257Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T08:09:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MRPWFYVBO5JKNFRCMYVMCARSOM.jpg?auth=3a145becd6e89a91d02b52035563631e21b84cc9f239b0ce0c87ce8c1850c363",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Fin a los Nuggets como los conocíamos: Gordon, traspasado",
+   "resumen": "Los Nuggets acuerdan un traspaso con los Clippers antes del límite del 16 de diciembre en lo que es un guiño a que seguirán buscando cambiar su plantilla.",
+   "enlace": "https://as.com/baloncesto/nba/fin-a-los-nuggets-como-los-conociamos-gordon-traspasado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T07:58:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El rompecabezas del poder: Sevilla-Celta; Tebas; Atlético-Madrid y el fair play",
+   "resumen": "El presidente del Sevilla ya ha presentado su candidatura para suceder a Gil Marín en LaLiga; la presidenta del Celta ultima la suya.",
+   "enlace": "https://as.com/futbol/primera/el-rompecabezas-del-poder-sevilla-celta-tebas-atletico-madrid-y-el-fair-play-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T07:48:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El gran día del Real Ávila",
+   "resumen": "El histórico partido contra el Real Madrid desata la locura en la ciudad abulense. Casi 9.000 aficionados llenarán el Adolfo Suárez.",
+   "enlace": "https://as.com/futbol/copa_del_rey/el-gran-dia-del-real-avila-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T07:46:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OUPMVH4BZBDS3HXU46GJZYG63Q.JPG?auth=6596ead553845556446b01bcb0102b79d909d772d420de1bc299a2c40194d335",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El recital sin precedentes de Doncic para batir a Kobe Bryant: lo que hace es una absoluta locura",
+   "resumen": "El jugador de los Lakers anotó 31 puntos en el primer cuarto del partido ante los Timberwolves: acabó con 42 y la victoria.",
+   "enlace": "https://as.com/baloncesto/videos/el-recital-sin-precedentes-de-doncic-para-batir-a-kobe-bryant-lo-que-hace-es-una-absoluta-locura-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T07:41:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick y el reto personal ante la Real Sociedad",
+   "resumen": "El técnico alemán puede alcanzar doce victorias consecutivas, cosa que todavía no ha logrado.",
+   "enlace": "https://as.com/futbol/primera/flick-y-el-reto-personal-ante-la-real-sociedad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T07:31:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EWHS6V6Z5JN7JEJTL5CLMBMUQ.jpg?auth=114424282607842f50fb0f40abb2714473e453b93384c8ffdd9f60369f0acf41",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brutal batalla campal entre ultras del Sant Andreu y Valencia: bengalas, lanzamiento de objetos, sillas volando...",
+   "resumen": "Ambos grupos de aficionados protagonizaron estas escenas antes de la disputa de la eliminatoria de Copa del Rey entre Sant Andreu y Valencia",
+   "enlace": "https://as.com/futbol/videos/brutal-batalla-campal-entre-ultras-del-sant-andreu-y-valencia-bengalas-lanzamiento-de-objetos-sillas-volando-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T07:23:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JUMTS54MWREC3ONWFNCZVC6WDU.png?auth=54bba47f8fddd08f897d916088c72820fae476e6fea34b53785378893ea0154b",
+   "calor": 7.1
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Los Lakers brillan con la luz que da Doncic",
@@ -9,28 +80,18 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/los-lakers-brillan-con-la-luz-de-doncic-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EXW4J7D2I5PUBIMT2EP6TJ2LRQ.jpg?auth=308f65689c304428a78d1c737ff649de024d9f8bd497b72f981996ef35730c22",
-   "calor": 7.3
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "El contundente aviso de Roncero a los que dudan del compromiso de la plantilla del Madrid: pocas veces se le ha visto tan serio",
-   "resumen": "Tomás Roncero dejó este mensaje a todos aquellos que dudan de la profesionalidad de los futbolistas del Real Madrid antes de medirse al Real Ávila en Copa del Rey.",
-   "enlace": "https://as.com/futbol/videos/el-contundente-aviso-de-roncero-a-los-que-dudan-del-compromiso-de-la-plantilla-del-madrid-pocas-veces-se-le-ha-visto-tan-serio-f202612-v/",
+   "titulo": "Hugo Duro se resarce y cumple con Aguirre: “Confía mucho en mí”",
+   "resumen": "El delantero fue el artífice de la clasificación del Valencia para los octavos de final de la Copa del Rey.",
+   "enlace": "https://as.com/futbol/primera/hugo-duro-se-resarce-y-cumple-con-aguirre-confia-mucho-en-mi-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-17T06:40:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PJTHEYIHABDNJKUOQN7YJEFH74.png?auth=5bf9a71932e28a22e29f5513b3bf1026fd397490d14f7d3c5744e3b8f6a6a73c",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T06:39:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXH567GGV5JQRCBY2KY4IESMFQ.jpg?auth=17c5c3b74910cfdaa31b11f7bee3925bd8047890457e9ee4f527b9631def9b2b",
-   "calor": 7.2
+   "fecha": "2026-12-17T06:41:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LZLHORZ3PBOQ7DP7L3D5S4I32I.jpg?auth=94729881cb2b6c896fba8d252dad673baa84f1a7ba2dae20d701413cba215fde",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -40,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:31:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -60,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:27:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GYJBANATNFGGBG4HOITGCNQ7UU.jpg?auth=fc57e40464aacdb687415b2265215c90c66db65531e597279c6f294bd8670cd6",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -70,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -100,7 +161,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T03:53:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VVLQGKYUZVGN5ASDBMZ6HSKRP4.jpg?auth=d67aa2464793d2b7d7823621c355e2966a8353309b9cdc1c286abae3dd58c3ff&smart=true&width=1920&height=1396",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "beisbol",
@@ -110,7 +171,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -121,7 +182,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -132,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -142,7 +203,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:29:55.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -153,7 +214,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -164,7 +225,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya-37e3111a-focus-0-0-400-300.jpg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "beisbol",
@@ -174,7 +235,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -185,7 +246,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -195,7 +256,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -205,7 +266,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T23:12:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
-   "calor": 7.5,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -216,7 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T23:04:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -226,7 +287,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 9.4,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -237,7 +298,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:58:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -247,7 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "futbol",
@@ -257,48 +318,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T22:36:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
-   "calor": 7.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aguirre apuesta por Hugo Duro: “Es un jugador muy útil, hay que aprovecharlo”",
-   "resumen": "El entrenador mexicano deja claro que cuenta con el delantero y hace autocrítica pese a la victoria: “No me gusta que se pierdan tantos duelos individuales”.",
-   "enlace": "https://as.com/futbol/copa_del_rey/aguirre-apuesta-por-hugo-duro-es-un-jugador-muy-util-hay-que-aprovecharlo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:29:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDFSWAPK5RGJDIOX2IVAMPF33E.jpeg?auth=2d39885dbda9201c24918190b17ba9f1dcc9c9a79a7be3669d3561db9629fb87",
-   "calor": 3.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nsongo acaba con el sueño copero del Mirandés en el añadido",
-   "resumen": "El Deportivo tuvo que emplearse a fondo en Anduva para remontar el tanto inicial de Raúl. Adama y el delantero camerunés meten a los gallegos en octavos.",
-   "enlace": "https://as.com/futbol/copa_del_rey/nsongo-acaba-con-el-sueno-copero-del-mirandes-en-el-anadido-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:17:35.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250469_225451_still.0000001.jpg",
-   "calor": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Gea es leyenda",
-   "resumen": "El meta español fue héroe absoluto en el pase de la Fiorentina a cuartos. Salvó varias durante el partido y se hizo gigante en la tanda. Mastantuono no tuvo minutos.",
-   "enlace": "https://as.com/futbol/internacional/de-gea-es-leyenda-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:17:17.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250515_062310_still.0000001.jpg",
-   "calor": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Baskonia vs. Barcelona de Euroliga",
-   "resumen": "El Baskonia consigue la victoria en el Fernando Buesa tras un final de infarto. Duarte fue el máximo anotador de los locales.",
-   "enlace": "https://as.com/videos/euroliga/resumen-del-baskonia-vs-barcelona-de-euroliga-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:16:34.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 7,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -309,7 +329,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -319,17 +339,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T22:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Osasuna, décimo Primera que cae",
-   "resumen": "El Rayo Majadahonda se suma a la rebelión de los modestos en un partido que sonroja a los navarros y siembra dudas en el proyecto de Arrasate.",
-   "enlace": "https://as.com/futbol/el-rayo-majadahonda-elimina-a-osasuna-y-hace-historia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:07:26.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -339,7 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -349,7 +359,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -359,7 +369,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "boxeo",
@@ -369,7 +379,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -379,7 +389,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -389,7 +399,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -399,8 +409,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 6.2,
-   "medios": 2
+   "calor": 1.7
   },
   {
    "deporte": "boxeo",
@@ -410,7 +419,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T20:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/boxeo-paul-promete-que-va-a-destrozar-en-el-ring-al-frances-doumbe-5e469fea-focus-0.01-0.39-400-300.jpg",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -420,7 +429,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/panam-u10-rd--avanza-a-semifinal-en-panama-0f18762d-focus-min0.08-0.24-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -442,16 +451,6 @@ window.DATOS = {
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Oficial: Nemanja Nedovic, al Unicaja",
-   "resumen": "El escolta serbio, de 35 años y que lleva seis meses sin competir, regresa al conjunto malagueño ocho años y medio después de su marcha. Firma hasta final de temporada.",
-   "enlace": "https://as.com/baloncesto/oficial-nemanja-nedovic-al-unicaja-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T18:31:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -492,8 +491,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",

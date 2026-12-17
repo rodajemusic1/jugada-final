@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T05:54:35.362Z",
+ "actualizado": "2026-12-17T07:14:50.938Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Los Lakers brillan con la luz que da Doncic",
+   "resumen": "Pintaba a noche histórica de Luka Doncic, que regresaba a la pista tras una mínima lesión, pero acabó siendo una función coral de los Lakers en Mineápolis.",
+   "enlace": "https://as.com/baloncesto/nba/los-lakers-brillan-con-la-luz-de-doncic-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T06:47:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EXW4J7D2I5PUBIMT2EP6TJ2LRQ.jpg?auth=308f65689c304428a78d1c737ff649de024d9f8bd497b72f981996ef35730c22",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El contundente aviso de Roncero a los que dudan del compromiso de la plantilla del Madrid: pocas veces se le ha visto tan serio",
+   "resumen": "Tomás Roncero dejó este mensaje a todos aquellos que dudan de la profesionalidad de los futbolistas del Real Madrid antes de medirse al Real Ávila en Copa del Rey.",
+   "enlace": "https://as.com/futbol/videos/el-contundente-aviso-de-roncero-a-los-que-dudan-del-compromiso-de-la-plantilla-del-madrid-pocas-veces-se-le-ha-visto-tan-serio-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T06:40:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PJTHEYIHABDNJKUOQN7YJEFH74.png?auth=5bf9a71932e28a22e29f5513b3bf1026fd397490d14f7d3c5744e3b8f6a6a73c",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T06:39:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXH567GGV5JQRCBY2KY4IESMFQ.jpg?auth=17c5c3b74910cfdaa31b11f7bee3925bd8047890457e9ee4f527b9631def9b2b",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Quién es Frederico Pena? El agente de Endrick al que criticó Mourinho",
+   "resumen": "Nacido en São Paulo, es el representante de algunas de las mayores estrellas brasileñas. Ejerce de CEO de Roc Nation Sports en Brasil. Su post sobre Endrick provocó un incendio.",
+   "enlace": "https://as.com/futbol/primera/quien-es-frederico-pena-el-agente-de-endrick-al-que-critico-mourinho-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T06:31:59.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
+   "calor": 7.1
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Más confianza de OKC en Aday Mara",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 7.3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:27:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GYJBANATNFGGBG4HOITGCNQ7UU.jpg?auth=fc57e40464aacdb687415b2265215c90c66db65531e597279c6f294bd8670cd6",
-   "calor": 7.3
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -39,8 +79,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/los-cavs-capean-el-temporal-sin-hezonja-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H7FDLP46RJNQVJG73QSEGB5JXM.jpg?auth=77a64ae0c8b7d7485613cfefe9f1b6c37b7b1322464d0e3921bb9d34d2802ceb",
-   "calor": 6.8
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 6.6
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -60,7 +100,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T03:53:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VVLQGKYUZVGN5ASDBMZ6HSKRP4.jpg?auth=d67aa2464793d2b7d7823621c355e2966a8353309b9cdc1c286abae3dd58c3ff&smart=true&width=1920&height=1396",
-   "calor": 6.5
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -70,7 +110,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 12.1,
+   "calor": 11.5,
    "medios": 2
   },
   {
@@ -81,7 +121,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 12.1,
+   "calor": 11.5,
    "medios": 2
   },
   {
@@ -92,7 +132,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.8
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -102,7 +142,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:29:55.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b234906895d8.jpeg",
-   "calor": 11.8,
+   "calor": 11.1,
    "medios": 2
   },
   {
@@ -113,7 +153,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
-   "calor": 11.2,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -124,7 +164,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/congresistas-quieren-mas-explicaciones-de-proyecto-del-quisqueya-37e3111a-focus-0-0-400-300.jpg",
-   "calor": 7
+   "calor": 6.4
   },
   {
    "deporte": "beisbol",
@@ -134,7 +174,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/angelfeliz-1-dc8f13a7-focus-0.39-min0.12-400-300.jpg",
-   "calor": 10.7,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -145,7 +185,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "beisbol",
@@ -155,7 +195,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
-   "calor": 6.3
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -165,7 +205,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T23:12:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NJX344Z6PJEULA7N44BJ7HI46U.JPG?auth=e88f26a6b9143415a1b108daec1e5fd9a4b3db73958b06079e554cfa393bb351&smart=true&width=1598&height=899",
-   "calor": 8.1,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -175,8 +215,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/el-plan-navideno-de-mou-rotaciones-en-avila-paron-de-9-dias-puertas-abiertas-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T23:04:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWS37ON7XZNG3M3IPMTUCOJ5ZM.jpg?auth=5dec0634e8a76f05167bda8bd8730977f3cb84febedc8b74e7514c14949220b8",
-   "calor": 4.1
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -186,18 +226,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 10.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Sant Andreu vs. Valencia dieciseisavos de final Copa del Rey 26-27",
-   "resumen": "El doblete de Hugo Duro, con gol de penalti en el descuento, evita la sorpresa del Sant Andreu, que comenzó ganando el encuentro.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-sant-andreu-vs-valencia-dieciseisavos-de-final-copa-del-rey-26-27-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T23:01:18.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 8.1,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -208,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:58:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250476_232638_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -218,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O35SDKGRY5FCLLDKZ7XYKZKFGM.jpg?auth=0f62ae7594536668dbcec0e61542a446e27acfe7f7083e8fbdbea6bc3db005d1",
-   "calor": 3.9
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -228,7 +257,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T22:36:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSNK43SEJBCAPI4TIKLMWOILVE.jpg?auth=dee40d5a6327a8f9a0d255952b9356bc139dff57825a028f79b63de19968cfef&smart=true&width=2000&height=1125",
-   "calor": 7.9,
+   "calor": 7.2,
    "medios": 2
   },
   {
@@ -239,7 +268,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:29:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDFSWAPK5RGJDIOX2IVAMPF33E.jpeg?auth=2d39885dbda9201c24918190b17ba9f1dcc9c9a79a7be3669d3561db9629fb87",
-   "calor": 3.8
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -249,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250469_225451_still.0000001.jpg",
-   "calor": 3.7
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -258,8 +287,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/de-gea-es-leyenda-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-16T22:17:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEZ3ASAL3FH2RHYPDW5YR3UQ2Y.jpg?auth=6d312b9d76263f53a457a1c16ded5275f157e46cdfcac6e441c383102ee1a572",
-   "calor": 3.7
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250515_062310_still.0000001.jpg",
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -269,7 +298,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:16:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 7.7,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -280,7 +309,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:15:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 3.7
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -290,7 +319,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T22:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 3.7
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -300,27 +329,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:07:26.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250466_223634_still.0000001.jpg",
-   "calor": 3.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Respira Jorginho: cuatro meses de sanción por dopaje",
-   "resumen": "El centrocampista italiano de Flamengo deberá estar apartado de los terrenos de juego después de haber sido castigado por el uso de un diurético.",
-   "enlace": "https://as.com/futbol/internacional/respira-jorginho-cuatro-meses-de-sancion-por-dopaje-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:06:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2TQF76OGBKIPPBNYZPLMZ7EBI.jpg?auth=541355bfd2d76df177b92f4a8b397e59b2e59b6779fe150809df53dfbbc20b9f",
-   "calor": 3.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El santo fue Hugo Duro",
-   "resumen": "El instinto del delantero clasifica al Valencia para los octavos de final ante un Sant Andreu que vendió cara su piel.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-santo-fue-hugo-duro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:06:31.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250471_225941_still.0000001.jpg",
-   "calor": 3.6
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -330,7 +339,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T22:04:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 3.6
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -340,7 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:54:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250455_221202_still.0000001.jpg",
-   "calor": 3.5
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -350,7 +359,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:28:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFCEEYBM3JD35ORTFBERSR624Y.jpg?auth=42f40b22d90d33996c11178d630e81fe7ba97ab6c3a345330532e6485c8f7c7c",
-   "calor": 3.3
+   "calor": 2.6
   },
   {
    "deporte": "boxeo",
@@ -360,7 +369,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 3.2
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -370,7 +379,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T21:10:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BYGUHYT3RBHH5D7YROXWKKC6IA.png?auth=b00a75a30301ee386fe53f3f8b4f4c41203cb4cb512e955753fecf9347caa9d2",
-   "calor": 3.1
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -380,7 +389,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T21:03:20.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22fc52ebf3b.webp",
-   "calor": 3.1
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -390,7 +399,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T20:38:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": 6.9,
+   "calor": 6.2,
    "medios": 2
   },
   {
@@ -401,7 +410,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T20:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/boxeo-paul-promete-que-va-a-destrozar-en-el-ring-al-frances-doumbe-5e469fea-focus-0.01-0.39-400-300.jpg",
-   "calor": 2.7
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -411,7 +420,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/panam-u10-rd--avanza-a-semifinal-en-panama-0f18762d-focus-min0.08-0.24-400-300.jpg",
-   "calor": 4.5
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -421,7 +430,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T19:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/bameso-es-premiado-por-abadina-como-club-del-ano-7036a848-focus-0.04-0.47-400-300.jpg",
-   "calor": 2.2
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -431,7 +440,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -442,7 +451,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T18:31:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6Z53OPCUEONHNQGUB6GXQ7GNPA.jpg?auth=ea95d3f0ee264942ea874da646fbbb1afcc6a763dad86b932d1cf61213d75707",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -452,18 +461,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-16T18:15:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": 5.7,
+   "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Dos posturas enfrentadas por la lesión de Lillard que investiga la NBA",
-   "resumen": "Damian Lillard habló después de que se filtrara que la NBA investiga una lesión, que podría ser un nuevo coágulo, a través de su política de bienestar.",
-   "enlace": "https://as.com/baloncesto/nba/dos-posturas-enfrentadas-por-la-lesion-de-lillard-que-investiga-la-nba-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T17:30:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGCUQNRPGFOKHKJ27NWSOTSZ7I.jpg?auth=9f1d840d84b6ed059de7bbc77fcc753371b5fea9df60af78e1e3655f8693fea8",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",

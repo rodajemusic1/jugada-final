@@ -1,7 +1,39 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T13:06:51.411Z",
+ "actualizado": "2026-12-17T14:08:49.364Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "La NBA también irá a Catar",
+   "resumen": "Catar se apunta a acoger partidos de pretemporada de la NBA a través de un acuerdo con la liga estadounidense. Al-Khelaïfi, uno de los impulsores.",
+   "enlace": "https://as.com/baloncesto/nba/la-nba-tambien-ira-a-catar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T14:05:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El balance de la FEB de 2026: cantera, Mundial de Berlín, presupuesto, 3x3, nuevo ecosistema de plataformas...",
+   "resumen": "Elisa Aguilar ofreció este jueves en Madrid el análisis que desde la Federación Española hacen del año 2026 y de lo que vendrá en los próximos.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/el-balance-de-la-feb-de-2026-cantera-mundial-de-berlin-presupuesto-3x3-nuevo-ecosistema-de-plataformas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T13:34:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La condición de Tebas para que España le gane el pulso del Mundial a Marruecos: juzguen ustedes mismos",
+   "resumen": "Javier Tebas ha declarado la condición que debería cumplir LaLiga, que si cumplen otras competiciones ligueras de Europa, para evitar que España pierda el Mundial en detrimento de Marruecos.",
+   "enlace": "https://as.com/futbol/videos/la-condicion-de-tebas-para-que-espana-le-gane-el-pulso-del-mundial-a-marruecos-juzguen-ustedes-mismos-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T13:12:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NGWCPSN2AZF4LD2Z3YOWXLP4NU.png?auth=6a3ea1553f07b2df283fc55863fb74c5201eef24fb3f888b6999dfa6bfb357aa",
+   "calor": 11,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Histórico cambio en la NBA: sumaría un equipo en Las Vegas y el retorno de Seattle SuperSonics en una millonaria operación",
@@ -10,7 +42,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,7 +52,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:29:39.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BFP2N7SFUNF53NORTCRTJDCG7M.jpg?auth=035efa2a732ec5e0edaa1f1794bd639ff86ee060fb0829bd67282303ba8986ff&smart=true&width=1920&height=1080",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -31,7 +63,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:57:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23cdf89377d.webp",
-   "calor": 6.9
+   "calor": 6.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Tras Nedovic, Mike Tobey",
+   "resumen": "El Unicaja oficializa la incorporación del pívot, que firma hasta final de temporada y podría debutar el sábado ante el Joventut.",
+   "enlace": "https://as.com/baloncesto/tras-nedovic-mike-tobey-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T11:55:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2UVUL52THSQWJUF2DE7SRPAAHY.jpg?auth=38552781fa31b9dec46c6dd671ca09aee62c3cd728022c37189945f71faef391",
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -41,17 +83,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T11:41:18.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b23ca2605eb4.webp",
-   "calor": 8.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brutal tangana en Italia: tuvieron que intervenir los dos equipos al completo para separar",
-   "resumen": "McTominay y Viery tuvieron sus más y sus menos en el encuentro entre Nápoles y Fiorentina. Ambos fueron expulsados por conducta antideportiva justo antes de la prórroga.",
-   "enlace": "https://as.com/futbol/videos/brutal-tangana-en-italia-tuvieron-que-intervenir-los-dos-equipos-al-completo-para-separar-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T11:37:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PWRPB4K7IZD6ZHB6YDS2E7TCKY.png?auth=7f0c1c037cbac71fb43d3a0cfa0b9f4138eb5e15ae0a497f7905a8ab32c4ee98",
-   "calor": 6.8
+   "calor": 8.3
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:20:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250064_233044_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -71,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:10:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250284_150058_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -81,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T11:08:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZI2R2ZFW27DXXGVCQ4TTDIIZ4.jpg?auth=0c02c9439a945b6fa67f451e407550f324228ef26986d25772c546139a91bb7e",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -91,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:54:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NWTFGH2ALBCRXMH4Y7J5CXGGUQ.jpg?auth=4667716aa10cee6ea31a31c4f51000fddfd1a1e5a4d86970c7f507af05c59c57",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -101,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:52:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -111,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:40:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JGLTP3JXWNE3NGMPZEPVPNKN4M.JPG?auth=9a432516928f066c28f6907fc2e3192f03655abdb1d8d04e887bc4a390701b9e",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -121,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:35:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261210/1248045_121404_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -131,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T10:30:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6MXTLVJZTBJPHHD3RMDXWCTXEY.jpg?auth=1a2b282ac2bdbe8958886531e752303fac77fa19ff53bcad4d14bff6666bae43",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -141,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AQTAI27WYFNAHF6GC3SQLM6RCI.jpg?auth=4f7bb8cd40b1842d0e90935d6dc2df3bf7156f207f2303643e7c076cd4702ef8",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -151,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:45:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CTB24LIJB5A7BAKCVZX7X6HEBI.JPG?auth=d0f9ec458693068b789e664719b94a1950864dc17e167c2348a1fbdc9fcd37dc",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -161,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:41:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2LHPVVUPFPJVCQU46UNLZDOHI.jpg?auth=05da85b199f0d0fbdfd1a262c16d5c803756c55f60ea960e5f4a484eb4f54193",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -171,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:27:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C3YFBZQZH5OQFO3XT3OE63Y2YE.jpg?auth=2378431c014fadbc209024bfc73cca7fedeca571711b5387b909b31962ecd933",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -181,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T09:19:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -191,18 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T08:58:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250279_143842_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Cestero a Naasei: los canteranos que pueden jugar con el Real Madrid en la Copa del Rey frente al Ávila",
-   "resumen": "Mourinho recluta a cinco para la expedición al Adolfo Suárez. Cestero, el único de ellos que sabe lo que es debutar con el primer equipo. Focos para Óscar Naasei, fichaje de este verano.",
-   "enlace": "https://as.com/futbol/de-cestero-a-liberto-los-canteranos-que-pueden-jugar-con-el-real-madrid-en-la-copa-del-rey-frente-al-avila-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T08:10:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J6MPNWPZTVFHBDTQ5QUJ7GK3N4.jpg?auth=ff5c117fed9cb68181ec5715d9855e7cc8f3504bc3df8409a00361e3e03d61ea",
-   "calor": 9,
-   "medios": 2
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +233,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T08:08:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-min0.01-0.28-400-300.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -222,18 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U3F4FPPC7VKCFFOPRBUOPE645A.jpg?auth=7bcc929ab57e45a8f5a6b9c4276551cc589769624b615f8132752d6f4d0ab1ed",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El rompecabezas del poder: Sevilla-Celta; Tebas; Atlético-Madrid y el fair play",
-   "resumen": "El presidente del Sevilla ya ha presentado su candidatura para suceder a Gil Marín en LaLiga; la presidenta del Celta ultima la suya.",
-   "enlace": "https://as.com/futbol/primera/el-rompecabezas-del-poder-sevilla-celta-tebas-atletico-madrid-y-el-fair-play-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T07:48:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
-   "calor": 8.9,
-   "medios": 2
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -243,7 +253,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T07:41:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3EY3UNAK5GMHK3P4DFV3ZSJH4.png?auth=2ac13769f1351ddfaad463020702a8d6fbb95c796870febf5a4fe335467422f7",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T06:47:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250527_072538_still.0000001.jpg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +283,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T05:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -283,7 +293,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -293,7 +303,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:45:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -303,7 +313,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:25:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250514_061911_still.0000001.jpg",
-   "calor": 3.2
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +323,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T04:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZFBFDNJ32JJKHMCYY7M3SH33QE.jpg?auth=a4351ab8ab1cbe01915c6d7b1f98690804b96b5438a07344dbe9041f9a5c06ce",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -323,7 +333,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -334,7 +344,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:10:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -345,7 +355,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T02:31:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -355,7 +365,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T01:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-licey-vence-a-los-toros-y-regresan-al-segundo-puesto-3e281d8c-focus-0-0-400-300.jpg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -409,36 +419,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sekulic: “Fue un partido muy extraño y difícil de jugar”",
-   "resumen": "El técnico azulgrana lamentó los errores ofensivos y reconoció que su equipo estuvo más nervioso durante la segunda mitad del encuentro.",
-   "enlace": "https://as.com/baloncesto/euroliga/sekulic-fue-un-partido-muy-extrano-y-dificil-de-jugar-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:15:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La NBA se expandirá por 18,500",
-   "resumen": "La NBA prevé conceder la franquicia de expansión de Las Vegas a la heredera de Walmart Nancy Walton Laurie y a su marido, Bill Laurie, por 10,500 millones de dólares, y la de Seattle a Samantha…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/16/la-nba-se-expandira-por-18500/3751820",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T22:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/02/15/nba-advierte-que-tomara-cualquier-remedio-posible-contra-el-tanking-b548f99f-focus-min0.01-0.7-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Van Beck rescata al Tenerife en Roma",
-   "resumen": "La Laguna perdía por 11, pero el escolta anotó 13 puntos en la recta final para darle el noveno triunfo europeo a su equipo.",
-   "enlace": "https://as.com/baloncesto/eurocup/van-beck-rescata-al-tenerife-en-roma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-16T22:04:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4U3FOUVHYRG37OP7VYZN4OF23Q.jpg?auth=0645cae5dd55d69eedb7d9132dba82ba623b211950f5beb55cd6931025ff01f5",
-   "calor": 1.5
   },
   {
    "deporte": "boxeo",

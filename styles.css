@@ -215,3 +215,11 @@ a.partido.con-cronica:hover { border-color: var(--tinta); }
   .menu button { padding: .65rem .7rem; font-size: .72rem; }
 }
 .caliente { display: inline-block; background: var(--rojo); color: #fff; font: 800 .72rem var(--sans); text-transform: uppercase; letter-spacing: .06em; padding: .25rem .55rem; margin: .2rem .6rem .4rem 0; }
+/* Noticias de otros medios abiertas dentro de la página */
+.contexto { background: var(--blanco); border: 1px solid var(--linea); border-top: 3px solid var(--rojo); padding: 1rem 1.1rem .4rem; margin: 1.6rem 0; font-size: 1rem; }
+.contexto h2 { font: 800 .78rem var(--sans); text-transform: uppercase; letter-spacing: .1em; margin: 0 0 .8rem; }
+.contexto .partidos { margin-bottom: .8rem; }
+.contexto .tabla { font-size: .85rem; }
+.nota-tabla { font: .72rem var(--sans); color: var(--gris); margin: .3rem 0 .6rem; }
+.fuente-original { font: .85rem var(--sans); color: var(--gris); border-top: 1px solid var(--linea); padding-top: .7rem; }
+.fuente-original a { color: var(--gris); text-decoration: underline; }

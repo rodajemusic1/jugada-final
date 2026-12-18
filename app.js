@@ -44,8 +44,10 @@
   let ARTICULOS = [];
   let articulosCargados = false;
   let ultimoContado = null;
-  const porId = () => Object.fromEntries([...CRONICAS, ...ARTICULOS].map((x) => [x.id, x]));
-  const propio = (n) => n.tipo === "articulo" || n.tipo === "cronica";
+  // Las noticias de otros medios también se abren dentro de la página: cada una recibe su id fijo
+  const hashId = (t) => { let h = 5381; for (const c of String(t)) h = ((h * 33) ^ c.charCodeAt(0)) >>> 0; return h.toString(36); };
+  D.noticias.forEach((n) => { n.tipo = "noticia"; n.id = "n-" + hashId(n.enlace || n.titulo); });
+  const porId = () => Object.fromEntries([...CRONICAS, ...ARTICULOS, ...D.noticias].map((x) => [x.id, x]));
 
   // ---------- noticias ----------
   function foto(n, i) {
@@ -55,10 +57,8 @@
       <img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('sin-imagen')">
       <span class="credito">Foto: ${esc(credito)}</span></div>`;
   }
-  // Lo propio se abre dentro de la página; lo de otros medios, en su web
-  const enlace = (n, clase, html) => propio(n)
-    ? `<a class="${clase}" href="#/n/${encodeURIComponent(n.id)}">${html}</a>`
-    : `<a class="${clase}" href="${esc(n.enlace)}" target="_blank" rel="noopener">${html}</a>`;
+  // Todo se abre dentro de la página
+  const enlace = (n, clase, html) => `<a class="${clase}" href="#/n/${encodeURIComponent(n.id)}">${html}</a>`;
   const firma = (n) => `<div class="firma">${n.tipo === "articulo" ? `<b class="sello">Jugada Final</b> · ${esc(n.autor || "Redacción")}` : esc(n.fuente)} · ${haceCuanto(n.fecha)}</div>`;
   const filtra = (lista) => deporte === "todos" ? lista : lista.filter((x) => x.deporte === deporte);
 
@@ -260,6 +260,39 @@
     </div>${extra}`;
   }
 
+  // ---------- datos propios para acompañar las noticias de otros medios ----------
+  // Equipos que salen en la noticia (por su nombre completo o su apodo: «Licey», «Lakers», «Barcelona»…)
+  function equiposEn(n) {
+    const texto = n.titulo + " " + (n.resumen || "");
+    const nombres = new Set();
+    D.partidos.filter((p) => p.deporte === n.deporte).forEach((p) => { nombres.add(p.local); nombres.add(p.visita); });
+    (D.posiciones[n.deporte]?.grupos || []).forEach((g) => g.filas.forEach((f) => nombres.add(f[0])));
+    const lista = [...nombres].filter(Boolean);
+    const ultima = (x) => x.split(" ").pop();
+    return lista.filter((nombre) => {
+      if (texto.includes(nombre)) return true;
+      const apodo = ultima(nombre), primera = nombre.split(" ")[0];
+      const unico = (w) => w.length >= 5 && lista.filter((o) => o.includes(w)).length === 1 && new RegExp("\\b" + w + "\\b").test(texto);
+      return unico(apodo) || (nombre.split(" ").length > 1 && unico(primera));
+    }).slice(0, 3).map((nombre) => ({ nombre }));
+  }
+  function contexto(n, equipos) {
+    if (!equipos.length) return "";
+    const nombres = equipos.map((e) => e.nombre);
+    const partidos = D.partidos.filter((p) => p.deporte === n.deporte && (nombres.includes(p.local) || nombres.includes(p.visita))).slice(0, 4);
+    const tabla = D.posiciones[n.deporte];
+    const filas = [];
+    (tabla?.grupos || []).forEach((g) => g.filas.forEach((f, i) => { if (nombres.includes(f[0])) filas.push([i + 1, ...f]); }));
+    if (!partidos.length && !filas.length) return "";
+    return `<aside class="contexto">
+      <h2>📊 Datos Jugada Final</h2>
+      ${partidos.length ? `<div class="partidos">${partidos.map(tarjetaPartido).join("")}</div>` : ""}
+      ${filas.length ? `<div class="tabla-envoltura"><table class="tabla"><thead><tr><th>#</th><th>Equipo</th>${tabla.columnas.map((c) => `<th>${c}</th>`).join("")}</tr></thead>
+        <tbody>${filas.map((f) => `<tr>${f.map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+        <p class="nota-tabla">${esc(tabla.titulo)}</p>` : ""}
+    </aside>`;
+  }
+
   function abrirLector(id) {
     const n = porId()[id];
     if (!n) {
@@ -267,19 +300,24 @@
       if (!articulosCargados) return;
       $("lector").innerHTML = `<div class="lector-cuerpo"><a class="volver" href="#/">← Volver a la portada</a><p class="vacio">Esta noticia ya no está disponible.</p></div>`;
     } else {
-      const esCronica = n.tipo === "cronica";
-      const cabecera = esCronica ? marcadorGrande(n) : (n.imagen ? `<figure class="lector-foto">${foto(n, 0)}${n.pie ? `<figcaption>${esc(n.pie)}</figcaption>` : ""}</figure>` : "");
-      const cuerpo = esCronica ? n.parrafos.map((p) => `<p>${esc(p)}</p>`).join("") : formatoTexto(n.cuerpo);
-      const firmaLarga = esCronica
+      const esCronica = n.tipo === "cronica", esNoticia = n.tipo === "noticia";
+      const equipos = esNoticia ? equiposEn(n) : [];
+      const cabecera = esCronica ? marcadorGrande(n) : (n.imagen || esNoticia ? `<figure class="lector-foto">${foto(n, 0)}${n.pie ? `<figcaption>${esc(n.pie)}</figcaption>` : ""}</figure>` : "");
+      const cuerpo = esCronica ? n.parrafos.map((p) => `<p>${esc(p)}</p>`).join("")
+        : esNoticia ? (n.resumen ? `<p>${esc(n.resumen)}</p>` : "") + contexto(n, equipos) + `<p class="fuente-original">Información de <b>${esc(n.fuente)}</b>. <a href="${esc(n.enlace)}" target="_blank" rel="noopener">Ver la nota original</a></p>`
+        : formatoTexto(n.cuerpo);
+      const firmaLarga = esNoticia ? `Vía <b>${esc(n.fuente)}</b> · ${fechaLarga(n.fecha)}` : esCronica
         ? `Crónica automática de <b>Jugada Final</b> con datos de ${esc(n.datos)} · Partido del ${new Date(n.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long" }).replace(",", "")}`
         : `Por <b>${esc(n.autor || "Redacción Jugada Final")}</b> · ${fechaLarga(n.fecha)}`;
       // Enlaces para compartir con su red marcada (?utm_source=...), así el panel de visitas dice de dónde llegó cada lector
       const conMarca = (red) => location.origin + location.pathname + "?utm_source=" + red + "#/n/" + encodeURIComponent(id);
+      // Primero lo propio que habla de los mismos equipos, luego lo más reciente del deporte
+      const deLosMismos = (x) => equipos.some((e) => (x.titulo + " " + (x.marcador ? x.marcador.local + " " + x.marcador.visita : "")).includes(e.nombre));
       const relacionados = [...ARTICULOS, ...CRONICAS].filter((x) => x.id !== n.id && x.deporte === n.deporte)
-        .sort((a, b) => new Date(b.fecha) - new Date(a.fecha)).slice(0, 4);
+        .sort((a, b) => (deLosMismos(b) - deLosMismos(a)) || (new Date(b.fecha) - new Date(a.fecha))).slice(0, 4);
       $("lector").innerHTML = `<div class="lector-cuerpo">
         <a class="volver" href="#/">← Volver a la portada</a>
-        <span class="antetitulo">${NOMBRE[n.deporte] || ""} · ${esCronica ? "Crónica" : "Jugada Final"}</span>
+        <span class="antetitulo">${NOMBRE[n.deporte] || ""} · ${esCronica ? "Crónica" : esNoticia ? "Noticia" : "Jugada Final"}</span>
         <h1>${esc(n.titulo)}</h1>
         ${n.entradilla ? `<p class="entradilla">${esc(n.entradilla)}</p>` : ""}
         <div class="firma">${firmaLarga}</div>

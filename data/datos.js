@@ -1,16 +1,57 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T21:48:00.297Z",
+ "actualizado": "2026-12-18T22:46:23.128Z",
  "noticias": [
   {
+   "deporte": "beisbol",
+   "titulo": "Para los aficionados de Grandes Ligas, llega un invierno frío sin fin a la vista",
+   "resumen": "Los dueños de equipos imponen un cierre patronal a los jugadores mientras se intensifican una amarga batalla laboral.",
+   "enlace": "https://listindiario.com/el-deporte/20261218/aficionados-grandes-ligas-llega-invierno-frio-vista_934275.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T22:23:50.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25b229911e3.jpeg",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Es uno de los ídolos más grandes”: el sorprendente elogio de Franco Colapinto a una figura del deporte argentino",
+   "resumen": "En la previa a la despedida de Carlos Tevez, el piloto argentino destacó la influencia de Fernando Belasteguín, el ex número uno del pádel mundial. Además, se refirió al encuentro que tendrá con Messi…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/es-uno-de-los-idolos-mas-grandes-el-sorprendente-elogio-de-franco-colapinto-a-una-figura-del-deporte-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T22:18:35.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7WRUN3D3V5HUHD75TFCD4DJ4BM.png?auth=525638d3e02041ee6a71e6a191ea788a11e72cc3bbb1d3998806907c8cc92588&smart=true&width=1280&height=720",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Recta final",
+   "resumen": "Lo que parecía un aburrido campeonato de béisbol con la cuarta posición aparentemente definida al agotarse poco más de la mitad del calendar",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261218/recta-final_934274.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T22:15:45.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": 7.2
+  },
+  {
    "deporte": "baloncesto",
-   "titulo": "Barcelona - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
+   "titulo": "Así fue el Barcelona - Virtus de la Euroliga",
+   "resumen": "Así vivimos la retransmisión del partido de la 18ª jornada de la Euroliga.",
    "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-18T21:46:44.000Z",
+   "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 7.5
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Derrota y pañolada",
+   "resumen": "El Barça pierde su séptimo partido consecutivo en la Euroliga y sigue con una caída libre que nadie frena. La Virtus, muy bien. Sekulic, en el alambre. El Palau, harto del devenir de su equipo…",
+   "enlace": "https://as.com/baloncesto/el-barca-herido-de-muerte-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T21:49:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -20,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:34:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I7QKKFNT6ZASHA64GF2W2XP5SM.jpeg?auth=bf4e3456359046f6d148fa2b075e2365ca14b2ef63cfb43619a75e2c3dcaf722",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +71,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T21:32:32.000Z",
    "imagen": null,
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -40,7 +81,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T21:31:27.000Z",
    "imagen": null,
-   "calor": 9.9,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -51,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:30:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/23QXE3DQRZMWFGVCCDW4KIX5LA.jpg?auth=1638c434e1e94ac33e9c9f4c4a041a21c74e1e8072bf8b093cbfb838604cec1e",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -61,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:27:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDTBHEWRFBDPVHARDFE53XZEOE.jpg?auth=3e4f20c2acea3f915da0ed5493b98bb23af29ca77ecb53bd957caa30b8a4cf45",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -71,7 +112,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T21:20:33.000Z",
    "imagen": null,
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -81,7 +122,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T21:20:33.000Z",
    "imagen": null,
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -92,7 +133,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T21:20:33.000Z",
    "imagen": null,
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -102,7 +143,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T21:20:32.000Z",
    "imagen": null,
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -112,7 +153,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T21:15:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V5SFQFZIH5AAPFC3RTOS4AVBFI.png?auth=d760635f139ea4c7b7b120ef591f6d88720926894ef13b707c4f37bffd899220&smart=true&width=2752&height=1536",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -122,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -132,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:46:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -142,7 +183,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T20:41:40.000Z",
    "imagen": null,
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -152,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:33:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OKJQZR742BKJPHLMVVDYZLJRHE.jpg?auth=ce75cae03dfbc8645d09a61429802176345ffec4e97d8703e0ba2bb693b1553c",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -182,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:41:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMAT54MISZJ77BCQPRL2DLV7ZE.jpg?auth=5148ecf9cd1b91b365d8974b62486ef000ce22b2e6a1a19bc64e4e5264e083d5",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -192,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:37:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YNZFC24GYBMILKCUT7RWXQMPDI.jpg?auth=ff3f232705d65f581089ddd311f0e60ee75996eb7b102e2bf03712c4cffdbeb1",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -202,17 +243,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T19:29:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aguirre lleva a Gayà a estar en su prime: 701 metros por encima de los 24 km/h ante el Atlético",
-   "resumen": "El capitán afronta la última jornada del año tras ser el jugador más intenso el pasado domingo en el Metropolitano.",
-   "enlace": "https://as.com/futbol/primera/aguirre-lleva-a-gaya-a-estar-en-su-prime-701-metros-por-encima-de-los-24-kmh-ante-el-atletico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:29:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HMHD62QT35JGVCSX34XS2C6ID4.jpg?auth=6a20b1be16497fad711a8e7bc08fd2651e2fe2e297bac6e3046685fe5abd25ac",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -232,7 +263,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T19:24:27.000Z",
    "imagen": null,
-   "calor": 16.8,
+   "calor": 16.3,
    "medios": 4
   },
   {
@@ -243,7 +274,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T19:06:03.000Z",
    "imagen": null,
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -253,7 +284,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T18:43:43.000Z",
    "imagen": null,
-   "calor": 16.5,
+   "calor": 16,
    "medios": 4
   },
   {
@@ -264,7 +295,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T18:30:30.000Z",
    "imagen": null,
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "boxeo",
@@ -274,7 +305,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -285,7 +316,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -295,7 +326,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 16.6,
+   "calor": 16.1,
    "medios": 4
   },
   {
@@ -306,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -317,7 +348,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -327,7 +358,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:00:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -337,7 +368,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:55:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -347,7 +378,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "boxeo",
@@ -357,7 +388,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T10:33:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -504,16 +535,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Albert: “El arbitraje no es la razón de perder este partido”",
-   "resumen": "El entrenador del Valencia Basket habló en rueda de prensa tras la derrota frenta al Madrid en el Movistar Arena en la 18ª jornada de la Euroliga.",
-   "enlace": "https://as.com/baloncesto/euroliga/albert-el-arbitraje-no-es-la-razon-de-perder-este-partido-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T23:08:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Grandes Ligas y sindicato vuelven a negociar, sin acuerdo a la vista",
    "resumen": "Las conversaciones de este jueves versaron sobre varios temas no económicos, como las apuestas deportivas y los traspasos, según informó la MLB en un comunicado divulgado en su página web.",
@@ -543,27 +564,6 @@ window.DATOS = {
    "fecha": "2026-12-17T19:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Gutiérrez pide disculpas a Urueta tras su reacción al ser removido",
-   "resumen": "El lanzador cubano Vladimir Gutiérrez ofreció disculpas públicas a su dirigente Luis Urueta , a sus compañeros de equipo y a la fanaticada luego del gesto de molestia que protagonizó el pasado…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido/3752731",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T17:42:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Toros serán clave para Gigantes y Águilas",
-   "resumen": "Los Toros del Este quedaron eliminados de la contienda por la clasificación al round robin , pero tendrán un papel determinante en la lucha que libran los Gigantes del Cibao y las Águilas Cibaeñas por…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-toros-seran-clave-para-gigantes-y-aguilas/3752087",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T07:44:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -3449,8 +3449,8 @@ window.DATOS = {
    "fecha": "2026-12-18T23:15:00Z",
    "local": "Toros del Este",
    "visita": "Gigantes del Cibao",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {
@@ -3459,8 +3459,8 @@ window.DATOS = {
    "fecha": "2026-12-18T23:15:00Z",
    "local": "Leones del Escogido",
    "visita": "Estrellas Orientales",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {

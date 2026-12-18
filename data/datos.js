@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T13:07:58.249Z",
+ "actualizado": "2026-12-18T14:02:13.891Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Las perlitas de la cena de gala por la despedida de Tevez: de la emoción de Caniggia por Maradona a la “amenaza” de Schiavi a Messi",
+   "resumen": "Además, Wanchope Ábila reveló la canción de la Mona Jiménez que define la carrera del Apache y Sorín y Cagna compartieron sus mejores recuerdos con el histórico ídolo de Boca, que tendrá su partido…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/las-perlitas-de-la-cena-de-gala-por-la-despedida-de-tevez-de-la-emocion-de-caniggia-por-maradona-a-la-amenaza-de-schiavi-a-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T13:28:59.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/N42XJGFCGZGHXJUFYCIWPUW5NU.png?auth=3a46a87c08ae90be136ce6e17045a7b59ac55f143b2d2c77ea633736c64ee033&smart=true&width=2752&height=1536",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
+   "resumen": "Con Lionel Messi como principal foco de atención, están definidas las probables alineaciones para el match",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/como-formaran-los-equipos-en-la-despedida-de-carlos-tevez-en-un-partido-plagado-de-estrellas/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T13:05:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "El Europa se lleva el ‘Gordo’",
@@ -9,8 +29,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/copa_del_rey/el-europa-se-lleva-el-gordo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-18T12:35:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FF67DTVMORDCLAQB7N3L3TK2HQ.webp?auth=d3321324add55d580c1e897d5f21c40f1f1e5fab6bad44e8cabc9bbbffcde262",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251118_123628_still.0000001.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:32:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2HY5YAKKFC5PJCGBOOPD32JQE.jpg?auth=aaa0058bd3d89f2e70217e3a89f8e3fa875ed4fabb19c2f60e8cf8d43ba9f4c7",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:26:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KO5OUWB5VRJMHEXV2LDQVMSBF4.jpg?auth=e5033a002ebaf586992837337c5a2acebb96d6b5a97972b2663e5ceb60962ecb",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:16:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PGLDLHSUIVKQ7K7LLK3UEW37FM.jpg?auth=d23812bb3d21a16c6d203b95acf4f3b0908b4401604bf490532eed21c3455a06",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -50,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:05:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2M7R2TCSFBDRRLFPEQO7JUR52Q.jpg?auth=5f0a84f7c46e86646f55f5469e42373bc68994692e846a05bef2dea91e89cbdc",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -70,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:46:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISAJBUESDRBBPNVJKLSB6OJOJA.jpeg?auth=146d398c734335837a15da4fa7df9177a0539a8b4c00db91f28bbfbe31d44751",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -80,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:45:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XM7QXLV2W5JPJC4LMMYJDED7RA.jpg?auth=4d2b2787c0f31eadfc34bba14a727e109f3c13f08482b25d2f276e442d94b4d3",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -90,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:42:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -100,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:38:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYZGSU65TFFUNHXWOSMFY77TME.png?auth=b86af4ab91047f75830de784c67188935e460ee51a3db5aca849304ec6f20cdb",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -110,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:28:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXZ6D3URIVCTDPSD4I22A5G7D4.jpg?auth=2f933b4a47cc088bb1b7bfbdeeeeac58dc5a4871d95546027885df4fd335df78",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -120,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:18:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHM7MGMV2NI2LEBVISHEV4HMOE.jpg?auth=d15816105e40b410d9441c6573bf9beeb3eaed4e878262357ef3a2d4116b32f4",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -129,8 +149,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/marti-cifuentes-portland-es-la-ciudad-mas-futbolera-de-ee-uu-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-18T11:07:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7PH6KAE5ARIG5GX6MUFBEHSWXA.jpg?auth=fd7cec169dfa025526698e95b787c08d7b5c04979935e16d8d3ba8cc7e031409",
-   "calor": 6.5
+   "imagen": "https://www.youtube.com/watch?v=0CAgOT5BMr0",
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -140,17 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T10:36:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T2HRXKYRFVBK5EK6HS4I5CL3Y4.jpg?auth=3af7c21f789a81ae91289d52680d0151cd69eab3d5ff3642b9f6712ee8e36aec",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La lacra ultra, y no tan ultra, no es solo de los otros",
-   "resumen": "Los insultos en las gradas de fútbol siguen al alza y nos interpelan a todos. Hay que hacer más para evitar la barbarie.",
-   "enlace": "https://as.com/futbol/primera/la-lacra-ultra-y-no-tan-ultra-no-es-solo-de-los-otros-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T10:23:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/65UAJJQ4OBKGPLTVKYAFJQALGM.jpg?auth=1fbf633ce4c4d03d089948c20313b0787587f484371aedcc28767b07d325dafd",
-   "calor": 6.1
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -160,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T10:20:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SBDRAJCCORFR7B537WJQERZ4VA.webp?auth=1a67bebb1b5ea33dfeeb2e757e2f37e1c2320ee6fdc4efd8dc0799e58d41165a",
-   "calor": 10.1,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -171,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 9.7,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -182,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:32:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 12.7,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -193,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:06:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T06:21:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251008_080042_still.0000001.jpg",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T05:28:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251030_091140_still.0000001.jpg",
-   "calor": 7.7,
+   "calor": 7.2,
    "medios": 2
   },
   {
@@ -224,7 +234,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -234,7 +244,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
-   "calor": 9.4,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -245,7 +255,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:46:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 7.3,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -256,7 +266,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:37:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -266,7 +276,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T04:15:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b24a37a29b6e.r_d.2066-632-0.jpeg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "boxeo",
@@ -276,7 +286,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -317,6 +327,17 @@ window.DATOS = {
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
    "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Endrick pide salir del Real Madrid en el mercado de enero",
+   "resumen": "\"Quiero salir, quiero tener minutos y jugar. A ver qué van a hacer. Debo tener fe en que voy a poder salir y poder jugar\", dijo al ser preguntado por la inminente apertura del mercado.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261217/endrick-pide-salir-real-madrid-mercado-enero_934201.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T00:26:37.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b247d93d0fa4.r_d.1660-851-0.jpeg",
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -482,7 +503,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -503,8 +524,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": 1.5,
-   "medios": 2
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -4507,24 +4527,24 @@ window.DATOS = {
       0.625
      ],
      [
-      "Cooper Flagg",
-      "Mavericks",
-      24,
-      26.041666,
-      6.5833335,
-      7.4583335,
-      2.2083333,
-      0.9166667
-     ],
-     [
       "Jamal Murray",
       "Nuggets",
-      23,
-      25.608696,
-      4.347826,
-      5.130435,
-      1.3043479,
+      24,
+      25.916666,
+      4.375,
+      5.3333335,
+      1.3333334,
       1
+     ],
+     [
+      "Cooper Flagg",
+      "Mavericks",
+      25,
+      25.76,
+      6.84,
+      7.68,
+      2.16,
+      0.96
      ],
      [
       "Devin Booker",

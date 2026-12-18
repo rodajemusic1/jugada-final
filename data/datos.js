@@ -1,7 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T01:13:04.219Z",
+ "actualizado": "2026-12-18T02:03:36.513Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Carlos Tevez reveló la peculiar charla que tuvo con Messi para invitarlo a su partido despedida: “Mirá que ya dije que venías”",
+   "resumen": "El Apache dio detalles de la conversación que tuvieron tras confirmar su presencia este domingo en La Bombonera",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/carlos-tevez-revelo-la-peculiar-charla-que-tuvo-con-messi-para-invitarlo-a-su-partido-despedida-mira-que-ya-dije-que-venias/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T01:51:44.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MOELPZMVNFHDJJQWGM7XWBTNDY.JPG?auth=ac58aa94d4b88e517ac02ce7c62a0c8bc5d663fb007d645f34cff4196e5a3734&smart=true&width=2078&height=1169",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La sorprendente sentencia de Evra sobre Messi antes de compartir equipo en la despedida de Tevez: “¿Cuándo lo han visto defender?\"",
+   "resumen": "El francés apeló a la Pulga para respaldar a Cristiano Ronaldo en una entrevista. Este domingo, estarán del mismo lado en La Bombonera",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/la-sorprendente-sentencia-de-evra-sobre-messi-antes-de-compartir-equipo-en-la-despedida-de-tevez-cuando-lo-han-visto-defender/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T01:20:01.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/NW6RDNGSZREF7OOP2C7NBE2IMM.png?auth=b4a70b57f9a2c5c494c650faceed93c01d594250ea8f4bcd1f07b13661783338&smart=true&width=1920&height=1080",
+   "calor": 7.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "¿Quién tiene la ventaja?",
+   "resumen": "Cinco juegos quedan para el final de la serie regular del torneo Lidom 2026-27. En esas cinco fechas, que serán celebradas en forma corrida,",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T01:09:10.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
+   "calor": 9
+  },
   {
    "deporte": "beisbol",
    "titulo": "Melky Cabrera gastó más de tres millones en bicicletas",
@@ -10,7 +40,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248046b865d.jpeg",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:26:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b247d93d0fa4.jpeg",
-   "calor": 15.1,
+   "calor": 14.7,
    "medios": 3
   },
   {
@@ -31,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CUNDTXR75NFJLPY46DGSJHUL34.jpg?auth=30371dc102b822ad01b8d897616de73f5b2e1d54152072605ea0d1512b80c5ee",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -41,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:18:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250949_231451_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:07:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -81,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:54:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 10.3,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -92,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 14.3,
+   "calor": 13.9,
    "medios": 3
   },
   {
@@ -103,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:46:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 14.3,
+   "calor": 13.9,
    "medios": 3
   },
   {
@@ -114,7 +144,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T22:45:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -124,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:45:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGYF53FLXBJ6ZEB6UDBXR65TGY.jpg?auth=ffd65099bc5265d39c77a375474d8f3eb79372a4ba1bc74c67bb577b87bb33d2",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -134,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:42:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -144,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:41:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 10.2,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -155,7 +185,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:39:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M6JXTBRJYJN4NLCVSKJ5YIXNIE.jpg?auth=d94ec740ad18aa96bbb5931e204673499ff77b083f3a29edf86fbe99562073b0",
-   "calor": 6.2
+   "calor": 9.8,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -165,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:37:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHD6RD2RNERTH73UTUMRLANMU.jpg?auth=ee8a2379eecf8e8feb6008af6d87ff60964f0907eb9f22da02ddfec6542d77e9",
-   "calor": 14.2,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -176,7 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:30:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -186,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:20:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPSNJSGOBNPGXOZSLY4EMNOWC4.jpg?auth=f8dc8a90450c822fdac09af9f9d095a2354d557157bba90e9ce9dbf5658aaa53",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -196,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:14:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250917_221222_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -206,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:03:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250919_221410_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -216,29 +247,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:00:43.000Z",
    "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
-   "calor": 13.9,
+   "calor": 13.5,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "A octavos a lo bestia",
-   "resumen": "El Athletic sigue siendo infalible ante rivales de categoría inferior. Set en blanco a un Granada que no compareció.",
-   "enlace": "https://as.com/futbol/el-athletic-no-esta-para-sorpresas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T21:55:39.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250940_224828_still.0000001.jpg",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Madrid no bromea en Ávila",
-   "resumen": "Sin brillo pero sin sufrimiento el equipo de Mourinho se mete en octavos con su equipo B. Goles de Dumfries, Espí y Vinicius. Asistencia de Endrick, que dice que quiere salir.",
-   "enlace": "https://as.com/futbol/copa_del_rey/el-madrid-no-bromea-en-avila-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T21:50:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250931_223733_still.0000001.jpg",
-   "calor": 9.8,
-   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -248,7 +258,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 13.8,
+   "calor": 13.4,
    "medios": 3
   },
   {
@@ -259,7 +269,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:06:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -269,7 +279,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -279,7 +289,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -289,7 +299,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:20:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -299,7 +309,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:16:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -309,7 +319,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T19:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -319,7 +329,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T18:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2024/07/10/paris-2024-kawhi-leonard-queda-fuera-de-la-seleccion-por-lesion-focus-0.04-0.66-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -329,7 +339,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T17:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -339,7 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -349,7 +359,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -369,7 +379,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 3.5
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -452,16 +463,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-16T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/lidom-carlos-santana-una-carrera-sin-fecha-de-vencimiento-75094f73-focus-0.13-0.54-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Canó acerca a Estrellas al título de la serie regular con triunfo 4-2",
-   "resumen": "Un sencillo de Robinson Canó en el octavo episodio encaminó a las Estrellas Orientales a una victoria 4-2 sobre las Águilas Cibaeñas este miércoles para en el Estadio Tetelo Vargas para su séptimo…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2/3751881",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T23:32:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/17/cano-acerca-a-estrellas-al-titulo-de-la-serie-regular-con-triunfo-4-2-730d8230-focus-0.03-0.73-400-300.jpg",
    "calor": 3.5
   },
   {
@@ -3077,10 +3078,10 @@ window.DATOS = {
    "fecha": "2026-12-18T00:00Z",
    "local": "Pacers",
    "visita": "Trail Blazers",
-   "lc": 47,
-   "vc": 62,
+   "lc": 74,
+   "vc": 88,
    "vivo": true,
-   "estado": "Halftime"
+   "estado": "10:07 - 4th"
   },
   {
    "deporte": "baloncesto",
@@ -3088,10 +3089,10 @@ window.DATOS = {
    "fecha": "2026-12-18T00:00Z",
    "local": "76ers",
    "visita": "Mavericks",
-   "lc": 59,
-   "vc": 55,
+   "lc": 93,
+   "vc": 94,
    "vivo": true,
-   "estado": "Halftime"
+   "estado": "6:51 - 4th"
   },
   {
    "deporte": "baloncesto",

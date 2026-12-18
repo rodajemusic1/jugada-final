@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T23:43:55.293Z",
+ "actualizado": "2026-12-18T01:13:04.219Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "Melky Cabrera gastó más de tres millones en bicicletas",
+   "resumen": "El exjugador de Grandes Ligas invirtió más de 50 mil dólares en esta disciplina con el fin de preservar su salud.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/melky-cabrera-gasto-mas-tres-millones-bicicletas_934203.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T00:41:21.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248046b865d.jpeg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Endrick pide salir del Real Madrid en el mercado de enero",
+   "resumen": "\"Quiero salir, quiero tener minutos y jugar. A ver qué van a hacer. Debo tener fe en que voy a poder salir y poder jugar\", dijo al ser preguntado por la inminente apertura del mercado.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261217/endrick-pide-salir-real-madrid-mercado-enero_934201.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T00:26:37.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b247d93d0fa4.jpeg",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los memes más divertidos de la Copa",
+   "resumen": "Hacemos un repaso a las redes para localizar los mejores memes y bromas sobre la eliminatoria de Copa del Rey.",
+   "enlace": "https://as.com/futbol/los-memes-mas-divertidos-de-la-copa-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T23:48:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CUNDTXR75NFJLPY46DGSJHUL34.jpg?auth=30371dc102b822ad01b8d897616de73f5b2e1d54152072605ea0d1512b80c5ee",
+   "calor": 6.8
+  },
   {
    "deporte": "futbol",
    "titulo": "La frase de Espí en pleno huracán de Endrick que no puede ser más antitética: va a henchir el pecho del madridista",
@@ -10,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:18:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250949_231451_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:07:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -50,7 +81,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:54:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 7.1
+   "calor": 10.3,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -60,8 +92,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 11.1,
-   "medios": 2
+   "calor": 14.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -71,8 +103,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:46:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 11,
-   "medios": 2
+   "calor": 14.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +114,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T22:45:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
-   "calor": 7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -92,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:45:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGYF53FLXBJ6ZEB6UDBXR65TGY.jpg?auth=ffd65099bc5265d39c77a375474d8f3eb79372a4ba1bc74c67bb577b87bb33d2",
-   "calor": 7
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:42:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -112,7 +144,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:41:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 7
+   "calor": 10.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -122,7 +155,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:39:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M6JXTBRJYJN4NLCVSKJ5YIXNIE.jpg?auth=d94ec740ad18aa96bbb5931e204673499ff77b083f3a29edf86fbe99562073b0",
-   "calor": 7
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los tres goles del Real Madrid ante el Real Ávila",
+   "resumen": "Dumfries, Carlos Espí y Vinícius firmaron los tantos de la victoria del conjunto blanco ante el Real Ávila (1-3) en los dieciseisavos de final de la Copa del Rey.",
+   "enlace": "https://as.com/futbol/fotorrelato/los-tres-goles-del-real-madrid-ante-el-real-avila-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:37:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHD6RD2RNERTH73UTUMRLANMU.jpg?auth=ee8a2379eecf8e8feb6008af6d87ff60964f0907eb9f22da02ddfec6542d77e9",
+   "calor": 14.2,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -132,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:30:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -142,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:20:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPSNJSGOBNPGXOZSLY4EMNOWC4.jpg?auth=f8dc8a90450c822fdac09af9f9d095a2354d557157bba90e9ce9dbf5658aaa53",
-   "calor": 6.8
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -152,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:14:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250917_221222_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -162,7 +206,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:03:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250919_221410_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -172,8 +216,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:00:43.000Z",
    "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
-   "calor": 10.6,
-   "medios": 2
+   "calor": 13.9,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -183,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:55:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250940_224828_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -193,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:50:57.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250931_223733_still.0000001.jpg",
-   "calor": 10.6,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -204,18 +248,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 14.5,
+   "calor": 13.8,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aperribay: “No tenemos ninguna duda con la renovación de Oyarzabal”",
-   "resumen": "Aperribay evita hablar del mercado de invierno, asegura que le “encantaría” que siga Remiro y aborda la posible vuelta de Merino y Zubimendi a la Real.",
-   "enlace": "https://as.com/futbol/primera/aperribay-no-tenemos-ninguna-duda-con-la-renovacion-de-oyarzabal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T21:34:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LQJPV7J37JDFVHOVBDNO43NWIM.jpeg?auth=a0abb30a08b124e502fb22124d0ba209c8605d8d21737359cbbea21644d584bc",
-   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -225,17 +259,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:06:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 16 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-17/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T21:05:08.000Z",
-   "imagen": "https://www.youtube.com/watch?v=sNNmjCFZxGI",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -245,17 +269,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Vuyst catapulta al Tenerife hacia los octavos de final",
-   "resumen": "El portero del Tenerife, héroe al detener tres penaltis al Andorra en la tanda definitiva. En el partido, Gomis, en la segunda mitad, igualó el 1-0 que logró Rijkhoff en el minuto 10′.",
-   "enlace": "https://as.com/futbol/copa_del_rey/de-vuyst-catapulta-al-tenerife-hacia-los-octavos-de-final-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T20:56:59.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250903_215436_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 7.4
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +279,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 5.5
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -275,7 +289,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:20:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 5.3
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -285,7 +299,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:16:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 5.3
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -295,7 +309,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T19:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
-   "calor": 5.1
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -305,7 +319,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T18:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2024/07/10/paris-2024-kawhi-leonard-queda-fuera-de-la-seleccion-por-lesion-focus-0.04-0.66-400-300.jpg",
-   "calor": 5.1
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -315,18 +329,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T17:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
-   "calor": 4.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Manchester United está al borde de caer al último lugar antes de la Navidad",
-   "resumen": "Si el United pierde, el Crystal Palace —colero por diferencia de goles— solo necesitaría evitar la derrota como visitante ante el Sunderland para superar a su rival.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261217/manchester-united-esta-borde-caer-ultimo-lugar-navidad_934128.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T16:46:33.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2411972b81d.webp",
-   "calor": 12,
-   "medios": 3
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -336,7 +339,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T14:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PTM6YNSDWBMVRJEMGQGQFYPIHY.jpg?auth=3e67ccd7a7d18e7325983c92031bdf06a9937016c68e91383fe0820ab06aac24",
-   "calor": 2.7
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -346,7 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T13:34:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IP35NEQPBPCTBOSAQ2FBSBKSM.jpg?auth=175902f57ae325a65e6c63aec7186993473281c8ba96a9f78230612d0f90f6bc",
-   "calor": 2.4
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -356,7 +359,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-17T12:53:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3JD7SAGTLNEKHGNKE4TUDT67HE.png?auth=5316cc15d47e71963638d38d7ed256bbfb22b0a71aa835f1f77fec22e934716d&smart=true&width=2367&height=1332",
-   "calor": 2.1
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -462,17 +465,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Marcell Ozuna la saca dos veces, empatan en cuarto con las Águilas",
-   "resumen": "Con una ofensiva explosiva y Marcell Ozuna como principal artillero, los Gigantes del Cibao protagonizaron una contundente demostración de poder al derrotar 15-6 a los Leones del Escogido, en un…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/16/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas/3751851",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-16T23:02:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.48-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Le volaron la peluca en pleno combate, su rival y el árbitro se rieron, perdió y dejó escapar un premio de miles de dólares",
    "resumen": "El protagonista fue Tommy Lee, un influencer que se dedica al boxeo y sufrió una serie de infortunios en una velada a beneficio",
@@ -500,7 +492,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -522,16 +514,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
    "calor": -0.5,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "La increíble pelea de boxeo en vivo entre Oscar Ruggeri y Federico Bulos: “El Cabezón es una bestia”",
-   "resumen": "Como anticipo de la cuarta edición de Párense de Manos, Luquita Rodríguez y su equipo aparecieron en los estudios del programa F90 y le dieron el marco a un combate inesperado",
-   "enlace": "https://www.infobae.com/deportes/2026/12/14/la-increible-pelea-de-boxeo-en-vivo-entre-oscar-ruggeri-y-federico-bulos-el-cabezon-es-una-bestia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-14T23:27:43.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/3HD262SMD5AXRJVXO2BG6JXOBI.png?auth=7a877a0e5dd0f1775a69475a0483a1bd7cf7fd1d32d3e4f1a63c702096e4e446&smart=true&width=1920&height=1080",
-   "calor": -4.5
   }
  ],
  "cronicas": [
@@ -3092,6 +3074,28 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-18T00:00Z",
+   "local": "Pacers",
+   "visita": "Trail Blazers",
+   "lc": 47,
+   "vc": 62,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-18T00:00Z",
+   "local": "76ers",
+   "visita": "Mavericks",
+   "lc": 59,
+   "vc": 55,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-17T02:47Z",
    "local": "Timberwolves",
    "visita": "Lakers",
@@ -3308,26 +3312,6 @@ window.DATOS = {
    "vc": 1,
    "estado": "Final",
    "cid": "c-laliga-401882772"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-18T00:00Z",
-   "local": "Pacers",
-   "visita": "Trail Blazers",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-18T00:00Z",
-   "local": "76ers",
-   "visita": "Mavericks",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
   },
   {
    "deporte": "baloncesto",

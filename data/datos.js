@@ -1,26 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T20:29:28.320Z",
+ "actualizado": "2026-12-18T20:50:28.128Z",
  "noticias": [
-  {
-   "deporte": "baloncesto",
-   "titulo": "Barcelona - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T20:26:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QZYHW3K4RNDHBOUD3RLVSJJ4CA.jpg?auth=c2322e11350476148657de3cf79e1e826883a5b8ffe236f7755166df9aaca16e",
-   "calor": 7.5
-  },
   {
    "deporte": "baloncesto",
    "titulo": "Baskonia - París, en directo: Euroliga, hoy en vivo",
    "resumen": "",
    "enlace": "https://as.com/baloncesto/euroliga/baskonia-paris-en-directo-euroliga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-18T20:21:24.000Z",
+   "fecha": "2026-12-18T20:46:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 7.4
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "UD Logroñés - Real Unión, en directo: Primera RFEF, hoy en vivo",
+   "resumen": "Sigue en directo el partido entre UD Logroñés y Real Unión correspondiente a la 17ª jornada del Grupo 1 de Primera RFEF que se juega hoy, viernes 18 de diciembre, a las 20:30 horas.",
+   "enlace": "https://as.com/futbol/primera-rfef/ud-logrones-real-union-en-directo-primera-rfef-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T20:45:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GGURULWZGZFDHBWYNE7ZGNHFLY.webp?auth=d9d8b5679be02cb1ac416a24e7e874bb27d0b0962f0b185c6e91e23aedc3245f",
+   "calor": 7.5
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 7.4
+   "calor": 7.2
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +40,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 7.1
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lecce - Inter, en directo: Serie A, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/lecce-inter-en-directo-serie-a-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:41:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7ETV2XBY2NPHJPN3YNHV67GHXY.jpg?auth=1f512ec5a38da77c326d561da862161606463660fafb1e3679580e0cb4f15966",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ansotegi: “Nos centraremos en hacer todo lo mejor posible”",
+   "resumen": "El entrenador de la Real Sociedad B ha analizado el partido que les va a enfrentar este sábado al Córdoba en Zubieta.",
+   "enlace": "https://as.com/futbol/segunda/ansotegi-nos-centraremos-en-hacer-todo-lo-mejor-posible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:37:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YNZFC24GYBMILKCUT7RWXQMPDI.jpg?auth=ff3f232705d65f581089ddd311f0e60ee75996eb7b102e2bf03712c4cffdbeb1",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -50,7 +70,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T19:29:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aguirre lleva a Gayà a estar en su prime: 701 metros por encima de los 24 km/h ante el Atlético",
+   "resumen": "El capitán afronta la última jornada del año tras ser el jugador más intenso el pasado domingo en el Metropolitano.",
+   "enlace": "https://as.com/futbol/primera/aguirre-lleva-a-gaya-a-estar-en-su-prime-701-metros-por-encima-de-los-24-kmh-ante-el-atletico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:29:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HMHD62QT35JGVCSX34XS2C6ID4.jpg?auth=6a20b1be16497fad711a8e7bc08fd2651e2fe2e297bac6e3046685fe5abd25ac",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Sociedad B - Córdoba, horario y cómo ver LaLiga Hypermotion online",
+   "resumen": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Real Sociedad B - Córdoba, de la jornada 19 de LaLiga Hypermotion.",
+   "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-horario-y-como-ver-laliga-hypermotion-online-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:29:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMPYT66RG5PZXFEAERN7COAIYI.jpg?auth=b15a2dca31128c15589525c6e2ba3b52f6462b49f00dcd1ee8e1c4b183d5c73e",
+   "calor": 10.8,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 7
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -70,7 +111,37 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:15:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
-   "calor": 6.9
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dos años sin tocar metal",
+   "resumen": "Este viernes se cumplen dos años del último título del Real Madrid, el broche a un 2024 en el que conquistó cinco trofeos. En febrero, los blancos tendrán la primera oportunidad de poner fin a esta…",
+   "enlace": "https://as.com/futbol/primera/dos-anos-sin-tocar-metal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:05:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/22WJNA7FVM2WC4LIJUEK4T2AQQ.JPG?auth=8c90256d4bfa4014d75ca3aad74812c4d1ae3c839dafc18bfb483da70f6f2c73",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Piqué la lía también en la Copa contra el Tenerife: “Mangazo histórico”... y es castigado",
+   "resumen": "El máximo accionista del Andorra, tras la tanda de penaltis que supuso la eliminación del conjunto tricolor, bajó al terreno de juego en busca del colegiado y le recriminó sus decisiones.",
+   "enlace": "https://as.com/futbol/pique-la-lia-tambien-en-la-copa-contra-el-tenerife-mangazo-historico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T18:59:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QRC6HPCBWBK6XMYP2CZOQWMTKA.jpg?auth=6768bb325e762610f97af580e01a42e9993e32249620b1987718d1fb17ccb035",
+   "calor": 6.6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Barcelona - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T18:45:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QZYHW3K4RNDHBOUD3RLVSJJ4CA.jpg?auth=c2322e11350476148657de3cf79e1e826883a5b8ffe236f7755166df9aaca16e",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -80,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T18:00:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IOXJV6SB65H25IX2ZMR45NUXVU.png?auth=b0d0fa8aaec3e291d073dd77786fdf64648753adb6768336a43e27ccf6a20720",
-   "calor": 6.3
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -90,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:31:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYFE7HNZAJHIFMTDBCBZVZK42Q.jpg?auth=70f8c3350476a398936a06845a85c86159b7791f790d520af48be1cc27021d36",
-   "calor": 6
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -100,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:14:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MI74HPM4GNFRPNYFOCANRVYOAA.jpeg?auth=88313efa7d12eabca895638a1053f603f8bb2e79973354d1d9327e965e143e61",
-   "calor": 5.9
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -110,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:00:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJ3IEESLBNL6LL6NOHHQZB3HJ4.jpg?auth=fd11ed1dca7e54c137a80b9b0a514a85ed51b81a89fbdb21e4b43178298c331f",
-   "calor": 5.8
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -120,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:23:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E5IEX556HNED5KT5CEQJAWIHUQ.jpg?auth=933f441444bbf76affe47c1dbfac342c5b50255e5498983e124c840bc8b43a70",
-   "calor": 5.4
+   "calor": 5.3
   },
   {
    "deporte": "boxeo",
@@ -130,7 +201,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 9.3,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -141,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 5.3
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -151,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:01:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NODROSL6LBFA3OAQQ6IMOXTSAQ.jpg?auth=a4821851f4a15aded6900d480eee764b3495656f6b15e22957a25cfe2e0fc6c7",
-   "calor": 5.3
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -161,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 13.2,
+   "calor": 13,
    "medios": 3
   },
   {
@@ -172,37 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Abrazo bajo la tormenta",
-   "resumen": "Apenas 12 horas después de la bomba... buen rollo entre Mourinho y Endrick. Ha sucedido hoy, en la comida de Navidad. Florentino, ausente por su rotura en el tendón de Aquiles.",
-   "enlace": "https://as.com/futbol/primera/abrazo-bajo-la-tormenta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:33:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWNWOWNFHVBIRAHUDDSNR3VV64.jpg?auth=183ba5e3e1be04f53a264a2ab2de2e92bee27ba810f90b45f4c2e7e34e891aad",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Matarazzo: “En Barcelona será clave aprovechar las ocasiones”",
-   "resumen": "El entrenador de la Real Sociedad cree que su equipo tiene que estar al 100% para rascar algo en Barcelona. Ochieng, baja para el Camp Nou.",
-   "enlace": "https://as.com/futbol/primera/matarazzo-en-barcelona-sera-clave-aprovechar-las-ocasiones-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:24:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FUABFRZXYRPWZBGLLCYHGKYZWQ.jpg?auth=f10519dfbb74c57020a98b0471b56c9f64d1386da64f25f6b735c52710ce6930",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ndjantou asombra a Francia",
-   "resumen": "El canterano del PSG ha irrumpido con fuerza y reivindica su puesto de titular. Marcó un gran gol en la final de la Intercontinental con tan solo 19 años.",
-   "enlace": "https://as.com/futbol/internacional/ndjantou-la-ultima-joya-de-luis-enrique-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:11:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
-   "calor": 4.8
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -212,37 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
-   "resumen": "Con Lionel Messi como principal foco de atención, están definidas las probables alineaciones para el match",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/como-formaran-los-equipos-en-la-despedida-de-carlos-tevez-en-un-partido-plagado-de-estrellas/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T14:28:29.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 4.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El máximo goleador español está en Castellón",
-   "resumen": "Jaime Pérez, jugador del filial albinegro, es el máximo goleador español del fútbol nacional con 15 tantos en 15 partidos.",
-   "enlace": "https://as.com/futbol/segunda/el-maximo-goleador-espanol-esta-en-castellon-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T14:03:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Betis vuelve a Castalia con un viejo recuerdo copero: el Castellón ya le eliminó en 1973",
-   "resumen": "Será el cuarto enfrentamiento entre ambos en la competición y el regreso de Pablo Fornals a su casa.",
-   "enlace": "https://as.com/futbol/el-betis-vuelve-a-castalia-con-un-viejo-recuerdo-copero-el-castellon-ya-le-elimino-en-1973-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T14:02:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
-   "calor": 4.3
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:00:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
-   "calor": 4.3
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:55:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 3.2
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +283,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 3.2
+   "calor": 3
   },
   {
    "deporte": "boxeo",
@@ -282,7 +293,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T10:33:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 6.5,
+   "calor": 6.4,
    "medios": 2
   },
   {
@@ -293,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 6,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -408,17 +419,6 @@ window.DATOS = {
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
    "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Endrick pide salir del Real Madrid en el mercado de enero",
-   "resumen": "\"Quiero salir, quiero tener minutos y jugar. A ver qué van a hacer. Debo tener fe en que voy a poder salir y poder jugar\", dijo al ser preguntado por la inminente apertura del mercado.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261217/endrick-pide-salir-real-madrid-mercado-enero_934201.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-18T00:26:37.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b247d93d0fa4.r_d.1660-851-0.jpeg",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",

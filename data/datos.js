@@ -1,26 +1,36 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T18:59:56.837Z",
+ "actualizado": "2026-12-18T19:54:09.363Z",
  "noticias": [
   {
    "deporte": "baloncesto",
-   "titulo": "Barça - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
+   "titulo": "Barcelona - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
    "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
    "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-18T18:45:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZT47AEEGQVJKPLSMVHXOD3QO6M.jpg?auth=ede7a080a1312d628aed92c7868a44ea8df4a1d09a9fd5dde8ef46e67cfbab88",
-   "calor": 7.4
+   "fecha": "2026-12-18T19:51:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QZYHW3K4RNDHBOUD3RLVSJJ4CA.jpg?auth=c2322e11350476148657de3cf79e1e826883a5b8ffe236f7755166df9aaca16e",
+   "calor": 7.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Más lío: Marruecos enreda con el sorteo",
-   "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
-   "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
+   "deporte": "baloncesto",
+   "titulo": "Baskonia - París, en directo: Euroliga, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/baloncesto/euroliga/baskonia-paris-en-directo-euroliga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-18T18:26:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
-   "calor": 7.2
+   "fecha": "2026-12-18T19:51:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RFID3OWMYVOF7GYMHNYE65SYIQ.jpg?auth=e0272d7cc10dfe26b6313a50dd46f78fba260d0293602fe2dc6372f4b148c2fe",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barça se asoma al abismo",
+   "resumen": "Los azulgranas encadenan seis derrotas consecutivas en Euroliga, su peor racha bajo el actual formato. La baja de Punter y la ausencia de generación, claves. De 8-3 al 8-9. Del coliderato al abismo…",
+   "enlace": "https://as.com/baloncesto/euroliga/el-barca-se-asoma-al-abismo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:45:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -28,9 +38,29 @@ window.DATOS = {
    "resumen": "El mítico arquero neerlandés Edwin van der Sar visitó algunos de los lugares destacados de esa provincia con su esposa Annemarie antes de disputar el homenaje del domingo en la Bombonera",
    "enlace": "https://www.infobae.com/deportes/2026/12/18/el-album-de-fotos-de-las-vacaciones-en-mendoza-de-una-leyenda-del-futbol-que-llego-al-pais-para-jugar-en-la-despedida-de-carlos-tevez/",
    "fuente": "Infobae",
-   "fecha": "2026-12-18T18:07:31.000Z",
+   "fecha": "2026-12-18T19:29:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sigue en directo el UCAM Murcia CAR - Amara Lleida de la jornada 14 de la Liga U",
+   "resumen": "Afrontamos la jornada número 14 de la Liga U con un partido espectacular entre murcianos y ilerdenses.",
+   "enlace": "https://as.com/baloncesto/videos/sigue-en-directo-el-ucam-murcia-car-amara-lleida-de-la-jornada-14-de-la-liga-u-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:26:09.000Z",
+   "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Más lío: Marruecos enreda con el sorteo",
+   "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
+   "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:15:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -40,17 +70,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T18:00:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IOXJV6SB65H25IX2ZMR45NUXVU.png?auth=b0d0fa8aaec3e291d073dd77786fdf64648753adb6768336a43e27ccf6a20720",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
    "titulo": "Reprimenda para Rashford",
-   "resumen": "El futbolista inglés,que no tiene apenas minutos desde octubre por una lesión de cadera, tuvo una charla con Pochettino después de ser pillado en una discoteca.",
+   "resumen": "El futbolista inglés, que no tiene apenas minutos desde octubre por una lesión de cadera, tuvo una charla con Pochettino después de ser pillado en una discoteca.",
    "enlace": "https://as.com/futbol/internacional/reprimenda-para-rashford-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-18T17:31:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYFE7HNZAJHIFMTDBCBZVZK42Q.jpg?auth=70f8c3350476a398936a06845a85c86159b7791f790d520af48be1cc27021d36",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -60,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:14:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MI74HPM4GNFRPNYFOCANRVYOAA.jpeg?auth=88313efa7d12eabca895638a1053f603f8bb2e79973354d1d9327e965e143e61",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -70,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:00:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJ3IEESLBNL6LL6NOHHQZB3HJ4.jpg?auth=fd11ed1dca7e54c137a80b9b0a514a85ed51b81a89fbdb21e4b43178298c331f",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -80,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:23:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E5IEX556HNED5KT5CEQJAWIHUQ.jpg?auth=933f441444bbf76affe47c1dbfac342c5b50255e5498983e124c840bc8b43a70",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "boxeo",
@@ -90,7 +120,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -101,7 +131,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -111,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:01:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NODROSL6LBFA3OAQQ6IMOXTSAQ.jpg?auth=a4821851f4a15aded6900d480eee764b3495656f6b15e22957a25cfe2e0fc6c7",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -121,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 14,
+   "calor": 13.5,
    "medios": 3
   },
   {
@@ -132,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -142,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:33:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWNWOWNFHVBIRAHUDDSNR3VV64.jpg?auth=183ba5e3e1be04f53a264a2ab2de2e92bee27ba810f90b45f4c2e7e34e891aad",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -152,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:24:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FUABFRZXYRPWZBGLLCYHGKYZWQ.jpg?auth=f10519dfbb74c57020a98b0471b56c9f64d1386da64f25f6b735c52710ce6930",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -162,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:11:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -182,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T14:28:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -192,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:03:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -202,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:02:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:00:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:55:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "boxeo",
@@ -242,7 +272,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T10:33:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 7.3,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -253,7 +283,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 6.8,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -264,18 +294,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:32:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 9.8,
+   "calor": 9.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Barça se asoma al abismo",
-   "resumen": "Los azulgranas encadenan seis derrotas consecutivas en Euroliga, su peor racha bajo el actual formato. La baja de Punter y la ausencia de generación, claves. De 8-3 al 8-9. Del coliderato al abismo…",
-   "enlace": "https://as.com/baloncesto/euroliga/el-barca-se-asoma-al-abismo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T07:06:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -401,16 +421,6 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Pedro Martínez, sancionado",
-   "resumen": "La Euroliga ha multado con 6.000 euros al entrenador del Madrid por “insultar y ser irrespetuoso” con los árbitros durante el partido frente al París.",
-   "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-sancionado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T23:08:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
    "titulo": "Pedro Martínez y la ausencia de Nick Smith: “Soy el máximo responsable”",
    "resumen": "El entrenador del Real Madrid habló en rueda de prensa tras la victoria frenta al Valencia en el Movistar Arena en la 18ª jornada de la Euroliga.",
    "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-y-la-ausencia-de-nick-smith-soy-el-maximo-responsable-f202612-n/",
@@ -426,17 +436,6 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Real Madrid vs. Valencia Basket de Euroliga",
-   "resumen": "El Real Madrid se impone por la mínima con un final de infarto en el Movistar Arena, a pesar de los 34 puntos anotados por Brook.",
-   "enlace": "https://as.com/videos/euroliga/resumen-del-real-madrid-vs-valencia-basket-de-euroliga-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T22:46:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
    "calor": 9.5,
    "medios": 3

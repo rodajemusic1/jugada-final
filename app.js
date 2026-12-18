@@ -273,7 +273,8 @@
       const firmaLarga = esCronica
         ? `Crónica automática de <b>Jugada Final</b> con datos de ${esc(n.datos)} · Partido del ${new Date(n.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long" }).replace(",", "")}`
         : `Por <b>${esc(n.autor || "Redacción Jugada Final")}</b> · ${fechaLarga(n.fecha)}`;
-      const url = location.href;
+      // Enlaces para compartir con su red marcada (?utm_source=...), así el panel de visitas dice de dónde llegó cada lector
+      const conMarca = (red) => location.origin + location.pathname + "?utm_source=" + red + "#/n/" + encodeURIComponent(id);
       const relacionados = [...ARTICULOS, ...CRONICAS].filter((x) => x.id !== n.id && x.deporte === n.deporte)
         .sort((a, b) => new Date(b.fecha) - new Date(a.fecha)).slice(0, 4);
       $("lector").innerHTML = `<div class="lector-cuerpo">
@@ -286,16 +287,16 @@
         <div class="texto">${cuerpo}</div>
         <div class="compartir">
           <span>Compartir:</span>
-          <a href="https://wa.me/?text=${encodeURIComponent(n.titulo + " " + url)}" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(n.titulo)}&url=${encodeURIComponent(url)}" target="_blank" rel="noopener">X</a>
+          <a href="https://wa.me/?text=${encodeURIComponent(n.titulo + " " + conMarca("whatsapp"))}" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(conMarca("facebook"))}" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(n.titulo)}&url=${encodeURIComponent(conMarca("x"))}" target="_blank" rel="noopener">X</a>
           <button type="button" id="copiar-enlace">Copiar enlace</button>
         </div>
         ${relacionados.length ? `<h2 class="titulo-seccion">Más de ${NOMBRE[n.deporte] || "Jugada Final"}</h2>
           <div class="relacionados">${relacionados.map((r) => `<a href="#/n/${encodeURIComponent(r.id)}"><span class="antetitulo">${r.tipo === "cronica" ? "Crónica" : "Jugada Final"}</span><b>${esc(r.titulo)}</b><span class="firma">${haceCuanto(r.fecha)}</span></a>`).join("")}</div>` : ""}
       </div>`;
       document.title = `${n.titulo} · Jugada Final`;
-      $("copiar-enlace").addEventListener("click", (e) => { navigator.clipboard?.writeText(url); e.target.textContent = "¡Copiado!"; });
+      $("copiar-enlace").addEventListener("click", (e) => { navigator.clipboard?.writeText(conMarca("enlace")); e.target.textContent = "¡Copiado!"; });
       // Contar la visita al artículo en GoatCounter
       // (la primera carga directa ya la cuenta count.js; aquí se cuentan los cambios dentro de la página)
       if (ultimoContado !== null && ultimoContado !== id && window.goatcounter?.count) window.goatcounter.count({ path: "/n/" + id, title: n.titulo });

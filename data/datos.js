@@ -1,26 +1,87 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T20:21:30.098Z",
+ "actualizado": "2026-12-18T20:27:56.306Z",
  "noticias": [
-  {
-   "deporte": "baloncesto",
-   "titulo": "Baskonia - París, en directo: Euroliga, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/baloncesto/euroliga/baskonia-paris-en-directo-euroliga-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T20:17:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 7.5
-  },
   {
    "deporte": "baloncesto",
    "titulo": "Barcelona - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
    "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
    "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-18T20:16:58.000Z",
+   "fecha": "2026-12-18T20:26:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QZYHW3K4RNDHBOUD3RLVSJJ4CA.jpg?auth=c2322e11350476148657de3cf79e1e826883a5b8ffe236f7755166df9aaca16e",
    "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baskonia - París, en directo: Euroliga, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/baloncesto/euroliga/baskonia-paris-en-directo-euroliga-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T20:21:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Desolación con Haliburton",
+   "resumen": "El base de los Pacers estará fuera de juego indefinidamente por una recaída en la distensión del isquiotibial izquierdo. Una noticia devastadora para unos Pacers que son un quiero y no puedo.",
+   "enlace": "https://as.com/baloncesto/desolacion-con-tyrese-haliburton-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T20:18:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Bayern abre el marcador ante Werder Bremen con gol de Díaz",
+   "resumen": "El gigante bávaro necesita un tirunfo para aliviar una mala racha.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401884700/werder-bremen-bayern-munich",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T20:17:02.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Colibríes regresan al futbol mexicano",
+   "resumen": "Colibríes de Morelos fue un club que tuvo un breve paso por la Liga MX. El equipo nació en diciembre de 2002 y varias figuras pasaron por la institución.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17655062/colibries-regresa-futbol-mexicano-liga-premier",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T20:14:26.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
+   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T20:14:26.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tebas pide se venda cerveza en partidos de LaLiga",
+   "resumen": "La venta de alcohol en los estadios españoles está prohibida, a diferencia de lo que ocurre en otros campeonatos europeos.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653502/laliga-javier-tebas-pide-venda-cerveza",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T20:14:26.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T20:14:26.000Z",
+   "imagen": null,
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +91,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 7.2
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cruz Azul cierra la puerta de salida a Lira en Liga MX?",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:44:52.000Z",
+   "imagen": null,
+   "calor": 9.6,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -40,7 +112,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T19:29:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -54,13 +126,86 @@ window.DATOS = {
   },
   {
    "deporte": "futbol",
+   "titulo": "Mourinho muestra su \"cariño\" a Endrick, quien pidió salir del Real Madrid",
+   "resumen": "Luego de declarar públicamente su deseo de salir, Endrick recibió un cariñoso abrazo de Mourinho en la cena navideña del Real Madrid.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17654586/real-madrid-mourinho-endrick-polemica-salida-cena",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:24:27.000Z",
+   "imagen": null,
+   "calor": 17.5,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
    "titulo": "Más lío: Marruecos enreda con el sorteo",
    "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
    "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-18T19:15:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
-   "calor": 7
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rayadas vs América: El aporte a selección que da la final",
+   "resumen": "Para Roberto Medina, la Liga MX Femenil le da un plus a la Selección Mexicana y en la final habrá varias convocadas.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17524448/rayadas-vs-america-aporte-seleccion-mexicana-roberto-medina",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:14:26.000Z",
+   "imagen": null,
+   "calor": 5.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores de Mayweather exigen claridad financiera",
+   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": 5.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los dos obstáculos del Barcelona para fichar a Haaland en un futuro",
+   "resumen": "Únete a ESPN para estar al día de las últimas noticias y rumores sobre fichajes de todo el mundo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17654435/barcelona-fichar-haaland-obstaculos-futuro-man-city",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T18:59:33.000Z",
+   "imagen": null,
+   "calor": 5.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid ante Roma y evita al Barcelona en Champions Femenil",
+   "resumen": "El ganador del duelo entre la Roma y el Real Madrid se enfrentará al Chelsea en cuartos de final.",
+   "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17653742/champions-league-femenil-real-madrid-roma-evita-barcelona",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T18:43:43.000Z",
+   "imagen": null,
+   "calor": 17.1,
+   "medios": 4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
+   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T18:30:30.000Z",
+   "imagen": null,
+   "calor": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona, Real Madrid y Valencia de Aguirre conocen sus rivales de Copa del Rey",
+   "resumen": "Hay 10 equipos de LaLiga aún en carrera en la competición.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653470/copa-del-rey-octavos-de-final-sorteo-barcelona-real-madrid",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T18:19:20.000Z",
+   "imagen": null,
+   "calor": 16.9,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -80,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:31:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYFE7HNZAJHIFMTDBCBZVZK42Q.jpg?auth=70f8c3350476a398936a06845a85c86159b7791f790d520af48be1cc27021d36",
-   "calor": 6.1
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -93,26 +238,6 @@ window.DATOS = {
    "calor": 5.9
   },
   {
-   "deporte": "futbol",
-   "titulo": "Balde, la duda metódica",
-   "resumen": "El futuro del lateral, que acaba en 2028, se debate estos días en el Barça. Hay voces que consideran que sería un error perderlo a sus 23 años. Otras, que se estancó y su venta puede ayudar en el…",
-   "enlace": "https://as.com/futbol/balde-la-duda-metodica-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T17:00:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJ3IEESLBNL6LL6NOHHQZB3HJ4.jpg?auth=fd11ed1dca7e54c137a80b9b0a514a85ed51b81a89fbdb21e4b43178298c331f",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cuarta eliminatoria copera entre Tenerife y Sevilla",
-   "resumen": "En las tres anteriores, siempre avanzaron los andaluces. El último cruce sucedió en 1967.",
-   "enlace": "https://as.com/futbol/copa_del_rey/cuarta-eliminatoria-copera-entre-tenerife-y-sevilla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T16:23:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E5IEX556HNED5KT5CEQJAWIHUQ.jpg?auth=933f441444bbf76affe47c1dbfac342c5b50255e5498983e124c840bc8b43a70",
-   "calor": 5.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
@@ -120,7 +245,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 9.4,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -131,16 +256,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Juanjo Arencibia defiende la postura de Louzán en el caso Novanet",
-   "resumen": "El presidente de la Real Federación Interinsular de Fútbol de Las Palmas (RFIFLP) aseguró que en la RFEF están “a muerte” con el gallego y dejó claro que la moción de censura del expresidente ha sido…",
-   "enlace": "https://as.com/futbol/seleccion/juanjo-arencibia-defiende-la-postura-de-louzan-en-el-caso-novanet-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T16:01:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NODROSL6LBFA3OAQQ6IMOXTSAQ.jpg?auth=a4821851f4a15aded6900d480eee764b3495656f6b15e22957a25cfe2e0fc6c7",
    "calor": 5.3
   },
   {
@@ -151,8 +266,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 9.3,
-   "medios": 2
+   "calor": 17.2,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -162,37 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Abrazo bajo la tormenta",
-   "resumen": "Apenas 12 horas después de la bomba... buen rollo entre Mourinho y Endrick. Ha sucedido hoy, en la comida de Navidad. Florentino, ausente por su rotura en el tendón de Aquiles.",
-   "enlace": "https://as.com/futbol/primera/abrazo-bajo-la-tormenta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:33:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWNWOWNFHVBIRAHUDDSNR3VV64.jpg?auth=183ba5e3e1be04f53a264a2ab2de2e92bee27ba810f90b45f4c2e7e34e891aad",
    "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Matarazzo: “En Barcelona será clave aprovechar las ocasiones”",
-   "resumen": "El entrenador de la Real Sociedad cree que su equipo tiene que estar al 100% para rascar algo en Barcelona. Ochieng, baja para el Camp Nou.",
-   "enlace": "https://as.com/futbol/primera/matarazzo-en-barcelona-sera-clave-aprovechar-las-ocasiones-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:24:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FUABFRZXYRPWZBGLLCYHGKYZWQ.jpg?auth=f10519dfbb74c57020a98b0471b56c9f64d1386da64f25f6b735c52710ce6930",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ndjantou asombra a Francia",
-   "resumen": "El canterano del PSG ha irrumpido con fuerza y reivindica su puesto de titular. Marcó un gran gol en la final de la Intercontinental con tan solo 19 años.",
-   "enlace": "https://as.com/futbol/internacional/ndjantou-la-ultima-joya-de-luis-enrique-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:11:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
-   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -203,36 +288,6 @@ window.DATOS = {
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
    "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
-   "resumen": "Con Lionel Messi como principal foco de atención, están definidas las probables alineaciones para el match",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/como-formaran-los-equipos-en-la-despedida-de-carlos-tevez-en-un-partido-plagado-de-estrellas/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T14:28:29.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El máximo goleador español está en Castellón",
-   "resumen": "Jaime Pérez, jugador del filial albinegro, es el máximo goleador español del fútbol nacional con 15 tantos en 15 partidos.",
-   "enlace": "https://as.com/futbol/segunda/el-maximo-goleador-espanol-esta-en-castellon-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T14:03:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Betis vuelve a Castalia con un viejo recuerdo copero: el Castellón ya le eliminó en 1973",
-   "resumen": "Será el cuarto enfrentamiento entre ambos en la competición y el regreso de Pablo Fornals a su casa.",
-   "enlace": "https://as.com/futbol/el-betis-vuelve-a-castalia-con-un-viejo-recuerdo-copero-el-castellon-ya-le-elimino-en-1973-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T14:02:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
-   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +307,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:55:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 3.3
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +317,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 3.3
+   "calor": 3.2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "En vivo: Pesaje oficial de los competidores de la CFL",
+   "resumen": "Antes de que suene la campana , acompáñanos a ver quiénes dan el peso para la cartelera que reunirá boxeo y artes marciales mixtas (MMA) en una misma noche. La liga debuta este sábado 19 de diciembre…",
+   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/18/en-vivo-pesaje-oficial-de-los-competidores-de-la-cfl/3753339",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T10:33:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
+   "calor": 6.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +338,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 2.1
+   "calor": 6.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -292,7 +359,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T05:28:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251030_091140_still.0000001.jpg",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: mucho cuidado con los pelotazos",
+   "resumen": "\"Cambio tienda de campaña que sólo fue usada una noche, por una cuna en buen estado. \" Anuncio clasificado “ Al pelotazo que recibió Lourdes Gurriel Jr. de los Tigres del Licey, debemos ponerle…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/lidom-mucho-cuidado-con-los-pelotazos/3752984",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T05:00:00.000Z",
+   "imagen": null,
+   "calor": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: cuatro equipos y 3 boletos en última fase de la regular",
+   "resumen": "Quince partidos , cinco fechas y tres boletos disponibles es lo que resta en la puja final hacia la clasificación en la recta final de la serie regular del béisbol otoño invernal dominicano. Las…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular/3752982",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T05:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -316,12 +405,52 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
+   "titulo": "MLB y jugadores terminan año sin acuerdo",
+   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T01:51:44.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
+   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T01:21:58.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "beisbol",
    "titulo": "¿Quién tiene la ventaja?",
    "resumen": "Cinco juegos quedan para el final de la serie regular del torneo Lidom 2026-27. En esas cinco fechas, que serán celebradas en forma corrida,",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
+   "calor": 3.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "La batalla que va perdiendo la MLB",
+   "resumen": "Desde la oficina de la MLB en Manhattan se puede mirar con impotencia cómo en dos décadas la NBA no paró de crecer como una bola de nieve en ingresos y en la campaña 2025-2026 la dejó detrás. Para…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/la-batalla-que-va-perdiendo-la-mlb/3752902",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
+   "calor": 1.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Marco Hernández necesita 17 apariciones para ganar título de bateo",
+   "resumen": "Marco Hernández batea para .366 y aparece como la única amenaza real a Ronny Simón ( .346 ) en la lucha por el liderato de bateo de la Lidom . Sin embargo, el jugador del cuadro de los Leones del…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo/3752955",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo-0fcf0e55-focus-0.08-0.61-400-300.jpg",
    "calor": 3.5
   },
   {
@@ -333,6 +462,16 @@ window.DATOS = {
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
    "calor": 1.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: El pitcheo hipotecó las opciones de playoffs a los Toros",
+   "resumen": "Con 16-29, a los Toros sobreviven con una respiración asistida que le será desconectada el sábado cuando se enfrenten Gigantes y Águilas . Un triunfo cibaeño este viernes también rompería el tanque de…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-el-pitcheo-hipoteco-las-opciones-de-playoffs-a-los-toros/3752722",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T23:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-el-pitcheo-hipoteco-las-opciones-de-playoffs-a-los-toros-eb0815f2-focus-0.1-0.35-400-300.jpg",
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -355,17 +494,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Resumen y resultado del Real Madrid - Valencia: Euroliga 2026-27",
-   "resumen": "El Real Madrid rompe su racha de dos derrotas seguidas en la Euroliga tras doblegar a un combativo Valencia. Feliz y Brooks, los mejores del duelo.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-valencia-basket-en-directo-jornada-18-de-la-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T22:50:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Grandes Ligas y sindicato vuelven a negociar, sin acuerdo a la vista",
    "resumen": "Las conversaciones de este jueves versaron sobre varios temas no económicos, como las apuestas deportivas y los traspasos, según informó la MLB en un comunicado divulgado en su página web.",
@@ -373,7 +501,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 1.5
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -387,33 +516,34 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
-   "titulo": "Licey elimina a los Toros y sube al segundo lugar en la tabla de posiciones",
-   "resumen": "Tigres del Licey derrotaron 9-5 a los Toros del Este para de esa manera eliminar matemáticamente al conjunto romanense",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/licey-elimina-toros-sube-segundo-lugar-tabla-posiciones_934092.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T03:12:08.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
-   "calor": -2.5
+   "titulo": "MLB y peloteros se reunieron este jueves pero el cierre continúa",
+   "resumen": "Las Grandes Ligas de béisbol ( MLB ) y el sindicato de jugadores celebraron este jueves una segunda ronda de negociaciones desde que comenzó el cierre patronal el 2 de diciembre, pero sin abordar las…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/mlb-y-peloteros-se-reunieron-este-jueves-pero-el-cierre-continua/3752808",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T19:01:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
-   "titulo": "Marcell Ozuna pega dos jonrones y Gigantes aplastan 15-6 al Escogido para empatar en el cuarto lugar",
-   "resumen": "Marcell Ozuna disparó dos cuadrangulares e impulsó cuatro carreras para encabezar el miércoles la ofensiva de los Gigantes del Cibao en su v",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/marcell-ozuna-pega-dos-jonrones-gigantes-aplastan-15-6-escogido-empatar-cuarto-lugar_934093.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T03:10:37.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
-   "calor": -2.5
+   "titulo": "Gutiérrez pide disculpas a Urueta tras su reacción al ser removido",
+   "resumen": "El lanzador cubano Vladimir Gutiérrez ofreció disculpas públicas a su dirigente Luis Urueta , a sus compañeros de equipo y a la fanaticada luego del gesto de molestia que protagonizó el pasado…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido/3752731",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T17:42:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
-   "titulo": "Jugador 7,000 en historia de Lidom",
-   "resumen": "¿Cuántos peloteros han actuado en la historia de Lidom desde 1951, digamos, un largo período de 75 años? ¿Quién lleva un auténtico registro",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/jugador-7-000-historia-lidom_934081.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T02:31:47.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
+   "titulo": "Lidom: Toros serán clave para Gigantes y Águilas",
+   "resumen": "Los Toros del Este quedaron eliminados de la contienda por la clasificación al round robin , pero tendrán un papel determinante en la lucha que libran los Gigantes del Cibao y las Águilas Cibaeñas por…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-toros-seran-clave-para-gigantes-y-aguilas/3752087",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T07:44:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -426,16 +556,6 @@ window.DATOS = {
    "calor": -4.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "De Lionel Messi a Harry Kane: quiénes son los 99 mejores atletas de los deportes colectivos en 2026",
-   "resumen": "Una reconocida publicación de Estados Unidos elaboró la clasificación con figuras de la NBA, la NFL, la MLB, la NHL, la WNBA y el fútbol mundial. La lista destaca a quienes marcaron el rumbo de sus…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/de-lionel-messi-a-harry-kane-quienes-son-los-99-mejores-atletas-de-los-deportes-colectivos-en-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T20:38:52.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
-   "calor": -4.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Polémica por el nocaut de Imane Khelif, la boxeadora que generó un debate en los Juegos Olímpicos por su género: “Ira, tristeza e injusticia”",
    "resumen": "La boxeadora que dio de qué hablar tras ganar el oro en 2024 se impuso ante la francesa Elsa Hemat en un combate profesional",
@@ -444,66 +564,6 @@ window.DATOS = {
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Fanáticos creen importante el tope salarial en las Grandes Ligas, según sondeo",
-   "resumen": "La encuesta de Ipsos Sports consultó a más de 1.000 adultos de Estados Unidos, incluidos aproximadamente 300 aficionados al béisbol, poco después de que comenzara el cierre patronal.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/fanaticos-creen-importante-tope-salarial-grandes-ligas-sondeo_934010.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T18:15:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Florial y Feliz lideran ofensiva, Licey se impone a los Toros en La Romana",
-   "resumen": "Estevan Florial encabezó la ofensiva azul al batear de 4-4 con tres carreras impulsadas y tres bases robadas, mientras que Angel Feliz conectó de 5-3 con dos dobles y dos remolcadas.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/florial-feliz-lideran-ofensiva-licey-impone-toros-romana_933977.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T03:14:43.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Con jonrones de Marmolejos y Polanco, el Escogido remonta y supera Gigantes",
-   "resumen": "Tras el partido, los bicampeones nacionales mejoran su récord a 24-20, mientras que los cibaeños se colocan con 20-24",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/jonrones-marmolejos-polanco-escogido-remonta-supera-gigantes_933976.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T03:04:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Gregory Polanco siente que debió dar más en las Ligas Mayores",
-   "resumen": "Atribuye a las lesiones el no haber demostrado todo su talento en el béisbol de las Grandes Ligas.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/gregory-polanco-siente-debio-dar-mas-ligas-mayores_933973.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T02:24:27.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "La MLB responde",
-   "resumen": "Lo que ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/mlb-responde_933968.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-16T01:20:41.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Escogido realiza acto de entrega de anillos de campeones de la pasada campaña",
-   "resumen": "La sortija correspondiente a la corona 18 de los bicampeones nacionales fue recibida por directivos, peloteros, coaches y colaboradores en general del Escogido Baseball Club.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/escogido-realiza-acto-entrega-anillos-campeones-pasada-campana_933931.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-15T22:22:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg",
-   "calor": -2.5
   }
  ],
  "cronicas": [
@@ -1449,6 +1509,59 @@ window.DATOS = {
      ]
     ]
    },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "r-lidom-2026-12-16",
+   "tipo": "cronica",
+   "resumen": true,
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-16T23:30:00.000Z",
+   "titulo": "Resumen LIDOM: triunfos de Gigantes, Estrellas y Tigres el miércoles 16",
+   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
+   "parrafos": [
+    "La LIDOM tuvo 3 juegos el miércoles 16 de diciembre. Estos fueron los resultados: Leones del Escogido 6, Gigantes del Cibao 15; Águilas Cibaeñas 2, Estrellas Orientales 4; Toros del Este 5, Tigres del Licey 9.",
+    "Los Gigantes del Cibao aplastan 15-6 a los Leones del Escogido. Marcell Ozuna se fue de 4-3 con dos jonrones, un doble y cuatro impulsadas. También destacaron Julio Carreras (2-1, un jonrón, tres impulsadas) y Noelvi Marte (4-2, dos impulsadas). Los Gigantes del Cibao conectaron doce imparables por 12 de los Leones del Escogido.",
+    "Las Estrellas Orientales derrotan 4-2 a las Águilas Cibaeñas. Robinson Canó se fue de 4-2 con una impulsada. Las Estrellas Orientales conectaron cinco imparables por 5 de las Águilas Cibaeñas.",
+    "Los Tigres del Licey remontan y vencen 9-5 a los Toros del Este. Elier Hernandez se fue de 4-3 con dos impulsadas. También destacaron Bryan Lavastida (5-3, dos impulsadas) y Gustavo Nunez (5-3, una impulsada). Los Tigres del Licey conectaron 14 imparables por 11 de los Toros del Este.",
+    "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .346; Luis Pena (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 0.94.",
+    "Próximos juegos: Gigantes del Cibao en casa de Toros del Este (7:15 p. m.); Estrellas Orientales en casa de Leones del Escogido (7:15 p. m.); Tigres del Licey en casa de Águilas Cibaeñas (7:15 p. m.)."
+   ],
+   "tabla": {
+    "cabeceras": [
+     "Visitante",
+     "C",
+     "Local",
+     "C"
+    ],
+    "filas": [
+     [
+      "Leones del Escogido",
+      6,
+      "Gigantes del Cibao",
+      15
+     ],
+     [
+      "Águilas Cibaeñas",
+      2,
+      "Estrellas Orientales",
+      4
+     ],
+     [
+      "Toros del Este",
+      5,
+      "Tigres del Licey",
+      9
+     ]
+    ]
+   },
+   "cids": [
+    "c-lidom-851494",
+    "c-lidom-851511",
+    "c-lidom-851443"
+   ],
    "datos": "MLB Stats API"
   },
   {
@@ -3952,15 +4065,27 @@ window.DATOS = {
   "beisbol": [
    {
     "nombre": "Bateo",
-    "titulo": "Líderes de bateo · LIDOM",
+    "titulo": "Líderes de bateo · LIDOM (bateadores calificados)",
     "columnas": [
      [
       "JJ",
       "Juegos"
      ],
      [
+      "VB",
+      "Veces al bate"
+     ],
+     [
+      "C",
+      "Carreras anotadas"
+     ],
+     [
       "H",
       "Hits"
+     ],
+     [
+      "2B",
+      "Dobles"
      ],
      [
       "HR",
@@ -3969,6 +4094,20 @@ window.DATOS = {
      [
       "CI",
       "Carreras impulsadas"
+     ],
+     [
+      "BR",
+      "Bases robadas"
+     ],
+     [
+      "OBP",
+      "Promedio de embasarse",
+      3
+     ],
+     [
+      "OPS",
+      "Embasarse + slugging",
+      3
      ],
      [
       "AVG",
@@ -3981,142 +4120,472 @@ window.DATOS = {
       "Ronny Simon",
       "Toros del Este",
       41,
+      153,
+      42,
       53,
+      10,
       4,
       28,
+      19,
+      0.453,
+      1.009,
       0.346
      ],
      [
       "Luis Liberato",
       "Águilas Cibaeñas",
       35,
+      139,
+      25,
       43,
+      10,
       0,
       20,
+      2,
+      0.368,
+      0.749,
       0.309
      ],
      [
       "Erik González",
       "Leones del Escogido",
       41,
+      164,
+      17,
       50,
+      12,
       0,
       16,
+      8,
+      0.354,
+      0.756,
       0.305
      ],
      [
       "Gustavo Nunez",
       "Tigres del Licey",
       38,
+      149,
+      18,
       44,
+      8,
       0,
       13,
+      17,
+      0.342,
+      0.718,
       0.295
      ],
      [
       "Noelvi Marte",
       "Gigantes del Cibao",
       41,
+      167,
+      33,
       49,
+      9,
       8,
       27,
+      15,
+      0.349,
+      0.84,
       0.293
      ],
      [
       "Steward Berroa",
       "Águilas Cibaeñas",
       37,
+      117,
+      30,
       34,
+      5,
       3,
       17,
+      7,
+      0.399,
+      0.826,
       0.291
      ],
      [
       "Harold Ramírez",
       "Estrellas Orientales",
       43,
+      161,
+      37,
       46,
+      7,
       1,
       11,
+      12,
+      0.375,
+      0.735,
       0.286
      ],
      [
       "Marco Luciano",
       "Estrellas Orientales",
       39,
+      145,
+      27,
       41,
       6,
+      6,
       28,
+      1,
+      0.407,
+      0.855,
       0.283
      ],
      [
       "Deyvison De Los Santos",
       "Gigantes del Cibao",
       39,
+      149,
+      17,
       42,
       6,
+      6,
       28,
+      3,
+      0.34,
+      0.783,
       0.282
      ],
      [
       "José Marmolejos",
       "Leones del Escogido",
       44,
+      150,
+      16,
       42,
+      11,
       6,
       27,
+      1,
+      0.396,
+      0.869,
       0.28
      ],
      [
       "Raimel Tapia",
       "Estrellas Orientales",
       42,
+      176,
+      28,
       48,
+      7,
       4,
       30,
+      7,
+      0.335,
+      0.716,
       0.273
      ],
      [
       "Gilberto Celestino",
       "Toros del Este",
       35,
+      135,
+      23,
       36,
+      6,
       0,
       17,
+      23,
+      0.348,
+      0.674,
       0.267
      ],
      [
       "Marcell Ozuna",
       "Gigantes del Cibao",
       41,
+      141,
+      29,
       36,
       9,
+      9,
       26,
+      1,
+      0.4,
+      0.911,
       0.255
      ],
      [
       "Cristhian Adames",
       "Tigres del Licey",
       35,
+      121,
+      22,
       28,
+      7,
       1,
       14,
+      5,
+      0.361,
+      0.675,
       0.231
      ],
      [
       "Junior Lake",
       "Leones del Escogido",
       39,
+      133,
+      20,
       24,
       1,
+      1,
       14,
+      9,
+      0.238,
+      0.479,
       0.18
+     ],
+     [
+      "Leo Bernal",
+      "Estrellas Orientales",
+      37,
+      117,
+      15,
+      20,
+      3,
+      5,
+      19,
+      2,
+      0.295,
+      0.62,
+      0.171
+     ],
+     [
+      "J.C. Escarra",
+      "Águilas Cibaeñas",
+      36,
+      124,
+      17,
+      21,
+      3,
+      2,
+      21,
+      0,
+      0.302,
+      0.576,
+      0.169
+     ]
+    ]
+   },
+   {
+    "nombre": "Jonrones",
+    "titulo": "Líderes de jonrones · LIDOM",
+    "columnas": [
+     [
+      "JJ",
+      "Juegos"
+     ],
+     [
+      "HR",
+      "Jonrones"
+     ],
+     [
+      "CI",
+      "Carreras impulsadas"
+     ],
+     [
+      "SLG",
+      "Slugging",
+      3
+     ],
+     [
+      "AVG",
+      "Promedio de bateo",
+      3
+     ]
+    ],
+    "filas": [
+     [
+      "Marcell Ozuna",
+      "Gigantes del Cibao",
+      41,
+      9,
+      26,
+      0.511,
+      0.255
+     ],
+     [
+      "Noelvi Marte",
+      "Gigantes del Cibao",
+      41,
+      8,
+      27,
+      0.491,
+      0.293
+     ],
+     [
+      "Deyvison De Los Santos",
+      "Gigantes del Cibao",
+      39,
+      6,
+      28,
+      0.443,
+      0.282
+     ],
+     [
+      "Marco Luciano",
+      "Estrellas Orientales",
+      39,
+      6,
+      28,
+      0.448,
+      0.283
+     ],
+     [
+      "José Marmolejos",
+      "Leones del Escogido",
+      44,
+      6,
+      27,
+      0.473,
+      0.28
+     ],
+     [
+      "Leo Bernal",
+      "Estrellas Orientales",
+      37,
+      5,
+      19,
+      0.325,
+      0.171
+     ],
+     [
+      "Kevin Alcántara",
+      "Tigres del Licey",
+      20,
+      4,
+      10,
+      0.523,
+      0.277
+     ],
+     [
+      "Rodolfo Castro",
+      "Estrellas Orientales",
+      20,
+      4,
+      18,
+      0.5,
+      0.25
+     ],
+     [
+      "Luis García Jr.",
+      "Gigantes del Cibao",
+      11,
+      4,
+      10,
+      0.837,
+      0.442
+     ],
+     [
+      "Jorge Mateo",
+      "Estrellas Orientales",
+      17,
+      4,
+      11,
+      0.408,
+      0.211
+     ],
+     [
+      "Gregory Polanco",
+      "Leones del Escogido",
+      23,
+      4,
+      19,
+      0.559,
+      0.265
+     ],
+     [
+      "Pablo Reyes",
+      "Gigantes del Cibao",
+      29,
+      4,
+      14,
+      0.485,
+      0.289
+     ],
+     [
+      "Ronny Simon",
+      "Toros del Este",
+      41,
+      4,
+      28,
+      0.556,
+      0.346
+     ],
+     [
+      "Raimel Tapia",
+      "Estrellas Orientales",
+      42,
+      4,
+      30,
+      0.381,
+      0.273
+     ],
+     [
+      "Leody Taveras",
+      "Águilas Cibaeñas",
+      21,
+      4,
+      15,
+      0.573,
+      0.32
+     ],
+     [
+      "Steward Berroa",
+      "Águilas Cibaeñas",
+      37,
+      3,
+      17,
+      0.427,
+      0.291
+     ],
+     [
+      "Vidal Bruján",
+      "Leones del Escogido",
+      29,
+      3,
+      12,
+      0.476,
+      0.291
+     ],
+     [
+      "Jasson Domínguez",
+      "Águilas Cibaeñas",
+      22,
+      3,
+      19,
+      0.563,
+      0.35
+     ],
+     [
+      "Josh Lester",
+      "Estrellas Orientales",
+      31,
+      3,
+      14,
+      0.385,
+      0.25
+     ],
+     [
+      "Ronny Mauricio",
+      "Tigres del Licey",
+      28,
+      3,
+      15,
+      0.299,
+      0.196
      ]
     ]
    },
    {
     "nombre": "Pitcheo",
-    "titulo": "Líderes de pitcheo · LIDOM",
+    "titulo": "Abridores con más entradas · LIDOM",
     "columnas": [
      [
       "G",
@@ -4138,6 +4607,18 @@ window.DATOS = {
       "Ponches"
      ],
      [
+      "BB",
+      "Boletos",
+      0,
+      true
+     ],
+     [
+      "WHIP",
+      "Corredores por entrada",
+      2,
+      true
+     ],
+     [
       "EFE",
       "Efectividad (carreras limpias por 9 entradas)",
       2,
@@ -4146,22 +4627,26 @@ window.DATOS = {
     ],
     "filas": [
      [
-      "Sauryn Lao",
-      "Leones del Escogido",
-      4,
-      3,
-      40.2,
-      22,
-      3.76
-     ],
-     [
       "Vladimir Gutierrez",
       "Tigres del Licey",
       2,
       2,
       42.2,
       38,
+      17,
+      1.36,
       4.01
+     ],
+     [
+      "Sauryn Lao",
+      "Leones del Escogido",
+      4,
+      3,
+      40.2,
+      22,
+      3,
+      1.06,
+      3.76
      ],
      [
       "Enny Romero",
@@ -4170,7 +4655,589 @@ window.DATOS = {
       1,
       40.2,
       25,
+      13,
+      1.25,
       4.43
+     ],
+     [
+      "Oscar De La Cruz",
+      "Estrellas Orientales",
+      2,
+      1,
+      39.1,
+      30,
+      12,
+      1.37,
+      3.2
+     ],
+     [
+      "Wily Peralta",
+      "Gigantes del Cibao",
+      4,
+      0,
+      39,
+      37,
+      20,
+      1.38,
+      1.85
+     ],
+     [
+      "Albert Abreu",
+      "Tigres del Licey",
+      3,
+      1,
+      38.1,
+      42,
+      12,
+      1.12,
+      3.05
+     ],
+     [
+      "Trevor Bauer",
+      "Estrellas Orientales",
+      3,
+      1,
+      37.1,
+      41,
+      17,
+      1.13,
+      1.93
+     ],
+     [
+      "Adonis Medina",
+      "Tigres del Licey",
+      2,
+      5,
+      36,
+      31,
+      10,
+      1.53,
+      6.5
+     ],
+     [
+      "Evan Grills",
+      "Toros del Este",
+      1,
+      1,
+      32,
+      24,
+      9,
+      1.38,
+      4.5
+     ],
+     [
+      "Phillips Valdez",
+      "Toros del Este",
+      1,
+      2,
+      32,
+      23,
+      10,
+      1.34,
+      3.66
+     ],
+     [
+      "Spencer Bivens",
+      "Estrellas Orientales",
+      1,
+      2,
+      31.1,
+      25,
+      11,
+      1.31,
+      4.31
+     ],
+     [
+      "Antonio Santos",
+      "Gigantes del Cibao",
+      0,
+      4,
+      31,
+      27,
+      9,
+      1.52,
+      5.81
+     ],
+     [
+      "Joan Adon",
+      "Águilas Cibaeñas",
+      3,
+      3,
+      29,
+      28,
+      9,
+      1.24,
+      3.72
+     ],
+     [
+      "Luis Pena",
+      "Águilas Cibaeñas",
+      3,
+      2,
+      28.2,
+      27,
+      4,
+      0.77,
+      0.94
+     ],
+     [
+      "Cristopher Molina",
+      "Gigantes del Cibao",
+      2,
+      1,
+      26.2,
+      21,
+      12,
+      1.54,
+      3.38
+     ],
+     [
+      "Luis Frías",
+      "Tigres del Licey",
+      1,
+      1,
+      26.1,
+      27,
+      14,
+      1.29,
+      3.42
+     ],
+     [
+      "Héctor Neris",
+      "Leones del Escogido",
+      1,
+      0,
+      25,
+      27,
+      6,
+      0.88,
+      1.44
+     ],
+     [
+      "Angel Sánchez",
+      "Leones del Escogido",
+      0,
+      1,
+      25,
+      9,
+      12,
+      1.36,
+      2.88
+     ],
+     [
+      "Juan Mercedes",
+      "Leones del Escogido",
+      3,
+      1,
+      23.2,
+      17,
+      5,
+      0.85,
+      2.28
+     ],
+     [
+      "Jonathan Aro",
+      "Águilas Cibaeñas",
+      3,
+      1,
+      23,
+      21,
+      8,
+      1.22,
+      3.13
+     ],
+     [
+      "Leandro Lopez",
+      "Águilas Cibaeñas",
+      3,
+      0,
+      22.2,
+      25,
+      7,
+      0.57,
+      1.19
+     ],
+     [
+      "Enmanuel Mejia",
+      "Gigantes del Cibao",
+      3,
+      1,
+      22.2,
+      23,
+      12,
+      1.15,
+      2.38
+     ],
+     [
+      "J.C. Mejía",
+      "Tigres del Licey",
+      2,
+      0,
+      22.2,
+      20,
+      10,
+      0.93,
+      1.19
+     ],
+     [
+      "Aaron Brooks",
+      "Toros del Este",
+      0,
+      3,
+      22.1,
+      20,
+      8,
+      1.48,
+      5.24
+     ],
+     [
+      "Wander Suero",
+      "Tigres del Licey",
+      0,
+      3,
+      22.1,
+      17,
+      11,
+      1.3,
+      3.22
+     ],
+     [
+      "Luis García",
+      "Estrellas Orientales",
+      1,
+      1,
+      22,
+      23,
+      9,
+      1.45,
+      4.5
+     ],
+     [
+      "Raul Brito",
+      "Águilas Cibaeñas",
+      3,
+      0,
+      21.1,
+      24,
+      10,
+      1.13,
+      1.69
+     ],
+     [
+      "Luis Moreno",
+      "Estrellas Orientales",
+      1,
+      1,
+      21.1,
+      17,
+      6,
+      1.64,
+      5.48
+     ],
+     [
+      "Hansel Robles",
+      "Gigantes del Cibao",
+      2,
+      1,
+      21.1,
+      21,
+      9,
+      1.41,
+      5.91
+     ],
+     [
+      "Jake Eder",
+      "Gigantes del Cibao",
+      1,
+      0,
+      20.2,
+      22,
+      8,
+      1.02,
+      1.31
+     ]
+    ]
+   },
+   {
+    "nombre": "Salvados",
+    "titulo": "Líderes de salvados · LIDOM",
+    "columnas": [
+     [
+      "JS",
+      "Juegos salvados"
+     ],
+     [
+      "OPS",
+      "Oportunidades de salvar"
+     ],
+     [
+      "IP",
+      "Entradas lanzadas",
+      1
+     ],
+     [
+      "SO",
+      "Ponches"
+     ],
+     [
+      "EFE",
+      "Efectividad",
+      2,
+      true
+     ]
+    ],
+    "filas": [
+     [
+      "Robinson Martínez",
+      "Leones del Escogido",
+      10,
+      11,
+      18.2,
+      24,
+      1.45
+     ],
+     [
+      "Luis García",
+      "Estrellas Orientales",
+      9,
+      11,
+      22,
+      23,
+      4.5
+     ],
+     [
+      "J.C. Mejía",
+      "Tigres del Licey",
+      9,
+      9,
+      22.2,
+      20,
+      1.19
+     ],
+     [
+      "Jonathan Aro",
+      "Águilas Cibaeñas",
+      8,
+      9,
+      23,
+      21,
+      3.13
+     ],
+     [
+      "Anderson Pilar",
+      "Gigantes del Cibao",
+      4,
+      6,
+      12.2,
+      14,
+      4.26
+     ],
+     [
+      "Kelly Austin",
+      "Leones del Escogido",
+      2,
+      2,
+      15.2,
+      16,
+      2.87
+     ],
+     [
+      "Joe Corbett",
+      "Toros del Este",
+      2,
+      2,
+      2.1,
+      4,
+      0
+     ],
+     [
+      "Joe Record",
+      "Toros del Este",
+      2,
+      5,
+      15.2,
+      18,
+      4.6
+     ],
+     [
+      "Gregory Santos",
+      "Estrellas Orientales",
+      2,
+      2,
+      15.2,
+      9,
+      0.57
+     ],
+     [
+      "Wander Suero",
+      "Tigres del Licey",
+      2,
+      4,
+      22.1,
+      17,
+      3.22
+     ],
+     [
+      "Patrick Weigel",
+      "Estrellas Orientales",
+      2,
+      2,
+      17.1,
+      13,
+      2.6
+     ],
+     [
+      "Ronaldo Alesandro",
+      "Toros del Este",
+      1,
+      2,
+      11.2,
+      9,
+      2.31
+     ],
+     [
+      "Joel Cesar",
+      "Gigantes del Cibao",
+      1,
+      2,
+      13,
+      3,
+      4.15
+     ],
+     [
+      "Jimmy Cordero",
+      "Gigantes del Cibao",
+      1,
+      1,
+      5.2,
+      6,
+      3.18
+     ],
+     [
+      "Yovanny Cruz",
+      "Gigantes del Cibao",
+      1,
+      1,
+      10,
+      13,
+      5.4
+     ]
+    ]
+   },
+   {
+    "nombre": "Equipos",
+    "equipos": true,
+    "titulo": "Estadísticas por equipo · LIDOM",
+    "columnas": [
+     [
+      "C",
+      "Carreras anotadas"
+     ],
+     [
+      "H",
+      "Hits"
+     ],
+     [
+      "HR",
+      "Jonrones"
+     ],
+     [
+      "BR",
+      "Bases robadas"
+     ],
+     [
+      "AVG",
+      "Promedio de bateo",
+      3
+     ],
+     [
+      "OPS",
+      "Embasarse + slugging",
+      3
+     ],
+     [
+      "EFE",
+      "Efectividad del pitcheo",
+      2,
+      true
+     ],
+     [
+      "SO",
+      "Ponches del pitcheo"
+     ]
+    ],
+    "filas": [
+     [
+      "Gigantes del Cibao",
+      "",
+      247,
+      398,
+      56,
+      50,
+      0.265,
+      0.789,
+      5.31,
+      368
+     ],
+     [
+      "Estrellas Orientales",
+      "",
+      258,
+      413,
+      33,
+      40,
+      0.263,
+      0.741,
+      3.58,
+      342
+     ],
+     [
+      "Toros del Este",
+      "",
+      229,
+      397,
+      28,
+      58,
+      0.258,
+      0.718,
+      5.27,
+      363
+     ],
+     [
+      "Leones del Escogido",
+      "",
+      234,
+      389,
+      29,
+      71,
+      0.255,
+      0.715,
+      4.77,
+      326
+     ],
+     [
+      "Tigres del Licey",
+      "",
+      221,
+      383,
+      22,
+      66,
+      0.253,
+      0.699,
+      3.86,
+      370
+     ],
+     [
+      "Águilas Cibaeñas",
+      "",
+      221,
+      374,
+      25,
+      50,
+      0.252,
+      0.704,
+      4.28,
+      374
      ]
     ]
    }
@@ -4387,6 +5454,268 @@ window.DATOS = {
       4
      ]
     ]
+   },
+   {
+    "nombre": "Equipos",
+    "equipos": true,
+    "titulo": "Estadísticas por equipo · LaLiga",
+    "columnas": [
+     [
+      "PJ",
+      "Partidos jugados"
+     ],
+     [
+      "GF",
+      "Goles a favor"
+     ],
+     [
+      "GC",
+      "Goles en contra",
+      0,
+      true
+     ],
+     [
+      "DG",
+      "Diferencia de goles"
+     ],
+     [
+      "GF/P",
+      "Goles a favor por partido",
+      2
+     ],
+     [
+      "GC/P",
+      "Goles en contra por partido",
+      2,
+      true
+     ],
+     [
+      "PTS",
+      "Puntos"
+     ]
+    ],
+    "filas": [
+     [
+      "Barcelona",
+      "",
+      17,
+      68,
+      18,
+      50,
+      4,
+      1.0588235294117647,
+      48
+     ],
+     [
+      "Real Madrid",
+      "",
+      17,
+      44,
+      14,
+      30,
+      2.588235294117647,
+      0.8235294117647058,
+      40
+     ],
+     [
+      "Atlético",
+      "",
+      17,
+      37,
+      22,
+      15,
+      2.176470588235294,
+      1.2941176470588236,
+      35
+     ],
+     [
+      "Betis",
+      "",
+      16,
+      28,
+      23,
+      5,
+      1.75,
+      1.4375,
+      31
+     ],
+     [
+      "Sevilla",
+      "",
+      16,
+      28,
+      23,
+      5,
+      1.75,
+      1.4375,
+      26
+     ],
+     [
+      "Real Sociedad",
+      "",
+      17,
+      28,
+      34,
+      -6,
+      1.6470588235294117,
+      2,
+      25
+     ],
+     [
+      "Athletic",
+      "",
+      16,
+      26,
+      17,
+      9,
+      1.625,
+      1.0625,
+      24
+     ],
+     [
+      "Villarreal",
+      "",
+      16,
+      26,
+      20,
+      6,
+      1.625,
+      1.25,
+      24
+     ],
+     [
+      "Alavés",
+      "",
+      16,
+      25,
+      24,
+      1,
+      1.5625,
+      1.5,
+      21
+     ],
+     [
+      "Racing",
+      "",
+      16,
+      25,
+      36,
+      -11,
+      1.5625,
+      2.25,
+      21
+     ],
+     [
+      "Deportivo",
+      "",
+      16,
+      20,
+      24,
+      -4,
+      1.25,
+      1.5,
+      19
+     ],
+     [
+      "Osasuna",
+      "",
+      16,
+      16,
+      29,
+      -13,
+      1,
+      1.8125,
+      19
+     ],
+     [
+      "Espanyol",
+      "",
+      16,
+      17,
+      17,
+      0,
+      1.0625,
+      1.0625,
+      18
+     ],
+     [
+      "Rayo",
+      "",
+      16,
+      18,
+      30,
+      -12,
+      1.125,
+      1.875,
+      18
+     ],
+     [
+      "Valencia",
+      "",
+      16,
+      15,
+      23,
+      -8,
+      0.9375,
+      1.4375,
+      17
+     ],
+     [
+      "Celta Vigo",
+      "",
+      16,
+      14,
+      19,
+      -5,
+      0.875,
+      1.1875,
+      14
+     ],
+     [
+      "Levante",
+      "",
+      16,
+      22,
+      30,
+      -8,
+      1.375,
+      1.875,
+      13
+     ],
+     [
+      "Getafe",
+      "",
+      16,
+      8,
+      26,
+      -18,
+      0.5,
+      1.625,
+      13
+     ],
+     [
+      "Elche",
+      "",
+      16,
+      17,
+      26,
+      -9,
+      1.0625,
+      1.625,
+      12
+     ],
+     [
+      "Málaga",
+      "",
+      16,
+      13,
+      40,
+      -27,
+      0.8125,
+      2.5,
+      5
+     ]
+    ]
    }
   ],
   "baloncesto": [
@@ -4397,6 +5726,11 @@ window.DATOS = {
      [
       "PJ",
       "Partidos"
+     ],
+     [
+      "MIN",
+      "Minutos por partido",
+      1
      ],
      [
       "PTS",
@@ -4422,6 +5756,16 @@ window.DATOS = {
       "TAP",
       "Tapones por partido",
       1
+     ],
+     [
+      "TC%",
+      "Porcentaje de tiros de campo",
+      1
+     ],
+     [
+      "3PT",
+      "Triples por partido",
+      1
      ]
     ],
     "filas": [
@@ -4429,151 +5773,1577 @@ window.DATOS = {
       "Luka Doncic",
       "Lakers",
       22,
+      36.409092,
       36.136364,
       6.6363635,
       7.681818,
       1.8181819,
-      0.54545456
+      0.54545456,
+      45.4379997253418,
+      4.7272725
      ],
      [
       "Victor Wembanyama",
       "Spurs",
       26,
+      31.461538,
       32.192307,
       12.538462,
       3.1538463,
       1.3846154,
-      3.6923077
+      3.6923077,
+      53.380001068115234,
+      2.1923077
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
       25,
+      34.2,
       31.16,
       4.24,
       5.2,
       0.84,
-      0.8
+      0.8,
+      46.94900131225586,
+      2.28
      ],
      [
       "Scottie Barnes",
       "Raptors",
       20,
+      34.95,
       28.05,
       6.8,
       5.55,
       1.55,
-      1.15
+      1.15,
+      50.67900085449219,
+      0.9
      ],
      [
       "Giannis Antetokounmpo",
       "Heat",
       24,
+      32.291668,
       27.208334,
       12.958333,
       5.3333335,
       0.9583333,
-      1.2083334
+      1.2083334,
+      60.28400039672852,
+      0.5
      ],
      [
       "Jayson Tatum",
       "Celtics",
       24,
+      35.166668,
       27.125,
       7.1666665,
       6.8333335,
       1,
-      0.625
+      0.625,
+      43.00400161743164,
+      2.9583333
      ],
      [
       "Jamal Murray",
       "Nuggets",
       24,
+      36.25,
       25.916666,
       4.375,
       5.3333335,
       1.3333334,
-      1
+      1,
+      49.880001068115234,
+      3.125
      ],
      [
       "Cooper Flagg",
       "Mavericks",
       25,
+      35.04,
       25.76,
       6.84,
       7.68,
       2.16,
-      0.96
+      0.96,
+      47.356998443603516,
+      1.48
      ],
      [
       "Devin Booker",
       "Suns",
       26,
+      35.03846,
       25.384615,
       2.6538463,
       5,
       1.0384616,
-      0.23076923
+      0.23076923,
+      46.12200164794922,
+      2.0384614
      ],
      [
       "Austin Reaves",
       "Lakers",
       20,
+      36.2,
       25.35,
       4.05,
       4.9,
       1.05,
-      0.2
+      0.2,
+      48.69599914550781,
+      2.4
      ],
      [
       "Jalen Brunson",
       "Knicks",
       27,
+      35.22222,
       25.25926,
       2.925926,
       6.111111,
       0.8148148,
-      0.2962963
+      0.2962963,
+      42.680999755859375,
+      2.4444444
      ],
      [
       "Donovan Mitchell",
       "Cavaliers",
       26,
+      33.884617,
       25.23077,
       4.4615383,
       5.269231,
       1.5769231,
-      0.42307693
+      0.42307693,
+      48.77000045776367,
+      2.5769231
      ],
      [
       "Darius Acuff Jr.",
       "Kings",
       25,
+      36.88,
       24.92,
       3.68,
       6.84,
       0.84,
-      0.28
+      0.28,
+      40.31700134277344,
+      2.96
      ],
      [
       "Anthony Davis",
       "Wizards",
       24,
+      34.583332,
       24.75,
       11.208333,
       2.5416667,
       1.1666666,
-      1.4583334
+      1.4583334,
+      52.07400131225586,
+      0.625
      ],
      [
       "Franz Wagner",
       "Magic",
       23,
+      35.565216,
       24.695652,
       6.7826085,
       7.695652,
       1.0869565,
-      0.39130434
+      0.39130434,
+      47.63999938964844,
+      1.0869565
+     ],
+     [
+      "Tyrese Maxey",
+      "76ers",
+      27,
+      35.074074,
+      24.518518,
+      3.2962964,
+      5.259259,
+      1.1851852,
+      0.4814815,
+      46.63800048828125,
+      2.1111112
+     ],
+     [
+      "Nikola Jokic",
+      "Nuggets",
+      25,
+      36.36,
+      24.28,
+      10.44,
+      8.8,
+      1.52,
+      0.8,
+      53.07500076293945,
+      1.32
+     ],
+     [
+      "Deni Avdija",
+      "Trail Blazers",
+      25,
+      32.92,
+      24,
+      7.24,
+      6.2,
+      1.08,
+      0.52,
+      48.882999420166016,
+      2.16
+     ],
+     [
+      "Zion Williamson",
+      "Pelicans",
+      25,
+      33.52,
+      23.36,
+      5.68,
+      3.08,
+      1.52,
+      0.92,
+      59.72200012207032,
+      0.52
+     ],
+     [
+      "Julius Randle",
+      "Nets",
+      26,
+      33.96154,
+      22.884615,
+      6.230769,
+      4.3461537,
+      1.0769231,
+      0.115384616,
+      49.02399826049805,
+      1.7307693
+     ],
+     [
+      "Alperen Sengun",
+      "Rockets",
+      24,
+      33.041668,
+      22.083334,
+      8.916667,
+      7.4166665,
+      0.9166667,
+      0.7916667,
+      56.54600143432618,
+      0.875
+     ],
+     [
+      "Pascal Siakam",
+      "Pacers",
+      26,
+      31.346153,
+      21.923077,
+      5.3076925,
+      3.4615386,
+      0.84615386,
+      0.30769232,
+      50.11800003051757,
+      1.8461539
+     ],
+     [
+      "Kevin Durant",
+      "Rockets",
+      27,
+      33.296295,
+      21.666666,
+      5.037037,
+      3.925926,
+      0.5185185,
+      0.7407407,
+      50.793998718261726,
+      1.6666666
+     ],
+     [
+      "Karl-Anthony Towns",
+      "Knicks",
+      25,
+      32.72,
+      21.24,
+      13.12,
+      4.04,
+      0.84,
+      0.84,
+      54.57099914550781,
+      1.8
+     ],
+     [
+      "Tyler Herro",
+      "Bucks",
+      26,
+      31.576923,
+      20.923077,
+      4.0384617,
+      4.576923,
+      0.84615386,
+      0.23076923,
+      44.444000244140625,
+      2.9615386
+     ],
+     [
+      "Keyonte George",
+      "Jazz",
+      27,
+      34.074074,
+      20.851852,
+      3.7407408,
+      6.5555553,
+      0.9259259,
+      0.18518518,
+      45.185001373291016,
+      2.4074075
+     ],
+     [
+      "Nickeil Alexander-Walker",
+      "Hawks",
+      26,
+      31.807692,
+      20.73077,
+      3.3461537,
+      2.8846154,
+      1.1153846,
+      0.46153846,
+      40.323001861572266,
+      3.1923077
+     ],
+     [
+      "Michael Porter Jr.",
+      "Pelicans",
+      25,
+      33.72,
+      20.12,
+      6.76,
+      1.76,
+      1.08,
+      0.36,
+      47.354000091552734,
+      3.32
+     ],
+     [
+      "Joel Embiid",
+      "76ers",
+      21,
+      31.857143,
+      20.095238,
+      8.809524,
+      4.3333335,
+      1.0952381,
+      1.0476191,
+      41.138999938964844,
+      0.47619048
+     ],
+     [
+      "Zach LaVine",
+      "Kings",
+      18,
+      32.72222,
+      19.944445,
+      3.9444444,
+      2.6111112,
+      1.0555556,
+      0.5,
+      49.59700012207031,
+      2.7222223
+     ],
+     [
+      "Darius Garland",
+      "Clippers",
+      25,
+      32.24,
+      19.72,
+      2.08,
+      6.72,
+      0.72,
+      0.2,
+      47.058998107910156,
+      2.4
+     ],
+     [
+      "Brandon Miller",
+      "Hornets",
+      23,
+      31.73913,
+      19.695652,
+      4.7826085,
+      2.9130435,
+      0.95652175,
+      0.73913044,
+      36.805999755859375,
+      2.6956522
+     ],
+     [
+      "Jalen Johnson",
+      "Hawks",
+      21,
+      33.04762,
+      19.666666,
+      8.857142,
+      6.1904764,
+      0.7619048,
+      0.47619048,
+      47.36800003051758,
+      0.9047619
+     ],
+     [
+      "Bam Adebayo",
+      "Heat",
+      26,
+      33.307693,
+      19.615385,
+      8.423077,
+      3.4615386,
+      1.6538461,
+      0.65384614,
+      52.553001403808594,
+      1
+     ],
+     [
+      "Kyrie Irving",
+      "Mavericks",
+      20,
+      30.8,
+      19.4,
+      3.65,
+      4.95,
+      1,
+      0.45,
+      41.94499969482422,
+      2.6
+     ],
+     [
+      "James Harden",
+      "Cavaliers",
+      25,
+      33.68,
+      19.2,
+      4.6,
+      6.48,
+      0.92,
+      0.36,
+      41.0880012512207,
+      2.88
+     ],
+     [
+      "Yaxel Lendeborg",
+      "Warriors",
+      26,
+      31.961538,
+      19.038462,
+      7.4615383,
+      3.9615386,
+      1,
+      0.6923077,
+      46.4379997253418,
+      1.8076923
+     ],
+     [
+      "Desmond Bane",
+      "Magic",
+      24,
+      34.125,
+      18.916666,
+      3.5833333,
+      3.0416667,
+      1.0416666,
+      0.41666666,
+      43.82400131225586,
+      4.25
+     ],
+     [
+      "Dylan Harper",
+      "Spurs",
+      21,
+      30.095238,
+      18.809525,
+      4.857143,
+      4.3809524,
+      0.8095238,
+      0.0952381,
+      52.66699981689453,
+      1.0952381
+     ],
+     [
+      "Ayo Dosunmu",
+      "Timberwolves",
+      28,
+      33.142857,
+      18.571428,
+      4.285714,
+      3.607143,
+      1.2857143,
+      0.35714287,
+      50.881999969482415,
+      2.1785715
+     ],
+     [
+      "Domantas Sabonis",
+      "Kings",
+      24,
+      31.166666,
+      13.791667,
+      12.75,
+      4.7083335,
+      0.45833334,
+      0.20833333,
+      59.154998779296875,
+      0.20833333
+     ],
+     [
+      "Walker Kessler",
+      "Lakers",
+      25,
+      31.96,
+      12.6,
+      11.16,
+      2.08,
+      1.08,
+      2.2,
+      65.6719970703125,
+      0.04
+     ],
+     [
+      "Isaiah Hartenstein",
+      "Thunder",
+      24,
+      26.541666,
+      7.7916665,
+      11.125,
+      3.5416667,
+      0.9583333,
+      0.5,
+      52.56399917602539,
+      0
+     ],
+     [
+      "Donovan Clingan",
+      "Trail Blazers",
+      27,
+      27.518518,
+      11.259259,
+      11,
+      2.2222223,
+      0.5185185,
+      2.1111112,
+      56.30599975585937,
+      0.8148148
+     ],
+     [
+      "Trae Young",
+      "Wizards",
+      27,
+      34.074074,
+      17.481482,
+      2.5925925,
+      8.888889,
+      1.1111112,
+      0.18518518,
+      40.2400016784668,
+      2.2962964
+     ],
+     [
+      "Davion Mitchell",
+      "Heat",
+      26,
+      35.423077,
+      15.730769,
+      2.5384614,
+      8.884615,
+      1.1923077,
+      0.53846157,
+      49.67300033569336,
+      2.1153846
+     ],
+     [
+      "Josh Giddey",
+      "Bulls",
+      24,
+      28.541666,
+      10.666667,
+      6.4583335,
+      8.791667,
+      0.45833334,
+      0.5416667,
+      42.194000244140625,
+      1.1666666
+     ],
+     [
+      "Dyson Daniels",
+      "Hawks",
+      26,
+      32.384617,
+      9.461538,
+      8.346154,
+      5.8076925,
+      2.8846154,
+      0.34615386,
+      48.847999572753906,
+      0.34615386
+     ],
+     [
+      "Matisse Thybulle",
+      "Lakers",
+      26,
+      24.23077,
+      7,
+      2.5384614,
+      1.0384616,
+      2.3076923,
+      0.8076923,
+      44.520999908447266,
+      1.4615384
+     ],
+     [
+      "Paul George",
+      "Celtics",
+      21,
+      30.238094,
+      18.190475,
+      5.142857,
+      4,
+      1.9047619,
+      0.2857143,
+      42.766998291015625,
+      2.9047618
+     ],
+     [
+      "Devin Vassell",
+      "Spurs",
+      26,
+      31.26923,
+      12.076923,
+      3.6923077,
+      2.9230769,
+      1.7307693,
+      0.5769231,
+      41.86000061035156,
+      1.8461539
+     ],
+     [
+      "Christian Braun",
+      "Nuggets",
+      24,
+      33.041668,
+      12.916667,
+      4.4583335,
+      2.5833333,
+      1.6666666,
+      0.33333334,
+      50.2130012512207,
+      1.5833334
+     ],
+     [
+      "VJ Edgecombe",
+      "76ers",
+      27,
+      34.296295,
+      13.407408,
+      5.703704,
+      4.5555553,
+      1.6666666,
+      0.44444445,
+      44.444000244140625,
+      1.6296296
+     ],
+     [
+      "Aday Mara",
+      "Thunder",
+      21,
+      23.47619,
+      11.142858,
+      7.952381,
+      1.9523809,
+      0.23809524,
+      1.8095238,
+      63.125,
+      0.04761905
+     ],
+     [
+      "Daniel Gafford",
+      "Mavericks",
+      26,
+      24,
+      10.5,
+      6.1538463,
+      2,
+      1,
+      1.5384616,
+      68.94400024414062,
+      0.30769232
+     ],
+     [
+      "Joan Beringer",
+      "Timberwolves",
+      25,
+      17.48,
+      5.28,
+      6.24,
+      0.6,
+      0.56,
+      1.44,
+      63.15800094604492,
+      0
+     ],
+     [
+      "Peyton Watson",
+      "Cavaliers",
+      23,
+      27.086956,
+      10.826087,
+      4.304348,
+      2.173913,
+      0.9130435,
+      1.3478261,
+      40.611000061035156,
+      1.173913
+     ],
+     [
+      "Stephen Curry",
+      "Warriors",
+      14,
+      27.357143,
+      29.428572,
+      3.4285715,
+      3.7857144,
+      0.78571427,
+      0.21428572,
+      52.3400001525879,
+      4.928571
+     ],
+     [
+      "Klay Thompson",
+      "Heat",
+      25,
+      24.52,
+      14.24,
+      1.92,
+      2.28,
+      0.36,
+      0.76,
+      41.319000244140625,
+      3.6
+     ],
+     [
+      "LaMelo Ball",
+      "Timberwolves",
+      21,
+      29,
+      18.095238,
+      4.3809524,
+      6.3333335,
+      1.5238096,
+      0.14285715,
+      40.59700012207031,
+      3.5714285
+     ],
+     [
+      "Tristan da Silva",
+      "Magic",
+      23,
+      29.652174,
+      14.130435,
+      3.6086957,
+      1.5652174,
+      0.4347826,
+      0.2173913,
+      47.56100082397461,
+      3.4347825
+     ],
+     [
+      "Lauri Markkanen",
+      "Jazz",
+      12,
+      30.083334,
+      17.25,
+      6.1666665,
+      1.6666666,
+      0.6666667,
+      0.41666666,
+      39.02399826049805,
+      3.25
+     ]
+    ]
+   },
+   {
+    "nombre": "Equipos",
+    "equipos": true,
+    "titulo": "Estadísticas por equipo · NBA",
+    "columnas": [
+     [
+      "PTS",
+      "Puntos por partido",
+      1
+     ],
+     [
+      "REB",
+      "Rebotes por partido",
+      1
+     ],
+     [
+      "AST",
+      "Asistencias por partido",
+      1
+     ],
+     [
+      "ROB",
+      "Robos por partido",
+      1
+     ],
+     [
+      "TAP",
+      "Tapones por partido",
+      1
+     ],
+     [
+      "TC%",
+      "Porcentaje de tiros de campo",
+      1
+     ],
+     [
+      "3P%",
+      "Porcentaje de triples",
+      1
+     ],
+     [
+      "PÉR",
+      "Pérdidas por partido",
+      1,
+      true
+     ]
+    ],
+    "filas": [
+     [
+      "Miami Heat",
+      "",
+      118.5,
+      42.96154,
+      29.23077,
+      8,
+      5.269231,
+      47.356998443603516,
+      35.687023401260376,
+      14.153846
+     ],
+     [
+      "Houston Rockets",
+      "",
+      118,
+      44.962963,
+      29,
+      7.4074073,
+      5.3703704,
+      49.275001525878906,
+      36.865341663360596,
+      13.592592
+     ],
+     [
+      "Los Angeles Lakers",
+      "",
+      117.30769,
+      41.807693,
+      24.307692,
+      10.5,
+      5.8076925,
+      47.89699935913086,
+      35.86413562297821,
+      15.461538
+     ],
+     [
+      "San Antonio Spurs",
+      "",
+      116.78571,
+      46.964287,
+      27.964285,
+      8.392858,
+      6.571429,
+      46.624000549316406,
+      34.13001894950867,
+      12.142858
+     ],
+     [
+      "Memphis Grizzlies",
+      "",
+      116.17857,
+      45.785713,
+      26.964285,
+      7.607143,
+      4.785714,
+      47.077999114990234,
+      37.17712163925171,
+      14.642858
+     ],
+     [
+      "Minnesota Timberwolves",
+      "",
+      116.03571,
+      46.42857,
+      25.642857,
+      8.464286,
+      5.178571,
+      47.99700164794922,
+      38.92156779766083,
+      15.071428
+     ],
+     [
+      "Denver Nuggets",
+      "",
+      115.48,
+      40.92,
+      27.68,
+      8.84,
+      4.44,
+      48.41999816894531,
+      34.50439274311066,
+      13.2
+     ],
+     [
+      "Cleveland Cavaliers",
+      "",
+      115.37037,
+      43.62963,
+      26.037037,
+      7.740741,
+      4.962963,
+      46.617000579833984,
+      35.90225577354431,
+      13.925926
+     ],
+     [
+      "Chicago Bulls",
+      "",
+      115.11539,
+      42.807693,
+      28.038462,
+      7.8461537,
+      5.4615383,
+      46.04399871826172,
+      34.770384430885315,
+      15.423077
+     ],
+     [
+      "Atlanta Hawks",
+      "",
+      114.42308,
+      45.5,
+      29.115385,
+      9.692307,
+      3.7692308,
+      44.76900100708008,
+      33.30308496952057,
+      14.692307
+     ],
+     [
+      "New Orleans Pelicans",
+      "",
+      114.25,
+      43.035713,
+      23.214285,
+      9.714286,
+      5.142857,
+      45.257999420166016,
+      33.99301469326019,
+      14.642858
+     ],
+     [
+      "Portland Trail Blazers",
+      "",
+      113.62963,
+      46.37037,
+      24.814816,
+      7,
+      5.4814816,
+      44.49100112915039,
+      34.427610039711,
+      15.62963
+     ],
+     [
+      "Indiana Pacers",
+      "",
+      113.40741,
+      42.444443,
+      28.074074,
+      7.7777777,
+      4.3333335,
+      47.37699890136719,
+      34.88371968269348,
+      13.296296
+     ],
+     [
+      "Dallas Mavericks",
+      "",
+      113.19231,
+      43.03846,
+      26.653847,
+      9.884615,
+      5.4615383,
+      46.73400115966797,
+      33.544304966926575,
+      14.307693
+     ],
+     [
+      "Oklahoma City Thunder",
+      "",
+      113.19231,
+      45.423077,
+      23.23077,
+      7.8846154,
+      4.923077,
+      46.29600143432617,
+      35.419127345085144,
+      11.461538
+     ],
+     [
+      "Golden State Warriors",
+      "",
+      113.15385,
+      43.807693,
+      27.884615,
+      8.230769,
+      5.1153846,
+      45.499000549316406,
+      36.63274645805359,
+      16.192308
+     ],
+     [
+      "Phoenix Suns",
+      "",
+      112.92308,
+      40.96154,
+      26.076923,
+      7.6923075,
+      3.5769231,
+      47.290000915527344,
+      36.25410795211792,
+      13.192307
+     ],
+     [
+      "Boston Celtics",
+      "",
+      112.55556,
+      44.48148,
+      27.148148,
+      8.407408,
+      4.4074073,
+      45.500999450683594,
+      37.21129298210144,
+      14.333333
+     ],
+     [
+      "Toronto Raptors",
+      "",
+      111.92308,
+      40.846153,
+      27.884615,
+      9.038462,
+      4.3461537,
+      46.08700180053711,
+      34.07494127750397,
+      12.653846
+     ],
+     [
+      "Philadelphia 76ers",
+      "",
+      111.25,
+      41.107143,
+      25.75,
+      8.142858,
+      4.607143,
+      45.9640007019043,
+      33.9400440454483,
+      11.464286
+     ],
+     [
+      "Brooklyn Nets",
+      "",
+      111.19231,
+      41.153847,
+      24.884615,
+      8.153846,
+      4.3846154,
+      45.53799819946289,
+      37.051039934158325,
+      16.615385
+     ],
+     [
+      "Detroit Pistons",
+      "",
+      110.61539,
+      41.23077,
+      27.538462,
+      9.653846,
+      5.576923,
+      46.29899978637695,
+      36.38297915458679,
+      13.653846
+     ],
+     [
+      "Milwaukee Bucks",
+      "",
+      110.03571,
+      44.392857,
+      25.535715,
+      7.071429,
+      4.607143,
+      44.35900115966797,
+      35.973042249679565,
+      15.357142
+     ],
+     [
+      "Utah Jazz",
+      "",
+      110.03571,
+      43.57143,
+      26.357143,
+      7.678571,
+      5.178571,
+      45.96500015258789,
+      35.145631432533264,
+      16.678572
+     ],
+     [
+      "New York Knicks",
+      "",
+      109.51852,
+      44.444443,
+      26.851852,
+      7,
+      4.4814816,
+      44.880001068115234,
+      36.35522723197937,
+      12.555555
+     ],
+     [
+      "Orlando Magic",
+      "",
+      109.44,
+      44.12,
+      26.56,
+      7.48,
+      4.28,
+      45.96900177001953,
+      37.01431453227997,
+      15.44
+     ],
+     [
+      "Washington Wizards",
+      "",
+      109.07407,
+      42.814816,
+      24.481482,
+      7.185185,
+      5.851852,
+      45.57600021362305,
+      34.121620655059814,
+      13.407408
+     ],
+     [
+      "LA Clippers",
+      "",
+      108.4,
+      40.64,
+      25.72,
+      8.84,
+      4.52,
+      45.23099899291992,
+      37.016573548316956,
+      15.92
+     ],
+     [
+      "Sacramento Kings",
+      "",
+      106.12,
+      41.68,
+      24.16,
+      7.6,
+      3.72,
+      44.547000885009766,
+      34.02298986911774,
+      15.76
+     ],
+     [
+      "Charlotte Hornets",
+      "",
+      102.96,
+      46.2,
+      22.2,
+      6.84,
+      4.56,
+      41.5359992980957,
+      32.963988184928894,
+      16.32
+     ]
+    ]
+   }
+  ]
+ },
+ "lideres": {
+  "beisbol": [
+   {
+    "titulo": "Promedio de bateo",
+    "abbr": "AVG",
+    "dec": 3,
+    "top": [
+     [
+      "Ronny Simon",
+      "Toros del Este",
+      0.346
+     ],
+     [
+      "Luis Liberato",
+      "Águilas Cibaeñas",
+      0.309
+     ],
+     [
+      "Erik González",
+      "Leones del Escogido",
+      0.305
+     ]
+    ]
+   },
+   {
+    "titulo": "Jonrones",
+    "abbr": "HR",
+    "dec": null,
+    "top": [
+     [
+      "Marcell Ozuna",
+      "Gigantes del Cibao",
+      9
+     ],
+     [
+      "Noelvi Marte",
+      "Gigantes del Cibao",
+      8
+     ],
+     [
+      "Deyvison De Los Santos",
+      "Gigantes del Cibao",
+      6
+     ]
+    ]
+   },
+   {
+    "titulo": "Carreras impulsadas",
+    "abbr": "CI",
+    "dec": null,
+    "top": [
+     [
+      "Raimel Tapia",
+      "Estrellas Orientales",
+      30
+     ],
+     [
+      "Deyvison De Los Santos",
+      "Gigantes del Cibao",
+      28
+     ],
+     [
+      "Marco Luciano",
+      "Estrellas Orientales",
+      28
+     ]
+    ]
+   },
+   {
+    "titulo": "Bases robadas",
+    "abbr": "BR",
+    "dec": null,
+    "top": [
+     [
+      "Gilberto Celestino",
+      "Toros del Este",
+      23
+     ],
+     [
+      "Ronny Simon",
+      "Toros del Este",
+      19
+     ],
+     [
+      "Gustavo Nunez",
+      "Tigres del Licey",
+      17
+     ]
+    ]
+   },
+   {
+    "titulo": "Efectividad (mín. 15 entradas)",
+    "abbr": "EFE",
+    "dec": 2,
+    "top": [
+     [
+      "Luis Pena",
+      "Águilas Cibaeñas",
+      0.94
+     ],
+     [
+      "Leandro Lopez",
+      "Águilas Cibaeñas",
+      1.19
+     ],
+     [
+      "J.C. Mejía",
+      "Tigres del Licey",
+      1.19
+     ]
+    ]
+   },
+   {
+    "titulo": "Ponches",
+    "abbr": "SO",
+    "dec": null,
+    "top": [
+     [
+      "Albert Abreu",
+      "Tigres del Licey",
+      42
+     ],
+     [
+      "Trevor Bauer",
+      "Estrellas Orientales",
+      41
+     ],
+     [
+      "Vladimir Gutierrez",
+      "Tigres del Licey",
+      38
+     ]
+    ]
+   },
+   {
+    "titulo": "Victorias",
+    "abbr": "G",
+    "dec": null,
+    "top": [
+     [
+      "Sauryn Lao",
+      "Leones del Escogido",
+      4
+     ],
+     [
+      "Wily Peralta",
+      "Gigantes del Cibao",
+      4
+     ],
+     [
+      "Enny Romero",
+      "Estrellas Orientales",
+      3
+     ]
+    ]
+   },
+   {
+    "titulo": "Juegos salvados",
+    "abbr": "JS",
+    "dec": null,
+    "top": [
+     [
+      "Robinson Martínez",
+      "Leones del Escogido",
+      10
+     ],
+     [
+      "Luis García",
+      "Estrellas Orientales",
+      9
+     ],
+     [
+      "J.C. Mejía",
+      "Tigres del Licey",
+      9
+     ]
+    ]
+   }
+  ],
+  "futbol": [
+   {
+    "titulo": "Goles",
+    "abbr": "G",
+    "dec": null,
+    "top": [
+     [
+      "Raphinha",
+      "Barcelona",
+      22
+     ],
+     [
+      "Kylian Mbappé",
+      "Real Madrid",
+      15
+     ],
+     [
+      "Yassir Zabiri",
+      "Racing Santander",
+      13
+     ]
+    ]
+   },
+   {
+    "titulo": "Asistencias",
+    "abbr": "A",
+    "dec": null,
+    "top": [
+     [
+      "Lamine Yamal",
+      "Barcelona",
+      11
+     ],
+     [
+      "Arda Güler",
+      "Real Madrid",
+      7
+     ],
+     [
+      "Javi Hernandez",
+      "Espanyol",
+      7
+     ]
+    ]
+   }
+  ],
+  "baloncesto": [
+   {
+    "titulo": "Puntos por partido",
+    "abbr": "PTS",
+    "dec": 1,
+    "top": [
+     [
+      "Luka Doncic",
+      "Lakers",
+      36.136364
+     ],
+     [
+      "Victor Wembanyama",
+      "Spurs",
+      32.192307
+     ],
+     [
+      "Shai Gilgeous-Alexander",
+      "Thunder",
+      31.16
+     ]
+    ]
+   },
+   {
+    "titulo": "Rebotes por partido",
+    "abbr": "REB",
+    "dec": 1,
+    "top": [
+     [
+      "Karl-Anthony Towns",
+      "Knicks",
+      13.12
+     ],
+     [
+      "Giannis Antetokounmpo",
+      "Heat",
+      12.958333
+     ],
+     [
+      "Domantas Sabonis",
+      "Kings",
+      12.75
+     ]
+    ]
+   },
+   {
+    "titulo": "Asistencias por partido",
+    "abbr": "AST",
+    "dec": 1,
+    "top": [
+     [
+      "Trae Young",
+      "Wizards",
+      8.888889
+     ],
+     [
+      "Davion Mitchell",
+      "Heat",
+      8.884615
+     ],
+     [
+      "Nikola Jokic",
+      "Nuggets",
+      8.8
+     ]
+    ]
+   },
+   {
+    "titulo": "Robos por partido",
+    "abbr": "ROB",
+    "dec": 1,
+    "top": [
+     [
+      "Dyson Daniels",
+      "Hawks",
+      2.8846154
+     ],
+     [
+      "Matisse Thybulle",
+      "Lakers",
+      2.3076923
+     ],
+     [
+      "Cooper Flagg",
+      "Mavericks",
+      2.16
+     ]
+    ]
+   },
+   {
+    "titulo": "Tapones por partido",
+    "abbr": "TAP",
+    "dec": 1,
+    "top": [
+     [
+      "Victor Wembanyama",
+      "Spurs",
+      3.6923077
+     ],
+     [
+      "Walker Kessler",
+      "Lakers",
+      2.2
+     ],
+     [
+      "Donovan Clingan",
+      "Trail Blazers",
+      2.1111112
+     ]
+    ]
+   },
+   {
+    "titulo": "Triples por partido",
+    "abbr": "3PT",
+    "dec": 1,
+    "top": [
+     [
+      "Stephen Curry",
+      "Warriors",
+      4.928571
+     ],
+     [
+      "Luka Doncic",
+      "Lakers",
+      4.7272725
+     ],
+     [
+      "Desmond Bane",
+      "Magic",
+      4.25
      ]
     ]
    }

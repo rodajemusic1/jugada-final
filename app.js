@@ -89,6 +89,10 @@
   // ---------- crónicas de los partidos ----------
   let cronicasVisibles = 8;
   const miniMarcador = (c) => {
+    if (c.resumen) return `<div class="mini-marcador ${c.deporte}">
+      <span class="mm-liga">${ICONO[c.deporte]} ${esc(c.liga)} · Resumen de la jornada</span>
+      ${c.tabla.filas.map(([v, vc, l, lc]) => `<span class="mm-fila gana"><span>${esc(v)} ${vc} · ${esc(l)} ${lc}</span></span>`).join("")}
+    </div>`;
     const m = c.marcador, gV = m.vc > m.lc, gL = m.lc > m.vc;
     return `<div class="mini-marcador ${c.deporte}">
       <span class="mm-liga">${ICONO[c.deporte]} ${esc(c.liga)} · Final</span>
@@ -106,12 +110,14 @@
     return out;
   }
   function pintarCronicas() {
-    const lista = deporte === "todos" ? alternar(CRONICAS) : filtra(CRONICAS);
+    // El resumen más reciente de la jornada va primero
+    const resumen = filtra(CRONICAS).find((c) => c.resumen);
+    const lista = [resumen, ...(deporte === "todos" ? alternar(CRONICAS) : filtra(CRONICAS)).filter((c) => c !== resumen)].filter(Boolean);
     $("seccion-cronicas").hidden = !lista.length;
     $("cronicas").innerHTML = lista.slice(0, cronicasVisibles).map((c) => `<a class="cronica-tarjeta" href="#/n/${encodeURIComponent(c.id)}">
         ${miniMarcador(c)}
         <h3>${esc(c.titulo)}</h3>
-        <div class="firma"><b class="sello">Crónica</b> · ${new Date(c.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric" }).replace(",", "")}</div>
+        <div class="firma"><b class="sello">${c.resumen ? "Resumen" : "Crónica"}</b> · ${new Date(c.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric" }).replace(",", "")}</div>
       </a>`).join("");
     $("ver-mas-cronicas").hidden = lista.length <= cronicasVisibles;
   }
@@ -164,6 +170,17 @@
     const s = Number(v).toFixed(dec);
     return abbr === "AVG" ? s.replace(/^0/, "") : s;
   }
+  // Tarjetas con los 3 mejores de cada categoría
+  function pintarLideres() {
+    const L = (D.lideres || {})[deporteTabla()] || [];
+    $("seccion-lideres").hidden = !L.length || deporte === "boxeo";
+    $("titulo-lideres").textContent = "Líderes · " + ({ beisbol: "LIDOM", futbol: "LaLiga", baloncesto: "NBA" }[deporteTabla()] || "");
+    const val = (v, l) => (l.dec == null ? v : (l.abbr === "AVG" ? Number(v).toFixed(3).replace(/^0/, "") : Number(v).toFixed(l.dec)));
+    $("lideres").innerHTML = L.map((l) => `<div class="lider-tarjeta">
+        <div class="lt-titulo">${esc(l.titulo)}</div>
+        ${l.top.map((t, i) => `<div class="lt-fila ${i === 0 ? "primero" : ""}"><span class="lt-pos">${i + 1}</span><span class="lt-nombre">${esc(t[0])}<small>${esc(t[1])}</small></span><b>${val(t[2], l)}</b></div>`).join("")}
+      </div>`).join("");
+  }
   function pintarJugadores() {
     const tablas = D.jugadores[deporteTabla()];
     if (!tablas) return;
@@ -184,13 +201,13 @@
       return c[3] ? Math.min(...vals) : Math.max(...vals);
     });
     $("jugadores").innerHTML =
-      `<thead><tr><th>#</th><th>Jugador</th>${t.columnas.map(([c, largo], i) =>
+      `<thead><tr><th>#</th><th>${t.equipos ? "Equipo" : "Jugador"}</th>${t.columnas.map(([c, largo], i) =>
         `<th data-col="${i}" title="${esc(largo)}" class="${orden.col === i ? "orden" : ""}">${c}${orden.col === i ? (orden.asc ? " ▲" : " ▼") : ""}</th>`).join("")}</tr></thead>
        <tbody>${filas.length ? filas.map((f, n) => `<tr>
          <td>${n + 1}</td>
-         <td><span class="jugador-nombre">${esc(f[0])}</span><span class="jugador-equipo">${esc(f[1])}</span></td>
+         <td><span class="jugador-nombre">${esc(f[0])}</span>${f[1] ? `<span class="jugador-equipo">${esc(f[1])}</span>` : ""}</td>
          ${t.columnas.map((c, i) => `<td class="${f[i + 2] === lider[i] ? "lider" : ""}">${formato(f[i + 2], c)}</td>`).join("")}
-       </tr>`).join("") : `<tr><td colspan="9" class="vacio">Nadie coincide con «${esc(q)}».</td></tr>`}</tbody>`;
+       </tr>`).join("") : `<tr><td colspan="${t.columnas.length + 2}" class="vacio">Nadie coincide con «${esc(q)}».</td></tr>`}</tbody>`;
   }
 
   $("pestanas").addEventListener("click", (e) => {
@@ -230,7 +247,7 @@
     $("nota-boxeo").hidden = !boxeo;
     pintarNoticias();
     pintarCronicas();
-    if (!boxeo) { pintarPartidos(); pintarPosiciones(); pintarJugadores(); }
+    if (!boxeo) { pintarPartidos(); pintarPosiciones(); pintarLideres(); pintarJugadores(); }
   }
   pintarTodo();
 
@@ -248,6 +265,9 @@
   const fechaLarga = (iso) => new Date(iso).toLocaleString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit" });
 
   function marcadorGrande(c) {
+    if (c.resumen) return `<div class="tabla-envoltura"><table class="tabla pizarra resultados"><thead><tr><th>Visitante</th><th>C</th><th>Local</th><th>C</th><th></th></tr></thead>
+      <tbody>${c.tabla.filas.map(([v, vc, l, lc], i) => { const cid = (c.cids || [])[i]; const hay = cid && CRONICAS.some((x) => x.id === cid);
+        return `<tr><td class="${vc > lc ? "gana" : ""}">${esc(v)}</td><td class="${vc > lc ? "gana" : ""}">${vc}</td><td class="${lc > vc ? "gana" : ""}">${esc(l)}</td><td class="${lc > vc ? "gana" : ""}">${lc}</td><td>${hay ? `<a class="leer-cronica" href="#/n/${encodeURIComponent(cid)}">Crónica →</a>` : ""}</td></tr>`; }).join("")}</tbody></table></div>`;
     const m = c.marcador;
     const lado = (eq, n, gana) => `<div class="mg-equipo ${gana ? "gana" : ""}"><span class="mg-nombre">${esc(eq)}</span><span class="mg-num">${n}</span></div>`;
     let extra = "";
@@ -307,7 +327,7 @@
         : esNoticia ? (n.resumen ? `<p>${esc(n.resumen)}</p>` : "") + contexto(n, equipos) + `<p class="fuente-original">Información de <b>${esc(n.fuente)}</b>. <a href="${esc(n.enlace)}" target="_blank" rel="noopener">Ver la nota original</a></p>`
         : formatoTexto(n.cuerpo);
       const firmaLarga = esNoticia ? `Vía <b>${esc(n.fuente)}</b> · ${fechaLarga(n.fecha)}` : esCronica
-        ? `Crónica automática de <b>Jugada Final</b> con datos de ${esc(n.datos)} · Partido del ${new Date(n.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long" }).replace(",", "")}`
+        ? `Crónica automática de <b>Jugada Final</b> con datos de ${esc(n.datos)} · ${n.resumen ? "Jornada" : "Partido"} del ${new Date(n.fecha).toLocaleDateString("es-DO", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long" }).replace(",", "")}`
         : `Por <b>${esc(n.autor || "Redacción Jugada Final")}</b> · ${fechaLarga(n.fecha)}`;
       // Enlaces para compartir con su red marcada (?utm_source=...), así el panel de visitas dice de dónde llegó cada lector
       const conMarca = (red) => location.origin + location.pathname + "?utm_source=" + red + "#/n/" + encodeURIComponent(id);
@@ -317,7 +337,7 @@
         .sort((a, b) => (deLosMismos(b) - deLosMismos(a)) || (new Date(b.fecha) - new Date(a.fecha))).slice(0, 4);
       $("lector").innerHTML = `<div class="lector-cuerpo">
         <a class="volver" href="#/">← Volver a la portada</a>
-        <span class="antetitulo">${NOMBRE[n.deporte] || ""} · ${esCronica ? "Crónica" : esNoticia ? "Noticia" : "Jugada Final"}</span>
+        <span class="antetitulo">${NOMBRE[n.deporte] || ""} · ${esCronica ? (n.resumen ? "Resumen de la jornada" : "Crónica") : esNoticia ? "Noticia" : "Jugada Final"}</span>
         <h1>${esc(n.titulo)}</h1>
         ${n.entradilla ? `<p class="entradilla">${esc(n.entradilla)}</p>` : ""}
         <div class="firma">${firmaLarga}</div>

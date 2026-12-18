@@ -186,18 +186,34 @@ async function lidomPosiciones() {
 }
 
 async function lidomJugadores() {
-  const base = `https://statsapi.mlb.com/api/v1/stats?stats=season&sportId=17&leagueId=${LIDOM}&season=${temporadaLidom()}&playerPool=qualified&limit=15`;
-  const [bat, pit] = await Promise.all([
-    pedir(base + "&group=hitting&sortStat=battingAverage&order=desc"),
-    pedir(base + "&group=pitching&sortStat=earnedRunAverage&order=asc")
+  const t = temporadaLidom();
+  const base = (pool, grupo, orden, dir, n) => `https://statsapi.mlb.com/api/v1/stats?stats=season&sportId=17&leagueId=${LIDOM}&season=${t}&playerPool=${pool}&limit=${n}&group=${grupo}&sortStat=${orden}&order=${dir}`;
+  const [bat, hr, pit, sv, eqBat, eqPit] = await Promise.all([
+    pedir(base("qualified", "hitting", "battingAverage", "desc", 30)),
+    pedir(base("all", "hitting", "homeRuns", "desc", 20)),
+    pedir(base("all", "pitching", "inningsPitched", "desc", 30)),
+    pedir(base("all", "pitching", "saves", "desc", 15)),
+    pedir(`https://statsapi.mlb.com/api/v1/teams/stats?season=${t}&sportIds=17&leagueIds=${LIDOM}&group=hitting&stats=season`),
+    pedir(`https://statsapi.mlb.com/api/v1/teams/stats?season=${t}&sportIds=17&leagueIds=${LIDOM}&group=pitching&stats=season`)
   ]);
+  const sp = (j) => j.stats[0].splits;
+  const pitEq = Object.fromEntries(sp(eqPit).map((x) => [x.team.id, x.stat]));
   return [
-    { nombre: "Bateo", titulo: "Líderes de bateo · LIDOM",
-      columnas: [["JJ", "Juegos"], ["H", "Hits"], ["HR", "Jonrones"], ["CI", "Carreras impulsadas"], ["AVG", "Promedio de bateo", 3]],
-      filas: bat.stats[0].splits.map((s) => [s.player.fullName, nom(s.team.name), s.stat.gamesPlayed, s.stat.hits, s.stat.homeRuns, s.stat.rbi, +s.stat.avg]) },
-    { nombre: "Pitcheo", titulo: "Líderes de pitcheo · LIDOM",
-      columnas: [["G", "Ganados"], ["P", "Perdidos", 0, true], ["IP", "Entradas lanzadas", 1], ["SO", "Ponches"], ["EFE", "Efectividad (carreras limpias por 9 entradas)", 2, true]],
-      filas: pit.stats[0].splits.map((s) => [s.player.fullName, nom(s.team.name), s.stat.wins, s.stat.losses, +s.stat.inningsPitched, s.stat.strikeOuts, +s.stat.era]) }
+    { nombre: "Bateo", titulo: "Líderes de bateo · LIDOM (bateadores calificados)",
+      columnas: [["JJ", "Juegos"], ["VB", "Veces al bate"], ["C", "Carreras anotadas"], ["H", "Hits"], ["2B", "Dobles"], ["HR", "Jonrones"], ["CI", "Carreras impulsadas"], ["BR", "Bases robadas"], ["OBP", "Promedio de embasarse", 3], ["OPS", "Embasarse + slugging", 3], ["AVG", "Promedio de bateo", 3]],
+      filas: sp(bat).map((x) => [x.player.fullName, nom(x.team.name), x.stat.gamesPlayed, x.stat.atBats, x.stat.runs, x.stat.hits, x.stat.doubles, x.stat.homeRuns, x.stat.rbi, x.stat.stolenBases, +x.stat.obp, +x.stat.ops, +x.stat.avg]) },
+    { nombre: "Jonrones", titulo: "Líderes de jonrones · LIDOM",
+      columnas: [["JJ", "Juegos"], ["HR", "Jonrones"], ["CI", "Carreras impulsadas"], ["SLG", "Slugging", 3], ["AVG", "Promedio de bateo", 3]],
+      filas: sp(hr).map((x) => [x.player.fullName, nom(x.team.name), x.stat.gamesPlayed, x.stat.homeRuns, x.stat.rbi, +x.stat.slg, +x.stat.avg]) },
+    { nombre: "Pitcheo", titulo: "Abridores con más entradas · LIDOM",
+      columnas: [["G", "Ganados"], ["P", "Perdidos", 0, true], ["IP", "Entradas lanzadas", 1], ["SO", "Ponches"], ["BB", "Boletos", 0, true], ["WHIP", "Corredores por entrada", 2, true], ["EFE", "Efectividad (carreras limpias por 9 entradas)", 2, true]],
+      filas: sp(pit).filter((x) => +x.stat.inningsPitched >= 15).map((x) => [x.player.fullName, nom(x.team.name), x.stat.wins, x.stat.losses, +x.stat.inningsPitched, x.stat.strikeOuts, x.stat.baseOnBalls, +x.stat.whip, +x.stat.era]) },
+    { nombre: "Salvados", titulo: "Líderes de salvados · LIDOM",
+      columnas: [["JS", "Juegos salvados"], ["OPS", "Oportunidades de salvar"], ["IP", "Entradas lanzadas", 1], ["SO", "Ponches"], ["EFE", "Efectividad", 2, true]],
+      filas: sp(sv).filter((x) => x.stat.saves > 0).map((x) => [x.player.fullName, nom(x.team.name), x.stat.saves, x.stat.saveOpportunities, +x.stat.inningsPitched, x.stat.strikeOuts, +x.stat.era]) },
+    { nombre: "Equipos", equipos: true, titulo: "Estadísticas por equipo · LIDOM",
+      columnas: [["C", "Carreras anotadas"], ["H", "Hits"], ["HR", "Jonrones"], ["BR", "Bases robadas"], ["AVG", "Promedio de bateo", 3], ["OPS", "Embasarse + slugging", 3], ["EFE", "Efectividad del pitcheo", 2, true], ["SO", "Ponches del pitcheo"]],
+      filas: sp(eqBat).map((x) => [nom(x.team.name), "", x.stat.runs, x.stat.hits, x.stat.homeRuns, x.stat.stolenBases, +x.stat.avg, +x.stat.ops, +(pitEq[x.team.id]?.era ?? 0), pitEq[x.team.id]?.strikeOuts ?? null]) }
   ];
 }
 
@@ -227,9 +243,13 @@ async function futbolPosiciones() {
   const j = await pedir("https://site.api.espn.com/apis/v2/sports/soccer/esp.1/standings");
   const val = (en, n) => +(en.stats.find((s) => s.name === n)?.value ?? 0);
   const filas = j.children[0].standings.entries
-    .map((en) => [en.team.shortDisplayName || en.team.displayName, val(en, "gamesPlayed"), val(en, "wins"), val(en, "ties"), val(en, "losses"), val(en, "pointDifferential"), val(en, "points")])
+    .map((en) => [en.team.shortDisplayName || en.team.displayName, val(en, "gamesPlayed"), val(en, "wins"), val(en, "ties"), val(en, "losses"), val(en, "pointDifferential"), val(en, "points"), val(en, "pointsFor"), val(en, "pointsAgainst")])
     .sort((a, b) => b[6] - a[6] || b[5] - a[5]);
-  return { titulo: "Posiciones · LaLiga", columnas: ["PJ", "G", "E", "P", "DG", "PTS"], grupos: [{ filas }] };
+  // Goles a favor y en contra, para la tabla de estadísticas por equipo
+  const equipos = { nombre: "Equipos", equipos: true, titulo: "Estadísticas por equipo · LaLiga",
+    columnas: [["PJ", "Partidos jugados"], ["GF", "Goles a favor"], ["GC", "Goles en contra", 0, true], ["DG", "Diferencia de goles"], ["GF/P", "Goles a favor por partido", 2], ["GC/P", "Goles en contra por partido", 2, true], ["PTS", "Puntos"]],
+    filas: filas.map((f) => [f[0], "", f[1], f[7], f[8], f[5], f[1] ? f[7] / f[1] : 0, f[1] ? f[8] / f[1] : 0, f[6]]) };
+  return { titulo: "Posiciones · LaLiga", columnas: ["PJ", "G", "E", "P", "DG", "PTS"], grupos: [{ filas: filas.map((f) => f.slice(0, 7)) }], equipos };
 }
 
 async function futbolJugadores() {
@@ -262,13 +282,83 @@ async function nbaPosiciones() {
 async function nbaJugadores() {
   const d = new Date();
   const temporada = d.getMonth() >= 8 ? d.getFullYear() + 1 : d.getFullYear();
-  const j = await pedir(`https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/statistics/byathlete?limit=15&sort=offensive.avgPoints:desc&season=${temporada}&seasontype=2`);
+  const j = await pedir(`https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/statistics/byathlete?limit=40&sort=offensive.avgPoints:desc&season=${temporada}&seasontype=2`);
+  // Se suman los 8 mejores de rebotes, asistencias, robos, tapones y triples, para que sus líderes reales estén en la tabla
+  const extra = await Promise.all(["general.avgRebounds", "offensive.avgAssists", "defensive.avgSteals", "defensive.avgBlocks", "offensive.avgThreePointFieldGoalsMade"].map((orden) =>
+    intentar("NBA " + orden, () => pedir(`https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/statistics/byathlete?limit=8&sort=${orden}:desc&season=${temporada}&seasontype=2`), null)));
+  const vistos = new Set(j.athletes.map((a) => a.athlete.id));
+  extra.filter(Boolean).forEach((x) => x.athletes.forEach((a) => { if (!vistos.has(a.athlete.id)) { vistos.add(a.athlete.id); j.athletes.push(a); } }));
   const idx = Object.fromEntries(j.categories.map((c) => [c.name, c.names]));
   const v = (a, cat, n) => +a.categories.find((c) => c.name === cat).values[idx[cat].indexOf(n)];
   return [{ nombre: "Promedios", titulo: "Líderes de anotación · NBA",
-    columnas: [["PJ", "Partidos"], ["PTS", "Puntos por partido", 1], ["REB", "Rebotes por partido", 1], ["AST", "Asistencias por partido", 1], ["ROB", "Robos por partido", 1], ["TAP", "Tapones por partido", 1]],
+    columnas: [["PJ", "Partidos"], ["MIN", "Minutos por partido", 1], ["PTS", "Puntos por partido", 1], ["REB", "Rebotes por partido", 1], ["AST", "Asistencias por partido", 1], ["ROB", "Robos por partido", 1], ["TAP", "Tapones por partido", 1], ["TC%", "Porcentaje de tiros de campo", 1], ["3PT", "Triples por partido", 1]],
     filas: j.athletes.map((a) => [a.athlete.displayName, a.athlete.teamName || a.athlete.teamShortName || "",
-      v(a, "general", "gamesPlayed"), v(a, "offensive", "avgPoints"), v(a, "general", "avgRebounds"), v(a, "offensive", "avgAssists"), v(a, "defensive", "avgSteals"), v(a, "defensive", "avgBlocks")]) }];
+      v(a, "general", "gamesPlayed"), v(a, "general", "avgMinutes"), v(a, "offensive", "avgPoints"), v(a, "general", "avgRebounds"), v(a, "offensive", "avgAssists"), v(a, "defensive", "avgSteals"), v(a, "defensive", "avgBlocks"), v(a, "offensive", "fieldGoalPct"), v(a, "offensive", "avgThreePointFieldGoalsMade")]) },
+  await intentar("NBA equipos", () => nbaEquipos(temporada), null)].filter(Boolean);
+}
+async function nbaEquipos(temporada) {
+  const j = await pedir(`https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/statistics/byteam?season=${temporada}&seasontype=2&limit=40`);
+  // Las categorías vienen dos veces (propias y del rival): se usan las primeras, que traen los nombres
+  const idx = {};
+  j.categories.forEach((c, i) => { if (c.names && !idx[c.name]) idx[c.name] = { i, names: c.names }; });
+  const v = (t, cat, n) => { const k = idx[cat]; const c = t.categories[k.i]; return +(c?.values?.[k.names.indexOf(n)] ?? 0); };
+  return { nombre: "Equipos", equipos: true, titulo: "Estadísticas por equipo · NBA",
+    columnas: [["PTS", "Puntos por partido", 1], ["REB", "Rebotes por partido", 1], ["AST", "Asistencias por partido", 1], ["ROB", "Robos por partido", 1], ["TAP", "Tapones por partido", 1], ["TC%", "Porcentaje de tiros de campo", 1], ["3P%", "Porcentaje de triples", 1], ["PÉR", "Pérdidas por partido", 1, true]],
+    filas: j.teams.map((t) => [t.team.displayName, "", v(t, "offensive", "avgPoints"), v(t, "general", "avgRebounds"), v(t, "offensive", "avgAssists"), v(t, "defensive", "avgSteals"), v(t, "defensive", "avgBlocks"), v(t, "offensive", "fieldGoalPct"), v(t, "offensive", "threePointFieldGoalPct"), v(t, "offensive", "avgTurnovers")])
+      .sort((a, b) => b[2] - a[2]) };
+}
+
+// ---------- LÍDERES (los 3 mejores de cada categoría) ----------
+const LID_BEIS = [["Bateo", "AVG", "Promedio de bateo"], ["Jonrones|Bateo", "HR", "Jonrones"], ["Jonrones|Bateo", "CI", "Carreras impulsadas"], ["Bateo", "BR", "Bases robadas"],
+  ["Pitcheo", "EFE", "Efectividad (mín. 15 entradas)"], ["Pitcheo", "SO", "Ponches"], ["Pitcheo", "G", "Victorias"], ["Salvados", "JS", "Juegos salvados"]];
+const LID_FUT = [["Goleadores", "G", "Goles"], ["Asistencias", "A", "Asistencias"]];
+const LID_NBA = [["Promedios", "PTS", "Puntos por partido"], ["Promedios", "REB", "Rebotes por partido"], ["Promedios", "AST", "Asistencias por partido"],
+  ["Promedios", "ROB", "Robos por partido"], ["Promedios", "TAP", "Tapones por partido"], ["Promedios", "3PT", "Triples por partido"]];
+function lideres(tablas, config) {
+  if (!tablas) return null;
+  return config.map(([nombres, abbr, titulo]) => {
+    const filas = new Map(); let col;
+    for (const n of nombres.split("|")) {
+      const t = tablas.find((x) => x.nombre === n); if (!t) continue;
+      const k = t.columnas.findIndex((c) => c[0] === abbr); if (k < 0) continue;
+      col = col || t.columnas[k];
+      t.filas.forEach((f) => { if (f[k + 2] != null && !filas.has(f[0])) filas.set(f[0], [f[0], f[1], f[k + 2]]); });
+    }
+    if (!col) return null;
+    const top = [...filas.values()].sort((a, b) => col[3] ? a[2] - b[2] : b[2] - a[2]).slice(0, 3);
+    return top.length ? { titulo, abbr, dec: col[2] ?? null, top } : null;
+  }).filter(Boolean);
+}
+
+// ---------- RESUMEN DIARIO DE LA LIDOM ----------
+function resumenLidom(dia, juegos, cronicasDia, pos, jug, porJugar) {
+  if (!juegos.length) return null;
+  const res = juegos.map(partidoLidom);
+  const ganadores = res.map((p) => (p.vc > p.lc ? p.visita : p.local));
+  const corto = (n) => n.replace(/ (del|de los|de las) .*/, "").replace(/^(Tigres|Leones|Gigantes|Toros) /, "").replace(/^Estrellas Orientales$/, "Estrellas").replace(/^Águilas Cibaeñas$/, "Águilas");
+  const fecha = new Date(juegos.map((g) => g.gameDate).sort().pop());
+  const diaTxt = fecha.toLocaleDateString("es-DO", { timeZone: "America/Santo_Domingo", weekday: "long", day: "numeric", month: "long" }).replace(",", "");
+  const lista = ganadores.map(corto);
+  const titulo = `Resumen LIDOM: ${lista.length > 1 ? "triunfos de " + lista.slice(0, -1).join(", ") + " y " + lista.at(-1) : "triunfo de " + lista[0]} el ${diaTxt.split(" ").slice(0, 2).join(" ")}`;
+  const parrafos = [];
+  parrafos.push(`La LIDOM tuvo ${res.length === 1 ? "un juego" : res.length + " juegos"} el ${diaTxt}. Estos fueron los resultados: ${res.map((p) => `${p.visita} ${p.vc}, ${p.local} ${p.lc}`).join("; ")}.`);
+  cronicasDia.forEach((c) => parrafos.push(`${c.titulo}. ${c.parrafos[0] || ""}`.trim()));
+  const filas = pos?.grupos?.[0]?.filas || [];
+  if (filas.length) {
+    const [lid] = filas;
+    parrafos.push(`Así va la tabla: ${lid[0]} (${lid[1]}-${lid[2]}) ${filas.length > 1 && filas[1][4] === "-" ? "comparte" : "tiene"} el primer lugar. Les siguen ` +
+      filas.slice(1).map((f) => `${f[0]} (${f[1]}-${f[2]}, a ${f[4]} juegos)`).join(", ") + ".");
+  }
+  const lb = lideres(jug, LID_BEIS) || [];
+  const L = (abbr) => lb.find((x) => x.abbr === abbr)?.top[0];
+  const hr = L("HR"), avg = L("AVG"), efe = L("EFE");
+  const lideresTxt = [hr && `${hr[0]} (${hr[1]}) lidera en jonrones con ${hr[2]}`, avg && `${avg[0]} (${avg[1]}) en promedio de bateo con ${String(avg[2].toFixed(3)).replace(/^0/, "")}`, efe && `${efe[0]} (${efe[1]}) en efectividad (mínimo 15 entradas) con ${efe[2].toFixed(2)}`].filter(Boolean);
+  if (lideresTxt.length) parrafos.push("Entre los líderes individuales, " + lideresTxt.join("; ") + ".");
+  if (porJugar.length) parrafos.push("Próximos juegos: " + porJugar.map((p) => `${p.visita} en casa de ${p.local} (${p.estado})`).join("; ") + ".");
+  return { id: `r-lidom-${dia}`, tipo: "cronica", resumen: true, deporte: "beisbol", liga: "LIDOM", fecha: fecha.toISOString(),
+    titulo, entradilla: `Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.`,
+    parrafos, tabla: { cabeceras: ["Visitante", "C", "Local", "C"], filas: res.map((p) => [p.visita, p.vc, p.local, p.lc]) },
+    cids: res.map((p) => p.cid), datos: "MLB Stats API" };
 }
 
 // ---------- todo junto ----------
@@ -325,6 +415,14 @@ async function nbaJugadores() {
   fin(evNba).forEach((e) => cronicas.push(intentar("Crónica NBA", async () => cronicaNba(e, null), null)));
 
   const nuevas = (await Promise.all(cronicas)).filter(Boolean);
+  // Resumen de la última jornada de la LIDOM
+  if (diaLidom) {
+    const delDia = finLidom.filter((g) => diaRDde(g.gameDate) === diaLidom);
+    const ids = new Set(delDia.map((g) => `c-lidom-${g.gamePk}`));
+    const porJugar = (juegosLidom || []).filter((g) => g.status.abstractGameState === "Preview" && diaRDde(g.gameDate) >= diaRD(0)).map(partidoLidom);
+    const r = await intentar("Resumen LIDOM", async () => resumenLidom(diaLidom, delDia, nuevas.filter((c) => ids.has(c.id)), lpos, ljug, porJugar), null);
+    if (r) nuevas.push(r);
+  }
   // Se conservan las crónicas de días anteriores (hasta 7 días) para que sus enlaces sigan funcionando
   const ids = new Set(nuevas.map((c) => c.id));
   const todasCronicas = [...nuevas, ...(anterior.cronicas || []).filter((c) => !ids.has(c.id) && Date.now() - new Date(c.fecha) < 7 * 864e5)]
@@ -335,8 +433,9 @@ async function nbaJugadores() {
     noticias: lista,
     cronicas: todasCronicas,
     partidos,
-    posiciones: { beisbol: lpos, futbol: fpos, baloncesto: npos },
-    jugadores: { beisbol: ljug, futbol: fjug, baloncesto: njug }
+    posiciones: { beisbol: lpos, futbol: fpos && { ...fpos, equipos: undefined }, baloncesto: npos },
+    jugadores: { beisbol: ljug, futbol: fjug && fpos?.equipos ? [...fjug, fpos.equipos] : fjug, baloncesto: njug },
+    lideres: { beisbol: lideres(ljug, LID_BEIS), futbol: lideres(fjug, LID_FUT), baloncesto: lideres(njug, LID_NBA) }
   };
   const js = "// Archivo generado por robot/actualizar.js — no editar a mano.\nwindow.DATOS = " + JSON.stringify(datos, null, 1) + ";\n";
   fs.mkdirSync(path.dirname(SALIDA), { recursive: true });

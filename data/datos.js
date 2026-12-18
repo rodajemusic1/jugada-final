@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T14:57:21.892Z",
+ "actualizado": "2026-12-18T15:50:11.169Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Ndjantou asombra a Francia",
+   "resumen": "El canterano del PSG ha irrumpido con fuerza y reivindica su puesto de titular. Marcó un gran gol en la final de la Intercontinental con tan solo 19 años.",
+   "enlace": "https://as.com/futbol/internacional/ndjantou-la-ultima-joya-de-luis-enrique-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T15:11:18.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El hijo de Wade, acusado de intento de asesinato",
+   "resumen": "Zaire, de 24 años, fue arrestado en junio tras un altercado con su novia. También se enfrenta a cargos por crueldad animal y violencia doméstica.",
+   "enlace": "https://as.com/baloncesto/nba/el-hijo-de-wade-acusado-de-intento-de-asesinato-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T15:01:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T14:28:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:03:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +50,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:02:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
-   "calor": 7
+   "calor": 6.6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las imprecisiones de Pedro Martínez",
+   "resumen": "En el Valencia escocieron las explicaciones del técnico blanco ya que consideran que faltan a la verdad acerca de todo lo que sucedió en junio.",
+   "enlace": "https://as.com/baloncesto/las-imprecisiones-de-pedro-martinez-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T14:00:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T13:58:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AZWT67NARRBTZNUDFT2K62ZN7E.jpg?auth=de05dd08a13559be97fe908a3f8409de3f2ca8ec7efdccb645a0b49ef4e7fd30",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -50,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T13:57:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXE535GZC5DXPKKBYREKATGYXY.jpeg?auth=7a8269faaa9dc77416578037bc685bd38f53ba5c1054582e009ce1392ee4fc51",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -60,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T13:42:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFK5KIGOLNNRXFWBBU3PKO45BI.jpg?auth=d197d97e266e0b4f0dcef83e3d4141b03056437032ff8356f0112e1eb44aef8a",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -70,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T13:32:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BA2ZYDJ7LFA5RJSLQUXGHOZNZY.jpeg?auth=83d1447669d1c750326eabf0004ce6ea39a96e0739290cee515db1750ab08955",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -80,7 +110,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T13:28:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/N42XJGFCGZGHXJUFYCIWPUW5NU.png?auth=3a46a87c08ae90be136ce6e17045a7b59ac55f143b2d2c77ea633736c64ee033&smart=true&width=2752&height=1536",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -90,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T13:26:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VPC7BB3ALVPYRIZWXJPX6RITHU.jpg?auth=fb58e712e894a55407663e7bffbf877dc35274b6f4e9f4d63f1c737683cc305b",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -100,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:46:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R5O5YADAZJDUDIQK6P37FXBM3Q.jpg?auth=84979dee527cdcbc10270082bff5c98d382456190872fba345cd17dfd5d011f9",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -110,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:45:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3JNTUEXBXZAJZNEZVHQHX5RSB4.jpeg?auth=8d84f8900fecfc7230c2eb2432150f878d107c61953ae974476e31ddbdbef20d",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -120,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:37:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G6375YURGNIWFNARWEUBCVJIK4.jpg?auth=0a07dae5fe8f3146119f5c7141a6c12aee93c081096b6171fd69c4228d14cf09",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -130,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:35:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251118_123628_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -140,17 +170,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:32:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2HY5YAKKFC5PJCGBOOPD32JQE.jpg?auth=aaa0058bd3d89f2e70217e3a89f8e3fa875ed4fabb19c2f60e8cf8d43ba9f4c7",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
-   "deporte": "futbol",
-   "titulo": "El Atlético sin Julián, pero con Grimaldo",
-   "resumen": "El equipo rojiblanco se entrenó en el Metropolitano con la mira puesta en el choque ante el Celta. Julián Alvarez no se entrenó, pero no está descartado. Grimaldo, preparado. Lookman ya trabajó sobre…",
-   "enlace": "https://as.com/futbol/el-atletico-sin-julian-pero-con-grimaldo-f202612-n/",
+   "deporte": "baloncesto",
+   "titulo": "Juanma Rodríguez: el culebrón del pívot, paciencia con Nedovic y un Unicaja de 17 jugadores",
+   "resumen": "El director deportivo reconoce que hubo varias operaciones frustradas antes de fichar a Tobey y no contempla salidas: “Nos gustaría mantener este roster largo hasta el final”.",
+   "enlace": "https://as.com/baloncesto/juanma-rodriguez-el-culebron-del-pivot-paciencia-con-nedovic-y-un-unicaja-de-17-jugadores-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-18T12:26:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KO5OUWB5VRJMHEXV2LDQVMSBF4.jpg?auth=e5033a002ebaf586992837337c5a2acebb96d6b5a97972b2663e5ceb60962ecb",
-   "calor": 6.2
+   "fecha": "2026-12-18T11:55:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -160,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "boxeo",
@@ -170,7 +200,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T10:33:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 9.3,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -181,7 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 8.8,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -192,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:32:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 11.8,
+   "calor": 11.3,
    "medios": 3
   },
   {
@@ -203,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:06:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T06:21:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251008_080042_still.0000001.jpg",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T05:28:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251030_091140_still.0000001.jpg",
-   "calor": 6.8,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -234,7 +264,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": null,
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -244,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
-   "calor": 8.5,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -255,7 +285,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:46:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 6.4,
+   "calor": 6,
    "medios": 2
   },
   {
@@ -266,7 +296,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:37:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 2.3
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -276,7 +306,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T04:15:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b24a37a29b6e.r_d.2066-632-0.jpeg",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "boxeo",
@@ -433,17 +463,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "La NBA multa con 25,000 dólares a Nikola Jokic y Ja Morant",
-   "resumen": "La NBA impuso este jueves multas de 25.000 dólares a Nikola Jokic y Ja Morant , figuras de los Denver Nuggets y Portland Trail Blazers , por el incidente que protagonizaron en el partido del martes. A…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/17/la-nba-multa-con-25000-dolares-a-nikola-jokic-y-ja-morant/3752938",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T22:03:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-nba-multa-con-25000-dolares-a-nikola-jokic-y-ja-morant-143423e7-focus-min0.07-0.43-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Grandes Ligas y sindicato vuelven a negociar, sin acuerdo a la vista",
    "resumen": "Las conversaciones de este jueves versaron sobre varios temas no económicos, como las apuestas deportivas y los traspasos, según informó la MLB en un comunicado divulgado en su página web.",
@@ -451,28 +470,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Andrés Feliz anota 24 puntos en triunfo del Real Madrid en Euroliga",
-   "resumen": "El Real Madrid doblegó al Valencia Basket (107-101) en un auténtico partidazo digno de la Euroliga , y que estuvo marcado por la oda en ataque de ambos conjuntos, con el local Andrés Feliz , 24…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/17/andres-feliz-anota-24-puntos-en-triunfo-del-real-madrid-en-euroliga/3752921",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T21:35:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/andres-feliz-anota-24-puntos-en-triunfo-del-real-madrid-en-euroliga-c436cae4-focus-0.16-0-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resultados Euroliga, jornada 18: horarios, TV, partidos y clasificación",
-   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 18. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
-   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-18-horarios-tv-partidos-y-clasificacion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T21:06:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
    "calor": 5.5,
    "medios": 2
   },
@@ -4538,24 +4535,24 @@ window.DATOS = {
       0.625
      ],
      [
-      "Jamal Murray",
-      "Nuggets",
-      24,
-      25.916666,
-      4.375,
-      5.3333335,
-      1.3333334,
-      1
-     ],
-     [
       "Cooper Flagg",
       "Mavericks",
-      25,
-      25.76,
-      6.84,
-      7.68,
-      2.16,
-      0.96
+      24,
+      26.041666,
+      6.5833335,
+      7.4583335,
+      2.2083333,
+      0.9166667
+     ],
+     [
+      "Jamal Murray",
+      "Nuggets",
+      23,
+      25.608696,
+      4.347826,
+      5.130435,
+      1.3043479,
+      1
      ],
      [
       "Devin Booker",

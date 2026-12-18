@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T17:45:45.026Z",
+ "actualizado": "2026-12-18T18:59:56.837Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Barça - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T18:45:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZT47AEEGQVJKPLSMVHXOD3QO6M.jpg?auth=ede7a080a1312d628aed92c7868a44ea8df4a1d09a9fd5dde8ef46e67cfbab88",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Más lío: Marruecos enreda con el sorteo",
+   "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
+   "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T18:26:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El álbum de fotos de las vacaciones en Mendoza de una leyenda del fútbol que llegó al país para jugar en la despedida de Carlos Tevez",
+   "resumen": "El mítico arquero neerlandés Edwin van der Sar visitó algunos de los lugares destacados de esa provincia con su esposa Annemarie antes de disputar el homenaje del domingo en la Bombonera",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/el-album-de-fotos-de-las-vacaciones-en-mendoza-de-una-leyenda-del-futbol-que-llego-al-pais-para-jugar-en-la-despedida-de-carlos-tevez/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T18:07:31.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los 14″ de Mbappé que todo el mundo debe ver: es una salvajada",
+   "resumen": "El delantero francés es un auténtico animal y lo demuestra en cada entrenamiento y partido. Hoy ha dejado esta secuencia que es una pasada.",
+   "enlace": "https://as.com/futbol/videos/mbappe-es-un-animal-vean-la-ultima-salvajada-rompiendo-a-sus-companeros-en-el-entrenamiento-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T18:00:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IOXJV6SB65H25IX2ZMR45NUXVU.png?auth=b0d0fa8aaec3e291d073dd77786fdf64648753adb6768336a43e27ccf6a20720",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Reprimenda para Rashford",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:31:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYFE7HNZAJHIFMTDBCBZVZK42Q.jpg?auth=70f8c3350476a398936a06845a85c86159b7791f790d520af48be1cc27021d36",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:14:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MI74HPM4GNFRPNYFOCANRVYOAA.jpeg?auth=88313efa7d12eabca895638a1053f603f8bb2e79973354d1d9327e965e143e61",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,17 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:00:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJ3IEESLBNL6LL6NOHHQZB3HJ4.jpg?auth=fd11ed1dca7e54c137a80b9b0a514a85ed51b81a89fbdb21e4b43178298c331f",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El ‘palo’ de Laporta a Mourinho con la mascota del Barça como protagonista",
-   "resumen": "En el acto de navidad del conjunto azulgrana, su presidente protagonizó esta escena con un recado claro para el portugués.",
-   "enlace": "https://as.com/futbol/videos/el-palo-de-laporta-a-mourinho-con-la-mascota-del-barca-como-protagonista-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T16:29:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WT2XSXP5QZAGNLXFTOLOLW7GC4.png?auth=3bd2e88e734b0cfc6d3c5df7c401734f66871387c367fd04fdea71e23cefd1b8",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -50,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:23:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E5IEX556HNED5KT5CEQJAWIHUQ.jpg?auth=933f441444bbf76affe47c1dbfac342c5b50255e5498983e124c840bc8b43a70",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "boxeo",
@@ -60,7 +90,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 10.7,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -71,7 +101,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -81,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:01:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NODROSL6LBFA3OAQQ6IMOXTSAQ.jpg?auth=a4821851f4a15aded6900d480eee764b3495656f6b15e22957a25cfe2e0fc6c7",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -91,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 14.6,
+   "calor": 14,
    "medios": 3
   },
   {
@@ -102,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -112,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:33:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWNWOWNFHVBIRAHUDDSNR3VV64.jpg?auth=183ba5e3e1be04f53a264a2ab2de2e92bee27ba810f90b45f4c2e7e34e891aad",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -122,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:24:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FUABFRZXYRPWZBGLLCYHGKYZWQ.jpg?auth=f10519dfbb74c57020a98b0471b56c9f64d1386da64f25f6b735c52710ce6930",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -132,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:11:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -142,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -152,7 +182,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T14:28:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 5.9
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -162,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:03:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
-   "calor": 5.7
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -172,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:02:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -182,27 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:00:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ceuta - Eibar: TV, horario y cómo ver LaLiga Hypermotion online",
-   "resumen": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Ceuta - Eibar, de la jornada 19 de LaLiga Hypermotion.",
-   "enlace": "https://as.com/futbol/segunda/ceuta-eibar-tv-horario-y-como-ver-laliga-hypermotion-online-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T13:58:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AZWT67NARRBTZNUDFT2K62ZN7E.jpg?auth=de05dd08a13559be97fe908a3f8409de3f2ca8ec7efdccb645a0b49ef4e7fd30",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Marañón telefoneó a Puado: “Yo también fallé penaltis”",
-   "resumen": "El máximo goleador de la historia del Espanyol le confió al capitán que debe seguir lanzándolos. “Los tiras muy bien”, le dijo por teléfono tras el empate ante el Celta del lunes.",
-   "enlace": "https://as.com/futbol/primera/maranon-telefoneo-a-puado-yo-tambien-falle-penaltis-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T13:57:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXE535GZC5DXPKKBYREKATGYXY.jpeg?auth=7a8269faaa9dc77416578037bc685bd38f53ba5c1054582e009ce1392ee4fc51",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:55:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 4.6
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 4.6
+   "calor": 3.9
   },
   {
    "deporte": "boxeo",
@@ -232,7 +242,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T10:33:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 7.9,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -243,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 7.4,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -254,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:32:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 10.4,
+   "calor": 9.8,
    "medios": 3
   },
   {
@@ -265,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:06:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 2.2
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -275,7 +285,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T06:21:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251008_080042_still.0000001.jpg",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -430,16 +440,6 @@ window.DATOS = {
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
    "calor": 9.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "San José y Antonio Guzmán triunfan en el inicio de semifinales del TBS Higüey",
-   "resumen": "Luis Peña lideró la victoria de su equipo con 33 puntos; Luis Morel encestó 21 con 11 rebotes en el éxito del suyo.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261217/san-jose-antonio-guzman-triunfan-inicio-semifinales-tbs-higueey_934172.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-17T22:45:53.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",

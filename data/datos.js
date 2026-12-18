@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T20:27:56.306Z",
+ "actualizado": "2026-12-18T20:28:25.006Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -33,57 +33,6 @@ window.DATOS = {
    "calor": 7.4
   },
   {
-   "deporte": "futbol",
-   "titulo": "El Bayern abre el marcador ante Werder Bremen con gol de Díaz",
-   "resumen": "El gigante bávaro necesita un tirunfo para aliviar una mala racha.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401884700/werder-bremen-bayern-munich",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T20:17:02.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Colibríes regresan al futbol mexicano",
-   "resumen": "Colibríes de Morelos fue un club que tuvo un breve paso por la Liga MX. El equipo nació en diciembre de 2002 y varias figuras pasaron por la institución.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17655062/colibries-regresa-futbol-mexicano-liga-premier",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T20:14:26.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
-   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T20:14:26.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tebas pide se venda cerveza en partidos de LaLiga",
-   "resumen": "La venta de alcohol en los estadios españoles está prohibida, a diferencia de lo que ocurre en otros campeonatos europeos.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653502/laliga-javier-tebas-pide-venda-cerveza",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T20:14:26.000Z",
-   "imagen": null,
-   "calor": 9.9,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T20:14:26.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El Barça se asoma al abismo",
    "resumen": "Los azulgranas encadenan seis derrotas consecutivas en Euroliga, su peor racha bajo el actual formato. La baja de Punter y la ausencia de generación, claves. De 8-3 al 8-9. Del coliderato al abismo…",
@@ -92,17 +41,6 @@ window.DATOS = {
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
    "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Cruz Azul cierra la puerta de salida a Lira en Liga MX?",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:44:52.000Z",
-   "imagen": null,
-   "calor": 9.6,
-   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -126,17 +64,6 @@ window.DATOS = {
   },
   {
    "deporte": "futbol",
-   "titulo": "Mourinho muestra su \"cariño\" a Endrick, quien pidió salir del Real Madrid",
-   "resumen": "Luego de declarar públicamente su deseo de salir, Endrick recibió un cariñoso abrazo de Mourinho en la cena navideña del Real Madrid.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17654586/real-madrid-mourinho-endrick-polemica-salida-cena",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:24:27.000Z",
-   "imagen": null,
-   "calor": 17.5,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
    "titulo": "Más lío: Marruecos enreda con el sorteo",
    "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
    "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
@@ -144,68 +71,6 @@ window.DATOS = {
    "fecha": "2026-12-18T19:15:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
    "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rayadas vs América: El aporte a selección que da la final",
-   "resumen": "Para Roberto Medina, la Liga MX Femenil le da un plus a la Selección Mexicana y en la final habrá varias convocadas.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17524448/rayadas-vs-america-aporte-seleccion-mexicana-roberto-medina",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:14:26.000Z",
-   "imagen": null,
-   "calor": 5.4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los dos obstáculos del Barcelona para fichar a Haaland en un futuro",
-   "resumen": "Únete a ESPN para estar al día de las últimas noticias y rumores sobre fichajes de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17654435/barcelona-fichar-haaland-obstaculos-futuro-man-city",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T18:59:33.000Z",
-   "imagen": null,
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid ante Roma y evita al Barcelona en Champions Femenil",
-   "resumen": "El ganador del duelo entre la Roma y el Real Madrid se enfrentará al Chelsea en cuartos de final.",
-   "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17653742/champions-league-femenil-real-madrid-roma-evita-barcelona",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T18:43:43.000Z",
-   "imagen": null,
-   "calor": 17.1,
-   "medios": 4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
-   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T18:30:30.000Z",
-   "imagen": null,
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona, Real Madrid y Valencia de Aguirre conocen sus rivales de Copa del Rey",
-   "resumen": "Hay 10 equipos de LaLiga aún en carrera en la competición.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653470/copa-del-rey-octavos-de-final-sorteo-barcelona-real-madrid",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T18:19:20.000Z",
-   "imagen": null,
-   "calor": 16.9,
-   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -238,6 +103,26 @@ window.DATOS = {
    "calor": 5.9
   },
   {
+   "deporte": "futbol",
+   "titulo": "Balde, la duda metódica",
+   "resumen": "El futuro del lateral, que acaba en 2028, se debate estos días en el Barça. Hay voces que consideran que sería un error perderlo a sus 23 años. Otras, que se estancó y su venta puede ayudar en el…",
+   "enlace": "https://as.com/futbol/balde-la-duda-metodica-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T17:00:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJ3IEESLBNL6LL6NOHHQZB3HJ4.jpg?auth=fd11ed1dca7e54c137a80b9b0a514a85ed51b81a89fbdb21e4b43178298c331f",
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cuarta eliminatoria copera entre Tenerife y Sevilla",
+   "resumen": "En las tres anteriores, siempre avanzaron los andaluces. El último cruce sucedió en 1967.",
+   "enlace": "https://as.com/futbol/copa_del_rey/cuarta-eliminatoria-copera-entre-tenerife-y-sevilla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T16:23:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E5IEX556HNED5KT5CEQJAWIHUQ.jpg?auth=933f441444bbf76affe47c1dbfac342c5b50255e5498983e124c840bc8b43a70",
+   "calor": 5.5
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
@@ -260,14 +145,24 @@ window.DATOS = {
   },
   {
    "deporte": "futbol",
+   "titulo": "Juanjo Arencibia defiende la postura de Louzán en el caso Novanet",
+   "resumen": "El presidente de la Real Federación Interinsular de Fútbol de Las Palmas (RFIFLP) aseguró que en la RFEF están “a muerte” con el gallego y dejó claro que la moción de censura del expresidente ha sido…",
+   "enlace": "https://as.com/futbol/seleccion/juanjo-arencibia-defiende-la-postura-de-louzan-en-el-caso-novanet-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T16:01:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NODROSL6LBFA3OAQQ6IMOXTSAQ.jpg?auth=a4821851f4a15aded6900d480eee764b3495656f6b15e22957a25cfe2e0fc6c7",
+   "calor": 5.3
+  },
+  {
+   "deporte": "futbol",
    "titulo": "La comida de Navidad del Real Madrid",
    "resumen": "Las plantillas completas de fútbol y baloncesto se reúnen en la comida de Navidad del Real Madrid. También asistió Pirri, el Presidente de Honor, y varios miembros de la Junta Directiva.",
    "enlace": "https://as.com/futbol/fotorrelato/la-comida-de-navidad-del-real-madrid-f202612-f/",
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 17.2,
-   "medios": 4
+   "calor": 13.2,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -280,6 +175,36 @@ window.DATOS = {
    "calor": 5.1
   },
   {
+   "deporte": "futbol",
+   "titulo": "Abrazo bajo la tormenta",
+   "resumen": "Apenas 12 horas después de la bomba... buen rollo entre Mourinho y Endrick. Ha sucedido hoy, en la comida de Navidad. Florentino, ausente por su rotura en el tendón de Aquiles.",
+   "enlace": "https://as.com/futbol/primera/abrazo-bajo-la-tormenta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T15:33:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWNWOWNFHVBIRAHUDDSNR3VV64.jpg?auth=183ba5e3e1be04f53a264a2ab2de2e92bee27ba810f90b45f4c2e7e34e891aad",
+   "calor": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Matarazzo: “En Barcelona será clave aprovechar las ocasiones”",
+   "resumen": "El entrenador de la Real Sociedad cree que su equipo tiene que estar al 100% para rascar algo en Barcelona. Ochieng, baja para el Camp Nou.",
+   "enlace": "https://as.com/futbol/primera/matarazzo-en-barcelona-sera-clave-aprovechar-las-ocasiones-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T15:24:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FUABFRZXYRPWZBGLLCYHGKYZWQ.jpg?auth=f10519dfbb74c57020a98b0471b56c9f64d1386da64f25f6b735c52710ce6930",
+   "calor": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ndjantou asombra a Francia",
+   "resumen": "El canterano del PSG ha irrumpido con fuerza y reivindica su puesto de titular. Marcó un gran gol en la final de la Intercontinental con tan solo 19 años.",
+   "enlace": "https://as.com/futbol/internacional/ndjantou-la-ultima-joya-de-luis-enrique-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T15:11:18.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
+   "calor": 4.9
+  },
+  {
    "deporte": "baloncesto",
    "titulo": "El hijo de Wade, acusado de intento de asesinato",
    "resumen": "Zaire, de 24 años, fue arrestado en junio tras un altercado con su novia. También se enfrenta a cargos por crueldad animal y violencia doméstica.",
@@ -288,6 +213,36 @@ window.DATOS = {
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
    "calor": 4.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
+   "resumen": "Con Lionel Messi como principal foco de atención, están definidas las probables alineaciones para el match",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/como-formaran-los-equipos-en-la-despedida-de-carlos-tevez-en-un-partido-plagado-de-estrellas/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T14:28:29.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
+   "calor": 4.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El máximo goleador español está en Castellón",
+   "resumen": "Jaime Pérez, jugador del filial albinegro, es el máximo goleador español del fútbol nacional con 15 tantos en 15 partidos.",
+   "enlace": "https://as.com/futbol/segunda/el-maximo-goleador-espanol-esta-en-castellon-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T14:03:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
+   "calor": 4.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Betis vuelve a Castalia con un viejo recuerdo copero: el Castellón ya le eliminó en 1973",
+   "resumen": "Será el cuarto enfrentamiento entre ambos en la competición y el regreso de Pablo Fornals a su casa.",
+   "enlace": "https://as.com/futbol/el-betis-vuelve-a-castalia-con-un-viejo-recuerdo-copero-el-castellon-ya-le-elimino-en-1973-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T14:02:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -338,8 +293,19 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 6.1,
+   "calor": 6,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Por qué ha pedido Endrick salir?",
+   "resumen": "El brasileño tiene sus motivos. Cree que mostró su valía en Lyon y ahora se le está cortando la progresión. El ambiguo papel de Mou, clave.",
+   "enlace": "https://as.com/futbol/por-que-ha-pedido-endrick-salir-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T07:32:08.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -405,26 +371,6 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
-   "titulo": "MLB y jugadores terminan año sin acuerdo",
-   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:51:44.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
-   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:21:58.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "beisbol",
    "titulo": "¿Quién tiene la ventaja?",
    "resumen": "Cinco juegos quedan para el final de la serie regular del torneo Lidom 2026-27. En esas cinco fechas, que serán celebradas en forma corrida,",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
@@ -464,6 +410,17 @@ window.DATOS = {
    "calor": 1.5
   },
   {
+   "deporte": "futbol",
+   "titulo": "Endrick pide salir del Real Madrid en el mercado de enero",
+   "resumen": "\"Quiero salir, quiero tener minutos y jugar. A ver qué van a hacer. Debo tener fe en que voy a poder salir y poder jugar\", dijo al ser preguntado por la inminente apertura del mercado.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261217/endrick-pide-salir-real-madrid-mercado-enero_934201.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T00:26:37.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b247d93d0fa4.r_d.1660-851-0.jpeg",
+   "calor": 9.5,
+   "medios": 3
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Lidom: El pitcheo hipotecó las opciones de playoffs a los Toros",
    "resumen": "Con 16-29, a los Toros sobreviven con una respiración asistida que le será desconectada el sábado cuando se enfrenten Gigantes y Águilas . Un triunfo cibaeño este viernes también rompería el tanque de…",
@@ -501,8 +458,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -544,6 +501,26 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
    "calor": 1.5,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: En hits la Trilogía de Haina sin oposición",
+   "resumen": "\"La vida es tan hermosa que siempre nos da una nueva oportunidad\" Anónimo “ La Trilogía de Haina En lo que se define los tres acompañantes de las Estrellas Orientales , vamos al túnel del tiempo . La…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/17/lidom-en-hits-la-trilogia-de-haina-sin-oposicion/3751661",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T05:30:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
+   "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Licey elimina a los Toros y sube al segundo lugar en la tabla de posiciones",
+   "resumen": "Tigres del Licey derrotaron 9-5 a los Toros del Este para de esa manera eliminar matemáticamente al conjunto romanense",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/licey-elimina-toros-sube-segundo-lugar-tabla-posiciones_934092.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T03:12:08.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",

@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T22:46:23.128Z",
+ "actualizado": "2026-12-18T23:43:23.700Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Tras confesar que “perdió todo” por su ludopatía, Jonatan Gómez fue presentado como refuerzo en un equipo de Brasil",
+   "resumen": "El futbolista de 36 años militará en el Alagoano de la Serie D",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/tras-confesar-que-perdio-todo-por-su-ludopatia-jonatan-gomez-fue-presentado-como-refuerzo-en-un-equipo-de-brasil/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T23:35:03.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RNMSR5BZOZE5BP5HUHQLJ3SWOY.jpg?auth=d78ee018b06f3060710be45be43f11944f5042593d45fa22ded6708fb19551e5&smart=true&width=1920&height=1081",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic apela al orgullo",
+   "resumen": "El entrenador del Barça está en el alambre tras la séptima derrota consecutiva de su equipo en la Euroliga. El esloveno dio su versión de la crisis.",
+   "enlace": "https://as.com/baloncesto/sekulic-apela-al-orgullo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T22:43:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
+   "calor": 7
+  },
   {
    "deporte": "beisbol",
    "titulo": "Para los aficionados de Grandes Ligas, llega un invierno frío sin fin a la vista",
@@ -10,8 +30,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25b229911e3.jpeg",
-   "calor": 15.3,
-   "medios": 3
+   "calor": 10.8,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -21,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T22:18:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7WRUN3D3V5HUHD75TFCD4DJ4BM.png?auth=525638d3e02041ee6a71e6a191ea788a11e72cc3bbb1d3998806907c8cc92588&smart=true&width=1280&height=720",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "beisbol",
@@ -31,7 +51,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:15:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.2
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Milan no irá a la guerra con el Madrid por Endrick",
+   "resumen": "El Milan está en la ventana esperando la evolución del caso Endrick con el Real Madrid. Los rossoneri no confrontarán con los blancos.",
+   "enlace": "https://as.com/futbol/internacional/el-milan-no-ira-a-la-guerra-con-el-madrid-por-endrick-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T22:07:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KP5FM7567JHZBGVWWNSSJDDAFQ.jpg?auth=c0668897504e47f8d9782622e5a934f4ebc510e50b3bb5466ae1e43174292cbb",
+   "calor": 14.7,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +72,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 7.1
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Exhibición del Inter",
+   "resumen": "El contundente 1-5 contra el Lecce fue el mejor ensayo para el Inter de cara a la Supercopa de Italia contra la Lazio, en agenda el próximo 22 diciembre a las 21:00 en San Siro.",
+   "enlace": "https://as.com/futbol/internacional/exhibicion-del-inter-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T21:49:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/33H5TSBVEJJS3NN6KBXEFG3TA4.jpg?auth=e085a73ea46e7081e0b19703fe2026faa0acb5e75ccbd2131e92faee031a66b5",
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -61,28 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:34:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I7QKKFNT6ZASHA64GF2W2XP5SM.jpeg?auth=bf4e3456359046f6d148fa2b075e2365ca14b2ef63cfb43619a75e2c3dcaf722",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los dos obstáculos del Barcelona para fichar a Haaland en un futuro",
-   "resumen": "Únete a ESPN para estar al día de las últimas noticias y rumores sobre fichajes de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17654435/barcelona-fichar-haaland-obstaculos-futuro-man-city",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T21:32:32.000Z",
-   "imagen": null,
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Cruz Azul cierra la puerta de salida a Lira en Liga MX?",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T21:31:27.000Z",
-   "imagen": null,
-   "calor": 9.4,
-   "medios": 2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -92,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:30:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/23QXE3DQRZMWFGVCCDW4KIX5LA.jpg?auth=1638c434e1e94ac33e9c9f4c4a041a21c74e1e8072bf8b093cbfb838604cec1e",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -102,48 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:27:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDTBHEWRFBDPVHARDFE53XZEOE.jpg?auth=3e4f20c2acea3f915da0ed5493b98bb23af29ca77ecb53bd957caa30b8a4cf45",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
-   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T21:20:33.000Z",
-   "imagen": null,
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tebas pide se venda cerveza en partidos de LaLiga",
-   "resumen": "La venta de alcohol en los estadios españoles está prohibida, a diferencia de lo que ocurre en otros campeonatos europeos.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653502/laliga-javier-tebas-pide-venda-cerveza",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T21:20:33.000Z",
-   "imagen": null,
-   "calor": 9.3,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T21:20:33.000Z",
-   "imagen": null,
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rebeca Landa, convocada a preselección de flag football",
-   "resumen": "La jugadora y comentarista de ESPN destaca en la convocatoria de la Federación Mexicana de Futbol Americano para las preselecciones nacionales",
-   "enlace": "https://espndeportes.espn.com/otros-deportes/nota/_/id/17655484/flag-football-mexico-fmfa-rebeca-landa-preseleccion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T21:20:32.000Z",
-   "imagen": null,
-   "calor": 5.3
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -153,7 +132,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T21:15:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V5SFQFZIH5AAPFC3RTOS4AVBFI.png?auth=d760635f139ea4c7b7b120ef591f6d88720926894ef13b707c4f37bffd899220&smart=true&width=2752&height=1536",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -163,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -173,17 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:46:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pulisic, Pepi, Balogun: los 50 mejores futbolistas de la selección de Estados Unidos",
-   "resumen": "¿Quiénes son los 50 mejores jugadores de la selección de Estados Unidos al cierre de 2026? ¡El número 1 de nuestro ranking podría sorprenderte!",
-   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17655232/usa-ranking-50-mejores-futbolistas-seleccion-usmnt-2026",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T20:41:40.000Z",
-   "imagen": null,
-   "calor": 5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -193,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:33:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OKJQZR742BKJPHLMVVDYZLJRHE.jpg?auth=ce75cae03dfbc8645d09a61429802176345ffec4e97d8703e0ba2bb693b1553c",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -213,17 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lecce - Inter, en directo: Serie A, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/lecce-inter-en-directo-serie-a-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:41:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMAT54MISZJ77BCQPRL2DLV7ZE.jpg?auth=5148ecf9cd1b91b365d8974b62486ef000ce22b2e6a1a19bc64e4e5264e083d5",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -233,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:37:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YNZFC24GYBMILKCUT7RWXQMPDI.jpg?auth=ff3f232705d65f581089ddd311f0e60ee75996eb7b102e2bf03712c4cffdbeb1",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -243,7 +202,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T19:29:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
-   "calor": 5.9
+   "calor": 5.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aguirre lleva a Gayà a estar en su prime: 701 metros por encima de los 24 km/h ante el Atlético",
+   "resumen": "El capitán afronta la última jornada del año tras ser el jugador más intenso el pasado domingo en el Metropolitano.",
+   "enlace": "https://as.com/futbol/primera/aguirre-lleva-a-gaya-a-estar-en-su-prime-701-metros-por-encima-de-los-24-kmh-ante-el-atletico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:29:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HMHD62QT35JGVCSX34XS2C6ID4.jpg?auth=6a20b1be16497fad711a8e7bc08fd2651e2fe2e297bac6e3046685fe5abd25ac",
+   "calor": 5.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Sociedad B - Córdoba, horario y cómo ver LaLiga Hypermotion online",
+   "resumen": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Real Sociedad B - Córdoba, de la jornada 19 de LaLiga Hypermotion.",
+   "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-horario-y-como-ver-laliga-hypermotion-online-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:29:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMPYT66RG5PZXFEAERN7COAIYI.jpg?auth=b15a2dca31128c15589525c6e2ba3b52f6462b49f00dcd1ee8e1c4b183d5c73e",
+   "calor": 9.4,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -253,49 +233,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Mourinho muestra su \"cariño\" a Endrick, quien pidió salir del Real Madrid",
-   "resumen": "Luego de declarar públicamente su deseo de salir, Endrick recibió un cariñoso abrazo de Mourinho en la cena navideña del Real Madrid.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17654586/real-madrid-mourinho-endrick-polemica-salida-cena",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:24:27.000Z",
-   "imagen": null,
-   "calor": 16.3,
-   "medios": 4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": 4.2
+   "titulo": "Más lío: Marruecos enreda con el sorteo",
+   "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
+   "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:15:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Real Madrid ante Roma y evita al Barcelona en Champions Femenil",
-   "resumen": "El ganador del duelo entre la Roma y el Real Madrid se enfrentará al Chelsea en cuartos de final.",
-   "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17653742/champions-league-femenil-real-madrid-roma-evita-barcelona",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T18:43:43.000Z",
-   "imagen": null,
-   "calor": 16,
-   "medios": 4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
-   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T18:30:30.000Z",
-   "imagen": null,
-   "calor": 3.9
+   "titulo": "Dos años sin tocar metal",
+   "resumen": "Este viernes se cumplen dos años del último título del Real Madrid, el broche a un 2024 en el que conquistó cinco trofeos. En febrero, los blancos tendrán la primera oportunidad de poner fin a esta…",
+   "enlace": "https://as.com/futbol/primera/dos-anos-sin-tocar-metal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:05:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/22WJNA7FVM2WC4LIJUEK4T2AQQ.JPG?auth=8c90256d4bfa4014d75ca3aad74812c4d1ae3c839dafc18bfb483da70f6f2c73",
+   "calor": 5.2
   },
   {
    "deporte": "boxeo",
@@ -305,7 +263,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -316,7 +274,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -326,8 +284,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 16.1,
-   "medios": 4
+   "calor": 11.6,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -337,8 +295,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 8,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -348,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -358,7 +315,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:00:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -368,7 +325,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:55:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -378,7 +335,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "boxeo",
@@ -411,17 +368,6 @@ window.DATOS = {
    "fecha": "2026-12-18T06:21:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251008_080042_still.0000001.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La hora de la verdad par Nikola Jokic",
-   "resumen": "El tránsito hacia los Nuggets sin Aaron Gordon se saldó con una fea derrota en casa contra Atlanta Hawks. A partir de ahora, todo tienen que cambiar en Denver.",
-   "enlace": "https://as.com/baloncesto/nba/la-hora-de-la-verdad-par-nikola-jokic-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T05:28:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251030_091140_still.0000001.jpg",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -463,26 +409,6 @@ window.DATOS = {
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
    "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB y jugadores terminan año sin acuerdo",
-   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:51:44.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
-   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:21:58.000Z",
-   "imagen": null,
-   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -542,8 +468,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -564,6 +490,27 @@ window.DATOS = {
    "fecha": "2026-12-17T19:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
    "calor": 1.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Gutiérrez pide disculpas a Urueta tras su reacción al ser removido",
+   "resumen": "El lanzador cubano Vladimir Gutiérrez ofreció disculpas públicas a su dirigente Luis Urueta , a sus compañeros de equipo y a la fanaticada luego del gesto de molestia que protagonizó el pasado…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido/3752731",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T17:42:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Toros serán clave para Gigantes y Águilas",
+   "resumen": "Los Toros del Este quedaron eliminados de la contienda por la clasificación al round robin , pero tendrán un papel determinante en la lucha que libran los Gigantes del Cibao y las Águilas Cibaeñas por…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-toros-seran-clave-para-gigantes-y-aguilas/3752087",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T07:44:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -1546,8 +1493,7 @@ window.DATOS = {
     "Las Estrellas Orientales derrotan 4-2 a las Águilas Cibaeñas. Robinson Canó se fue de 4-2 con una impulsada. Las Estrellas Orientales conectaron cinco imparables por 5 de las Águilas Cibaeñas.",
     "Los Tigres del Licey remontan y vencen 9-5 a los Toros del Este. Elier Hernandez se fue de 4-3 con dos impulsadas. También destacaron Bryan Lavastida (5-3, dos impulsadas) y Gustavo Nunez (5-3, una impulsada). Los Tigres del Licey conectaron 14 imparables por 11 de los Toros del Este.",
     "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .346; Luis Pena (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 0.94.",
-    "Próximos juegos: Gigantes del Cibao en casa de Toros del Este (7:15 p. m.); Estrellas Orientales en casa de Leones del Escogido (7:15 p. m.); Tigres del Licey en casa de Águilas Cibaeñas (7:15 p. m.)."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .346; Luis Pena (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 0.94."
    ],
    "tabla": {
     "cabeceras": [
@@ -3345,6 +3291,39 @@ window.DATOS = {
  ],
  "partidos": [
   {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-18T23:15:00Z",
+   "local": "Toros del Este",
+   "visita": "Gigantes del Cibao",
+   "lc": 0,
+   "vc": 1,
+   "vivo": true,
+   "estado": "Alta 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-18T23:15:00Z",
+   "local": "Leones del Escogido",
+   "visita": "Estrellas Orientales",
+   "lc": 1,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-18T23:15:00Z",
+   "local": "Águilas Cibaeñas",
+   "visita": "Tigres del Licey",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
+  {
    "deporte": "baloncesto",
    "liga": "NBA",
    "fecha": "2026-12-18T02:00Z",
@@ -3442,36 +3421,6 @@ window.DATOS = {
    "vc": 2,
    "estado": "Final",
    "cid": "c-lidom-851472"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-18T23:15:00Z",
-   "local": "Toros del Este",
-   "visita": "Gigantes del Cibao",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:15 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-18T23:15:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Estrellas Orientales",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:15 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-18T23:15:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Tigres del Licey",
-   "lc": null,
-   "vc": null,
-   "estado": "7:15 p. m."
   },
   {
    "deporte": "baloncesto",

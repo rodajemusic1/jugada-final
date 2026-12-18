@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T05:54:02.887Z",
+ "actualizado": "2026-12-18T07:19:27.027Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barça se asoma al abismo",
+   "resumen": "Los azulgranas encadenan seis derrotas consecutivas en Euroliga, su peor racha bajo el actual formato. La baja de Punter y la ausencia de generación, claves. De 8-3 al 8-9. Del coliderato al abismo…",
+   "enlace": "https://as.com/baloncesto/euroliga/el-barca-se-asoma-al-abismo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T07:06:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Joel Embiid se planta: “No me trapasan”",
+   "resumen": "El pívot responde a los rumores después de que, por fin, los Sixers ganaran un partido y, a costa de los Mavericks, rompieran su peor racha de la temporada.",
+   "enlace": "https://as.com/baloncesto/nba/joel-embiid-se-planta-no-me-trapasan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T06:21:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N4SH46WQKVKJ5K4TWYMICCCQ5A.jpg?auth=4d6129f2ca2d1b393225141deac6baa2376e69cd16f98821e8898a599bd7e642",
+   "calor": 7
+  },
   {
    "deporte": "baloncesto",
    "titulo": "La hora de la verdad par Nikola Jokic",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T05:28:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWC73BXQ4VMPDDYSZZGNQC4KGU.jpg?auth=dabd947d18b44f23f908477051594b96c2e548974e4e72f526fcda9175ea98ca",
-   "calor": 11.3,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -21,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T05:22:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -31,7 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T05:11:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V4L73PRU55BWXFMJQGWVC4U34E.png?auth=5e937d7ba51e0aa348edf5a07c706ab7c4c3beb484e11a2d153eb16587947b29&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 6.4
   },
   {
    "deporte": "boxeo",
@@ -41,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:46:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 10.9,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -52,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:37:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -62,7 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:15:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/N42XJGFCGZGHXJUFYCIWPUW5NU.png?auth=3a46a87c08ae90be136ce6e17045a7b59ac55f143b2d2c77ea633736c64ee033&smart=true&width=2752&height=1536",
-   "calor": 6.7
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -72,7 +92,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T04:15:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b24a37a29b6e.r_d.2066-632-0.jpeg",
-   "calor": 8.7
+   "calor": 8
   },
   {
    "deporte": "futbol",
@@ -82,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:11:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OUNYONJDC5EGDCHA2CJSZNDJ7E.jfif?auth=b36ba77cf3ba85219141239ef46f964bd7706a5da506ed4a5f6871e9988fba20&smart=true&width=544&height=320",
-   "calor": 6.1
+   "calor": 5.4
   },
   {
    "deporte": "boxeo",
@@ -92,7 +112,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
-   "calor": 6.1
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -102,7 +122,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:51:44.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MOELPZMVNFHDJJQWGM7XWBTNDY.JPG?auth=ac58aa94d4b88e517ac02ce7c62a0c8bc5d663fb007d645f34cff4196e5a3734&smart=true&width=2078&height=1169",
-   "calor": 5.5
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -112,7 +132,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:20:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NW6RDNGSZREF7OOP2C7NBE2IMM.png?auth=b4a70b57f9a2c5c494c650faceed93c01d594250ea8f4bcd1f07b13661783338&smart=true&width=1920&height=1080",
-   "calor": 5.2
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -122,7 +142,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
-   "calor": 7.1
+   "calor": 6.4
   },
   {
    "deporte": "beisbol",
@@ -132,7 +152,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
-   "calor": 5
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -142,7 +162,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo-0fcf0e55-focus-0.08-0.61-400-300.jpg",
-   "calor": 7
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -152,7 +172,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
-   "calor": 4.9
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -162,7 +182,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:26:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b247d93d0fa4.r_d.1660-851-0.jpeg",
-   "calor": 12.8,
+   "calor": 12.1,
    "medios": 3
   },
   {
@@ -173,7 +193,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/willy-peralta-un-oasis-en-medio-del-desierto-de-los-gigantes-cbdeeddd-focus-0.18-0.47-400-300.jpg",
-   "calor": 6.7
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -183,7 +203,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-el-pitcheo-hipoteco-las-opciones-de-playoffs-a-los-toros-eb0815f2-focus-0.1-0.35-400-300.jpg",
-   "calor": 6.5
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -193,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CUNDTXR75NFJLPY46DGSJHUL34.jpg?auth=30371dc102b822ad01b8d897616de73f5b2e1d54152072605ea0d1512b80c5ee",
-   "calor": 4.5
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -203,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:18:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250949_231451_still.0000001.jpg",
-   "calor": 4.2
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
-   "calor": 4.1
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 4.1
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:07:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 4.1
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -242,8 +262,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/el-madrid-considera-un-pecado-de-juventud-el-acto-de-rebeldia-de-endrick-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T22:54:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 12,
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
+   "calor": 11.3,
    "medios": 3
   },
   {
@@ -254,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 12,
+   "calor": 11.3,
    "medios": 3
   },
   {
@@ -265,7 +285,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:46:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 11.9,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -276,7 +296,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T22:45:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
-   "calor": 3.9
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -286,7 +306,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:45:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGYF53FLXBJ6ZEB6UDBXR65TGY.jpg?auth=ffd65099bc5265d39c77a375474d8f3eb79372a4ba1bc74c67bb577b87bb33d2",
-   "calor": 3.9
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -296,7 +316,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:42:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 3.9
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -306,7 +326,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:41:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 11.9,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -317,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:39:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M6JXTBRJYJN4NLCVSKJ5YIXNIE.jpg?auth=d94ec740ad18aa96bbb5931e204673499ff77b083f3a29edf86fbe99562073b0",
-   "calor": 7.9,
+   "calor": 7.2,
    "medios": 2
   },
   {
@@ -328,7 +348,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:37:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHD6RD2RNERTH73UTUMRLANMU.jpg?auth=ee8a2379eecf8e8feb6008af6d87ff60964f0907eb9f22da02ddfec6542d77e9",
-   "calor": 11.9,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -339,7 +359,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T22:03:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-nba-multa-con-25000-dolares-a-nikola-jokic-y-ja-morant-143423e7-focus-min0.07-0.43-400-300.jpg",
-   "calor": 7.6,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -350,7 +370,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 7.4,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -361,7 +381,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T21:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/andres-feliz-anota-24-puntos-en-triunfo-del-real-madrid-en-euroliga-c436cae4-focus-0.16-0-400-300.jpg",
-   "calor": 11.3,
+   "calor": 10.6,
    "medios": 3
   },
   {
@@ -372,7 +392,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:06:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
-   "calor": 3.1
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -382,7 +402,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -392,7 +412,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 2.4
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -402,17 +422,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:20:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 2.2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "“Un caballo de carreras”, la historia más personal de Amaya Valdemoro",
-   "resumen": "Movistar + estrena el próximo lunes 21 de diciembre un ‘Informe Plus’ dedicado a la madrileña.",
-   "enlace": "https://as.com/baloncesto/mas_baloncesto/un-caballo-de-carreras-la-historia-mas-personal-de-amaya-valdemoro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T19:16:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 2.2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -422,17 +432,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T19:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Kawhi Leonard se opera y estará al menos dos meses fuera de acción",
-   "resumen": "Kawhi Leonard , la estrella de los Toronto Raptors de la NBA , permanecerá como mínimo dos meses más de baja tras someterse a una cirugía en la rodilla izquierda , reportó este jueves la franquicia…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/17/kawhi-leonard-se-opera-y-estara-al-menos-dos-meses-fuera-de-accion/3752801",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T18:51:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2024/07/10/paris-2024-kawhi-leonard-queda-fuera-de-la-seleccion-por-lesion-focus-0.04-0.66-400-300.jpg",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",

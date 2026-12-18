@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T20:28:25.006Z",
+ "actualizado": "2026-12-18T20:29:28.320Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -120,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:23:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E5IEX556HNED5KT5CEQJAWIHUQ.jpg?auth=933f441444bbf76affe47c1dbfac342c5b50255e5498983e124c840bc8b43a70",
-   "calor": 5.5
+   "calor": 5.4
   },
   {
    "deporte": "boxeo",
@@ -202,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:11:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
-   "calor": 4.9
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",

@@ -1,25 +1,25 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T19:54:09.363Z",
+ "actualizado": "2026-12-18T20:21:30.098Z",
  "noticias": [
-  {
-   "deporte": "baloncesto",
-   "titulo": "Barcelona - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:51:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QZYHW3K4RNDHBOUD3RLVSJJ4CA.jpg?auth=c2322e11350476148657de3cf79e1e826883a5b8ffe236f7755166df9aaca16e",
-   "calor": 7.5
-  },
   {
    "deporte": "baloncesto",
    "titulo": "Baskonia - París, en directo: Euroliga, hoy en vivo",
    "resumen": "",
    "enlace": "https://as.com/baloncesto/euroliga/baskonia-paris-en-directo-euroliga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-18T19:51:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RFID3OWMYVOF7GYMHNYE65SYIQ.jpg?auth=e0272d7cc10dfe26b6313a50dd46f78fba260d0293602fe2dc6372f4b148c2fe",
+   "fecha": "2026-12-18T20:17:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Barcelona - Virtus, en directo: Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la 18ª jornada de la Euroliga; hoy, a las 20:45, en AS.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T20:16:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QZYHW3K4RNDHBOUD3RLVSJJ4CA.jpg?auth=c2322e11350476148657de3cf79e1e826883a5b8ffe236f7755166df9aaca16e",
    "calor": 7.5
   },
   {
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 7.4
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T19:29:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 7.1
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 7.3
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -60,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:15:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
-   "calor": 7.2
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -70,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T18:00:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IOXJV6SB65H25IX2ZMR45NUXVU.png?auth=b0d0fa8aaec3e291d073dd77786fdf64648753adb6768336a43e27ccf6a20720",
-   "calor": 6.5
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:31:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYFE7HNZAJHIFMTDBCBZVZK42Q.jpg?auth=70f8c3350476a398936a06845a85c86159b7791f790d520af48be1cc27021d36",
-   "calor": 6.3
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -90,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:14:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MI74HPM4GNFRPNYFOCANRVYOAA.jpeg?auth=88313efa7d12eabca895638a1053f603f8bb2e79973354d1d9327e965e143e61",
-   "calor": 6.2
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -100,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T17:00:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJ3IEESLBNL6LL6NOHHQZB3HJ4.jpg?auth=fd11ed1dca7e54c137a80b9b0a514a85ed51b81a89fbdb21e4b43178298c331f",
-   "calor": 6
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -110,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:23:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E5IEX556HNED5KT5CEQJAWIHUQ.jpg?auth=933f441444bbf76affe47c1dbfac342c5b50255e5498983e124c840bc8b43a70",
-   "calor": 5.7
+   "calor": 5.5
   },
   {
    "deporte": "boxeo",
@@ -120,7 +120,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 9.6,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -131,7 +131,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 5.6
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -141,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T16:01:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NODROSL6LBFA3OAQQ6IMOXTSAQ.jpg?auth=a4821851f4a15aded6900d480eee764b3495656f6b15e22957a25cfe2e0fc6c7",
-   "calor": 5.6
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -151,8 +151,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 13.5,
-   "medios": 3
+   "calor": 9.3,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 5.4
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -172,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:33:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWNWOWNFHVBIRAHUDDSNR3VV64.jpg?auth=183ba5e3e1be04f53a264a2ab2de2e92bee27ba810f90b45f4c2e7e34e891aad",
-   "calor": 5.3
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -182,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:24:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FUABFRZXYRPWZBGLLCYHGKYZWQ.jpg?auth=f10519dfbb74c57020a98b0471b56c9f64d1386da64f25f6b735c52710ce6930",
-   "calor": 5.3
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -192,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:11:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TSNJCZLDNJNKFNR3MEGWNMWKEA.jpg?auth=5c214aa95f56a798e949503979152c11884ac672fd2763b945f14254d077f0c8",
-   "calor": 5.1
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -202,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
-   "calor": 5.1
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -212,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T14:28:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 4.8
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -222,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:03:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
-   "calor": 4.6
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -232,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:02:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
-   "calor": 4.6
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:00:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
-   "calor": 4.6
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:55:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 3.5
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -262,18 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 3.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "En vivo: Pesaje oficial de los competidores de la CFL",
-   "resumen": "Antes de que suene la campana , acompáñanos a ver quiénes dan el peso para la cartelera que reunirá boxeo y artes marciales mixtas (MMA) en una misma noche. La liga debuta este sábado 19 de diciembre…",
-   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/18/en-vivo-pesaje-oficial-de-los-competidores-de-la-cfl/3753339",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T10:33:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 6.8,
-   "medios": 2
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -283,19 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 6.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Por qué ha pedido Endrick salir?",
-   "resumen": "El brasileño tiene sus motivos. Cree que mostró su valía en Lyon y ahora se le está cortando la progresión. El ambiguo papel de Mou, clave.",
-   "enlace": "https://as.com/futbol/por-que-ha-pedido-endrick-salir-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T07:32:08.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -315,29 +292,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T05:28:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251030_091140_still.0000001.jpg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: mucho cuidado con los pelotazos",
-   "resumen": "\"Cambio tienda de campaña que sólo fue usada una noche, por una cuna en buen estado. \" Anuncio clasificado “ Al pelotazo que recibió Lourdes Gurriel Jr. de los Tigres del Licey, debemos ponerle…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/lidom-mucho-cuidado-con-los-pelotazos/3752984",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T05:00:00.000Z",
-   "imagen": null,
-   "calor": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: cuatro equipos y 3 boletos en última fase de la regular",
-   "resumen": "Quince partidos , cinco fechas y tres boletos disponibles es lo que resta en la puja final hacia la clasificación en la recta final de la serie regular del béisbol otoño invernal dominicano. Las…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular/3752982",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T05:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -371,26 +326,6 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
-   "titulo": "La batalla que va perdiendo la MLB",
-   "resumen": "Desde la oficina de la MLB en Manhattan se puede mirar con impotencia cómo en dos décadas la NBA no paró de crecer como una bola de nieve en ingresos y en la campaña 2025-2026 la dejó detrás. Para…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/la-batalla-que-va-perdiendo-la-mlb/3752902",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Marco Hernández necesita 17 apariciones para ganar título de bateo",
-   "resumen": "Marco Hernández batea para .366 y aparece como la única amenaza real a Ronny Simón ( .346 ) en la lucha por el liderato de bateo de la Lidom . Sin embargo, el jugador del cuadro de los Leones del…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo/3752955",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo-0fcf0e55-focus-0.08-0.61-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
    "titulo": "Melky Cabrera gastó más de tres millones en bicicletas",
    "resumen": "El exjugador de Grandes Ligas invirtió más de 50 mil dólares en esta disciplina con el fin de preservar su salud.",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/melky-cabrera-gasto-mas-tres-millones-bicicletas_934203.html",
@@ -398,16 +333,6 @@ window.DATOS = {
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
    "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: El pitcheo hipotecó las opciones de playoffs a los Toros",
-   "resumen": "Con 16-29, a los Toros sobreviven con una respiración asistida que le será desconectada el sábado cuando se enfrenten Gigantes y Águilas . Un triunfo cibaeño este viernes también rompería el tanque de…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-el-pitcheo-hipoteco-las-opciones-de-playoffs-a-los-toros/3752722",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T23:59:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-el-pitcheo-hipoteco-las-opciones-de-playoffs-a-los-toros-eb0815f2-focus-0.1-0.35-400-300.jpg",
-   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -437,8 +362,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -448,8 +373,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -463,53 +387,32 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
-   "titulo": "MLB y peloteros se reunieron este jueves pero el cierre continúa",
-   "resumen": "Las Grandes Ligas de béisbol ( MLB ) y el sindicato de jugadores celebraron este jueves una segunda ronda de negociaciones desde que comenzó el cierre patronal el 2 de diciembre, pero sin abordar las…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/mlb-y-peloteros-se-reunieron-este-jueves-pero-el-cierre-continua/3752808",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T19:01:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Gutiérrez pide disculpas a Urueta tras su reacción al ser removido",
-   "resumen": "El lanzador cubano Vladimir Gutiérrez ofreció disculpas públicas a su dirigente Luis Urueta , a sus compañeros de equipo y a la fanaticada luego del gesto de molestia que protagonizó el pasado…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido/3752731",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T17:42:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Toros serán clave para Gigantes y Águilas",
-   "resumen": "Los Toros del Este quedaron eliminados de la contienda por la clasificación al round robin , pero tendrán un papel determinante en la lucha que libran los Gigantes del Cibao y las Águilas Cibaeñas por…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/lidom-toros-seran-clave-para-gigantes-y-aguilas/3752087",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T07:44:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/08/lidom-jair-camargo-y-luis-pena-conquistan-el-mvp-de-la-semana-f9e68afc-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: En hits la Trilogía de Haina sin oposición",
-   "resumen": "\"La vida es tan hermosa que siempre nos da una nueva oportunidad\" Anónimo “ La Trilogía de Haina En lo que se define los tres acompañantes de las Estrellas Orientales , vamos al túnel del tiempo . La…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/17/lidom-en-hits-la-trilogia-de-haina-sin-oposicion/3751661",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-17T05:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2023/05/11/felipe-alousonrie-gigantes-de-san-francisco-6e037eac-focus-0.38-0.47-400-300.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
    "titulo": "Licey elimina a los Toros y sube al segundo lugar en la tabla de posiciones",
    "resumen": "Tigres del Licey derrotaron 9-5 a los Toros del Este para de esa manera eliminar matemáticamente al conjunto romanense",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/licey-elimina-toros-sube-segundo-lugar-tabla-posiciones_934092.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T03:12:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2351b812c0a.r_d.413-517-0.jpeg",
+   "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Marcell Ozuna pega dos jonrones y Gigantes aplastan 15-6 al Escogido para empatar en el cuarto lugar",
+   "resumen": "Marcell Ozuna disparó dos cuadrangulares e impulsó cuatro carreras para encabezar el miércoles la ofensiva de los Gigantes del Cibao en su v",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/marcell-ozuna-pega-dos-jonrones-gigantes-aplastan-15-6-escogido-empatar-cuarto-lugar_934093.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T03:10:37.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23526c1273c.r_d.856-509-0.jpeg",
+   "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Jugador 7,000 en historia de Lidom",
+   "resumen": "¿Cuántos peloteros han actuado en la historia de Lidom desde 1951, digamos, un largo período de 75 años? ¿Quién lleva un auténtico registro",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/jugador-7-000-historia-lidom_934081.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-17T02:31:47.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": -2.5
   },
   {
@@ -523,6 +426,16 @@ window.DATOS = {
    "calor": -4.5
   },
   {
+   "deporte": "beisbol",
+   "titulo": "De Lionel Messi a Harry Kane: quiénes son los 99 mejores atletas de los deportes colectivos en 2026",
+   "resumen": "Una reconocida publicación de Estados Unidos elaboró la clasificación con figuras de la NBA, la NFL, la MLB, la NHL, la WNBA y el fútbol mundial. La lista destaca a quienes marcaron el rumbo de sus…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/16/de-lionel-messi-a-harry-kane-quienes-son-los-99-mejores-atletas-de-los-deportes-colectivos-en-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-16T20:38:52.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VJVDANMB3ZA63FV6IUD65RJZAQ.jpeg?auth=9c960c11ac01c9c9950b86202fdb45983c116ee3fe46dde227d156564727a0b2&smart=true&width=2694&height=1504",
+   "calor": -4.5
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Polémica por el nocaut de Imane Khelif, la boxeadora que generó un debate en los Juegos Olímpicos por su género: “Ira, tristeza e injusticia”",
    "resumen": "La boxeadora que dio de qué hablar tras ganar el oro en 2024 se impuso ante la francesa Elsa Hemat en un combate profesional",
@@ -531,6 +444,66 @@ window.DATOS = {
    "fecha": "2026-12-16T18:38:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
    "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Fanáticos creen importante el tope salarial en las Grandes Ligas, según sondeo",
+   "resumen": "La encuesta de Ipsos Sports consultó a más de 1.000 adultos de Estados Unidos, incluidos aproximadamente 300 aficionados al béisbol, poco después de que comenzara el cierre patronal.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261216/fanaticos-creen-importante-tope-salarial-grandes-ligas-sondeo_934010.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T18:15:46.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/16/6b22d4cc73187.webp",
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Florial y Feliz lideran ofensiva, Licey se impone a los Toros en La Romana",
+   "resumen": "Estevan Florial encabezó la ofensiva azul al batear de 4-4 con tres carreras impulsadas y tres bases robadas, mientras que Angel Feliz conectó de 5-3 con dos dobles y dos remolcadas.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/florial-feliz-lideran-ofensiva-licey-impone-toros-romana_933977.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T03:14:43.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b22020e57ad6.r_d.467-723-0.jpeg",
+   "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Con jonrones de Marmolejos y Polanco, el Escogido remonta y supera Gigantes",
+   "resumen": "Tras el partido, los bicampeones nacionales mejoran su récord a 24-20, mientras que los cibaeños se colocan con 20-24",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/jonrones-marmolejos-polanco-escogido-remonta-supera-gigantes_933976.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T03:04:51.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21ff41170ee.jpeg",
+   "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Gregory Polanco siente que debió dar más en las Ligas Mayores",
+   "resumen": "Atribuye a las lesiones el no haber demostrado todo su talento en el béisbol de las Grandes Ligas.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/gregory-polanco-siente-debio-dar-mas-ligas-mayores_933973.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T02:24:27.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21f5f05b48f.r_d.823-509-0.jpeg",
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "La MLB responde",
+   "resumen": "Lo que ha dicho la oficina de Grandes Ligas sobre el tema de posibles lesiones a jugadores",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/mlb-responde_933968.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-16T01:20:41.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21e579dfcef.jpeg",
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Escogido realiza acto de entrega de anillos de campeones de la pasada campaña",
+   "resumen": "La sortija correspondiente a la corona 18 de los bicampeones nacionales fue recibida por directivos, peloteros, coaches y colaboradores en general del Escogido Baseball Club.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261215/escogido-realiza-acto-entrega-anillos-campeones-pasada-campana_933931.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-15T22:22:17.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/15/6b21bce6be8eb.jpeg",
+   "calor": -2.5
   }
  ],
  "cronicas": [

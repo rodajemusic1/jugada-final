@@ -1,7 +1,77 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T14:02:13.891Z",
+ "actualizado": "2026-12-18T14:57:21.892Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
+   "resumen": "Con Lionel Messi como principal foco de atención, están definidas las probables alineaciones para el match",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/como-formaran-los-equipos-en-la-despedida-de-carlos-tevez-en-un-partido-plagado-de-estrellas/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T14:28:29.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El máximo goleador español está en Castellón",
+   "resumen": "Jaime Pérez, jugador del filial albinegro, es el máximo goleador español del fútbol nacional con 15 tantos en 15 partidos.",
+   "enlace": "https://as.com/futbol/segunda/el-maximo-goleador-espanol-esta-en-castellon-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T14:03:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZW25QM5O7FGUVOZVEWGWFY3SII.jpeg?auth=f478828590ebe6242d1eb01ad78e3348ed68505e9ea3f0d87786f2238f5b13ef",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Betis vuelve a Castalia con un viejo recuerdo copero: el Castellón ya le eliminó en 1973",
+   "resumen": "Será el cuarto enfrentamiento entre ambos en la competición y el regreso de Pablo Fornals a su casa.",
+   "enlace": "https://as.com/futbol/el-betis-vuelve-a-castalia-con-un-viejo-recuerdo-copero-el-castellon-ya-le-elimino-en-1973-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T14:02:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M3BN7CZ3MNOAPPYIDELJ326BWI.jpg?auth=9d31c7121570b5f095ce139fb842ef0f0e5d7c07f536614d77ef3c481a821775",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ceuta - Eibar: TV, horario y cómo ver LaLiga Hypermotion online",
+   "resumen": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Ceuta - Eibar, de la jornada 19 de LaLiga Hypermotion.",
+   "enlace": "https://as.com/futbol/segunda/ceuta-eibar-tv-horario-y-como-ver-laliga-hypermotion-online-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T13:58:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AZWT67NARRBTZNUDFT2K62ZN7E.jpg?auth=de05dd08a13559be97fe908a3f8409de3f2ca8ec7efdccb645a0b49ef4e7fd30",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Marañón telefoneó a Puado: “Yo también fallé penaltis”",
+   "resumen": "El máximo goleador de la historia del Espanyol le confió al capitán que debe seguir lanzándolos. “Los tiras muy bien”, le dijo por teléfono tras el empate ante el Celta del lunes.",
+   "enlace": "https://as.com/futbol/primera/maranon-telefoneo-a-puado-yo-tambien-falle-penaltis-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T13:57:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXE535GZC5DXPKKBYREKATGYXY.jpeg?auth=7a8269faaa9dc77416578037bc685bd38f53ba5c1054582e009ce1392ee4fc51",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mourinho fue socio del Europa",
+   "resumen": "Era ayudante de Robson en el Barcelona cuando, en la final de la Copa Catalunya de 1997 ante los escapulados, quedaron ambos tan impresionados que se abonaron.",
+   "enlace": "https://as.com/futbol/copa_del_rey/mourinho-fue-socio-del-europa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T13:42:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFK5KIGOLNNRXFWBBU3PKO45BI.jpg?auth=d197d97e266e0b4f0dcef83e3d4141b03056437032ff8356f0112e1eb44aef8a",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sergio Lobera: “Si algo han demostrado los jugadores es que creen”",
+   "resumen": "El entrenador del Ceuta, colista a 11 puntos de la permanencia, reivindica la capacidad de reacción de su equipo, aparca el mercado de invierno y reclama una victoria ante el Eibar para despedir el…",
+   "enlace": "https://as.com/futbol/segunda/sergio-lobera-si-algo-han-demostrado-los-jugadores-es-que-creen-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T13:32:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BA2ZYDJ7LFA5RJSLQUXGHOZNZY.jpeg?auth=83d1447669d1c750326eabf0004ce6ea39a96e0739290cee515db1750ab08955",
+   "calor": 6.8
+  },
   {
    "deporte": "futbol",
    "titulo": "Las perlitas de la cena de gala por la despedida de Tevez: de la emoción de Caniggia por Maradona a la “amenaza” de Schiavi a Messi",
@@ -10,17 +80,47 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T13:28:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/N42XJGFCGZGHXJUFYCIWPUW5NU.png?auth=3a46a87c08ae90be136ce6e17045a7b59ac55f143b2d2c77ea633736c64ee033&smart=true&width=2752&height=1536",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
-   "resumen": "Con Lionel Messi como principal foco de atención, están definidas las probables alineaciones para el match",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/como-formaran-los-equipos-en-la-despedida-de-carlos-tevez-en-un-partido-plagado-de-estrellas/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T13:05:02.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 7
+   "titulo": "Europa: una Vila ‘matagigantes’",
+   "resumen": "El conjunto de Gràcia, que milita en Primera RFEF, se medirá en los octavos de final al Real Madrid. El club, centenario y uno de los fundadores de LaLiga. En 1923 fue subcampeón de Copa. En la…",
+   "enlace": "https://as.com/futbol/copa_del_rey/europa-una-vila-matagigantes-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T13:26:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VPC7BB3ALVPYRIZWXJPX6RITHU.jpg?auth=fb58e712e894a55407663e7bffbf877dc35274b6f4e9f4d63f1c737683cc305b",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Angelito Arcos, de Maradona a Simeone",
+   "resumen": "Claudio Giráldez apuesta por el joven extremo del filial después de su gol maradoniano ante Las Palmas. Está entrenando con el primer equipo e irá convocado",
+   "enlace": "https://as.com/futbol/primera/angelito-arcos-de-maradona-a-simeone-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T12:46:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R5O5YADAZJDUDIQK6P37FXBM3Q.jpg?auth=84979dee527cdcbc10270082bff5c98d382456190872fba345cd17dfd5d011f9",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aguirre, ambicioso: “Espero seguir avanzando en esta Copa que mola”",
+   "resumen": "El técnico del Valencia valora la eliminatoria contra el Alavés y confía en acabar el año con la primera victoria en Mestalla en Liga.",
+   "enlace": "https://as.com/futbol/primera/aguirre-ambicioso-espero-seguir-avanzando-en-esta-copa-que-mola-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T12:45:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3JNTUEXBXZAJZNEZVHQHX5RSB4.jpeg?auth=8d84f8900fecfc7230c2eb2432150f878d107c61953ae974476e31ddbdbef20d",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Luis Enrique se rinde a su nueva perla",
+   "resumen": "En la previa del encuentro de la Copa de Francia contra el modesto Saint-Pierre Milizac, el asturiano destacó la mentalidad de Ndjantou, su nueva joya.",
+   "enlace": "https://as.com/futbol/internacional/luis-enrique-se-rinde-a-su-nueva-perla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T12:37:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G6375YURGNIWFNARWEUBCVJIK4.jpg?auth=0a07dae5fe8f3146119f5c7141a6c12aee93c081096b6171fd69c4228d14cf09",
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -30,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:35:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251118_123628_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -40,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:32:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V2HY5YAKKFC5PJCGBOOPD32JQE.jpg?auth=aaa0058bd3d89f2e70217e3a89f8e3fa875ed4fabb19c2f60e8cf8d43ba9f4c7",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -50,27 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T12:26:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KO5OUWB5VRJMHEXV2LDQVMSBF4.jpg?auth=e5033a002ebaf586992837337c5a2acebb96d6b5a97972b2663e5ceb60962ecb",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Portazo del Leipzig a Nusa",
-   "resumen": "El director deportivo del conjunto alemán descarta la salida del noruego en invierno salvo que reciba una oferta irrechazable.",
-   "enlace": "https://as.com/futbol/internacional/portazo-del-leipzig-a-nusa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T12:16:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PGLDLHSUIVKQ7K7LLK3UEW37FM.jpg?auth=d23812bb3d21a16c6d203b95acf4f3b0908b4401604bf490532eed21c3455a06",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Expulsan a un canterano de la Real Sociedad por orinar en el césped",
-   "resumen": "Mientras calentaba en la banda, Dion Mehmeti decidió orinar en uno de los laterales del terreno de juego. Fue expulsado por el árbitro.",
-   "enlace": "https://as.com/futbol/primera/expulsan-a-un-canterano-de-la-real-sociedad-por-orinar-en-el-cesped-en-pleno-partido-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T12:05:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2M7R2TCSFBDRRLFPEQO7JUR52Q.jpg?auth=5f0a84f7c46e86646f55f5469e42373bc68994692e846a05bef2dea91e89cbdc",
-   "calor": 6.5
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -80,97 +160,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T11:53:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mestalla tiene nuevo ‘dueño’: el Valencia y Acciona cierran la venta",
-   "resumen": "El Valencia alcanza un acuerdo con Acciona para la venta del solar del actual estadio por unos 170 millones de euros.",
-   "enlace": "https://as.com/futbol/primera/la-parcela-de-mestalla-tiene-nuevo-dueno-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:46:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISAJBUESDRBBPNVJKLSB6OJOJA.jpeg?auth=146d398c734335837a15da4fa7df9177a0539a8b4c00db91f28bbfbe31d44751",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Luis García Plaza: “Zabiri ha puesto al Racing a otro nivel”",
-   "resumen": "El entrenador del Sevilla: “Somos los dos equipos más verticales de LaLiga. ¿Peque? En mi carrera no he tenido la desgracia de cuatro lesiones de larga duración\".",
-   "enlace": "https://as.com/futbol/primera/luis-garcia-plaza-zabiri-ha-puesto-al-racing-a-otro-nivel-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:45:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XM7QXLV2W5JPJC4LMMYJDED7RA.jpg?auth=4d2b2787c0f31eadfc34bba14a727e109f3c13f08482b25d2f276e442d94b4d3",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Todo abierto para el 12-E",
-   "resumen": "Marián Mouriño o Del Nido Carrasco será el próximo vicepresidente de LaLiga. Hay máxima división entre los equipos de Primera.",
-   "enlace": "https://as.com/futbol/todo-abierto-para-el-12-e-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:42:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCQHFMWFR5B5DG7FI23S6CR6ZE.jpg?auth=b322196554b9e652f6f9b5ad89a6761b1192bd65218668b4ddd2aef3e6dd3dff",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se volvió loco y no era para menos: la euforia de Carvajal con el gol que clasificó al Getafe ‘in extremis’",
-   "resumen": "El futbolista del Getafe, que no puede disputar competición europea aún con su equipo, celebró el tanto que salvaba a los suyos de una eliminación prematura en la Conference League.",
-   "enlace": "https://as.com/futbol/videos/se-volvio-loco-y-no-era-para-menos-la-euforia-de-carvajal-con-el-gol-que-clasificaba-al-getafe-in-extremis-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:38:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYZGSU65TFFUNHXWOSMFY77TME.png?auth=b86af4ab91047f75830de784c67188935e460ee51a3db5aca849304ec6f20cdb",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sánchez: “Hace ocho semanas todos hubiéramos firmado este balance”",
-   "resumen": "“Empezamos ganando cuatro de los cinco primeros partidos”, recuerda el entrenador de Las Palmas. Para mañana, advierte: “El Sabadell nos buscará arriba”.",
-   "enlace": "https://as.com/futbol/sanchez-hace-ocho-semanas-todos-hubieramos-firmado-este-balance-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:28:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXZ6D3URIVCTDPSD4I22A5G7D4.jpg?auth=2f933b4a47cc088bb1b7bfbdeeeeac58dc5a4871d95546027885df4fd335df78",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Natan pide una actualización de su sueldo",
-   "resumen": "El central brasileño estuvo en el mercado en verano pero no llegaron las ofertas que se esperaban por él. Ahora, espera que se le reconozca su importancia en el equipo.",
-   "enlace": "https://as.com/futbol/natan-pide-una-actualizacion-de-su-sueldo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:18:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHM7MGMV2NI2LEBVISHEV4HMOE.jpg?auth=d15816105e40b410d9441c6573bf9beeb3eaed4e878262357ef3a2d4116b32f4",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Martí Cifuentes: “Portland es la ciudad más futbolera de EE UU”",
-   "resumen": "El entrenador español cuenta a AS cómo está viviendo la experiencia en la MLS y lo los planes que tienen los ‘Timbers’.",
-   "enlace": "https://as.com/futbol/internacional/marti-cifuentes-portland-es-la-ciudad-mas-futbolera-de-ee-uu-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:07:00.000Z",
-   "imagen": "https://www.youtube.com/watch?v=0CAgOT5BMr0",
    "calor": 6
   },
   {
-   "deporte": "futbol",
-   "titulo": "Huerta de Aza, nominada a mejor árbitra europea de 2026",
-   "resumen": "UEFA ha metido a la española entre las candidatas a llevarse este nuevo premio. En categoría masculina no hay ningún trencilla de LaLiga.",
-   "enlace": "https://as.com/futbol/internacional/huerta-de-aza-nominada-a-mejor-arbitra-europea-de-2026-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T10:36:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T2HRXKYRFVBK5EK6HS4I5CL3Y4.jpg?auth=3af7c21f789a81ae91289d52680d0151cd69eab3d5ff3642b9f6712ee8e36aec",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 18 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-18/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T10:20:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SBDRAJCCORFR7B537WJQERZ4VA.webp?auth=1a67bebb1b5ea33dfeeb2e757e2f37e1c2320ee6fdc4efd8dc0799e58d41165a",
-   "calor": 9.7,
+   "deporte": "boxeo",
+   "titulo": "En vivo: Pesaje oficial de los competidores de la CFL",
+   "resumen": "Antes de que suene la campana , acompáñanos a ver quiénes dan el peso para la cartelera que reunirá boxeo y artes marciales mixtas (MMA) en una misma noche. La liga debuta este sábado 19 de diciembre…",
+   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/18/en-vivo-pesaje-oficial-de-los-competidores-de-la-cfl/3753339",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T10:33:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -181,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -192,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:32:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 12.2,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -203,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:06:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T06:21:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251008_080042_still.0000001.jpg",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T05:28:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251030_091140_still.0000001.jpg",
-   "calor": 7.2,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -234,7 +234,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -244,7 +244,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
-   "calor": 9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -255,7 +255,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:46:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 6.9,
+   "calor": 6.4,
    "medios": 2
   },
   {
@@ -266,7 +266,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:37:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -276,7 +276,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T04:15:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b24a37a29b6e.r_d.2066-632-0.jpeg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "boxeo",
@@ -286,7 +286,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -378,6 +378,17 @@ window.DATOS = {
    "fecha": "2026-12-17T23:07:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
    "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Madrid considera un pecado de juventud el acto de rebeldía de Endrick",
+   "resumen": "El brasileño asegura tras el partido de Ávila que quiere “salir”, pero la postura del Madrid es definitiva: Mourinho cuenta con él.",
+   "enlace": "https://as.com/futbol/el-madrid-considera-un-pecado-de-juventud-el-acto-de-rebeldia-de-endrick-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:54:20.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",

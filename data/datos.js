@@ -1,7 +1,28 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T09:57:53.580Z",
+ "actualizado": "2026-12-18T10:54:52.038Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Pasó desapercibido y deben verlo: el detalle a 2ºC de Güler con un fan que habla muy bien de él",
+   "resumen": "El jugador turco tuvo este gran detalle con un aficionado a pesar de la temperatura de Ávila.",
+   "enlace": "https://as.com/futbol/videos/paso-desapercibido-y-deben-verlo-el-detalle-a-2c-de-guler-con-un-fan-que-habla-muy-bien-de-el-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T10:27:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5IWDPEHDVREKNPFOD4DUF2SKFI.png?auth=01587244ae2b4f270980c3169dd124dde5fcb26679e22460d30d920ee5ba6a66",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 18 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-18/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T10:20:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SBDRAJCCORFR7B537WJQERZ4VA.webp?auth=1a67bebb1b5ea33dfeeb2e757e2f37e1c2320ee6fdc4efd8dc0799e58d41165a",
+   "calor": 11.2,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Kawhi Leonard, del misterio al quirófano",
@@ -10,18 +31,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T09:34:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La reflexión de Álvaro Benito tras la ‘bomba’ de Endrick: el ejemplo que pone debe escucharlo todo el mundo",
-   "resumen": "Álvaro Benito ofreció su opinión sobre lo ocurrido con el futbolista brasileño. Benito ejemplifica su situación con otro jugador del Real Madrid que vivió una situación parecida y hoy está triunfando.",
-   "enlace": "https://as.com/futbol/videos/alvaro-benito-senala-el-ejemplo-para-endrick-tras-soltar-la-bomba-vivio-una-situacion-parecida-y-hoy-es-fundamental-en-el-madrid-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T08:31:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F5ILD6WAYBF2ZCEO33D4DMGURY.png?auth=2983f0a31ad25e9b8364657f7f1957a2bb2a4f267c85ff1be5be4e1845d78ecf",
-   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -31,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:32:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 14.3,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -42,19 +53,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:19:49.000Z",
    "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 18 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-18/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T07:08:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E2HQU3RAPVBDZIHBDERCXB432I.jpg?auth=1024a97f9e53f3ae43602d0b583a174787cae71c4527cfdab657f3c7c43c600b",
-   "calor": 10.1,
-   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -64,7 +64,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T07:06:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -74,7 +74,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T06:21:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251008_080042_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -84,7 +84,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T05:28:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261218/1251030_091140_still.0000001.jpg",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -95,7 +95,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T05:22:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -105,7 +105,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T05:11:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V4L73PRU55BWXFMJQGWVC4U34E.png?auth=5e937d7ba51e0aa348edf5a07c706ab7c4c3beb484e11a2d153eb16587947b29&smart=true&width=1920&height=1080",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -115,7 +115,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": null,
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -125,7 +125,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -136,7 +136,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:46:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 8.9,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -147,7 +147,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:37:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -157,7 +157,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:15:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/N42XJGFCGZGHXJUFYCIWPUW5NU.png?auth=3a46a87c08ae90be136ce6e17045a7b59ac55f143b2d2c77ea633736c64ee033&smart=true&width=2752&height=1536",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -167,7 +167,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T04:15:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b24a37a29b6e.r_d.2066-632-0.jpeg",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -177,7 +177,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:11:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OUNYONJDC5EGDCHA2CJSZNDJ7E.jfif?auth=b36ba77cf3ba85219141239ef46f964bd7706a5da506ed4a5f6871e9988fba20&smart=true&width=544&height=320",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "boxeo",
@@ -187,7 +187,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -197,7 +197,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:51:44.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MOELPZMVNFHDJJQWGM7XWBTNDY.JPG?auth=ac58aa94d4b88e517ac02ce7c62a0c8bc5d663fb007d645f34cff4196e5a3734&smart=true&width=2078&height=1169",
-   "calor": 3.4
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -207,7 +207,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:20:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NW6RDNGSZREF7OOP2C7NBE2IMM.png?auth=b4a70b57f9a2c5c494c650faceed93c01d594250ea8f4bcd1f07b13661783338&smart=true&width=1920&height=1080",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -217,7 +217,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -227,7 +227,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -237,7 +237,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo-0fcf0e55-focus-0.08-0.61-400-300.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -247,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T00:58:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WGNHMRDFQFK4ZEWJFWT5BWMVBQ.jpg?auth=9e6ddac1cfea9e200b6030c6a92c57f03ece478bd34cf55425e1c70b6d532150",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -257,7 +257,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "futbol",
@@ -267,7 +267,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:26:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b247d93d0fa4.r_d.1660-851-0.jpeg",
-   "calor": 10.7,
+   "calor": 10.3,
    "medios": 3
   },
   {
@@ -278,7 +278,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/willy-peralta-un-oasis-en-medio-del-desierto-de-los-gigantes-cbdeeddd-focus-0.18-0.47-400-300.jpg",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -288,7 +288,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-el-pitcheo-hipoteco-las-opciones-de-playoffs-a-los-toros-eb0815f2-focus-0.1-0.35-400-300.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -298,7 +298,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6IBOX7BNDRBURBZMKIO26Y6DXE.png?auth=3978a5a16d392047f54e5f7ec88045ae901515cb8164e5b508fc03f970e54585",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "futbol",
@@ -308,7 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:11:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YUJF6DSQBFJT5KRPU6ZDBTM5HI.jpg?auth=8617aa441356f22cc393521bfad3abd1cd607810c5f50b029f0a23436311270c",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -318,7 +318,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -328,7 +328,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -337,8 +337,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/pedro-martinez-y-la-ausencia-de-nick-smith-soy-el-maximo-responsable-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-17T23:07:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 2.1
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -348,7 +348,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 9.9,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -359,7 +359,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:46:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 9.9,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -370,7 +370,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T22:45:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -380,7 +380,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:42:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",

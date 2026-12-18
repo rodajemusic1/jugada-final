@@ -1,56 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T04:58:16.885Z",
+ "actualizado": "2026-12-18T05:54:02.887Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "FIFA sanciona a León con tres ventanas de fichajes",
-   "resumen": "El conjunto guanajuatense estaría imposibilitado para incorporar nuevos elementos hasta el Apertura 2028; asegura que ya solventó \"el error mínimo\".",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17651489/leon-sancionado-fifa-tres-ventanas-de-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T04:47:10.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "FIFA: Exfiscal colombiano, consejero de Infantino",
-   "resumen": "El abogado colombiano aportará al prediente de la FIFA con su \"amplia experiencia en el ámbito jurídico y en las relaciones internacionales\", según la FIFA.",
-   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17653241/fifa-nombra-exfiscal-consejero-infantino",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T04:47:10.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
    "deporte": "baloncesto",
-   "titulo": "NBA tendrá partido de pretemporada en Doha",
-   "resumen": "La NBA anunció sus planes de organizar un partido de pretemporada anual en Doha, como parte de una colaboración con Qatar Sports Investments",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17652959/nba-preytemporada-doha",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T04:47:10.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "titulo": "La hora de la verdad par Nikola Jokic",
+   "resumen": "El tránsito hacia los Nuggets sin Aaron Gordon se saldó con una fea derrota en casa contra Atlanta Hawks. A partir de ahora, todo tienen que cambiar en Denver.",
+   "enlace": "https://as.com/baloncesto/nba/la-hora-de-la-verdad-par-nikola-jokic-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T05:28:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWC73BXQ4VMPDDYSZZGNQC4KGU.jpg?auth=dabd947d18b44f23f908477051594b96c2e548974e4e72f526fcda9175ea98ca",
+   "calor": 11.3,
+   "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "NBA evalua estructura de un draft de expansión",
-   "resumen": "La NBA ya evalúa la estructura de un draft de expansión que serviría para dotar de jugadores para los equipos de Las Vegas y Seattle",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17652339/nba-estructura-draft-de-expansion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T04:47:10.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "deporte": "futbol",
+   "titulo": "Cómo formarán los equipos en la despedida de Carlos Tevez en un partido plagado de estrellas",
+   "resumen": "Con Lionel Messi como principal foco de atención, están definidas las probables alineaciones para el match",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/como-formaran-los-equipos-en-la-despedida-de-carlos-tevez-en-un-partido-plagado-de-estrellas/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T05:22:30.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MUHEUCYKWBGLXEIJFTL3OJA3BA.png?auth=60f4e1763d40488468ef28f0e1f42a15e716935e4be045c5ca9681a983bab7a2&smart=true&width=1110&height=624",
+   "calor": 7.2
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T04:47:10.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "deporte": "futbol",
+   "titulo": "La curiosa historia como luchador de MMA de Emiliano Vecchio, rival de Brian Sarmiento en Párense de Manos: “Voy por vos”",
+   "resumen": "Pese a estar vinculados al fútbol, ambos se subirán al ring, donde también pondrán en juego la rivalidad Newell´s-Rosario Central",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/la-curiosa-historia-como-luchador-de-mma-de-emiliano-vecchio-rival-de-brian-sarmiento-en-parense-de-manos-voy-por-vos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T05:11:20.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/V4L73PRU55BWXFMJQGWVC4U34E.png?auth=5e937d7ba51e0aa348edf5a07c706ab7c4c3beb484e11a2d153eb16587947b29&smart=true&width=1920&height=1080",
+   "calor": 7.1
   },
   {
    "deporte": "boxeo",
@@ -60,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:46:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -71,27 +52,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:37:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "América: Aunque sean bicampeonas, les pedirán más títulos",
-   "resumen": "Ángel Villacampa está seguro que Emilio Azcárraga mantendrá la exigencia de conquistar el tricampeonato de la la Liga Femenil.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17653157/liga-femenil-america-villacampa-exigencia-azcarraga-tricampeonato",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T04:19:09.000Z",
-   "imagen": null,
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liga MX Femenil: ¿Cuáles son las finales más repetidas?",
-   "resumen": "Las rivalidades en la Liga MX Femenil siguen consolidándose. Rayadas y América suman una final más a su historial.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/15971912/liga-mx-femenil-cuales-son-las-finales-mas-repetidas-equipos",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T04:19:00.000Z",
-   "imagen": null,
-   "calor": 5.7
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -101,7 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T04:15:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/N42XJGFCGZGHXJUFYCIWPUW5NU.png?auth=3a46a87c08ae90be136ce6e17045a7b59ac55f143b2d2c77ea633736c64ee033&smart=true&width=2752&height=1536",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "beisbol",
@@ -111,39 +72,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T04:15:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b24a37a29b6e.r_d.2066-632-0.jpeg",
-   "calor": 9.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Endrick confiesa su deseo al Real Madrid: \"Yo quiero salir\"",
-   "resumen": "Endrick dijo que su intención es buscar jugar más minutos y para eso debe salir del Real Madrid.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17652541/real-madrid-endrick-yo-quiero-salir",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T03:48:43.000Z",
-   "imagen": null,
-   "calor": 17.4,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Jose Mourinho sobre Endrick: \"Lo he visto hasta el minuto 80\"",
-   "resumen": "El entrenador del Real Madrid destacó el compromiso de sus jugadores ante el Real Ávila y valoró el desempeño de Endrick y Vinícius",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17652437/mourinho-real-madrid-avila-copa-rey",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T03:48:43.000Z",
-   "imagen": null,
-   "calor": 9.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Jorge Almirón, la opción más avanzada para tomar las riendas de Tigres",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T03:17:38.000Z",
-   "imagen": null,
-   "calor": 5.2
+   "calor": 8.7
   },
   {
    "deporte": "futbol",
@@ -153,8 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:11:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OUNYONJDC5EGDCHA2CJSZNDJ7E.jfif?auth=b36ba77cf3ba85219141239ef46f964bd7706a5da506ed4a5f6871e9988fba20&smart=true&width=544&height=320",
-   "calor": 10.6,
-   "medios": 2
+   "calor": 6.1
   },
   {
    "deporte": "boxeo",
@@ -164,17 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
-   "calor": 6.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB y jugadores terminan año sin acuerdo",
-   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:51:44.000Z",
-   "imagen": null,
-   "calor": 4.4
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -184,17 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:51:44.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MOELPZMVNFHDJJQWGM7XWBTNDY.JPG?auth=ac58aa94d4b88e517ac02ce7c62a0c8bc5d663fb007d645f34cff4196e5a3734&smart=true&width=2078&height=1169",
-   "calor": 5.9
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
-   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:21:58.000Z",
-   "imagen": null,
-   "calor": 4.2
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -204,7 +112,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:20:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NW6RDNGSZREF7OOP2C7NBE2IMM.png?auth=b4a70b57f9a2c5c494c650faceed93c01d594250ea8f4bcd1f07b13661783338&smart=true&width=1920&height=1080",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -214,7 +122,27 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
-   "calor": 7.6
+   "calor": 7.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "La batalla que va perdiendo la MLB",
+   "resumen": "Desde la oficina de la MLB en Manhattan se puede mirar con impotencia cómo en dos décadas la NBA no paró de crecer como una bola de nieve en ingresos y en la campaña 2025-2026 la dejó detrás. Para…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/la-batalla-que-va-perdiendo-la-mlb/3752902",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
+   "calor": 5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Marco Hernández necesita 17 apariciones para ganar título de bateo",
+   "resumen": "Marco Hernández batea para .366 y aparece como la única amenaza real a Ronny Simón ( .346 ) en la lucha por el liderato de bateo de la Lidom . Sin embargo, el jugador del cuadro de los Leones del…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo/3752955",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo-0fcf0e55-focus-0.08-0.61-400-300.jpg",
+   "calor": 7
   },
   {
    "deporte": "beisbol",
@@ -224,7 +152,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:41:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -234,8 +162,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:26:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b247d93d0fa4.r_d.1660-851-0.jpeg",
-   "calor": 17.2,
-   "medios": 4
+   "calor": 12.8,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -245,17 +173,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/willy-peralta-un-oasis-en-medio-del-desierto-de-los-gigantes-cbdeeddd-focus-0.18-0.47-400-300.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Andre Jardine es nuevo técnico de Griezmann en Orlando City",
-   "resumen": "El extécnico del América llega a la MLS después de un paso por el futbol de Emiratos Árabes Unidos.",
-   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17650827/fichajes-jardine-nuevo-tecnico-griezzman-orlando-mls",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T00:13:02.000Z",
-   "imagen": null,
-   "calor": 3.6
+   "calor": 6.7
   },
   {
    "deporte": "beisbol",
@@ -265,17 +183,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-el-pitcheo-hipoteco-las-opciones-de-playoffs-a-los-toros-eb0815f2-focus-0.1-0.35-400-300.jpg",
-   "calor": 7
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
-   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T23:55:13.000Z",
-   "imagen": null,
-   "calor": 3.5
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -285,18 +193,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CUNDTXR75NFJLPY46DGSJHUL34.jpg?auth=30371dc102b822ad01b8d897616de73f5b2e1d54152072605ea0d1512b80c5ee",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Claves del triunfo de Real Madrid vs Ávila en Copa del Rey",
-   "resumen": "El Real Madrid se impuso con claridad a un impetuoso Ávila, que no pudo aprovechar las numerosas ausencias merengues.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17652356/real-madrid-vs-avila-copa-del-rey-claves-del-triunfo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T23:09:07.000Z",
-   "imagen": null,
-   "calor": 19.1,
-   "medios": 5
+   "titulo": "La frase de Espí en pleno huracán de Endrick que no puede ser más antitética: va a henchir el pecho del madridista",
+   "resumen": "Mientras el brasileño expresaba sin tapujos su deseo de marcharse, el delantero blanco realizaba esta declaración sobre su situación en el Real Madrid.",
+   "enlace": "https://as.com/futbol/videos/la-frase-de-espi-en-pleno-huracan-de-endrick-que-no-puede-ser-mas-antitetica-va-a-henchir-el-pecho-del-madridista-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T23:18:05.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250949_231451_still.0000001.jpg",
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -306,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -316,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -326,7 +233,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:07:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 4.6
+   "calor": 4.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Madrid considera un pecado de juventud el acto de rebeldía de Endrick",
+   "resumen": "El brasileño asegura tras el partido de Ávila que quiere “salir”, pero la postura del Madrid es definitiva: Mourinho cuenta con él.",
+   "enlace": "https://as.com/futbol/el-madrid-considera-un-pecado-de-juventud-el-acto-de-rebeldia-de-endrick-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:54:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
+   "calor": 12,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -336,8 +254,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 16.4,
-   "medios": 4
+   "calor": 12,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -347,8 +265,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:46:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 16.4,
-   "medios": 4
+   "calor": 11.9,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -358,7 +276,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T22:45:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
-   "calor": 4.4
+   "calor": 3.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bordalás: “No siempre voy a poder sacar las cosas adelante con poco”",
+   "resumen": "El técnico del Getafe habló tras el partido del Ajax volviendo a recalcar que necesita fichajes: “Todos sabemos las necesidades y estoy convencido de que el club lo sabe”.",
+   "enlace": "https://as.com/futbol/uefa/bordalas-no-siempre-voy-a-poder-sacar-las-cosas-adelante-con-poco-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:45:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGYF53FLXBJ6ZEB6UDBXR65TGY.jpg?auth=ffd65099bc5265d39c77a375474d8f3eb79372a4ba1bc74c67bb577b87bb33d2",
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -368,7 +296,40 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:42:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 4.4
+   "calor": 3.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Endrick: “Quiero salir”",
+   "resumen": "El delantero brasileño del Real Madrid expresa su deseo de abandonar el club blanco y tener minutos tras el triunfo copero.",
+   "enlace": "https://as.com/futbol/copa_del_rey/endrick-quiero-salir-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:41:46.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
+   "calor": 11.9,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sorteo de Copa del Rey 2026-27, octavos de final: equipos, normas, formato, condicionantes y cómo funciona",
+   "resumen": "Los bombos se completarán con cuatros equipos de la Supercopa, seis de Primera, tres de Segunda y tres de Primera RFEF. El sorteo, a las 13:00 horas.",
+   "enlace": "https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-octavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:39:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M6JXTBRJYJN4NLCVSKJ5YIXNIE.jpg?auth=d94ec740ad18aa96bbb5931e204673499ff77b083f3a29edf86fbe99562073b0",
+   "calor": 7.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los tres goles del Real Madrid ante el Real Ávila",
+   "resumen": "Dumfries, Carlos Espí y Vinícius firmaron los tantos de la victoria del conjunto blanco ante el Real Ávila (1-3) en los dieciseisavos de final de la Copa del Rey.",
+   "enlace": "https://as.com/futbol/fotorrelato/los-tres-goles-del-real-madrid-ante-el-real-avila-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T22:37:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHD6RD2RNERTH73UTUMRLANMU.jpg?auth=ee8a2379eecf8e8feb6008af6d87ff60964f0907eb9f22da02ddfec6542d77e9",
+   "calor": 11.9,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -378,7 +339,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T22:03:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-nba-multa-con-25000-dolares-a-nikola-jokic-y-ja-morant-143423e7-focus-min0.07-0.43-400-300.jpg",
-   "calor": 4
+   "calor": 7.6,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -388,8 +350,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 11.9,
-   "medios": 3
+   "calor": 7.4,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -399,28 +361,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T21:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/andres-feliz-anota-24-puntos-en-triunfo-del-real-madrid-en-euroliga-c436cae4-focus-0.16-0-400-300.jpg",
-   "calor": 15.8,
-   "medios": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Todos los acuerdos de la temporada 2026-27",
-   "resumen": "Aquí están todos los traspasos de la temporada 2026-27 antes de la fecha límite del 11 de febrero.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17594923/nba-traspasos-acuerdos-temporada-2026-27",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T21:21:05.000Z",
-   "imagen": null,
-   "calor": 2.2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Cómo el pacto de Kawhi con la NBA \"traicionó\" a los Clippers",
-   "resumen": "El acuerdo confidencial no solo tomó a los Clippers por sorpresa, sino que también eliminó la mejor línea de defensa de Steve Ballmer.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17650382/kawhi-leonard-investigacion-nba-ballmer-clippers",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-17T21:21:05.000Z",
-   "imagen": null,
-   "calor": 2.2
+   "calor": 11.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -430,7 +372,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:06:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -440,7 +382,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -450,7 +392,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 2.9
+   "calor": 2.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Más confianza de OKC en Aday Mara",
+   "resumen": "Aday Mara sigue dando pasos hacia delante en la NBA: ganando el duelo a Sabonis y todos los Kings y haciéndolo con más presencia en el poste bajo. Confían en él.",
+   "enlace": "https://as.com/baloncesto/nba/mas-confianza-de-okc-en-aday-mara-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T19:20:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
+   "calor": 2.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "“Un caballo de carreras”, la historia más personal de Amaya Valdemoro",
+   "resumen": "Movistar + estrena el próximo lunes 21 de diciembre un ‘Informe Plus’ dedicado a la madrileña.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/un-caballo-de-carreras-la-historia-mas-personal-de-amaya-valdemoro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-17T19:16:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -460,7 +422,17 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T19:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
-   "calor": 2.5
+   "calor": 2.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Kawhi Leonard se opera y estará al menos dos meses fuera de acción",
+   "resumen": "Kawhi Leonard , la estrella de los Toronto Raptors de la NBA , permanecerá como mínimo dos meses más de baja tras someterse a una cirugía en la rodilla izquierda , reportó este jueves la franquicia…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/17/kawhi-leonard-se-opera-y-estara-al-menos-dos-meses-fuera-de-accion/3752801",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T18:51:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2024/07/10/paris-2024-kawhi-leonard-queda-fuera-de-la-seleccion-por-lesion-focus-0.04-0.66-400-300.jpg",
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -470,7 +442,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T17:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -573,8 +545,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-16T08:26:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PO2QITZK4VM7DCT7VD6YS75VRU.jpg?auth=4c3465e4413ce8ccaa7d7d564eb757c81f3902ef6668f9907659961901e465f3",
-   "calor": 3.5,
-   "medios": 3
+   "calor": -0.5,
+   "medios": 2
   }
  ],
  "cronicas": [

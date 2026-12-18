@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-18T02:57:05.466Z",
+ "actualizado": "2026-12-18T03:58:01.506Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Video: el golazo de Gianluca Prestianni en el triunfo del Benfica por la Copa Portugal",
+   "resumen": "El extremo argentino logró el empate parcial y luego brindó una asistencia. El Diablito Echeverri también dio un pase gol para la victoria 3-1 ante el Tondela",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/video-el-golazo-de-gianluca-prestianni-en-el-triunfo-del-benfica-por-la-copa-portugal/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T03:11:31.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OUNYONJDC5EGDCHA2CJSZNDJ7E.jfif?auth=b36ba77cf3ba85219141239ef46f964bd7706a5da506ed4a5f6871e9988fba20&smart=true&width=544&height=320",
+   "calor": 7.1
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "20 fotos del pesaje del Párense de Manos IV",
+   "resumen": "Los combates tendrán lugar este viernes 18 de diciembre en el estadio de Platense",
+   "enlace": "https://www.infobae.com/fotos/2026/12/18/20-fotos-del-pesaje-del-parense-de-manos-iv/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T03:01:14.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Carlos Tevez reveló la peculiar charla que tuvo con Messi para invitarlo a su partido despedida: “Mirá que ya dije que venías”",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:51:44.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MOELPZMVNFHDJJQWGM7XWBTNDY.JPG?auth=ac58aa94d4b88e517ac02ce7c62a0c8bc5d663fb007d645f34cff4196e5a3734&smart=true&width=2078&height=1169",
-   "calor": 7
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T01:20:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NW6RDNGSZREF7OOP2C7NBE2IMM.png?auth=b4a70b57f9a2c5c494c650faceed93c01d594250ea8f4bcd1f07b13661783338&smart=true&width=1920&height=1080",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
-   "calor": 8.6
+   "calor": 8.1
   },
   {
    "deporte": "beisbol",
@@ -39,8 +59,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/melky-cabrera-gasto-mas-tres-millones-bicicletas_934203.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:41:21.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248046b865d.jpeg",
-   "calor": 6.4
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -49,8 +69,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/futbol/20261217/endrick-pide-salir-real-madrid-mercado-enero_934201.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T00:26:37.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b247d93d0fa4.jpeg",
-   "calor": 14.2,
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b247d93d0fa4.r_d.1660-851-0.jpeg",
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -61,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CUNDTXR75NFJLPY46DGSJHUL34.jpg?auth=30371dc102b822ad01b8d897616de73f5b2e1d54152072605ea0d1512b80c5ee",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -71,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:18:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250949_231451_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RNRR5F2KTVLJRIBNY5BNC6GTTY.jpg?auth=79782c2fb0d5a3d47637c1c929625c398528581c2a87b1a20ced8eb518353ba1",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -91,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -101,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T23:07:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGOL6Y6QBLBRNPNXXECE26DPQ.jpg?auth=bc82b905c07d257148d0682901bbf0b76bb121929436751aed14d8d4e1106849",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -111,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:54:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 13.5,
+   "calor": 13,
    "medios": 3
   },
   {
@@ -122,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:50:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 13.4,
+   "calor": 12.9,
    "medios": 3
   },
   {
@@ -133,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:46:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 13.4,
+   "calor": 12.9,
    "medios": 3
   },
   {
@@ -144,7 +164,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T22:45:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b2465fcd852b.jpeg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -154,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:45:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGYF53FLXBJ6ZEB6UDBXR65TGY.jpg?auth=ffd65099bc5265d39c77a375474d8f3eb79372a4ba1bc74c67bb577b87bb33d2",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -164,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:42:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250935_224029_still.0000001.jpg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -174,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:41:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 13.4,
+   "calor": 12.9,
    "medios": 3
   },
   {
@@ -185,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:39:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M6JXTBRJYJN4NLCVSKJ5YIXNIE.jpg?auth=d94ec740ad18aa96bbb5931e204673499ff77b083f3a29edf86fbe99562073b0",
-   "calor": 9.4,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -196,7 +216,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:37:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHD6RD2RNERTH73UTUMRLANMU.jpg?auth=ee8a2379eecf8e8feb6008af6d87ff60964f0907eb9f22da02ddfec6542d77e9",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 3
   },
   {
@@ -207,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:30:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250938_224248_still.0000001.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -217,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:20:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPSNJSGOBNPGXOZSLY4EMNOWC4.jpg?auth=f8dc8a90450c822fdac09af9f9d095a2354d557157bba90e9ce9dbf5658aaa53",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -227,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:14:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250917_221222_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -237,7 +257,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T22:03:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250919_221410_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -247,18 +267,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T22:03:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-nba-multa-con-25000-dolares-a-nikola-jokic-y-ja-morant-143423e7-focus-min0.07-0.43-400-300.jpg",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Polémica, análisis y reacciones del Real Ávila 1-3 Real Madrid de LaLiga EA Sports",
-   "resumen": "El Real Madrid cumple en el Adolfo Suárez y estará en el sorteo de mañana de Copa del Rey. Buena cara del Real Ávila la mostrada.",
-   "enlace": "https://as.com/futbol/copa_del_rey/polemica-analisis-y-reacciones-del-real-avila-real-madrid-de-laliga-ea-sports-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-17T22:00:43.000Z",
-   "imagen": "https://www.youtube.com/watch?v=Hyr9dzHVt20",
-   "calor": 13,
-   "medios": 3
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -268,8 +277,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 12.9,
-   "medios": 3
+   "calor": 8.4,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -279,7 +288,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T21:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/andres-feliz-anota-24-puntos-en-triunfo-del-real-madrid-en-euroliga-c436cae4-focus-0.16-0-400-300.jpg",
-   "calor": 12.8,
+   "calor": 12.3,
    "medios": 3
   },
   {
@@ -290,7 +299,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T21:06:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGDKD7NGCJB2VIYFRAHTXXKPAE.png?auth=64cb58fcf4b633608773f1f359fa87a870f2bf0e2983d3818a223dffa9dd8d18",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -300,7 +309,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -310,7 +319,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:42:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SQSRWBKR4JJG3OXYVSQ4FROMZA.jpg?auth=2bc819543798b8b7cc3c06e07a6d69889a618ddbce0a51d9f6414596fbc2519e",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -320,7 +329,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:20:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VL7O7HYHJJPMHFJSNQ3HSWJQLQ.jpg?auth=bb4ffc675268c0cfc5052cc790d23c391330a7daae92d3d88515028775784577",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -330,7 +339,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-17T19:16:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UV7PJWZ5ENFCROTCZWPU5DLUOU.jpg?auth=94d59bd172f6b1bc470716529cd2cddc97f6ff6f01cbbd5ea1827a8f4dd3786e",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -340,7 +349,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T19:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -350,7 +359,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T18:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2024/07/10/paris-2024-kawhi-leonard-queda-fuera-de-la-seleccion-por-lesion-focus-0.04-0.66-400-300.jpg",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -360,7 +369,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-17T17:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -474,7 +483,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -3179,10 +3188,10 @@ window.DATOS = {
    "fecha": "2026-12-18T02:00Z",
    "local": "Nuggets",
    "visita": "Hawks",
-   "lc": 62,
-   "vc": 45,
+   "lc": 91,
+   "vc": 93,
    "vivo": true,
-   "estado": "4:02 - 2nd"
+   "estado": "11:42 - 4th"
   },
   {
    "deporte": "baloncesto",

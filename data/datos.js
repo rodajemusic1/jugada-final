@@ -1,56 +1,16 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T17:41:55.439Z",
+ "actualizado": "2026-12-19T18:53:13.452Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Haaland siempre muerde",
-   "resumen": "Con dos goles del noruego, el Manchester City superó al Hull City para ponerse a tres puntos del Arsenal, que el domingo recibe al Manchester United. Los tigers son el 26º rival al que Haaland marca…",
-   "enlace": "https://as.com/futbol/internacional/haaland-siempre-muerde-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:31:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGPDJB37ZNBFNO35DYXLMZ5JPM.jpg?auth=5cf3a0909578a2f807c6b4bcb88554714cc5965b8300803827264a8ea3a99fa0",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liverpool - Tottenham en directo: Premier League hoy, en vivo",
-   "resumen": "Sigue el Liverpool - Tottenham, en vivo y en directo online hoy, partido correspondiente a la 16ª ronda de la Premier League.",
-   "enlace": "https://as.com/futbol/internacional/liverpool-tottenham-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:31:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZHHF4JVBONN7HEHBU2XHA23PSM.jpg?auth=7479dae5165c9e09626734c4c31ec1a4ff79bb6aca7c0877e34fb210a2316965",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Osasuna - Villarreal, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "Sigue, en directo, el partido de la jornada 17 de LaLiga EA Sports que enfrenta a Osasuna y al Villarreal en El Sadar aquí, en AS.",
-   "enlace": "https://as.com/futbol/primera/osasuna-villarreal-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:31:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCFSWDIV6VFUHH3D534XYVYT64.jpg?auth=effbfb53c2e7c5ded75c7aa5b9f4b55c7e80f64c443090726e2ed8a44501e228",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Jota Jordi explica su salida de El Chiringuito y rompe a llorar en pleno directo",
-   "resumen": "El ya excolaborador de El Chiringuito ha explicado en este vídeo en su canal de Youtube @JotaJordiOficial su salida y no ha podido evitar emocionarse.",
-   "enlace": "https://as.com/futbol/videos/jota-jordi-explica-su-salida-de-el-chiringuito-y-rompe-a-llorar-en-pleno-directo-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:31:09.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251449_172943_still.0000001.jpg",
-   "calor": 7.4
-  },
   {
    "deporte": "futbol",
    "titulo": "Burgos - Girona en directo: LaLiga Hypermotion hoy en vivo",
    "resumen": "Sigue en directo el Burgos - Girona, partido correspondiente a la jornada 19 de LaLiga Hypermotion que se juega este sábado en El Plantío.",
    "enlace": "https://as.com/futbol/segunda/burgos-girona-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T17:30:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BUNE7OBBEVGKTBLZENORPYJKOY.jpg?auth=700e072090bde65dd492d09b0d565d3db52dad1a3e534d358d4ed383f84d68be",
-   "calor": 7.4
+   "fecha": "2026-12-19T18:51:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/37MIN4JRSFCXBE4QU77PDJASZM.jpeg?auth=8b2f63d2326783384afbe43ed72774cac450e7c8160d27ceabd70dac12b43cb1",
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -58,9 +18,100 @@ window.DATOS = {
    "resumen": "Sigue en vivo y en directo el Real Sociedad B - Córdoba, partido correspondiente a la 19ª jornada de LaLiga Hypermotion.",
    "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
+   "fecha": "2026-12-19T18:50:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FEEYDYWGFZB4NORMEDXG7LKYYQ.jpeg?auth=293cc3a871d79385c5989f3e143b557afc0f3fe0c24cebcded21f529edfb555c",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Osasuna - Villarreal, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "Sigue, en directo, el partido de la jornada 17 de LaLiga EA Sports que enfrenta a Osasuna y al Villarreal en El Sadar aquí, en AS.",
+   "enlace": "https://as.com/futbol/primera/osasuna-villarreal-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T18:50:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T7TMBMZNSBNSTFW7LRNLZGLENI.jpg?auth=ea4fb625cdd723eec5eb0d6759c743927815e8d0620c53da4de8ae708b82c940",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
+   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T18:50:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TILQ2JPBR5LURK6BXNIST2P77A.jpg?auth=2ac797fe8ecaa58577c9ed1df447844e30772acd88c5933b08f7c6960c1835f4",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Liverpool - Tottenham en directo: Premier League hoy, en vivo",
+   "resumen": "Sigue el Liverpool - Tottenham, en vivo y en directo online hoy, partido correspondiente a la 16ª ronda de la Premier League.",
+   "enlace": "https://as.com/futbol/internacional/liverpool-tottenham-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T18:49:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U5FYB5S4JJA3TPFAF4ZYHCSRRU.jpeg?auth=9cf007524172ad1003bf7095bb6903358fa6f57b7c0abc733e3d744d1eefe500",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Valencia vs. Espanyol, jornada 17 de LaLiga EA Sports",
+   "resumen": "Sólida victoria del Espanyol en Mestalla en un encuentro que fue claramente superior al Valencia.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-valencia-vs-espanyol-jornada-17-de-laliga-ea-sports-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:52:27.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el grito de Haaland en el triunfo 2-1 del Manchester City",
+   "resumen": "El mediocampista argentino armó una jugada brillante para facilitar un tanto vital en la victoria de los Ciudadanos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/magnifica-pared-y-un-pase-quirurgico-al-gol-la-asistencia-clave-de-enzo-fernandez-para-el-gol-de-haaland-en-el-triunfo-2-1-del-manchester-city/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T17:51:37.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Una ‘manita’ para despedir el año",
+   "resumen": "Gran exhibición del Real Zaragoza, que metió cinco goles al Hércules, estrelló hasta cuatro balones en el palo y ya acaricia el campeonato de invierno.",
+   "enlace": "https://as.com/futbol/primera-rfef/una-manita-para-despedir-el-ano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:44:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KMFG763S4FLXVMD62K56SV5GEQ.jpg?auth=e620ed67a8fac05801cde3b9637f9a2f9baafc0dbcb8bed83e3aadf331cff5ce",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Haaland siempre muerde",
+   "resumen": "Con dos goles del noruego, el Manchester City superó al Hull City para ponerse a tres puntos del Arsenal, que el domingo recibe al Manchester United. Los tigers son el 26º rival al que Haaland marca…",
+   "enlace": "https://as.com/futbol/internacional/haaland-siempre-muerde-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:31:52.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251450_173545_still.0000001.jpg",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
+   "resumen": "Sigue en vivo y en directo todos los partidos correspondientes a la jornada 17 de los grupos 1 y 2 de Primera RFEF que se juegan hoy, sábado 19 de diciembre.",
+   "enlace": "https://as.com/futbol/primera-rfef/primera-rfef-hoy-en-directo-resultados-y-partidos-de-la-jornada-17-grupos-1-y-2-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:31:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GINLAMFVERC5LDMCRGHPCFWH7A.jpg?auth=67f3a15f202895788603ae91fc147c03ed2ae704d825a6e8dbb9b40f7564fbc0",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Eibar pone orden en el vendaval del Murube",
+   "resumen": "Los goles de Magunazelaia y Javi Martón certifican el incontestable triunfo del conjunto armero, que despide el año con 32 puntos y agrava la crítica situación del Ceuta.",
+   "enlace": "https://as.com/futbol/segunda/el-eibar-pone-orden-en-el-vendaval-del-murube-f202612-n/",
+   "fuente": "AS",
    "fecha": "2026-12-19T17:30:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEIROVOKQVMDJHBMR3BEH3NLUM.jpg?auth=cd2995a775772542c42589dc3f1e5196325a6e1cdb52dc8a082dda74d6594db7",
-   "calor": 7.4
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YD7NHWYT4REOPK53J33KMTQVMI.jpeg?auth=2bd86f55e99d75f97398f0595f92662dc2c5f242e61a4acf47d456cbed4aeb39",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -70,38 +121,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el gol de Haaland en el triunfo 2-1 del Manchester City",
-   "resumen": "El mediocampista argentino armó una jugada brillante para facilitar un tanto vital en la victoria de los Ciudadanos",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/magnifica-pared-y-un-pase-quirurgico-al-gol-la-asistencia-clave-de-enzo-fernandez-para-el-gol-de-haaland-en-el-triunfo-2-1-del-manchester-city/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T17:27:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Zaragoza 5 - Hércules 0: resumen, goles y resultaddo",
-   "resumen": "Siga en vivo y en directo el Real Zaragoza - Hércules, encuentro correspondiente a la jornada 17 de Primera RFEF, que se juega a partir de las 16:30.",
-   "enlace": "https://as.com/futbol/primera-rfef/real-zaragoza-hercules-en-directo-primera-federacion-hoy-en-vivo-f202612-d/",
+   "titulo": "Leipzig - Borussia Dortmund, en directo: Bundesliga, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/leipzig-borussia-dortmund-en-directo-bundesliga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-19T17:26:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZ22T3YS5ZI7BMN6OF4Z65IWJI.jpg?auth=29930f5ddf0fbca15cddc2d4b9d2015093e189d2f91ef23fb6baea83248aa350",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Donnarumma hace la madre de todas las cantadas: ver para creer",
-   "resumen": "El portero italiano cometió este error en la victoria de los suyos ante el Hull City. Pudo costarle muy caro.",
-   "enlace": "https://as.com/futbol/videos/donnarumma-hace-la-madre-de-todas-las-cantadas-ver-para-creer-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:22:02.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251448_172041_still.0000001.jpg",
-   "calor": 7.3
+   "fecha": "2026-12-19T17:21:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5HM2NJHYLVLSNF3IAS2EZDC7ZI.jpg?auth=aa8ef494361984d63f80f7c89109fc47eb7c6a4bc3f010105f449b588cd0a7d9",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 7.3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -120,8 +150,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/sarabia-da-un-repaso-en-mestalla-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-19T17:13:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EEQZAPN7ENJTPLIHZIFBVDP7OY.jpg?auth=7885b3dad496ba4754bb3547a77f6b91f17f008b4ed6cdb22da2db9956154116",
-   "calor": 7.3
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZ7YWTFRO5O3ZGIICREWA724DA.jpg?auth=eea971c6adfc3b7c0c0e527a73cc38e0513cb8c720b7827a33f3fe97dbbd36df",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -130,8 +160,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/milan-como-en-directo-serie-a-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-19T16:47:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PQIVQAPRXJI3BPBVUD5UMVFSMY.jpg?auth=d6a8afc2aa9bdc6c4bc6f90eb19f8a55c93e2ba64dd4dbd23c331eb301b95e0a",
-   "calor": 7
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LCQI7ABAJFOYFPVNGTNEUWRDEE.jpg?auth=c5fbec7e83fd882085de9183b06a42af376edb68c8cbfcd73b686cdd0d71add7",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -141,37 +171,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T16:47:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CC2KC4AOMRFDFLLNYEQS76Y3ZA.jpg?auth=b38184cb8490367d2d7854b42587c5046b5153d0a798a0006cf8720a90f6350b&smart=true&width=1200&height=628",
-   "calor": 7
+   "calor": 6.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
-   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T16:29:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así fue el amistoso que acercó a los pequeños salvadoreños al fútbol profesional y los dejó cara a cara con Messi",
-   "resumen": "El plantel salvadoreño viajó a Estados Unidos para medirse con el programa formativo de la entidad de Florida, en una jornada disputada hace un mes cuyas imágenes fueron difundidas recientemente",
-   "enlace": "https://www.infobae.com/el-salvador/2026/12/19/asi-fue-el-amistoso-que-acerco-a-los-pequenos-salvadorenos-al-futbol-profesional-y-los-dejo-cara-a-cara-con-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T16:20:19.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7TSH3OE3EFCU7DJE6KF5XBLFOY.png?auth=78f5012097dcaede24203fc0992805b50fc0843081d88415dc036e5dc5bff561&smart=true&width=833&height=484",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las polémicas de la jornada 17 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
-   "resumen": "Iturralde González, analista arbitral de AS y la SER, evalúa las acciones más controvertidas.",
-   "enlace": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-17-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T16:10:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CP4Z25XFQBGCTPLYZL6X4GDK7U.jpg?auth=d1a6c31667bcb951bc2542b6844bb976ff373853e27d9edb433a480244f82e8d",
-   "calor": 6.7
+   "deporte": "beisbol",
+   "titulo": "El reclamo de Bonifacio a jugadores de Tigres del Licey",
+   "resumen": "Emilio Bonifacio pidió a sus compañeros de los Tigres del Licey que dejaran de lado las distracciones tras la derrota 7-5 ante las Águilas Cibaeñas la noche del viernes. El outfielder, conocido como…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/19/el-reclamo-de-bonifacio-a-jugadores-de-tigres-del-licey/3754217",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-19T13:05:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/10/29/lidom-emilio-bonifacio-se-resiste-al-retiro-y-acepta-un-nuevo-rol-f924e566-focus-0.04-0.44-400-300.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +191,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 6.9
+   "calor": 6.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Boxeo y artes marciales mixtas esta noche en la Arena Banreservas",
+   "resumen": "Rohan “El Rayo” Polanco encabezará esta noche una cartelera que reúne a varios de los principales exponentes del boxeo dominicano en la Arena Banreservas Virgilio Travieso Soto , donde expondrá su…",
+   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/19/boxeo-y-artes-marciales-mixtas-esta-noche-en-la-arena-banreservas/3754211",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-19T10:05:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/02/011226--promotor-de-boxeo-gian-valdez-joliver-brito31-d3eee3eb-focus-0.1-0.36-400-300.jpg",
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 2.3
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -498,16 +518,6 @@ window.DATOS = {
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
    "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "La batalla que va perdiendo la MLB",
-   "resumen": "Desde la oficina de la MLB en Manhattan se puede mirar con impotencia cómo en dos décadas la NBA no paró de crecer como una bola de nieve en ingresos y en la campaña 2025-2026 la dejó detrás. Para…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/la-batalla-que-va-perdiendo-la-mlb/3752902",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
-   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -4096,9 +4106,9 @@ window.DATOS = {
    "local": "Osasuna",
    "visita": "Villarreal",
    "lc": 1,
-   "vc": 1,
+   "vc": 3,
    "vivo": true,
-   "estado": "11'"
+   "estado": "59'"
   },
   {
    "deporte": "futbol",
@@ -7288,15 +7298,15 @@ window.DATOS = {
      [
       "Aday Mara",
       "Thunder",
-      21,
-      23.47619,
-      11.142858,
-      7.952381,
-      1.9523809,
-      0.23809524,
-      1.8095238,
-      63.125,
-      0.04761905
+      22,
+      23.59091,
+      10.909091,
+      7.7727275,
+      1.9090909,
+      0.22727273,
+      1.7272727,
+      62.6510009765625,
+      0.045454547
      ],
      [
       "Daniel Gafford",
@@ -7327,67 +7337,67 @@ window.DATOS = {
      [
       "Peyton Watson",
       "Cavaliers",
-      23,
-      27.086956,
-      10.826087,
-      4.304348,
-      2.173913,
-      0.9130435,
-      1.3478261,
-      40.611000061035156,
-      1.173913
+      24,
+      27.25,
+      11.083333,
+      4.25,
+      2.0833333,
+      0.9166667,
+      1.375,
+      41.66699981689453,
+      1.2083334
      ],
      [
       "Stephen Curry",
       "Warriors",
-      14,
-      27.357143,
-      29.428572,
-      3.4285715,
-      3.7857144,
-      0.78571427,
-      0.21428572,
-      52.3400001525879,
-      4.928571
+      15,
+      27.8,
+      28.733334,
+      3.6666667,
+      4,
+      0.73333335,
+      0.2,
+      51.821998596191406,
+      4.733333
      ],
      [
       "Klay Thompson",
       "Heat",
-      25,
-      24.52,
-      14.24,
-      1.92,
-      2.28,
-      0.36,
-      0.76,
-      41.319000244140625,
-      3.6
+      26,
+      24.615385,
+      14.230769,
+      2,
+      2.2307692,
+      0.34615386,
+      0.7307692,
+      41.47200012207031,
+      3.6153846
      ],
      [
       "Tristan da Silva",
       "Magic",
-      23,
-      29.652174,
-      14.130435,
-      3.6086957,
-      1.5652174,
-      0.4347826,
-      0.2173913,
-      47.56100082397461,
-      3.4347825
+      24,
+      29.791666,
+      14.041667,
+      3.625,
+      1.5416666,
+      0.41666666,
+      0.20833333,
+      46.89899826049805,
+      3.4166667
      ],
      [
       "Lauri Markkanen",
       "Jazz",
-      12,
-      30.083334,
-      17.25,
-      6.1666665,
-      1.6666666,
-      0.6666667,
-      0.41666666,
-      39.02399826049805,
-      3.25
+      13,
+      29.846153,
+      16.923077,
+      6,
+      1.7692307,
+      0.6923077,
+      0.53846157,
+      38.983001708984375,
+      3.2307692
      ]
     ]
    },
@@ -8145,14 +8155,14 @@ window.DATOS = {
     "dec": 1,
     "top": [
      [
-      "Stephen Curry",
-      "Warriors",
-      4.928571
-     ],
-     [
       "Luka Doncic",
       "Lakers",
       4.7826085
+     ],
+     [
+      "Stephen Curry",
+      "Warriors",
+      4.733333
      ],
      [
       "Desmond Bane",

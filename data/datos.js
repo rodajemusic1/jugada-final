@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T19:45:05.707Z",
+ "actualizado": "2026-12-19T20:47:13.465Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,28 +8,8 @@ window.DATOS = {
    "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
    "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T19:41:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TILQ2JPBR5LURK6BXNIST2P77A.jpg?auth=2ac797fe8ecaa58577c9ed1df447844e30772acd88c5933b08f7c6960c1835f4",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Osasuna 1-3 Villarreal: resumen, goles y resultado",
-   "resumen": "Una primera parte alocada, con todos los goles, más anulados y una roja hacen que el Villarreal encadene su cuarta victoria liguera seguida.",
-   "enlace": "https://as.com/futbol/primera/osasuna-villarreal-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:40:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/33MNZVW3DJPYTD7ONW6IYNPVHU.jpg?auth=a63c423c9fbff8e6fec0f0c7b024d4c7f2263747c0567959a5f9ebbe15fb0cff",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liverpool 2 - Tottenham 1: Resumen, resultado y goles del partido | Premier League en directo",
-   "resumen": "Iraola acierta con los ajustes y Víctor Muñoz cambia el partido. El Liverpool aprovecha dos perdonadas de Solanke y se pone tercero.",
-   "enlace": "https://as.com/futbol/internacional/liverpool-tottenham-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:39:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EMT4QSOLJJV3IGLVGQMUK2TTA.jpg?auth=23eef4933bc550d5b8e068bdcb0451c5909247bdd1840744aa475a53b8ab9009",
+   "fecha": "2026-12-19T20:41:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WML3Z4H2FNKMVPJDJYP6WFDR5M.jpg?auth=f24bde842dc4e0b85b2d9fd6a94a77dc27e1ee7f04979dee89f0319d64a9b698",
    "calor": 7.5
   },
   {
@@ -38,9 +18,119 @@ window.DATOS = {
    "resumen": "Siga en vivo y en directo el Almería - Valladolid correspondiente a la jornada 19 de LaLiga Hypermotion que se juega hoy a las 21:00.",
    "enlace": "https://as.com/futbol/segunda/almeria-valladolid-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T19:33:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AXG5PEQDGFCCDOK7Y3DGJFDQY4.jpeg?auth=fe49b695fee160b7a40553b6739ae1ba333671f4142fc2160f15c8665080af31",
+   "fecha": "2026-12-19T20:41:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AZEJ6A5FVFBJHFXJHBI2JMEKRQ.jpg?auth=322259200e8dff7b86a948b341adb44c03b16a0c90efbf735a3d73711a543dfe",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
+   "resumen": "Sigue en vivo y en directo todos los partidos correspondientes a la jornada 17 de los grupos 1 y 2 de Primera RFEF que se juegan hoy, sábado 19 de diciembre.",
+   "enlace": "https://as.com/futbol/primera-rfef/primera-rfef-hoy-en-directo-resultados-y-partidos-de-la-jornada-17-grupos-1-y-2-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T20:40:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TS6ZXFMIPJHERMI4I6GPRFAOIE.jpg?auth=bc6162bbb40c42e42e341cc6c16c7693a6883bc62efa818b944864cb575ca569",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Coudet, nuevo entrenador del Elche",
+   "resumen": "El técnico argentino firma hasta 2028, con opción a una temporada adicional sujeta al cumplimiento de objetivos.",
+   "enlace": "https://as.com/futbol/primera/coudet-nuevo-entrenador-del-elche-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T20:36:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZQF5QKEPZLW3OXI4DQCKF2X4I.jpg?auth=1757793ae8074b0c5c9a554964aa96405aabe23383b883bc85726198ef4dbfc5",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Burgos remonta el Girona y sueña a lo grande",
+   "resumen": "Las infantiles expulsiones de Gazzaniga y Beltrán lastraron el gol inicial de Asprilla.",
+   "enlace": "https://as.com/futbol/segunda/el-burgos-remonta-el-girona-y-suena-a-lo-grande-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T20:34:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2FJE6TOWLRGJVG4MMCYTKCULIU.jpeg?auth=2a42dee7fca9756f7ba6606645ddfe16d1c9f2c312e3e77c38dbdf1c7ebfa46f",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La sangría no acaba en los Thunder",
+   "resumen": "Ajay Mitchell sufre un desgarro del ligamento cruzado anterior y del ligamento colateral medial, y se perderá toda la temporada. Nuevo mazazo para OKC.",
+   "enlace": "https://as.com/baloncesto/nba/la-sangria-no-acaba-en-los-thunder-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T20:32:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
+   "calor": 7.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Espectacular doble nocaut que da la vuelta al mundo: se golpearon al mismo tiempo, cayeron a la lona y uno no pudo continuar la pelea",
+   "resumen": "La escena que protagonizaron Timmy Healey y Ashley Small en Inglaterra da la vuelta al mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/espectacular-doble-nocaut-que-da-la-vuelta-al-mundo-se-golpearon-al-mismo-tiempo-cayeron-a-la-lona-y-uno-no-pudo-continuar-la-pelea/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T20:29:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Spotify Camp Nou recibe a Márquez con silbidos y a Puigdemont, con aplausos",
+   "resumen": "El expresidente de la Generalitat entró al palco junto a Laporta. Hubo minuto de silencio por el fallecimiento de Pasqual Maragall y Cubarsí ofreció el Golden Boy.",
+   "enlace": "https://as.com/futbol/primera/el-spotify-camp-nou-recibe-a-puigdemont-con-aplausos-y-a-marquez-con-silbidos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T20:16:36.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251477_200459_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Real Sociedad B vs. Córdoba, jornada 19 de LaLiga Hypermotion",
+   "resumen": "La Real B consiguió el empate con uno menos gracias al tanto de Mariezkurrena. Eder García y Percán anotaron los goles del Córdoba.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-real-sociedad-b-vs-cordoba-jornada-19-de-laliga-hypermotion-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T20:12:26.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gakpo mete al Liverpool en la pugna",
+   "resumen": "Con dos goles del holandés, el Liverpool ganó al Tottenham para recuperar la tercera plaza.",
+   "enlace": "https://as.com/futbol/internacional/gakpo-mete-al-liverpool-en-la-pugna-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:54:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6C3ES6DMFZPBJOTTAFX5GZMKKQ.jpg?auth=97e319a93e806604dd88a7bf6a64487ce7333a2464162b58186ff236be45d6d5",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Sociedad B 2 - Córdoba 2: resumen, goles y resultado",
+   "resumen": "El Córdoba se tiene que conformar con un punto tras un gol de Mariezkurrena el tramo final con una Real Sociedad B con diez tras la expulsión de Fraga.",
+   "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:52:59.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Roma - Juventus, en directo: Serie A, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/roma-juventus-en-directo-serie-a-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:46:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKECU5LLNZMKPNHQNBH4LSUO4A.jpg?auth=35a813e92e1d13d79731ac67bd0a4e19ba6fd027ec15697d38b9e24e3a118c0a",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mikautadze se apunta a Europa",
+   "resumen": "Gran partido del delantero del Villarreal para meter al equipo en la zona noble. A Arrasate le queda mucho trabajo con Osasuna.",
+   "enlace": "https://as.com/futbol/mikautadze-se-apunta-a-europa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:44:26.000Z",
+   "imagen": null,
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -50,57 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Burgos 3 - Girona 1: resumen, goles y resultado del partido de LaLiga Hypermotion",
-   "resumen": "Resumen, goles y resultado del Burgos - Girona, partido correspondiente a la jornada 19 de LaLiga Hypermotion que se ha disputado este sábado en El Plantío.",
-   "enlace": "https://as.com/futbol/segunda/burgos-girona-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:29:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYCQMY5WUVBONCLIQAOG7YPH3U.jpg?auth=d6f12920bb2c2db2c87b851bbf8236b03d5a897c1285401669cd6f5172826269",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gakpo mete al Liverpool en la pugna",
-   "resumen": "Con dos goles del holandés, el Liverpool ganó al Tottenham para recuperar la tercera plaza.",
-   "enlace": "https://as.com/futbol/internacional/gakpo-mete-al-liverpool-en-la-pugna-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:29:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6C3ES6DMFZPBJOTTAFX5GZMKKQ.jpg?auth=97e319a93e806604dd88a7bf6a64487ce7333a2464162b58186ff236be45d6d5",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Leverkusen vuela al liderato",
-   "resumen": "Moreira, con un doblete, lidera el triunfo del equipo de las aspirinas. Schick, de penalti, y Tella pusieron los goles. La expulsión de Baum, decisiva.",
-   "enlace": "https://as.com/futbol/internacional/el-leverkusen-vuela-al-liderato-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:25:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TWZOUYBLRK4VIFSABCEOWWMPQ.jpg?auth=78dc10ef4e65815aa7ca930d32bc56d745da3193d2f66bd03c60b1d049d59f47",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ancelotti no se toca",
-   "resumen": "Según pudo saber AS, el italiano se quedó sorprendido sobre los rumores de su salida de Brasil. La CBF ratifica su trabajo en el nuevo ciclo mundialista.",
-   "enlace": "https://as.com/futbol/internacional/ancelotti-no-se-toca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:18:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V6KXOPLUBVKFXCLBHAT5QGVVXM.jpg?auth=39468e8eade36617179f4f962cf397061dc57b0a3d5bee2de438726c0677d6ef",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un ex del Madrid se lesiona gravemente de la rodilla en pleno partido: las imágenes son escalofriantes",
-   "resumen": "Mario Gila tras una entrada, sufrió esta aparatosa lesión durante el Milan - Como. El defensa fue jugador de la cantera merengue y estaba en Italia mostrando su mejor versión.",
-   "enlace": "https://as.com/futbol/videos/un-ex-del-madrid-se-lesiona-gravemente-de-la-rodilla-en-pleno-partido-las-imagenes-son-escalofriantes-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:07:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251470_190621_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -110,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:07:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251471_190932_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:03:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -130,8 +170,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T17:51:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 10.6,
-   "medios": 2
+   "calor": 14,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -141,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:44:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KMFG763S4FLXVMD62K56SV5GEQ.jpg?auth=e620ed67a8fac05801cde3b9637f9a2f9baafc0dbcb8bed83e3aadf331cff5ce",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -151,27 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:31:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251450_173545_still.0000001.jpg",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
-   "resumen": "Sigue en vivo y en directo todos los partidos correspondientes a la jornada 17 de los grupos 1 y 2 de Primera RFEF que se juegan hoy, sábado 19 de diciembre.",
-   "enlace": "https://as.com/futbol/primera-rfef/primera-rfef-hoy-en-directo-resultados-y-partidos-de-la-jornada-17-grupos-1-y-2-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:31:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TS6ZXFMIPJHERMI4I6GPRFAOIE.jpg?auth=bc6162bbb40c42e42e341cc6c16c7693a6883bc62efa818b944864cb575ca569",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Eibar pone orden en el vendaval del Murube",
-   "resumen": "Los goles de Magunazelaia y Javi Martón certifican el incontestable triunfo del conjunto armero, que despide el año con 32 puntos y agrava la crítica situación del Ceuta.",
-   "enlace": "https://as.com/futbol/segunda/el-eibar-pone-orden-en-el-vendaval-del-murube-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:30:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YD7NHWYT4REOPK53J33KMTQVMI.jpeg?auth=2bd86f55e99d75f97398f0595f92662dc2c5f242e61a4acf47d456cbed4aeb39",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +211,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 6.3
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Premier League: Manchester City vence al Hull con doblete Haaland",
+   "resumen": "Dos goles de la estrella noruega Erling Haaland permitieron al Manchester City abrir el cerrojo del Hull City y ganar por 2-1 en su duelo de este sábado en la 16ª jornada de la Premier League , donde…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland/3754287",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-19T15:42:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
+   "calor": 13,
+   "medios": 3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "MLB: Prohíben a los equipos llevar los uniformes de Noche de Orgullo",
+   "resumen": "Los equipos de las Grandes Ligas de béisbol ya no podrán llevar los uniformes conmemorativos de la Noche del Orgullo LGBTQ debido a la \"polémica contraproducente\" que se desencadenó por su uso…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/19/mlb-prohiben-a-los-equipos-llevar-los-uniformes-de-noche-de-orgullo/3754275",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-19T15:24:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2025/08/03/rob-manfred-a0516d96-focus-0.16-0.28-400-300.jpg",
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -201,18 +242,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T13:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/29/lidom-emilio-bonifacio-se-resiste-al-retiro-y-acepta-un-nuevo-rol-f924e566-focus-0.04-0.44-400-300.jpg",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cimbronazo en Brasil: Carlo Ancelotti evalúa dejar su cargo de entrenador al frente de la selección",
-   "resumen": "El técnico italiano analiza su futuro tras diferencias con la Confederación Brasileña de Fútbol. Su contrato vence en 2030 e incluye una cláusula de rescisión de 5 millones de euros",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/cimbronazo-en-brasil-carlo-ancelotti-evalua-dejar-su-cargo-de-entrenador-al-frente-de-la-seleccion/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T12:39:02.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ACW6OYX6AJDKNCHPBOR5IFVSHI.JPG?auth=3fdcf8e226a60caae9568c1ea456f4c0607902ba56c10cbbbc9b3160912d9df8&smart=true&width=2986&height=2053",
-   "calor": 7.9,
-   "medios": 2
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +252,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "boxeo",
@@ -232,7 +262,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T10:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/02/011226--promotor-de-boxeo-gian-valdez-joliver-brito31-d3eee3eb-focus-0.1-0.36-400-300.jpg",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -439,17 +469,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Baskonia - París, en directo: Euroliga, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/baloncesto/euroliga/baskonia-paris-en-directo-euroliga-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T21:08:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
@@ -519,16 +538,6 @@ window.DATOS = {
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "¿Quién tiene la ventaja?",
-   "resumen": "Cinco juegos quedan para el final de la serie regular del torneo Lidom 2026-27. En esas cinco fechas, que serán celebradas en forma corrida,",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-18T01:09:10.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
-   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -4051,115 +4060,20 @@ window.DATOS = {
     ]
    },
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851467",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-12T20:00:00Z",
-   "titulo": "Los Leones del Escogido dejan en el terreno a los Tigres del Licey",
-   "entradilla": "Los Leones del Escogido derrotaron 7-6 a los Tigres del Licey el sábado 12 de diciembre en el Estadio Quisqueya Juan Marichal.",
-   "parrafos": [
-    "Jesús  Báez se fue de 3-2 con dos impulsadas. También destacaron Carlos Santana (2-2, un doble, una impulsada) y Erik González (5-2, un triple, una impulsada). Los Leones del Escogido conectaron once imparables por 9 de los Tigres del Licey.",
-    "La carrera del triunfo llegó en la parte baja de la novena entrada, para delirio de la afición local.",
-    "Robinson Martínez se llevó la victoria tras lanzar una entrada, en las que permitió una carrera limpia y ponchó a dos bateadores. La derrota fue para Wander Suero (dos tercios, una carrera limpia).",
-    "Por los Tigres del Licey, Gustavo Nunez se fue de 5-3 con tres impulsadas."
-   ],
-   "marcador": {
-    "visita": "Tigres del Licey",
-    "vc": 6,
-    "local": "Leones del Escogido",
-    "lc": 7
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Tigres del Licey",
-      1,
-      0,
-      0,
-      1,
-      3,
-      0,
-      0,
-      0,
-      1,
-      6,
-      9,
-      0
-     ],
-     [
-      "Leones del Escogido",
-      1,
-      3,
-      0,
-      0,
-      1,
-      0,
-      1,
-      0,
-      1,
-      7,
-      11,
-      2
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-laliga-401882775",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T20:00Z",
-   "titulo": "El Betis y el Racing empatan 1-1",
-   "entradilla": "El Betis y el Racing empataron 1-1 el sábado 12 de diciembre en Estadio La Cartuja, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 30, un gol de Yassir Zabiri abrió el marcador para el Racing (0-1). Al minuto 66, un gol de Isco puso el empate para el Betis (1-1).",
-    "El Betis tuvo el 60% de la posesión y remató 23 veces (6 a puerta), frente a 8 remates (4 a puerta) del Racing.",
-    "Asistieron 50,946 espectadores."
-   ],
-   "marcador": {
-    "visita": "Racing",
-    "vc": 1,
-    "local": "Betis",
-    "lc": 1
-   },
-   "goles": [
-    {
-     "min": "30'",
-     "jugador": "Yassir Zabiri",
-     "equipo": "Racing",
-     "tipo": ""
-    },
-    {
-     "min": "66'",
-     "jugador": "Isco",
-     "equipo": "Betis",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T20:00Z",
+   "local": "Barcelona",
+   "visita": "Real Sociedad",
+   "lc": 2,
+   "vc": 0,
+   "vivo": true,
+   "estado": "42'"
+  },
   {
    "deporte": "futbol",
    "liga": "LaLiga",
@@ -4390,16 +4304,6 @@ window.DATOS = {
    "vc": 6,
    "estado": "Final",
    "cid": "c-lidom-851494"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T20:00Z",
-   "local": "Barcelona",
-   "visita": "Real Sociedad",
-   "lc": null,
-   "vc": null,
-   "estado": "4:00 p. m."
   },
   {
    "deporte": "beisbol",

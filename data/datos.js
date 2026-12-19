@@ -1,7 +1,67 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T10:44:48.370Z",
+ "actualizado": "2026-12-19T11:44:22.896Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
+   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:38:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jimbee Cartagena - Palma Futsal hoy, en directo: partido de la Liga Prime Futsal, en vivo",
+   "resumen": "Sigue en directo el partido entre el Jimbee Cartagena y el Palma Futsal del Torneo Apertura de la Liga Prime Futsal hoy, 19 de diciembre, a las 12:00 horas, en AS.",
+   "enlace": "https://as.com/masdeporte/polideportivo/jimbee-cartagena-palma-futsal-hoy-en-directo-partido-de-la-liga-prime-futsal-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:36:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6GC2EN2HKRGCNAPIIEIA4P4KXU.jfif?auth=6ad74e1ad3f0a4ba3e8c8f1ebfb327f61d13f0a913f09caf53b39f24946c280e",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Va a llamar la atención al madridismo: Espí, consolando a Endrick",
+   "resumen": "El delantero del Real Madrid se preocupó durante el entrenamiento por animar a su amigo y competencia en la posición de ‘9′ del equipo tras las últimas palabras de Mourinho cerrándole la puerta a su…",
+   "enlace": "https://as.com/futbol/videos/va-a-llamar-la-atencion-al-madridismo-espi-consolando-a-endrick-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:17:57.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251382_095944_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Futbolistas que jugaron en el FC Barcelona y en la Real Sociedad",
+   "resumen": "Descubre los jugadores que vistieron las camisetas de la Real Sociedad y del Barcelona desde los años 70 hasta nuestros días.",
+   "enlace": "https://as.com/futbol/fotorrelato/futbolistas-que-jugaron-en-el-fc-barcelona-y-en-la-real-sociedad-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:17:09.000Z",
+   "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/ACOW3BIFKNM2LOFQCYQC5CMQGA.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Objetivo: secuestrar a Di Stéfano",
+   "resumen": "En agosto de 1963, la gira del Real Madrid por Venezuela quedó marcada por el secuestro del hispanoargentino a manos de un grupo guerrillero local.",
+   "enlace": "https://as.com/futbol/reportajes/objetivo-secuestrar-a-di-stefano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T10:53:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R36RWOIADRBFFBY6MKBVYJWE5Y.png?auth=327e30ab1980d4390ff33e9c418e35dacad97ef1ad0bcda572d233e79b02b1b9",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un casting por Antony",
+   "resumen": "La lesión del brasileño abre una batalla con dudas para ocupar el extremo derecho del Betis. Morante, Ruibal y Riquelme están en la pugna.",
+   "enlace": "https://as.com/futbol/primera/un-casting-por-antony-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T10:33:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZIH24PDVZVLQVPU7F6RDQSBKD4.jpg?auth=1aa2db43e093cc3bcbedae4e47ec2366b93c0459b924991927b3c8678e9e1be6",
+   "calor": 6.9
+  },
   {
    "deporte": "futbol",
    "titulo": "Lío con Müller en USA: gana la MLS y se ceba con ella",
@@ -10,37 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T10:28:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WA4JJCGDBRJELMCKBPGQC45LSI.jpg?auth=3512d9231b1462d044d79bad87c84c39f2bf28fd41ae4f6f5399d883a88fea5e",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
-   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:27:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Jimbee Cartagena - Palma Futsal hoy, en directo: partido de la Liga Prime Futsal, en vivo",
-   "resumen": "Sigue en directo el partido entre el Jimbee Cartagena y el Palma Futsal del Torneo Apertura de la Liga Prime Futsal hoy, 19 de diciembre, a las 12:00 horas, en AS.",
-   "enlace": "https://as.com/masdeporte/polideportivo/jimbee-cartagena-palma-futsal-hoy-en-directo-partido-de-la-liga-prime-futsal-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:27:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H2KBEHBWFRHYRMDEG72HXWKMQY.jpg?auth=2b09ba4175a03951702ad017ff0a6245599cf5ab96f46c3e2dae5c95e88ee814",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cuantísimo honor: la respuesta de Mourinho sobre jugar en el campo del Europa",
-   "resumen": "El entrenador del Real Madrid fue cuestionado acerca de la anécdota revelada tras el sorteo de Copa que deparó este enfrentamiento. El entrenador portugués fue socio del equipo de la Villa de Gràcia…",
-   "enlace": "https://as.com/futbol/videos/la-respuesta-de-mourinho-sobre-jugar-en-el-campo-del-europa-mucho-honor-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:25:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKOLP7QVVJG6VNLKGWMYEMKVGM.png?auth=0ee539106f97fde4d7a3cfb2eb18a1a137b7cbe59b4ff67f491b47ffe4b43387",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -50,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T10:08:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YVTMKSJQMZKEREQK74CL7WGXTQ.jpg?auth=8fd8539c99c4b361d1203b521230559c86a81c58ad2ac60badfb556e86a6e116",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -60,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T10:01:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDTKR4A3E5GMXEF6RASUQI6QWI.jpeg?auth=de555ac45c598a907bb0f0041c29d60071905993e2757451036fef2c1d4b680b",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -70,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T09:29:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ROZX7ZHNAZNUTMQ4UYZ4JQA2SU.jpg?auth=3480f4c3a337af24782e488c3b17bed3a300ff544af8940db62f7224ee00018f",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -80,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T09:27:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXZOISIWNRG7NGDM3XPUNJMIHI.jpg?auth=1f5dafd788e735f2de14968f4e0cbaac70d94da897f569e9fa39afddb988561a",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -90,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T09:26:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PND6EQVK6ZGYLFL2PK4MUAKEWY.JPG?auth=8e3f563562396a3047f2997eab71845bcc093d1ff592fbb600c54c92d65b2a86",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -100,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T09:26:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4Q7H5LWGYRMMBGSVWVBXTCP4IQ.jpg?auth=20c3ea9d36b14dec0a0ed3031ee3cf2f10700d8d238da364336eca3f35a4b06f",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -110,18 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T09:12:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SPDRF63FARBHXPNGS6DA3BDUVU.jpg?auth=95a1007b0f834a5a309476ebd170698de8960579ce03a7853f8d9e64c2b446a1",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rueda de prensa de Mourinho, previa al Deportivo-Real Madrid, en vivo",
-   "resumen": "El técnico portugués comparece tras el triunfo en Ávila, el “quiero salir” de Endrick y antes del último partido del año, ante el Depor en Coruña.",
-   "enlace": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-deportivo-real-madrid-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T08:43:23.000Z",
-   "imagen": "https://www.youtube.com/watch?v=e1GVlqV2CBY",
-   "calor": 10.5,
-   "medios": 2
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -131,27 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T08:27:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDWUSZILYNO7DO67N4KY5ZRKIQ.jpg?auth=0f4228433806c11ed284deafbd02cde666a679311f72d9f7fc2bab8ddc7ce35d",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "No aparece el dinero del amistoso de Brasil en la India",
-   "resumen": "La deuda tras el compromiso de pago la adquirió el anterior presidente de la federación de India. Ahora exigen al nuevo, Praful Patel, que haga frente al pago millonario. Brasil va a llevar el caso…",
-   "enlace": "https://as.com/futbol/internacional/no-aparece-el-dinero-del-amistoso-de-brasil-en-la-india-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T08:03:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FLYHO4W7JCOPBPEZHMQMZYARM.jpg?auth=8396d479f08519b7d55b3a5bb498ac006c8fdfb8a6ec944a6d6081e7e999e107",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 19 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-19/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T07:50:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFHZEFVXKFAMNEEBBAQCTEBSR4.jpg?auth=ff49aa3579578dcf962e5a0bd6100c99b390994e6dde93dfb9b769a190468ae8",
-   "calor": 6
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -161,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -171,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -201,7 +200,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +210,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 14.1,
+   "calor": 13.6,
    "medios": 3
   },
   {
@@ -222,7 +221,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "boxeo",
@@ -232,7 +231,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +241,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.03-0.42-400-300.jpg",
-   "calor": 6.5,
+   "calor": 6,
    "medios": 2
   },
   {
@@ -253,7 +252,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -263,7 +262,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -273,7 +272,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -283,7 +282,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -293,8 +292,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:09:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/luis-pena-vuelve-a-ganarle-al-licey--aguilas-siguen-firmes-e4ef8538-focus-0.12-0.6-400-300.jpg",
-   "calor": 11.7,
-   "medios": 3
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -458,7 +457,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": null,
-   "calor": 2
+   "calor": -4
   },
   {
    "deporte": "beisbol",
@@ -468,7 +467,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {

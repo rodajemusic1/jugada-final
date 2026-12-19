@@ -1,80 +1,107 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T21:44:08.483Z",
+ "actualizado": "2026-12-19T22:43:54.877Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Almería - Valladolid, en directo: LaLiga Hypermotion, hoy en vivo",
-   "resumen": "Siga en vivo y en directo el Almería - Valladolid correspondiente a la jornada 19 de LaLiga Hypermotion que se juega hoy a las 21:00.",
+   "titulo": "Hasta en inferioridad son superiores",
+   "resumen": "El Barça jugó una hora con 10, pero aún así fue intratable para la Real. Nuevo doblete de Raphinha y golazo de Cancelo. Joan García y Gorrotxategi se fueron con golpes en la cara. El Barça cierra el…",
+   "enlace": "https://as.com/futbol/primera/hasta-en-inferioridad-son-superiores-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T22:29:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MQLXZ5J6NVLAVG3FRD4WQT6FVQ.jpg?auth=df56e6460795a5bcb0bfd46e47b419a9dc25fab18643bbaf18f814a0ea721dc7",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Almería 1 - Valladolid 3: resumen, resultado y goles",
+   "resumen": "El hat-trick de Arnu da el triunfo al Valladolid ante un Almería que chocó una y otra vez con la madera y Aceves. Arribas marcó de penalti.",
    "enlace": "https://as.com/futbol/segunda/almeria-valladolid-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T21:40:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PDGHV62CAVD3BCRHCTMXRVBVTY.png?auth=6bfe6e1bf303f5a120a3012bcd8d30c7a68bff41f254672552e5a101b7561282",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "EN VIVO: Cancelo suma el tercero y el Barcelona ya golea a la Real Sociedad",
-   "resumen": "Solo Lionel Messi, en la temporada 2012-13 (27), marcó más goles que los 24 de Raphinha (incluidos los 2 de hoy) en los primeros 18 partidos del Barcelona en una temporada de LALIGA.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401882762/real-sociedad-barcelona",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T21:37:23.000Z",
-   "imagen": null,
-   "calor": 9.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
-   "resumen": "Sigue en vivo y en directo todos los partidos correspondientes a la jornada 17 de los grupos 1 y 2 de Primera RFEF que se juegan hoy, sábado 19 de diciembre.",
-   "enlace": "https://as.com/futbol/primera-rfef/primera-rfef-hoy-en-directo-resultados-y-partidos-de-la-jornada-17-grupos-1-y-2-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T21:25:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TS6ZXFMIPJHERMI4I6GPRFAOIE.jpg?auth=bc6162bbb40c42e42e341cc6c16c7693a6883bc62efa818b944864cb575ca569",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Raphinha logra lo que solo Messi y Cristiano han conseguido",
-   "resumen": "De los 91 goles marcados por el conjunto azulgrana hasta el momento, 31 han contado con la participación de Raphinha.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17657348/raphinha-en-barcelona-con-numeros-de-messi-y-cristiano",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T21:23:30.000Z",
+   "fecha": "2026-12-19T22:22:07.000Z",
    "imagen": null,
    "calor": 5.8
   },
   {
    "deporte": "futbol",
-   "titulo": "Endrick y futbolistas que pidieron salir de grandes clubes",
-   "resumen": "El brasileño expresó su deseo de tener más minutos fuera del club merengue. Messi, Mbappé y Lewandowski también protagonizaron solicitudes de salida.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17656436/endrick-real-madrid-jugadores-pidieron-salir-clubes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T21:06:15.000Z",
-   "imagen": null,
-   "calor": 9.7,
-   "medios": 2
+   "titulo": "Raphinha marca a los 34 segundos y otro de tiro libre al minuto cinco para Barcelona",
+   "resumen": "Raphinha está firmando una temporada sobresaliente y lidera en goles a las principales ligas de Europa. Ha marcado 24 veces en 17 partidos de liga.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/raphinha-marca-34-segundos-tiro-libre-minuto-cinco-barcelona_934372.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T22:20:51.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b270317f1843.webp",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Mourinho confrima que no dejará salir a Endrick en enero",
-   "resumen": "El entrenador del Real Madrid, José Mourinho, confirmó su decisión de retener al atacante brasileño, Endrick, para el mercado de enero.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17657124/real-madrid-mourinho-confirma-no-dejara-salir-endrick",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T21:06:15.000Z",
-   "imagen": null,
-   "calor": 9.7,
-   "medios": 2
+   "titulo": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
+   "resumen": "Una vez que vayan acabando los partidos, se publicarán todas las encuestas en las que los lectores de AS han votado al mejor futbolista de cada encuentro.",
+   "enlace": "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T22:13:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SE5Z25LRARLMFACSPPUA5XT5NE.jpg?auth=ef387e09e0a7787c890b218c659fafea9145c0e8f99d70a8830ef3b0e8c7a213",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
-   "titulo": "Real Madrid ante Roma y evita al Barcelona en Champions Femenil",
-   "resumen": "El ganador del duelo entre la Roma y el Real Madrid se enfrentará al Chelsea en cuartos de final.",
-   "enlace": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17653742/champions-league-femenil-real-madrid-roma-evita-barcelona",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T21:06:02.000Z",
+   "titulo": "Resumen y goles del Almería vs. Valladolid, jornada 19 de LaLiga Hypermotion",
+   "resumen": "Hat trick estelar de Arnu para asaltar el estadio almeriense. En 20 minutos los pucelanos ya ganaban 0-3. Arribas descontó de penalti.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-almeria-vs-valladolid-jornada-19-de-laliga-hypermotion-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T22:13:44.000Z",
    "imagen": null,
-   "calor": 9.7,
-   "medios": 2
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Man City gana con un doblete de Haaland y error de Donnarumma",
+   "resumen": "En otro buen resultado para uno de los posibles aspirantes al título de Arsenal, Liverpool venció a Tottenham 2-1 tras el gol de la victoria de Cody Gakpo en el minuto 83 —el segundo del partido.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/man-city-gana-doblete-haaland-error-donnarumma_934370.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T22:13:26.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
+   "calor": 19.2,
+   "medios": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Naz Reid quiere quedarse con los Hornets que dicen van por buen camino",
+   "resumen": "El entrenador Charles Lee espera que las cosas sigan mejorando una vez que Kon Knueppel, el mejor tirador de triples de la NBA la temporada pasada, regrese a la alineación.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261219/naz-reid-quiere-quedarse-hornets-dicen-buen-camino_934369.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T22:05:14.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Juve compromete a la Roma",
+   "resumen": "La Vecchia Signora dio una demostración de fuerza contra la Roma con goles de Kolo Muani, Woltemade y Conceição. Es la tercera derrota consecutiva en la Serie A para el equipo de Gasperini: la…",
+   "enlace": "https://as.com/futbol/internacional/la-juve-compromete-la-roma-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T21:51:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KTKEYEWYHJJXDBT4YOXVKPYSVA.jpg?auth=5e9122302df26f84604ffc5ad9e216f89b823cf4122121c9af06ca34fd22c044",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bayer Leverkusen triunfa y se sube a la cima de la Bundesliga",
+   "resumen": "El Borussia Dortmund podría recuperar su ventaja de dos puntos en la Bundesliga con una victoria en Leipzig, aunque no gana allí desde 2021.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/bayer-leverkusen-triunfa-sube-cima-bundesliga_934367.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T21:44:56.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26fa8c06b74.webp",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Joan García, KO por una fractura nasal",
+   "resumen": "El portero tuvo que abandonar el campo, visiblemente conmocionado y sangrando profusamente por la nariz, tras recibir un golpe fortuito con la rodilla de Cubarsí.",
+   "enlace": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T21:43:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CFZZSX5XPNFMZJ6B6ROAD63E2A.jpg?auth=01684c5b8bab569c899d4712027e46f7870c82bea4dc6034d0f0a9883a9d1a23",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -84,18 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Liverpool vs Tottenham, jornada 16 de Premier League",
-   "resumen": "Un doblete del holandés le da la victoria a los de Iraola para mantenerse en la lucha por la Premier. Maddison marcó para el bando visitante.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-liverpool-vs-tottenham-jornada-16-de-premier-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T20:49:34.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251486_204734_still.0000001.jpg",
-   "calor": 15,
-   "medios": 3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -105,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:47:12.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251471_190932_still.0000001.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -116,7 +132,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -126,7 +142,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:45:39.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VP2JN5MZXVFITNO6U4OWBAMTAM.JPG?auth=bd5db70ad1eae4ee924589d2a2d3dc634f3bbb492a27f52a0898d44de6c00e6b&smart=true&width=4496&height=2529",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -136,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:36:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZQF5QKEPZLW3OXI4DQCKF2X4I.jpg?auth=1757793ae8074b0c5c9a554964aa96405aabe23383b883bc85726198ef4dbfc5",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -146,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:34:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2FJE6TOWLRGJVG4MMCYTKCULIU.jpeg?auth=2a42dee7fca9756f7ba6606645ddfe16d1c9f2c312e3e77c38dbdf1c7ebfa46f",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -156,38 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 6.9
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB: No a uniforme especial en Noche del Orgullo",
-   "resumen": "Rob Manfred anunció que los equipos podrán seguir celebrando eventos en apoyo a la comunidad LGBTQ+, pero sin modificar sus uniformes",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17657416/mlb-prohibe-uniformes-noche-orgullo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T20:25:25.000Z",
-   "imagen": null,
-   "calor": 9.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bélgica analiza acciones a favor de Balogun",
-   "resumen": "El caso volvió a salir a la luz el miércoles durante la reunión del Consejo de la FIFA celebrada en Qatar, pero no se realizaron modificaciones.",
-   "enlace": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17650734/mundial-2026-belgica-acciones-legales-sancion-balogun",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T20:25:25.000Z",
-   "imagen": null,
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Predicciones, Fantasy, apuestas y más...",
-   "resumen": "Una guía por algunos de los juegos de la Semana 15, para apoyar las decisiones en el casino o la liga de Fantasy",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17658707/nfl-semana-15-predicciones-apuestas-fantasy",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T20:18:31.000Z",
-   "imagen": null,
-   "calor": 5.3
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -197,7 +182,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:16:36.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251477_200459_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:56:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/77UDCK4JCBJSBHPP6V7PQ4B2YQ.jpg?auth=b390e50fdbbfd990f4b1ee782a71e087e8cd51baa6535a5b25d49f55c67abdd0",
+   "calor": 10.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -207,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -217,17 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:03:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 6.2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
-   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T18:52:35.000Z",
-   "imagen": null,
-   "calor": 4.6
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -237,8 +223,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T17:51:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 13.6,
-   "medios": 3
+   "calor": 17.1,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -248,7 +234,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -258,7 +244,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -268,7 +254,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:55:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/estrellas-clasifica-y-pone-en-4-su-no-magico-para-ganar-la-regular-c87bff55-focus-0.08-0.52-400-300.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -278,7 +264,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
-   "calor": 16.5,
+   "calor": 16,
    "medios": 4
   },
   {
@@ -289,8 +275,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/08/03/rob-manfred-a0516d96-focus-0.16-0.28-400-300.jpg",
-   "calor": 8.3,
-   "medios": 2
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -300,7 +285,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T13:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/29/lidom-emilio-bonifacio-se-resiste-al-retiro-y-acepta-un-nuevo-rol-f924e566-focus-0.04-0.44-400-300.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -310,7 +295,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "boxeo",
@@ -320,7 +305,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T10:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/02/011226--promotor-de-boxeo-gian-valdez-joliver-brito31-d3eee3eb-focus-0.1-0.36-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -497,16 +482,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Así fue el Barcelona - Virtus de la Euroliga",
-   "resumen": "Así vivimos la retransmisión del partido de la 18ª jornada de la Euroliga.",
-   "enlace": "https://as.com/baloncesto/euroliga/barca-virtus-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T21:57:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "MLB prohíbe obligar a los peloteros a usar ropa del Orgullo",
    "resumen": "Las Grandes Ligas ( MLB ) decidieron poner fin a una de las controversias que durante los últimos años ha generado diferencias entre jugadores , equipos y aficionados: el uso obligatorio de uniformes…",
@@ -518,33 +493,13 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
    "enlace": "https://www.infobae.com/deportes/2026/12/18/los-detalles-del-primer-boca-river-en-un-parense-de-manos-renzo-pantich-joaco-lopez-y-las-comparaciones-con-ponzio-y-enner-valencia/",
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -554,7 +509,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -576,6 +531,16 @@ window.DATOS = {
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": null,
    "calor": -4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: cuatro equipos y 3 boletos en última fase de la regular",
+   "resumen": "Quince partidos , cinco fechas y tres boletos disponibles es lo que resta en la puja final hacia la clasificación en la recta final de la serie regular del béisbol otoño invernal dominicano. Las…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular/3752982",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T05:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -609,6 +574,48 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-laliga-401882762",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T20:00Z",
+   "titulo": "Doblete de Raphinha en la victoria del Barcelona ante la Real Sociedad",
+   "entradilla": "El Barcelona derrotó 3-0 a la Real Sociedad el sábado 19 de diciembre en Spotify Camp Nou, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 1, un gol de Raphinha abrió el marcador para el Barcelona (1-0). Al minuto 5, un tiro libre de Raphinha amplió la ventaja del Barcelona (2-0). Al minuto 51, un gol de João Cancelo aumentó la cuenta (3-0).",
+    "Gerard Martín vio la tarjeta roja al minuto 38 y dejó al Barcelona con uno menos.",
+    "El Barcelona tuvo el 61% de la posesión y remató 20 veces (7 a puerta), frente a 11 remates (4 a puerta) de la Real Sociedad.",
+    "En la clasificación, el Barcelona es 1º con 51 puntos, y la Real Sociedad es 7º con 25 puntos."
+   ],
+   "marcador": {
+    "visita": "Real Sociedad",
+    "vc": 0,
+    "local": "Barcelona",
+    "lc": 3
+   },
+   "goles": [
+    {
+     "min": "1'",
+     "jugador": "Raphinha",
+     "equipo": "Barcelona",
+     "tipo": ""
+    },
+    {
+     "min": "5'",
+     "jugador": "Raphinha",
+     "equipo": "Barcelona",
+     "tipo": ""
+    },
+    {
+     "min": "51'",
+     "jugador": "João Cancelo",
+     "equipo": "Barcelona",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
   {
    "id": "c-laliga-401882760",
    "tipo": "cronica",
@@ -4037,77 +4044,6 @@ window.DATOS = {
     ]
    },
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851547",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-12T22:00:00Z",
-   "titulo": "Las Águilas Cibaeñas dejan en el terreno a los Gigantes del Cibao",
-   "entradilla": "Las Águilas Cibaeñas derrotaron 8-6 a los Gigantes del Cibao el sábado 12 de diciembre en el Estadio Cibao.",
-   "parrafos": [
-    "Steward Berroa se fue de 5-2 con un jonrón y tres impulsadas. También destacaron Aderlin Rodríguez (4-2, un doble, dos impulsadas) y Adael Amador (4-2, un doble). Las Águilas Cibaeñas conectaron ocho imparables por 12 de los Gigantes del Cibao.",
-    "La carrera del triunfo llegó en la parte baja de la novena entrada, para delirio de la afición local.",
-    "Nathanael Heredia se llevó la victoria tras lanzar dos tercios, en las que permitió cero carreras limpias y ponchó a un bateador. La derrota fue para Anderson Pilar (un tercio, tres carreras limpias).",
-    "Por los Gigantes del Cibao, Luis García Jr. se fue de 4-2 con un jonrón, un doble y dos impulsadas. Los Gigantes del Cibao cometieron un error a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Gigantes del Cibao",
-    "vc": 6,
-    "local": "Águilas Cibaeñas",
-    "lc": 8
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Gigantes del Cibao",
-      1,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      4,
-      6,
-      12,
-      1
-     ],
-     [
-      "Águilas Cibaeñas",
-      0,
-      0,
-      0,
-      0,
-      5,
-      0,
-      0,
-      0,
-      3,
-      8,
-      8,
-      1
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
@@ -4119,8 +4055,8 @@ window.DATOS = {
    "visita": "Real Sociedad",
    "lc": 3,
    "vc": 0,
-   "vivo": true,
-   "estado": "77'"
+   "estado": "Final",
+   "cid": "c-laliga-401882762"
   },
   {
    "deporte": "futbol",
@@ -4359,8 +4295,8 @@ window.DATOS = {
    "fecha": "2026-12-19T23:00:00Z",
    "local": "Estrellas Orientales",
    "visita": "Toros del Este",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:00 p. m."
   },
   {
@@ -4369,8 +4305,8 @@ window.DATOS = {
    "fecha": "2026-12-19T23:00:00Z",
    "local": "Gigantes del Cibao",
    "visita": "Águilas Cibaeñas",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:00 p. m."
   },
   {
@@ -4497,12 +4433,12 @@ window.DATOS = {
      "filas": [
       [
        "Barcelona",
+       18,
        17,
-       16,
        0,
        1,
-       50,
-       48
+       53,
+       51
       ],
       [
        "Real Madrid",
@@ -4551,11 +4487,11 @@ window.DATOS = {
       ],
       [
        "Real Sociedad",
-       17,
+       18,
        8,
        1,
-       8,
-       -6,
+       9,
+       -9,
        25
       ],
       [
@@ -6348,13 +6284,13 @@ window.DATOS = {
      [
       "Barcelona",
       "",
-      17,
-      68,
       18,
-      50,
-      4,
-      1.0588235294117647,
-      48
+      71,
+      18,
+      53,
+      3.9444444444444446,
+      1,
+      51
      ],
      [
       "Real Madrid",
@@ -6414,12 +6350,12 @@ window.DATOS = {
      [
       "Real Sociedad",
       "",
-      17,
+      18,
       28,
-      34,
-      -6,
-      1.6470588235294117,
-      2,
+      37,
+      -9,
+      1.5555555555555556,
+      2.0555555555555554,
       25
      ],
      [

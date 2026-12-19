@@ -1,36 +1,188 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T11:44:22.896Z",
+ "actualizado": "2026-12-19T12:58:37.348Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Sabadell - Las Palmas en directo: LaLiga Hypermotion hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/segunda/sabadell-las-palmas-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T12:56:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LQ2FUGL6FFGDTKOHUZA7W6CKDY.jpeg?auth=a3ce70381c7bc8f3ae1eba1a4ed2747ddc907f6e286c4fa5a8f1db58673976d7",
+   "calor": 7.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
    "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
    "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T11:38:58.000Z",
+   "fecha": "2026-12-19T12:46:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
-   "calor": 7.5
+   "calor": 11.4,
+   "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Jimbee Cartagena - Palma Futsal hoy, en directo: partido de la Liga Prime Futsal, en vivo",
-   "resumen": "Sigue en directo el partido entre el Jimbee Cartagena y el Palma Futsal del Torneo Apertura de la Liga Prime Futsal hoy, 19 de diciembre, a las 12:00 horas, en AS.",
+   "titulo": "Resumen, resultado y ganador del Jimbee Cartagena - Palma Futsal: partido de la Liga Prime Futsal",
+   "resumen": "",
    "enlace": "https://as.com/masdeporte/polideportivo/jimbee-cartagena-palma-futsal-hoy-en-directo-partido-de-la-liga-prime-futsal-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T11:36:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6GC2EN2HKRGCNAPIIEIA4P4KXU.jfif?auth=6ad74e1ad3f0a4ba3e8c8f1ebfb327f61d13f0a913f09caf53b39f24946c280e",
+   "fecha": "2026-12-19T12:45:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P2TM2KAXMRCQBLM2H2W6PN3IGI.jpg?auth=403a5b8471ef292f01f447c7618088d095f414409d5062926f6a024dbae1012c",
    "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Va a llamar la atención al madridismo: Espí, consolando a Endrick",
-   "resumen": "El delantero del Real Madrid se preocupó durante el entrenamiento por animar a su amigo y competencia en la posición de ‘9′ del equipo tras las últimas palabras de Mourinho cerrándole la puerta a su…",
-   "enlace": "https://as.com/futbol/videos/va-a-llamar-la-atencion-al-madridismo-espi-consolando-a-endrick-f202612-v/",
+   "titulo": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/primera/sevilla-racing-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T11:17:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251382_095944_still.0000001.jpg",
+   "fecha": "2026-12-19T12:45:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N4CPWSQT2NDOZP27PDINGI57EU.jpg?auth=6412b7f4fca60e44561d4f1af27597d273951f4a59f49cc1e5337fa0f134b19d",
+   "calor": 7.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
+   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T12:44:44.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ámsterdam para curar la herida",
+   "resumen": "El Getafe remonta en el Johan Cruyff Arena (1-2), se mete en el playoff de la Conference League y recibe al Levante con la ocasión de convertir una noche europea en un cambio de rumbo.",
+   "enlace": "https://as.com/futbol/primera/amsterdam-para-curar-la-herida-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T12:42:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QJLM2XOGLFI6ZGZS5O3M2H7JEE.jpg?auth=98257159894f4dd4c49dca46e9da849fd930df58c2346b8e1afa8b9451345936",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cimbronazo en Brasil: Carlo Ancelotti evalúa dejar su cargo de entrenador al frente de la selección",
+   "resumen": "El técnico italiano analiza su futuro tras diferencias con la Confederación Brasileña de Fútbol. Su contrato vence en 2030 e incluye una cláusula de rescisión de 5 millones de euros",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/cimbronazo-en-brasil-carlo-ancelotti-evalua-dejar-su-cargo-de-entrenador-al-frente-de-la-seleccion/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T12:39:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ACW6OYX6AJDKNCHPBOR5IFVSHI.JPG?auth=3fdcf8e226a60caae9568c1ea456f4c0607902ba56c10cbbbc9b3160912d9df8&smart=true&width=2986&height=2053",
    "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mourinho muestra su \"cariño\" a Endrick, quien pidió salir del Real Madrid",
+   "resumen": "Luego de declarar públicamente su deseo de salir, Endrick recibió un cariñoso abrazo de Mourinho en la cena navideña del Real Madrid.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17654586/real-madrid-mourinho-endrick-polemica-salida-cena",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T12:38:36.000Z",
+   "imagen": null,
+   "calor": 9.8,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
+   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T12:37:30.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rebeca Landa, convocada a preselección de flag football",
+   "resumen": "La jugadora y comentarista de ESPN destaca en la convocatoria de la Federación Mexicana de Futbol Americano para las preselecciones nacionales",
+   "enlace": "https://espndeportes.espn.com/otros-deportes/nota/_/id/17655484/flag-football-mexico-fmfa-rebeca-landa-preseleccion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T12:37:30.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T12:37:30.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pedri y Espart, novedades confirmadas en la lista",
+   "resumen": "Los dos jugadores recibieron el alta y podrían jugar incluso unos minutos ante la Real Sociedad. Joao Cancelo también está en la lista, ya que su sanción es exclusivamente para la Copa.",
+   "enlace": "https://as.com/futbol/primera/pedri-y-espart-novedades-confirmadas-en-la-lista-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T12:36:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGZUKMPIJJUZM6KXBCU2R3RFU.jpg?auth=66954a84747be7357ff44ada4a36f141e9b2952f8f2bb22470e86ea023a3d7ec",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los dos obstáculos del Barcelona para fichar a Haaland en un futuro",
+   "resumen": "Únete a ESPN para estar al día de las últimas noticias y rumores sobre fichajes de todo el mundo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17654435/barcelona-fichar-haaland-obstaculos-futuro-man-city",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T12:35:27.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Raptors vencen a los Warriors con 30 de Quickley y canasta de Barrett",
+   "resumen": "Por los derrotados, el novato dominicano Yaxel Lendeborg tuvo 6 puntos, 2 rebotes, seis asistencias y dos bloqueos. Al Horford logró nueve tantos, seis rebotes, cuatro asistencias y dos bloqueos.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261219/raptors-vencen-warriors-30-quickley-canasta-barrett_934322.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T12:35:17.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b2679da45eb6.webp",
+   "calor": 9.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Adama y el encontronazo con Cucurella: “No hay ningún mal rollo, es muy buen tío”",
+   "resumen": "Se vuelven a ver después de que el deportivista lanzase por los aires al defensa del Real Madrid en un Chelsea - West Ham. El extremo explica a AS la jugada, la conversación que tuvieron luego y…",
+   "enlace": "https://as.com/futbol/primera/adama-y-el-encontronazo-con-cucurella-no-hay-ningun-mal-rollo-es-muy-buen-tio-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T12:00:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YAJETK7YUFEI5OHHW5JQYMWC4E.jpg?auth=8758247e502b2079dcfd52fcf94f48d7a155ef846182c69a9d390f7e1343b070",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Simeone: “Pubill mostró lo que necesitaba el equipo y se le devolvió”",
+   "resumen": "El Cholo prepara el último partido del año con cinco bajas, cuatro de ellas en ataque. “Al 2027 le pido salud y algún título para el Atlético”.",
+   "enlace": "https://as.com/futbol/primera/simeone-pubill-mostro-lo-que-necesitaba-el-equipo-y-se-le-devolvio-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:55:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PRLA7O4SARMZZL3QYA6UREW43A.jpg?auth=8082810213163bd5044e312dab42a49418cd34c5fc1d5e0219534f75f38bf821",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Julián no llega a Vigo; Arnau apunta al once",
+   "resumen": "El argentino se probó y llegó a infiltrarse, pero mantiene las molestias en el pie. Simeone recupera el tridente del medio y Arnau acompañaría a Jonathan David.",
+   "enlace": "https://as.com/futbol/primera/julian-no-llega-a-vigo-arnau-apunta-al-once-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:33:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MU5SAVQRHBOY7NPYT4DLKHWQUU.jpg?auth=719950349b6e242db6ec0f388d4afd10e46895228000cd17a7dedf743764abb9",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Churchill y Confucio a simplemente Diego",
+   "resumen": "El técnico, que habitualmente utiliza frases de personajes históricos con mensaje entrelíneas en sus felicitaciones en Navidad, da un viraje en este 2026.",
+   "enlace": "https://as.com/futbol/de-churchill-y-confucio-a-simplemente-diego-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:18:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SVAC4RJRJVD7NEAQGP6O5SJ7C4.jpg?auth=47d2468253530d15e49d4f2004db782de55f7fb464152f8ef6a4599728e5ec76",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -40,117 +192,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:17:09.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/ACOW3BIFKNM2LOFQCYQC5CMQGA.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Objetivo: secuestrar a Di Stéfano",
-   "resumen": "En agosto de 1963, la gira del Real Madrid por Venezuela quedó marcada por el secuestro del hispanoargentino a manos de un grupo guerrillero local.",
-   "enlace": "https://as.com/futbol/reportajes/objetivo-secuestrar-a-di-stefano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:53:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R36RWOIADRBFFBY6MKBVYJWE5Y.png?auth=327e30ab1980d4390ff33e9c418e35dacad97ef1ad0bcda572d233e79b02b1b9",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un casting por Antony",
-   "resumen": "La lesión del brasileño abre una batalla con dudas para ocupar el extremo derecho del Betis. Morante, Ruibal y Riquelme están en la pugna.",
-   "enlace": "https://as.com/futbol/primera/un-casting-por-antony-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:33:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZIH24PDVZVLQVPU7F6RDQSBKD4.jpg?auth=1aa2db43e093cc3bcbedae4e47ec2366b93c0459b924991927b3c8678e9e1be6",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lío con Müller en USA: gana la MLS y se ceba con ella",
-   "resumen": "Después de proclamarse campeón en Estados Unidos, el alemán atizó contra los jugadores de la liga norteamericana por no dar un buen nivel de fútbol.",
-   "enlace": "https://as.com/futbol/internacional/lio-con-muller-en-usa-gana-la-mls-y-se-ceba-con-ella-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:28:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WA4JJCGDBRJELMCKBPGQC45LSI.jpg?auth=3512d9231b1462d044d79bad87c84c39f2bf28fd41ae4f6f5399d883a88fea5e",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿A qué hora es el Barcelona - Real Sociedad? Horario, TV, dónde y cómo ver LaLiga EA Sports",
-   "resumen": "Fecha, horario, cómo ver en vivo y en directo en televisión y cómo seguir online el Barcelona - Real Sociedad, correspondiente a la jornada 17 de LaLiga EA Sports.",
-   "enlace": "https://as.com/futbol/primera/a-que-hora-es-el-barcelona-real-sociedad-horario-tv-donde-y-como-ver-laliga-ea-sports-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:08:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YVTMKSJQMZKEREQK74CL7WGXTQ.jpg?auth=8fd8539c99c4b361d1203b521230559c86a81c58ad2ac60badfb556e86a6e116",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Me chingaron el futuro”: fichajes por un grande que no se dieron",
-   "resumen": "Cinco protagonistas a los que se les truncó su sueño. Dirigentes, acuerdos previos u otras circunstancias echaron por tierra el futuro de estos jugadores.",
-   "enlace": "https://as.com/futbol/primera/me-chingaron-el-futuro-fichajes-por-un-grande-que-no-se-dieron-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:01:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDTKR4A3E5GMXEF6RASUQI6QWI.jpeg?auth=de555ac45c598a907bb0f0041c29d60071905993e2757451036fef2c1d4b680b",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mourinho: “Si la puerta estaba cerrada para Endrick, ahora más”",
-   "resumen": "Tajante, también conciliador con el jugador. Así se mostró Mourinho en su primera aparición tras el “quiero salir” de Endrick. “La foto no estaba preparada”, sonrió.",
-   "enlace": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T09:29:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ROZX7ZHNAZNUTMQ4UYZ4JQA2SU.jpg?auth=3480f4c3a337af24782e488c3b17bed3a300ff544af8940db62f7224ee00018f",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dumfries no se rinde",
-   "resumen": "El holandés aprovechó la oportunidad en Ávila. Tras el ascenso de Valverde, se había quedado como tercera opción en el lateral derecho.",
-   "enlace": "https://as.com/futbol/primera/dumfries-no-se-rinde-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T09:27:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXZOISIWNRG7NGDM3XPUNJMIHI.jpg?auth=1f5dafd788e735f2de14968f4e0cbaac70d94da897f569e9fa39afddb988561a",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Espí vale para titular",
-   "resumen": "Aunque Mourinho le tiene reservado un papel muy específico, el valenciano demostró en Ávila que también sigue de récord incluso saliendo desde el inicio.",
-   "enlace": "https://as.com/futbol/primera/espi-vale-para-titular-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T09:26:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PND6EQVK6ZGYLFL2PK4MUAKEWY.JPG?auth=8e3f563562396a3047f2997eab71845bcc093d1ff592fbb600c54c92d65b2a86",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Joan García-Remiro, destinos cruzados",
-   "resumen": "El portero de Sallent le quitó la última plaza para el Mundial al de Cascante, que ha empezado la temporada entre dudas en la Real mientras el catalán es el número uno indiscutible para Flick.",
-   "enlace": "https://as.com/futbol/primera/joan-garcia-remiro-destinos-cruzados-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T09:26:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4Q7H5LWGYRMMBGSVWVBXTCP4IQ.jpg?auth=20c3ea9d36b14dec0a0ed3031ee3cf2f10700d8d238da364336eca3f35a4b06f",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Prima FIFA inesperada: el Barça y otros 15 pescan",
-   "resumen": "Según ha podido saber AS, el acuerdo FIFA-EFC repartirá 4 millones entre los equipos que no jugaron el Mundial de Clubes en concepto de solidaridad. Un total de 16 conjuntos españoles se benefician.",
-   "enlace": "https://as.com/futbol/internacional/prima-fifa-inesperada-el-barca-y-otros-15-pescan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T09:12:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SPDRF63FARBHXPNGS6DA3BDUVU.jpg?auth=95a1007b0f834a5a309476ebd170698de8960579ce03a7853f8d9e64c2b446a1",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Netflix, al rescate del deporte",
-   "resumen": "Su contrato multimillonario con la FIFA garantiza los derechos exclusivos de los Mundiales de 2030 y 2034 para el mercado norteamericano: la apuesta de la plataforma de streaming, en plena expansión…",
-   "enlace": "https://as.com/futbol/internacional/netflix-al-rescate-del-deporte-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T08:27:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDWUSZILYNO7DO67N4KY5ZRKIQ.jpg?auth=0f4228433806c11ed284deafbd02cde666a679311f72d9f7fc2bab8ddc7ce35d",
-   "calor": 5.9
+   "calor": 10.7,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -160,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 5.2
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -200,7 +243,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -210,7 +253,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 13.6,
+   "calor": 13,
    "medios": 3
   },
   {
@@ -221,7 +264,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "boxeo",
@@ -231,7 +274,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 2.3
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -241,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.03-0.42-400-300.jpg",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -252,7 +295,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -262,7 +305,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -272,7 +315,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -313,8 +356,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -408,15 +451,14 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Duarte anota 13 para el Baskonia que tumba a París en la Euroliga",
-   "resumen": "Kosner Baskonia continuó su escalada europea y tumbó a París Basketball por 100-83, en un partido muy sólido marcado por el acierto en el triple en la primera parte, con once anotados y un solo fallo…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/18/duarte-anota-13-para-el-baskonia-que-tumba-a-paris-en-la-euroliga/3753713",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T17:35:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/duarte-anota-13-para-el-baskonia-que-tumba-a-paris-en-la-euroliga-0e590012-focus-0-0-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "deporte": "boxeo",
+   "titulo": "Acreedores de Mayweather exigen claridad financiera",
+   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -492,23 +534,23 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
-   "titulo": "¿Quién tiene la ventaja?",
-   "resumen": "Cinco juegos quedan para el final de la serie regular del torneo Lidom 2026-27. En esas cinco fechas, que serán celebradas en forma corrida,",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-18T01:09:10.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
-   "calor": -2.5
+   "titulo": "MLB y jugadores terminan año sin acuerdo",
+   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T01:51:44.000Z",
+   "imagen": null,
+   "calor": -6
   },
   {
    "deporte": "beisbol",
-   "titulo": "La batalla que va perdiendo la MLB",
-   "resumen": "Desde la oficina de la MLB en Manhattan se puede mirar con impotencia cómo en dos décadas la NBA no paró de crecer como una bola de nieve en ingresos y en la campaña 2025-2026 la dejó detrás. Para…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/la-batalla-que-va-perdiendo-la-mlb/3752902",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
-   "calor": -4.5
+   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
+   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T01:21:58.000Z",
+   "imagen": null,
+   "calor": -6
   },
   {
    "deporte": "boxeo",
@@ -7521,76 +7563,76 @@ window.DATOS = {
     ],
     "filas": [
      [
-      "Miami Heat",
-      "",
-      118.5,
-      42.96154,
-      29.23077,
-      8,
-      5.269231,
-      47.356998443603516,
-      35.687023401260376,
-      14.153846
-     ],
-     [
       "Houston Rockets",
       "",
-      118,
-      44.962963,
+      118.46429,
+      44.67857,
       29,
-      7.4074073,
-      5.3703704,
-      49.275001525878906,
-      36.865341663360596,
-      13.592592
+      7.642857,
+      5.464286,
+      49.44499969482422,
+      36.847710609436035,
+      13.428572
+     ],
+     [
+      "Miami Heat",
+      "",
+      118.44444,
+      43.185184,
+      29.222221,
+      8.037037,
+      5.185185,
+      47.35100173950195,
+      35.56370437145233,
+      14.296296
      ],
      [
       "Los Angeles Lakers",
       "",
-      117.30769,
-      41.807693,
-      24.307692,
-      10.5,
-      5.8076925,
-      47.89699935913086,
-      35.86413562297821,
-      15.461538
+      117.81481,
+      41.48148,
+      24.592592,
+      10.407408,
+      5.7777777,
+      48.14699935913086,
+      36.2763911485672,
+      15.296296
      ],
      [
       "San Antonio Spurs",
       "",
-      116.78571,
-      46.964287,
-      27.964285,
-      8.392858,
-      6.571429,
-      46.624000549316406,
-      34.13001894950867,
-      12.142858
-     ],
-     [
-      "Memphis Grizzlies",
-      "",
-      116.17857,
-      45.785713,
-      26.964285,
-      7.607143,
-      4.785714,
-      47.077999114990234,
-      37.17712163925171,
-      14.642858
+      116.44827,
+      46.931034,
+      27.758621,
+      8.5172415,
+      6.551724,
+      46.47200012207031,
+      34.01108980178833,
+      12.206897
      ],
      [
       "Minnesota Timberwolves",
       "",
-      116.03571,
-      46.42857,
-      25.642857,
-      8.464286,
-      5.178571,
-      47.99700164794922,
-      38.92156779766083,
-      15.071428
+      116.034485,
+      46.24138,
+      25.793104,
+      8.379311,
+      5.172414,
+      48.013999938964844,
+      38.651472330093384,
+      14.965517
+     ],
+     [
+      "Memphis Grizzlies",
+      "",
+      115.75862,
+      45.448277,
+      26.51724,
+      7.5172415,
+      4.827586,
+      46.89099884033203,
+      36.964285373687744,
+      14.862069
      ],
      [
       "Denver Nuggets",
@@ -7607,26 +7649,26 @@ window.DATOS = {
      [
       "Cleveland Cavaliers",
       "",
-      115.37037,
-      43.62963,
-      26.037037,
-      7.740741,
-      4.962963,
-      46.617000579833984,
-      35.90225577354431,
-      13.925926
+      115.14286,
+      43.357143,
+      26,
+      7.714286,
+      5,
+      46.7400016784668,
+      36.04757487773895,
+      13.892858
      ],
      [
       "Chicago Bulls",
       "",
-      115.11539,
-      42.807693,
-      28.038462,
-      7.8461537,
-      5.4615383,
-      46.04399871826172,
-      34.770384430885315,
-      15.423077
+      114.96296,
+      42.48148,
+      28.074074,
+      7.9259257,
+      5.4074073,
+      46.23699951171875,
+      35.12773811817169,
+      15.444445
      ],
      [
       "Atlanta Hawks",
@@ -7643,14 +7685,26 @@ window.DATOS = {
      [
       "New Orleans Pelicans",
       "",
-      114.25,
-      43.035713,
-      23.214285,
-      9.714286,
-      5.142857,
-      45.257999420166016,
-      33.99301469326019,
-      14.642858
+      114.17242,
+      42.86207,
+      23.206896,
+      9.586206,
+      5.137931,
+      45.047000885009766,
+      33.78075957298279,
+      14.448276
+     ],
+     [
+      "Boston Celtics",
+      "",
+      113.67857,
+      44.32143,
+      27.428572,
+      8.535714,
+      4.392857,
+      45.72999954223633,
+      37.76508867740631,
+      14.035714
      ],
      [
       "Portland Trail Blazers",
@@ -7689,64 +7743,52 @@ window.DATOS = {
       14.307693
      ],
      [
-      "Oklahoma City Thunder",
+      "Phoenix Suns",
       "",
-      113.19231,
-      45.423077,
-      23.23077,
-      7.8846154,
-      4.923077,
-      46.29600143432617,
-      35.419127345085144,
-      11.461538
+      113.14815,
+      41.148148,
+      25.88889,
+      7.6666665,
+      3.5555556,
+      47.40800094604492,
+      36.55685484409332,
+      13.481482
      ],
      [
       "Golden State Warriors",
       "",
-      113.15385,
-      43.807693,
-      27.884615,
-      8.230769,
-      5.1153846,
-      45.499000549316406,
-      36.63274645805359,
-      16.192308
+      113.111115,
+      43.444443,
+      28.185184,
+      8.148149,
+      5.185185,
+      45.74599838256836,
+      36.68161332607269,
+      16.222221
      ],
      [
-      "Phoenix Suns",
+      "Oklahoma City Thunder",
       "",
-      112.92308,
-      40.96154,
-      26.076923,
-      7.6923075,
-      3.5769231,
-      47.290000915527344,
-      36.25410795211792,
-      13.192307
-     ],
-     [
-      "Boston Celtics",
-      "",
-      112.55556,
-      44.48148,
-      27.148148,
-      8.407408,
-      4.4074073,
-      45.500999450683594,
-      37.21129298210144,
-      14.333333
+      113.03704,
+      44.851852,
+      23.222221,
+      7.851852,
+      4.814815,
+      46.34700012207031,
+      35.21444797515869,
+      11.333333
      ],
      [
       "Toronto Raptors",
       "",
-      111.92308,
-      40.846153,
-      27.884615,
-      9.038462,
-      4.3461537,
-      46.08700180053711,
-      34.07494127750397,
-      12.653846
+      112.03704,
+      40.925926,
+      28,
+      9.074074,
+      4.3703704,
+      45.99700164794922,
+      33.934611082077026,
+      12.592592
      ],
      [
       "Philadelphia 76ers",
@@ -7761,124 +7803,124 @@ window.DATOS = {
       11.464286
      ],
      [
-      "Brooklyn Nets",
-      "",
-      111.19231,
-      41.153847,
-      24.884615,
-      8.153846,
-      4.3846154,
-      45.53799819946289,
-      37.051039934158325,
-      16.615385
-     ],
-     [
       "Detroit Pistons",
       "",
-      110.61539,
-      41.23077,
-      27.538462,
-      9.653846,
-      5.576923,
-      46.29899978637695,
-      36.38297915458679,
-      13.653846
-     ],
-     [
-      "Milwaukee Bucks",
-      "",
-      110.03571,
-      44.392857,
-      25.535715,
-      7.071429,
-      4.607143,
-      44.35900115966797,
-      35.973042249679565,
-      15.357142
+      110.888885,
+      41.11111,
+      27.555555,
+      9.555555,
+      5.4444447,
+      46.43299865722656,
+      36.79342269897461,
+      13.666667
      ],
      [
       "Utah Jazz",
       "",
-      110.03571,
-      43.57143,
-      26.357143,
-      7.678571,
-      5.178571,
-      45.96500015258789,
-      35.145631432533264,
-      16.678572
+      110.68965,
+      43.37931,
+      26.48276,
+      7.586207,
+      5.0689654,
+      46.22800064086914,
+      35.54104566574097,
+      16.758621
+     ],
+     [
+      "Brooklyn Nets",
+      "",
+      110.666664,
+      41.51852,
+      24.88889,
+      8,
+      4.4814816,
+      45.18600082397461,
+      36.780574917793274,
+      16.444445
+     ],
+     [
+      "Milwaukee Bucks",
+      "",
+      110.13793,
+      44.03448,
+      25.551723,
+      7.0689654,
+      4.62069,
+      44.44900131225586,
+      35.75510084629059,
+      15.310345
      ],
      [
       "New York Knicks",
       "",
-      109.51852,
-      44.444443,
-      26.851852,
-      7,
-      4.4814816,
-      44.880001068115234,
-      36.35522723197937,
-      12.555555
+      109.35714,
+      44.42857,
+      26.892857,
+      6.964286,
+      4.392857,
+      44.84700012207031,
+      36.49373948574066,
+      12.678572
      ],
      [
       "Orlando Magic",
       "",
-      109.44,
-      44.12,
-      26.56,
-      7.48,
-      4.28,
-      45.96900177001953,
-      37.01431453227997,
-      15.44
+      109.11539,
+      44.153847,
+      26.384615,
+      7.4615383,
+      4.3076925,
+      45.70500183105469,
+      36.660078167915344,
+      15.153846
      ],
      [
       "Washington Wizards",
       "",
-      109.07407,
-      42.814816,
-      24.481482,
-      7.185185,
-      5.851852,
-      45.57600021362305,
-      34.121620655059814,
-      13.407408
+      109.03571,
+      42.714287,
+      24.535715,
+      7.214286,
+      5.928571,
+      45.41299819946289,
+      34.375,
+      13.321428
      ],
      [
       "LA Clippers",
       "",
-      108.4,
-      40.64,
-      25.72,
-      8.84,
-      4.52,
-      45.23099899291992,
-      37.016573548316956,
-      15.92
+      108.30769,
+      40.423077,
+      25.73077,
+      8.692307,
+      4.5,
+      45.21500015258789,
+      37.03703582286835,
+      16
      ],
      [
       "Sacramento Kings",
       "",
-      106.12,
-      41.68,
-      24.16,
-      7.6,
-      3.72,
-      44.547000885009766,
-      34.02298986911774,
-      15.76
+      106.76923,
+      42.192307,
+      24.26923,
+      7.576923,
+      3.7307692,
+      44.832000732421875,
+      33.96017551422119,
+      15.576923
      ],
      [
       "Charlotte Hornets",
       "",
-      102.96,
-      46.2,
-      22.2,
-      6.84,
-      4.56,
-      41.5359992980957,
-      32.963988184928894,
-      16.32
+      103.65385,
+      46.115383,
+      22.5,
+      6.8076925,
+      4.4615383,
+      41.979000091552734,
+      33.53927731513977,
+      16.307692
      ]
     ]
    }

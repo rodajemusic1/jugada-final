@@ -1,68 +1,16 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T01:14:59.872Z",
+ "actualizado": "2026-12-19T02:03:54.251Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "¿Cruz Azul cierra la puerta de salida a Lira en Liga MX?",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:43:29.000Z",
-   "imagen": null,
-   "calor": 9.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
-   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rebeca Landa, convocada a preselección de flag football",
-   "resumen": "La jugadora y comentarista de ESPN destaca en la convocatoria de la Federación Mexicana de Futbol Americano para las preselecciones nacionales",
-   "enlace": "https://espndeportes.espn.com/otros-deportes/nota/_/id/17655484/flag-football-mexico-fmfa-rebeca-landa-preseleccion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tebas pide se venda cerveza en partidos de LaLiga",
-   "resumen": "La venta de alcohol en los estadios españoles está prohibida, a diferencia de lo que ocurre en otros campeonatos europeos.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653502/laliga-javier-tebas-pide-venda-cerveza",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 9.6,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rayadas vs América: El aporte a selección que da la final",
-   "resumen": "Para Roberto Medina, la Liga MX Femenil le da un plus a la Selección Mexicana y en la final habrá varias convocadas.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17524448/rayadas-vs-america-aporte-seleccion-mexicana-roberto-medina",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:20:51.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "titulo": "Emiliano Vecchio venció por fallo dividido a Brian Sarmiento en el combate de futbolistas del Párense de Manos IV",
+   "resumen": "El jugador surgido en Rosario Central se quedó con el duelo ante el ex Newell’s en el cuadrilátero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/emiliano-vecchio-vencio-por-fallo-dividido-a-brian-sarmiento-en-el-combate-de-futbolistas-del-parense-de-manos-iv/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T01:17:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -72,7 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T00:07:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V5BQ4GJQ5ZGPDLKS5NQFQ2CRU4.jpg?auth=c4d09d9a1f55c2647a0fd813abe2a49de651985025cd41986878a37a5042cc5c",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -82,7 +30,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.7
+   "calor": 8.3
   },
   {
    "deporte": "futbol",
@@ -92,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T23:35:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RNMSR5BZOZE5BP5HUHQLJ3SWOY.jpg?auth=d78ee018b06f3060710be45be43f11944f5042593d45fa22ded6708fb19551e5&smart=true&width=1920&height=1081",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:43:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -112,8 +60,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 14.1,
-   "medios": 3
+   "calor": 9.7,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -123,7 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T22:18:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7WRUN3D3V5HUHD75TFCD4DJ4BM.png?auth=525638d3e02041ee6a71e6a191ea788a11e72cc3bbb1d3998806907c8cc92588&smart=true&width=1280&height=720",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -133,7 +81,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:15:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -143,8 +91,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:07:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KP5FM7567JHZBGVWWNSSJDDAFQ.jpg?auth=c0668897504e47f8d9782622e5a934f4ebc510e50b3bb5466ae1e43174292cbb",
-   "calor": 17.9,
-   "medios": 4
+   "calor": 13.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -154,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -164,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/33H5TSBVEJJS3NN6KBXEFG3TA4.jpg?auth=e085a73ea46e7081e0b19703fe2026faa0acb5e75ccbd2131e92faee031a66b5",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -184,17 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:34:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I7QKKFNT6ZASHA64GF2W2XP5SM.jpeg?auth=bf4e3456359046f6d148fa2b075e2365ca14b2ef63cfb43619a75e2c3dcaf722",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los dos obstáculos del Barcelona para fichar a Haaland en un futuro",
-   "resumen": "Únete a ESPN para estar al día de las últimas noticias y rumores sobre fichajes de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17654435/barcelona-fichar-haaland-obstaculos-futuro-man-city",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T21:32:32.000Z",
-   "imagen": null,
-   "calor": 4.1
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -204,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:30:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/23QXE3DQRZMWFGVCCDW4KIX5LA.jpg?auth=1638c434e1e94ac33e9c9f4c4a041a21c74e1e8072bf8b093cbfb838604cec1e",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -214,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:27:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDTBHEWRFBDPVHARDFE53XZEOE.jpg?auth=3e4f20c2acea3f915da0ed5493b98bb23af29ca77ecb53bd957caa30b8a4cf45",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -224,7 +162,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T21:15:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V5SFQFZIH5AAPFC3RTOS4AVBFI.png?auth=d760635f139ea4c7b7b120ef591f6d88720926894ef13b707c4f37bffd899220&smart=true&width=2752&height=1536",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 9.4,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -245,7 +183,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:46:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 5.3
+   "calor": 4.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lukaku, ofrecido al Celta",
+   "resumen": "La dirección deportiva celeste ha recibido la llamada de un intermediario planteando la posibilidad de que el internacional belga recale en Vigo en enero.",
+   "enlace": "https://as.com/futbol/primera/lukaku-ofrecido-al-celta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T20:33:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OKJQZR742BKJPHLMVVDYZLJRHE.jpg?auth=ce75cae03dfbc8645d09a61429802176345ffec4e97d8703e0ba2bb693b1553c",
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -255,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +213,48 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 4.8
+   "calor": 4.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ansotegi: “Nos centraremos en hacer todo lo mejor posible”",
+   "resumen": "El entrenador de la Real Sociedad B ha analizado el partido que les va a enfrentar este sábado al Córdoba en Zubieta.",
+   "enlace": "https://as.com/futbol/segunda/ansotegi-nos-centraremos-en-hacer-todo-lo-mejor-posible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:37:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YNZFC24GYBMILKCUT7RWXQMPDI.jpg?auth=ff3f232705d65f581089ddd311f0e60ee75996eb7b102e2bf03712c4cffdbeb1",
+   "calor": 4.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El álbum de fotos de las vacaciones en Mendoza de una leyenda del fútbol que llegó al país para jugar en la despedida de Carlos Tevez",
+   "resumen": "El mítico arquero neerlandés Edwin van der Sar visitó algunos de los lugares destacados de esa provincia con su esposa Annemarie antes de disputar el homenaje del domingo en la Bombonera",
+   "enlace": "https://www.infobae.com/deportes/2026/12/18/el-album-de-fotos-de-las-vacaciones-en-mendoza-de-una-leyenda-del-futbol-que-llego-al-pais-para-jugar-en-la-despedida-de-carlos-tevez/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-18T19:29:37.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
+   "calor": 4.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aguirre lleva a Gayà a estar en su prime: 701 metros por encima de los 24 km/h ante el Atlético",
+   "resumen": "El capitán afronta la última jornada del año tras ser el jugador más intenso el pasado domingo en el Metropolitano.",
+   "enlace": "https://as.com/futbol/primera/aguirre-lleva-a-gaya-a-estar-en-su-prime-701-metros-por-encima-de-los-24-kmh-ante-el-atletico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:29:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HMHD62QT35JGVCSX34XS2C6ID4.jpg?auth=6a20b1be16497fad711a8e7bc08fd2651e2fe2e297bac6e3046685fe5abd25ac",
+   "calor": 4.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Sociedad B - Córdoba, horario y cómo ver LaLiga Hypermotion online",
+   "resumen": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Real Sociedad B - Córdoba, de la jornada 19 de LaLiga Hypermotion.",
+   "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-horario-y-como-ver-laliga-hypermotion-online-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:29:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMPYT66RG5PZXFEAERN7COAIYI.jpg?auth=b15a2dca31128c15589525c6e2ba3b52f6462b49f00dcd1ee8e1c4b183d5c73e",
+   "calor": 8.2,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -275,38 +264,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
-   "titulo": "Mourinho muestra su \"cariño\" a Endrick, quien pidió salir del Real Madrid",
-   "resumen": "Luego de declarar públicamente su deseo de salir, Endrick recibió un cariñoso abrazo de Mourinho en la cena navideña del Real Madrid.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17654586/real-madrid-mourinho-endrick-polemica-salida-cena",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:24:27.000Z",
-   "imagen": null,
-   "calor": 15.1,
-   "medios": 4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": 2.9
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
-   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T18:30:30.000Z",
-   "imagen": null,
-   "calor": 2.6
+   "titulo": "Más lío: Marruecos enreda con el sorteo",
+   "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
+   "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-18T19:15:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -316,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T17:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/duarte-anota-13-para-el-baskonia-que-tumba-a-paris-en-la-euroliga-0e590012-focus-0-0-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -327,7 +295,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 6.9,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -338,7 +306,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -348,8 +316,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:54:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W73KND3K25EWLMGSKWGF647L2Y.jpg?auth=5226d6e1adfa54c89df8adce33093a3a6ff5b85cd447179cac47a5639e6d3501",
-   "calor": 14.8,
-   "medios": 4
+   "calor": 10.4,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -359,8 +327,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 6.7,
-   "medios": 2
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -370,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:01:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -380,7 +347,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T14:00:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUMHT7Z4NVJ5BMRDGQAK3S6HBA.jpg?auth=209ebbac14fbe38baea29a5196e1e90745664b3e8c92142d7a60f08a10ea29f3",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -467,26 +434,6 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
-   "titulo": "MLB y jugadores terminan año sin acuerdo",
-   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:51:44.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
-   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:21:58.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "beisbol",
    "titulo": "¿Quién tiene la ventaja?",
    "resumen": "Cinco juegos quedan para el final de la serie regular del torneo Lidom 2026-27. En esas cinco fechas, que serán celebradas en forma corrida,",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
@@ -543,8 +490,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-17T21:45:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b0727fd109dc.r_d.472-285-0.webp",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -555,6 +502,26 @@ window.DATOS = {
    "fecha": "2026-12-17T20:58:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": 3.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "MLB y peloteros se reunieron este jueves pero el cierre continúa",
+   "resumen": "Las Grandes Ligas de béisbol ( MLB ) y el sindicato de jugadores celebraron este jueves una segunda ronda de negociaciones desde que comenzó el cierre patronal el 2 de diciembre, pero sin abordar las…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/mlb-y-peloteros-se-reunieron-este-jueves-pero-el-cierre-continua/3752808",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T19:01:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/09/mlb-y-mlbpa-se-reuniran-por-primera-vez-desde-el-cierre-patronal-fdd85f71-focus-min0.04-0.58-400-300.jpg",
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Gutiérrez pide disculpas a Urueta tras su reacción al ser removido",
+   "resumen": "El lanzador cubano Vladimir Gutiérrez ofreció disculpas públicas a su dirigente Luis Urueta , a sus compañeros de equipo y a la fanaticada luego del gesto de molestia que protagonizó el pasado…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido/3752731",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-17T17:42:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/gutierrez-pide-disculpas-a-urueta-tras-su-reaccion-al-ser-removido-52bea5b2-focus-0.04-0.3-400-300.jpg",
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -3340,10 +3307,10 @@ window.DATOS = {
    "fecha": "2026-12-18T23:15:00Z",
    "local": "Toros del Este",
    "visita": "Gigantes del Cibao",
-   "lc": 0,
+   "lc": 3,
    "vc": 3,
    "vivo": true,
-   "estado": "Baja 6ª"
+   "estado": "Alta 9ª"
   },
   {
    "deporte": "beisbol",
@@ -3352,9 +3319,9 @@ window.DATOS = {
    "local": "Leones del Escogido",
    "visita": "Estrellas Orientales",
    "lc": 4,
-   "vc": 1,
+   "vc": 6,
    "vivo": true,
-   "estado": "Alta 5ª"
+   "estado": "Baja 6ª"
   },
   {
    "deporte": "beisbol",
@@ -3362,10 +3329,10 @@ window.DATOS = {
    "fecha": "2026-12-18T23:15:00Z",
    "local": "Águilas Cibaeñas",
    "visita": "Tigres del Licey",
-   "lc": 6,
+   "lc": 7,
    "vc": 3,
    "vivo": true,
-   "estado": "Fin 4ª"
+   "estado": "Baja 7ª"
   },
   {
    "deporte": "baloncesto",
@@ -3373,10 +3340,10 @@ window.DATOS = {
    "fecha": "2026-12-19T00:00Z",
    "local": "Hornets",
    "visita": "Thunder",
-   "lc": 58,
-   "vc": 57,
+   "lc": 110,
+   "vc": 100,
    "vivo": true,
-   "estado": "Halftime"
+   "estado": "5:09 - 4th"
   },
   {
    "deporte": "baloncesto",
@@ -3384,10 +3351,10 @@ window.DATOS = {
    "fecha": "2026-12-19T00:00Z",
    "local": "Wizards",
    "visita": "Knicks",
-   "lc": 56,
-   "vc": 52,
+   "lc": 93,
+   "vc": 88,
    "vivo": true,
-   "estado": "Halftime"
+   "estado": "7:16 - 4th"
   },
   {
    "deporte": "baloncesto",
@@ -3395,10 +3362,10 @@ window.DATOS = {
    "fecha": "2026-12-19T00:00Z",
    "local": "Raptors",
    "visita": "Warriors",
-   "lc": 54,
-   "vc": 49,
+   "lc": 86,
+   "vc": 84,
    "vivo": true,
-   "estado": "0.1 - 2nd"
+   "estado": "End of 3rd"
   },
   {
    "deporte": "baloncesto",
@@ -3406,10 +3373,10 @@ window.DATOS = {
    "fecha": "2026-12-19T00:30Z",
    "local": "Celtics",
    "visita": "Jazz",
-   "lc": 32,
-   "vc": 23,
+   "lc": 86,
+   "vc": 61,
    "vivo": true,
-   "estado": "10:49 - 2nd"
+   "estado": "9:16 - 3rd"
   },
   {
    "deporte": "baloncesto",
@@ -3417,10 +3384,10 @@ window.DATOS = {
    "fecha": "2026-12-19T00:30Z",
    "local": "Nets",
    "visita": "Magic",
-   "lc": 30,
-   "vc": 26,
+   "lc": 60,
+   "vc": 63,
    "vivo": true,
-   "estado": "10:09 - 2nd"
+   "estado": "7:12 - 3rd"
   },
   {
    "deporte": "baloncesto",
@@ -3428,10 +3395,10 @@ window.DATOS = {
    "fecha": "2026-12-19T00:30Z",
    "local": "Pistons",
    "visita": "Cavaliers",
-   "lc": 38,
-   "vc": 31,
+   "lc": 66,
+   "vc": 60,
    "vivo": true,
-   "estado": "9:21 - 2nd"
+   "estado": "9:39 - 3rd"
   },
   {
    "deporte": "baloncesto",
@@ -3439,10 +3406,10 @@ window.DATOS = {
    "fecha": "2026-12-19T01:00Z",
    "local": "Heat",
    "visita": "Clippers",
-   "lc": 0,
-   "vc": 2,
+   "lc": 47,
+   "vc": 47,
    "vivo": true,
-   "estado": "10:49 - 1st"
+   "estado": "3:14 - 2nd"
   },
   {
    "deporte": "baloncesto",
@@ -3450,10 +3417,10 @@ window.DATOS = {
    "fecha": "2026-12-19T01:00Z",
    "local": "Grizzlies",
    "visita": "Rockets",
-   "lc": 0,
-   "vc": 5,
+   "lc": 37,
+   "vc": 59,
    "vivo": true,
-   "estado": "9:16 - 1st"
+   "estado": "4:19 - 2nd"
   },
   {
    "deporte": "baloncesto",
@@ -3461,10 +3428,10 @@ window.DATOS = {
    "fecha": "2026-12-19T01:00Z",
    "local": "Bucks",
    "visita": "Suns",
-   "lc": 10,
-   "vc": 9,
+   "lc": 45,
+   "vc": 60,
    "vivo": true,
-   "estado": "8:09 - 1st"
+   "estado": "Halftime"
   },
   {
    "deporte": "baloncesto",
@@ -3472,10 +3439,10 @@ window.DATOS = {
    "fecha": "2026-12-19T01:00Z",
    "local": "Timberwolves",
    "visita": "Lakers",
-   "lc": 5,
-   "vc": 4,
+   "lc": 51,
+   "vc": 48,
    "vivo": true,
-   "estado": "9:46 - 1st"
+   "estado": "3:45 - 2nd"
   },
   {
    "deporte": "baloncesto",
@@ -3483,10 +3450,10 @@ window.DATOS = {
    "fecha": "2026-12-19T01:00Z",
    "local": "Pelicans",
    "visita": "Kings",
-   "lc": 9,
-   "vc": 5,
+   "lc": 55,
+   "vc": 56,
    "vivo": true,
-   "estado": "9:19 - 1st"
+   "estado": "1:34 - 2nd"
   },
   {
    "deporte": "baloncesto",
@@ -3494,10 +3461,10 @@ window.DATOS = {
    "fecha": "2026-12-19T01:00Z",
    "local": "Spurs",
    "visita": "Bulls",
-   "lc": 4,
-   "vc": 5,
+   "lc": 39,
+   "vc": 41,
    "vivo": true,
-   "estado": "9:23 - 1st"
+   "estado": "3:05 - 2nd"
   },
   {
    "deporte": "baloncesto",

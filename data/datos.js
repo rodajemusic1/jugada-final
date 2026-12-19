@@ -1,7 +1,98 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T07:02:30.687Z",
+ "actualizado": "2026-12-19T07:55:47.538Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 19 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-19/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:50:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFHZEFVXKFAMNEEBBAQCTEBSR4.jpg?auth=ff49aa3579578dcf962e5a0bd6100c99b390994e6dde93dfb9b769a190468ae8",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Si estás en tu sano juicio, no haces una entrada así”",
+   "resumen": "Ronald Araújo se sincera desde Inglaterra. El jugador del Liverpool reconoció los problemas mentales que pasó durante una época en el Barça. “No me sentía bien con nada, ni en casa ni jugando...”.",
+   "enlace": "https://as.com/futbol/internacional/si-estas-en-tu-sano-juicio-no-haces-una-entrada-asi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:45:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FXLSNAZDN5CCTKLERBQWC2VLOY.jpg?auth=90c8fd7e226b6752cec9bdb782f42a55670966eafd5e95554de6328024e6bc13",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El cuentakilómetros de Giuliano echa humo",
+   "resumen": "Tras las rotaciones coperas, el internacional argentino se queda como el único futbolista del Atlético que ha jugado en todos los partidos. Ante el Celta, pese a sus señales de fatiga, le espera el…",
+   "enlace": "https://as.com/futbol/primera/el-cuentakilometros-de-giuliano-echa-humo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:43:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KF55SGU4HFPKFOFCHGPSYIGARU.jpg?auth=0a2a61dd467ccb5512092669505550dfadd218a7d2729360ce77e89df282ca0d",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los espejos de Endrick",
+   "resumen": "Robinho, James, Kaká o Higuain fueron jugadores que hicieron público su deseo de marcharse, antes de hacerlo. “Quiero salir”, aseveró Endrick. El club sigue firme en su oposición.",
+   "enlace": "https://as.com/futbol/primera/los-espejos-de-endrick-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:42:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FWRDUOOJMBF6LA6OGKUZWVNU2Q.jpg?auth=54a088a38e8732063256a2edc55e4b38d84293b9a3d26969dc26e660cada9496",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El increíble Hull",
+   "resumen": "Los ‘tigers’, revelación de una Premier a la que ascendieron 9 años después como favoritos para descender, están a 2 puntos de la Champions. McBurnie, Tzolakis y Mendy brillan.",
+   "enlace": "https://as.com/futbol/internacional/el-increible-hull-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:42:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D2YTBDVWABFOJDY634FZKGHNLE.jpeg?auth=f73e6218ebb7e8cb7c826e941f008ba7f6a56fd571e73d05b0702d4164c1bc63",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los árbitros mejor pagados",
+   "resumen": "Los españoles logran subir su nómina anual hasta los 300.000 euros, por delante de otras ligas europeas. Aunque por detrás de NBA, NHL y NFL.",
+   "enlace": "https://as.com/futbol/primera/los-arbitros-mejor-pagados-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:42:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UW2JAUWMYBJHHJ5JARZAWGJYP4.jpg?auth=801b401a4fbc913013722ee484755f297a0d1cc07bb17802cba5d0d0dbf38c23",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La locura que puede vivirse en el Camp Nou en el Barça - Real Sociedad",
+   "resumen": "Culés y donostiarras promedian 4 y 2 goles por partido respectivamente. Los últimos enfrentamientos entre los dos equipos nos han dejado muchos goles. Atleti y Madrid buscan en Galicia no descolgarse…",
+   "enlace": "https://as.com/futbol/videos/la-locura-que-puede-vivirse-en-el-camp-nou-en-el-barca-real-sociedad-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:36:29.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251369_073000_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Doce meses de espera para ver el mejor gol en propia del año: ¡qué calamidad!",
+   "resumen": "El portero del Nantes, un histórico del fútbol francés ahora viviendo días oscuros, se hizo este autogol con 0-3 en su propio estadio ante el Versalles.",
+   "enlace": "https://as.com/futbol/videos/doce-meses-de-espera-para-ver-el-mejor-gol-en-propia-del-ano-que-calamidad-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:14:43.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251367_070910_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La madre de todas las desgracias",
+   "resumen": "Los Thunder siguen acumulando lesiones: la última, con muy mala pinta, de Ajay Mitchell en la rodilla izquierda. Aday Mara, suplente en el regreso de Hartenstein.",
+   "enlace": "https://as.com/baloncesto/nba/la-madre-de-todas-las-desgracias-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T07:13:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "“Quizás había algo de psicológico en la maldición del Madrid en Riazor”",
@@ -10,29 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T06:50:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDEAJDX4ZC5HLIQZBI7LZFQPM.jpeg?auth=61d6ea49c46b1980de7ba5220b9e82ffccc92726dc7322559506fd2e6b8001a0",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 19 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-19/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T06:49:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFHZEFVXKFAMNEEBBAQCTEBSR4.jpg?auth=ff49aa3579578dcf962e5a0bd6100c99b390994e6dde93dfb9b769a190468ae8",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“A la tercera que nos dijeron ‘esto es el Real Madrid’ dimos las gracias y nos fuimos”",
-   "resumen": "El brasileño Diego Ribas detalló cómo fue la reunión con el club blanco cuando militaba en el Bremen. “Tuvimos una reunión en La Moraleja, en casa del entonces director deportivo, Mijatovic”.",
-   "enlace": "https://as.com/futbol/a-la-tercera-que-nos-dijeron-esto-es-el-real-madrid-dimos-las-gracias-y-nos-fuimos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T06:46:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YUCO7EL45BDKRLEPJM7DUGUFQM.jpg?auth=aa6e3943fa74975dd743e30b732f7c7cb86c874127dd6c7480443ec3c66f540d",
-   "calor": 15.4,
-   "medios": 3
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -42,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T06:40:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/672DIFVPURHT5HFPCWWGMLAWL4.jpg?auth=24dfaa4a8beeb457338bf4bab5180a74b5a307f777f77e4a248b67ed9edc9afe",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -52,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T06:07:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOPKDM53CNLLHP4XZPHNDLGKME.jpg?auth=4ab1d7df607464192c562e8a105a47b633ccc2a8a8c489bb0c5ba96b6a09acf7",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -62,7 +131,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:06:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ISRNHOHJ4JEQ7FS2YM2ML5JAQI.jpg?auth=bb69347ef8861799035cf45af989780a75f91f7acaf642ae31828a94ea28f71d&smart=true&width=1140&height=764",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -72,7 +141,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:06:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XP65EQQQ4RALZO7EZOQA2DPUYA.jpg?auth=4c012205840683910dea801d491fd4d26177addb396c1f223bb63ec21eb27036&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -82,7 +151,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:05:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VDIY3ODAQ5GRLLFR2X23QMV24Y.jpg?auth=f6504aee59f9bd3b598f8b9ff8a88d01d27de654502581c51df9befe73859c36&smart=true&width=1097&height=617",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -92,7 +161,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:04:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DAMMM2A36NDXPHC5U5URKASP4I.png?auth=39794b5a1503f332212ea04f2e182bc155b5118a3f663a21161ed29a1b0377d8&smart=true&width=2752&height=1536",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -112,17 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Vancouver Whitecaps vence por la mínima a New England Revolution y se corona campeón de la MS Cup",
-   "resumen": "Mathías Laborda, que ingresó en el primer tiempo por la lesión de Édier Ocampo, se vistió de héroe y le dio a los Vancouver Whitecaps el primer título de la MLS Cup de su historia.",
-   "enlace": "https://as.com/us/futbol/vancouver-whitecaps-vence-por-la-minima-a-new-england-revolution-y-se-corona-campeon-de-la-ms-cup-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T04:22:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4BETANBTMRJ2XG6MXJ2MOOBTBA.jpg?auth=657f7b8b7dde7cb45f7698bf46a8c67d5c32461e064e777c3c5d17068fc6cfd5",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -132,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "beisbol",
@@ -142,7 +201,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 8
+   "calor": 7.5
   },
   {
    "deporte": "baloncesto",
@@ -152,7 +211,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 15.9,
+   "calor": 15.5,
    "medios": 3
   },
   {
@@ -163,7 +222,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 7.7
+   "calor": 7.3
   },
   {
    "deporte": "boxeo",
@@ -173,7 +232,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -183,59 +242,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.03-0.42-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Endrick no es Romario",
-   "resumen": "",
-   "enlace": "https://as.com/opinion/endrick-no-es-romario-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T00:45:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Alineación posible de la Real Sociedad ante el Barcelona en LaLiga EA Sports",
-   "resumen": "Kubo puede tener de nuevo la oportunidad de inicio y Remiro recuperará la portería. Oyarzabal será el principal arma ofensiva.",
-   "enlace": "https://as.com/futbol/primera/alineacion-posible-de-la-real-sociedad-ante-el-barcelona-en-laliga-ea-sports-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T00:44:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J2J63ZT36NFSJELEUPIM6CABMI.jpeg?auth=192d425a4fbdce839f8651504def2a6c54b749ee97d63967bb683191aab14b48",
-   "calor": 8.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Real está en la ‘playlist’",
-   "resumen": "La Real Sociedad busca cerrar un 2026 histórico cambiando la ‘música’ del Camp Nou por el ‘txuri-urdin’ antes de las fiestas.",
-   "enlace": "https://as.com/opinion/la-real-esta-en-la-playlist-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T00:42:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIMAGXUFGNBQVOBJNQWAMF7NAA.jpg?auth=cc247913606a5cb49f58181fa0ab6b15eeeec5be6afb192db1d34e689c2c270f",
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un año de Matarazzo al timón de la Real",
-   "resumen": "El estadounidense cumple este domingo un año en el banquillo txuri-urdin tras relevar a Sergio Francisco, logrando una Copa y una clasificación europea.",
-   "enlace": "https://as.com/futbol/primera/un-ano-de-matarazzo-al-timon-de-la-real-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T00:41:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4G63RBIYSZHGROAULHVWUHPVBE.jpg?auth=5c79c6fe50248f7b4574b4aa522126f8176b9ab605cd28308348f356c4dbf7c3",
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Iñigo vuelve a casa por Navidad",
-   "resumen": "El entrenador del Villarreal admira a un Arrasate que sacó de él lo mejor como jugador.",
-   "enlace": "https://as.com/futbol/primera/inigo-vuelve-a-casa-por-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T00:37:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W4HUQMGQ5ZC6HEH2NF3Z6JK6TE.webp?auth=66a71e5a239e4a9f3b65f978ac4a561aa71b37139fb38d02a81eb4d7703f4a7b",
-   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -245,7 +253,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -255,7 +263,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -265,7 +273,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -275,7 +283,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -285,7 +293,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:09:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/luis-pena-vuelve-a-ganarle-al-licey--aguilas-siguen-firmes-e4ef8538-focus-0.12-0.6-400-300.jpg",
-   "calor": 13.6,
+   "calor": 13.1,
    "medios": 3
   },
   {
@@ -296,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:43:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 3.3
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -306,7 +314,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 7.2,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -317,7 +325,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:15:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.1
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -327,7 +335,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -337,7 +345,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -347,7 +355,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T21:46:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/afp202206041401004524v1highresnewyorkmetsvlosangelesdodgers-f2b946e3-focus-0-0-400-300.jpg",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -357,7 +365,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 6.6,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -368,7 +376,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:46:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -378,7 +386,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 2.1
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -388,7 +396,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -398,7 +406,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -430,16 +438,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "“Jokic no está entre los 10 mejores jugadores de la NBA”",
-   "resumen": "El adiós de Aaron Gordon era previsible, pero ahora toca demostrar que merece la pena deshacerse de un jugador tan importante para su historia.",
-   "enlace": "https://as.com/baloncesto/nba/jokic-no-esta-entre-los-10-mejores-jugadores-de-la-nba-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:44:14.000Z",
-   "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
    "calor": 1.5
   },
   {
@@ -502,7 +500,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",

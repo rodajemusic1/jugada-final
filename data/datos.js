@@ -1,46 +1,147 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T16:49:40.075Z",
+ "actualizado": "2026-12-19T17:41:55.439Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Manchester City - Hull, en directo: Premier League, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, del Manchester City contra el Hull City, correspondiente a la jornada 16 de la Premier League, en AS.com.",
-   "enlace": "https://as.com/futbol/internacional/manchester-city-hull-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "titulo": "Haaland siempre muerde",
+   "resumen": "Con dos goles del noruego, el Manchester City superó al Hull City para ponerse a tres puntos del Arsenal, que el domingo recibe al Manchester United. Los tigers son el 26º rival al que Haaland marca…",
+   "enlace": "https://as.com/futbol/internacional/haaland-siempre-muerde-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-19T16:46:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/B7EKHIZWTNJYRFYHZVS5YRPDMY.jpg?auth=d43229efbef62700a718cd0e5d2dd17419f458a51c8c8953aa413fee67f6a55f",
-   "calor": 7.5
+   "fecha": "2026-12-19T17:31:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QGPDJB37ZNBFNO35DYXLMZ5JPM.jpg?auth=5cf3a0909578a2f807c6b4bcb88554714cc5965b8300803827264a8ea3a99fa0",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Valencia - Espanyol, en directo: LaLiga EA Sports, en vivo hoy",
-   "resumen": "Sigue el Valencia vs Espanyol, hoy en vivo y en directo online, partido de la jornada 17 de LaLiga EA Sports, a través de AS.com.",
-   "enlace": "https://as.com/futbol/primera/valencia-espanyol-en-directo-laliga-ea-sports-en-vivo-hoy-f202612-d/",
+   "titulo": "Liverpool - Tottenham en directo: Premier League hoy, en vivo",
+   "resumen": "Sigue el Liverpool - Tottenham, en vivo y en directo online hoy, partido correspondiente a la 16ª ronda de la Premier League.",
+   "enlace": "https://as.com/futbol/internacional/liverpool-tottenham-en-directo-premier-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T16:46:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBPZERICNJJC5CSIQFCWUOD2E4.jpg?auth=d8f2f09301cff092f3f0d89cb79bf8e4b1aa63d512f745c1a303d492c72f442d",
-   "calor": 7.5
+   "fecha": "2026-12-19T17:31:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZHHF4JVBONN7HEHBU2XHA23PSM.jpg?auth=7479dae5165c9e09626734c4c31ec1a4ff79bb6aca7c0877e34fb210a2316965",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Real Zaragoza - Hércules, en directo: Primera Federación hoy en vivo",
+   "titulo": "Osasuna - Villarreal, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "Sigue, en directo, el partido de la jornada 17 de LaLiga EA Sports que enfrenta a Osasuna y al Villarreal en El Sadar aquí, en AS.",
+   "enlace": "https://as.com/futbol/primera/osasuna-villarreal-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:31:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCFSWDIV6VFUHH3D534XYVYT64.jpg?auth=effbfb53c2e7c5ded75c7aa5b9f4b55c7e80f64c443090726e2ed8a44501e228",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jota Jordi explica su salida de El Chiringuito y rompe a llorar en pleno directo",
+   "resumen": "El ya excolaborador de El Chiringuito ha explicado en este vídeo en su canal de Youtube @JotaJordiOficial su salida y no ha podido evitar emocionarse.",
+   "enlace": "https://as.com/futbol/videos/jota-jordi-explica-su-salida-de-el-chiringuito-y-rompe-a-llorar-en-pleno-directo-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:31:09.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251449_172943_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Burgos - Girona en directo: LaLiga Hypermotion hoy en vivo",
+   "resumen": "Sigue en directo el Burgos - Girona, partido correspondiente a la jornada 19 de LaLiga Hypermotion que se juega este sábado en El Plantío.",
+   "enlace": "https://as.com/futbol/segunda/burgos-girona-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:30:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BUNE7OBBEVGKTBLZENORPYJKOY.jpg?auth=700e072090bde65dd492d09b0d565d3db52dad1a3e534d358d4ed383f84d68be",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Sociedad B - Córdoba, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "Sigue en vivo y en directo el Real Sociedad B - Córdoba, partido correspondiente a la 19ª jornada de LaLiga Hypermotion.",
+   "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:30:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEIROVOKQVMDJHBMR3BEH3NLUM.jpg?auth=cd2995a775772542c42589dc3f1e5196325a6e1cdb52dc8a082dda74d6594db7",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Scariolo, hasta 2030 en el Hapoel",
+   "resumen": "El italiano, de 65 años, firmará por tres temporadas y media con los israelíes. Se espera que su debut sea este martes 22 ante el Partizán.",
+   "enlace": "https://as.com/baloncesto/euroliga/scariolo-hasta-2030-en-el-hapoel-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:30:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el gol de Haaland en el triunfo 2-1 del Manchester City",
+   "resumen": "El mediocampista argentino armó una jugada brillante para facilitar un tanto vital en la victoria de los Ciudadanos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/magnifica-pared-y-un-pase-quirurgico-al-gol-la-asistencia-clave-de-enzo-fernandez-para-el-gol-de-haaland-en-el-triunfo-2-1-del-manchester-city/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T17:27:38.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Zaragoza 5 - Hércules 0: resumen, goles y resultaddo",
    "resumen": "Siga en vivo y en directo el Real Zaragoza - Hércules, encuentro correspondiente a la jornada 17 de Primera RFEF, que se juega a partir de las 16:30.",
    "enlace": "https://as.com/futbol/primera-rfef/real-zaragoza-hercules-en-directo-primera-federacion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T16:45:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEDNCJPG5FCLPJ5DLOEAYCXRFI.jpg?auth=214292c62380deb1612c867011f71e81e3aea6ebe1ab00b04fc0ed9c2138ec97",
-   "calor": 7.5
+   "fecha": "2026-12-19T17:26:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZ22T3YS5ZI7BMN6OF4Z65IWJI.jpg?auth=29930f5ddf0fbca15cddc2d4b9d2015093e189d2f91ef23fb6baea83248aa350",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Se hizo uno de los goles en contra más insólitos del año y su equipo quedó eliminado de la Copa de Francia contra un equipo de 3ª división",
+   "titulo": "Donnarumma hace la madre de todas las cantadas: ver para creer",
+   "resumen": "El portero italiano cometió este error en la victoria de los suyos ante el Hull City. Pudo costarle muy caro.",
+   "enlace": "https://as.com/futbol/videos/donnarumma-hace-la-madre-de-todas-las-cantadas-ver-para-creer-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:22:02.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251448_172041_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic, situación límite",
+   "resumen": "El técnico esloveno se juega el futuro entre Bilbao y Lyon tras siete derrotas seguidas en la Euroliga. El Surne, en gran momento.",
+   "enlace": "https://as.com/baloncesto/sekulic-situacion-limite-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:17:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sarabia da un repaso en Mestalla",
+   "resumen": "El Espanyol, con goles de Roberto y Copete en propia puerta, se impone a un Valencia que llega a Navidad sin ganar en Liga de local.",
+   "enlace": "https://as.com/futbol/primera/sarabia-da-un-repaso-en-mestalla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T17:13:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EEQZAPN7ENJTPLIHZIFBVDP7OY.jpg?auth=7885b3dad496ba4754bb3547a77f6b91f17f008b4ed6cdb22da2db9956154116",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Milan - Como, en directo: Serie A, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/milan-como-en-directo-serie-a-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T16:47:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PQIVQAPRXJI3BPBVUD5UMVFSMY.jpg?auth=d6a8afc2aa9bdc6c4bc6f90eb19f8a55c93e2ba64dd4dbd23c331eb301b95e0a",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se hizo uno de los goles en contra más insólitos del año y su equipo quedó eliminado de la Copa de Francia contra un rival de 3ª división",
    "resumen": "Maxime Dupé, portero de Nantes, quedó en el centro de la escena tras realizar un inesperado blooper en la derrota ante Versailles",
    "enlace": "https://www.infobae.com/deportes/2026/12/19/se-hizo-uno-de-los-goles-en-contra-mas-insolitos-del-ano-y-su-equipo-quedo-eliminado-de-la-copa-de-francia-contra-un-equipo-de-3-division/",
    "fuente": "Infobae",
-   "fecha": "2026-12-19T16:32:17.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DRKYE4S4DBBW3PQZGCRO33KIQQ.jpg?auth=715d65bb191daf6baa652b539cada7ead5587c27f7a17f3977698300a976f201&smart=true&width=480&height=270",
-   "calor": 7.4
+   "fecha": "2026-12-19T16:47:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/CC2KC4AOMRFDFLLNYEQS76Y3ZA.jpg?auth=b38184cb8490367d2d7854b42587c5046b5153d0a798a0006cf8720a90f6350b&smart=true&width=1200&height=628",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -50,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T16:29:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -60,7 +161,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T16:20:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7TSH3OE3EFCU7DJE6KF5XBLFOY.png?auth=78f5012097dcaede24203fc0992805b50fc0843081d88415dc036e5dc5bff561&smart=true&width=833&height=484",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -70,87 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T16:10:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CP4Z25XFQBGCTPLYZL6X4GDK7U.jpg?auth=d1a6c31667bcb951bc2542b6844bb976ff373853e27d9edb433a480244f82e8d",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La respuesta de Casadó sobre Mbappé, Bellingham y Vinicius que el madridismo no entiende",
-   "resumen": "El centrocampista, ex del Barça, respondió esto sobre si se iría a cenar con estos jugadores del club blanco. Presten atención a la respuesta.",
-   "enlace": "https://as.com/futbol/videos/la-respuesta-de-casado-sobre-mbappe-bellingham-y-vinicius-que-el-madridismo-no-entiende-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:54:48.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251436_154451_still.0000001.jpg",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "García Plaza: “Este equipo transmite ambición”",
-   "resumen": "El técnico del Sevilla expresa su felicidad y agradece a la afición que haya coreado su nombre por primera vez en el estadio tras arrasar al Racing.",
-   "enlace": "https://as.com/futbol/garcia-plaza-este-equipo-transmite-ambicion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:32:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VAO4JOKTURIANITUF274JLWNDU.jpg?auth=6a7e65ffa4002bd5586aee007e1629d5afaf8ac7cb2ceb3c534bd74a7d4335db",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
-   "resumen": "Una vez que vayan acabando los partidos, se publicarán todas las encuestas en las que los lectores de AS han votado al mejor futbolista de cada encuentro.",
-   "enlace": "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:22:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DGQNEFOMY5DZRKPTBETFOADKAY.jpg?auth=d35b2918381eee74152a856874c1a6731c11aa079f127f0ed0a0e5f6016092c8",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Mataron a Maradona? La justicia argentina dicta sentencia contra seis acusados",
-   "resumen": "Tres jueces de San Isidro, en las afueras de Buenos Aires, resolverán la suerte de tres médicos, dos enfermeros y un psicólogo que atendieron al astro del fútbol.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/mataron-maradona-justicia-argentina-dicta-sentencia-seis-acusados_934333.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-19T15:12:03.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2025/04/22/6807986f849f5.jpeg",
    "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Obolskii funde a Las Palmas y le da candela a un apasionante Sabadelll",
-   "resumen": "Entró en el minuto 75 y diez después ya había genera el empate y marcado el 2-1. Manu Fuster adelantó a Las Palmas, otra vez derretida en defensa.",
-   "enlace": "https://as.com/futbol/segunda/obolskii-funde-a-las-palmas-y-le-da-candela-a-un-apasionante-sabadelll-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:11:05.000Z",
-   "imagen": null,
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Fiscalía brasileña acusa a Antony por agresiones a su exnovia",
-   "resumen": "La denuncia incluye violencia física y psicológica contra la que fue su pareja entre 2021 y 2023, cuando era futbolista del Manchester United.",
-   "enlace": "https://as.com/futbol/primera/la-fiscalia-brasilena-acusa-a-antony-por-agresiones-a-su-exnovia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:08:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AA5APL3KUROCXIDRHCWEJGWWWI.jpg?auth=5908ffae3a17b2721e7ad46b5304ca5478e3d788ad2722b6606a0ecd57d897ec",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nervión sueña en grande",
-   "resumen": "Segunda goleada seguida del Sevilla en su casa, tras los seis que le metió al Málaga. El Racing, desconocido, ya ha recibido 40 tantos en 17 jornadas. Marc Scuri debutó en LaLiga con gol.",
-   "enlace": "https://as.com/futbol/primera/nervion-suena-en-grande-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:06:08.000Z",
-   "imagen": null,
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ceuta - Eibar, en directo: LaLiga Hypermotion, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/segunda/ceuta-eibar-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:01:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AF3TYAQXY5PM5INLBJTMW2EECM.jpg?auth=06ad795d9fedb2334087bb616b576bcafc3daf1dd9dafd2cbcf40bad1b770248",
-   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -160,7 +181,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -398,26 +419,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Barça se asoma al abismo",
-   "resumen": "Los azulgranas encadenan seis derrotas consecutivas en Euroliga, su peor racha bajo el actual formato. La baja de Punter y la ausencia de generación, claves. De 8-3 al 8-9. Del coliderato al abismo…",
-   "enlace": "https://as.com/baloncesto/euroliga/el-barca-se-asoma-al-abismo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:45:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sigue en directo el UCAM Murcia CAR - Amara Lleida de la jornada 14 de la Liga U",
-   "resumen": "Afrontamos la jornada número 14 de la Liga U con un partido espectacular entre murcianos y ilerdenses.",
-   "enlace": "https://as.com/baloncesto/videos/sigue-en-directo-el-ucam-murcia-car-amara-lleida-de-la-jornada-14-de-la-liga-u-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:26:09.000Z",
-   "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
@@ -531,6 +532,42 @@ window.DATOS = {
  ],
  "cronicas": [
   {
+   "id": "c-laliga-401882757",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T15:15Z",
+   "titulo": "El Espanyol vence 2-0 al Valencia",
+   "entradilla": "El Espanyol derrotó 2-0 al Valencia el sábado 19 de diciembre en Mestalla Stadium, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 9, un gol de Roberto Fernández abrió el marcador para el Espanyol (0-1). Al minuto 45+1, un autogol de Copete amplió la ventaja del Espanyol (0-2).",
+    "El Valencia tuvo el 51% de la posesión y remató 14 veces (4 a puerta), frente a 13 remates (6 a puerta) del Espanyol.",
+    "Asistieron 43,723 espectadores.",
+    "En la clasificación, el Espanyol es 9º con 21 puntos, y el Valencia es 15º con 17 puntos."
+   ],
+   "marcador": {
+    "visita": "Espanyol",
+    "vc": 2,
+    "local": "Valencia",
+    "lc": 0
+   },
+   "goles": [
+    {
+     "min": "9'",
+     "jugador": "Roberto Fernández",
+     "equipo": "Espanyol",
+     "tipo": ""
+    },
+    {
+     "min": "45'+1'",
+     "jugador": "Copete",
+     "equipo": "Espanyol",
+     "tipo": "p.p."
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
    "id": "c-laliga-401882758",
    "tipo": "cronica",
    "deporte": "futbol",
@@ -543,7 +580,7 @@ window.DATOS = {
     "Al minuto 90, un gol de Marc Scuri hizo crecer la diferencia (4-0).",
     "El Racing tuvo el 60% de la posesión y remató 11 veces (3 a puerta), frente a 23 remates (10 a puerta) del Sevilla.",
     "Asistieron 34,592 espectadores.",
-    "En la clasificación, el Sevilla es 5º con 29 puntos, y el Racing es 10º con 21 puntos."
+    "En la clasificación, el Sevilla es 5º con 29 puntos, y el Racing es 11º con 21 puntos."
    ],
    "marcador": {
     "visita": "Racing",
@@ -4049,69 +4086,20 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882770",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T17:30Z",
-   "titulo": "Doblete de Fermín López en la victoria del Barcelona ante el Málaga",
-   "entradilla": "El Barcelona derrotó 6-0 al Málaga el sábado 12 de diciembre en La Rosaleda, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 15, un gol de Fermín López abrió el marcador para el Barcelona (0-1). Al minuto 33, un cabezazo de Fermín López amplió la ventaja del Barcelona (0-2). Al minuto 45+4, un penalti transformado por Raphinha aumentó la cuenta (0-3).",
-    "Al minuto 76, un gol de Gabriel Jesus hizo crecer la diferencia (0-4). Al minuto 80, un gol de Gabriel Jesus siguió agrandando el marcador (0-5). Al minuto 85, un gol de Karim Adeyemi firmó otro tanto para el Barcelona (0-6).",
-    "El Barcelona tuvo el 80% de la posesión y remató 21 veces (12 a puerta), frente a 7 remates (2 a puerta) del Málaga.",
-    "Asistieron 29,554 espectadores."
-   ],
-   "marcador": {
-    "visita": "Barcelona",
-    "vc": 6,
-    "local": "Málaga",
-    "lc": 0
-   },
-   "goles": [
-    {
-     "min": "15'",
-     "jugador": "Fermín López",
-     "equipo": "Barcelona",
-     "tipo": ""
-    },
-    {
-     "min": "33'",
-     "jugador": "Fermín López",
-     "equipo": "Barcelona",
-     "tipo": ""
-    },
-    {
-     "min": "45'+4'",
-     "jugador": "Raphinha",
-     "equipo": "Barcelona",
-     "tipo": "pen."
-    },
-    {
-     "min": "76'",
-     "jugador": "Gabriel Jesus",
-     "equipo": "Barcelona",
-     "tipo": ""
-    },
-    {
-     "min": "80'",
-     "jugador": "Gabriel Jesus",
-     "equipo": "Barcelona",
-     "tipo": ""
-    },
-    {
-     "min": "85'",
-     "jugador": "Karim Adeyemi",
-     "equipo": "Barcelona",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T17:30Z",
+   "local": "Osasuna",
+   "visita": "Villarreal",
+   "lc": 1,
+   "vc": 1,
+   "vivo": true,
+   "estado": "11'"
+  },
   {
    "deporte": "futbol",
    "liga": "LaLiga",
@@ -4120,8 +4108,8 @@ window.DATOS = {
    "visita": "Espanyol",
    "lc": 0,
    "vc": 2,
-   "vivo": true,
-   "estado": "73'"
+   "estado": "Final",
+   "cid": "c-laliga-401882757"
   },
   {
    "deporte": "futbol",
@@ -4331,16 +4319,6 @@ window.DATOS = {
    "vc": 6,
    "estado": "Final",
    "cid": "c-lidom-851494"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T17:30Z",
-   "local": "Osasuna",
-   "visita": "Villarreal",
-   "lc": null,
-   "vc": null,
-   "estado": "1:30 p. m."
   },
   {
    "deporte": "futbol",
@@ -4567,6 +4545,15 @@ window.DATOS = {
        24
       ],
       [
+       "Espanyol",
+       17,
+       5,
+       6,
+       6,
+       2,
+       21
+      ],
+      [
        "Alavés",
        16,
        5,
@@ -4603,15 +4590,6 @@ window.DATOS = {
        19
       ],
       [
-       "Espanyol",
-       16,
-       4,
-       6,
-       6,
-       0,
-       18
-      ],
-      [
        "Rayo",
        16,
        5,
@@ -4622,11 +4600,11 @@ window.DATOS = {
       ],
       [
        "Valencia",
-       16,
+       17,
        4,
        5,
-       7,
-       -8,
+       8,
+       -10,
        17
       ],
       [
@@ -6433,6 +6411,17 @@ window.DATOS = {
       24
      ],
      [
+      "Espanyol",
+      "",
+      17,
+      19,
+      17,
+      2,
+      1.1176470588235294,
+      1,
+      21
+     ],
+     [
       "Alavés",
       "",
       16,
@@ -6477,17 +6466,6 @@ window.DATOS = {
       19
      ],
      [
-      "Espanyol",
-      "",
-      16,
-      17,
-      17,
-      0,
-      1.0625,
-      1.0625,
-      18
-     ],
-     [
       "Rayo",
       "",
       16,
@@ -6501,12 +6479,12 @@ window.DATOS = {
      [
       "Valencia",
       "",
-      16,
+      17,
       15,
-      23,
-      -8,
-      0.9375,
-      1.4375,
+      25,
+      -10,
+      0.8823529411764706,
+      1.4705882352941178,
       17
      ],
      [
@@ -7310,15 +7288,15 @@ window.DATOS = {
      [
       "Aday Mara",
       "Thunder",
-      22,
-      23.59091,
-      10.909091,
-      7.7727275,
-      1.9090909,
-      0.22727273,
-      1.7272727,
-      62.6510009765625,
-      0.045454547
+      21,
+      23.47619,
+      11.142858,
+      7.952381,
+      1.9523809,
+      0.23809524,
+      1.8095238,
+      63.125,
+      0.04761905
      ],
      [
       "Daniel Gafford",
@@ -7349,67 +7327,67 @@ window.DATOS = {
      [
       "Peyton Watson",
       "Cavaliers",
-      24,
-      27.25,
-      11.083333,
-      4.25,
-      2.0833333,
-      0.9166667,
-      1.375,
-      41.66699981689453,
-      1.2083334
+      23,
+      27.086956,
+      10.826087,
+      4.304348,
+      2.173913,
+      0.9130435,
+      1.3478261,
+      40.611000061035156,
+      1.173913
      ],
      [
       "Stephen Curry",
       "Warriors",
-      15,
-      27.8,
-      28.733334,
-      3.6666667,
-      4,
-      0.73333335,
-      0.2,
-      51.821998596191406,
-      4.733333
+      14,
+      27.357143,
+      29.428572,
+      3.4285715,
+      3.7857144,
+      0.78571427,
+      0.21428572,
+      52.3400001525879,
+      4.928571
      ],
      [
       "Klay Thompson",
       "Heat",
-      26,
-      24.615385,
-      14.230769,
-      2,
-      2.2307692,
-      0.34615386,
-      0.7307692,
-      41.47200012207031,
-      3.6153846
+      25,
+      24.52,
+      14.24,
+      1.92,
+      2.28,
+      0.36,
+      0.76,
+      41.319000244140625,
+      3.6
      ],
      [
       "Tristan da Silva",
       "Magic",
-      24,
-      29.791666,
-      14.041667,
-      3.625,
-      1.5416666,
-      0.41666666,
-      0.20833333,
-      46.89899826049805,
-      3.4166667
+      23,
+      29.652174,
+      14.130435,
+      3.6086957,
+      1.5652174,
+      0.4347826,
+      0.2173913,
+      47.56100082397461,
+      3.4347825
      ],
      [
       "Lauri Markkanen",
       "Jazz",
-      13,
-      29.846153,
-      16.923077,
-      6,
-      1.7692307,
-      0.6923077,
-      0.53846157,
-      38.983001708984375,
-      3.2307692
+      12,
+      30.083334,
+      17.25,
+      6.1666665,
+      1.6666666,
+      0.6666667,
+      0.41666666,
+      39.02399826049805,
+      3.25
      ]
     ]
    },
@@ -8167,14 +8145,14 @@ window.DATOS = {
     "dec": 1,
     "top": [
      [
+      "Stephen Curry",
+      "Warriors",
+      4.928571
+     ],
+     [
       "Luka Doncic",
       "Lakers",
       4.7826085
-     ],
-     [
-      "Stephen Curry",
-      "Warriors",
-      4.733333
      ],
      [
       "Desmond Bane",

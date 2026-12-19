@@ -1,7 +1,69 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T22:43:54.877Z",
+ "actualizado": "2026-12-19T23:41:17.668Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Un jugador nacido en Colombia marcó el primer gol del Mundial 2026: esta es la historia de Julián Quiñones",
+   "resumen": "El delantero, que tiene nacionalidad mexicana, abrió el marcador para los locales contra Sudáfrica en Ciudad de México y en los minutos iniciales del encuentro",
+   "enlace": "https://www.infobae.com/colombia/deportes/2026/06/11/un-jugador-nacido-en-colombia-marco-el-primer-gol-del-mundial-2026-esta-es-la-historia-de-julian-quinones/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T23:35:36.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/V47ITCPKBRD5DA7VCGEAQZUHKQ.JPG?auth=f6739614e495aa7d434d5c8af70a2c251c96b761b37fc90e666a817025623b1c&smart=true&width=4381&height=3080",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Histórico: Deportivo Madryn venció 3-2 a Colón y jugará por primera vez en la Liga Profesional",
+   "resumen": "El Aurinegro aprovechó el hombre de más en todo el segundo tiempo, sufrió sobre el final, pero dio el golpe. La figura: el ex Boca Nazareno Solís",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/deportivo-madryn-y-colon-se-enfrentaran-en-busca-del-segundo-ascenso-a-primera-division-hora-tv-y-formaciones/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T23:25:42.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OITJ2T7YURE5XOIO7QEG7YCUPU.png?auth=1886699d0c0ff8616a2643be24cce28ae2b9270beb389d1744b60b832db762f2&smart=true&width=3042&height=1711",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
+   "resumen": "Una vez que vayan acabando los partidos, se publicarán todas las encuestas en las que los lectores de AS han votado al mejor futbolista de cada encuentro.",
+   "enlace": "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T23:03:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RGXYNPCO7RIQPOS3ETXX7YNXDA.jpg?auth=3cfcee6aa13134e858583312cba8590f3455104129b1463bb99059ec8bd26369",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T22:59:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/77UDCK4JCBJSBHPP6V7PQ4B2YQ.jpg?auth=b390e50fdbbfd990f4b1ee782a71e087e8cd51baa6535a5b25d49f55c67abdd0",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del FC Barcelona vs. Real Sociedad, jornada 17 de LaLiga EA Sports",
+   "resumen": "El Barça pasa por encima de la Real con un Raphinha estelar que marcó un doblete en los primeros 4′. Gerard Martín fue expulsado en la primera parte.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-fc-barcelona-vs-real-sociedad-jornada-17-de-laliga-ea-sports-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T22:48:47.000Z",
+   "imagen": null,
+   "calor": 9.6,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arnu ‘Schwarzenegger’ hace añicos al Almería",
+   "resumen": "Tres goles de Arnu en los primeros 17 minutos liquidaron al Almería y meten al Valladolid en la pelea por las alturas. Arribas anotó de penalti el 1-3.",
+   "enlace": "https://as.com/futbol/arnu-schwarzenegger-hace-anidos-al-almeria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T22:35:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PY6NZFA2KBEUFDYM4IJ2HMMVYY.jfif?auth=e4c88e26ae53b566bea26c6848d40251ad49ed1207275757de5387471a0386c2",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Hasta en inferioridad son superiores",
@@ -9,18 +71,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/hasta-en-inferioridad-son-superiores-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-19T22:29:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MQLXZ5J6NVLAVG3FRD4WQT6FVQ.jpg?auth=df56e6460795a5bcb0bfd46e47b419a9dc25fab18643bbaf18f814a0ea721dc7",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Almería 1 - Valladolid 3: resumen, resultado y goles",
-   "resumen": "El hat-trick de Arnu da el triunfo al Valladolid ante un Almería que chocó una y otra vez con la madera y Aceves. Arribas marcó de penalti.",
-   "enlace": "https://as.com/futbol/segunda/almeria-valladolid-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T22:22:07.000Z",
    "imagen": null,
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -30,27 +82,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:20:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b270317f1843.webp",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
-   "resumen": "Una vez que vayan acabando los partidos, se publicarán todas las encuestas en las que los lectores de AS han votado al mejor futbolista de cada encuentro.",
-   "enlace": "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T22:13:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SE5Z25LRARLMFACSPPUA5XT5NE.jpg?auth=ef387e09e0a7787c890b218c659fafea9145c0e8f99d70a8830ef3b0e8c7a213",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Almería vs. Valladolid, jornada 19 de LaLiga Hypermotion",
-   "resumen": "Hat trick estelar de Arnu para asaltar el estadio almeriense. En 20 minutos los pucelanos ya ganaban 0-3. Arribas descontó de penalti.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-almeria-vs-valladolid-jornada-19-de-laliga-hypermotion-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T22:13:44.000Z",
-   "imagen": null,
-   "calor": 5.7
+   "calor": 10.8,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -60,7 +93,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 19.2,
+   "calor": 18.8,
    "medios": 4
   },
   {
@@ -71,7 +104,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:05:14.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -81,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:51:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KTKEYEWYHJJXDBT4YOXVKPYSVA.jpg?auth=5e9122302df26f84604ffc5ad9e216f89b823cf4122121c9af06ca34fd22c044",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -91,7 +124,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T21:44:56.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26fa8c06b74.webp",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -101,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:43:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CFZZSX5XPNFMZJ6B6ROAD63E2A.jpg?auth=01684c5b8bab569c899d4712027e46f7870c82bea4dc6034d0f0a9883a9d1a23",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -121,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:47:12.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251471_190932_still.0000001.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -132,7 +165,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -142,7 +175,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:45:39.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VP2JN5MZXVFITNO6U4OWBAMTAM.JPG?auth=bd5db70ad1eae4ee924589d2a2d3dc634f3bbb492a27f52a0898d44de6c00e6b&smart=true&width=4496&height=2529",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -152,17 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:36:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZQF5QKEPZLW3OXI4DQCKF2X4I.jpg?auth=1757793ae8074b0c5c9a554964aa96405aabe23383b883bc85726198ef4dbfc5",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Burgos remonta el Girona y sueña a lo grande",
-   "resumen": "Las infantiles expulsiones de Gazzaniga y Beltrán lastraron el gol inicial de Asprilla.",
-   "enlace": "https://as.com/futbol/segunda/el-burgos-remonta-el-girona-y-suena-a-lo-grande-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T20:34:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2FJE6TOWLRGJVG4MMCYTKCULIU.jpeg?auth=2a42dee7fca9756f7ba6606645ddfe16d1c9f2c312e3e77c38dbdf1c7ebfa46f",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -172,28 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Spotify Camp Nou recibe a Márquez con silbidos y a Puigdemont, con aplausos",
-   "resumen": "El expresidente de la Generalitat entró al palco junto a Laporta. Hubo minuto de silencio por el fallecimiento de Pasqual Maragall y Cubarsí ofreció el Golden Boy.",
-   "enlace": "https://as.com/futbol/primera/el-spotify-camp-nou-recibe-a-puigdemont-con-aplausos-y-a-marquez-con-silbidos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T20:16:36.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251477_200459_still.0000001.jpg",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:56:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/77UDCK4JCBJSBHPP6V7PQ4B2YQ.jpg?auth=b390e50fdbbfd990f4b1ee782a71e087e8cd51baa6535a5b25d49f55c67abdd0",
-   "calor": 10.1,
-   "medios": 2
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:03:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -223,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T17:51:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 17.1,
+   "calor": 16.6,
    "medios": 4
   },
   {
@@ -234,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -244,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -254,7 +256,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:55:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/estrellas-clasifica-y-pone-en-4-su-no-magico-para-ganar-la-regular-c87bff55-focus-0.08-0.52-400-300.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -264,7 +266,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
-   "calor": 16,
+   "calor": 15.5,
    "medios": 4
   },
   {
@@ -275,7 +277,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/08/03/rob-manfred-a0516d96-focus-0.16-0.28-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -285,7 +287,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T13:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/29/lidom-emilio-bonifacio-se-resiste-al-retiro-y-acepta-un-nuevo-rol-f924e566-focus-0.04-0.44-400-300.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -295,7 +297,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "boxeo",
@@ -560,16 +562,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-16T21:18:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
-   "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Polémica por el nocaut de Imane Khelif, la boxeadora que generó un debate en los Juegos Olímpicos por su género: “Ira, tristeza e injusticia”",
-   "resumen": "La boxeadora que dio de qué hablar tras ganar el oro en 2024 se impuso ante la francesa Elsa Hemat en un combate profesional",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/polemica-por-el-nocaut-de-imane-khelif-la-boxeadora-que-genero-un-debate-en-los-juegos-olimpicos-por-su-genero-ira-tristeza-e-injusticia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T18:38:55.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6FQGDNRQLZHHPBPQULT32SSJUI.jpg?auth=e11e1e09d641afba146a02a5f719849be16851eb46810be26c20a369db30ac71&smart=true&width=1920&height=1321",
    "calor": -4.5
   }
  ],
@@ -1588,8 +1580,7 @@ window.DATOS = {
     "Jonrón de Jonathan Guzmán impulsa a los Leones del Escogido sobre las Estrellas Orientales. Jonathan Guzmán se fue de 4-1 con un jonrón y dos impulsadas. También destacaron Victor Robles (2-2, un triple, dos impulsadas) y Marco Hernández (5-1, un doble, una impulsada). Los Leones del Escogido conectaron once imparables por 12 de las Estrellas Orientales.",
     "Jonrón de Ezequiel Duran impulsa a las Águilas Cibaeñas sobre los Tigres del Licey. Ezequiel Duran se fue de 4-3 con un jonrón, un doble y dos impulsadas. También destacaron Leody Taveras (4-2, dos impulsadas) y Santiago Espinal (5-2, una impulsada). Las Águilas Cibaeñas conectaron doce imparables por 9 de los Tigres del Licey.",
     "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .357; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14.",
-    "Próximos juegos: Toros del Este en casa de Estrellas Orientales (7:00 p. m.); Águilas Cibaeñas en casa de Gigantes del Cibao (7:00 p. m.); Tigres del Licey en casa de Leones del Escogido (7:00 p. m.)."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .357; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
    ],
    "tabla": {
     "cabeceras": [
@@ -3973,80 +3964,53 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-lidom-851420",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-12T23:30:00Z",
-   "titulo": "Jonrón de Leo Bernal impulsa a las Estrellas Orientales sobre los Toros del Este",
-   "entradilla": "Las Estrellas Orientales derrotaron 9-6 a los Toros del Este el sábado 12 de diciembre en el Estadio Francisco Micheli.",
-   "parrafos": [
-    "Leo Bernal se fue de 4-1 con un jonrón y cuatro impulsadas. También destacaron Robinson Canó (5-2, tres impulsadas) y Harold Ramírez (4-3, una impulsada). Las Estrellas Orientales conectaron diez imparables por 9 de los Toros del Este.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la quinta entrada, cuando las Estrellas Orientales fabricaron ocho carreras.",
-    "Geison Urbaez se llevó la victoria tras lanzar dos entradas, en las que permitió cero carreras limpias. Luis García se apuntó el salvamento. La derrota fue para Emailin Montilla (un tercio, cero carreras limpias).",
-    "Por los Toros del Este, Wilmer Difo se fue de 4-3. Los Toros del Este cometieron un error a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Estrellas Orientales",
-    "vc": 9,
-    "local": "Toros del Este",
-    "lc": 6
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Estrellas Orientales",
-      0,
-      0,
-      0,
-      1,
-      8,
-      0,
-      0,
-      0,
-      0,
-      9,
-      10,
-      2
-     ],
-     [
-      "Toros del Este",
-      5,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      6,
-      9,
-      1
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-19T23:00:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Toros del Este",
+   "lc": 0,
+   "vc": 5,
+   "vivo": true,
+   "estado": "Alta 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-19T23:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Águilas Cibaeñas",
+   "lc": 0,
+   "vc": 1,
+   "vivo": true,
+   "estado": "Baja 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-19T23:00:00Z",
+   "local": "Leones del Escogido",
+   "visita": "Tigres del Licey",
+   "lc": 1,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Fin 2ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-19T23:00Z",
+   "local": "Hornets",
+   "visita": "Trail Blazers",
+   "lc": 28,
+   "vc": 29,
+   "vivo": true,
+   "estado": "9:38 - 2nd"
+  },
   {
    "deporte": "futbol",
    "liga": "LaLiga",
@@ -4288,46 +4252,6 @@ window.DATOS = {
    "vc": 6,
    "estado": "Final",
    "cid": "c-lidom-851494"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-19T23:00:00Z",
-   "local": "Estrellas Orientales",
-   "visita": "Toros del Este",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:00 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-19T23:00:00Z",
-   "local": "Gigantes del Cibao",
-   "visita": "Águilas Cibaeñas",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:00 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-19T23:00:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Tigres del Licey",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T23:00Z",
-   "local": "Hornets",
-   "visita": "Trail Blazers",
-   "lc": null,
-   "vc": null,
-   "estado": "7:00 p. m."
   },
   {
    "deporte": "baloncesto",

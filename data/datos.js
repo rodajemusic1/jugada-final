@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T08:52:12.505Z",
+ "actualizado": "2026-12-19T09:48:46.555Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Manex Lozano está de vuelta",
+   "resumen": "Deja atrás su rotura del cruzado y ha sido citado por el filial. Cogerá minutos y puede ser el trampolín para que se fije Terzic en él.",
+   "enlace": "https://as.com/futbol/manex-lozano-esta-de-vuelta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T09:31:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UQYDV6S7SRGUHLJFBJOHKWI25E.jpg?auth=d4353f550648aba5c57068fb68776fc781f0d09dac15a0620465067040f4121f",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Prima FIFA inesperada: el Barça y otros 15 pescan",
+   "resumen": "Según ha podido saber AS, el acuerdo FIFA-EFC repartirá 4 millones entre los equipos que no jugaron el Mundial de Clubes en concepto de solidaridad. Un total de 16 conjuntos españoles se benefician.",
+   "enlace": "https://as.com/futbol/internacional/prima-fifa-inesperada-el-barca-y-otros-15-pescan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T09:12:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SPDRF63FARBHXPNGS6DA3BDUVU.jpg?auth=95a1007b0f834a5a309476ebd170698de8960579ce03a7853f8d9e64c2b446a1",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "Rueda de prensa de Mourinho, previa al Deportivo-Real Madrid, en vivo",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T08:43:23.000Z",
    "imagen": "https://www.youtube.com/watch?v=e1GVlqV2CBY",
-   "calor": 15.4,
+   "calor": 15,
    "medios": 3
   },
   {
@@ -21,17 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T08:27:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDWUSZILYNO7DO67N4KY5ZRKIQ.jpg?auth=0f4228433806c11ed284deafbd02cde666a679311f72d9f7fc2bab8ddc7ce35d",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Prima FIFA inesperada: el Barça y otros 15 pescan",
-   "resumen": "Según ha podido saber AS, el acuerdo FIFA-EFC repartirá 4 millones entre los equipos que no jugaron el Mundial de Clubes en concepto de solidaridad. Un total de 16 conjuntos españoles se benefician.",
-   "enlace": "https://as.com/futbol/internacional/prima-fifa-inesperada-el-barca-y-otros-15-pescan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T08:27:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SPDRF63FARBHXPNGS6DA3BDUVU.jpg?auth=95a1007b0f834a5a309476ebd170698de8960579ce03a7853f8d9e64c2b446a1",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -41,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T08:03:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FLYHO4W7JCOPBPEZHMQMZYARM.jpg?auth=8396d479f08519b7d55b3a5bb498ac006c8fdfb8a6ec944a6d6081e7e999e107",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -51,18 +61,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFHZEFVXKFAMNEEBBAQCTEBSR4.jpg?auth=ff49aa3579578dcf962e5a0bd6100c99b390994e6dde93dfb9b769a190468ae8",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Si estás en tu sano juicio, no haces una entrada así”",
-   "resumen": "Ronald Araújo se sincera desde Inglaterra. El jugador del Liverpool reconoció los problemas mentales que pasó durante una época en el Barça. “No me sentía bien con nada, ni en casa ni jugando...”.",
-   "enlace": "https://as.com/futbol/internacional/si-estas-en-tu-sano-juicio-no-haces-una-entrada-asi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T07:45:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FXLSNAZDN5CCTKLERBQWC2VLOY.jpg?auth=90c8fd7e226b6752cec9bdb782f42a55670966eafd5e95554de6328024e6bc13",
-   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -72,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:42:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FWRDUOOJMBF6LA6OGKUZWVNU2Q.jpg?auth=54a088a38e8732063256a2edc55e4b38d84293b9a3d26969dc26e660cada9496",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -82,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:42:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D2YTBDVWABFOJDY634FZKGHNLE.jpeg?auth=f73e6218ebb7e8cb7c826e941f008ba7f6a56fd571e73d05b0702d4164c1bc63",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -92,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:42:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UW2JAUWMYBJHHJ5JARZAWGJYP4.jpg?auth=801b401a4fbc913013722ee484755f297a0d1cc07bb17802cba5d0d0dbf38c23",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -102,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:36:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251369_073000_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -122,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T06:50:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDEAJDX4ZC5HLIQZBI7LZFQPM.jpeg?auth=61d6ea49c46b1980de7ba5220b9e82ffccc92726dc7322559506fd2e6b8001a0",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -132,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T06:40:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/672DIFVPURHT5HFPCWWGMLAWL4.jpg?auth=24dfaa4a8beeb457338bf4bab5180a74b5a307f777f77e4a248b67ed9edc9afe",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -142,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T06:07:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOPKDM53CNLLHP4XZPHNDLGKME.jpg?auth=4ab1d7df607464192c562e8a105a47b633ccc2a8a8c489bb0c5ba96b6a09acf7",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -152,7 +152,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:06:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ISRNHOHJ4JEQ7FS2YM2ML5JAQI.jpg?auth=bb69347ef8861799035cf45af989780a75f91f7acaf642ae31828a94ea28f71d&smart=true&width=1140&height=764",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -162,7 +162,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:06:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XP65EQQQ4RALZO7EZOQA2DPUYA.jpg?auth=4c012205840683910dea801d491fd4d26177addb396c1f223bb63ec21eb27036&smart=true&width=1920&height=1080",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -182,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -192,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -202,7 +202,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +212,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 15,
+   "calor": 14.5,
    "medios": 3
   },
   {
@@ -223,7 +223,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "boxeo",
@@ -233,7 +233,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +243,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.03-0.42-400-300.jpg",
-   "calor": 7.5,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -254,7 +254,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -264,7 +264,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -274,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -284,7 +284,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -294,7 +294,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:09:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/luis-pena-vuelve-a-ganarle-al-licey--aguilas-siguen-firmes-e4ef8538-focus-0.12-0.6-400-300.jpg",
-   "calor": 12.6,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -305,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:43:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -315,7 +315,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 6.3,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -326,7 +326,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:15:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -336,7 +336,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 2
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -346,7 +346,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -356,7 +356,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T21:46:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/afp202206041401004524v1highresnewyorkmetsvlosangelesdodgers-f2b946e3-focus-0-0-400-300.jpg",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -366,7 +366,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -491,7 +491,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",

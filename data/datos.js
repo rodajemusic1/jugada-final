@@ -1,7 +1,48 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T07:55:47.538Z",
+ "actualizado": "2026-12-19T08:52:12.505Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Rueda de prensa de Mourinho, previa al Deportivo-Real Madrid, en vivo",
+   "resumen": "El técnico portugués comparece tras el triunfo en Ávila, el “quiero salir” de Endrick y antes del último partido del año, ante el Depor en Coruña.",
+   "enlace": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-deportivo-real-madrid-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T08:43:23.000Z",
+   "imagen": "https://www.youtube.com/watch?v=e1GVlqV2CBY",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Netflix, al rescate del deporte",
+   "resumen": "Su contrato multimillonario con la FIFA garantiza los derechos exclusivos de los Mundiales de 2030 y 2034 para el mercado norteamericano: la apuesta de la plataforma de streaming, en plena expansión…",
+   "enlace": "https://as.com/futbol/internacional/netflix-al-rescate-del-deporte-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T08:27:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDWUSZILYNO7DO67N4KY5ZRKIQ.jpg?auth=0f4228433806c11ed284deafbd02cde666a679311f72d9f7fc2bab8ddc7ce35d",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Prima FIFA inesperada: el Barça y otros 15 pescan",
+   "resumen": "Según ha podido saber AS, el acuerdo FIFA-EFC repartirá 4 millones entre los equipos que no jugaron el Mundial de Clubes en concepto de solidaridad. Un total de 16 conjuntos españoles se benefician.",
+   "enlace": "https://as.com/futbol/internacional/prima-fifa-inesperada-el-barca-y-otros-15-pescan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T08:27:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SPDRF63FARBHXPNGS6DA3BDUVU.jpg?auth=95a1007b0f834a5a309476ebd170698de8960579ce03a7853f8d9e64c2b446a1",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "No aparece el dinero del amistoso de Brasil en la India",
+   "resumen": "La deuda tras el compromiso de pago la adquirió el anterior presidente de la federación de India. Ahora exigen al nuevo, Praful Patel, que haga frente al pago millonario. Brasil va a llevar el caso…",
+   "enlace": "https://as.com/futbol/internacional/no-aparece-el-dinero-del-amistoso-de-brasil-en-la-india-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T08:03:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FLYHO4W7JCOPBPEZHMQMZYARM.jpg?auth=8396d479f08519b7d55b3a5bb498ac006c8fdfb8a6ec944a6d6081e7e999e107",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
@@ -10,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFHZEFVXKFAMNEEBBAQCTEBSR4.jpg?auth=ff49aa3579578dcf962e5a0bd6100c99b390994e6dde93dfb9b769a190468ae8",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -21,17 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:45:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FXLSNAZDN5CCTKLERBQWC2VLOY.jpg?auth=90c8fd7e226b6752cec9bdb782f42a55670966eafd5e95554de6328024e6bc13",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El cuentakilómetros de Giuliano echa humo",
-   "resumen": "Tras las rotaciones coperas, el internacional argentino se queda como el único futbolista del Atlético que ha jugado en todos los partidos. Ante el Celta, pese a sus señales de fatiga, le espera el…",
-   "enlace": "https://as.com/futbol/primera/el-cuentakilometros-de-giuliano-echa-humo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T07:43:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KF55SGU4HFPKFOFCHGPSYIGARU.jpg?auth=0a2a61dd467ccb5512092669505550dfadd218a7d2729360ce77e89df282ca0d",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -41,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:42:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FWRDUOOJMBF6LA6OGKUZWVNU2Q.jpg?auth=54a088a38e8732063256a2edc55e4b38d84293b9a3d26969dc26e660cada9496",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -51,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:42:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D2YTBDVWABFOJDY634FZKGHNLE.jpeg?auth=f73e6218ebb7e8cb7c826e941f008ba7f6a56fd571e73d05b0702d4164c1bc63",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -61,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:42:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UW2JAUWMYBJHHJ5JARZAWGJYP4.jpg?auth=801b401a4fbc913013722ee484755f297a0d1cc07bb17802cba5d0d0dbf38c23",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -71,17 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:36:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251369_073000_still.0000001.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Doce meses de espera para ver el mejor gol en propia del año: ¡qué calamidad!",
-   "resumen": "El portero del Nantes, un histórico del fútbol francés ahora viviendo días oscuros, se hizo este autogol con 0-3 en su propio estadio ante el Versalles.",
-   "enlace": "https://as.com/futbol/videos/doce-meses-de-espera-para-ver-el-mejor-gol-en-propia-del-ano-que-calamidad-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T07:14:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251367_070910_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -91,27 +112,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
-   "titulo": "“Quizás había algo de psicológico en la maldición del Madrid en Riazor”",
+   "titulo": "Makaay: “Valerón era un genio y el mejor jugador con el que coincidí en mi carrera”",
    "resumen": "En los cuatro años que estuvo en el Depor, el Madrid no asaltó A Coruña. Luego, hizo a Casillas el gol más rápido de la historia. Roy Makaay charla con AS: Olise, Mbappé, Valerón...",
    "enlace": "https://as.com/futbol/primera/quizas-habia-algo-de-psicologico-en-la-maldicion-del-madrid-en-riazor-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-19T06:50:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDEAJDX4ZC5HLIQZBI7LZFQPM.jpeg?auth=61d6ea49c46b1980de7ba5220b9e82ffccc92726dc7322559506fd2e6b8001a0",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Bakero: “Del Barcelona actual me identifico con Fermín”",
+   "titulo": "Bakero: “Oyarzábal puede jugar en cualquier club del mundo”",
    "resumen": "El exjugador de Real y Barcelona analiza en una entrevista a AS el duelo en el Camp Nou, el legado de Expósito y Cruyff y el exigente choque ante los culés.",
    "enlace": "https://as.com/futbol/primera/bakero-del-barcelona-actual-me-identifico-con-fermin-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-19T06:40:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/672DIFVPURHT5HFPCWWGMLAWL4.jpg?auth=24dfaa4a8beeb457338bf4bab5180a74b5a307f777f77e4a248b67ed9edc9afe",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -121,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T06:07:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOPKDM53CNLLHP4XZPHNDLGKME.jpg?auth=4ab1d7df607464192c562e8a105a47b633ccc2a8a8c489bb0c5ba96b6a09acf7",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -131,7 +152,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:06:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ISRNHOHJ4JEQ7FS2YM2ML5JAQI.jpg?auth=bb69347ef8861799035cf45af989780a75f91f7acaf642ae31828a94ea28f71d&smart=true&width=1140&height=764",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -141,27 +162,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T06:06:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XP65EQQQ4RALZO7EZOQA2DPUYA.jpg?auth=4c012205840683910dea801d491fd4d26177addb396c1f223bb63ec21eb27036&smart=true&width=1920&height=1080",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Surgió en River, jugó en Belgrano después de la Promoción de 2011 y fue el primero en concentrar con Messi en la Selección: “Era el as de espadas”",
-   "resumen": "El marplatense Federico Almerares repasa su carrera y describe lo que sintió al llegar al “Pirata” luego del descenso “millonario”. Sus recuerdos con el crack rosarino",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/surgio-en-river-jugo-en-belgrano-despues-de-la-promocion-de-2011-y-fue-el-primero-en-concentrar-con-messi-en-la-seleccion-era-el-as-de-espadas/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T06:05:45.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VDIY3ODAQ5GRLLFR2X23QMV24Y.jpg?auth=f6504aee59f9bd3b598f8b9ff8a88d01d27de654502581c51df9befe73859c36&smart=true&width=1097&height=617",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gesto desconocido de Messi con Ángel Correa y el deslumbrante torneo en el que el jugador de River fue ungido como su “sucesor”",
-   "resumen": "La figura del Millonario, que intentará quedarse con el Trofeo de Campeones en el cierre del año, supo brillar en el Sudamericano Sub 20 de 2015, cuando logró su primer título con la Albiceleste. Del…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/el-gesto-desconocido-de-messi-con-angel-correa-y-el-deslumbrante-torneo-en-el-que-el-jugador-de-river-fue-ungido-como-su-sucesor/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T06:04:30.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DAMMM2A36NDXPHC5U5URKASP4I.png?auth=39794b5a1503f332212ea04f2e182bc155b5118a3f663a21161ed29a1b0377d8&smart=true&width=2752&height=1536",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -171,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "beisbol",
@@ -201,7 +202,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 7.5
+   "calor": 7.1
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +212,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 15.5,
+   "calor": 15,
    "medios": 3
   },
   {
@@ -222,7 +223,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "boxeo",
@@ -232,7 +233,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +243,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.03-0.42-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -253,7 +254,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -263,7 +264,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -273,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -283,7 +284,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -293,7 +294,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:09:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/luis-pena-vuelve-a-ganarle-al-licey--aguilas-siguen-firmes-e4ef8538-focus-0.12-0.6-400-300.jpg",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 3
   },
   {
@@ -304,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:43:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -314,7 +315,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 6.7,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -325,7 +326,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:15:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -335,7 +336,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -345,7 +346,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -355,7 +356,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T21:46:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/afp202206041401004524v1highresnewyorkmetsvlosangelesdodgers-f2b946e3-focus-0-0-400-300.jpg",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -365,7 +366,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 6.1,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -376,7 +377,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:46:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -386,7 +387,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",

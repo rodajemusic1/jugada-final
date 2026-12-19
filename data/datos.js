@@ -1,66 +1,126 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T18:53:13.452Z",
+ "actualizado": "2026-12-19T19:45:05.707Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Burgos - Girona en directo: LaLiga Hypermotion hoy en vivo",
-   "resumen": "Sigue en directo el Burgos - Girona, partido correspondiente a la jornada 19 de LaLiga Hypermotion que se juega este sábado en El Plantío.",
-   "enlace": "https://as.com/futbol/segunda/burgos-girona-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T18:51:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/37MIN4JRSFCXBE4QU77PDJASZM.jpeg?auth=8b2f63d2326783384afbe43ed72774cac450e7c8160d27ceabd70dac12b43cb1",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Sociedad B - Córdoba, en directo: LaLiga Hypermotion, hoy en vivo",
-   "resumen": "Sigue en vivo y en directo el Real Sociedad B - Córdoba, partido correspondiente a la 19ª jornada de LaLiga Hypermotion.",
-   "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T18:50:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FEEYDYWGFZB4NORMEDXG7LKYYQ.jpeg?auth=293cc3a871d79385c5989f3e143b557afc0f3fe0c24cebcded21f529edfb555c",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Osasuna - Villarreal, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "Sigue, en directo, el partido de la jornada 17 de LaLiga EA Sports que enfrenta a Osasuna y al Villarreal en El Sadar aquí, en AS.",
-   "enlace": "https://as.com/futbol/primera/osasuna-villarreal-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T18:50:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T7TMBMZNSBNSTFW7LRNLZGLENI.jpg?auth=ea4fb625cdd723eec5eb0d6759c743927815e8d0620c53da4de8ae708b82c940",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
    "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
    "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T18:50:34.000Z",
+   "fecha": "2026-12-19T19:41:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TILQ2JPBR5LURK6BXNIST2P77A.jpg?auth=2ac797fe8ecaa58577c9ed1df447844e30772acd88c5933b08f7c6960c1835f4",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Liverpool - Tottenham en directo: Premier League hoy, en vivo",
-   "resumen": "Sigue el Liverpool - Tottenham, en vivo y en directo online hoy, partido correspondiente a la 16ª ronda de la Premier League.",
-   "enlace": "https://as.com/futbol/internacional/liverpool-tottenham-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "titulo": "Osasuna 1-3 Villarreal: resumen, goles y resultado",
+   "resumen": "Una primera parte alocada, con todos los goles, más anulados y una roja hacen que el Villarreal encadene su cuarta victoria liguera seguida.",
+   "enlace": "https://as.com/futbol/primera/osasuna-villarreal-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T18:49:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U5FYB5S4JJA3TPFAF4ZYHCSRRU.jpeg?auth=9cf007524172ad1003bf7095bb6903358fa6f57b7c0abc733e3d744d1eefe500",
+   "fecha": "2026-12-19T19:40:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/33MNZVW3DJPYTD7ONW6IYNPVHU.jpg?auth=a63c423c9fbff8e6fec0f0c7b024d4c7f2263747c0567959a5f9ebbe15fb0cff",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Resumen y goles del Valencia vs. Espanyol, jornada 17 de LaLiga EA Sports",
-   "resumen": "Sólida victoria del Espanyol en Mestalla en un encuentro que fue claramente superior al Valencia.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-valencia-vs-espanyol-jornada-17-de-laliga-ea-sports-f202612-v/",
+   "titulo": "Liverpool 2 - Tottenham 1: Resumen, resultado y goles del partido | Premier League en directo",
+   "resumen": "Iraola acierta con los ajustes y Víctor Muñoz cambia el partido. El Liverpool aprovecha dos perdonadas de Solanke y se pone tercero.",
+   "enlace": "https://as.com/futbol/internacional/liverpool-tottenham-en-directo-premier-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T17:52:27.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "fecha": "2026-12-19T19:39:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EMT4QSOLJJV3IGLVGQMUK2TTA.jpg?auth=23eef4933bc550d5b8e068bdcb0451c5909247bdd1840744aa475a53b8ab9009",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Almería - Valladolid, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "Siga en vivo y en directo el Almería - Valladolid correspondiente a la jornada 19 de LaLiga Hypermotion que se juega hoy a las 21:00.",
+   "enlace": "https://as.com/futbol/segunda/almeria-valladolid-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:33:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AXG5PEQDGFCCDOK7Y3DGJFDQY4.jpeg?auth=fe49b695fee160b7a40553b6739ae1ba333671f4142fc2160f15c8665080af31",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Murcia coge ritmo",
+   "resumen": "El equipo universitario suma su tercera victoria seguida tras derrota a un San Pablo Burgos que no logra escapar de la zona peligrosa.",
+   "enlace": "https://as.com/baloncesto/acb/el-murcia-coge-ritmo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:29:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Burgos 3 - Girona 1: resumen, goles y resultado del partido de LaLiga Hypermotion",
+   "resumen": "Resumen, goles y resultado del Burgos - Girona, partido correspondiente a la jornada 19 de LaLiga Hypermotion que se ha disputado este sábado en El Plantío.",
+   "enlace": "https://as.com/futbol/segunda/burgos-girona-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:29:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYCQMY5WUVBONCLIQAOG7YPH3U.jpg?auth=d6f12920bb2c2db2c87b851bbf8236b03d5a897c1285401669cd6f5172826269",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gakpo mete al Liverpool en la pugna",
+   "resumen": "Con dos goles del holandés, el Liverpool ganó al Tottenham para recuperar la tercera plaza.",
+   "enlace": "https://as.com/futbol/internacional/gakpo-mete-al-liverpool-en-la-pugna-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:29:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6C3ES6DMFZPBJOTTAFX5GZMKKQ.jpg?auth=97e319a93e806604dd88a7bf6a64487ce7333a2464162b58186ff236be45d6d5",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Leverkusen vuela al liderato",
+   "resumen": "Moreira, con un doblete, lidera el triunfo del equipo de las aspirinas. Schick, de penalti, y Tella pusieron los goles. La expulsión de Baum, decisiva.",
+   "enlace": "https://as.com/futbol/internacional/el-leverkusen-vuela-al-liderato-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:25:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TWZOUYBLRK4VIFSABCEOWWMPQ.jpg?auth=78dc10ef4e65815aa7ca930d32bc56d745da3193d2f66bd03c60b1d049d59f47",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ancelotti no se toca",
+   "resumen": "Según pudo saber AS, el italiano se quedó sorprendido sobre los rumores de su salida de Brasil. La CBF ratifica su trabajo en el nuevo ciclo mundialista.",
+   "enlace": "https://as.com/futbol/internacional/ancelotti-no-se-toca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:18:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V6KXOPLUBVKFXCLBHAT5QGVVXM.jpg?auth=39468e8eade36617179f4f962cf397061dc57b0a3d5bee2de438726c0677d6ef",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un ex del Madrid se lesiona gravemente de la rodilla en pleno partido: las imágenes son escalofriantes",
+   "resumen": "Mario Gila tras una entrada, sufrió esta aparatosa lesión durante el Milan - Como. El defensa fue jugador de la cantera merengue y estaba en Italia mostrando su mejor versión.",
+   "enlace": "https://as.com/futbol/videos/un-ex-del-madrid-se-lesiona-gravemente-de-la-rodilla-en-pleno-partido-las-imagenes-son-escalofriantes-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:07:43.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251470_190621_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nico Paz silencia San Siro y preocupa Mario Gila",
+   "resumen": "Tras haber obtenido la ventaja en el primer tiempo con Pulisic, Nico Paz restableció el empate. Lesión en la rodilla para el defensa español.",
+   "enlace": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:07:18.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251471_190932_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barça entra en barrena",
+   "resumen": "El equipo azulgrana encadena siete derrotas consecutivas en la Euroliga y todas las miradas apuntan al entrenador Aleksander Sekulic.",
+   "enlace": "https://as.com/opinion/el-barca-entra-en-barrena-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T19:03:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -70,7 +130,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T17:51:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 11,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -81,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:44:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KMFG763S4FLXVMD62K56SV5GEQ.jpg?auth=e620ed67a8fac05801cde3b9637f9a2f9baafc0dbcb8bed83e3aadf331cff5ce",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -91,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:31:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251450_173545_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -100,8 +160,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera-rfef/primera-rfef-hoy-en-directo-resultados-y-partidos-de-la-jornada-17-grupos-1-y-2-en-vivo-f202612-d/",
    "fuente": "AS",
    "fecha": "2026-12-19T17:31:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GINLAMFVERC5LDMCRGHPCFWH7A.jpg?auth=67f3a15f202895788603ae91fc147c03ed2ae704d825a6e8dbb9b40f7564fbc0",
-   "calor": 6.8
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TS6ZXFMIPJHERMI4I6GPRFAOIE.jpg?auth=bc6162bbb40c42e42e341cc6c16c7693a6883bc62efa818b944864cb575ca569",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -111,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YD7NHWYT4REOPK53J33KMTQVMI.jpeg?auth=2bd86f55e99d75f97398f0595f92662dc2c5f242e61a4acf47d456cbed4aeb39",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -121,17 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Leipzig - Borussia Dortmund, en directo: Bundesliga, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/leipzig-borussia-dortmund-en-directo-bundesliga-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:21:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5HM2NJHYLVLSNF3IAS2EZDC7ZI.jpg?auth=aa8ef494361984d63f80f7c89109fc47eb7c6a4bc3f010105f449b588cd0a7d9",
-   "calor": 6.7
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -141,37 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sarabia da un repaso en Mestalla",
-   "resumen": "El Espanyol, con goles de Roberto y Copete en propia puerta, se impone a un Valencia que llega a Navidad sin ganar en Liga de local.",
-   "enlace": "https://as.com/futbol/primera/sarabia-da-un-repaso-en-mestalla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:13:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZ7YWTFRO5O3ZGIICREWA724DA.jpg?auth=eea971c6adfc3b7c0c0e527a73cc38e0513cb8c720b7827a33f3fe97dbbd36df",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Milan - Como, en directo: Serie A, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/milan-como-en-directo-serie-a-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T16:47:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LCQI7ABAJFOYFPVNGTNEUWRDEE.jpg?auth=c5fbec7e83fd882085de9183b06a42af376edb68c8cbfcd73b686cdd0d71add7",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se hizo uno de los goles en contra más insólitos del año y su equipo quedó eliminado de la Copa de Francia contra un rival de 3ª división",
-   "resumen": "Maxime Dupé, portero de Nantes, quedó en el centro de la escena tras realizar un inesperado blooper en la derrota ante Versailles",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/se-hizo-uno-de-los-goles-en-contra-mas-insolitos-del-ano-y-su-equipo-quedo-eliminado-de-la-copa-de-francia-contra-un-equipo-de-3-division/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T16:47:32.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CC2KC4AOMRFDFLLNYEQS76Y3ZA.jpg?auth=b38184cb8490367d2d7854b42587c5046b5153d0a798a0006cf8720a90f6350b&smart=true&width=1200&height=628",
-   "calor": 6.5
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -181,7 +201,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T13:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/29/lidom-emilio-bonifacio-se-resiste-al-retiro-y-acepta-un-nuevo-rol-f924e566-focus-0.04-0.44-400-300.jpg",
-   "calor": 6.6
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cimbronazo en Brasil: Carlo Ancelotti evalúa dejar su cargo de entrenador al frente de la selección",
+   "resumen": "El técnico italiano analiza su futuro tras diferencias con la Confederación Brasileña de Fútbol. Su contrato vence en 2030 e incluye una cláusula de rescisión de 5 millones de euros",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/cimbronazo-en-brasil-carlo-ancelotti-evalua-dejar-su-cargo-de-entrenador-al-frente-de-la-seleccion/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T12:39:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ACW6OYX6AJDKNCHPBOR5IFVSHI.JPG?auth=3fdcf8e226a60caae9568c1ea456f4c0607902ba56c10cbbbc9b3160912d9df8&smart=true&width=2986&height=2053",
+   "calor": 7.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +222,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "boxeo",
@@ -201,7 +232,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T10:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/02/011226--promotor-de-boxeo-gian-valdez-joliver-brito31-d3eee3eb-focus-0.1-0.36-400-300.jpg",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -419,26 +450,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El torbellino baskonista arrasa al París en el Buesa",
-   "resumen": "El conjunto de Perasovic firmó una primera parte soberana en la que endosó 63 puntos al conjunto de Nadir Hifi",
-   "enlace": "https://as.com/baloncesto/euroliga/el-torbellino-baskonista-arrasa-al-paris-en-el-buesa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T20:46:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Desolación con Haliburton",
-   "resumen": "El base estará fuera de juego indefinidamente por una recaída en la distensión del isquiotibial izquierdo. Una noticia devastadora para Indiana Pacers.",
-   "enlace": "https://as.com/baloncesto/desolacion-con-tyrese-haliburton-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T20:18:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
@@ -541,6 +552,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-laliga-401882760",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T17:30Z",
+   "titulo": "Doblete de Georges Mikautadze en la victoria del Villarreal ante el Osasuna",
+   "entradilla": "El Villarreal derrotó 3-1 al Osasuna el sábado 19 de diciembre en El Sadar, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 5, un gol de Aimar Oroz abrió el marcador para el Osasuna (1-0). Al minuto 8, un gol de Carlos Romero puso el empate para el Villarreal (1-1). Al minuto 31, un gol de Georges Mikautadze adelantó al Villarreal (1-2).",
+    "Al minuto 35, un gol de Georges Mikautadze amplió la ventaja del Villarreal (1-3).",
+    "Enzo Boyomo vio la tarjeta roja al minuto 45+5 y dejó al Osasuna con uno menos.",
+    "El Villarreal tuvo el 65% de la posesión y remató 15 veces (6 a puerta), frente a 15 remates (6 a puerta) del Osasuna.",
+    "Asistieron 18,359 espectadores.",
+    "En la clasificación, el Villarreal es 6º con 27 puntos, y el Osasuna es 13º con 19 puntos."
+   ],
+   "marcador": {
+    "visita": "Villarreal",
+    "vc": 3,
+    "local": "Osasuna",
+    "lc": 1
+   },
+   "goles": [
+    {
+     "min": "5'",
+     "jugador": "Aimar Oroz",
+     "equipo": "Osasuna",
+     "tipo": ""
+    },
+    {
+     "min": "8'",
+     "jugador": "Carlos Romero",
+     "equipo": "Villarreal",
+     "tipo": ""
+    },
+    {
+     "min": "31'",
+     "jugador": "Georges Mikautadze",
+     "equipo": "Villarreal",
+     "tipo": ""
+    },
+    {
+     "min": "35'",
+     "jugador": "Georges Mikautadze",
+     "equipo": "Villarreal",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
   {
    "id": "c-laliga-401882757",
    "tipo": "cronica",
@@ -4107,8 +4168,8 @@ window.DATOS = {
    "visita": "Villarreal",
    "lc": 1,
    "vc": 3,
-   "vivo": true,
-   "estado": "59'"
+   "estado": "Final",
+   "cid": "c-laliga-401882760"
   },
   {
    "deporte": "futbol",
@@ -4528,6 +4589,15 @@ window.DATOS = {
        29
       ],
       [
+       "Villarreal",
+       17,
+       8,
+       3,
+       6,
+       8,
+       27
+      ],
+      [
        "Real Sociedad",
        17,
        8,
@@ -4543,15 +4613,6 @@ window.DATOS = {
        6,
        4,
        9,
-       24
-      ],
-      [
-       "Villarreal",
-       16,
-       7,
-       3,
-       6,
-       6,
        24
       ],
       [
@@ -4592,11 +4653,11 @@ window.DATOS = {
       ],
       [
        "Osasuna",
-       16,
+       17,
        5,
        4,
-       7,
-       -13,
+       8,
+       -15,
        19
       ],
       [
@@ -6388,6 +6449,17 @@ window.DATOS = {
       29
      ],
      [
+      "Villarreal",
+      "",
+      17,
+      29,
+      21,
+      8,
+      1.7058823529411764,
+      1.2352941176470589,
+      27
+     ],
+     [
       "Real Sociedad",
       "",
       17,
@@ -6407,17 +6479,6 @@ window.DATOS = {
       9,
       1.625,
       1.0625,
-      24
-     ],
-     [
-      "Villarreal",
-      "",
-      16,
-      26,
-      20,
-      6,
-      1.625,
-      1.25,
       24
      ],
      [
@@ -6467,12 +6528,12 @@ window.DATOS = {
      [
       "Osasuna",
       "",
-      16,
-      16,
-      29,
-      -13,
+      17,
+      17,
+      32,
+      -15,
       1,
-      1.8125,
+      1.8823529411764706,
       19
      ],
      [

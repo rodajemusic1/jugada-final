@@ -1,25 +1,45 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T14:45:18.316Z",
+ "actualizado": "2026-12-19T15:44:28.071Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/primera/sevilla-racing-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
+   "titulo": "Valencia - Espanyol, en directo: LaLiga EA Sports, en vivo hoy",
+   "resumen": "Sigue el Valencia vs Espanyol, hoy en vivo y en directo online, partido de la jornada 17 de LaLiga EA Sports, a través de AS.com.",
+   "enlace": "https://as.com/futbol/primera/valencia-espanyol-en-directo-laliga-ea-sports-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T14:40:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RG6F7YSPYRKN3BIJ22QVAGHCJI.jpg?auth=dee6a68a820a2cf55ebd99076fb1396942d78e0f917e8530f448f5652074b06a",
-   "calor": 7.5
+   "fecha": "2026-12-19T15:36:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U5XVPJWRPZE4ZKGUAZ57LSXGJM.jpg?auth=555979742a6e892ac076a93cec47be20f45ea7be57301bc1e86019ef2fc25ab7",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Sabadell - Las Palmas en directo: LaLiga Hypermotion hoy, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/segunda/sabadell-las-palmas-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "titulo": "Real Zaragoza - Hércules, en directo: Primera Federación hoy en vivo",
+   "resumen": "Siga en vivo y en directo el Real Zaragoza - Hércules, encuentro correspondiente a la jornada 17 de Primera RFEF, que se juega a partir de las 16:30.",
+   "enlace": "https://as.com/futbol/primera-rfef/real-zaragoza-hercules-en-directo-primera-federacion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T14:37:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGODWFDLGZGV7PI47ZZ5GPIADY.jpeg?auth=3ed7f4ed9e619c623d00a82fc4a125947d9aa5baeda4199bed41fde8532be221",
+   "fecha": "2026-12-19T15:36:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCELY6ME3FO5XKYLAEANYOJ6ZI.jpg?auth=2af018b4197934c4eb774b925537574e4ea007c648dc33ec156337bfa8193c1f",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Manchester City - Hull, en directo: Premier League, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, del Manchester City contra el Hull City, correspondiente a la jornada 16 de la Premier League, en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/manchester-city-hull-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:32:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OFOVOHX23NLITMWUQ77PJOVLVU.jpg?auth=e09250db0f07dd4eac01f1a2f0ea2d9b4f434e8608a11ab587e741aebf7bd153",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "García Plaza: “Este equipo transmite ambición”",
+   "resumen": "El técnico del Sevilla expresa su felicidad y agradece a la afición que haya coreado su nombre por primera vez en el estadio tras arrasar al Racing.",
+   "enlace": "https://as.com/futbol/garcia-plaza-este-equipo-transmite-ambicion-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:32:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VAO4JOKTURIANITUF274JLWNDU.jpg?auth=6a7e65ffa4002bd5586aee007e1629d5afaf8ac7cb2ceb3c534bd74a7d4335db",
    "calor": 7.4
   },
   {
@@ -28,9 +48,99 @@ window.DATOS = {
    "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
    "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T14:30:01.000Z",
+   "fecha": "2026-12-19T15:30:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Sevilla FC vs. Real Racing Club de Santander, jornada 17 de LaLiga EA Sports",
+   "resumen": "Goleada del Sevilla de Luis García Plaza en el Sánchez Pizjuán ante un negado Racing que se descompuso en los minutos finales (4-0).",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-sevilla-fc-vs-real-racing-club-de-santander-jornada-17-de-laliga-ea-sports-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:23:37.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
+   "resumen": "Una vez que vayan acabando los partidos, se publicarán todas las encuestas en las que los lectores de AS han votado al mejor futbolista de cada encuentro.",
+   "enlace": "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:22:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DGQNEFOMY5DZRKPTBETFOADKAY.jpg?auth=d35b2918381eee74152a856874c1a6731c11aa079f127f0ed0a0e5f6016092c8",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Mataron a Maradona? La justicia argentina dicta sentencia contra seis acusados",
+   "resumen": "Tres jueces de San Isidro, en las afueras de Buenos Aires, resolverán la suerte de tres médicos, dos enfermeros y un psicólogo que atendieron al astro del fútbol.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/mataron-maradona-justicia-argentina-dicta-sentencia-seis-acusados_934333.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T15:12:03.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2025/04/22/6807986f849f5.jpeg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Obolskii funde a Las Palmas y le da candela a un apasionante Sabadelll",
+   "resumen": "Entró en el minuto 75 y diez después ya había genera el empate y marcado el 2-1. Manu Fuster adelantó a Las Palmas, otra vez derretida en defensa.",
+   "enlace": "https://as.com/futbol/segunda/obolskii-funde-a-las-palmas-y-le-da-candela-a-un-apasionante-sabadelll-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:11:05.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Fiscalía brasileña acusa a Antony por agresiones a su exnovia",
+   "resumen": "La denuncia incluye violencia física y psicológica contra la que fue su pareja entre 2021 y 2023, cuando era futbolista del Manchester United.",
+   "enlace": "https://as.com/futbol/primera/la-fiscalia-brasilena-acusa-a-antony-por-agresiones-a-su-exnovia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:08:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AA5APL3KUROCXIDRHCWEJGWWWI.jpg?auth=5908ffae3a17b2721e7ad46b5304ca5478e3d788ad2722b6606a0ecd57d897ec",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nervión sueña en grande",
+   "resumen": "Segunda goleada seguida del Sevilla en su casa, tras los seis que le metió al Málaga. El Racing, desconocido, ya ha recibido 40 tantos en 17 jornadas. Marc Scuri debutó en LaLiga con gol.",
+   "enlace": "https://as.com/futbol/primera/nervion-suena-en-grande-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:06:08.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ceuta - Eibar, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/segunda/ceuta-eibar-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:01:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AF3TYAQXY5PM5INLBJTMW2EECM.jpg?auth=06ad795d9fedb2334087bb616b576bcafc3daf1dd9dafd2cbcf40bad1b770248",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Borja Iglesias lo está pasando mal”",
+   "resumen": "El entrenador del Celta se vuelve a quedar sin el Panda por problemas físicos para recibir al Atlético. Los atacantes del filial Kibet y Angelito Arcos entran en la convocatoria.",
+   "enlace": "https://as.com/futbol/primera/borja-iglesias-lo-esta-pasando-mal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T14:16:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QMN656IKRFMVJI6DEL2D7OU4UU.jpg?auth=d1da507900887b4909a477fc06bfe6984bddfe331a46c94a34772f70290da9c2",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bayer Leverkusen - Eintracht, en directo: Bundesliga, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/bayer-leverkusen-eintracht-en-directo-bundesliga-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T13:55:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJGISU7I3JOAJD5KKHNZJ7NYOU.jpg?auth=d33fbb126bc5f3e1bbab2cf0f759e60f57d43adb02709da1ee99d4bee4dd5ae3",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,47 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:58:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P2TM2KAXMRCQBLM2H2W6PN3IGI.jpg?auth=403a5b8471ef292f01f447c7618088d095f414409d5062926f6a024dbae1012c",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Whitecaps logran primera corona en MLS al vencer a Revolution con gol de Laborda",
-   "resumen": "Ante un lleno total de 54.620 aficionados en BC Place, los Whitecaps se convirtieron en apenas el segundo club canadiense en ganar el título, después de Toronto en 2017.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/whitecaps-logran-primera-corona-mls-vencer-revolution-gol-laborda_934324.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-19T12:56:43.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b267eb040a7d.webp",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ámsterdam para curar la herida",
-   "resumen": "El Getafe remonta en el Johan Cruyff Arena (1-2), se mete en el playoff de la Conference League y recibe al Levante con la ocasión de convertir una noche europea en un cambio de rumbo.",
-   "enlace": "https://as.com/futbol/primera/amsterdam-para-curar-la-herida-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T12:42:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QJLM2XOGLFI6ZGZS5O3M2H7JEE.jpg?auth=98257159894f4dd4c49dca46e9da849fd930df58c2346b8e1afa8b9451345936",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cimbronazo en Brasil: Carlo Ancelotti evalúa dejar su cargo de entrenador al frente de la selección",
-   "resumen": "El técnico italiano analiza su futuro tras diferencias con la Confederación Brasileña de Fútbol. Su contrato vence en 2030 e incluye una cláusula de rescisión de 5 millones de euros",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/cimbronazo-en-brasil-carlo-ancelotti-evalua-dejar-su-cargo-de-entrenador-al-frente-de-la-seleccion/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T12:39:02.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ACW6OYX6AJDKNCHPBOR5IFVSHI.JPG?auth=3fdcf8e226a60caae9568c1ea456f4c0607902ba56c10cbbbc9b3160912d9df8&smart=true&width=2986&height=2053",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pedri y Espart, novedades confirmadas en la lista",
-   "resumen": "Los dos jugadores recibieron el alta y podrían jugar incluso unos minutos ante la Real Sociedad. Joao Cancelo también está en la lista, ya que su sanción es exclusivamente para la Copa.",
-   "enlace": "https://as.com/futbol/primera/pedri-y-espart-novedades-confirmadas-en-la-lista-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T12:36:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGZUKMPIJJUZM6KXBCU2R3RFU.jpg?auth=66954a84747be7357ff44ada4a36f141e9b2952f8f2bb22470e86ea023a3d7ec",
-   "calor": 6.4
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -90,77 +160,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 8.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Adama y el encontronazo con Cucurella: “No hay ningún mal rollo, es muy buen tío”",
-   "resumen": "Se vuelven a ver después de que el deportivista lanzase por los aires al defensa del Real Madrid en un Chelsea - West Ham. El extremo explica a AS la jugada, la conversación que tuvieron luego y…",
-   "enlace": "https://as.com/futbol/primera/adama-y-el-encontronazo-con-cucurella-no-hay-ningun-mal-rollo-es-muy-buen-tio-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T12:00:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YAJETK7YUFEI5OHHW5JQYMWC4E.jpg?auth=8758247e502b2079dcfd52fcf94f48d7a155ef846182c69a9d390f7e1343b070",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Simeone: “Pubill mostró lo que necesitaba el equipo y se le devolvió”",
-   "resumen": "El Cholo prepara el último partido del año con cinco bajas, cuatro de ellas en ataque. “Al 2027 le pido salud y algún título para el Atlético”.",
-   "enlace": "https://as.com/futbol/primera/simeone-pubill-mostro-lo-que-necesitaba-el-equipo-y-se-le-devolvio-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T11:55:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PRLA7O4SARMZZL3QYA6UREW43A.jpg?auth=8082810213163bd5044e312dab42a49418cd34c5fc1d5e0219534f75f38bf821",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Julián no llega a Vigo; Arnau apunta al once",
-   "resumen": "El argentino se probó y llegó a infiltrarse, pero mantiene las molestias en el pie. Simeone recupera el tridente del medio y Arnau acompañaría a Jonathan David.",
-   "enlace": "https://as.com/futbol/primera/julian-no-llega-a-vigo-arnau-apunta-al-once-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T11:33:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MU5SAVQRHBOY7NPYT4DLKHWQUU.jpg?auth=719950349b6e242db6ec0f388d4afd10e46895228000cd17a7dedf743764abb9",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Churchill y Confucio a simplemente Diego",
-   "resumen": "El técnico, que habitualmente utiliza frases de personajes históricos con mensaje entrelíneas en sus felicitaciones en Navidad, da un viraje en este 2026.",
-   "enlace": "https://as.com/futbol/de-churchill-y-confucio-a-simplemente-diego-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T11:18:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SVAC4RJRJVD7NEAQGP6O5SJ7C4.jpg?auth=47d2468253530d15e49d4f2004db782de55f7fb464152f8ef6a4599728e5ec76",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Espí, Endrick y una secuencia que va a llamar poderosamente la atención al madridismo: vean...",
-   "resumen": "El delantero del Real Madrid se preocupó durante el entrenamiento por animar a su amigo y competencia en la posición de ‘9′ del equipo tras las últimas palabras de Mourinho cerrándole la puerta a su…",
-   "enlace": "https://as.com/futbol/videos/va-a-llamar-la-atencion-al-madridismo-espi-consolando-a-endrick-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T11:17:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251382_095944_still.0000001.jpg",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Futbolistas que jugaron en el FC Barcelona y en la Real Sociedad",
-   "resumen": "Descubre los jugadores que vistieron las camisetas de la Real Sociedad y del Barcelona desde los años 70 hasta nuestros días.",
-   "enlace": "https://as.com/futbol/fotorrelato/futbolistas-que-jugaron-en-el-fc-barcelona-y-en-la-real-sociedad-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T11:17:09.000Z",
-   "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/ACOW3BIFKNM2LOFQCYQC5CMQGA.jpg",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Objetivo: secuestrar a Di Stéfano",
-   "resumen": "En agosto de 1963, la gira del Real Madrid por Venezuela quedó marcada por el secuestro del hispanoargentino a manos de un grupo guerrillero local.",
-   "enlace": "https://as.com/futbol/reportajes/objetivo-secuestrar-a-di-stefano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T10:53:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R36RWOIADRBFFBY6MKBVYJWE5Y.png?auth=327e30ab1980d4390ff33e9c418e35dacad97ef1ad0bcda572d233e79b02b1b9",
-   "calor": 5.6
+   "calor": 7.9
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -210,7 +210,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +220,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 12.1,
+   "calor": 11.6,
    "medios": 3
   },
   {
@@ -231,7 +231,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "boxeo",
@@ -530,6 +530,54 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-laliga-401882758",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T13:00Z",
+   "titulo": "Goleada del Sevilla: 4-0 al Racing",
+   "entradilla": "El Sevilla derrotó 4-0 al Racing el sábado 19 de diciembre en Ramón Sánchez Pizjuán Stadium, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 14, un gol de Robbie Ure abrió el marcador para el Sevilla (1-0). Al minuto 34, un gol de Rubén Vargas amplió la ventaja del Sevilla (2-0). Al minuto 83, un gol de Giorgi Kochorashvili aumentó la cuenta (3-0).",
+    "Al minuto 90, un gol de Marc Scuri hizo crecer la diferencia (4-0).",
+    "El Racing tuvo el 60% de la posesión y remató 11 veces (3 a puerta), frente a 23 remates (10 a puerta) del Sevilla.",
+    "En la clasificación, el Sevilla es 5º con 29 puntos, y el Racing es 10º con 21 puntos."
+   ],
+   "marcador": {
+    "visita": "Racing",
+    "vc": 0,
+    "local": "Sevilla",
+    "lc": 4
+   },
+   "goles": [
+    {
+     "min": "14'",
+     "jugador": "Robbie Ure",
+     "equipo": "Sevilla",
+     "tipo": ""
+    },
+    {
+     "min": "34'",
+     "jugador": "Rubén Vargas",
+     "equipo": "Sevilla",
+     "tipo": ""
+    },
+    {
+     "min": "83'",
+     "jugador": "Giorgi Kochorashvili",
+     "equipo": "Sevilla",
+     "tipo": ""
+    },
+    {
+     "min": "90'",
+     "jugador": "Marc Scuri",
+     "equipo": "Sevilla",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910134",
    "tipo": "cronica",
@@ -4060,54 +4108,30 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882767",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T15:15Z",
-   "titulo": "El Villarreal se impone 2-0 ante el Rayo",
-   "entradilla": "El Villarreal derrotó 2-0 al Rayo el sábado 12 de diciembre en Estadio de la Cerámica, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 18, un gol de Nicolas Pépé abrió el marcador para el Villarreal (1-0). Al minuto 90+1, un gol de Pape Gueye amplió la ventaja del Villarreal (2-0).",
-    "Pedro Díaz vio la tarjeta roja al minuto 81 y dejó al Rayo con uno menos.",
-    "El Villarreal tuvo el 66% de la posesión y remató 23 veces (7 a puerta), frente a 13 remates (2 a puerta) del Rayo."
-   ],
-   "marcador": {
-    "visita": "Rayo",
-    "vc": 0,
-    "local": "Villarreal",
-    "lc": 2
-   },
-   "goles": [
-    {
-     "min": "18'",
-     "jugador": "Nicolas Pépé",
-     "equipo": "Villarreal",
-     "tipo": ""
-    },
-    {
-     "min": "90'+1'",
-     "jugador": "Pape Gueye",
-     "equipo": "Villarreal",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "futbol",
    "liga": "LaLiga",
+   "fecha": "2026-12-19T15:15Z",
+   "local": "Valencia",
+   "visita": "Espanyol",
+   "lc": 0,
+   "vc": 1,
+   "vivo": true,
+   "estado": "26'"
+  },
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
    "fecha": "2026-12-19T13:00Z",
    "local": "Sevilla",
    "visita": "Racing",
-   "lc": 2,
+   "lc": 4,
    "vc": 0,
-   "vivo": true,
-   "estado": "84'"
+   "estado": "Final",
+   "cid": "c-laliga-401882758"
   },
   {
    "deporte": "baloncesto",
@@ -4310,16 +4334,6 @@ window.DATOS = {
   {
    "deporte": "futbol",
    "liga": "LaLiga",
-   "fecha": "2026-12-19T15:15Z",
-   "local": "Valencia",
-   "visita": "Espanyol",
-   "lc": null,
-   "vc": null,
-   "estado": "11:15 a. m."
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
    "fecha": "2026-12-19T17:30Z",
    "local": "Osasuna",
    "visita": "Villarreal",
@@ -4517,12 +4531,12 @@ window.DATOS = {
       ],
       [
        "Sevilla",
-       16,
-       7,
+       17,
+       8,
        5,
        4,
-       5,
-       26
+       9,
+       29
       ],
       [
        "Real Sociedad",
@@ -4562,11 +4576,11 @@ window.DATOS = {
       ],
       [
        "Racing",
-       16,
+       17,
        6,
        3,
-       7,
-       -11,
+       8,
+       -15,
        21
       ],
       [
@@ -6376,13 +6390,13 @@ window.DATOS = {
      [
       "Sevilla",
       "",
-      16,
-      28,
+      17,
+      32,
       23,
-      5,
-      1.75,
-      1.4375,
-      26
+      9,
+      1.8823529411764706,
+      1.3529411764705883,
+      29
      ],
      [
       "Real Sociedad",
@@ -6431,12 +6445,12 @@ window.DATOS = {
      [
       "Racing",
       "",
-      16,
+      17,
       25,
-      36,
-      -11,
-      1.5625,
-      2.25,
+      40,
+      -15,
+      1.4705882352941178,
+      2.3529411764705883,
       21
      ],
      [

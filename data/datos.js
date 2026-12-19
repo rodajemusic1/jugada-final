@@ -1,16 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T15:44:28.071Z",
+ "actualizado": "2026-12-19T16:49:40.075Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Manchester City - Hull, en directo: Premier League, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, del Manchester City contra el Hull City, correspondiente a la jornada 16 de la Premier League, en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/manchester-city-hull-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T16:46:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/B7EKHIZWTNJYRFYHZVS5YRPDMY.jpg?auth=d43229efbef62700a718cd0e5d2dd17419f458a51c8c8953aa413fee67f6a55f",
+   "calor": 7.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Valencia - Espanyol, en directo: LaLiga EA Sports, en vivo hoy",
    "resumen": "Sigue el Valencia vs Espanyol, hoy en vivo y en directo online, partido de la jornada 17 de LaLiga EA Sports, a través de AS.com.",
    "enlace": "https://as.com/futbol/primera/valencia-espanyol-en-directo-laliga-ea-sports-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T15:36:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U5XVPJWRPZE4ZKGUAZ57LSXGJM.jpg?auth=555979742a6e892ac076a93cec47be20f45ea7be57301bc1e86019ef2fc25ab7",
-   "calor": 7.4
+   "fecha": "2026-12-19T16:46:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBPZERICNJJC5CSIQFCWUOD2E4.jpg?auth=d8f2f09301cff092f3f0d89cb79bf8e4b1aa63d512f745c1a303d492c72f442d",
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -18,19 +28,59 @@ window.DATOS = {
    "resumen": "Siga en vivo y en directo el Real Zaragoza - Hércules, encuentro correspondiente a la jornada 17 de Primera RFEF, que se juega a partir de las 16:30.",
    "enlace": "https://as.com/futbol/primera-rfef/real-zaragoza-hercules-en-directo-primera-federacion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T15:36:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TCELY6ME3FO5XKYLAEANYOJ6ZI.jpg?auth=2af018b4197934c4eb774b925537574e4ea007c648dc33ec156337bfa8193c1f",
+   "fecha": "2026-12-19T16:45:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEDNCJPG5FCLPJ5DLOEAYCXRFI.jpg?auth=214292c62380deb1612c867011f71e81e3aea6ebe1ab00b04fc0ed9c2138ec97",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se hizo uno de los goles en contra más insólitos del año y su equipo quedó eliminado de la Copa de Francia contra un equipo de 3ª división",
+   "resumen": "Maxime Dupé, portero de Nantes, quedó en el centro de la escena tras realizar un inesperado blooper en la derrota ante Versailles",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/se-hizo-uno-de-los-goles-en-contra-mas-insolitos-del-ano-y-su-equipo-quedo-eliminado-de-la-copa-de-francia-contra-un-equipo-de-3-division/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T16:32:17.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DRKYE4S4DBBW3PQZGCRO33KIQQ.jpg?auth=715d65bb191daf6baa652b539cada7ead5587c27f7a17f3977698300a976f201&smart=true&width=480&height=270",
    "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Manchester City - Hull, en directo: Premier League, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, del Manchester City contra el Hull City, correspondiente a la jornada 16 de la Premier League, en AS.com.",
-   "enlace": "https://as.com/futbol/internacional/manchester-city-hull-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
+   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T15:32:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OFOVOHX23NLITMWUQ77PJOVLVU.jpg?auth=e09250db0f07dd4eac01f1a2f0ea2d9b4f434e8608a11ab587e741aebf7bd153",
-   "calor": 7.4
+   "fecha": "2026-12-19T16:29:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así fue el amistoso que acercó a los pequeños salvadoreños al fútbol profesional y los dejó cara a cara con Messi",
+   "resumen": "El plantel salvadoreño viajó a Estados Unidos para medirse con el programa formativo de la entidad de Florida, en una jornada disputada hace un mes cuyas imágenes fueron difundidas recientemente",
+   "enlace": "https://www.infobae.com/el-salvador/2026/12/19/asi-fue-el-amistoso-que-acerco-a-los-pequenos-salvadorenos-al-futbol-profesional-y-los-dejo-cara-a-cara-con-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T16:20:19.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7TSH3OE3EFCU7DJE6KF5XBLFOY.png?auth=78f5012097dcaede24203fc0992805b50fc0843081d88415dc036e5dc5bff561&smart=true&width=833&height=484",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las polémicas de la jornada 17 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
+   "resumen": "Iturralde González, analista arbitral de AS y la SER, evalúa las acciones más controvertidas.",
+   "enlace": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-17-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T16:10:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CP4Z25XFQBGCTPLYZL6X4GDK7U.jpg?auth=d1a6c31667bcb951bc2542b6844bb976ff373853e27d9edb433a480244f82e8d",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La respuesta de Casadó sobre Mbappé, Bellingham y Vinicius que el madridismo no entiende",
+   "resumen": "El centrocampista, ex del Barça, respondió esto sobre si se iría a cenar con estos jugadores del club blanco. Presten atención a la respuesta.",
+   "enlace": "https://as.com/futbol/videos/la-respuesta-de-casado-sobre-mbappe-bellingham-y-vinicius-que-el-madridismo-no-entiende-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T15:54:48.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251436_154451_still.0000001.jpg",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -40,27 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T15:32:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VAO4JOKTURIANITUF274JLWNDU.jpg?auth=6a7e65ffa4002bd5586aee007e1629d5afaf8ac7cb2ceb3c534bd74a7d4335db",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
-   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:30:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Sevilla FC vs. Real Racing Club de Santander, jornada 17 de LaLiga EA Sports",
-   "resumen": "Goleada del Sevilla de Luis García Plaza en el Sánchez Pizjuán ante un negado Racing que se descompuso en los minutos finales (4-0).",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-sevilla-fc-vs-real-racing-club-de-santander-jornada-17-de-laliga-ea-sports-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T15:23:37.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -70,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T15:22:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DGQNEFOMY5DZRKPTBETFOADKAY.jpg?auth=d35b2918381eee74152a856874c1a6731c11aa079f127f0ed0a0e5f6016092c8",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -80,7 +110,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T15:12:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2025/04/22/6807986f849f5.jpeg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -90,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T15:11:05.000Z",
    "imagen": null,
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -100,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T15:08:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AA5APL3KUROCXIDRHCWEJGWWWI.jpg?auth=5908ffae3a17b2721e7ad46b5304ca5478e3d788ad2722b6606a0ecd57d897ec",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -110,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T15:06:08.000Z",
    "imagen": null,
-   "calor": 5.7
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -120,37 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T15:01:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AF3TYAQXY5PM5INLBJTMW2EECM.jpg?auth=06ad795d9fedb2334087bb616b576bcafc3daf1dd9dafd2cbcf40bad1b770248",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Borja Iglesias lo está pasando mal”",
-   "resumen": "El entrenador del Celta se vuelve a quedar sin el Panda por problemas físicos para recibir al Atlético. Los atacantes del filial Kibet y Angelito Arcos entran en la convocatoria.",
-   "enlace": "https://as.com/futbol/primera/borja-iglesias-lo-esta-pasando-mal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T14:16:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QMN656IKRFMVJI6DEL2D7OU4UU.jpg?auth=d1da507900887b4909a477fc06bfe6984bddfe331a46c94a34772f70290da9c2",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bayer Leverkusen - Eintracht, en directo: Bundesliga, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/bayer-leverkusen-eintracht-en-directo-bundesliga-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T13:55:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJGISU7I3JOAJD5KKHNZJ7NYOU.jpg?auth=d33fbb126bc5f3e1bbab2cf0f759e60f57d43adb02709da1ee99d4bee4dd5ae3",
    "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen, resultado y ganador del Jimbee Cartagena - Palma Futsal: partido de la Liga Prime Futsal",
-   "resumen": "",
-   "enlace": "https://as.com/masdeporte/polideportivo/jimbee-cartagena-palma-futsal-hoy-en-directo-partido-de-la-liga-prime-futsal-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T12:58:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P2TM2KAXMRCQBLM2H2W6PN3IGI.jpg?auth=403a5b8471ef292f01f447c7618088d095f414409d5062926f6a024dbae1012c",
-   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -160,7 +160,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 7.9
+   "calor": 7.4
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -210,7 +210,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +220,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 11.6,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -445,7 +445,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T10:33:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 5.5,
+   "calor": -0.5,
    "medios": 2
   },
   {
@@ -542,6 +542,7 @@ window.DATOS = {
     "Al minuto 14, un gol de Robbie Ure abrió el marcador para el Sevilla (1-0). Al minuto 34, un gol de Rubén Vargas amplió la ventaja del Sevilla (2-0). Al minuto 83, un gol de Giorgi Kochorashvili aumentó la cuenta (3-0).",
     "Al minuto 90, un gol de Marc Scuri hizo crecer la diferencia (4-0).",
     "El Racing tuvo el 60% de la posesión y remató 11 veces (3 a puerta), frente a 23 remates (10 a puerta) del Sevilla.",
+    "Asistieron 34,592 espectadores.",
     "En la clasificación, el Sevilla es 5º con 29 puntos, y el Racing es 10º con 21 puntos."
    ],
    "marcador": {
@@ -737,7 +738,7 @@ window.DATOS = {
    "titulo": "Luka Doncic anota 42 y los Lakers vencen a los Timberwolves",
    "entradilla": "Los Lakers derrotaron 131-116 a los Timberwolves el viernes 18 de diciembre en el Target Center.",
    "parrafos": [
-    "Por los Lakers, Luka Doncic fue el máximo anotador con 42 puntos y Walker Kessler capturó 8 rebotes.",
+    "Por los Lakers, Luka Doncic fue el máximo anotador con 42 puntos y 8 rebotes.",
     "El segundo cuarto marcó la diferencia: los Lakers lo ganaron 36-26.",
     "En los Timberwolves, LaMelo Ball fue el máximo anotador con 28 puntos y Rudy Gobert capturó 10 rebotes.",
     "Los Lakers quedan con récord de 21-6; los Timberwolves, con 20-9."
@@ -4118,9 +4119,9 @@ window.DATOS = {
    "local": "Valencia",
    "visita": "Espanyol",
    "lc": 0,
-   "vc": 1,
+   "vc": 2,
    "vivo": true,
-   "estado": "26'"
+   "estado": "73'"
   },
   {
    "deporte": "futbol",

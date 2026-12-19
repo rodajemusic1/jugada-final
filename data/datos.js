@@ -1,7 +1,109 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T05:48:27.951Z",
+ "actualizado": "2026-12-19T07:02:30.687Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "“Quizás había algo de psicológico en la maldición del Madrid en Riazor”",
+   "resumen": "En los cuatro años que estuvo en el Depor, el Madrid no asaltó A Coruña. Luego, hizo a Casillas el gol más rápido de la historia. Roy Makaay charla con AS: Olise, Mbappé, Valerón...",
+   "enlace": "https://as.com/futbol/primera/quizas-habia-algo-de-psicologico-en-la-maldicion-del-madrid-en-riazor-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T06:50:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDEAJDX4ZC5HLIQZBI7LZFQPM.jpeg?auth=61d6ea49c46b1980de7ba5220b9e82ffccc92726dc7322559506fd2e6b8001a0",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 19 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-19/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T06:49:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFHZEFVXKFAMNEEBBAQCTEBSR4.jpg?auth=ff49aa3579578dcf962e5a0bd6100c99b390994e6dde93dfb9b769a190468ae8",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“A la tercera que nos dijeron ‘esto es el Real Madrid’ dimos las gracias y nos fuimos”",
+   "resumen": "El brasileño Diego Ribas detalló cómo fue la reunión con el club blanco cuando militaba en el Bremen. “Tuvimos una reunión en La Moraleja, en casa del entonces director deportivo, Mijatovic”.",
+   "enlace": "https://as.com/futbol/a-la-tercera-que-nos-dijeron-esto-es-el-real-madrid-dimos-las-gracias-y-nos-fuimos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T06:46:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YUCO7EL45BDKRLEPJM7DUGUFQM.jpg?auth=aa6e3943fa74975dd743e30b732f7c7cb86c874127dd6c7480443ec3c66f540d",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bakero: “Del Barcelona actual me identifico con Fermín”",
+   "resumen": "El exjugador de Real y Barcelona analiza en una entrevista a AS el duelo en el Camp Nou, el legado de Expósito y Cruyff y el exigente choque ante los culés.",
+   "enlace": "https://as.com/futbol/primera/bakero-del-barcelona-actual-me-identifico-con-fermin-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T06:40:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/672DIFVPURHT5HFPCWWGMLAWL4.jpg?auth=24dfaa4a8beeb457338bf4bab5180a74b5a307f777f77e4a248b67ed9edc9afe",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las aristas del ‘caso Endrick’",
+   "resumen": "El Milan no entrará en guerra con el Madrid por el jugador y deja todo en manos de su capacidad de forzar. El club blanco sigue firme en su postura.",
+   "enlace": "https://as.com/futbol/las-aristas-del-caso-endrick-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T06:07:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOPKDM53CNLLHP4XZPHNDLGKME.jpg?auth=4ab1d7df607464192c562e8a105a47b633ccc2a8a8c489bb0c5ba96b6a09acf7",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La palomita de Poy y el cuento de Fontanarrosa: la historia de una canallada inolvidable",
+   "resumen": "El 19 de diciembre de 1971, hace 55 años, se produjo el mítico gol que abrió las puertas al primer título de Rosario Central. También dio vida al inolvidable relato del “Negro”",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/la-palomita-de-poy-y-el-cuento-de-fontanarrosa-la-historia-de-una-canallada-inolvidable/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T06:06:30.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ISRNHOHJ4JEQ7FS2YM2ML5JAQI.jpg?auth=bb69347ef8861799035cf45af989780a75f91f7acaf642ae31828a94ea28f71d&smart=true&width=1140&height=764",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las razones por las que Juan Román Riquelme y Cristiano Ronaldo no jugarán en el partido despedida de Carlos Tevez",
+   "resumen": "El presidente de Boca y el portugués que compartió vestuario con el Apache en Manchester United se ausentarán en el picado",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/las-razones-por-las-que-juan-roman-riquelme-y-cristiano-ronaldo-no-jugaran-en-el-partido-despedida-de-carlos-tevez/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T06:06:08.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/XP65EQQQ4RALZO7EZOQA2DPUYA.jpg?auth=4c012205840683910dea801d491fd4d26177addb396c1f223bb63ec21eb27036&smart=true&width=1920&height=1080",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Surgió en River, jugó en Belgrano después de la Promoción de 2011 y fue el primero en concentrar con Messi en la Selección: “Era el as de espadas”",
+   "resumen": "El marplatense Federico Almerares repasa su carrera y describe lo que sintió al llegar al “Pirata” luego del descenso “millonario”. Sus recuerdos con el crack rosarino",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/surgio-en-river-jugo-en-belgrano-despues-de-la-promocion-de-2011-y-fue-el-primero-en-concentrar-con-messi-en-la-seleccion-era-el-as-de-espadas/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T06:05:45.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VDIY3ODAQ5GRLLFR2X23QMV24Y.jpg?auth=f6504aee59f9bd3b598f8b9ff8a88d01d27de654502581c51df9befe73859c36&smart=true&width=1097&height=617",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El gesto desconocido de Messi con Ángel Correa y el deslumbrante torneo en el que el jugador de River fue ungido como su “sucesor”",
+   "resumen": "La figura del Millonario, que intentará quedarse con el Trofeo de Campeones en el cierre del año, supo brillar en el Sudamericano Sub 20 de 2015, cuando logró su primer título con la Albiceleste. Del…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/el-gesto-desconocido-de-messi-con-angel-correa-y-el-deslumbrante-torneo-en-el-que-el-jugador-de-river-fue-ungido-como-su-sucesor/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T06:04:30.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DAMMM2A36NDXPHC5U5URKASP4I.png?auth=39794b5a1503f332212ea04f2e182bc155b5118a3f663a21161ed29a1b0377d8&smart=true&width=2752&height=1536",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Doncic, Reaves y la ley del 77",
+   "resumen": "Los Lakers repiten victoria en pista de los Timberwolves y marcan territorio en la Conferencia Oeste. Sus dos estrellas calcan sus números en los dos partidos.",
+   "enlace": "https://as.com/baloncesto/nba/doncic-reaves-y-la-ley-del-77-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T05:46:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
+   "calor": 6.9
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Una final por la Copa",
@@ -10,7 +112,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 6.8
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vancouver Whitecaps vence por la mínima a New England Revolution y se corona campeón de la MS Cup",
+   "resumen": "Mathías Laborda, que ingresó en el primer tiempo por la lesión de Édier Ocampo, se vistió de héroe y le dio a los Vancouver Whitecaps el primer título de la MLS Cup de su historia.",
+   "enlace": "https://as.com/us/futbol/vancouver-whitecaps-vence-por-la-minima-a-new-england-revolution-y-se-corona-campeon-de-la-ms-cup-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T04:22:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4BETANBTMRJ2XG6MXJ2MOOBTBA.jpg?auth=657f7b8b7dde7cb45f7698bf46a8c67d5c32461e064e777c3c5d17068fc6cfd5",
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -30,7 +142,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 8.6
+   "calor": 8
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +152,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 16.6,
+   "calor": 15.9,
    "medios": 3
   },
   {
@@ -51,7 +163,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 8.4
+   "calor": 7.7
   },
   {
    "deporte": "boxeo",
@@ -61,7 +173,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 5.2
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -71,8 +183,59 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.03-0.42-400-300.jpg",
-   "calor": 9,
+   "calor": 8.4,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Endrick no es Romario",
+   "resumen": "",
+   "enlace": "https://as.com/opinion/endrick-no-es-romario-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T00:45:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
+   "calor": 4.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Alineación posible de la Real Sociedad ante el Barcelona en LaLiga EA Sports",
+   "resumen": "Kubo puede tener de nuevo la oportunidad de inicio y Remiro recuperará la portería. Oyarzabal será el principal arma ofensiva.",
+   "enlace": "https://as.com/futbol/primera/alineacion-posible-de-la-real-sociedad-ante-el-barcelona-en-laliga-ea-sports-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T00:44:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J2J63ZT36NFSJELEUPIM6CABMI.jpeg?auth=192d425a4fbdce839f8651504def2a6c54b749ee97d63967bb683191aab14b48",
+   "calor": 8.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Real está en la ‘playlist’",
+   "resumen": "La Real Sociedad busca cerrar un 2026 histórico cambiando la ‘música’ del Camp Nou por el ‘txuri-urdin’ antes de las fiestas.",
+   "enlace": "https://as.com/opinion/la-real-esta-en-la-playlist-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T00:42:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIMAGXUFGNBQVOBJNQWAMF7NAA.jpg?auth=cc247913606a5cb49f58181fa0ab6b15eeeec5be6afb192db1d34e689c2c270f",
+   "calor": 4.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un año de Matarazzo al timón de la Real",
+   "resumen": "El estadounidense cumple este domingo un año en el banquillo txuri-urdin tras relevar a Sergio Francisco, logrando una Copa y una clasificación europea.",
+   "enlace": "https://as.com/futbol/primera/un-ano-de-matarazzo-al-timon-de-la-real-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T00:41:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4G63RBIYSZHGROAULHVWUHPVBE.jpg?auth=5c79c6fe50248f7b4574b4aa522126f8176b9ab605cd28308348f356c4dbf7c3",
+   "calor": 4.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Iñigo vuelve a casa por Navidad",
+   "resumen": "El entrenador del Villarreal admira a un Arrasate que sacó de él lo mejor como jugador.",
+   "enlace": "https://as.com/futbol/primera/inigo-vuelve-a-casa-por-navidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T00:37:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W4HUQMGQ5ZC6HEH2NF3Z6JK6TE.webp?auth=66a71e5a239e4a9f3b65f978ac4a561aa71b37139fb38d02a81eb4d7703f4a7b",
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -82,17 +245,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La conjura de la “ilusión”",
-   "resumen": "Palma afronta su primera bola de partido para estrenar su palmarés doméstico ganando el Torneo Apertura... tras tres Champions y tres Intercontinentales.",
-   "enlace": "https://as.com/masdeporte/polideportivo/la-conjura-de-la-ilusion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T00:07:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/V5BQ4GJQ5ZGPDLKS5NQFQ2CRU4.jpg?auth=c4d09d9a1f55c2647a0fd813abe2a49de651985025cd41986878a37a5042cc5c",
-   "calor": 4.7
+   "calor": 6.1
   },
   {
    "deporte": "beisbol",
@@ -102,7 +255,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -112,7 +265,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -122,17 +275,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tras confesar que “perdió todo” por su ludopatía, Jonatan Gómez fue presentado como refuerzo en un equipo de Brasil",
-   "resumen": "El futbolista de 36 años militará en el Alagoano de la Serie D",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/tras-confesar-que-perdio-todo-por-su-ludopatia-jonatan-gomez-fue-presentado-como-refuerzo-en-un-equipo-de-brasil/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T23:35:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RNMSR5BZOZE5BP5HUHQLJ3SWOY.jpg?auth=d78ee018b06f3060710be45be43f11944f5042593d45fa22ded6708fb19551e5&smart=true&width=1920&height=1081",
-   "calor": 4.4
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -142,7 +285,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:09:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/luis-pena-vuelve-a-ganarle-al-licey--aguilas-siguen-firmes-e4ef8538-focus-0.12-0.6-400-300.jpg",
-   "calor": 14.2,
+   "calor": 13.6,
    "medios": 3
   },
   {
@@ -153,7 +296,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:43:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 4
+   "calor": 3.3
   },
   {
    "deporte": "beisbol",
@@ -163,18 +306,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 7.8,
+   "calor": 7.2,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Es uno de los ídolos más grandes”: el sorprendente elogio de Franco Colapinto a una figura del deporte argentino",
-   "resumen": "En la previa a la despedida de Carlos Tevez, el piloto argentino destacó la influencia de Fernando Belasteguín, el ex número uno del pádel mundial. Además, se refirió al encuentro que tendrá con Messi…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/es-uno-de-los-idolos-mas-grandes-el-sorprendente-elogio-de-franco-colapinto-a-una-figura-del-deporte-argentino/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T22:18:35.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7WRUN3D3V5HUHD75TFCD4DJ4BM.png?auth=525638d3e02041ee6a71e6a191ea788a11e72cc3bbb1d3998806907c8cc92588&smart=true&width=1280&height=720",
-   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -184,18 +317,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:15:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Milan no irá a la guerra con el Madrid por Endrick",
-   "resumen": "El Milan está en la ventana esperando la evolución del caso Endrick con el Real Madrid. Los rossoneri no confrontarán con los blancos.",
-   "enlace": "https://as.com/futbol/internacional/el-milan-no-ira-a-la-guerra-con-el-madrid-por-endrick-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T22:07:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KP5FM7567JHZBGVWWNSSJDDAFQ.jpg?auth=c0668897504e47f8d9782622e5a934f4ebc510e50b3bb5466ae1e43174292cbb",
-   "calor": 11.7,
-   "medios": 3
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -205,17 +327,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 3.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Exhibición del Inter",
-   "resumen": "El contundente 1-5 contra el Lecce fue el mejor ensayo para el Inter de cara a la Supercopa de Italia contra la Lazio, en agenda el próximo 22 diciembre a las 21:00 en San Siro.",
-   "enlace": "https://as.com/futbol/internacional/exhibicion-del-inter-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T21:49:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/33H5TSBVEJJS3NN6KBXEFG3TA4.jpg?auth=e085a73ea46e7081e0b19703fe2026faa0acb5e75ccbd2131e92faee031a66b5",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
-   "calor": 3.5
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -235,47 +347,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T21:46:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/afp202206041401004524v1highresnewyorkmetsvlosangelesdodgers-f2b946e3-focus-0-0-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "UD Logroñés 3 - 0 Real Unión: resumen, goles y resultado",
-   "resumen": "El Logroñés dejó sentenciado el encuentro en una primera parte magnífica en la que pasó por encima de un desaparecido Real Unión. Los riojanos cierran un 2026 fantástico en Las Gaunas.",
-   "enlace": "https://as.com/futbol/primera-rfef/ud-logrones-real-union-en-directo-primera-rfef-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T21:34:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I7QKKFNT6ZASHA64GF2W2XP5SM.jpeg?auth=bf4e3456359046f6d148fa2b075e2365ca14b2ef63cfb43619a75e2c3dcaf722",
-   "calor": 3.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Luis Díaz resucita al Bayern",
-   "resumen": "El conjunto alemán despide el año con una cómoda victoria frente al Bremen y vuelve a acercarse al Dortmund líder.",
-   "enlace": "https://as.com/futbol/internacional/luis-diaz-resucita-al-bayern-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T21:30:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/23QXE3DQRZMWFGVCCDW4KIX5LA.jpg?auth=1638c434e1e94ac33e9c9f4c4a041a21c74e1e8072bf8b093cbfb838604cec1e",
-   "calor": 3.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Posible alineación del Barça ante la Real Sociedad: Flick no se guardará nada",
-   "resumen": "Rodri, Raphinha, Cubarsí, Fermín, Gerard Martín y Gordon regresarán al once titular, con Pedri esperando en el banquillo.",
-   "enlace": "https://as.com/futbol/primera/posible-alineacion-del-barca-ante-la-real-sociedad-flick-no-se-guardara-nada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T21:27:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDTBHEWRFBDPVHARDFE53XZEOE.jpg?auth=3e4f20c2acea3f915da0ed5493b98bb23af29ca77ecb53bd957caa30b8a4cf45",
-   "calor": 3.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El presidente de Belgrano reveló el mensaje que le envió el Cuti Romero sobre un posible retorno al club: “Se me eriza la piel”",
-   "resumen": "Luis Fabián Artime habló en la previa a la final del Trofeo de Campeones frente a River Plate y se ilusionó con la vuelta del defensor de la selección argentina y Atlético de Madrid",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/el-presidente-de-belgrano-revelo-el-mensaje-que-le-envio-el-cuti-romero-sobre-un-posible-retorno-al-club-se-me-eriza-la-piel/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T21:15:59.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/V5SFQFZIH5AAPFC3RTOS4AVBFI.png?auth=d760635f139ea4c7b7b120ef591f6d88720926894ef13b707c4f37bffd899220&smart=true&width=2752&height=1536",
-   "calor": 3.2
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -285,7 +357,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 7.2,
+   "calor": 6.6,
    "medios": 2
   },
   {
@@ -296,17 +368,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:46:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lukaku, ofrecido al Celta",
-   "resumen": "La dirección deportiva celeste ha recibido la llamada de un intermediario planteando la posibilidad de que el internacional belga recale en Vigo en enero.",
-   "enlace": "https://as.com/futbol/primera/lukaku-ofrecido-al-celta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T20:33:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OKJQZR742BKJPHLMVVDYZLJRHE.jpg?auth=ce75cae03dfbc8645d09a61429802176345ffec4e97d8703e0ba2bb693b1553c",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -316,7 +378,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 2.8
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -326,48 +388,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ansotegi: “Nos centraremos en hacer todo lo mejor posible”",
-   "resumen": "El entrenador de la Real Sociedad B ha analizado el partido que les va a enfrentar este sábado al Córdoba en Zubieta.",
-   "enlace": "https://as.com/futbol/segunda/ansotegi-nos-centraremos-en-hacer-todo-lo-mejor-posible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:37:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YNZFC24GYBMILKCUT7RWXQMPDI.jpg?auth=ff3f232705d65f581089ddd311f0e60ee75996eb7b102e2bf03712c4cffdbeb1",
-   "calor": 2.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El álbum de fotos de las vacaciones en Mendoza de una leyenda del fútbol que llegó al país para jugar en la despedida de Carlos Tevez",
-   "resumen": "El mítico arquero neerlandés Edwin van der Sar visitó algunos de los lugares destacados de esa provincia con su esposa Annemarie antes de disputar el homenaje del domingo en la Bombonera",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/el-album-de-fotos-de-las-vacaciones-en-mendoza-de-una-leyenda-del-futbol-que-llego-al-pais-para-jugar-en-la-despedida-de-carlos-tevez/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T19:29:37.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aguirre lleva a Gayà a estar en su prime: 701 metros por encima de los 24 km/h ante el Atlético",
-   "resumen": "El capitán afronta la última jornada del año tras ser el jugador más intenso el pasado domingo en el Metropolitano.",
-   "enlace": "https://as.com/futbol/primera/aguirre-lleva-a-gaya-a-estar-en-su-prime-701-metros-por-encima-de-los-24-kmh-ante-el-atletico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:29:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HMHD62QT35JGVCSX34XS2C6ID4.jpg?auth=6a20b1be16497fad711a8e7bc08fd2651e2fe2e297bac6e3046685fe5abd25ac",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Sociedad B - Córdoba, horario y cómo ver LaLiga Hypermotion online",
-   "resumen": "Fecha, horario, cómo ver en vivo y en directo en televisión, y cómo seguir online el Real Sociedad B - Córdoba, de la jornada 19 de LaLiga Hypermotion.",
-   "enlace": "https://as.com/futbol/segunda/real-sociedad-b-cordoba-horario-y-como-ver-laliga-hypermotion-online-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:29:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMPYT66RG5PZXFEAERN7COAIYI.jpg?auth=b15a2dca31128c15589525c6e2ba3b52f6462b49f00dcd1ee8e1c4b183d5c73e",
-   "calor": 6.3,
-   "medios": 2
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -377,17 +398,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Más lío: Marruecos enreda con el sorteo",
-   "resumen": "Los marroquíes proponen el Gran Teatro de Rabat, con un auditorio para 1.800 personas, para celebrar la gala, aunque Madrid también tiene opciones.",
-   "enlace": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T19:15:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7TAUSVTTI5A5LKFGCI6UT2D6SI.jpeg?auth=7a0e72d7e03f8a3c62477721e766dd926d0ca28331d4048f9ecf32893ca5e781",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -429,16 +440,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T15:44:14.000Z",
    "imagen": "https://www.youtube.com/watch?v=YBofFBUAd-8",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El hijo de Wade, acusado de intento de asesinato",
-   "resumen": "Zaire, de 24 años, fue arrestado en junio tras un altercado con su novia. También se enfrenta a cargos por crueldad animal y violencia doméstica.",
-   "enlace": "https://as.com/baloncesto/nba/el-hijo-de-wade-acusado-de-intento-de-asesinato-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T15:01:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHJY4VPXSFCOTG4K3Z4YW7CVBQ.jpg?auth=aa20588a0d89fd7ac957a30f6202752c6c2aa8f2b4f3e1ebf8d69c9fe4d6d50e",
    "calor": 1.5
   },
   {
@@ -511,7 +512,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",

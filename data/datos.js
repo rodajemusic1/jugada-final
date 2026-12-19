@@ -1,26 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T13:50:01.595Z",
+ "actualizado": "2026-12-19T14:45:18.316Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Sabadell - Las Palmas en directo: LaLiga Hypermotion hoy, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/segunda/sabadell-las-palmas-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T13:46:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LQ2FUGL6FFGDTKOHUZA7W6CKDY.jpeg?auth=a3ce70381c7bc8f3ae1eba1a4ed2747ddc907f6e286c4fa5a8f1db58673976d7",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo",
    "resumen": "",
    "enlace": "https://as.com/futbol/primera/sevilla-racing-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T13:45:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SW5NI7MVL5ME7ISLFH5AYRRQXQ.jpg?auth=493f1de2a8e26090862c8730cebaac98f09a338ecaee278697612e2c8e4e9368",
+   "fecha": "2026-12-19T14:40:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RG6F7YSPYRKN3BIJ22QVAGHCJI.jpg?auth=dee6a68a820a2cf55ebd99076fb1396942d78e0f917e8530f448f5652074b06a",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sabadell - Las Palmas en directo: LaLiga Hypermotion hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/segunda/sabadell-las-palmas-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T14:37:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGODWFDLGZGV7PI47ZZ5GPIADY.jpeg?auth=3ed7f4ed9e619c623d00a82fc4a125947d9aa5baeda4199bed41fde8532be221",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -28,9 +28,9 @@ window.DATOS = {
    "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
    "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T13:45:00.000Z",
+   "fecha": "2026-12-19T14:30:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
-   "calor": 7.5
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:58:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P2TM2KAXMRCQBLM2H2W6PN3IGI.jpg?auth=403a5b8471ef292f01f447c7618088d095f414409d5062926f6a024dbae1012c",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:56:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b267eb040a7d.webp",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -60,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:42:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QJLM2XOGLFI6ZGZS5O3M2H7JEE.jpg?auth=98257159894f4dd4c49dca46e9da849fd930df58c2346b8e1afa8b9451345936",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -70,7 +70,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T12:39:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACW6OYX6AJDKNCHPBOR5IFVSHI.JPG?auth=3fdcf8e226a60caae9568c1ea456f4c0607902ba56c10cbbbc9b3160912d9df8&smart=true&width=2986&height=2053",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:36:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGZUKMPIJJUZM6KXBCU2R3RFU.jpg?auth=66954a84747be7357ff44ada4a36f141e9b2952f8f2bb22470e86ea023a3d7ec",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +90,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 8.9
+   "calor": 8.4
   },
   {
    "deporte": "futbol",
@@ -100,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:00:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YAJETK7YUFEI5OHHW5JQYMWC4E.jpg?auth=8758247e502b2079dcfd52fcf94f48d7a155ef846182c69a9d390f7e1343b070",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -110,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:55:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PRLA7O4SARMZZL3QYA6UREW43A.jpg?auth=8082810213163bd5044e312dab42a49418cd34c5fc1d5e0219534f75f38bf821",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -120,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:33:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MU5SAVQRHBOY7NPYT4DLKHWQUU.jpg?auth=719950349b6e242db6ec0f388d4afd10e46895228000cd17a7dedf743764abb9",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -130,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:18:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SVAC4RJRJVD7NEAQGP6O5SJ7C4.jpg?auth=47d2468253530d15e49d4f2004db782de55f7fb464152f8ef6a4599728e5ec76",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -140,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:17:57.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251382_095944_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -150,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:17:09.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/ACOW3BIFKNM2LOFQCYQC5CMQGA.jpg",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -160,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T10:53:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R36RWOIADRBFFBY6MKBVYJWE5Y.png?auth=327e30ab1980d4390ff33e9c418e35dacad97ef1ad0bcda572d233e79b02b1b9",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -210,7 +210,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +220,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 12.5,
+   "calor": 12.1,
    "medios": 3
   },
   {
@@ -231,7 +231,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "boxeo",
@@ -4107,7 +4107,7 @@ window.DATOS = {
    "lc": 2,
    "vc": 0,
    "vivo": true,
-   "estado": "45'+3'"
+   "estado": "84'"
   },
   {
    "deporte": "baloncesto",
@@ -6606,41 +6606,41 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      22,
-      36.409092,
-      36.136364,
-      6.6363635,
-      7.681818,
-      1.8181819,
-      0.54545456,
-      45.4379997253418,
-      4.7272725
+      23,
+      36.391304,
+      36.391304,
+      6.695652,
+      7.826087,
+      1.7826087,
+      0.5217391,
+      45.73400115966797,
+      4.7826085
      ],
      [
       "Victor Wembanyama",
       "Spurs",
-      26,
-      31.461538,
-      32.192307,
-      12.538462,
-      3.1538463,
-      1.3846154,
-      3.6923077,
-      53.380001068115234,
-      2.1923077
+      27,
+      31.555555,
+      32.037037,
+      12.555555,
+      3.148148,
+      1.3703704,
+      3.7407408,
+      53.277000427246094,
+      2.2222223
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      25,
-      34.2,
-      31.16,
-      4.24,
-      5.2,
-      0.84,
-      0.8,
-      46.94900131225586,
-      2.28
+      26,
+      34.192307,
+      30.73077,
+      4.1538463,
+      5.1538463,
+      0.88461536,
+      0.84615386,
+      46.15399932861328,
+      2.2692308
      ],
      [
       "Scottie Barnes",
@@ -6656,30 +6656,30 @@ window.DATOS = {
       0.9
      ],
      [
-      "Giannis Antetokounmpo",
-      "Heat",
-      24,
-      32.291668,
-      27.208334,
-      12.958333,
-      5.3333335,
-      0.9583333,
-      1.2083334,
-      60.28400039672852,
-      0.5
-     ],
-     [
       "Jayson Tatum",
       "Celtics",
-      24,
-      35.166668,
-      27.125,
-      7.1666665,
-      6.8333335,
-      1,
-      0.625,
-      43.00400161743164,
-      2.9583333
+      25,
+      35,
+      27.44,
+      7.12,
+      7,
+      1.04,
+      0.6,
+      43.393001556396484,
+      3.12
+     ],
+     [
+      "Giannis Antetokounmpo",
+      "Heat",
+      25,
+      32.28,
+      27.32,
+      13,
+      5.36,
+      0.96,
+      1.2,
+      60.770999908447266,
+      0.48
      ],
      [
       "Jamal Murray",
@@ -6693,6 +6693,19 @@ window.DATOS = {
       1,
       49.880001068115234,
       3.125
+     ],
+     [
+      "Austin Reaves",
+      "Lakers",
+      21,
+      36.285713,
+      25.809525,
+      4.142857,
+      5.047619,
+      1.0476191,
+      0.23809524,
+      48.90700149536133,
+      2.5714285
      ],
      [
       "Cooper Flagg",
@@ -6710,67 +6723,41 @@ window.DATOS = {
      [
       "Devin Booker",
       "Suns",
-      26,
-      35.03846,
-      25.384615,
-      2.6538463,
-      5,
-      1.0384616,
-      0.23076923,
-      46.12200164794922,
-      2.0384614
-     ],
-     [
-      "Austin Reaves",
-      "Lakers",
-      20,
-      36.2,
-      25.35,
-      4.05,
-      4.9,
-      1.05,
-      0.2,
-      48.69599914550781,
-      2.4
+      27,
+      35.074074,
+      25.703703,
+      2.8148148,
+      5.037037,
+      1,
+      0.22222222,
+      45.92399978637695,
+      2.1851852
      ],
      [
       "Jalen Brunson",
       "Knicks",
-      27,
-      35.22222,
-      25.25926,
-      2.925926,
-      6.111111,
-      0.8148148,
-      0.2962963,
-      42.680999755859375,
-      2.4444444
+      28,
+      35.285713,
+      25.357143,
+      2.857143,
+      6.035714,
+      0.78571427,
+      0.2857143,
+      42.784000396728516,
+      2.4285715
      ],
      [
       "Donovan Mitchell",
       "Cavaliers",
-      26,
-      33.884617,
-      25.23077,
-      4.4615383,
-      5.269231,
-      1.5769231,
-      0.42307693,
-      48.77000045776367,
-      2.5769231
-     ],
-     [
-      "Darius Acuff Jr.",
-      "Kings",
-      25,
-      36.88,
-      24.92,
-      3.68,
-      6.84,
-      0.84,
-      0.28,
-      40.31700134277344,
-      2.96
+      27,
+      33.925926,
+      25.25926,
+      4.4074073,
+      5.185185,
+      1.5555556,
+      0.4074074,
+      48.915000915527344,
+      2.5555556
      ],
      [
       "Anthony Davis",
@@ -6784,6 +6771,19 @@ window.DATOS = {
       1.4583334,
       52.07400131225586,
       0.625
+     ],
+     [
+      "Darius Acuff Jr.",
+      "Kings",
+      26,
+      36.884617,
+      24.73077,
+      3.6538463,
+      7,
+      0.8076923,
+      0.26923078,
+      39.89899826049805,
+      2.8846154
      ],
      [
       "Franz Wagner",
@@ -6840,41 +6840,41 @@ window.DATOS = {
      [
       "Zion Williamson",
       "Pelicans",
-      25,
-      33.52,
-      23.36,
-      5.68,
-      3.08,
-      1.52,
-      0.92,
-      59.72200012207032,
-      0.52
+      26,
+      33.615383,
+      23.23077,
+      5.6923075,
+      3.0769231,
+      1.4615384,
+      0.88461536,
+      58.400001525878906,
+      0.5
      ],
      [
       "Julius Randle",
       "Nets",
-      26,
-      33.96154,
-      22.884615,
-      6.230769,
-      4.3461537,
-      1.0769231,
-      0.115384616,
-      49.02399826049805,
-      1.7307693
+      27,
+      34.11111,
+      22.925926,
+      6.3333335,
+      4.296296,
+      1.037037,
+      0.11111111,
+      48.95100021362305,
+      1.7777778
      ],
      [
       "Alperen Sengun",
       "Rockets",
-      24,
-      33.041668,
-      22.083334,
-      8.916667,
-      7.4166665,
-      0.9166667,
-      0.7916667,
-      56.54600143432618,
-      0.875
+      25,
+      33.04,
+      22.2,
+      8.76,
+      7.4,
+      0.88,
+      0.8,
+      56.648998260498054,
+      0.88
      ],
      [
       "Pascal Siakam",
@@ -6892,28 +6892,28 @@ window.DATOS = {
      [
       "Kevin Durant",
       "Rockets",
-      27,
-      33.296295,
-      21.666666,
-      5.037037,
-      3.925926,
-      0.5185185,
-      0.7407407,
-      50.793998718261726,
-      1.6666666
+      28,
+      33.142857,
+      21.464285,
+      4.892857,
+      3.892857,
+      0.5714286,
+      0.71428573,
+      51.29499816894531,
+      1.6071428
      ],
      [
       "Karl-Anthony Towns",
       "Knicks",
-      25,
-      32.72,
-      21.24,
-      13.12,
-      4.04,
-      0.84,
-      0.84,
-      54.57099914550781,
-      1.8
+      26,
+      32.73077,
+      21.307692,
+      13.192307,
+      4.0384617,
+      0.8076923,
+      0.8076923,
+      55.00000000000001,
+      1.8076923
      ],
      [
       "Tyler Herro",
@@ -6929,19 +6929,6 @@ window.DATOS = {
       2.9615386
      ],
      [
-      "Keyonte George",
-      "Jazz",
-      27,
-      34.074074,
-      20.851852,
-      3.7407408,
-      6.5555553,
-      0.9259259,
-      0.18518518,
-      45.185001373291016,
-      2.4074075
-     ],
-     [
       "Nickeil Alexander-Walker",
       "Hawks",
       26,
@@ -6955,17 +6942,43 @@ window.DATOS = {
       3.1923077
      ],
      [
+      "Keyonte George",
+      "Jazz",
+      28,
+      33.82143,
+      20.428572,
+      3.642857,
+      6.5,
+      0.9285714,
+      0.17857143,
+      44.928001403808594,
+      2.3214285
+     ],
+     [
       "Michael Porter Jr.",
       "Pelicans",
-      25,
-      33.72,
-      20.12,
-      6.76,
-      1.76,
-      1.08,
-      0.36,
-      47.354000091552734,
-      3.32
+      26,
+      33.615383,
+      20.26923,
+      6.730769,
+      1.8076923,
+      1.0384616,
+      0.3846154,
+      47.09000015258789,
+      3.3461537
+     ],
+     [
+      "Zach LaVine",
+      "Kings",
+      19,
+      32.42105,
+      20.157894,
+      3.8421052,
+      2.4736843,
+      1,
+      0.47368422,
+      50.3849983215332,
+      2.8421052
      ],
      [
       "Joel Embiid",
@@ -6981,45 +6994,6 @@ window.DATOS = {
       0.47619048
      ],
      [
-      "Zach LaVine",
-      "Kings",
-      18,
-      32.72222,
-      19.944445,
-      3.9444444,
-      2.6111112,
-      1.0555556,
-      0.5,
-      49.59700012207031,
-      2.7222223
-     ],
-     [
-      "Darius Garland",
-      "Clippers",
-      25,
-      32.24,
-      19.72,
-      2.08,
-      6.72,
-      0.72,
-      0.2,
-      47.058998107910156,
-      2.4
-     ],
-     [
-      "Brandon Miller",
-      "Hornets",
-      23,
-      31.73913,
-      19.695652,
-      4.7826085,
-      2.9130435,
-      0.95652175,
-      0.73913044,
-      36.805999755859375,
-      2.6956522
-     ],
-     [
       "Jalen Johnson",
       "Hawks",
       21,
@@ -7033,17 +7007,30 @@ window.DATOS = {
       0.9047619
      ],
      [
+      "Darius Garland",
+      "Clippers",
+      26,
+      32.076923,
+      19.576923,
+      2.0769231,
+      6.730769,
+      0.7307692,
+      0.1923077,
+      47.2869987487793,
+      2.3846154
+     ],
+     [
       "Bam Adebayo",
       "Heat",
-      26,
-      33.307693,
-      19.615385,
-      8.423077,
-      3.4615386,
-      1.6538461,
-      0.65384614,
-      52.553001403808594,
-      1
+      27,
+      33.407406,
+      19.555555,
+      8.481482,
+      3.4814816,
+      1.6296296,
+      0.6666667,
+      52.02299880981446,
+      1.037037
      ],
      [
       "Kyrie Irving",
@@ -7059,108 +7046,108 @@ window.DATOS = {
       2.6
      ],
      [
-      "James Harden",
-      "Cavaliers",
-      25,
-      33.68,
-      19.2,
-      4.6,
-      6.48,
-      0.92,
-      0.36,
-      41.0880012512207,
-      2.88
-     ],
-     [
-      "Yaxel Lendeborg",
-      "Warriors",
-      26,
-      31.961538,
-      19.038462,
-      7.4615383,
-      3.9615386,
-      1,
-      0.6923077,
-      46.4379997253418,
-      1.8076923
-     ],
-     [
-      "Desmond Bane",
-      "Magic",
+      "Brandon Miller",
+      "Hornets",
       24,
-      34.125,
-      18.916666,
-      3.5833333,
-      3.0416667,
-      1.0416666,
-      0.41666666,
-      43.82400131225586,
-      4.25
+      31.125,
+      19.166666,
+      4.7916665,
+      2.9583333,
+      0.9166667,
+      0.7083333,
+      36.507999420166016,
+      2.625
      ],
      [
       "Dylan Harper",
       "Spurs",
-      21,
-      30.095238,
-      18.809525,
-      4.857143,
-      4.3809524,
-      0.8095238,
-      0.0952381,
-      52.66699981689453,
-      1.0952381
+      22,
+      30.181818,
+      19.09091,
+      4.7727275,
+      4.3636365,
+      0.8636364,
+      0.09090909,
+      52.012001037597656,
+      1.0909091
      ],
      [
-      "Ayo Dosunmu",
+      "James Harden",
+      "Cavaliers",
+      26,
+      33.76923,
+      18.961538,
+      4.6923075,
+      6.5,
+      0.9230769,
+      0.46153846,
+      41.29800033569336,
+      2.8846154
+     ],
+     [
+      "Desmond Bane",
+      "Magic",
+      25,
+      34.24,
+      18.64,
+      3.64,
+      3.08,
+      1.04,
+      0.48,
+      43.220001220703125,
+      4.16
+     ],
+     [
+      "Yaxel Lendeborg",
+      "Warriors",
+      27,
+      31.851852,
+      18.555555,
+      7.259259,
+      4.037037,
+      0.962963,
+      0.7407407,
+      46.01499938964844,
+      1.7407408
+     ],
+     [
+      "LaMelo Ball",
       "Timberwolves",
-      28,
-      33.142857,
-      18.571428,
-      4.285714,
-      3.607143,
-      1.2857143,
-      0.35714287,
-      50.881999969482415,
-      2.1785715
+      22,
+      29.136364,
+      18.545454,
+      4.318182,
+      6.409091,
+      1.4545455,
+      0.13636364,
+      41.17599868774414,
+      3.5
      ],
      [
       "Domantas Sabonis",
       "Kings",
-      24,
-      31.166666,
-      13.791667,
-      12.75,
-      4.7083335,
-      0.45833334,
-      0.20833333,
-      59.154998779296875,
-      0.20833333
+      25,
+      31.4,
+      14.12,
+      13,
+      4.64,
+      0.52,
+      0.24,
+      59.130001068115234,
+      0.2
      ],
      [
       "Walker Kessler",
       "Lakers",
-      25,
-      31.96,
-      12.6,
-      11.16,
-      2.08,
-      1.08,
-      2.2,
-      65.6719970703125,
-      0.04
-     ],
-     [
-      "Isaiah Hartenstein",
-      "Thunder",
-      24,
-      26.541666,
-      7.7916665,
-      11.125,
-      3.5416667,
-      0.9583333,
-      0.5,
-      52.56399917602539,
-      0
+      26,
+      31.884615,
+      12.576923,
+      11.038462,
+      2.1153846,
+      1.0384616,
+      2.1923077,
+      66.02899932861328,
+      0.03846154
      ],
      [
       "Donovan Clingan",
@@ -7176,17 +7163,30 @@ window.DATOS = {
       0.8148148
      ],
      [
+      "Isaiah Hartenstein",
+      "Thunder",
+      25,
+      26.64,
+      7.92,
+      10.88,
+      3.56,
+      0.96,
+      0.48,
+      53.70399856567383,
+      0.04
+     ],
+     [
       "Trae Young",
       "Wizards",
-      27,
-      34.074074,
-      17.481482,
-      2.5925925,
-      8.888889,
-      1.1111112,
-      0.18518518,
-      40.2400016784668,
-      2.2962964
+      28,
+      34.035713,
+      17.321428,
+      2.5714285,
+      8.928572,
+      1.1428572,
+      0.17857143,
+      39.305999755859375,
+      2.2857144
      ],
      [
       "Davion Mitchell",
@@ -7204,15 +7204,15 @@ window.DATOS = {
      [
       "Josh Giddey",
       "Bulls",
-      24,
-      28.541666,
-      10.666667,
-      6.4583335,
-      8.791667,
-      0.45833334,
-      0.5416667,
-      42.194000244140625,
-      1.1666666
+      25,
+      28.72,
+      10.76,
+      6.6,
+      8.84,
+      0.52,
+      0.52,
+      42.742000579833984,
+      1.16
      ],
      [
       "Dyson Daniels",
@@ -7230,41 +7230,54 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      26,
-      24.23077,
-      7,
-      2.5384614,
-      1.0384616,
-      2.3076923,
-      0.8076923,
+      27,
+      23.555555,
+      6.740741,
+      2.4444444,
+      1,
+      2.2962964,
+      0.7777778,
       44.520999908447266,
-      1.4615384
+      1.4074074
      ],
      [
       "Paul George",
       "Celtics",
-      21,
-      30.238094,
-      18.190475,
-      5.142857,
-      4,
-      1.9047619,
-      0.2857143,
-      42.766998291015625,
-      2.9047618
+      22,
+      29.863636,
+      18.40909,
+      4.9545455,
+      3.8636363,
+      1.9545455,
+      0.27272728,
+      43.67499923706055,
+      3
      ],
      [
       "Devin Vassell",
       "Spurs",
-      26,
-      31.26923,
-      12.076923,
-      3.6923077,
-      2.9230769,
-      1.7307693,
-      0.5769231,
-      41.86000061035156,
-      1.8461539
+      27,
+      31.407408,
+      11.925926,
+      3.6666667,
+      2.8888888,
+      1.7037038,
+      0.5555556,
+      41.63600158691406,
+      1.7777778
+     ],
+     [
+      "Anthony Black",
+      "Magic",
+      22,
+      31.318182,
+      13.5,
+      5.0454545,
+      5.181818,
+      1.6818181,
+      0.6818182,
+      42.553001403808594,
+      1.6363636
      ],
      [
       "Christian Braun",
@@ -7280,30 +7293,17 @@ window.DATOS = {
       1.5833334
      ],
      [
-      "VJ Edgecombe",
-      "76ers",
-      27,
-      34.296295,
-      13.407408,
-      5.703704,
-      4.5555553,
-      1.6666666,
-      0.44444445,
-      44.444000244140625,
-      1.6296296
-     ],
-     [
       "Aday Mara",
       "Thunder",
-      21,
-      23.47619,
-      11.142858,
-      7.952381,
-      1.9523809,
-      0.23809524,
-      1.8095238,
-      63.125,
-      0.04761905
+      22,
+      23.59091,
+      10.909091,
+      7.7727275,
+      1.9090909,
+      0.22727273,
+      1.7272727,
+      62.6510009765625,
+      0.045454547
      ],
      [
       "Daniel Gafford",
@@ -7334,80 +7334,67 @@ window.DATOS = {
      [
       "Peyton Watson",
       "Cavaliers",
-      23,
-      27.086956,
-      10.826087,
-      4.304348,
-      2.173913,
-      0.9130435,
-      1.3478261,
-      40.611000061035156,
-      1.173913
+      24,
+      27.25,
+      11.083333,
+      4.25,
+      2.0833333,
+      0.9166667,
+      1.375,
+      41.66699981689453,
+      1.2083334
      ],
      [
       "Stephen Curry",
       "Warriors",
-      14,
-      27.357143,
-      29.428572,
-      3.4285715,
-      3.7857144,
-      0.78571427,
-      0.21428572,
-      52.3400001525879,
-      4.928571
+      15,
+      27.8,
+      28.733334,
+      3.6666667,
+      4,
+      0.73333335,
+      0.2,
+      51.821998596191406,
+      4.733333
      ],
      [
       "Klay Thompson",
       "Heat",
-      25,
-      24.52,
-      14.24,
-      1.92,
-      2.28,
-      0.36,
-      0.76,
-      41.319000244140625,
-      3.6
-     ],
-     [
-      "LaMelo Ball",
-      "Timberwolves",
-      21,
-      29,
-      18.095238,
-      4.3809524,
-      6.3333335,
-      1.5238096,
-      0.14285715,
-      40.59700012207031,
-      3.5714285
+      26,
+      24.615385,
+      14.230769,
+      2,
+      2.2307692,
+      0.34615386,
+      0.7307692,
+      41.47200012207031,
+      3.6153846
      ],
      [
       "Tristan da Silva",
       "Magic",
-      23,
-      29.652174,
-      14.130435,
-      3.6086957,
-      1.5652174,
-      0.4347826,
-      0.2173913,
-      47.56100082397461,
-      3.4347825
+      24,
+      29.791666,
+      14.041667,
+      3.625,
+      1.5416666,
+      0.41666666,
+      0.20833333,
+      46.89899826049805,
+      3.4166667
      ],
      [
       "Lauri Markkanen",
       "Jazz",
-      12,
-      30.083334,
-      17.25,
-      6.1666665,
-      1.6666666,
-      0.6666667,
-      0.41666666,
-      39.02399826049805,
-      3.25
+      13,
+      29.846153,
+      16.923077,
+      6,
+      1.7692307,
+      0.6923077,
+      0.53846157,
+      38.983001708984375,
+      3.2307692
      ]
     ]
    },
@@ -8057,17 +8044,17 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      36.136364
+      36.391304
      ],
      [
       "Victor Wembanyama",
       "Spurs",
-      32.192307
+      32.037037
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      31.16
+      30.73077
      ]
     ]
    },
@@ -8079,17 +8066,17 @@ window.DATOS = {
      [
       "Karl-Anthony Towns",
       "Knicks",
-      13.12
+      13.192307
      ],
      [
       "Giannis Antetokounmpo",
       "Heat",
-      12.958333
+      13
      ],
      [
       "Domantas Sabonis",
       "Kings",
-      12.75
+      13
      ]
     ]
    },
@@ -8101,7 +8088,7 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      8.888889
+      8.928572
      ],
      [
       "Davion Mitchell",
@@ -8109,9 +8096,9 @@ window.DATOS = {
       8.884615
      ],
      [
-      "Nikola Jokic",
-      "Nuggets",
-      8.8
+      "Josh Giddey",
+      "Bulls",
+      8.84
      ]
     ]
    },
@@ -8128,7 +8115,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.3076923
+      2.2962964
      ],
      [
       "Cooper Flagg",
@@ -8145,12 +8132,12 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      3.6923077
+      3.7407408
      ],
      [
       "Walker Kessler",
       "Lakers",
-      2.2
+      2.1923077
      ],
      [
       "Donovan Clingan",
@@ -8165,19 +8152,19 @@ window.DATOS = {
     "dec": 1,
     "top": [
      [
-      "Stephen Curry",
-      "Warriors",
-      4.928571
-     ],
-     [
       "Luka Doncic",
       "Lakers",
-      4.7272725
+      4.7826085
+     ],
+     [
+      "Stephen Curry",
+      "Warriors",
+      4.733333
      ],
      [
       "Desmond Bane",
       "Magic",
-      4.25
+      4.16
      ]
     ]
    }

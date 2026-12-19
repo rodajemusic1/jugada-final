@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T12:58:37.348Z",
+ "actualizado": "2026-12-19T13:50:01.595Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,8 +8,18 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/segunda/sabadell-las-palmas-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T12:56:30.000Z",
+   "fecha": "2026-12-19T13:46:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LQ2FUGL6FFGDTKOHUZA7W6CKDY.jpeg?auth=a3ce70381c7bc8f3ae1eba1a4ed2747ddc907f6e286c4fa5a8f1db58673976d7",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/primera/sevilla-racing-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T13:45:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SW5NI7MVL5ME7ISLFH5AYRRQXQ.jpg?auth=493f1de2a8e26090862c8730cebaac98f09a338ecaee278697612e2c8e4e9368",
    "calor": 7.5
   },
   {
@@ -18,10 +28,9 @@ window.DATOS = {
    "resumen": "El Barcelona de Hansi Flick recibe en el Camp Nou a la Real Sociedad de Matarazzo (21:00).",
    "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T12:46:01.000Z",
+   "fecha": "2026-12-19T13:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBK5FVZCCBE65PGXQ4A5FWBOIA.jpg?auth=b6e9712a7bad8a4d471be69f5e34a3a4e4978ae8d96c918c1d8dad72f30f90fa",
-   "calor": 11.4,
-   "medios": 2
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -29,29 +38,19 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/masdeporte/polideportivo/jimbee-cartagena-palma-futsal-hoy-en-directo-partido-de-la-liga-prime-futsal-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-19T12:45:43.000Z",
+   "fecha": "2026-12-19T12:58:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P2TM2KAXMRCQBLM2H2W6PN3IGI.jpg?auth=403a5b8471ef292f01f447c7618088d095f414409d5062926f6a024dbae1012c",
-   "calor": 7.4
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
-   "titulo": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/primera/sevilla-racing-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T12:45:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N4CPWSQT2NDOZP27PDINGI57EU.jpg?auth=6412b7f4fca60e44561d4f1af27597d273951f4a59f49cc1e5337fa0f134b19d",
-   "calor": 7.4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney amenaza con noquear a Paro tras polémica por pruebas antidopaje",
-   "resumen": "Haney aseguró que los cuestionamientos del australiano aumentaron sus deseos de noquearlo en el combate de unificación del peso welter",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17652668/devin-haney-liam-paro-polemica-antidopaje",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T12:44:44.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "titulo": "Whitecaps logran primera corona en MLS al vencer a Revolution con gol de Laborda",
+   "resumen": "Ante un lleno total de 54.620 aficionados en BC Place, los Whitecaps se convirtieron en apenas el segundo club canadiense en ganar el título, después de Toronto en 2017.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/whitecaps-logran-primera-corona-mls-vencer-revolution-gol-laborda_934324.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T12:56:43.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b267eb040a7d.webp",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -61,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:42:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QJLM2XOGLFI6ZGZS5O3M2H7JEE.jpg?auth=98257159894f4dd4c49dca46e9da849fd930df58c2346b8e1afa8b9451345936",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -71,48 +70,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T12:39:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACW6OYX6AJDKNCHPBOR5IFVSHI.JPG?auth=3fdcf8e226a60caae9568c1ea456f4c0607902ba56c10cbbbc9b3160912d9df8&smart=true&width=2986&height=2053",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mourinho muestra su \"cariño\" a Endrick, quien pidió salir del Real Madrid",
-   "resumen": "Luego de declarar públicamente su deseo de salir, Endrick recibió un cariñoso abrazo de Mourinho en la cena navideña del Real Madrid.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17654586/real-madrid-mourinho-endrick-polemica-salida-cena",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T12:38:36.000Z",
-   "imagen": null,
-   "calor": 9.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
-   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T12:37:30.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rebeca Landa, convocada a preselección de flag football",
-   "resumen": "La jugadora y comentarista de ESPN destaca en la convocatoria de la Federación Mexicana de Futbol Americano para las preselecciones nacionales",
-   "enlace": "https://espndeportes.espn.com/otros-deportes/nota/_/id/17655484/flag-football-mexico-fmfa-rebeca-landa-preseleccion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T12:37:30.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T12:37:30.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -122,17 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:36:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCGZUKMPIJJUZM6KXBCU2R3RFU.jpg?auth=66954a84747be7357ff44ada4a36f141e9b2952f8f2bb22470e86ea023a3d7ec",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los dos obstáculos del Barcelona para fichar a Haaland en un futuro",
-   "resumen": "Únete a ESPN para estar al día de las últimas noticias y rumores sobre fichajes de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17654435/barcelona-fichar-haaland-obstaculos-futuro-man-city",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T12:35:27.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -141,8 +89,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261219/raptors-vencen-warriors-30-quickley-canasta-barrett_934322.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b2679da45eb6.webp",
-   "calor": 9.3
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
+   "calor": 8.9
   },
   {
    "deporte": "futbol",
@@ -152,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T12:00:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YAJETK7YUFEI5OHHW5JQYMWC4E.jpg?auth=8758247e502b2079dcfd52fcf94f48d7a155ef846182c69a9d390f7e1343b070",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -162,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:55:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PRLA7O4SARMZZL3QYA6UREW43A.jpg?auth=8082810213163bd5044e312dab42a49418cd34c5fc1d5e0219534f75f38bf821",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -172,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:33:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MU5SAVQRHBOY7NPYT4DLKHWQUU.jpg?auth=719950349b6e242db6ec0f388d4afd10e46895228000cd17a7dedf743764abb9",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -182,7 +130,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:18:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SVAC4RJRJVD7NEAQGP6O5SJ7C4.jpg?auth=47d2468253530d15e49d4f2004db782de55f7fb464152f8ef6a4599728e5ec76",
-   "calor": 6.7
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Espí, Endrick y una secuencia que va a llamar poderosamente la atención al madridismo: vean...",
+   "resumen": "El delantero del Real Madrid se preocupó durante el entrenamiento por animar a su amigo y competencia en la posición de ‘9′ del equipo tras las últimas palabras de Mourinho cerrándole la puerta a su…",
+   "enlace": "https://as.com/futbol/videos/va-a-llamar-la-atencion-al-madridismo-espi-consolando-a-endrick-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T11:17:57.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251382_095944_still.0000001.jpg",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -192,8 +150,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T11:17:09.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/ACOW3BIFKNM2LOFQCYQC5CMQGA.jpg",
-   "calor": 10.7,
-   "medios": 2
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Objetivo: secuestrar a Di Stéfano",
+   "resumen": "En agosto de 1963, la gira del Real Madrid por Venezuela quedó marcada por el secuestro del hispanoargentino a manos de un grupo guerrillero local.",
+   "enlace": "https://as.com/futbol/reportajes/objetivo-secuestrar-a-di-stefano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T10:53:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R36RWOIADRBFFBY6MKBVYJWE5Y.png?auth=327e30ab1980d4390ff33e9c418e35dacad97ef1ad0bcda572d233e79b02b1b9",
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T07:13:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T05:46:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:23:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T04:22:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -243,7 +210,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +220,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:54:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 13,
+   "calor": 12.5,
    "medios": 3
   },
   {
@@ -264,7 +231,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "boxeo",
@@ -274,7 +241,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -356,8 +323,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -452,16 +419,6 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
    "enlace": "https://www.infobae.com/deportes/2026/12/18/los-detalles-del-primer-boca-river-en-un-parense-de-manos-renzo-pantich-joaco-lopez-y-las-comparaciones-con-ponzio-y-enner-valencia/",
@@ -509,8 +466,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/lidom-cuatro-equipos-y-3-boletos-en-ultima-fase-de-la-regular-12205969-focus-0.15-min0.28-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -534,23 +490,23 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
-   "titulo": "MLB y jugadores terminan año sin acuerdo",
-   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:51:44.000Z",
-   "imagen": null,
-   "calor": -6
+   "titulo": "¿Quién tiene la ventaja?",
+   "resumen": "Cinco juegos quedan para el final de la serie regular del torneo Lidom 2026-27. En esas cinco fechas, que serán celebradas en forma corrida,",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/ventaja_934209.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T01:09:10.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
-   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
-   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T01:21:58.000Z",
-   "imagen": null,
-   "calor": -6
+   "titulo": "La batalla que va perdiendo la MLB",
+   "resumen": "Desde la oficina de la MLB en Manhattan se puede mirar con impotencia cómo en dos décadas la NBA no paró de crecer como una bola de nieve en ingresos y en la campaña 2025-2026 la dejó detrás. Para…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/la-batalla-que-va-perdiendo-la-mlb/3752902",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -4139,69 +4095,20 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882771",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-12T13:00Z",
-   "titulo": "El Levante y el Alavés empatan 3-3",
-   "entradilla": "El Levante y el Alavés empataron 3-3 el sábado 12 de diciembre en Estadi Ciutat de València, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 5, un gol de Petar Ratkov abrió el marcador para el Levante (1-0). Al minuto 18, un gol de Petar Ratkov amplió la ventaja del Levante (2-0). Al minuto 51, un cabezazo de Petar Ratkov aumentó la cuenta (3-0).",
-    "Al minuto 56, un gol de Toni Martínez acortó distancias para el Alavés (3-1). Al minuto 64, un penalti transformado por Toni Martínez acortó distancias para el Alavés (3-2). Al minuto 90+12, un penalti transformado por Toni Martínez puso el empate para el Alavés (3-3).",
-    "Antonio Sivera vio la tarjeta roja al minuto 90+3 y dejó al Alavés con uno menos.",
-    "El Alavés tuvo el 57% de la posesión y remató 9 veces (4 a puerta), frente a 15 remates (5 a puerta) del Levante."
-   ],
-   "marcador": {
-    "visita": "Alavés",
-    "vc": 3,
-    "local": "Levante",
-    "lc": 3
-   },
-   "goles": [
-    {
-     "min": "5'",
-     "jugador": "Petar Ratkov",
-     "equipo": "Levante",
-     "tipo": ""
-    },
-    {
-     "min": "18'",
-     "jugador": "Petar Ratkov",
-     "equipo": "Levante",
-     "tipo": ""
-    },
-    {
-     "min": "51'",
-     "jugador": "Petar Ratkov",
-     "equipo": "Levante",
-     "tipo": ""
-    },
-    {
-     "min": "56'",
-     "jugador": "Toni Martínez",
-     "equipo": "Alavés",
-     "tipo": ""
-    },
-    {
-     "min": "64'",
-     "jugador": "Toni Martínez",
-     "equipo": "Alavés",
-     "tipo": "pen."
-    },
-    {
-     "min": "90'+12'",
-     "jugador": "Toni Martínez",
-     "equipo": "Alavés",
-     "tipo": "pen."
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T13:00Z",
+   "local": "Sevilla",
+   "visita": "Racing",
+   "lc": 2,
+   "vc": 0,
+   "vivo": true,
+   "estado": "45'+3'"
+  },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
@@ -4399,16 +4306,6 @@ window.DATOS = {
    "vc": 6,
    "estado": "Final",
    "cid": "c-lidom-851494"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T13:00Z",
-   "local": "Sevilla",
-   "visita": "Racing",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 a. m."
   },
   {
    "deporte": "futbol",

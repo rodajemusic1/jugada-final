@@ -1,7 +1,98 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T03:53:53.299Z",
+ "actualizado": "2026-12-19T04:52:10.089Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Vancouver logra su primera MLS Cup y New England pierde su sexta final",
+   "resumen": "El uruguayo Mathías Laborda marcó el gol que le dio el primer título a Vancouver en la MLS Cup",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17656616/vancouver-whitecaps-campeon-mls-new-england",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T04:41:53.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Una final por la Copa",
+   "resumen": "Dos clásicos sin apenas margen de error afrontan un partido crítico en el Carpena, donde una derrota puede dejarles prácticamente sin opciones de estar en Valencia.",
+   "enlace": "https://as.com/baloncesto/una-final-por-la-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T04:23:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Se busca al campeón de la NBA",
+   "resumen": "Unos Knicks sin jerarquía perdieron por segunda vez este mes contra los Wizards, que no tenían a Anthony Davis. Mike Brown, muy crítico con su quinteto titular.",
+   "enlace": "https://as.com/baloncesto/nba/se-busca-al-campeon-de-la-nba-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-19T04:22:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
+   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T04:16:19.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rebeca Landa, convocada a preselección de flag football",
+   "resumen": "La jugadora y comentarista de ESPN destaca en la convocatoria de la Federación Mexicana de Futbol Americano para las preselecciones nacionales",
+   "enlace": "https://espndeportes.espn.com/otros-deportes/nota/_/id/17655484/flag-football-mexico-fmfa-rebeca-landa-preseleccion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T04:16:19.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T04:16:19.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rayadas vs América: El aporte a selección que da la final",
+   "resumen": "Para Roberto Medina, la Liga MX Femenil le da un plus a la Selección Mexicana y en la final habrá varias convocadas.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17524448/rayadas-vs-america-aporte-seleccion-mexicana-roberto-medina",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-19T04:11:31.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Guzmán HR, Leones ganan y quedan solos en segundo",
+   "resumen": "Jonathan Guzmán fue el héroe del partido tras conectar un cuadrangular de tres carreras. El Escogido venció a las Estrellas 10-8.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261219/guzman-hr-leones-ganan-quedan-solos-segundo_934320.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T04:00:01.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
+   "calor": 9.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Karl Towns anota 23 puntos y atrapa 15 rebotes en el fracaso de los Knicks ante los Wizards",
+   "resumen": "Pese a la actuación del dominicano los actuales monarcas cayeron vencidos 108 por 105",
+   "enlace": "https://listindiario.com/el-deporte/20261218/karl-towns-anota-23-puntos-atrapa-15-rebotes-fracaso-knicks-wizards_934319.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-19T03:54:44.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
+   "calor": 17,
+   "medios": 3
+  },
   {
    "deporte": "beisbol",
    "titulo": "Ezequiel Durán se va de 4-3 y contribuye al éxito de las Aguilas, equipo que asume el cuarto puesto",
@@ -10,17 +101,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T03:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": 9.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rayadas vs América: El aporte a selección que da la final",
-   "resumen": "Para Roberto Medina, la Liga MX Femenil le da un plus a la Selección Mexicana y en la final habrá varias convocadas.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17524448/rayadas-vs-america-aporte-seleccion-mexicana-roberto-medina",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T03:24:08.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "calor": 8.8
   },
   {
    "deporte": "futbol",
@@ -30,7 +111,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-19T01:30:03.000Z",
    "imagen": null,
-   "calor": 16.8,
+   "calor": 16.3,
    "medios": 4
   },
   {
@@ -41,7 +122,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -51,49 +132,18 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-19T00:43:29.000Z",
    "imagen": null,
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Lamine Yamal volvería para el derbi vs. Espanyol",
-   "resumen": "El técnico del Barça dijo que espera a Lamine para el derbi en enero, calificó como \"increíble\" lo que va de temporada y quiere todos los títulos en 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653743/barcelona-hansi-flick-regreso-lamine-yamal-objetivos-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rebeca Landa, convocada a preselección de flag football",
-   "resumen": "La jugadora y comentarista de ESPN destaca en la convocatoria de la Federación Mexicana de Futbol Americano para las preselecciones nacionales",
-   "enlace": "https://espndeportes.espn.com/otros-deportes/nota/_/id/17655484/flag-football-mexico-fmfa-rebeca-landa-preseleccion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tebas pide se venda cerveza en partidos de LaLiga",
-   "resumen": "La venta de alcohol en los estadios españoles está prohibida, a diferencia de lo que ocurre en otros campeonatos europeos.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17653502/laliga-javier-tebas-pide-venda-cerveza",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 8.3,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Presentan solicitud de bancarrota vs. Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-19T00:27:19.000Z",
-   "imagen": null,
-   "calor": 4.3
+   "deporte": "beisbol",
+   "titulo": "El Escogido se coloca a un empujón del round robin",
+   "resumen": "Los Leones pusieron un pie en el round robin la noche del viernes con su victoria 10-8 sobre las Estrellas Orientales en el estadio Quisqueya Juan Marichal , gracias a un rally de tres anotaciones en…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin/3753957",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-19T00:11:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -103,7 +153,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T00:07:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/V5BQ4GJQ5ZGPDLKS5NQFQ2CRU4.jpg?auth=c4d09d9a1f55c2647a0fd813abe2a49de651985025cd41986878a37a5042cc5c",
-   "calor": 5.6
+   "calor": 5.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Encarnación y Pujols ingresan al Salón de la Fama del Béisbol Latino",
+   "resumen": "Grandes emociones se vivieron la noche del viernes en el Centro de Bellas Artes de Caguas , el cual sirvió de escenario del XIII Ceremonial de Exaltación del Salón de la Fama del Béisbol Latino , en…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino/3753956",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T23:54:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -113,7 +173,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -123,7 +183,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T23:35:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RNMSR5BZOZE5BP5HUHQLJ3SWOY.jpg?auth=d78ee018b06f3060710be45be43f11944f5042593d45fa22ded6708fb19551e5&smart=true&width=1920&height=1081",
-   "calor": 5.3
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -133,7 +193,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:09:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/luis-pena-vuelve-a-ganarle-al-licey--aguilas-siguen-firmes-e4ef8538-focus-0.12-0.6-400-300.jpg",
-   "calor": 15.1,
+   "calor": 14.6,
    "medios": 3
   },
   {
@@ -144,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:43:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -154,7 +214,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:23:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b229911e3.r_d.408-211-0.jpeg",
-   "calor": 12.7,
+   "calor": 12.3,
    "medios": 3
   },
   {
@@ -165,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T22:18:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7WRUN3D3V5HUHD75TFCD4DJ4BM.png?auth=525638d3e02041ee6a71e6a191ea788a11e72cc3bbb1d3998806907c8cc92588&smart=true&width=1280&height=720",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -175,7 +235,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T22:15:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -185,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T22:07:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KP5FM7567JHZBGVWWNSSJDDAFQ.jpg?auth=c0668897504e47f8d9782622e5a934f4ebc510e50b3bb5466ae1e43174292cbb",
-   "calor": 16.6,
+   "calor": 16.1,
    "medios": 4
   },
   {
@@ -196,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BVMWUNNGZBEJFJ5HGM2XRLXMME.jpg?auth=ceaebe0c67d8a49487266c6969d80abb641452b7f5784415241a90430ac42664",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -206,7 +266,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/33H5TSBVEJJS3NN6KBXEFG3TA4.jpg?auth=e085a73ea46e7081e0b19703fe2026faa0acb5e75ccbd2131e92faee031a66b5",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -216,7 +276,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:49:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IQX4EOKWTBNHXIVY5A5A63H7TU.jpg?auth=627d293cd939b36e71baa62b70013477fc6448ea5502ad153bb678ccca6b4b9d",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -226,7 +286,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T21:46:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/afp202206041401004524v1highresnewyorkmetsvlosangelesdodgers-f2b946e3-focus-0-0-400-300.jpg",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -236,7 +296,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:34:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I7QKKFNT6ZASHA64GF2W2XP5SM.jpeg?auth=bf4e3456359046f6d148fa2b075e2365ca14b2ef63cfb43619a75e2c3dcaf722",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -246,7 +306,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T21:32:32.000Z",
    "imagen": null,
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "futbol",
@@ -256,7 +316,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:30:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/23QXE3DQRZMWFGVCCDW4KIX5LA.jpg?auth=1638c434e1e94ac33e9c9f4c4a041a21c74e1e8072bf8b093cbfb838604cec1e",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -266,7 +326,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:27:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDTBHEWRFBDPVHARDFE53XZEOE.jpg?auth=3e4f20c2acea3f915da0ed5493b98bb23af29ca77ecb53bd957caa30b8a4cf45",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -276,7 +336,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T21:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYEGHOFTE5KENBTC4NGCZY4M44.jpg?auth=5a76319089273c8d5bf9b17f877d4699a03d3c7660693837765a175b32cb7221",
-   "calor": 8.1,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -287,17 +347,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T20:46:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QKW5E4LXC5N7PJ5277MUYGMO4Q.jpg?auth=ef3f68d4095395188d27e1482922f52212be1c454a5cb97ca09e9c5cb60d86e1",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
    "titulo": "Desolación con Haliburton",
-   "resumen": "El base de los Pacers estará fuera de juego indefinidamente por una recaída en la distensión del isquiotibial izquierdo. Una noticia devastadora para unos Pacers que son un quiero y no puedo.",
+   "resumen": "El base estará fuera de juego indefinidamente por una recaída en la distensión del isquiotibial izquierdo. Una noticia devastadora para Indiana Pacers.",
    "enlace": "https://as.com/baloncesto/desolacion-con-tyrese-haliburton-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-18T20:18:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X72NDXC2BFLZRPI2DWYU5VTP2A.jpg?auth=daf010ea317a2dde58c097ba01488302170b3ef98df91d39dc52a9776a719ed7",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -307,7 +367,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7HWPCK22JM2NBNNLYBJRQWSW4.jpg?auth=6856f1286b945abb3b568222bce691eb350733642b9516bb2dfce95260dd47b2",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -317,7 +377,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-18T19:26:09.000Z",
    "imagen": "https://www.youtube.com/watch?v=q_AxhXZdsRU",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "boxeo",
@@ -327,7 +387,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T19:06:03.000Z",
    "imagen": null,
-   "calor": 1.6
+   "calor": 1.1
   },
   {
    "deporte": "boxeo",
@@ -337,7 +397,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-18T18:30:30.000Z",
    "imagen": null,
-   "calor": 1.3
+   "calor": 0.8
   },
   {
    "deporte": "baloncesto",
@@ -347,7 +407,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T17:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/18/duarte-anota-13-para-el-baskonia-que-tumba-a-paris-en-la-euroliga-0e590012-focus-0-0-400-300.jpg",
-   "calor": 6.3,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -358,7 +418,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -369,7 +429,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:07:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -403,26 +463,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Juanma Rodríguez: el culebrón del pívot, paciencia con Nedovic y un Unicaja de 17 jugadores",
-   "resumen": "El director deportivo reconoce que hubo varias operaciones frustradas antes de fichar a Tobey y no contempla salidas: “Nos gustaría mantener este roster largo hasta el final”.",
-   "enlace": "https://as.com/baloncesto/juanma-rodriguez-el-culebron-del-pivot-paciencia-con-nedovic-y-un-unicaja-de-17-jugadores-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:55:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5KAHH4C4PFFJVNMOGYPSM4WCAI.jpg?auth=1acce6745988fda2264055c9e095b0b4456f7da9ae1f83a2b8b778b643bfdc07",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Kaunas abre una grieta inesperada",
-   "resumen": "La NBA tienta al Zalgiris, que hasta ahora había defendido con firmeza, por que era lo mejor para sus intereses, el plan de la Euroliga. Motiejunas, un perfil clave.",
-   "enlace": "https://as.com/baloncesto/euroliga/kaunas-abre-una-grieta-inesperada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T11:53:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F7NGAT2LL5O6PJEI6W4MDR4QOU.jpg?auth=68614d13a7f95661079b7d9e84feced2a726da26acc97dc83225f940760b3cf2",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "En vivo: Pesaje oficial de los competidores de la CFL",
    "resumen": "Antes de que suene la campana , acompáñanos a ver quiénes dan el peso para la cartelera que reunirá boxeo y artes marciales mixtas (MMA) en una misma noche. La liga debuta este sábado 19 de diciembre…",
@@ -430,17 +470,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T10:33:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/18/la-continental-fight-league-debuta-en-santo-domingo-44603d68-focus-0-0-400-300.png",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Kawhi Leonard, del misterio al quirófano",
-   "resumen": "Otra operación de rodilla para el alero, que solo ha jugado 52 minutos, por ahora, en su segunda etapa en unos Raptors que se enfrentan ahora a una situación muy delicada.",
-   "enlace": "https://as.com/baloncesto/nba/kawhi-leonard-del-misterio-al-quirofano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-18T09:34:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVKAFEIIV5AWVB4GBOYGRGHHBE.jpg?auth=a507d2d6521ee9ffec5945c3bcf6466b4940626c65ab9003dfa73716b04c1cb2",
    "calor": 5.5,
    "medios": 2
   },
@@ -514,36 +543,6 @@ window.DATOS = {
    "fecha": "2026-12-18T01:09:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/17/6b248757f148e.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "La batalla que va perdiendo la MLB",
-   "resumen": "Desde la oficina de la MLB en Manhattan se puede mirar con impotencia cómo en dos décadas la NBA no paró de crecer como una bola de nieve en ingresos y en la campaña 2025-2026 la dejó detrás. Para…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/18/la-batalla-que-va-perdiendo-la-mlb/3752902",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/la-batalla-que-va-perdiendo-la-mlb-a0b5a1cf-focus-0-0-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Marco Hernández necesita 17 apariciones para ganar título de bateo",
-   "resumen": "Marco Hernández batea para .366 y aparece como la única amenaza real a Ronny Simón ( .346 ) en la lucha por el liderato de bateo de la Lidom . Sin embargo, el jugador del cuadro de los Leones del…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo/3752955",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/marco-hernandez-necesita-17-apariciones-para-ganar-titulo-de-bateo-0fcf0e55-focus-0.08-0.61-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Melky Cabrera gastó más de tres millones en bicicletas",
-   "resumen": "El exjugador de Grandes Ligas invirtió más de 50 mil dólares en esta disciplina con el fin de preservar su salud.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261217/melky-cabrera-gasto-mas-tres-millones-bicicletas_934203.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-18T00:41:21.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248046b865d.r_d.573-363-0.jpeg",
-   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -1404,7 +1403,8 @@ window.DATOS = {
     "Jonrón de Jonathan Guzmán impulsa a los Leones del Escogido sobre las Estrellas Orientales. Jonathan Guzmán se fue de 4-1 con un jonrón y dos impulsadas. También destacaron Victor Robles (2-2, un triple, dos impulsadas) y Marco Hernández (5-1, un doble, una impulsada). Los Leones del Escogido conectaron once imparables por 12 de las Estrellas Orientales.",
     "Jonrón de Ezequiel Duran impulsa a las Águilas Cibaeñas sobre los Tigres del Licey. Ezequiel Duran se fue de 4-3 con un jonrón, un doble y dos impulsadas. También destacaron Leody Taveras (4-2, dos impulsadas) y Santiago Espinal (5-2, una impulsada). Las Águilas Cibaeñas conectaron doce imparables por 9 de los Tigres del Licey.",
     "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .357; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .357; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14.",
+    "Próximos juegos: Toros del Este en casa de Estrellas Orientales (7:00 p. m.); Águilas Cibaeñas en casa de Gigantes del Cibao (7:00 p. m.); Tigres del Licey en casa de Leones del Escogido (7:00 p. m.)."
    ],
    "tabla": {
     "cabeceras": [
@@ -4360,39 +4360,6 @@ window.DATOS = {
    "cid": "c-lidom-851534"
   },
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-18T02:00Z",
-   "local": "Nuggets",
-   "visita": "Hawks",
-   "lc": 115,
-   "vc": 122,
-   "estado": "Final",
-   "cid": "c-nba-401910132"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-18T00:00Z",
-   "local": "Pacers",
-   "visita": "Trail Blazers",
-   "lc": 100,
-   "vc": 108,
-   "estado": "Final",
-   "cid": "c-nba-401910130"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-18T00:00Z",
-   "local": "76ers",
-   "visita": "Mavericks",
-   "lc": 111,
-   "vc": 108,
-   "estado": "Final",
-   "cid": "c-nba-401910131"
-  },
-  {
    "deporte": "beisbol",
    "liga": "LIDOM",
    "fecha": "2026-12-16T23:30:00Z",
@@ -4426,37 +4393,114 @@ window.DATOS = {
    "cid": "c-lidom-851494"
   },
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-15T23:30:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Estrellas Orientales",
-   "lc": 1,
-   "vc": 4,
-   "estado": "Final",
-   "cid": "c-lidom-851533"
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T13:00Z",
+   "local": "Sevilla",
+   "visita": "Racing",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 a. m."
+  },
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T15:15Z",
+   "local": "Valencia",
+   "visita": "Espanyol",
+   "lc": null,
+   "vc": null,
+   "estado": "11:15 a. m."
+  },
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T17:30Z",
+   "local": "Osasuna",
+   "visita": "Villarreal",
+   "lc": null,
+   "vc": null,
+   "estado": "1:30 p. m."
+  },
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-19T20:00Z",
+   "local": "Barcelona",
+   "visita": "Real Sociedad",
+   "lc": null,
+   "vc": null,
+   "estado": "4:00 p. m."
   },
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
-   "fecha": "2026-12-15T23:30:00Z",
-   "local": "Toros del Este",
-   "visita": "Tigres del Licey",
-   "lc": 2,
-   "vc": 8,
-   "estado": "Final",
-   "cid": "c-lidom-851417"
+   "fecha": "2026-12-19T23:00:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Toros del Este",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
   },
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
-   "fecha": "2026-12-15T23:15:00Z",
+   "fecha": "2026-12-19T23:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Águilas Cibaeñas",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-19T23:00:00Z",
    "local": "Leones del Escogido",
-   "visita": "Gigantes del Cibao",
-   "lc": 7,
-   "vc": 2,
-   "estado": "Final",
-   "cid": "c-lidom-851472"
+   "visita": "Tigres del Licey",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-19T23:00Z",
+   "local": "Hornets",
+   "visita": "Trail Blazers",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T00:00Z",
+   "local": "Hawks",
+   "visita": "Magic",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T01:00Z",
+   "local": "Mavericks",
+   "visita": "Bulls",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T02:00Z",
+   "local": "Nuggets",
+   "visita": "Lakers",
+   "lc": null,
+   "vc": null,
+   "estado": "10:00 p. m."
   }
  ],
  "posiciones": {

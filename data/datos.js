@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T04:52:24.357Z",
+ "actualizado": "2026-12-20T05:47:04.315Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VAS3V5JD2BEWDJPA7LODGWZTXM.JPG?auth=b0a5188c474d5f830294ea61a0aa6fbfa4ef18a2f204375782fa594968d1677f&smart=true&width=4600&height=3000",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7D4FGOZIM5CDRCP5G6RIY2HZPA.jpg?auth=14e912a15b9bb50ea61fdba5effb86e9c84f6ed9d48b0cd7d76fc3c328078a24&smart=true&width=1920&height=1080",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "beisbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -41,7 +41,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -52,7 +52,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:01:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "beisbol",
@@ -62,7 +62,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T02:54:07.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2742ef689cc.r_d.626-381-0.jpeg",
-   "calor": 12.5,
+   "calor": 12.1,
    "medios": 2
   },
   {
@@ -73,7 +73,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:06:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FD3CR5I3JZHMFHWWAFTG3CZJYQ.png?auth=48e41e778b3aa6f32fc72542f0f5f81ef3ea0160c1e44f811fa8ee8a502ee3a8&smart=true&width=2752&height=1536",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -83,7 +83,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:03:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OETRWVVEHBABRDL3UC3YDQGEX4.JPG?auth=85a832c887b4cc973d055d32a7f56f4ed984b1cd42f2ab1992523b24629302dc&smart=true&width=3375&height=1898",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -93,7 +93,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T00:57:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7V3MU4NDUNFJBKRPSRUTIWNLHE.JPG?auth=f66ae31c9ea0be6c34b2a8c67829d9de2200735051bafe5b785a9bd4ae39974c&smart=true&width=2253&height=1267",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -103,7 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T00:02:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EIQR7VKX7RCVJMY4QSFB6LTLA4.jpg?auth=43264e3550cb75ab140b49f8c0311011513d1f1fcbcc529974cabcbca7eec4b7&smart=true&width=1920&height=1080",
-   "calor": 9.1,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -114,7 +114,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:55:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QNCIQZSHYZBQZACMOVWE2YBYZ4.jpg?auth=48a28ad59fb8f75972991afcaa5ebf689f1db3e3cbf278e19ccc3f2bc328ea83&smart=true&width=2048&height=1152",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -124,7 +124,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-aguilas-vencen-a-gigantes-en-el-debut-de-perdomo-f028b54c-focus-0.08-0.51-400-300.jpg",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -134,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:35:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V47ITCPKBRD5DA7VCGEAQZUHKQ.JPG?auth=f6739614e495aa7d434d5c8af70a2c251c96b761b37fc90e666a817025623b1c&smart=true&width=4381&height=3080",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -144,7 +144,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:25:42.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OITJ2T7YURE5XOIO7QEG7YCUPU.png?auth=1886699d0c0ff8616a2643be24cce28ae2b9270beb389d1744b60b832db762f2&smart=true&width=3042&height=1711",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -154,7 +154,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-toros-vencen-a-estrellas-y-se-quedan-con-la-serie-de-la-cana-b69a7130-focus-0.1-0.46-400-300.jpg",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -165,7 +165,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-escogido-vence-al-licey-y-asegura-su-boleto-al-round-robin-c6d43eb9-focus-0.03-0.48-400-300.jpg",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -176,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T23:03:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RGXYNPCO7RIQPOS3ETXX7YNXDA.jpg?auth=3cfcee6aa13134e858583312cba8590f3455104129b1463bb99059ec8bd26369",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -186,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:59:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/77UDCK4JCBJSBHPP6V7PQ4B2YQ.jpg?auth=b390e50fdbbfd990f4b1ee782a71e087e8cd51baa6535a5b25d49f55c67abdd0",
-   "calor": 8.6,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -197,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:48:47.000Z",
    "imagen": null,
-   "calor": 7,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -208,7 +208,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PY6NZFA2KBEUFDYM4IJ2HMMVYY.jfif?auth=e4c88e26ae53b566bea26c6848d40251ad49ed1207275757de5387471a0386c2",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -218,7 +218,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:29:35.000Z",
    "imagen": null,
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "futbol",
@@ -228,7 +228,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:20:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b270317f1843.webp",
-   "calor": 8.2,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -239,7 +239,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 16.2,
+   "calor": 15.7,
    "medios": 4
   },
   {
@@ -250,7 +250,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:05:14.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -260,7 +260,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "boxeo",
@@ -270,7 +270,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 7.4,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -281,7 +281,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 3.3
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -291,7 +291,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -301,7 +301,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:03:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -311,7 +311,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T17:51:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 14,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -322,7 +322,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -332,7 +332,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -528,7 +528,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-18T23:43:31.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",

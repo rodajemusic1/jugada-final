@@ -1,16 +1,56 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T07:05:30.357Z",
+ "actualizado": "2026-12-20T07:57:30.227Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Joan García quiere jugar el derbi con una máscara transparente",
+   "resumen": "El meta, tras su encontronazo fortuito con Cubarsí, fue trasladado al hospital, donde confirmaron una fractura de los huesos propios de la nariz. Necesitará una protección facial personalizada para…",
+   "enlace": "https://as.com/futbol/joan-garcia-quiere-jugar-el-derbi-con-una-mascara-transparente-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T07:54:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CFZZSX5XPNFMZJ6B6ROAD63E2A.jpg?auth=01684c5b8bab569c899d4712027e46f7870c82bea4dc6034d0f0a9883a9d1a23",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El escándalo de Trent y los Bucks acaba con sanción de la NBA",
+   "resumen": "Gary Trent es el epicentro de un contrato que la NBA ha considerado que va contra sus reglas de igualdad salarial. Sanción a todas las partes y bochorno para los implicados.",
+   "enlace": "https://as.com/baloncesto/nba/el-escandalo-de-trent-y-los-bucks-acaba-con-sancion-de-la-nba-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T07:28:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CLDYEO3N4JKOLEWHJ6WMMMBHZY.jpg?auth=f43a6384417bdd6035d381d1dc312041e6f247cee50f6bcc0d117c50be0fea5b",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cafú a Endrick: “Si hubiera un club como el Milan...”",
+   "resumen": "La leyenda de Brasil, Cafú, habló sobre la situación que está viviendo Endrick en el Real Madrid.",
+   "enlace": "https://as.com/futbol/primera/cafu-a-endrick-si-hubiera-un-club-como-el-milan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T07:28:05.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251380_094532_still.0000001.jpg",
+   "calor": 7.3
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 20 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-20/",
    "fuente": "AS",
-   "fecha": "2026-12-20T06:53:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J7PQQYKTWVCN7ITG6JRALSEED4.jpg?auth=61d3a2031dd5b08ee25d72e69b54da23a3cb1fc3c4ba572a9d3510207b54032e",
-   "calor": 7.4
+   "fecha": "2026-12-20T07:14:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NM4MHYZT5JGHFKVV6GB7ML6FIU.jpg?auth=86a8dc3289bcfe5af81c6c14dc035499a509e73cd46dfd8fe4f780536dea69f7",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arnau, la luz en Vigo",
+   "resumen": "El goleador será titular en Liga tras su exhibición en la Copa. De nuevo en Galicia, ante el Celta formará pareja con Jonathan David.",
+   "enlace": "https://as.com/futbol/primera/arnau-la-luz-en-vigo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T07:14:09.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -20,17 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T06:35:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOI46RTVFZFSNBWEJDYJQI4B24.jpg?auth=7897576e91908c8ed296305f8f5cb79160a1be821c0a7000508692e36bfcdbd7&smart=true&width=2048&height=1387",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cafú a Endrick: “Si hubiera un club como el Milan...”",
-   "resumen": "La leyenda de Brasil, Cafú, habló sobre la situación que está viviendo Endrick en el Real Madrid.",
-   "enlace": "https://as.com/futbol/primera/cafu-a-endrick-si-hubiera-un-club-como-el-milan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T06:33:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:24:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G2P2BPG2ZRJANBUUZS3CVLALKI.jpg?auth=e8f9795502497781999aadb067fd376ffe61b17d98abd9ec68ef3c97ba1cc54e",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -70,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:12:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PE6HNUBKHZHR7G3SGBOBEOUVP4.jpg?auth=044c5b83e66116ed6c5d02ecc5dbb88e2d9b1795be3fea27283415f356315f93",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -79,8 +109,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/grandeza-sin-doncic-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIUZU7LNBJJ25JSG7Q2QLPEBQM.jpg?auth=0404502a5596288e0df49a822591934c41c68ddb2f133f4a70d250023b275118",
-   "calor": 7
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -90,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:03:42.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251489_210835_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -100,7 +130,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VAS3V5JD2BEWDJPA7LODGWZTXM.JPG?auth=b0a5188c474d5f830294ea61a0aa6fbfa4ef18a2f204375782fa594968d1677f&smart=true&width=4600&height=3000",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -110,7 +140,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7D4FGOZIM5CDRCP5G6RIY2HZPA.jpg?auth=14e912a15b9bb50ea61fdba5effb86e9c84f6ed9d48b0cd7d76fc3c328078a24&smart=true&width=1920&height=1080",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -120,7 +150,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -131,7 +161,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -142,7 +172,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:01:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -152,7 +182,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T02:54:07.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2742ef689cc.r_d.626-381-0.jpeg",
-   "calor": 11.4,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -163,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T01:24:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LUUZGVC4BVC4FIEDMXY3K4VZ64.jpg?auth=14ae1c0cde4516bb001b35a28bffee4200dd8f33baef077f686f1f71ab3ec2d6",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -173,7 +203,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:06:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FD3CR5I3JZHMFHWWAFTG3CZJYQ.png?auth=48e41e778b3aa6f32fc72542f0f5f81ef3ea0160c1e44f811fa8ee8a502ee3a8&smart=true&width=2752&height=1536",
-   "calor": 8.5,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -184,7 +214,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:03:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OETRWVVEHBABRDL3UC3YDQGEX4.JPG?auth=85a832c887b4cc973d055d32a7f56f4ed984b1cd42f2ab1992523b24629302dc&smart=true&width=3375&height=1898",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -195,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T00:57:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7V3MU4NDUNFJBKRPSRUTIWNLHE.JPG?auth=f66ae31c9ea0be6c34b2a8c67829d9de2200735051bafe5b785a9bd4ae39974c&smart=true&width=2253&height=1267",
-   "calor": 8.4,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -206,28 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T00:33:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSHOPIDQCVB4NC2NYZVZUDYABI.jpg?auth=58b3b14f7ec61a97a517f4980008aec926cecbe7adc27c1bb15b63a4316d44e4",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "River, campeón sin piedad",
-   "resumen": "El equipo de Ponzio pasó por encima de Belgrano para llevarse el Trofeo de Campeones y finalizar el año con un nuevo título.",
-   "enlace": "https://as.com/futbol/internacional/river-campeon-sin-piedad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T00:22:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OFWPHI2H6NI4HNZIRAQTC47GOI.jpg?auth=d50ca4a15e49e57507cf778d152071d63ebbb040c410c81d6a8bd04f87a28cd4",
-   "calor": 8.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tercera RFEF Grupo 4: resultados, partidos y clasificación de la jornada 16",
-   "resumen": "Te contamos los resultados, las crónicas y la clasificación de la jornada 16 en el grupo 4 de Tercera RFEF, con los resúmenes de todos los partidos.",
-   "enlace": "https://as.com/futbol/mas_futbol/tercera-rfef-grupo-4-resultados-partidos-y-clasificacion-de-la-jornada-16-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T00:14:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IM67S5FYK5DHFPYSEANV5UXLGM.jpg?auth=fe52cb8b57eeb2d5bd102c47157fde5ea373aeedc0635052e0e1e7d887c4bbec",
-   "calor": 4.1
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -237,7 +246,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-aguilas-vencen-a-gigantes-en-el-debut-de-perdomo-f028b54c-focus-0.08-0.51-400-300.jpg",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -247,7 +256,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-toros-vencen-a-estrellas-y-se-quedan-con-la-serie-de-la-cana-b69a7130-focus-0.1-0.46-400-300.jpg",
-   "calor": 9.7,
+   "calor": 9.2,
    "medios": 2
   },
   {
@@ -258,7 +267,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-escogido-vence-al-licey-y-asegura-su-boleto-al-round-robin-c6d43eb9-focus-0.03-0.48-400-300.jpg",
-   "calor": 9.6,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -269,7 +278,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 15.1,
+   "calor": 14.6,
    "medios": 4
   },
   {
@@ -280,7 +289,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:05:14.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -290,7 +299,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "boxeo",
@@ -300,7 +309,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 6.3,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -311,7 +320,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 2.2
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -321,7 +330,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -447,16 +456,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Una final por la Copa",
-   "resumen": "Dos clásicos sin apenas margen de error afrontan un partido crítico en el Carpena, donde una derrota puede dejarles prácticamente sin opciones de estar en Valencia.",
-   "enlace": "https://as.com/baloncesto/una-final-por-la-copa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T04:23:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQNPVF44HNAIXP4RNLE5OKHKB4.jpg?auth=73a20fd839807549ba4da9ed4b358db61a2cc838335a5c88d00f481bae2ea945",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Guzmán HR, Leones ganan y quedan solos en segundo",
    "resumen": "Jonathan Guzmán fue el héroe del partido tras conectar un cuadrangular de tres carreras. El Escogido venció a las Estrellas 10-8.",
@@ -484,7 +483,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",

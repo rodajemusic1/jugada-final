@@ -1,27 +1,57 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T21:56:47.387Z",
+ "actualizado": "2026-12-20T22:56:37.079Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
-   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "titulo": "Despedida de Carlos Tévez hoy, en vivo: homenaje en La Bombonera con Messi, Vidal, Agüero...",
+   "resumen": "Sigue en vivo online la retransmisión del duelo entre Amigos de Tevez vs Resto del Mundo para despedir al Apache en La Bombonera, en As.com.",
+   "enlace": "https://as.com/futbol/internacional/despedida-de-carlos-tevez-en-vivo-amistoso-en-directo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T21:51:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VKKKV3SWRVNA7HFZPJDJEXAPZ4.jpg?auth=712abe5cb24c2f102ac1d980624b9ee12453f9ee9fef5991c9ad1bc2fa1429c2",
-   "calor": 19.5,
-   "medios": 4
+   "fecha": "2026-12-20T22:45:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/K5B7HR6JDBJXVE7FFRQCHZ6H54.jpg?auth=7f91cf4f39e56bf1bad2761fd58873c70ea29a2c3ebf2cb7b50a8c19609c49aa",
+   "calor": 11.4,
+   "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Castellón - Granada, en directo: LaLiga Hypermotion hoy en vivo",
-   "resumen": "Sigue la retransmisión en directo del Castellón - Granada, partido de la jornada 19 de LaLiga Hypermotion, que se disputa hoy, 20 de diciembre, en Castalia.",
-   "enlace": "https://as.com/futbol/segunda/castellon-granada-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "titulo": "Roncero se rinde a Mbappé con un discurso que tienen que escuchar: lo tiene muy claro",
+   "resumen": "Tomás Roncero es contundente sobre el momento de Mbappé y envía un aviso a navegantes tirando de la hemeroteca para confirmar su tesis. El madridista debe escucharlo y reflexionar.",
+   "enlace": "https://as.com/futbol/videos/roncero-se-rinde-a-mbappe-con-un-discurso-que-tienen-que-escuchar-lo-tiene-muy-claro-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-20T21:50:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSW4E5IGHREJND7QXW3JWBCH5Y.jpeg?auth=040f8e5a0088017db401ed6a970aea183df1d2b1b3ac92222f447dbaad7cf222",
-   "calor": 7.5
+   "fecha": "2026-12-20T22:31:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7YL42Q2UTZECTFZ4WQYSEOBPP4.png?auth=e60ecab544e2408e0172bba2fc3462fa66908daa78f1c39712e264fa90977640",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mourinho: “Perdimos puntos por la mano negra”",
+   "resumen": "El portugués se congratuló por el triunfo en Riazor y por la evolución positiva de su Real Madrid, pero dejó un nuevo recado sobre los arbitrajes recibidos...",
+   "enlace": "https://as.com/futbol/mourinho-perdimos-puntos-por-la-mano-negra-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T22:21:13.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251674_223241_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Castellón, más líder",
+   "resumen": "Los albinegros aprovechan los pinchazos de los rivales y alcanzan los 13 puntos de ventaja con el tercer clasificado.",
+   "enlace": "https://as.com/futbol/el-castellon-mas-lider-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T22:04:05.000Z",
+   "imagen": null,
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así está la clasificación de Primera y así estaría sin el VAR: 17ª jornada",
+   "resumen": "LaLiga despide el año con el Barça líder y ocho puntos de ventaja sobre el Real Madrid, que ganó al Deportivo.",
+   "enlace": "https://as.com/futbol/asi-esta-la-clasificacion-de-primera-y-asi-estaria-sin-el-var-17-jornada-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T21:59:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUQHZXKF3NEGJLX3V4PCWW5OXU.png?auth=02575556c2fca3ced4608fed560dffbe6e2e8330dff1afbb2c826f2be2e5a427",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -29,74 +59,40 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/polemica-analisis-y-reacciones-del-deportivo-real-madrid-de-laliga-ea-sports-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T21:50:21.000Z",
+   "fecha": "2026-12-20T21:59:33.000Z",
    "imagen": "https://www.youtube.com/watch?v=47QkfY5Eu1s",
-   "calor": 19.4,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Despedida de Carlos Tévez hoy, en vivo: homenaje en La Bombonera con Messi, Vidal, Agüero...",
-   "resumen": "Sigue en vivo online la retransmisión del duelo entre Amigos de Tevez vs Resto del Mundo para despedir al Apache en La Bombonera, en As.com.",
-   "enlace": "https://as.com/futbol/internacional/despedida-de-carlos-tevez-en-vivo-amistoso-en-directo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T21:49:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ECOQVLRSFJKDZITHVWBGEB6ZFA.jpg?auth=a85a67cb33d3e23e333e27f71b92b1a5c971e4f1008320982079de52530f153a",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Carlos Tevez tendrá su partido despedida plagado de estrellas en La Bombonera: llegó Lionel Messi al estadio",
-   "resumen": "El Apache tendrá su encuentro homenaje en la cancha de Boca Juniors. Desde las 19 con transmisión de ESPN Premium y Disney +",
-   "enlace": "https://www.infobae.com/deportes/2026/12/20/carlos-tevez-tendra-su-partido-despedida-plagado-de-estrellas-en-la-bombonera-hora-tv-y-todos-los-invitados/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T21:49:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/I2B6SAQXMBAYJIEDZB35VPGR5I.JPG?auth=b9ef7431dcecddfe6e53702e2297b3eb18afa412ef07b01f0dae9e2d75205f3d&smart=true&width=4345&height=2444",
-   "calor": 15.4,
+   "calor": 15,
    "medios": 3
   },
   {
    "deporte": "futbol",
-   "titulo": "Había morbo y la primera acción Cucurella vs Adama tras su pelea del año pasado no decepcionó: a los 13″ de salir",
-   "resumen": "El extremo del Depor dejó claro que no iba a rehuir el choque bajo ningún concepto con el lateral del madrid tras su percance viral de la temporada pasada en la Premier.",
-   "enlace": "https://as.com/futbol/videos/habia-morbo-y-la-primera-accion-cucurella-vs-adama-tras-su-pelea-del-ano-pasado-no-decepciono-a-los-13-de-salir-f202612-v/",
+   "titulo": "Aprobados y suspensos del Madrid ante el Depor: con Courtois y los goles de Mbappé, al fin del mundo",
+   "resumen": "El belga hizo siete paradas, la mayor parte de ellas con el partido abierto. El francés vuelve a decidir. Vinicius deja de contar en el proyecto.",
+   "enlace": "https://as.com/futbol/aprobados-y-suspensos-del-madrid-ante-el-depor-con-courtois-y-los-goles-de-mbappe-al-fin-del-mundo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T21:47:00.000Z",
+   "fecha": "2026-12-20T21:58:00.000Z",
    "imagen": null,
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Wizards y Nets sostienen férrea batalla en primera mitad",
-   "resumen": "Brooklyn tiene un balance de 2-10 en casa, el segundo peor de la liga, por lo que intenta mejorar el panorama en la visita de Washington.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910149/wizards-nets",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T21:44:19.000Z",
+   "titulo": "Un poco de Mbappé es mucho",
+   "resumen": "El francés no brilla en Riazor, pero mantiene al Madrid en la persecución con un doblete. Excelente partido de Diomande y de Courtois. Un buen Depor se suicidó.",
+   "enlace": "https://as.com/futbol/primera/un-poco-de-mbappe-es-mucho-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T21:52:56.000Z",
    "imagen": null,
-   "calor": 9.9,
-   "medios": 2
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Doblete de Mbappé y Real Madrid domina al Depor",
-   "resumen": "Los merengues cierran el año de visita en La Coruña buscando que la distancia con el líder vuelva a ocho puntos.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401882763",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T21:43:30.000Z",
-   "imagen": null,
-   "calor": 13.9,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oficial, Diego Alonso será DT del Toluca",
-   "resumen": "Toluca hizo oficial la llegada de Diego Alonso al banquillo escarlata; el uruguayo ya ha sido campeón de la Liga MX con Pachuca.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17662471/toluca-diego-alonso-nuevo-tecnico-clausura-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T21:34:20.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "titulo": "El Nápoles compite, pero vuelve a quedarse corto",
+   "resumen": "Con ansias de victoria, el Nápoles se ilusionó con los goles de Hojlund y McTominay, pero el Atalanta logró remontar en las dos ocasiones. El equipo de Allegri cierra el 2026 décimo en la Serie A.",
+   "enlace": "https://as.com/futbol/internacional/el-napoles-compite-pero-vuelve-a-quedarse-corto-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T21:48:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CLIJ2FO3IJNKNO3DKXECZNNFOI.jpg?auth=abaf4bc23aec4086165f29790c8bf509b9fbd033e83d1ac79c60c2e34744d041",
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -106,7 +102,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T21:31:39.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b284860035d0.jpeg",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 2
   },
   {
@@ -117,8 +113,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 15.1,
-   "medios": 3
+   "calor": 10.6,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -128,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:06:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFUIK4J6WNME5GCOE23CTUWFTE.jpg?auth=559258147536a573e89a14f511a14b6c72875cecb2b09d2f71fab6e55976cc0c",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -138,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:05:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA5PT4MFIVMBNOQK3K6C4MLCBI.jpg?auth=8557ac33800c9bb4bd9572f2b29d6485c99f5ff6815eb7d9c9dc9bf0e3df03b5",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -148,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:59:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OBIIVHOKGBBHHPWQGOIULDO4DM.jpeg?auth=3f0ed8637962fd9eed3219b4f998138303be3a2bd9bf6dedfb11685ad47556f9",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -158,8 +154,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T20:49:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UPCZHGU3ZJE7RLLGHVE4A7ECQM.JPG?auth=b8f50ded53ad678710d5df9e44c79a5ca1018cde33ade4d6ca9ed6862c1d69cf&smart=true&width=1959&height=1338",
-   "calor": 22.9,
-   "medios": 5
+   "calor": 18.4,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -169,18 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:37:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal manda al Manchester United al fondo de la Premier League",
-   "resumen": "Los Red Devils mostraron una mejor cara, pero la derrota y el empate del Palace lo dejan como último lugar de la tabla.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17662035/arsenal-gano-un-partidazo-y-hundio-mas-a-manchester-united-en-la-premier-league",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T20:32:38.000Z",
-   "imagen": null,
-   "calor": 21.3,
-   "medios": 5
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -190,7 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:22:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YWKFQMHEQJJSJN7OUAM6J7ML2M.jpg?auth=64e1cf93b4a342ef179adfb769569411fb7c5e4fb8e1dd5fd3917ca553b9e45b",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -201,8 +186,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:17:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 14.7,
-   "medios": 3
+   "calor": 10.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -212,7 +197,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:14:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RSXKTCS7PVNYXJ4OZKLG2FNKGA.jpg?auth=03bf3fc7e65a937540a34e30de5a66255b82863a0ee81e138ac43e610879f285",
-   "calor": 6.7
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los goles vuelven a El Molinón-Quini para cerrar el año",
+   "resumen": "Gaspar, Pablo Vázquez y Casas acaban con la sequía goleadora sportinguista en la liga frente a un Leganés débil, que dio facilidades pese a llevar la iniciativa del juego.",
+   "enlace": "https://as.com/futbol/los-goles-vuelven-a-el-molinon-quini-para-cerrar-el-ano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:59:02.000Z",
+   "imagen": null,
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:53:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:24:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YQ7YK776GBE63JFTJKVQ62BPRA.jpeg?auth=58b42f53fbcc137e8d127f9899f6ebc3bcdd867c0eaafeb6450149f938681540",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +237,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T19:23:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TK4GHURNEBHILHXNIAXEOBCFXU.JPG?auth=726d4e2d23dfccbf3c4a5229a343272662295fa8bfc51377d4286795b077d7e9&smart=true&width=4105&height=2739",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:17:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -262,8 +257,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T19:02:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28260ab0477.jpeg",
-   "calor": 22.1,
-   "medios": 5
+   "calor": 17.6,
+   "medios": 4
   },
   {
    "deporte": "boxeo",
@@ -273,7 +268,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": 5.6
+   "calor": 5.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Vladimir Guerrero Jr. debutará este lunes con los Tigres",
+   "resumen": "Vladimir Guerrero Jr. tendrá este lunes un nuevo capítulo en su historia dentro del béisbol dominicano cuando haga su debut con los Tigres del Licey , que recibirán a las Estrellas Orientales en el…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-vladimir-guerrero-jr-debutara-este-lunes-con-los-tigres/3754857",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-20T17:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-vladimir-guerrero-jr-debutara-este-lunes-con-los-tigres-4c45a2da-focus-min0.09-0.53-400-300.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Premier League: Manchester United pierde ante Arsenal y es colista",
+   "resumen": "El Manchester United del entrenador argentino Mauricio Pochettino perdió 3-2 en casa del líder Arsenal este domingo en la 16ª jornada y quedó colista de la Premier League justo en vísperas de la…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/20/premier-league-manchester-united-pierde-ante-arsenal-y-es-colista/3754833",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-20T17:11:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/20/premier-league-manchester-united-pierde-ante-arsenal-y-es-colista-c70f4514-focus-0.53-0.33-400-300.jpg",
+   "calor": 16.6,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -283,7 +299,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T14:48:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/la-mlb-ve-insostenible-actual-sistema-internacional-de-firmas-43999d93-focus-0-0-400-300.jpg",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -293,7 +309,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T14:00:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -303,7 +319,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +329,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 9.4,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -324,7 +340,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T13:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/bruce-meyer-afrima-que-no-habra-tope-salarial-en-la-mlb-765d7a79-focus-min0.41-0.34-400-300.jpg",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -334,7 +350,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -355,26 +371,6 @@ window.DATOS = {
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
-   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
-   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -545,37 +541,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Liranzo dispara grand slam y Toros amargan la noche a Gigantes",
-   "resumen": "Los Toros del Este ( 17-29 ) están eliminados, pero eso no significa que hayan dejado de representar un peligro para sus rivales en esta recta final de la serie regular , con su ya reconocido “…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes/3753959",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T23:58:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
@@ -646,6 +611,56 @@ window.DATOS = {
      "tipo": ""
     }
    ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910149",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T20:00Z",
+   "titulo": "Los Nets sobreviven 105-102 ante los Wizards en un final apretado",
+   "entradilla": "Los Nets derrotaron 105-102 a los Wizards el domingo 20 de diciembre en el Barclays Center.",
+   "parrafos": [
+    "Por los Nets, Trey Murphy III fue el máximo anotador con 22 puntos, Mikel Brown Jr. capturó 8 rebotes y Julius Randle repartió 8 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Nets lo ganaron 23-16.",
+    "En los Wizards, Anthony Davis fue el máximo anotador con 23 puntos y 9 rebotes y Trae Young repartió 9 asistencias.",
+    "Los Nets quedan con récord de 10-18; los Wizards, con 10-19."
+   ],
+   "marcador": {
+    "visita": "Wizards",
+    "vc": 102,
+    "local": "Nets",
+    "lc": 105
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Wizards",
+      33,
+      16,
+      26,
+      27,
+      102
+     ],
+     [
+      "Nets",
+      28,
+      23,
+      28,
+      26,
+      105
+     ]
+    ]
+   },
    "datos": "ESPN"
   },
   {
@@ -4289,24 +4304,13 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-20T20:00Z",
-   "local": "Nets",
-   "visita": "Wizards",
-   "lc": 79,
-   "vc": 75,
-   "vivo": true,
-   "estado": "End of 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
    "fecha": "2026-12-20T20:30Z",
    "local": "Raptors",
    "visita": "Rockets",
-   "lc": 51,
-   "vc": 61,
+   "lc": 104,
+   "vc": 103,
    "vivo": true,
-   "estado": "11:14 - 3rd"
+   "estado": "27.2 - 4th"
   },
   {
    "deporte": "beisbol",
@@ -4314,10 +4318,10 @@ window.DATOS = {
    "fecha": "2026-12-20T21:00:00Z",
    "local": "Gigantes del Cibao",
    "visita": "Toros del Este",
-   "lc": 3,
+   "lc": 7,
    "vc": 1,
    "vivo": true,
-   "estado": "Baja 3ª"
+   "estado": "Alta 6ª"
   },
   {
    "deporte": "beisbol",
@@ -4326,9 +4330,9 @@ window.DATOS = {
    "local": "Leones del Escogido",
    "visita": "Águilas Cibaeñas",
    "lc": 1,
-   "vc": 5,
+   "vc": 9,
    "vivo": true,
-   "estado": "Alta 3ª"
+   "estado": "Alta 6ª"
   },
   {
    "deporte": "beisbol",
@@ -4337,9 +4341,9 @@ window.DATOS = {
    "local": "Estrellas Orientales",
    "visita": "Tigres del Licey",
    "lc": 2,
-   "vc": 4,
+   "vc": 8,
    "vivo": true,
-   "estado": "Alta 3ª"
+   "estado": "Baja 5ª"
   },
   {
    "deporte": "baloncesto",
@@ -4347,10 +4351,10 @@ window.DATOS = {
    "fecha": "2026-12-20T21:00Z",
    "local": "Grizzlies",
    "visita": "Suns",
-   "lc": 40,
-   "vc": 31,
+   "lc": 76,
+   "vc": 89,
    "vivo": true,
-   "estado": "5:14 - 2nd"
+   "estado": "9:26 - 4th"
   },
   {
    "deporte": "futbol",
@@ -4362,6 +4366,17 @@ window.DATOS = {
    "vc": 3,
    "estado": "Final",
    "cid": "c-laliga-401882763"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T20:00Z",
+   "local": "Nets",
+   "visita": "Wizards",
+   "lc": 105,
+   "vc": 102,
+   "estado": "Final",
+   "cid": "c-nba-401910149"
   },
   {
    "deporte": "futbol",
@@ -4977,17 +4992,17 @@ window.DATOS = {
        "9"
       ],
       [
-       "Washington Wizards",
+       "Brooklyn Nets",
        10,
        18,
        ".357",
        "10"
       ],
       [
-       "Brooklyn Nets",
-       9,
-       18,
-       ".333",
+       "Washington Wizards",
+       10,
+       19,
+       ".345",
        "10.5"
       ],
       [

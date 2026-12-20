@@ -1,26 +1,28 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T18:58:33.159Z",
+ "actualizado": "2026-12-20T19:49:21.840Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Getafe - Levante en directo: LaLiga EA Sports hoy en vivo",
-   "resumen": "Sigue en directo el Getafe - Levante, partido correspondiente a la jornada 17 de LaLiga EA Sports que se juega este domingo en el Coliseum.",
-   "enlace": "https://as.com/futbol/primera/getafe-levante-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "titulo": "Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/polemica-analisis-y-reacciones-del-deportivo-real-madrid-de-laliga-ea-sports-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T18:56:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4GNMX4TLBFPBVILWISQQHMXKYY.jpg?auth=4287805581696541a9124938ddff6f4d6ecca224e3c1d7bd18b07905a24ad23a",
-   "calor": 7.5
+   "fecha": "2026-12-20T19:46:38.000Z",
+   "imagen": "https://www.youtube.com/watch?v=4btN6I1YGps",
+   "calor": 15.5,
+   "medios": 3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Alavés - Elche, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "Sigue en directo el Alavés - Elche, partido correspondiente a la 17ª jornada de LaLiga EA Sports que se juega hoy en Mendizorroza.",
-   "enlace": "https://as.com/futbol/primera/alaves-elche-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "deporte": "baloncesto",
+   "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
+   "enlace": "https://as.com/baloncesto/acb/zaragoza-real-madrid-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T18:56:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E74RFWSB4BDW7FDIWCNF6HEVLI.jpeg?auth=bdfcd6ecf03e2d258dee6028c861af36f0de78611e27e43ba07a57a2e720455a",
-   "calor": 7.5
+   "fecha": "2026-12-20T19:46:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BIQJZAKBCNJNPLS3CAG75H7EBA.jpg?auth=a2ab284664cc118a4ce7f0e4fe9b16708d54f7c61d4c46245633d06a2ef66ed1",
+   "calor": 15.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -28,20 +30,162 @@ window.DATOS = {
    "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
    "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T18:54:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DO6AHEMXK5OD5JKZCAS4XGB2MU.jpg?auth=003801c00a036c2a24d8ca2affdf7db1a6cea271f7c2149a09548622da92a173",
+   "fecha": "2026-12-20T19:46:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SICKZOQXZBHUBFKZRVXJ4HMHGQ.jpg?auth=d509296ff4900e29236f2a9225eb25ba9321a1d46952c2e32f60fcd69fb7f3b5",
+   "calor": 15.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Andorra vs. Cádiz, jornada 19 de LaLiga Hypermotion",
+   "resumen": "El Cádiz se instala en la penultima posición de la tabla mientras que los andorranos respiran alejándose del descenso.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-andorra-vs-cadiz-jornada-19-de-laliga-hypermotion-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:44:15.000Z",
+   "imagen": null,
+   "calor": 6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Getafe 1 - Levante 0: resumen, goles y resultado del partido de LaLiga EA Sports",
+   "resumen": "Resumen, goles y resultado del Getafe - Levante, partido correspondiente a la jornada 17 de LaLiga EA Sports que se ha disputado este domingo en el Coliseum.",
+   "enlace": "https://as.com/futbol/primera/getafe-levante-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:43:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G7RPMJS52BKRFGH5BZ7YR5LBNI.jpg?auth=6c4db7541161a9cda1640baa25ffbe432e806fc5c01004a47b30c87e9dcfaf6a",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Resumen y goles del Arsenal vs M. United, jornada 16 de Premier League",
-   "resumen": "El cojunto de Arteta sigue liderando con fuerza la Premier y deja a los ‘red devils’ en el abismo de la clasificación.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-arsenal-vs-m-united-jornada-16-de-premier-league-f202612-v/",
+   "titulo": "Castellón - Granada, en directo: LaLiga Hypermotion hoy en vivo",
+   "resumen": "Sigue la retransmisión en directo del Castellón - Granada, partido de la jornada 19 de LaLiga Hypermotion, que se disputa hoy, 20 de diciembre, en Castalia.",
+   "enlace": "https://as.com/futbol/segunda/castellon-granada-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T18:43:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X4K6LVO3INJ63FKUOLW7GHHBW4.jpg?auth=cd9628204f65e2f9b69be24733fd10c7b17e22ec0c406b84bebd1b481c69b02e",
-   "calor": 15.4,
-   "medios": 3
+   "fecha": "2026-12-20T19:41:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWDAGPUHMJLOXPGRNAZRYUBDXU.jpg?auth=3f90788e7480bd8c3e3af7d19e915fdd73229c5cb397c143b6c56182bffaedc0",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Bilbao vs Barcelona de la Liga Endesa",
+   "resumen": "Un último cuarto nefastó condenó a los azulgranas en Bilbao.",
+   "enlace": "https://as.com/videos/acb/resumen-del-bilbao-vs-barcelona-de-la-liga-endesa-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:36:59.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic, lacónico: “Hay mucha incertidumbre”",
+   "resumen": "El esloveno, tras la derrota en Bilbao, volvió a hablar del calendario y de las lesiones. También reconoce que la situación no es buena, pero no aclara nada sobre su futuro.",
+   "enlace": "https://as.com/baloncesto/sekulic-laconico-hay-mucha-incertidumbre-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:24:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YQ7YK776GBE63JFTJKVQ62BPRA.jpeg?auth=58b42f53fbcc137e8d127f9899f6ebc3bcdd867c0eaafeb6450149f938681540",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lautaro ajusticia a un Cádiz que no da más de sí",
+   "resumen": "Lautaro decidió un partido en el que los amarillos nunca estuvieron cerca de llevárselo. Grave error de Kovacevic en el gol. Los gaditanos se hunden.",
+   "enlace": "https://as.com/futbol/segunda/lautaro-ajusticia-a-un-cadiz-que-no-da-mas-de-si-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:23:32.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Una estrella de la NBA quedó envuelta en una investigación por trata de personas: la policía encontró 75 mensajes con una escort",
+   "resumen": "El jugador de Philadelphia 76ers Joel Embiid figura como testigo en la causa que lleva adelante la justicia de Canadá",
+   "enlace": "https://www.infobae.com/deportes/2026/12/20/una-estrella-de-la-nba-quedo-envuelta-en-una-investigacion-por-trata-de-personas-la-policia-encontro-75-mensajes-con-una-escort/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T19:23:07.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TK4GHURNEBHILHXNIAXEOBCFXU.JPG?auth=726d4e2d23dfccbf3c4a5229a343272662295fa8bfc51377d4286795b077d7e9&smart=true&width=4105&height=2739",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Expósito deberá operarse y el Espanyol está obligado a fichar",
+   "resumen": "Su dolencia en el hombro derecho ante el Valencia no era baladí: el mediocampista sufre una luxación y causará baja alrededor de tres meses. Estaba pendiente de renovar.",
+   "enlace": "https://as.com/futbol/primera/exposito-debera-operarse-y-el-espanyol-esta-obligado-a-fichar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:21:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FKPDHGDLZBIT5MRF6GEHQVXDRY.jpg?auth=bcba5efb90a034719b7e10ca886211ac3dce047c032ed00711629f40bfe2f1af",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arsenal manda al Manchester United al fondo de la Premier League",
+   "resumen": "Los Red Devils mostraron una mejor cara, pero la derrota y el empate del Palace lo dejan como último lugar de la tabla.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17662035/arsenal-gano-un-partidazo-y-hundio-mas-a-manchester-united-en-la-premier-league",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-20T19:20:49.000Z",
+   "imagen": null,
+   "calor": 21.8,
+   "medios": 5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barça vive en el abismo",
+   "resumen": "El Bilbao Basket impone su fortaleza mental en otro día memorable y deja a Sekulic más cerca del abismo.",
+   "enlace": "https://as.com/baloncesto/el-barca-vive-en-el-abismo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:17:09.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Man United ocupa el último lugar de la Premier League tras perder contra el líder Arsenal",
+   "resumen": "El Manchester United cayó al último puesto de la Premier League tras perder 3-2 ante el líder Arsenal el domingo.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261220/man-united-ocupa-ultimo-lugar-premier-league-perder-lider-arsenal_934435.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-20T19:02:58.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28260ab0477.jpeg",
+   "calor": 23.1,
+   "medios": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gotō anota en el último minuto y guía Friburgo al segundo puesto",
+   "resumen": "Keisuke Gotō anotó en el tiempo de descuento para llevar al Friburgo al segundo lugar de la Bundesliga, y el Real Madrid, segundo clasificad",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261220/goto-anota-ultimo-minuto-guia-friburgo-segundo-puesto_934434.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-20T18:56:36.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28243ead5b2.jpeg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Mallorca pide explicaciones al CTA por las dos jugadas polémicas ante el Albacete",
+   "resumen": "El club pide explicaciones a las jugadas polémicas en el Carlos Belmonte.",
+   "enlace": "https://as.com/futbol/segunda/el-mallorca-pide-explicaciones-al-cta-por-las-dos-jugadas-polemicas-ante-el-albacete-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:55:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ED7RNNP2WBPTDOUHWU4XZQVVQY.jpg?auth=19cac999ead4c9839f46b3b0a0c835da83d1af75aac0b77d4c6e2b36b4a8e3d0",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Luis García: “Nos estamos cargando el fútbol”",
+   "resumen": "El entrenador del Mallorca estalló contra el arbitraje: “El gol anulado es una absoluta locura”.",
+   "enlace": "https://as.com/futbol/segunda/luis-garcia-nos-estamos-cargando-el-futbol-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:46:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5FRPDRLDKJIYFDV34UVWS3VGYY.jpg?auth=2cb3a3e9d98d98c89fff8b81ab38cc6b324488b5c6a49b422477e365dd51593d",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tatuajes e identidad en los futbolistas",
+   "resumen": "Entre moda, homenajes y recuerdos, los diseños acompañan a generaciones de deportistas; ayudan a comprender la relación entre el fútbol y la expresión personal.",
+   "enlace": "https://as.com/futbol/internacional/tatuajes-e-identidad-en-los-futbolistas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:40:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPOEEWTRCVEBBOS7UMQ7DSQENY.jpeg?auth=b174fe26ac992e3e6dfbb934ec72940053747e1fefe00061449bd6c660719f2c",
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T18:34:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -61,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T18:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KPADV4L5YRC5ZL2JZLINFRJTSA.JPG?auth=3aa9f868ce78054fd0421be6c0c105fd007d09727e71ea63ded3eb580e4c75bb",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -71,17 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T18:12:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QMWEM7FCEVNMTHGKWF5NAVCQN4.jpg?auth=62db6441e7f39e71e01fcd9e35324ea466d92219980feb7065e10c26f686dc72",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Otro Cristiano es posible",
-   "resumen": "Sin mostrar la eficacia de siempre, el Bicho ya está en la final de la Supercopa de Arabia Saudí. João Félix y Mané fueron los goleadores de la noche.",
-   "enlace": "https://as.com/futbol/internacional/otro-cristiano-es-posible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T18:07:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ULOV2P67ERBRHBGTV4EUPRRNGU.JPG?auth=7701bbf07fb257679f33170c7c81e7d01efefa8790d5c103ff0e8021e6004b7b",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "boxeo",
@@ -91,107 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las imágenes del Celta - Atlético de Madrid",
-   "resumen": "El Atlético de Madrid ganó 0-2 al Celta de Vigo en el partido correspondiente a la 17ª jornada de LaLiga EA Sports. Marcos Llorente y Dávid Hancko, los goleadores del partido.",
-   "enlace": "https://as.com/futbol/fotorrelato/las-imagenes-del-celta-atletico-de-madrid-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:50:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/23WH5L4ZWJBKTCBPIXIXTN5JPY.jpg?auth=1c148766cd708b87a721c3cfab3aa4f6ea69e2b8abeb4bf7443480f6ed5086dc",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Simeone: “La exigencia en el Atlético tiene que estar... en todos los ámbitos, claro”",
-   "resumen": "El entrenador del Atlético analizó el momento del equipo y dio mucho valor a lo sucedido alrededor del 0-1 de Llorente.",
-   "enlace": "https://as.com/futbol/primera/simeone-la-exigencia-en-el-atletico-tiene-que-estar-en-todos-los-ambitos-claro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:39:38.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251627_173056_still.0000001.jpg",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Castilla vuelve a marcar... y el Castilla vuelve a ganar",
-   "resumen": "El filial del Madrid dejó su sequía en 464 minutos y pasó por encima de un Huesca que solo inquietó al final, con todo perdido. Diego Aguado abrió el marcador con un golazo.",
-   "enlace": "https://as.com/futbol/primera-rfef/el-castilla-vuelve-a-marcar-y-el-castilla-vuelve-a-ganar-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:27:58.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251621_165303_still.0000001.jpg",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arenas y Unionistas reparten puntos bajo el aguacero en Getxo",
-   "resumen": "Un tanto de Kylian, que debutaba en Primera RFEF, puso el definitivo 2-2 en Fadura.",
-   "enlace": "https://as.com/futbol/primera-rfef/arenas-y-unionistas-reparten-puntos-bajo-el-aguacero-en-getxo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:23:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KGGMF72RTFCOZADLEGFIPMGTJY.jpg?auth=e17ac7a7084b2ab1d7d6205d970a370b13526ae7f3050734e0460b282eb51920",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Andorra-Cádiz, en directo: LaLiga Hypermotion, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/segunda/andorra-cadiz-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:20:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPWYC26AMBGLTOSN7M56MUEYLU.jpeg?auth=c2eb7e939964a952008af3c8b15612399836654d809b3b0aea4f5d695e3f8ffa",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Justo empate para despedir el año",
-   "resumen": "Tenerife y Oviedo no supieron sacarse ventajas en un duelo intenso, pero con pocas ocasiones de gol. Nacho Vidal fue reemplazado por un fuerte pelotazo en la cara y hubo un recambio extra.",
-   "enlace": "https://as.com/futbol/segunda/justo-empate-para-despedir-el-ano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:19:00.000Z",
-   "imagen": null,
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "1x1 del Atlético: el mejor ataque... son los defensas",
-   "resumen": "Goles de Llorente, asistido por Cuti, y Hancko ante el Celta. Kang-in inició como falso nueve y al equipo le costó generar peligro. Gris Arnau.",
-   "enlace": "https://as.com/futbol/primera/1x1-del-atletico-el-mejor-ataque-son-los-defensas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:15:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/72WTNBBDAZOGZPHBNXJCPHT5XU.jpg?auth=abffd0d9a3f5aa2dcb7e0f76ab3038d2eec396e1baa61da77d0bf16b408b2665",
    "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sporting-Leganés, en directo: LaLiga Hypermotion, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/segunda/sporting-leganes-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:13:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4C747KFP2VHCRL5ECNUWMQF3KQ.jpeg?auth=10fafe3f05ef8d8e1a23d84c585c4e62d87946ef1b5f875ea1c4a1e0e360fa83",
-   "calor": 6.6
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
-   "enlace": "https://as.com/baloncesto/acb/zaragoza-real-madrid-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:07:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JAUBGAYWMRP47HT336Y7GW5WVA.jpg?auth=4dbd411ed73c63137b550d259681ca97937da3836d5579bef3193e6fc097ea45",
-   "calor": 6.6
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "¡Qué barbaridad, desde su casa! A pocos días de acabar el año, ya tenemos una candidata a canasta de 2026",
-   "resumen": "El triplazo de Pierre Oriola del Kids&Us Manresa desde su campo puede estar entre lo mejor que hemos visto este año.",
-   "enlace": "https://as.com/baloncesto/videos/que-barbaridad-desde-su-casa-a-pocos-dias-de-acabar-el-ano-ya-tenemos-una-candidata-a-canasta-de-2026-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T16:19:01.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251606_161728_still.0000001.jpg",
-   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -201,8 +235,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T15:58:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MNWSO3KI4FAKZDALLFJUHJZQDY.jpg?auth=33d556eea89684d367798e5b2c203ba104e76b8ca8d696d80ecd02f0a9d8a54e&smart=true&width=2895&height=1628",
-   "calor": 14,
-   "medios": 3
+   "calor": 21.6,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T14:00:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +266,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +276,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +286,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +296,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
-   "calor": 2.1
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +306,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
-   "calor": 1.8
+   "calor": 1.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
+   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-20T07:00:28.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
+   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-20T07:00:28.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -305,16 +359,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Grandeza sin Doncic",
-   "resumen": "Otro triunfo de mérito para los Lakers en ausencia de Luka Doncic, descansando en mitad de un calendario que da contados respiros. Los Nuggets de Jokic fueron poco para ellos.",
-   "enlace": "https://as.com/baloncesto/nba/grandeza-sin-doncic-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T06:07:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Grandes Ligas prohíbe a los equipos llevar los uniformes de la Noche del Orgullo",
    "resumen": "En junio, algunos jugadores de los Gigantes acapararon los titulares de prensa al escribir a mano versículos de la Biblia en sus gorras arcoíris u optaron directamente por no portarlas durante el…",
@@ -335,16 +379,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Blazers cortan racha de triunfos de Hornets, Camara anota ocho puntos en tiempo extra",
-   "resumen": "Ja Morant anotó 31 puntos, su número máximo de la temporada y Deni Avdija se quedó a las puertas de un triple-doble al terminar con 16 puntos, 12 rebotes y nueve asistencias por los Blazers.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261219/blazers-cortan-racha-triunfos-hornets-camara-anota-ocho-puntos-extra_934406.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-20T03:01:52.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -390,16 +424,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Naz Reid quiere quedarse con los Hornets que dicen van por buen camino",
-   "resumen": "El entrenador Charles Lee espera que las cosas sigan mejorando una vez que Kon Knueppel, el mejor tirador de triples de la NBA la temporada pasada, regrese a la alineación.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261219/naz-reid-quiere-quedarse-hornets-dicen-buen-camino_934369.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-19T22:05:14.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Espectacular doble nocaut que da la vuelta al mundo: se golpearon al mismo tiempo, cayeron a la lona y uno no pudo continuar la pelea",
    "resumen": "La escena que protagonizaron Timmy Healey y Ashley Small en Inglaterra da la vuelta al mundo",
@@ -421,17 +445,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Premier League: Manchester City vence al Hull con doblete Haaland",
-   "resumen": "Dos goles de la estrella noruega Erling Haaland permitieron al Manchester City abrir el cerrojo del Hull City y ganar por 2-1 en su duelo de este sábado en la 16ª jornada de la Premier League , donde…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland/3754287",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-19T15:42:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "beisbol",
    "titulo": "MLB: Prohíben a los equipos llevar los uniformes de Noche de Orgullo",
    "resumen": "Los equipos de las Grandes Ligas de béisbol ya no podrán llevar los uniformes conmemorativos de la Noche del Orgullo LGBTQ debido a la \"polémica contraproducente\" que se desencadenó por su uso…",
@@ -450,7 +463,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T13:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/29/lidom-emilio-bonifacio-se-resiste-al-retiro-y-acepta-un-nuevo-rol-f924e566-focus-0.04-0.44-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -536,6 +549,26 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
+   "titulo": "Acreedores de Mayweather exigen claridad financiera",
+   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
+   "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
    "enlace": "https://www.infobae.com/deportes/2026/12/18/los-detalles-del-primer-boca-river-en-un-parense-de-manos-renzo-pantich-joaco-lopez-y-las-comparaciones-con-ponzio-y-enner-valencia/",
@@ -577,6 +610,71 @@ window.DATOS = {
  ],
  "cronicas": [
   {
+   "id": "c-laliga-401882766",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T17:30Z",
+   "titulo": "El Alavés vence 2-0 al Elche",
+   "entradilla": "El Alavés derrotó 2-0 al Elche el domingo 20 de diciembre en Mendizorrotza, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 59, un gol de Toni Martínez abrió el marcador para el Alavés (1-0). Al minuto 71, un cabezazo de Lucas Boyé amplió la ventaja del Alavés (2-0).",
+    "El Elche tuvo el 58% de la posesión y remató 7 veces (2 a puerta), frente a 18 remates (7 a puerta) del Alavés.",
+    "En la clasificación, el Alavés es 9º con 24 puntos, y el Elche es 19º con 12 puntos."
+   ],
+   "marcador": {
+    "visita": "Elche",
+    "vc": 0,
+    "local": "Alavés",
+    "lc": 2
+   },
+   "goles": [
+    {
+     "min": "59'",
+     "jugador": "Toni Martínez",
+     "equipo": "Alavés",
+     "tipo": ""
+    },
+    {
+     "min": "71'",
+     "jugador": "Lucas Boyé",
+     "equipo": "Alavés",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-laliga-401882761",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T17:30Z",
+   "titulo": "Un gol de Enes Ünal da la victoria al Getafe ante el Levante",
+   "entradilla": "El Getafe derrotó 1-0 al Levante el domingo 20 de diciembre en Estadio Coliseum, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 90+1, un penalti transformado por Enes Ünal abrió el marcador para el Getafe (1-0).",
+    "Nacho Pérez vio la tarjeta roja al minuto 90+2 y dejó al Levante con uno menos.",
+    "El Levante tuvo el 52% de la posesión y remató 5 veces (2 a puerta), frente a 16 remates (2 a puerta) del Getafe.",
+    "En la clasificación, el Getafe es 16º con 16 puntos, y el Levante es 18º con 13 puntos."
+   ],
+   "marcador": {
+    "visita": "Levante",
+    "vc": 0,
+    "local": "Getafe",
+    "lc": 1
+   },
+   "goles": [
+    {
+     "min": "90'+1'",
+     "jugador": "Enes Ünal",
+     "equipo": "Getafe",
+     "tipo": "pen."
+    }
+   ],
+   "datos": "ESPN"
+  },
+  {
    "id": "c-laliga-401882764",
    "tipo": "cronica",
    "deporte": "futbol",
@@ -588,7 +686,7 @@ window.DATOS = {
     "Al minuto 45+2, un gol de Marcos Llorente abrió el marcador para el Atlético (0-1). Al minuto 84, un gol de Dávid Hancko amplió la ventaja del Atlético (0-2).",
     "El Atlético tuvo el 59% de la posesión y remató 17 veces (6 a puerta), frente a 13 remates (3 a puerta) del Celta Vigo.",
     "Asistieron 20,778 espectadores.",
-    "En la clasificación, el Atlético es 3º con 38 puntos, y el Celta Vigo es 16º con 14 puntos."
+    "En la clasificación, el Atlético es 3º con 38 puntos, y el Celta Vigo es 17º con 14 puntos."
    ],
    "marcador": {
     "visita": "Atlético",
@@ -4421,10 +4519,10 @@ window.DATOS = {
    "fecha": "2026-12-20T17:30Z",
    "local": "Alavés",
    "visita": "Elche",
-   "lc": 1,
+   "lc": 2,
    "vc": 0,
-   "vivo": true,
-   "estado": "71'"
+   "estado": "Final",
+   "cid": "c-laliga-401882766"
   },
   {
    "deporte": "futbol",
@@ -4432,10 +4530,10 @@ window.DATOS = {
    "fecha": "2026-12-20T17:30Z",
    "local": "Getafe",
    "visita": "Levante",
-   "lc": 0,
+   "lc": 1,
    "vc": 0,
-   "vivo": true,
-   "estado": "67'"
+   "estado": "Final",
+   "cid": "c-laliga-401882761"
   },
   {
    "deporte": "futbol",
@@ -4898,21 +4996,21 @@ window.DATOS = {
        24
       ],
       [
+       "Alavés",
+       17,
+       6,
+       6,
+       5,
+       3,
+       24
+      ],
+      [
        "Espanyol",
        17,
        5,
        6,
        6,
        2,
-       21
-      ],
-      [
-       "Alavés",
-       16,
-       5,
-       6,
-       5,
-       1,
        21
       ],
       [
@@ -4961,6 +5059,15 @@ window.DATOS = {
        17
       ],
       [
+       "Getafe",
+       17,
+       4,
+       4,
+       9,
+       -17,
+       16
+      ],
+      [
        "Celta Vigo",
        17,
        2,
@@ -4971,29 +5078,20 @@ window.DATOS = {
       ],
       [
        "Levante",
-       16,
+       17,
        2,
        7,
-       7,
-       -8,
-       13
-      ],
-      [
-       "Getafe",
-       16,
-       3,
-       4,
-       9,
-       -18,
+       8,
+       -9,
        13
       ],
       [
        "Elche",
-       16,
+       17,
        2,
        6,
-       8,
-       -9,
+       9,
+       -11,
        12
       ],
       [
@@ -6764,6 +6862,17 @@ window.DATOS = {
       24
      ],
      [
+      "Alavés",
+      "",
+      17,
+      27,
+      24,
+      3,
+      1.588235294117647,
+      1.411764705882353,
+      24
+     ],
+     [
       "Espanyol",
       "",
       17,
@@ -6772,17 +6881,6 @@ window.DATOS = {
       2,
       1.1176470588235294,
       1,
-      21
-     ],
-     [
-      "Alavés",
-      "",
-      16,
-      25,
-      24,
-      1,
-      1.5625,
-      1.5,
       21
      ],
      [
@@ -6841,6 +6939,17 @@ window.DATOS = {
       17
      ],
      [
+      "Getafe",
+      "",
+      17,
+      9,
+      26,
+      -17,
+      0.5294117647058824,
+      1.5294117647058822,
+      16
+     ],
+     [
       "Celta Vigo",
       "",
       17,
@@ -6854,34 +6963,23 @@ window.DATOS = {
      [
       "Levante",
       "",
-      16,
+      17,
       22,
-      30,
-      -8,
-      1.375,
-      1.875,
-      13
-     ],
-     [
-      "Getafe",
-      "",
-      16,
-      8,
-      26,
-      -18,
-      0.5,
-      1.625,
+      31,
+      -9,
+      1.2941176470588236,
+      1.8235294117647058,
       13
      ],
      [
       "Elche",
       "",
-      16,
       17,
-      26,
-      -9,
-      1.0625,
-      1.625,
+      17,
+      28,
+      -11,
+      1,
+      1.6470588235294117,
       12
      ],
      [

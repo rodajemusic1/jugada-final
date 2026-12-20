@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T17:57:54.185Z",
+ "actualizado": "2026-12-20T18:58:33.159Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,39 +8,8 @@ window.DATOS = {
    "resumen": "Sigue en directo el Getafe - Levante, partido correspondiente a la jornada 17 de LaLiga EA Sports que se juega este domingo en el Coliseum.",
    "enlace": "https://as.com/futbol/primera/getafe-levante-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:56:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ARXJFA7OBFLM7JIWRZP2KK7LPU.jpg?auth=9e79fed29c7848e4affb0be43c6f416a2ba1810d23a5076c35be5fafad97c74e",
-   "calor": 7.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Bilbao - Barcelona, en directo: Liga Endesa 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo del partido entre Bilbao y Barça, correspondiente a la 13ª jornada de la Liga Endesa 2026-27; hoy, a las 17:00, en As.com.",
-   "enlace": "https://as.com/baloncesto/acb/bilbao-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:56:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK7TIZ4L4NJWPCVLFZA5A2XVCA.jpg?auth=ed285f9d1381b506a5798a8023fe7796683b2758eb8714d3119b27de01a1fe0b",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal - Manchester United en directo: Premier League hoy, en vivo",
-   "resumen": "Sigue el Arsenal - Manchester United, en vivo y en directo online hoy, partido correspondiente a la 16ª jornada de la Premier League.",
-   "enlace": "https://as.com/futbol/internacional/arsenal-manchester-united-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:56:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X4K6LVO3INJ63FKUOLW7GHHBW4.jpg?auth=cd9628204f65e2f9b69be24733fd10c7b17e22ec0c406b84bebd1b481c69b02e",
-   "calor": 15.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
-   "enlace": "https://as.com/baloncesto/acb/zaragoza-real-madrid-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:55:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JAUBGAYWMRP47HT336Y7GW5WVA.jpg?auth=4dbd411ed73c63137b550d259681ca97937da3836d5579bef3193e6fc097ea45",
+   "fecha": "2026-12-20T18:56:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4GNMX4TLBFPBVILWISQQHMXKYY.jpg?auth=4287805581696541a9124938ddff6f4d6ecca224e3c1d7bd18b07905a24ad23a",
    "calor": 7.5
   },
   {
@@ -49,19 +18,80 @@ window.DATOS = {
    "resumen": "Sigue en directo el Alavés - Elche, partido correspondiente a la 17ª jornada de LaLiga EA Sports que se juega hoy en Mendizorroza.",
    "enlace": "https://as.com/futbol/primera/alaves-elche-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:55:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJCNCTASLJC4JDXD4HPVQM35TM.jpeg?auth=248d6b8c18d6cb162b93a06189a11fb81960184e67bb52ccc25ae51886b31820",
+   "fecha": "2026-12-20T18:56:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E74RFWSB4BDW7FDIWCNF6HEVLI.jpeg?auth=bdfcd6ecf03e2d258dee6028c861af36f0de78611e27e43ba07a57a2e720455a",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Al Nassr - Al Kholood, en directo: semifinales de la Supercopa de Arabia Saudí, hoy en vivo",
-   "resumen": "Sigue el Al Nassr vs Al Kholood, partido de semifinales de la Supercopa de Arabia Saudí, en vivo y en directo en AS.com.",
-   "enlace": "https://as.com/futbol/internacional/al-nassr-al-kholood-en-directo-semifinales-de-la-supercopa-de-arabia-saudi-hoy-en-vivo-f202612-d/",
+   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
+   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:52:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y2RBRCTHBJLPLI27R6U2EKTRBI.jpg?auth=4cb91251e3ab1da3c18841c8243c87b9e1da2637c718a1d42f353ed370167dce",
+   "fecha": "2026-12-20T18:54:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DO6AHEMXK5OD5JKZCAS4XGB2MU.jpg?auth=003801c00a036c2a24d8ca2affdf7db1a6cea271f7c2149a09548622da92a173",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Arsenal vs M. United, jornada 16 de Premier League",
+   "resumen": "El cojunto de Arteta sigue liderando con fuerza la Premier y deja a los ‘red devils’ en el abismo de la clasificación.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-arsenal-vs-m-united-jornada-16-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:43:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X4K6LVO3INJ63FKUOLW7GHHBW4.jpg?auth=cd9628204f65e2f9b69be24733fd10c7b17e22ec0c406b84bebd1b481c69b02e",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen y resultado del Bilbao - Barcelona: Liga Endesa 2026-27",
+   "resumen": "El Barça pierde, esta vez en ACB, ante un bravísimo Bilbao. Los azulgranas protagonizan su enésimo mal final. Sekulic, más cuestionado que nunca.",
+   "enlace": "https://as.com/baloncesto/acb/bilbao-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:34:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Caos histórico del United",
+   "resumen": "El Manchester United perdió ante el Arsenal y cayó a la última plaza de la Premier League. Solo cuatro equipos han evitado el descenso después de pasar la Navidad en el último puesto.",
+   "enlace": "https://as.com/futbol/internacional/caos-historico-del-united-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:30:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KPADV4L5YRC5ZL2JZLINFRJTSA.JPG?auth=3aa9f868ce78054fd0421be6c0c105fd007d09727e71ea63ded3eb580e4c75bb",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Es culpa mía; volvería a tomar la misma decisión”",
+   "resumen": "El entrenador del Celta no cambió a Starfelt, que se lesionó en el minuto 44, y jugando con uno menos encajó el 0-1 en el descuento de la primera parte.",
+   "enlace": "https://as.com/futbol/primera/es-culpa-mia-pero-volveria-a-tomar-la-misma-decision-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:12:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QMWEM7FCEVNMTHGKWF5NAVCQN4.jpg?auth=62db6441e7f39e71e01fcd9e35324ea466d92219980feb7065e10c26f686dc72",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Otro Cristiano es posible",
+   "resumen": "Sin mostrar la eficacia de siempre, el Bicho ya está en la final de la Supercopa de Arabia Saudí. João Félix y Mané fueron los goleadores de la noche.",
+   "enlace": "https://as.com/futbol/internacional/otro-cristiano-es-posible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T18:07:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ULOV2P67ERBRHBGTV4EUPRRNGU.JPG?auth=7701bbf07fb257679f33170c7c81e7d01efefa8790d5c103ff0e8021e6004b7b",
+   "calor": 7.1
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "El espectacular nocaut a los 8 segundos de la pelea que se convirtió en el más rápido de la historia en una plataforma de MMA",
+   "resumen": "Bafodé Gassama se impuso a Coby Bradford en la división de peso semipesado de la compañía norteamericana PFL",
+   "enlace": "https://www.infobae.com/deportes/2026/12/20/el-espectacular-nocaut-a-los-8-segundos-de-la-pelea-que-se-convirtio-en-el-mas-rapido-de-la-historia-en-una-plataforma-de-mma/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T18:04:19.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -71,27 +101,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T17:50:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/23WH5L4ZWJBKTCBPIXIXTN5JPY.jpg?auth=1c148766cd708b87a721c3cfab3aa4f6ea69e2b8abeb4bf7443480f6ed5086dc",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
-   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
-   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "titulo": "Simeone: “La exigencia en el Atlético tiene que estar... en todos los ámbitos, claro”",
+   "resumen": "El entrenador del Atlético analizó el momento del equipo y dio mucho valor a lo sucedido alrededor del 0-1 de Llorente.",
+   "enlace": "https://as.com/futbol/primera/simeone-la-exigencia-en-el-atletico-tiene-que-estar-en-todos-los-ambitos-claro-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:47:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
-   "calor": 7.4
+   "fecha": "2026-12-20T17:39:38.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251627_173056_still.0000001.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "Resumen del Oviedo vs Tenerife, jornada 18 de LaLiga Hypermotion",
-   "resumen": "Pese a la victoria de la semana pasada, nuevo tropiezo del técnico madrileño en un partido cerrado que reparte un punto por barba para dejar a ambos en la insípida mitad de tabla.",
-   "enlace": "https://as.com/futbol/videos/resumen-del-oviedo-vs-tenerife-jornada-18-de-laliga-hypermotion-f202612-v/",
+   "titulo": "El Castilla vuelve a marcar... y el Castilla vuelve a ganar",
+   "resumen": "El filial del Madrid dejó su sequía en 464 minutos y pasó por encima de un Huesca que solo inquietó al final, con todo perdido. Diego Aguado abrió el marcador con un golazo.",
+   "enlace": "https://as.com/futbol/primera-rfef/el-castilla-vuelve-a-marcar-y-el-castilla-vuelve-a-ganar-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:32:24.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "fecha": "2026-12-20T17:27:58.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251621_165303_still.0000001.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -101,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T17:23:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KGGMF72RTFCOZADLEGFIPMGTJY.jpg?auth=e17ac7a7084b2ab1d7d6205d970a370b13526ae7f3050734e0460b282eb51920",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -110,8 +140,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/segunda/andorra-cadiz-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T17:20:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/74PWHDGJB5CRFNJ2S3QU2V6R74.jpeg?auth=06eac9ef9319de6e0b1cd4055296965c246ce0dab9a429218791817a4388052c",
-   "calor": 7.2
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPWYC26AMBGLTOSN7M56MUEYLU.jpeg?auth=c2eb7e939964a952008af3c8b15612399836654d809b3b0aea4f5d695e3f8ffa",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -121,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T17:19:00.000Z",
    "imagen": null,
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -131,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T17:15:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/72WTNBBDAZOGZPHBNXJCPHT5XU.jpg?auth=abffd0d9a3f5aa2dcb7e0f76ab3038d2eec396e1baa61da77d0bf16b408b2665",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -140,38 +170,18 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/segunda/sporting-leganes-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T17:13:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FQ7SEBCXWJKOTMQIV7IKOWHM7U.jpg?auth=ccabe7c569d7c982bba487ab6d104ebd9f2d6dfa672ad2074c8e6a0703d3a54d",
-   "calor": 7.1
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4C747KFP2VHCRL5ECNUWMQF3KQ.jpeg?auth=10fafe3f05ef8d8e1a23d84c585c4e62d87946ef1b5f875ea1c4a1e0e360fa83",
+   "calor": 6.6
   },
   {
-   "deporte": "futbol",
-   "titulo": "Jaume: “Con Aguirre, el Valencia saldrá adelante”",
-   "resumen": "El exportero del Valencia recibe el cariño de Almenara en un homenaje cargado de emoción y con un mensaje de confianza.",
-   "enlace": "https://as.com/futbol/jaume-con-aguirre-el-valencia-saldra-adelante-f202612-n/",
+   "deporte": "baloncesto",
+   "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
+   "enlace": "https://as.com/baloncesto/acb/zaragoza-real-madrid-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:11:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KZGWZLIIFNCBBCISW6F2CZRQ74.JPG?auth=097c21c324381004f7d448f1e8d9aebff23effdc0c30401713ebf79718c7bcea",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Atleti se levanta en Cholismo",
-   "resumen": "El Atlético vence con su vieja receta de contundencia en las áreas a un Celta que cae en descenso. Llorente y Hancko los goles. Gran debut de Arcos que no sirvió para arrancarle los miedos a su…",
-   "enlace": "https://as.com/futbol/simeone-recupera-el-cholismo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:08:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BJN4AW3PF5N73B3T4HMN55AFBY.jpg?auth=53b9fe76a2ebc049d7834808ba31c5cd5b5861f23c9635cdc749e8aa96cfb7df",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sigue en directo el Huesca-Real Madrid Castilla de Primera RFEF",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/primera-rfef/sigue-en-directo-el-huesca-real-madrid-castilla-de-primera-rfef-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T16:59:45.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251621_165303_still.0000001.jpg",
-   "calor": 7
+   "fecha": "2026-12-20T17:07:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JAUBGAYWMRP47HT336Y7GW5WVA.jpg?auth=4dbd411ed73c63137b550d259681ca97937da3836d5579bef3193e6fc097ea45",
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T16:19:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251606_161728_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -191,7 +201,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T15:58:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MNWSO3KI4FAKZDALLFJUHJZQDY.jpg?auth=33d556eea89684d367798e5b2c203ba104e76b8ca8d696d80ecd02f0a9d8a54e&smart=true&width=2895&height=1628",
-   "calor": 14.5,
+   "calor": 14,
    "medios": 3
   },
   {
@@ -202,7 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T14:00:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "boxeo",
@@ -272,7 +282,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T06:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo-eb9bf164-focus-min0.16-0.33-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -282,7 +292,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -292,7 +302,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -302,7 +312,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -4411,10 +4421,10 @@ window.DATOS = {
    "fecha": "2026-12-20T17:30Z",
    "local": "Alavés",
    "visita": "Elche",
-   "lc": 0,
+   "lc": 1,
    "vc": 0,
    "vivo": true,
-   "estado": "26'"
+   "estado": "71'"
   },
   {
    "deporte": "futbol",
@@ -4425,7 +4435,7 @@ window.DATOS = {
    "lc": 0,
    "vc": 0,
    "vivo": true,
-   "estado": "26'"
+   "estado": "67'"
   },
   {
    "deporte": "futbol",

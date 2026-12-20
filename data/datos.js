@@ -1,59 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T19:49:21.840Z",
+ "actualizado": "2026-12-20T21:04:13.732Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/polemica-analisis-y-reacciones-del-deportivo-real-madrid-de-laliga-ea-sports-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T19:46:38.000Z",
-   "imagen": "https://www.youtube.com/watch?v=4btN6I1YGps",
-   "calor": 15.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
-   "enlace": "https://as.com/baloncesto/acb/zaragoza-real-madrid-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T19:46:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BIQJZAKBCNJNPLS3CAG75H7EBA.jpg?auth=a2ab284664cc118a4ce7f0e4fe9b16708d54f7c61d4c46245633d06a2ef66ed1",
-   "calor": 15.5,
-   "medios": 3
-  },
   {
    "deporte": "futbol",
    "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
    "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
    "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T19:46:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SICKZOQXZBHUBFKZRVXJ4HMHGQ.jpg?auth=d509296ff4900e29236f2a9225eb25ba9321a1d46952c2e32f60fcd69fb7f3b5",
-   "calor": 15.5,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Andorra vs. Cádiz, jornada 19 de LaLiga Hypermotion",
-   "resumen": "El Cádiz se instala en la penultima posición de la tabla mientras que los andorranos respiran alejándose del descenso.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-andorra-vs-cadiz-jornada-19-de-laliga-hypermotion-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T19:44:15.000Z",
-   "imagen": null,
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Getafe 1 - Levante 0: resumen, goles y resultado del partido de LaLiga EA Sports",
-   "resumen": "Resumen, goles y resultado del Getafe - Levante, partido correspondiente a la jornada 17 de LaLiga EA Sports que se ha disputado este domingo en el Coliseum.",
-   "enlace": "https://as.com/futbol/primera/getafe-levante-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T19:43:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G7RPMJS52BKRFGH5BZ7YR5LBNI.jpg?auth=6c4db7541161a9cda1640baa25ffbe432e806fc5c01004a47b30c87e9dcfaf6a",
-   "calor": 7.5
+   "fecha": "2026-12-20T21:01:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CU3TUPVBO5KUDI2IFFVBVKQWXM.jpg?auth=5972c381a340aec72967a65a01dce54a2b2345a5f77fb882b7f87cfb21608343",
+   "calor": 11.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -61,19 +19,154 @@ window.DATOS = {
    "resumen": "Sigue la retransmisión en directo del Castellón - Granada, partido de la jornada 19 de LaLiga Hypermotion, que se disputa hoy, 20 de diciembre, en Castalia.",
    "enlace": "https://as.com/futbol/segunda/castellon-granada-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T19:41:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWDAGPUHMJLOXPGRNAZRYUBDXU.jpg?auth=3f90788e7480bd8c3e3af7d19e915fdd73229c5cb397c143b6c56182bffaedc0",
+   "fecha": "2026-12-20T20:54:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4MCFMCTZV5EBDAJLWDT6GFSHKU.jpeg?auth=6116b59c073f82477028c5f3b32016820af07b96b4ea9f87b9518868581df454",
    "calor": 7.4
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Bilbao vs Barcelona de la Liga Endesa",
-   "resumen": "Un último cuarto nefastó condenó a los azulgranas en Bilbao.",
-   "enlace": "https://as.com/videos/acb/resumen-del-bilbao-vs-barcelona-de-la-liga-endesa-f202612-v/",
+   "deporte": "futbol",
+   "titulo": "La contundente frase de Pochettino tras la derrota del Manchester United con el Arsenal que dejó último a su equipo en la Premier League",
+   "resumen": "El entrenador argentino se refirió al encuentro en el Emirates Stadium y lanzó una mirada optimista sobre el futuro de los Diablos Rojos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/20/la-contundente-frase-de-pochettino-tras-la-derrota-del-manchester-united-con-el-arsenal-que-dejo-ultimo-a-su-equipo-en-la-premier-league/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T20:49:33.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/UPCZHGU3ZJE7RLLGHVE4A7ECQM.JPG?auth=b8f50ded53ad678710d5df9e44c79a5ca1018cde33ade4d6ca9ed6862c1d69cf&smart=true&width=1959&height=1338",
+   "calor": 19.4,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/polemica-analisis-y-reacciones-del-deportivo-real-madrid-de-laliga-ea-sports-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T19:36:59.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
-   "calor": 7.4
+   "fecha": "2026-12-20T20:47:41.000Z",
+   "imagen": "https://www.youtube.com/watch?v=4btN6I1YGps",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Madrid abre una sima",
+   "resumen": "El líder suma en Zaragoza su 13ª victoria sin fallo en la Liga Endesa y aventaja en cuatro triunfos al Valencia y en cinco al Barça. Tavares es decisivo el día que iguala a Carroll.",
+   "enlace": "https://as.com/baloncesto/el-madrid-abre-una-sima-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T20:37:49.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tragedia en Sudáfrica: Arthur Sales, jugador del Mamelodi Sundowns, en estado crítico",
+   "resumen": "El atacante se encuentra ingresado y en estado crítico tras sufrir un golpe en la cabeza apenas tres días después de la final contra el PSG.",
+   "enlace": "https://as.com/futbol/internacional/tragedia-en-sudafrica-arthur-sales-jugador-del-mamelodi-sundowns-en-estado-critico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T20:22:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YWKFQMHEQJJSJN7OUAM6J7ML2M.jpg?auth=64e1cf93b4a342ef179adfb769569411fb7c5e4fb8e1dd5fd3917ca553b9e45b",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Casademont Zaragoza vs Real Madrid , jornada 13 de la Liga Endesa",
+   "resumen": "El Real Madrid consolida el liderato ante un Zaragoza que luchó hasta el final del encuentro. El máximo anotador del Real Madrid fue Edy Tavares.",
+   "enlace": "https://as.com/videos/acb/resumen-del-casademont-zaragoza-vs-real-madrid-jornada-13-de-la-liga-endesa-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T20:17:43.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bordalás: “El penalti es claro”",
+   "resumen": "El entrenador del Getafe compareció en la rueda de prensa posterior al encuentro ante el Levante.",
+   "enlace": "https://as.com/futbol/primera/bordalas-el-penalti-es-claro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T20:14:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RSXKTCS7PVNYXJ4OZKLG2FNKGA.jpg?auth=03bf3fc7e65a937540a34e30de5a66255b82863a0ee81e138ac43e610879f285",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
+   "enlace": "https://as.com/baloncesto/acb/zaragoza-real-madrid-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T20:09:52.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los goles vuelven a El Molinón-Quini para cerrar el año",
+   "resumen": "Gaspar, Pablo Vázquez y Casas acaban con la sequía goleadora sportinguista en la liga frente a un Leganés débil, que dio facilidades pese a llevar la iniciativa del juego.",
+   "enlace": "https://as.com/futbol/los-goles-vuelven-a-el-molinon-quini-para-cerrar-el-ano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:59:02.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Alavés vs. Elche, jornada 17 de LaLiga EA Sports",
+   "resumen": "Los de Sánchez Flores siguen lanzados y lo volvieron a demostrar ante el Elche. Toni Martínez sigue en racha.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-alaves-vs-elche-jornada-17-de-laliga-ea-sports-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:58:54.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dela: “Me duele que venga el árbitro y me diga que es clarísima”",
+   "resumen": "El central del Levante se lamentó por la jugada del penalti que propició la victoria del Getafe.",
+   "enlace": "https://as.com/futbol/dela-me-duele-que-venga-el-arbitro-y-me-diga-que-es-clarisima-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:58:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YYN2B3I5YVJXPHNKOVZY5WTNY4.jpg?auth=eff8dc7db48374e2138ae62899cd0813670927ace5636ed7079d4e0e330d78bf",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aprobados y suspensos del Celta: jóvenes sin colmillo y un veterano cascado",
+   "resumen": "Angelito Arcos, en su estreno en la Liga, fue el único atacante que puso en aprietos al Atlético. Una nueva lesión de Starfelt la pagaron muy cara los celestes.",
+   "enlace": "https://as.com/futbol/primera/aprobados-y-suspensos-del-celta-jovenes-sin-colmillo-y-un-veterano-cascado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:58:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/23WH5L4ZWJBKTCBPIXIXTN5JPY.jpg?auth=1c148766cd708b87a721c3cfab3aa4f6ea69e2b8abeb4bf7443480f6ed5086dc",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Navidad, dulce Navidad",
+   "resumen": "Sensacional fin de año del Alavés. Victoria importante ante el Elche, con la dupla Boyé-Toni de nuevo funcionando.",
+   "enlace": "https://as.com/futbol/navidad-dulce-navidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:54:40.000Z",
+   "imagen": null,
+   "calor": 5.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen y resultado del Bilbao - Barcelona: Liga Endesa 2026-27",
+   "resumen": "El Barça pierde, esta vez en ACB, ante un bravísimo Bilbao. Los azulgranas protagonizan su enésimo mal final. Sekulic, más cuestionado que nunca.",
+   "enlace": "https://as.com/baloncesto/acb/bilbao-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:53:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Otro penalti condena al Levante",
+   "resumen": "Munuera Montero, tras revisar la acción en el monitor, señaló la pena máxima que convirtió Enes Unal en el añadido.",
+   "enlace": "https://as.com/futbol/primera/otro-penaltito-condena-al-levante-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:47:13.000Z",
+   "imagen": null,
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -83,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:24:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YQ7YK776GBE63JFTJKVQ62BPRA.jpeg?auth=58b42f53fbcc137e8d127f9899f6ebc3bcdd867c0eaafeb6450149f938681540",
-   "calor": 7.3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -93,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:23:32.000Z",
    "imagen": null,
-   "calor": 5.8
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -103,7 +196,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T19:23:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TK4GHURNEBHILHXNIAXEOBCFXU.JPG?auth=726d4e2d23dfccbf3c4a5229a343272662295fa8bfc51377d4286795b077d7e9&smart=true&width=4105&height=2739",
-   "calor": 7.3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -113,28 +206,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:21:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FKPDHGDLZBIT5MRF6GEHQVXDRY.jpg?auth=bcba5efb90a034719b7e10ca886211ac3dce047c032ed00711629f40bfe2f1af",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal manda al Manchester United al fondo de la Premier League",
-   "resumen": "Los Red Devils mostraron una mejor cara, pero la derrota y el empate del Palace lo dejan como último lugar de la tabla.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17662035/arsenal-gano-un-partidazo-y-hundio-mas-a-manchester-united-en-la-premier-league",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T19:20:49.000Z",
-   "imagen": null,
-   "calor": 21.8,
-   "medios": 5
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
-   "titulo": "El Barça vive en el abismo",
-   "resumen": "El Bilbao Basket impone su fortaleza mental en otro día memorable y deja a Sekulic más cerca del abismo.",
+   "titulo": "El Barça se empadrona en el abismo",
+   "resumen": "El Bilbao Basket impone su fortaleza mental en otro día memorable y deja a Sekulic más cerca del adiós.",
    "enlace": "https://as.com/baloncesto/el-barca-vive-en-el-abismo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T19:17:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -144,78 +226,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T19:02:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28260ab0477.jpeg",
-   "calor": 23.1,
-   "medios": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gotō anota en el último minuto y guía Friburgo al segundo puesto",
-   "resumen": "Keisuke Gotō anotó en el tiempo de descuento para llevar al Friburgo al segundo lugar de la Bundesliga, y el Real Madrid, segundo clasificad",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261220/goto-anota-ultimo-minuto-guia-friburgo-segundo-puesto_934434.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-20T18:56:36.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28243ead5b2.jpeg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Mallorca pide explicaciones al CTA por las dos jugadas polémicas ante el Albacete",
-   "resumen": "El club pide explicaciones a las jugadas polémicas en el Carlos Belmonte.",
-   "enlace": "https://as.com/futbol/segunda/el-mallorca-pide-explicaciones-al-cta-por-las-dos-jugadas-polemicas-ante-el-albacete-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T18:55:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ED7RNNP2WBPTDOUHWU4XZQVVQY.jpg?auth=19cac999ead4c9839f46b3b0a0c835da83d1af75aac0b77d4c6e2b36b4a8e3d0",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Luis García: “Nos estamos cargando el fútbol”",
-   "resumen": "El entrenador del Mallorca estalló contra el arbitraje: “El gol anulado es una absoluta locura”.",
-   "enlace": "https://as.com/futbol/segunda/luis-garcia-nos-estamos-cargando-el-futbol-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T18:46:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5FRPDRLDKJIYFDV34UVWS3VGYY.jpg?auth=2cb3a3e9d98d98c89fff8b81ab38cc6b324488b5c6a49b422477e365dd51593d",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tatuajes e identidad en los futbolistas",
-   "resumen": "Entre moda, homenajes y recuerdos, los diseños acompañan a generaciones de deportistas; ayudan a comprender la relación entre el fútbol y la expresión personal.",
-   "enlace": "https://as.com/futbol/internacional/tatuajes-e-identidad-en-los-futbolistas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T18:40:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPOEEWTRCVEBBOS7UMQ7DSQENY.jpeg?auth=b174fe26ac992e3e6dfbb934ec72940053747e1fefe00061449bd6c660719f2c",
-   "calor": 6.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen y resultado del Bilbao - Barcelona: Liga Endesa 2026-27",
-   "resumen": "El Barça pierde, esta vez en ACB, ante un bravísimo Bilbao. Los azulgranas protagonizan su enésimo mal final. Sekulic, más cuestionado que nunca.",
-   "enlace": "https://as.com/baloncesto/acb/bilbao-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T18:34:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Caos histórico del United",
-   "resumen": "El Manchester United perdió ante el Arsenal y cayó a la última plaza de la Premier League. Solo cuatro equipos han evitado el descenso después de pasar la Navidad en el último puesto.",
-   "enlace": "https://as.com/futbol/internacional/caos-historico-del-united-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T18:30:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KPADV4L5YRC5ZL2JZLINFRJTSA.JPG?auth=3aa9f868ce78054fd0421be6c0c105fd007d09727e71ea63ded3eb580e4c75bb",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Es culpa mía; volvería a tomar la misma decisión”",
-   "resumen": "El entrenador del Celta no cambió a Starfelt, que se lesionó en el minuto 44, y jugando con uno menos encajó el 0-1 en el descuento de la primera parte.",
-   "enlace": "https://as.com/futbol/primera/es-culpa-mia-pero-volveria-a-tomar-la-misma-decision-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T18:12:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QMWEM7FCEVNMTHGKWF5NAVCQN4.jpg?auth=62db6441e7f39e71e01fcd9e35324ea466d92219980feb7065e10c26f686dc72",
-   "calor": 6.7
+   "calor": 18.5,
+   "medios": 4
   },
   {
    "deporte": "boxeo",
@@ -225,7 +237,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -235,8 +247,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T15:58:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MNWSO3KI4FAKZDALLFJUHJZQDY.jpg?auth=33d556eea89684d367798e5b2c203ba104e76b8ca8d696d80ecd02f0a9d8a54e&smart=true&width=2895&height=1628",
-   "calor": 21.6,
-   "medios": 5
+   "calor": 17,
+   "medios": 4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "La MLB ve insostenible actual sistema internacional de firmas",
+   "resumen": "Grandes Ligas ( MLB ) defendió la visión económica y laboral de la oficina del comisionado frente a la Asociación de Jugadores ( MLBPA ), asegurando que la liga ha planteado un modelo de competencia…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/la-mlb-ve-insostenible-actual-sistema-internacional-de-firmas/3754763",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-20T14:48:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/20/la-mlb-ve-insostenible-actual-sistema-internacional-de-firmas-43999d93-focus-0-0-400-300.jpg",
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +268,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T14:00:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
-   "calor": 4.6
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -256,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -266,7 +288,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 6.5
+   "calor": 5.9
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Bruce Meyer garantiza que no habrá tope salarial en la MLB",
+   "resumen": "En medio del paro patronal en MLB que se mantiene activo desde el miércoles 2 de este mes, Bruce Meyer , director ejecutivo interino del Sindicato de Peloteros de las Grandes Ligas (MLBPA en inglés)…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/bruce-meyer-garantiza-que-no-habra-tope-salarial-en-la-mlb/3754733",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-20T13:37:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/20/bruce-meyer-afrima-que-no-habra-tope-salarial-en-la-mlb-765d7a79-focus-min0.41-0.34-400-300.jpg",
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -276,7 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 4.4
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -286,7 +318,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 2.3
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -296,7 +328,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -307,26 +339,6 @@ window.DATOS = {
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
-   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
-   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -346,16 +358,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "149 puntos, ¿imposible?",
-   "resumen": "El Madrid visita Zaragoza tras batir en Lugo, con 126 tantos, su mejor marca fuera de casa en la ‘era ACB’. En 1982, cuando aún era la Liga Nacional, logró el récord absoluto, esos 149.",
-   "enlace": "https://as.com/baloncesto/acb/149-puntos-imposible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T06:14:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
    "calor": 1.5
   },
   {
@@ -441,7 +443,7 @@ window.DATOS = {
    "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/19/lidom-suspende-a-trevor-bauer-por-un-partido-y-lo-multa-con-rd20000/3754322",
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:55:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/14/estrellas-clasifica-y-pone-en-4-su-no-magico-para-ganar-la-regular-c87bff55-focus-0.08-0.52-400-300.jpg",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-suspende-a-trevor-bauer-por-un-partido-y-lo-multa-con-rd20000-5cfc6e6f-focus-0.13-0.3-400-300.jpg",
    "calor": 3.5
   },
   {
@@ -528,46 +530,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Encarnación y Pujols ingresan al Salón de la Fama del Béisbol Latino",
-   "resumen": "Grandes emociones se vivieron la noche del viernes en el Centro de Bellas Artes de Caguas , el cual sirvió de escenario del XIII Ceremonial de Exaltación del Salón de la Fama del Béisbol Latino , en…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino/3753956",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-18T23:54:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "\"Ahí vienen Los Tanques\", la edición de 1953 del Licey",
-   "resumen": "El combinado presentado por el Licey en 1953 fue un escuadrón que escribió una página dorada en la historia de la pelota dominicana a",
-   "enlace": "https://listindiario.com/el-deporte/20261218/vienen-tanques-edicion-1953-licey_934281.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-18T23:43:31.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
    "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
@@ -620,6 +582,7 @@ window.DATOS = {
    "parrafos": [
     "Al minuto 59, un gol de Toni Martínez abrió el marcador para el Alavés (1-0). Al minuto 71, un cabezazo de Lucas Boyé amplió la ventaja del Alavés (2-0).",
     "El Elche tuvo el 58% de la posesión y remató 7 veces (2 a puerta), frente a 18 remates (7 a puerta) del Alavés.",
+    "Asistieron 15,773 espectadores.",
     "En la clasificación, el Alavés es 9º con 24 puntos, y el Elche es 19º con 12 puntos."
    ],
    "marcador": {
@@ -656,6 +619,7 @@ window.DATOS = {
     "Al minuto 90+1, un penalti transformado por Enes Ünal abrió el marcador para el Getafe (1-0).",
     "Nacho Pérez vio la tarjeta roja al minuto 90+2 y dejó al Levante con uno menos.",
     "El Levante tuvo el 52% de la posesión y remató 5 veces (2 a puerta), frente a 16 remates (2 a puerta) del Getafe.",
+    "Asistieron 7,349 espectadores.",
     "En la clasificación, el Getafe es 16º con 16 puntos, y el Levante es 18º con 13 puntos."
    ],
    "marcador": {
@@ -1198,8 +1162,7 @@ window.DATOS = {
     "Paliza de las Águilas Cibaeñas: 10-2 a los Gigantes del Cibao. Steward Berroa se fue de 5-2 con un jonrón, un doble y tres impulsadas. También destacaron Geraldo Perdomo (2-2, un jonrón, dos impulsadas) y Aderlin Rodríguez (5-1, un jonrón, tres impulsadas). Las Águilas Cibaeñas conectaron 17 imparables por 8 de los Gigantes del Cibao.",
     "Los Leones del Escogido se imponen 5-2 ante los Tigres del Licey. Erik González se fue de 4-4. Los Leones del Escogido conectaron siete imparables por 7 de los Tigres del Licey.",
     "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .354; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14.",
-    "Próximos juegos: Toros del Este en casa de Gigantes del Cibao (5:00 p. m.); Águilas Cibaeñas en casa de Leones del Escogido (5:00 p. m.); Tigres del Licey en casa de Estrellas Orientales (5:00 p. m.)."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .354; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
    ],
    "tabla": {
     "cabeceras": [
@@ -4243,276 +4206,75 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-lidom-851510",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-13T21:00:00Z",
-   "titulo": "Trevor Bauer domina y las Estrellas Orientales vencen 6-2 a los Gigantes del Cibao",
-   "entradilla": "Las Estrellas Orientales derrotaron 6-2 a los Gigantes del Cibao el domingo 13 de diciembre en el Estadio Tetelo Vargas.",
-   "parrafos": [
-    "Raimel Tapia se fue de 4-4 con un doble y una impulsada. También destacaron Robinson Canó (4-3, un doble, una impulsada) y Rodolfo Castro (4-3). Las Estrellas Orientales conectaron 14 imparables por 7 de los Gigantes del Cibao.",
-    "El racimo decisivo llegó en la cuarta entrada, cuando las Estrellas Orientales fabricaron dos carreras.",
-    "Trevor Bauer se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cuatro bateadores. La derrota fue para Antonio Santos (cuatro entradas, dos carreras limpias).",
-    "Por los Gigantes del Cibao, Luis García Jr. se fue de 4-4 con un jonrón, dos dobles y dos impulsadas. Los Gigantes del Cibao cometieron un error a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Gigantes del Cibao",
-    "vc": 2,
-    "local": "Estrellas Orientales",
-    "lc": 6
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Gigantes del Cibao",
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      2,
-      7,
-      1
-     ],
-     [
-      "Estrellas Orientales",
-      1,
-      0,
-      0,
-      2,
-      2,
-      0,
-      0,
-      1,
-      "X",
-      6,
-      14,
-      0
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851466",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-13T21:00:00Z",
-   "titulo": "Paliza de los Toros del Este: 12-3 a los Leones del Escogido",
-   "entradilla": "Los Toros del Este derrotaron 12-3 a los Leones del Escogido el domingo 13 de diciembre en el Estadio Quisqueya Juan Marichal.",
-   "parrafos": [
-    "Thayron Liranzo se fue de 5-3 con dos dobles y cinco impulsadas. También destacaron Ronny Simon (4-3, un triple, tres impulsadas) y Jordan Beck (4-2, dos impulsadas). Los Toros del Este conectaron 14 imparables por 4 de los Leones del Escogido.",
-    "El racimo decisivo llegó en la quinta entrada, cuando los Toros del Este fabricaron cuatro carreras.",
-    "Roansy Contreras se llevó la victoria tras lanzar cinco entradas, en las que permitió una carrera limpia y ponchó a cuatro bateadores. La derrota fue para Sauryn Lao (cuatro entradas, cuatro carreras limpias).",
-    "Por los Leones del Escogido, Marco Hernández se fue de 5-1 con un doble y una impulsada. Los Leones del Escogido cometieron dos errores a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Toros del Este",
-    "vc": 12,
-    "local": "Leones del Escogido",
-    "lc": 3
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Toros del Este",
-      0,
-      1,
-      2,
-      0,
-      4,
-      2,
-      0,
-      3,
-      0,
-      12,
-      14,
-      1
-     ],
-     [
-      "Leones del Escogido",
-      0,
-      0,
-      0,
-      0,
-      1,
-      2,
-      0,
-      0,
-      0,
-      3,
-      4,
-      2
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851548",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-13T21:00:00Z",
-   "titulo": "Las Águilas Cibaeñas remontan y vencen 6-4 a los Tigres del Licey",
-   "entradilla": "Las Águilas Cibaeñas derrotaron 6-4 a los Tigres del Licey el domingo 13 de diciembre en el Estadio Cibao.",
-   "parrafos": [
-    "Ezequiel Duran se fue de 4-2 con cuatro impulsadas. También destacaron Steward Berroa (2-2). Las Águilas Cibaeñas conectaron siete imparables por 7 de los Tigres del Licey.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la tercera entrada, cuando las Águilas Cibaeñas fabricaron cuatro carreras.",
-    "Luis Pena se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cinco bateadores. Erick Mejia se apuntó el salvamento. La derrota fue para Adonis Medina (dos entradas y un tercio, cuatro carreras limpias).",
-    "Por los Tigres del Licey, Triston Casas se fue de 5-2 con un jonrón y una impulsada."
-   ],
-   "marcador": {
-    "visita": "Tigres del Licey",
-    "vc": 4,
-    "local": "Águilas Cibaeñas",
-    "lc": 6
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Tigres del Licey",
-      0,
-      0,
-      2,
-      0,
-      0,
-      1,
-      0,
-      0,
-      1,
-      4,
-      7,
-      0
-     ],
-     [
-      "Águilas Cibaeñas",
-      0,
-      0,
-      4,
-      2,
-      0,
-      0,
-      0,
-      0,
-      "X",
-      6,
-      7,
-      5
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-laliga-401882769",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T20:00Z",
-   "titulo": "Goleada del Real Madrid: 5-0 al Osasuna",
-   "entradilla": "El Real Madrid derrotó 5-0 al Osasuna el domingo 13 de diciembre en Santiago Bernabéu, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 23, un penalti transformado por Kylian Mbappé abrió el marcador para el Real Madrid (1-0). Al minuto 51, un gol de Bernardo Silva amplió la ventaja del Real Madrid (2-0). Al minuto 69, un gol de Arda Güler aumentó la cuenta (3-0).",
-    "Al minuto 77, un gol de Vinícius Júnior hizo crecer la diferencia (4-0). Al minuto 87, un gol de Carlos Espí siguió agrandando el marcador (5-0).",
-    "El Real Madrid tuvo el 64% de la posesión y remató 29 veces (10 a puerta), frente a 7 remates (0 a puerta) del Osasuna.",
-    "Asistieron 68,106 espectadores."
-   ],
-   "marcador": {
-    "visita": "Osasuna",
-    "vc": 0,
-    "local": "Real Madrid",
-    "lc": 5
-   },
-   "goles": [
-    {
-     "min": "23'",
-     "jugador": "Kylian Mbappé",
-     "equipo": "Real Madrid",
-     "tipo": "pen."
-    },
-    {
-     "min": "51'",
-     "jugador": "Bernardo Silva",
-     "equipo": "Real Madrid",
-     "tipo": ""
-    },
-    {
-     "min": "69'",
-     "jugador": "Arda Güler",
-     "equipo": "Real Madrid",
-     "tipo": ""
-    },
-    {
-     "min": "77'",
-     "jugador": "Vinícius Júnior",
-     "equipo": "Real Madrid",
-     "tipo": ""
-    },
-    {
-     "min": "87'",
-     "jugador": "Carlos Espí",
-     "equipo": "Real Madrid",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T20:00Z",
+   "local": "Deportivo",
+   "visita": "Real Madrid",
+   "lc": 0,
+   "vc": 1,
+   "vivo": true,
+   "estado": "46'"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T20:00Z",
+   "local": "Nets",
+   "visita": "Wizards",
+   "lc": 39,
+   "vc": 43,
+   "vivo": true,
+   "estado": "4:01 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T20:30Z",
+   "local": "Raptors",
+   "visita": "Rockets",
+   "lc": 26,
+   "vc": 23,
+   "vivo": true,
+   "estado": "2:32 - 1st"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-20T21:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Toros del Este",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-20T21:00:00Z",
+   "local": "Leones del Escogido",
+   "visita": "Águilas Cibaeñas",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-20T21:00:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Tigres del Licey",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
   {
    "deporte": "futbol",
    "liga": "LaLiga",
@@ -4710,66 +4472,6 @@ window.DATOS = {
    "vc": 5,
    "estado": "Final",
    "cid": "c-lidom-851534"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T20:00Z",
-   "local": "Deportivo",
-   "visita": "Real Madrid",
-   "lc": null,
-   "vc": null,
-   "estado": "4:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T20:00Z",
-   "local": "Nets",
-   "visita": "Wizards",
-   "lc": null,
-   "vc": null,
-   "estado": "4:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T20:30Z",
-   "local": "Raptors",
-   "visita": "Rockets",
-   "lc": null,
-   "vc": null,
-   "estado": "4:30 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-20T21:00:00Z",
-   "local": "Gigantes del Cibao",
-   "visita": "Toros del Este",
-   "lc": null,
-   "vc": null,
-   "estado": "5:00 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-20T21:00:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Águilas Cibaeñas",
-   "lc": null,
-   "vc": null,
-   "estado": "5:00 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-20T21:00:00Z",
-   "local": "Estrellas Orientales",
-   "visita": "Tigres del Licey",
-   "lc": null,
-   "vc": null,
-   "estado": "5:00 p. m."
   },
   {
    "deporte": "baloncesto",

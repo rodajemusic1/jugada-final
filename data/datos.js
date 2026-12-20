@@ -1,27 +1,108 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T22:56:37.079Z",
+ "actualizado": "2026-12-20T23:49:54.993Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Despedida de Carlos Tévez hoy, en vivo: homenaje en La Bombonera con Messi, Vidal, Agüero...",
-   "resumen": "Sigue en vivo online la retransmisión del duelo entre Amigos de Tevez vs Resto del Mundo para despedir al Apache en La Bombonera, en As.com.",
-   "enlace": "https://as.com/futbol/internacional/despedida-de-carlos-tevez-en-vivo-amistoso-en-directo-hoy-f202612-d/",
+   "titulo": "El emotivo recuerdo de Lionel Messi a su padre Jorge en la despedida de Carlos Tevez: “Quería que disfrutara de mi último Mundial”",
+   "resumen": "El goleador histórico de la selección argentina fue uno de los grandes invitados del Apache y antes del partido destacó la importancia de su familia",
+   "enlace": "https://www.infobae.com/deportes/2026/12/20/el-emotivo-recuerdo-de-lionel-messi-a-su-padre-jorge-en-la-despedida-de-carlos-tevez-queria-que-disfrutara-de-mi-ultimo-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T23:37:45.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/XMYL7JTEGBHJDO67L2DVDKO5NQ.jpg?auth=0f7b8e6599c7b553734a12680e47ab847ed7720d5d3eab959e419c0cd0968fa0&smart=true&width=1920&height=1280",
+   "calor": 7.4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Los Dodgers y los Giants ya no podrán usar gorras ni uniformes especiales durante el Pride Night",
+   "resumen": "La MLB eliminó las excepciones que permitían a ambos clubes modificar su indumentaria en esas jornadas, aunque las celebraciones y actividades con la comunidad LGBTQ+ continuarán",
+   "enlace": "https://www.infobae.com/estados-unidos/2026/12/20/los-dodgers-y-los-giants-ya-no-podran-usar-gorras-ni-uniformes-especiales-durante-el-pride-night/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T23:21:22.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/JHJGM2RP2NC6TJ7L2VL7R5HXYE.JPG?auth=eb54dfea068b2503c56fcf34c9d3c792744d39929ee08701815996548935bb64&smart=true&width=4996&height=3331",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Conflictos de interés en la dirección deportiva: una aproximación doctrinal",
+   "resumen": "Quien dirige un club o una liga, sea dirigente deportivo o mánager, accede por su cargo a información que no es pública: el monto de los con",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261220/conflictos-interes-direccion-deportiva-aproximacion-doctrinal_934452.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-20T23:15:54.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2862858d591.jpeg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El mejor Sevilla del último lustro, el más goleador de la última década",
+   "resumen": "Los de Nervión no sumaban tantos puntos a estas alturas del campeonato desde 2021, con Lopetegui, mientras que no hacía tantos goles desde Sampaoli.",
+   "enlace": "https://as.com/futbol/el-mejor-sevilla-del-ultimo-lustro-el-mas-goleador-de-la-ultima-decada-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T22:45:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/K5B7HR6JDBJXVE7FFRQCHZ6H54.jpg?auth=7f91cf4f39e56bf1bad2761fd58873c70ea29a2c3ebf2cb7b50a8c19609c49aa",
-   "calor": 11.4,
+   "fecha": "2026-12-20T23:15:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LAD57XVO7JK57PZ3EEDQVX6F3A.jpg?auth=853661dbd3a6cf8ea4251409d7a30d7f1804b7e6cfb4d30f1837e20d336dbafc",
+   "calor": 11.2,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Roncero se rinde a Mbappé con un discurso que tienen que escuchar: lo tiene muy claro",
-   "resumen": "Tomás Roncero es contundente sobre el momento de Mbappé y envía un aviso a navegantes tirando de la hemeroteca para confirmar su tesis. El madridista debe escucharlo y reflexionar.",
-   "enlace": "https://as.com/futbol/videos/roncero-se-rinde-a-mbappe-con-un-discurso-que-tienen-que-escuchar-lo-tiene-muy-claro-f202612-v/",
+   "titulo": "Diez goles que ponen a ‘Megatrón’ en el foco del mercado",
+   "resumen": "Arnu es el máximo goleador de Segunda y la joya de la cantera blanquivioleta; recién renovado hasta 2030, con 20 millones de clausula. Se desata el interés en torno a él.",
+   "enlace": "https://as.com/futbol/segunda/diez-goles-que-ponen-a-megatron-en-el-foco-del-mercado-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T22:31:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7YL42Q2UTZECTFZ4WQYSEOBPP4.png?auth=e60ecab544e2408e0172bba2fc3462fa66908daa78f1c39712e264fa90977640",
-   "calor": 7.3
+   "fecha": "2026-12-20T23:13:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DM2ZMDR3S5HSFPRTTXSSSIXS2M.jfif?auth=de1498f8354d7c9ddf41cb0f6c07c381429a610badf8089719c6073021e18d3c",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Raum, ocasión única",
+   "resumen": "El lateral zurdo internacional con Alemania termina contrato y decide estos días su futuro. Juve, Roma y Milan, interesados. El Leipzig casi asume su pérdida. El jugador, abierto a salir.",
+   "enlace": "https://as.com/futbol/internacional/raum-ocasion-unica-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T23:12:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R56LALXMOFFGRFZXLXLFWBHAGU.jpg?auth=ea3dbd3a82f9c2d2f924abe2d6e553918f1a255597e8341d63b0671b42be1056",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fer Pérez, el héroe del Antequera: “No todos los días se elimina a un equipo Champions”",
+   "resumen": "El portero del conjunto de Primera RFEF, protagonista de la histórica eliminación del Villarreal en Copa, vuelve a atender a AS para repasar los entresijos de una noche inolvidable y analizar a su…",
+   "enlace": "https://as.com/futbol/copa_del_rey/fer-perez-el-heroe-del-antequera-no-todos-los-dias-se-elimina-a-un-equipo-champions-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T23:11:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CWLXTKEN3FMCJO7ZU6XSNOTOEM.jpg?auth=765a1d3a815748ed0fd399271a6587fc0391ae7d4fad9759a38c4aa5d6301165",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Alineación posible del Betis ante el Athletic en LaLiga EA Sports",
+   "resumen": "Pellegrini tirará de sus titulares para buscar el triunfo en San Mamés. Sin Fornals ni Ceballos, necesita al mejor Isco. Vuelve Natan.",
+   "enlace": "https://as.com/futbol/primera/alineacion-posible-del-betis-ante-el-athletic-en-laliga-ea-sports-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T23:06:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IDI7U32POFE6NLXKWKRDWXET6M.jpg?auth=5f1cd5caee52e018cbe501c46a9857c14a56dbe691d7682e15077aee62187ecb",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un adiós a 2026 con goles",
+   "resumen": "Athletic y Betis siempre han adornado sus partidos con acierto ante la meta contraria. Terzic y Pellegrini ya se vieron las caras en la Premier.",
+   "enlace": "https://as.com/futbol/un-adios-a-2026-con-goles-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T23:04:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EUMXILG5ZFIZLLJFOSBMLHBOWE.jpg?auth=f1c2dfee99aeb3c4e3d44d7f2ca087ae3eb4f7d234a42823177709fbee2d8dc7",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Le salió del alma: la tajante respuesta de Mourinho sobre Vinicius",
+   "resumen": "José Mourinho volvió a ser preguntado por Vinicius y su respuesta dejó este momento de hartazgo del entrenador portugués.",
+   "enlace": "https://as.com/futbol/videos/le-salio-del-alma-la-tajante-respuesta-de-mourinho-sobre-vinicius-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T22:53:51.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251677_224007_still.0000001.jpg",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -31,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T22:21:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251674_223241_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -41,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T22:04:05.000Z",
    "imagen": null,
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -51,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:59:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUQHZXKF3NEGJLX3V4PCWW5OXU.png?auth=02575556c2fca3ced4608fed560dffbe6e2e8330dff1afbb2c826f2be2e5a427",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -61,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:59:33.000Z",
    "imagen": "https://www.youtube.com/watch?v=47QkfY5Eu1s",
-   "calor": 15,
+   "calor": 14.6,
    "medios": 3
   },
   {
@@ -72,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:58:00.000Z",
    "imagen": null,
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -81,8 +162,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/un-poco-de-mbappe-es-mucho-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T21:52:56.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RHGRYVSJFAF3CRLLPVYXP5L5Y.jpg?auth=38d4e4e70e3842bf48514c5e0af75612e7c8938649e012f48323d7ce4780040a",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -92,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:48:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CLIJ2FO3IJNKNO3DKXECZNNFOI.jpg?auth=abaf4bc23aec4086165f29790c8bf509b9fbd033e83d1ac79c60c2e34744d041",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +183,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T21:31:39.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b284860035d0.jpeg",
-   "calor": 12.8,
+   "calor": 12.3,
    "medios": 2
   },
   {
@@ -113,18 +194,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Getafe encuentra la luz antes de Navidad",
-   "resumen": "El conjunto de Bordalás suma dos victorias ante Ajax y Levante para acabar el año con un buen respiro.",
-   "enlace": "https://as.com/futbol/primera/el-getafe-encuentra-la-luz-antes-de-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T21:06:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFUIK4J6WNME5GCOE23CTUWFTE.jpg?auth=559258147536a573e89a14f511a14b6c72875cecb2b09d2f71fab6e55976cc0c",
-   "calor": 6.6
+   "calor": 14.2,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -134,17 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:05:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA5PT4MFIVMBNOQK3K6C4MLCBI.jpg?auth=8557ac33800c9bb4bd9572f2b29d6485c99f5ff6815eb7d9c9dc9bf0e3df03b5",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las dos caras de la UD Las Palmas de Albert Sánchez",
-   "resumen": "El conjunto amarillo ha combinado grandes actuaciones en el inicio de la etapa del catalán con un bache de resultados y sensaciones que rebaja el suflé.",
-   "enlace": "https://as.com/futbol/segunda/las-dos-caras-de-la-ud-las-palmas-de-albert-sanchez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T20:59:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OBIIVHOKGBBHHPWQGOIULDO4DM.jpeg?auth=3f0ed8637962fd9eed3219b4f998138303be3a2bd9bf6dedfb11685ad47556f9",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -154,7 +215,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T20:49:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UPCZHGU3ZJE7RLLGHVE4A7ECQM.JPG?auth=b8f50ded53ad678710d5df9e44c79a5ca1018cde33ade4d6ca9ed6862c1d69cf&smart=true&width=1959&height=1338",
-   "calor": 18.4,
+   "calor": 18,
    "medios": 4
   },
   {
@@ -165,18 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:37:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tragedia en Sudáfrica: Arthur Sales, jugador del Mamelodi Sundowns, en estado crítico",
-   "resumen": "El atacante se encuentra ingresado y en estado crítico tras sufrir un golpe en la cabeza apenas tres días después de la final contra el PSG.",
-   "enlace": "https://as.com/futbol/internacional/tragedia-en-sudafrica-arthur-sales-jugador-del-mamelodi-sundowns-en-estado-critico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T20:22:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YWKFQMHEQJJSJN7OUAM6J7ML2M.jpg?auth=64e1cf93b4a342ef179adfb769569411fb7c5e4fb8e1dd5fd3917ca553b9e45b",
-   "calor": 10.2,
-   "medios": 2
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -186,28 +236,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:17:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 10.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bordalás: “El penalti es claro”",
-   "resumen": "El entrenador del Getafe compareció en la rueda de prensa posterior al encuentro ante el Levante.",
-   "enlace": "https://as.com/futbol/primera/bordalas-el-penalti-es-claro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T20:14:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RSXKTCS7PVNYXJ4OZKLG2FNKGA.jpg?auth=03bf3fc7e65a937540a34e30de5a66255b82863a0ee81e138ac43e610879f285",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los goles vuelven a El Molinón-Quini para cerrar el año",
-   "resumen": "Gaspar, Pablo Vázquez y Casas acaban con la sequía goleadora sportinguista en la liga frente a un Leganés débil, que dio facilidades pese a llevar la iniciativa del juego.",
-   "enlace": "https://as.com/futbol/los-goles-vuelven-a-el-molinon-quini-para-cerrar-el-ano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T19:59:02.000Z",
-   "imagen": null,
-   "calor": 4.5
+   "calor": 13.7,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:53:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +257,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:24:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YQ7YK776GBE63JFTJKVQ62BPRA.jpeg?auth=58b42f53fbcc137e8d127f9899f6ebc3bcdd867c0eaafeb6450149f938681540",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +267,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T19:23:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TK4GHURNEBHILHXNIAXEOBCFXU.JPG?auth=726d4e2d23dfccbf3c4a5229a343272662295fa8bfc51377d4286795b077d7e9&smart=true&width=4105&height=2739",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -247,7 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:17:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -257,8 +287,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T19:02:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28260ab0477.jpeg",
-   "calor": 17.6,
+   "calor": 17.1,
    "medios": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Liga Endesa: Real Madrid sigue imbatible al doblegar a Casademont",
+   "resumen": "El Real Madrid sigue imbatible en la ACB tras sumar su decimotercera victoria seguida al vencer al Casademont Zaragoza (84-90) en un encuentro áspero, en el que los locales plantaron cara a su…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/20/liga-endesa-real-madrid-sigue-imbatible-al-doblegar-a-casademont/3754886",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-20T18:48:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/11/21/euroliga-olympiacos-derrota-al-real-madrid-de-andres-feliz-f28cb9bf-focus-0.27-0.49-400-300.jpg",
+   "calor": 13,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -268,7 +309,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -278,7 +319,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T17:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-vladimir-guerrero-jr-debutara-este-lunes-con-los-tigres-4c45a2da-focus-min0.09-0.53-400-300.jpg",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -288,7 +329,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T17:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/premier-league-manchester-united-pierde-ante-arsenal-y-es-colista-c70f4514-focus-0.53-0.33-400-300.jpg",
-   "calor": 16.6,
+   "calor": 16.2,
    "medios": 4
   },
   {
@@ -299,7 +340,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T14:48:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/la-mlb-ve-insostenible-actual-sistema-internacional-de-firmas-43999d93-focus-0-0-400-300.jpg",
-   "calor": 3.4
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -309,7 +350,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T14:00:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -319,7 +360,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -329,7 +370,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 8.9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -340,7 +381,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T13:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/bruce-meyer-afrima-que-no-habra-tope-salarial-en-la-mlb-765d7a79-focus-min0.41-0.34-400-300.jpg",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -350,7 +391,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -360,16 +401,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Flagg es el futuro",
-   "resumen": "Otro partidazo de Cooper Flagg ilumina a Dallas Mavericks. Por contra, Sergio de Larrea fue descartado en el último momento cuando se preparaba su regreso.",
-   "enlace": "https://as.com/baloncesto/nba/flagg-es-el-futuro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T08:09:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
    "calor": 1.5
   },
   {
@@ -510,16 +541,6 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Ezequiel Durán se va de 4-3 y contribuye al éxito de las Aguilas, equipo que asume el cuarto puesto",
-   "resumen": "Entre sus batazos se contaron jonrón y doblete, Los cibaeños se impusieron 7 vueltas por 5 al Licey.",
-   "enlace": "https://listindiario.com/el-deporte/20261218/ezequiel-duran-4-3-contribuye-exito-aguilas-equipo-asume-cuarto-puesto_934317.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-19T03:32:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fa44a08a6.jpeg",
-   "calor": -2.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Emiliano Vecchio venció por fallo dividido a Brian Sarmiento en el combate de futbolistas del Párense de Manos IV",
    "resumen": "El jugador surgido en Rosario Central se quedó con el duelo ante el ex Newell’s en el cuadrilátero",
@@ -528,17 +549,6 @@ window.DATOS = {
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "El Escogido se coloca a un empujón del round robin",
-   "resumen": "Los Leones pusieron un pie en el round robin la noche del viernes con su victoria 10-8 sobre las Estrellas Orientales en el estadio Quisqueya Juan Marichal , gracias a un rally de tres anotaciones en…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin/3753957",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-19T00:11:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -572,6 +582,106 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910151",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T21:00Z",
+   "titulo": "Devin Booker anota 35 y los Suns vencen a los Grizzlies",
+   "entradilla": "Los Suns derrotaron 105-96 a los Grizzlies el domingo 20 de diciembre en el FedExForum.",
+   "parrafos": [
+    "Por los Suns, Devin Booker fue el máximo anotador con 35 puntos y 9 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Suns lo ganaron 34-25.",
+    "En los Grizzlies, Cedric Coward fue el máximo anotador con 31 puntos, Zach Edey capturó 8 rebotes y Cam Spencer repartió 7 asistencias.",
+    "Los Suns quedan con récord de 14-14; los Grizzlies, con 19-11."
+   ],
+   "marcador": {
+    "visita": "Suns",
+    "vc": 105,
+    "local": "Grizzlies",
+    "lc": 96
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Suns",
+      22,
+      26,
+      34,
+      23,
+      105
+     ],
+     [
+      "Grizzlies",
+      23,
+      26,
+      25,
+      22,
+      96
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910150",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T20:30Z",
+   "titulo": "Los Raptors sobreviven 108-106 ante los Rockets en un final apretado",
+   "entradilla": "Los Raptors derrotaron 108-106 a los Rockets el domingo 20 de diciembre en el Scotiabank Arena.",
+   "parrafos": [
+    "Por los Raptors, Collin Murray-Boyles fue el máximo anotador con 20 puntos, RJ Barrett capturó 9 rebotes y Immanuel Quickley repartió 7 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Raptors lo ganaron 31-20.",
+    "En los Rockets, Alperen Sengun fue el máximo anotador con 26 puntos y 10 rebotes.",
+    "Los Raptors quedan con récord de 12-16; los Rockets, con 21-8."
+   ],
+   "marcador": {
+    "visita": "Rockets",
+    "vc": 106,
+    "local": "Raptors",
+    "lc": 108
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Rockets",
+      32,
+      27,
+      20,
+      27,
+      106
+     ],
+     [
+      "Raptors",
+      29,
+      22,
+      31,
+      26,
+      108
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-laliga-401882763",
    "tipo": "cronica",
@@ -4302,17 +4412,6 @@ window.DATOS = {
  ],
  "partidos": [
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T20:30Z",
-   "local": "Raptors",
-   "visita": "Rockets",
-   "lc": 104,
-   "vc": 103,
-   "vivo": true,
-   "estado": "27.2 - 4th"
-  },
-  {
    "deporte": "beisbol",
    "liga": "LIDOM",
    "fecha": "2026-12-20T21:00:00Z",
@@ -4321,7 +4420,7 @@ window.DATOS = {
    "lc": 7,
    "vc": 1,
    "vivo": true,
-   "estado": "Alta 6ª"
+   "estado": "Alta 9ª"
   },
   {
    "deporte": "beisbol",
@@ -4329,10 +4428,10 @@ window.DATOS = {
    "fecha": "2026-12-20T21:00:00Z",
    "local": "Leones del Escogido",
    "visita": "Águilas Cibaeñas",
-   "lc": 1,
+   "lc": 2,
    "vc": 9,
    "vivo": true,
-   "estado": "Alta 6ª"
+   "estado": "Alta 9ª"
   },
   {
    "deporte": "beisbol",
@@ -4340,10 +4439,32 @@ window.DATOS = {
    "fecha": "2026-12-20T21:00:00Z",
    "local": "Estrellas Orientales",
    "visita": "Tigres del Licey",
-   "lc": 2,
+   "lc": 6,
    "vc": 8,
    "vivo": true,
-   "estado": "Baja 5ª"
+   "estado": "Alta 7ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T23:00Z",
+   "local": "Cavaliers",
+   "visita": "Jazz",
+   "lc": 36,
+   "vc": 35,
+   "vivo": true,
+   "estado": "9:25 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T23:00Z",
+   "local": "Heat",
+   "visita": "Kings",
+   "lc": 45,
+   "vc": 35,
+   "vivo": true,
+   "estado": "6:37 - 2nd"
   },
   {
    "deporte": "baloncesto",
@@ -4351,10 +4472,21 @@ window.DATOS = {
    "fecha": "2026-12-20T21:00Z",
    "local": "Grizzlies",
    "visita": "Suns",
-   "lc": 76,
-   "vc": 89,
-   "vivo": true,
-   "estado": "9:26 - 4th"
+   "lc": 96,
+   "vc": 105,
+   "estado": "Final",
+   "cid": "c-nba-401910151"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T20:30Z",
+   "local": "Raptors",
+   "visita": "Rockets",
+   "lc": 108,
+   "vc": 106,
+   "estado": "Final",
+   "cid": "c-nba-401910150"
   },
   {
    "deporte": "futbol",
@@ -4575,26 +4707,6 @@ window.DATOS = {
    "vc": 5,
    "estado": "Final",
    "cid": "c-lidom-851534"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T23:00Z",
-   "local": "Cavaliers",
-   "visita": "Jazz",
-   "lc": null,
-   "vc": null,
-   "estado": "7:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T23:00Z",
-   "local": "Heat",
-   "visita": "Kings",
-   "lc": null,
-   "vc": null,
-   "estado": "7:00 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -4964,18 +5076,18 @@ window.DATOS = {
        "5.5"
       ],
       [
-       "Chicago Bulls",
+       "Toronto Raptors",
        12,
        16,
        ".429",
        "8"
       ],
       [
-       "Toronto Raptors",
-       11,
+       "Chicago Bulls",
+       12,
        16,
-       ".407",
-       "8.5"
+       ".429",
+       "8"
       ],
       [
        "Indiana Pacers",
@@ -5041,9 +5153,9 @@ window.DATOS = {
       [
        "Houston Rockets",
        21,
-       7,
-       ".750",
-       "1.5"
+       8,
+       ".724",
+       "2"
       ],
       [
        "Minnesota Timberwolves",
@@ -5055,9 +5167,9 @@ window.DATOS = {
       [
        "Memphis Grizzlies",
        19,
-       10,
-       ".655",
-       "4"
+       11,
+       ".633",
+       "4.5"
       ],
       [
        "Portland Trail Blazers",
@@ -5096,10 +5208,10 @@ window.DATOS = {
       ],
       [
        "Phoenix Suns",
-       13,
        14,
-       ".481",
-       "9"
+       14,
+       ".500",
+       "8.5"
       ],
       [
        "New Orleans Pelicans",

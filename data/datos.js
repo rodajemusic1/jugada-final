@@ -1,16 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T11:44:48.586Z",
+ "actualizado": "2026-12-20T13:01:44.321Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Rayo Vallecano - Málaga, en directo: LaLiga EA Sports hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/primera/rayo-vallecano-malaga-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T12:51:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HYAKBDNIYZHVXJFMK562DC2PF4.jpeg?auth=fb0b27f7ac8e3fb584df2abaf880f2e6aeea687d0bd144aa1070f5bc603f1d0d",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Celta de Vigo - Atlético de Madrid Madrid, en directo: LaLiga EA Sports, hoy en vivo",
    "resumen": "El Celta de Vigo recibe al Atlético de Madrid (16:15) en su casa.",
    "enlace": "https://as.com/futbol/primera/celta-de-vigo-atletico-de-madrid-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T11:41:01.000Z",
+   "fecha": "2026-12-20T12:50:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TEXKOBHPUBCWVGII4OLYMC4MF4.jpg?auth=54b28ef2088546828f3783260aa5ac4c0d6a53572eac735ef6e619e4bfc7310f",
-   "calor": 7.5
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -18,29 +28,59 @@ window.DATOS = {
    "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
    "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T11:40:01.000Z",
+   "fecha": "2026-12-20T12:50:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rayo Vallecano - Málaga, en directo: LaLiga EA Sports hoy, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/primera/rayo-vallecano-malaga-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T11:40:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QSYGO4W7VBMDHH4W77OWE2KXKA.jpg?auth=c598fa3c159b9dac348d2d6345ca9ab661abb77e1fe66f32a6562b3c85c4fee1",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine ‘consigue’ un día más de vacaciones a la plantilla",
-   "resumen": "El Barcelona finalmente regresará el 29 de diciembre de las vacaciones navideñas. Flick concede un día más de fiesta como premio al equipo y porque Yamal no podría estar el 28 al tener un evento en…",
-   "enlace": "https://as.com/futbol/lamine-consigue-un-dia-mas-de-vacaciones-a-la-plantilla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T11:28:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S3AWFWBWMJOVFAE2RNY7HQ6KHE.jpg?auth=53bac96bbc257c27091054468814505d2cd75b0cdf8376eec94f625737cf03c8",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Va camino de superar a Messi y Cristiano: los brutales datos goleadores de Raphinha en LaLiga",
+   "resumen": "El brasileño está sumando cifras a un ritmo endiablado jugando como delantero centro. Si mantiene la proyección puede lograr algo que solo Messi y Cristiano han conseguido en Primera División.",
+   "enlace": "https://as.com/futbol/videos/va-camino-de-superar-a-messi-y-cristiano-los-brutales-datos-goleadores-de-raphinha-en-laliga-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T12:41:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U7FJDG4Z2VCWJIEPFES6URIQV4.jpg?auth=ad230780969be9a3c296e67a957cac24db159952ced9277015672765e5ce3a44",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mourinho vuelve al plan A",
+   "resumen": "El entrenador del Real Madrid recupera para Riazor un equipo de gala después de la rotación extrema en Copa en Ávila. Regresan los Mbappé, Bellingham, Güler, Valverde...",
+   "enlace": "https://as.com/futbol/primera/mourinho-vuelve-al-plan-a-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T11:52:16.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251376_093020_still.0000001.jpg",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Ceuta, una recaída en plena agonía",
+   "resumen": "El retroceso ante el Eibar desvirtúa los síntomas de mejoría apreciados en Leganés y obliga a una profunda reflexión en el Murube, con Lobera aún sin ganar y la permanencia en chino.",
+   "enlace": "https://as.com/futbol/segunda/el-ceuta-una-recaida-en-plena-agonia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T11:24:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CAHXT42QTJD5TJNK3WQIQQJVQQ.jpeg?auth=02b38f315ff7538676997e2b0de5aa53d738e96cb73c3ed08f572f95f6976e0b",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fiorentina-Bolonia, en directo: Serie A, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/fiorentina-bolonia-en-directo-serie-a-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T11:20:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RJ6ZWEJFG5LFNJTZLNG3X4EQEA.jpg?auth=5b7d889e50e1c8c48e86b5c9a8b4e2e12db72ead269a4f8d32ef261d933e5d4b",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Qué hay detrás de los pitos a Márquez en el Camp Nou",
+   "resumen": "Un sector del público blaugrana recibió con abucheos y gritos de “Independencia” al piloto, que celebró su último título con la bandera de España y al grito de “Yo soy español”.",
+   "enlace": "https://as.com/futbol/primera/que-hay-detras-de-los-pitos-a-marquez-en-el-camp-nou-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T10:42:58.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251556_105356_still.0000001.jpg",
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -50,17 +90,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T10:38:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NM4MHYZT5JGHFKVV6GB7ML6FIU.jpg?auth=86a8dc3289bcfe5af81c6c14dc035499a509e73cd46dfd8fe4f780536dea69f7",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Olise ‘da la nota’ en el vídeo navideño del Bayern: las redes no dan crédito con él",
-   "resumen": "El Bayern compartió este vídeo navideño cantando el ‘Jingle Bells’. La actitud de Olise ha llamado la actitud de todo el mundo.",
-   "enlace": "https://as.com/futbol/videos/el-video-del-bayern-cantando-villancicos-del-que-todo-el-mundo-habla-lo-de-olise-no-se-lo-explica-nadie-f202612-v/",
+   "titulo": "Gorrotxa sufre una fractura nasal y a Gerard Martín pueden caerle hasta tres partidos",
+   "resumen": "La Real Sociedad confirma una fractura no desplazada de los huesos propios de la nariz tras la patada involuntaria del defensor culé en el Camp Nou.",
+   "enlace": "https://as.com/futbol/primera/gorrotxategi-sufre-una-fractura-nasal-tras-el-golpe-recibido-en-el-camp-nou-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T10:27:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIIHUCXUWFBYXECOWJAVJNAXGA.png?auth=0869fc35c73bdd49df52f2fdaad0f4abea4b6de5575d9d29e5cfa14afb558f01",
-   "calor": 6.9
+   "fecha": "2026-12-20T10:32:33.000Z",
+   "imagen": null,
+   "calor": 4.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fort: “Encajar dos goles tan rápido no es la forma de venir a jugar a Barcelona”",
+   "resumen": "El jugador de la Real Sociedad, ex del conjunto azulgrana, fue duro con la actuación de su equipo en los primeros minutos del partido.",
+   "enlace": "https://as.com/futbol/primera/fort-encajar-dos-goles-tan-rapido-no-es-la-forma-de-venir-a-jugar-a-barcelona-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T10:17:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5H4LMXTXHVOB3D5D667YAMAZG4.jpg?auth=556bf3d7d26aa34bcf2d3e817cc3fedc84da459f42173af812997cd4a68024d5",
+   "calor": 10.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -70,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:37:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261211/1248435_104933_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -80,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:22:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZEL5FIBXVJS7JCBW2DSIUL6IU.jpg?auth=128f25fa6af2bc67cd1d54b08090da6d63f4bcdaf77bbe35fdabcc77f2d5cd63",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -100,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5QEGSQJJNRPX7C4AIUDA44XQ3Y.jpg?auth=90d6ccceb2338274e565780803bc6f58c8280e25a576d40e69c71048e404fce0",
-   "calor": 5.9
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -109,8 +160,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/flagg-es-el-futuro-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UM4PHQJ34ZLAJKKJPJHPPFVTDQ.jpg?auth=df8e140e6a5ffd19af1b857f4395f07e60c3b5f2f27a9fbaac1f4f02b0077d4b",
-   "calor": 5.7
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -120,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:59:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFRKMNDKLZK6TPWSWQTUMNDUP4.jpg?auth=839ea1fc72eaf56a456249d8e54da1fddd34bd7473551b58d62508f6e7f4df90",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -130,37 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cafú a Endrick: “Si hubiera un club como el Milan...”",
-   "resumen": "La leyenda de Brasil, Cafú, habló sobre la situación que está viviendo Endrick en el Real Madrid.",
-   "enlace": "https://as.com/futbol/primera/cafu-a-endrick-si-hubiera-un-club-como-el-milan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T07:28:05.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251380_094532_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arnau, la luz en Vigo",
-   "resumen": "El goleador será titular en Liga tras su exhibición en la Copa. De nuevo en Galicia, ante el Celta formará pareja con Jonathan David.",
-   "enlace": "https://as.com/futbol/primera/arnau-la-luz-en-vigo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T07:14:09.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Internacional Santa Tecla: el equipo más joven en ganar una copa en el fútbol salvadoreño",
-   "resumen": "Una roja directa al minuto 10, un marcador inamovible durante toda la prórroga y una definición a penales que cambió la historia del club. Así se escribió el Apertura 2026 en El Salvador",
-   "enlace": "https://www.infobae.com/el-salvador/2026/12/20/internacional-santa-tecla-el-equipo-mas-joven-en-ganar-una-copa-en-el-futbol-salvadoreno/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T06:35:29.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/TOI46RTVFZFSNBWEJDYJQI4B24.jpg?auth=7897576e91908c8ed296305f8f5cb79160a1be821c0a7000508692e36bfcdbd7&smart=true&width=2048&height=1387",
-   "calor": 4.9
+   "calor": 4.7
   },
   {
    "deporte": "boxeo",
@@ -170,17 +191,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T06:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo-eb9bf164-focus-min0.16-0.33-400-300.jpg",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Amatucci: “Bellingham lo tiene todo, es de los jugadores más completos del mundo”",
-   "resumen": "El joven mediocentro italiano, una de las revelaciones del Deportivo, habla con AS del partido ante el Real Madrid, su carrera, metas, la Fiorentina, referentes, futuro...",
-   "enlace": "https://as.com/futbol/primera/amatucci-bellingham-lo-tiene-todo-es-de-los-jugadores-mas-completos-del-mundo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T06:24:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G2P2BPG2ZRJANBUUZS3CVLALKI.jpg?auth=e8f9795502497781999aadb067fd376ffe61b17d98abd9ec68ef3c97ba1cc54e",
-   "calor": 4.8
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 4.8
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -200,17 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Entre ‘Gladiator’ y Latre",
-   "resumen": "Bordalás, protagonista de la semana por roces y remontadas, es un técnico hecho así mismo desde los campos de tierra. Aquí, detalles inéditos de su carrera.",
-   "enlace": "https://as.com/futbol/primera/entre-gladiator-y-latre-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T06:12:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PE6HNUBKHZHR7G3SGBOBEOUVP4.jpg?auth=044c5b83e66116ed6c5d02ecc5dbb88e2d9b1795be3fea27283415f356315f93",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -230,7 +231,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 7.6,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -241,7 +242,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 7.5,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -252,7 +253,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:01:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 3.1
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -262,7 +263,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T02:54:07.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2742ef689cc.r_d.626-381-0.jpeg",
-   "calor": 9.1,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -273,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-aguilas-vencen-a-gigantes-en-el-debut-de-perdomo-f028b54c-focus-0.08-0.51-400-300.jpg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -4395,54 +4396,6 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882776",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T13:00Z",
-   "titulo": "Reparto de puntos: Atlético 2, Valencia 2",
-   "entradilla": "El Atlético y el Valencia empataron 2-2 el domingo 13 de diciembre en Riyadh Air Metropolitano, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 18, un autogol de Copete abrió el marcador para el Atlético (1-0). Al minuto 29, un gol de Umar Sadiq puso el empate para el Valencia (1-1). Al minuto 34, un tiro libre de Alejandro Grimaldo adelantó al Atlético (2-1).",
-    "Al minuto 44, un gol de Arnaut Danjuma puso el empate para el Valencia (2-2).",
-    "Hugo Duro vio la tarjeta roja al minuto 87 y dejó al Valencia con uno menos.",
-    "El Atlético tuvo el 63% de la posesión y remató 12 veces (2 a puerta), frente a 4 remates (3 a puerta) del Valencia."
-   ],
-   "marcador": {
-    "visita": "Valencia",
-    "vc": 2,
-    "local": "Atlético",
-    "lc": 2
-   },
-   "goles": [
-    {
-     "min": "18'",
-     "jugador": "Copete",
-     "equipo": "Atlético",
-     "tipo": "p.p."
-    },
-    {
-     "min": "29'",
-     "jugador": "Umar Sadiq",
-     "equipo": "Valencia",
-     "tipo": ""
-    },
-    {
-     "min": "34'",
-     "jugador": "Alejandro Grimaldo",
-     "equipo": "Atlético",
-     "tipo": ""
-    },
-    {
-     "min": "44'",
-     "jugador": "Arnaut Danjuma",
-     "equipo": "Valencia",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -7055,43 +7008,43 @@ window.DATOS = {
       0.48
      ],
      [
+      "Cooper Flagg",
+      "Mavericks",
+      26,
+      35,
+      26.615385,
+      6.8461537,
+      7.6923075,
+      2.1923077,
+      1,
+      48.744998931884766,
+      1.5
+     ],
+     [
       "Jamal Murray",
       "Nuggets",
-      24,
-      36.25,
-      25.916666,
-      4.375,
-      5.3333335,
-      1.3333334,
-      1,
-      49.880001068115234,
-      3.125
+      25,
+      36.32,
+      26.04,
+      4.48,
+      5.52,
+      1.4,
+      0.96,
+      50,
+      3.12
      ],
      [
       "Austin Reaves",
       "Lakers",
-      21,
-      36.285713,
-      25.809525,
-      4.142857,
-      5.047619,
-      1.0476191,
-      0.23809524,
-      48.90700149536133,
-      2.5714285
-     ],
-     [
-      "Cooper Flagg",
-      "Mavericks",
-      25,
-      35.04,
-      25.76,
-      6.84,
-      7.68,
-      2.16,
-      0.96,
-      47.356998443603516,
-      1.48
+      22,
+      36.272728,
+      25.863636,
+      4.1363635,
+      5.181818,
+      1.0909091,
+      0.27272728,
+      48.31999969482422,
+      2.6363637
      ],
      [
       "Devin Booker",
@@ -7187,28 +7140,28 @@ window.DATOS = {
      [
       "Nikola Jokic",
       "Nuggets",
-      25,
-      36.36,
-      24.28,
-      10.44,
-      8.8,
-      1.52,
-      0.8,
-      53.07500076293945,
-      1.32
+      26,
+      36.384617,
+      24.038462,
+      10.192307,
+      8.730769,
+      1.5,
+      0.7692308,
+      52.77199935913086,
+      1.3076923
      ],
      [
       "Deni Avdija",
       "Trail Blazers",
-      25,
-      32.92,
-      24,
-      7.24,
-      6.2,
-      1.08,
-      0.52,
-      48.882999420166016,
-      2.16
+      26,
+      33.153847,
+      23.692308,
+      7.423077,
+      6.3076925,
+      1.0384616,
+      0.5,
+      48.095001220703125,
+      2.1538463
      ],
      [
       "Zion Williamson",
@@ -7304,15 +7257,15 @@ window.DATOS = {
      [
       "Nickeil Alexander-Walker",
       "Hawks",
-      26,
-      31.807692,
-      20.73077,
-      3.3461537,
-      2.8846154,
-      1.1153846,
-      0.46153846,
-      40.323001861572266,
-      3.1923077
+      27,
+      31.814816,
+      20.851852,
+      3.4814816,
+      3,
+      1.1111112,
+      0.4814815,
+      40,
+      3.1851852
      ],
      [
       "Keyonte George",
@@ -7421,15 +7374,15 @@ window.DATOS = {
      [
       "Brandon Miller",
       "Hornets",
-      24,
-      31.125,
-      19.166666,
-      4.7916665,
-      2.9583333,
-      0.9166667,
-      0.7083333,
-      36.507999420166016,
-      2.625
+      25,
+      31.44,
+      19.12,
+      4.68,
+      3,
+      0.92,
+      0.68,
+      36.382999420166016,
+      2.6
      ],
      [
       "Dylan Harper",
@@ -7460,15 +7413,28 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      25,
-      34.24,
-      18.64,
-      3.64,
-      3.08,
-      1.04,
-      0.48,
-      43.220001220703125,
-      4.16
+      26,
+      34.26923,
+      18.76923,
+      3.5769231,
+      3.1153846,
+      1,
+      0.5,
+      43.36000061035156,
+      4.1923075
+     ],
+     [
+      "Coby White",
+      "Hornets",
+      19,
+      26.263159,
+      18.68421,
+      2.6842105,
+      4.3157897,
+      0.7894737,
+      0.31578946,
+      41.1349983215332,
+      2.5789473
      ],
      [
       "Yaxel Lendeborg",
@@ -7482,19 +7448,6 @@ window.DATOS = {
       0.7407407,
       46.01499938964844,
       1.7407408
-     ],
-     [
-      "LaMelo Ball",
-      "Timberwolves",
-      22,
-      29.136364,
-      18.545454,
-      4.318182,
-      6.409091,
-      1.4545455,
-      0.13636364,
-      41.17599868774414,
-      3.5
      ],
      [
       "Domantas Sabonis",
@@ -7512,28 +7465,28 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      26,
-      31.884615,
-      12.576923,
-      11.038462,
-      2.1153846,
-      1.0384616,
-      2.1923077,
-      66.02899932861328,
-      0.03846154
+      27,
+      32,
+      12.555555,
+      11.111111,
+      2.0370371,
+      1.037037,
+      2.2222223,
+      66.51200103759766,
+      0.037037037
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      27,
-      27.518518,
-      11.259259,
+      28,
+      27.642857,
       11,
-      2.2222223,
-      0.5185185,
-      2.1111112,
-      56.30599975585937,
-      0.8148148
+      10.964286,
+      2.1785715,
+      0.53571427,
+      2.0357144,
+      56.19499969482422,
+      0.78571427
      ],
      [
       "Isaiah Hartenstein",
@@ -7577,15 +7530,15 @@ window.DATOS = {
      [
       "Josh Giddey",
       "Bulls",
-      25,
-      28.72,
-      10.76,
-      6.6,
-      8.84,
-      0.52,
-      0.52,
-      42.742000579833984,
-      1.16
+      26,
+      28.538462,
+      10.423077,
+      6.5,
+      8.730769,
+      0.5,
+      0.5,
+      41.3129997253418,
+      1.1153846
      ],
      [
       "Dyson Daniels",
@@ -7744,6 +7697,19 @@ window.DATOS = {
       3.6153846
      ],
      [
+      "LaMelo Ball",
+      "Timberwolves",
+      22,
+      29.136364,
+      18.545454,
+      4.318182,
+      6.409091,
+      1.4545455,
+      0.13636364,
+      41.17599868774414,
+      3.5
+     ],
+     [
       "Tristan da Silva",
       "Magic",
       24,
@@ -7846,14 +7812,14 @@ window.DATOS = {
      [
       "Los Angeles Lakers",
       "",
-      117.81481,
-      41.48148,
-      24.592592,
-      10.407408,
-      5.7777777,
-      48.14699935913086,
-      36.2763911485672,
-      15.296296
+      117.67857,
+      41.535713,
+      24.642857,
+      10.5,
+      5.785714,
+      48.12300109863281,
+      36.245352029800415,
+      15.285714
      ],
      [
       "San Antonio Spurs",
@@ -7892,18 +7858,6 @@ window.DATOS = {
       14.862069
      ],
      [
-      "Denver Nuggets",
-      "",
-      115.48,
-      40.92,
-      27.68,
-      8.84,
-      4.44,
-      48.41999816894531,
-      34.50439274311066,
-      13.2
-     ],
-     [
       "Cleveland Cavaliers",
       "",
       115.14286,
@@ -7916,28 +7870,28 @@ window.DATOS = {
       13.892858
      ],
      [
-      "Chicago Bulls",
+      "Denver Nuggets",
       "",
-      114.96296,
-      42.48148,
-      28.074074,
-      7.9259257,
-      5.4074073,
-      46.23699951171875,
-      35.12773811817169,
-      15.444445
+      115.11539,
+      40.846153,
+      27.615385,
+      8.923077,
+      4.3076925,
+      48.321998596191406,
+      34.66183543205261,
+      13.269231
      ],
      [
-      "Atlanta Hawks",
+      "Chicago Bulls",
       "",
-      114.42308,
-      45.5,
-      29.115385,
-      9.692307,
-      3.7692308,
-      44.76900100708008,
-      33.30308496952057,
-      14.692307
+      114.67857,
+      42.214287,
+      27.928572,
+      8,
+      5.464286,
+      46.15999984741211,
+      35.039716958999634,
+      15.392858
      ],
      [
       "New Orleans Pelicans",
@@ -7952,6 +7906,42 @@ window.DATOS = {
       14.448276
      ],
      [
+      "Atlanta Hawks",
+      "",
+      113.85185,
+      45.37037,
+      29.25926,
+      9.592592,
+      3.7407408,
+      44.643001556396484,
+      33.1877738237381,
+      14.407408
+     ],
+     [
+      "Portland Trail Blazers",
+      "",
+      113.82143,
+      46.714287,
+      25.035715,
+      7,
+      5.357143,
+      44.61199951171875,
+      34.743693470954895,
+      15.785714
+     ],
+     [
+      "Dallas Mavericks",
+      "",
+      113.74074,
+      43.296295,
+      26.74074,
+      9.888889,
+      5.5555553,
+      47.00699996948242,
+      33.5046261548996,
+      14.259259
+     ],
+     [
       "Boston Celtics",
       "",
       113.67857,
@@ -7964,18 +7954,6 @@ window.DATOS = {
       14.035714
      ],
      [
-      "Portland Trail Blazers",
-      "",
-      113.62963,
-      46.37037,
-      24.814816,
-      7,
-      5.4814816,
-      44.49100112915039,
-      34.427610039711,
-      15.62963
-     ],
-     [
       "Indiana Pacers",
       "",
       113.40741,
@@ -7986,18 +7964,6 @@ window.DATOS = {
       47.37699890136719,
       34.88371968269348,
       13.296296
-     ],
-     [
-      "Dallas Mavericks",
-      "",
-      113.19231,
-      43.03846,
-      26.653847,
-      9.884615,
-      5.4615383,
-      46.73400115966797,
-      33.544304966926575,
-      14.307693
      ],
      [
       "Phoenix Suns",
@@ -8120,18 +8086,6 @@ window.DATOS = {
       12.678572
      ],
      [
-      "Orlando Magic",
-      "",
-      109.11539,
-      44.153847,
-      26.384615,
-      7.4615383,
-      4.3076925,
-      45.70500183105469,
-      36.660078167915344,
-      15.153846
-     ],
-     [
       "Washington Wizards",
       "",
       109.03571,
@@ -8142,6 +8096,18 @@ window.DATOS = {
       45.41299819946289,
       34.375,
       13.321428
+     ],
+     [
+      "Orlando Magic",
+      "",
+      108.44444,
+      44.555557,
+      26.25926,
+      7.3333335,
+      4.2222223,
+      45.4109992980957,
+      36.268940567970276,
+      15.148149
      ],
      [
       "LA Clippers",
@@ -8170,14 +8136,14 @@ window.DATOS = {
      [
       "Charlotte Hornets",
       "",
-      103.65385,
-      46.115383,
-      22.5,
-      6.8076925,
-      4.4615383,
-      41.979000091552734,
-      33.53927731513977,
-      16.307692
+      103.81481,
+      45.74074,
+      22.518518,
+      7.0740743,
+      4.6666665,
+      41.97700119018555,
+      33.56105983257294,
+      16.11111
      ]
     ]
    }
@@ -8469,9 +8435,9 @@ window.DATOS = {
       8.884615
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      8.84
+      "Nikola Jokic",
+      "Nuggets",
+      8.730769
      ]
     ]
    },
@@ -8493,7 +8459,7 @@ window.DATOS = {
      [
       "Cooper Flagg",
       "Mavericks",
-      2.16
+      2.1923077
      ]
     ]
    },
@@ -8510,12 +8476,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.1923077
+      2.2222223
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2.1111112
+      2.0357144
      ]
     ]
    },
@@ -8537,7 +8503,7 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      4.16
+      4.1923075
      ]
     ]
    }

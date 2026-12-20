@@ -1,7 +1,57 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-19T23:41:17.668Z",
+ "actualizado": "2026-12-20T01:10:37.462Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Trofeo de Campeones",
+   "resumen": "River Plate se consagró campeón del Trofeo de Campeones 2026 tras vencer a Belgrano en el Estadio Mario Alberto Kempes de Córdoba . Con este resultado, el Millonario alcanzó su título oficial número…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/20/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-trofeo-de-campeones/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T01:06:28.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/FD3CR5I3JZHMFHWWAFTG3CZJYQ.png?auth=48e41e778b3aa6f32fc72542f0f5f81ef3ea0160c1e44f811fa8ee8a502ee3a8&smart=true&width=2752&height=1536",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tras la consagración de River Plate, quedaron definidos los 7 campeones del año en el fútbol argentino",
+   "resumen": "Con la victoria del Millonario ante el Pirata en el Mario Alberto Kempes, se repartieron todas las estrellas del fútbol argentino de la temporada",
+   "enlace": "https://www.infobae.com/deportes/2026/12/20/tras-la-consagracion-de-river-plate-quedaron-definidos-los-7-campeones-del-ano-en-el-futbol-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T01:03:21.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OETRWVVEHBABRDL3UC3YDQGEX4.JPG?auth=85a832c887b4cc973d055d32a7f56f4ed984b1cd42f2ab1992523b24629302dc&smart=true&width=3375&height=1898",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dos pases exquisitos y un gol: la inolvidable actuación de Ángel Correa para el 4-0 de River Plate sobre Belgrano en el Trofeo de Campeones",
+   "resumen": "El delantero argentino participó en los primeros tres goles además de marcar el cuarto tanto en la victoria del equipo dirigido por Leonardo Ponzio en el Trofeo de Campeones",
+   "enlace": "https://www.infobae.com/deportes/2026/12/20/la-inolvidable-actuacion-de-angel-correa-para-liderar-la-goleada-4-0-de-river-plate-sobre-belgrano-en-el-trofeo-de-campeones/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T00:57:00.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7V3MU4NDUNFJBKRPSRUTIWNLHE.JPG?auth=f66ae31c9ea0be6c34b2a8c67829d9de2200735051bafe5b785a9bd4ae39974c&smart=true&width=2253&height=1267",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Boca lo dio ocho veces a préstamo en diez años, quedó libre este año y se convirtió en héroe del ascenso de Deportivo Madryn a Primera",
+   "resumen": "Nazareno Solís anotó un gol y provocó otro en el triunfo por 3 a 2 ante Colón en la final del Reducido de la Primera Nacional",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/boca-lo-dio-ocho-veces-a-prestamo-en-diez-anos-quedo-libre-este-ano-y-se-convirtio-en-heroe-del-ascenso-de-deportivo-madryn-a-primera/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T00:02:54.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/EIQR7VKX7RCVJMY4QSFB6LTLA4.jpg?auth=43264e3550cb75ab140b49f8c0311011513d1f1fcbcc529974cabcbca7eec4b7&smart=true&width=1920&height=1080",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Racing conquistó el Trofeo de Campeonas ante Boca por penales y accedió por primera vez a la Copa Libertadores Femenina",
+   "resumen": "La Academia se impuso por 7-6 en la tanda de penales después de igualar sin goles durante los noventa minutos reglamentarios en Quilmes",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/racing-conquisto-el-trofeo-de-campeonas-ante-boca-por-penales-y-accedio-por-primera-vez-a-la-copa-libertadores-femenina/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T23:55:27.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QNCIQZSHYZBQZACMOVWE2YBYZ4.jpg?auth=48a28ad59fb8f75972991afcaa5ebf689f1db3e3cbf278e19ccc3f2bc328ea83&smart=true&width=2048&height=1152",
+   "calor": 6.9
+  },
   {
    "deporte": "futbol",
    "titulo": "Un jugador nacido en Colombia marcó el primer gol del Mundial 2026: esta es la historia de Julián Quiñones",
@@ -10,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:35:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V47ITCPKBRD5DA7VCGEAQZUHKQ.JPG?auth=f6739614e495aa7d434d5c8af70a2c251c96b761b37fc90e666a817025623b1c&smart=true&width=4381&height=3080",
-   "calor": 7.5
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,7 +70,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:25:42.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OITJ2T7YURE5XOIO7QEG7YCUPU.png?auth=1886699d0c0ff8616a2643be24cce28ae2b9270beb389d1744b60b832db762f2&smart=true&width=3042&height=1711",
-   "calor": 7.4
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T23:03:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RGXYNPCO7RIQPOS3ETXX7YNXDA.jpg?auth=3cfcee6aa13134e858583312cba8590f3455104129b1463bb99059ec8bd26369",
-   "calor": 7.2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -40,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:59:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/77UDCK4JCBJSBHPP6V7PQ4B2YQ.jpg?auth=b390e50fdbbfd990f4b1ee782a71e087e8cd51baa6535a5b25d49f55c67abdd0",
-   "calor": 11.1,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -51,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:48:47.000Z",
    "imagen": null,
-   "calor": 9.6,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -62,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PY6NZFA2KBEUFDYM4IJ2HMMVYY.jfif?auth=e4c88e26ae53b566bea26c6848d40251ad49ed1207275757de5387471a0386c2",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -72,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:29:35.000Z",
    "imagen": null,
-   "calor": 5.4
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -82,7 +132,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:20:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b270317f1843.webp",
-   "calor": 10.8,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -93,7 +143,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 18.8,
+   "calor": 18,
    "medios": 4
   },
   {
@@ -104,7 +154,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:05:14.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 6.7
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -114,27 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:51:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KTKEYEWYHJJXDBT4YOXVKPYSVA.jpg?auth=5e9122302df26f84604ffc5ad9e216f89b823cf4122121c9af06ca34fd22c044",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bayer Leverkusen triunfa y se sube a la cima de la Bundesliga",
-   "resumen": "El Borussia Dortmund podría recuperar su ventaja de dos puntos en la Bundesliga con una victoria en Leipzig, aunque no gana allí desde 2021.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/bayer-leverkusen-triunfa-sube-cima-bundesliga_934367.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-19T21:44:56.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26fa8c06b74.webp",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Joan García, KO por una fractura nasal",
-   "resumen": "El portero tuvo que abandonar el campo, visiblemente conmocionado y sangrando profusamente por la nariz, tras recibir un golpe fortuito con la rodilla de Cubarsí.",
-   "enlace": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T21:43:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CFZZSX5XPNFMZJ6B6ROAD63E2A.jpg?auth=01684c5b8bab569c899d4712027e46f7870c82bea4dc6034d0f0a9883a9d1a23",
-   "calor": 6.5
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -144,18 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nico Paz silencia San Siro y lesión gravísima de Mario Gila",
-   "resumen": "Tras haber obtenido la ventaja en el primer tiempo con Pulisic, Nico Paz restableció el empate. El español sufre la luxación de la rótula y rotura completa del tendón rotuliano. Se pierde la…",
-   "enlace": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T20:47:12.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251471_190932_still.0000001.jpg",
-   "calor": 10,
-   "medios": 2
+   "calor": 5.4
   },
   {
    "deporte": "boxeo",
@@ -165,27 +184,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La fenomenal gambeta de Nico Paz para dejar en el camino a cuatro jugadores del Milan en un movimiento y el gol que aportó",
-   "resumen": "El argentino volvió a asumir el protagonismo ofensivo del elenco italiano y estableció el 1-1 del Como en San Siro",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/la-fenomenal-gambeta-de-nico-paz-para-dejar-en-el-camino-a-cuatro-jugadores-del-milan-en-un-movimiento-y-el-gol-que-aporto/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T20:45:39.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VP2JN5MZXVFITNO6U4OWBAMTAM.JPG?auth=bd5db70ad1eae4ee924589d2a2d3dc634f3bbb492a27f52a0898d44de6c00e6b&smart=true&width=4496&height=2529",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Coudet, nuevo entrenador del Elche",
-   "resumen": "El técnico argentino firma hasta 2028, con opción a una temporada adicional sujeta al cumplimiento de objetivos.",
-   "enlace": "https://as.com/futbol/primera/coudet-nuevo-entrenador-del-elche-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T20:36:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZQF5QKEPZLW3OXI4DQCKF2X4I.jpg?auth=1757793ae8074b0c5c9a554964aa96405aabe23383b883bc85726198ef4dbfc5",
-   "calor": 6
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 5.9
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -205,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 5.4
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -215,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:03:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 5.2
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -225,7 +224,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T17:51:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 16.6,
+   "calor": 15.8,
    "medios": 4
   },
   {
@@ -236,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 4.4
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 4.3
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -256,7 +255,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:55:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/estrellas-clasifica-y-pone-en-4-su-no-magico-para-ganar-la-regular-c87bff55-focus-0.08-0.52-400-300.jpg",
-   "calor": 5.6
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -266,7 +265,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
-   "calor": 15.5,
+   "calor": 14.8,
    "medios": 4
   },
   {
@@ -277,7 +276,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/08/03/rob-manfred-a0516d96-focus-0.16-0.28-400-300.jpg",
-   "calor": 3.4
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -287,7 +286,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T13:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/29/lidom-emilio-bonifacio-se-resiste-al-retiro-y-acepta-un-nuevo-rol-f924e566-focus-0.04-0.44-400-300.jpg",
-   "calor": 4.2
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -297,7 +296,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T12:35:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2679da45eb6.r_d.691-306-0.webp",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "boxeo",
@@ -552,16 +551,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T03:01:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S45JI2DIWZCTBPBNQJQ2WZFP6M.jpg?auth=05504c80a09d6946a29dd09a5e5673475246b7ee3fa04ebb059be3fb90506a0f&smart=true&width=4928&height=3280",
-   "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Le volaron la peluca en pleno combate, su rival y el árbitro se rieron, perdió y dejó escapar un premio de miles de dólares",
-   "resumen": "El protagonista fue Tommy Lee, un influencer que se dedica al boxeo y sufrió una serie de infortunios en una velada a beneficio",
-   "enlace": "https://www.infobae.com/deportes/2026/12/16/le-volaron-la-peluca-en-pleno-combate-su-rival-y-el-arbitro-se-rieron-perdio-y-dejo-escapar-un-premio-de-miles-de-dolares/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-16T21:18:05.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/XLAASXIY7NEVFEVUQTLZ2UK6PY.png?auth=4afe6fd61ee474bdb8ff54fe4efe2f5cff4d172cfc3bd75429a18388fff541c0&smart=true&width=1920&height=1080",
    "calor": -4.5
   }
  ],
@@ -3974,9 +3963,9 @@ window.DATOS = {
    "local": "Estrellas Orientales",
    "visita": "Toros del Este",
    "lc": 0,
-   "vc": 5,
+   "vc": 9,
    "vivo": true,
-   "estado": "Alta 2ª"
+   "estado": "Fin 5ª"
   },
   {
    "deporte": "beisbol",
@@ -3984,10 +3973,10 @@ window.DATOS = {
    "fecha": "2026-12-19T23:00:00Z",
    "local": "Gigantes del Cibao",
    "visita": "Águilas Cibaeñas",
-   "lc": 0,
-   "vc": 1,
+   "lc": 1,
+   "vc": 4,
    "vivo": true,
-   "estado": "Baja 2ª"
+   "estado": "Mitad 6ª"
   },
   {
    "deporte": "beisbol",
@@ -3995,10 +3984,10 @@ window.DATOS = {
    "fecha": "2026-12-19T23:00:00Z",
    "local": "Leones del Escogido",
    "visita": "Tigres del Licey",
-   "lc": 1,
-   "vc": 0,
+   "lc": 3,
+   "vc": 1,
    "vivo": true,
-   "estado": "Fin 2ª"
+   "estado": "Alta 7ª"
   },
   {
    "deporte": "baloncesto",
@@ -4006,10 +3995,21 @@ window.DATOS = {
    "fecha": "2026-12-19T23:00Z",
    "local": "Hornets",
    "visita": "Trail Blazers",
-   "lc": 28,
-   "vc": 29,
+   "lc": 95,
+   "vc": 97,
    "vivo": true,
-   "estado": "9:38 - 2nd"
+   "estado": "4:40 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T00:00Z",
+   "local": "Hawks",
+   "visita": "Magic",
+   "lc": 57,
+   "vc": 50,
+   "vivo": true,
+   "estado": "Halftime"
   },
   {
    "deporte": "futbol",
@@ -4252,16 +4252,6 @@ window.DATOS = {
    "vc": 6,
    "estado": "Final",
    "cid": "c-lidom-851494"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T00:00Z",
-   "local": "Hawks",
-   "visita": "Magic",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
   },
   {
    "deporte": "baloncesto",

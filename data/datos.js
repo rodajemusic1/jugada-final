@@ -1,7 +1,97 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T05:47:04.315Z",
+ "actualizado": "2026-12-20T07:05:30.357Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 20 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-20/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:53:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J7PQQYKTWVCN7ITG6JRALSEED4.jpg?auth=61d3a2031dd5b08ee25d72e69b54da23a3cb1fc3c4ba572a9d3510207b54032e",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Internacional Santa Tecla: el equipo más joven en ganar una copa en el fútbol salvadoreño",
+   "resumen": "Una roja directa al minuto 10, un marcador inamovible durante toda la prórroga y una definición a penales que cambió la historia del club. Así se escribió el Apertura 2026 en El Salvador",
+   "enlace": "https://www.infobae.com/el-salvador/2026/12/20/internacional-santa-tecla-el-equipo-mas-joven-en-ganar-una-copa-en-el-futbol-salvadoreno/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-20T06:35:29.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TOI46RTVFZFSNBWEJDYJQI4B24.jpg?auth=7897576e91908c8ed296305f8f5cb79160a1be821c0a7000508692e36bfcdbd7&smart=true&width=2048&height=1387",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cafú a Endrick: “Si hubiera un club como el Milan...”",
+   "resumen": "La leyenda de Brasil, Cafú, habló sobre la situación que está viviendo Endrick en el Real Madrid.",
+   "enlace": "https://as.com/futbol/primera/cafu-a-endrick-si-hubiera-un-club-como-el-milan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:33:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NN6KUEPU3ZDR7I6MUYV7A6KRSU.jpg?auth=a7a70aa8ba03f6820f1de4289e7ee282c3df7266b678aeac8c3be21f2ca4cd57",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Amatucci: “Bellingham lo tiene todo, es de los jugadores más completos del mundo”",
+   "resumen": "El joven mediocentro italiano, una de las revelaciones del Deportivo, habla con AS del partido ante el Real Madrid, su carrera, metas, la Fiorentina, referentes, futuro...",
+   "enlace": "https://as.com/futbol/primera/amatucci-bellingham-lo-tiene-todo-es-de-los-jugadores-mas-completos-del-mundo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:24:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G2P2BPG2ZRJANBUUZS3CVLALKI.jpg?auth=e8f9795502497781999aadb067fd376ffe61b17d98abd9ec68ef3c97ba1cc54e",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Tavares, a la caza de Carroll",
+   "resumen": "El pívot sumará ante el Zaragoza 709 partidos con el Madrid, los mismos que el estadounidense, el extranjero con más encuentros en la historia blanca.",
+   "enlace": "https://as.com/baloncesto/acb/tavares-a-la-caza-de-carroll-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:16:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "149 puntos, ¿imposible?",
+   "resumen": "El Madrid visita Zaragoza tras batir en Lugo, con 126 tantos, su mejor marca fuera de casa en la ‘era ACB’. En 1982, cuando aún era la Liga Nacional, logró el récord absoluto, esos 149.",
+   "enlace": "https://as.com/baloncesto/acb/149-puntos-imposible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:14:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Entre ‘Gladiator’ y Latre",
+   "resumen": "Bordalás, protagonista de la semana por roces y remontadas, es un técnico hecho así mismo desde los campos de tierra. Aquí, detalles inéditos de su carrera.",
+   "enlace": "https://as.com/futbol/primera/entre-gladiator-y-latre-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:12:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PE6HNUBKHZHR7G3SGBOBEOUVP4.jpg?auth=044c5b83e66116ed6c5d02ecc5dbb88e2d9b1795be3fea27283415f356315f93",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Grandeza sin Doncic",
+   "resumen": "Otro triunfo de mérito para los Lakers en ausencia de Luka Doncic, descansando en mitad de un calendario que da contados respiros. Los Nuggets de Jokic fueron poco para ellos.",
+   "enlace": "https://as.com/baloncesto/nba/grandeza-sin-doncic-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:07:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIUZU7LNBJJ25JSG7Q2QLPEBQM.jpg?auth=0404502a5596288e0df49a822591934c41c68ddb2f133f4a70d250023b275118",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las dudas de Madrid con el Mundial 2030",
+   "resumen": "En esta película hay dos actores que empiezan a sentir cierta inquietud. Hablamos del Real Madrid y la clase política de Madrid, especialmente la que hace referencia al ayuntamiento de la capital de…",
+   "enlace": "https://as.com/futbol/las-dudas-de-madrid-con-el-mundial-2030-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T06:03:42.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251489_210835_still.0000001.jpg",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Facundo Medina: qué pasó en la final del Mundial, cómo viven la era post Messi y un consejo para los chicos que sueñan con ser futbolistas",
@@ -10,7 +100,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VAS3V5JD2BEWDJPA7LODGWZTXM.JPG?auth=b0a5188c474d5f830294ea61a0aa6fbfa4ef18a2f204375782fa594968d1677f&smart=true&width=4600&height=3000",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -20,7 +110,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7D4FGOZIM5CDRCP5G6RIY2HZPA.jpg?auth=14e912a15b9bb50ea61fdba5effb86e9c84f6ed9d48b0cd7d76fc3c328078a24&smart=true&width=1920&height=1080",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "beisbol",
@@ -30,7 +120,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 10.6,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -41,7 +131,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 10.4,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -52,7 +142,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:01:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -62,8 +152,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T02:54:07.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2742ef689cc.r_d.626-381-0.jpeg",
-   "calor": 12.1,
+   "calor": 11.4,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Palmarés de la Copa BetPlay: quién ha ganado más veces y cuántos títulos tiene Once Caldas",
+   "resumen": "El club de Manizales se coronó campeón de la Copa por primera vez en su historia. Venció a América en penales (4-3).",
+   "enlace": "https://colombia.as.com/futbol/palmares-de-la-copa-betplay-quien-ha-ganado-mas-veces-y-cuantos-titulos-tiene-once-caldas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T01:24:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LUUZGVC4BVC4FIEDMXY3K4VZ64.jpg?auth=14ae1c0cde4516bb001b35a28bffee4200dd8f33baef077f686f1f71ab3ec2d6",
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -73,7 +173,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:06:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FD3CR5I3JZHMFHWWAFTG3CZJYQ.png?auth=48e41e778b3aa6f32fc72542f0f5f81ef3ea0160c1e44f811fa8ee8a502ee3a8&smart=true&width=2752&height=1536",
-   "calor": 5.2
+   "calor": 8.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -83,7 +184,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:03:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OETRWVVEHBABRDL3UC3YDQGEX4.JPG?auth=85a832c887b4cc973d055d32a7f56f4ed984b1cd42f2ab1992523b24629302dc&smart=true&width=3375&height=1898",
-   "calor": 5.1
+   "calor": 8.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -93,28 +195,39 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T00:57:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7V3MU4NDUNFJBKRPSRUTIWNLHE.JPG?auth=f66ae31c9ea0be6c34b2a8c67829d9de2200735051bafe5b785a9bd4ae39974c&smart=true&width=2253&height=1267",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Boca lo dio ocho veces a préstamo en diez años, quedó libre este año y se convirtió en héroe del ascenso de Deportivo Madryn a Primera",
-   "resumen": "Nazareno Solís anotó un gol y provocó otro en el triunfo por 3 a 2 ante Colón en la final del Reducido de la Primera Nacional",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/boca-lo-dio-ocho-veces-a-prestamo-en-diez-anos-quedo-libre-este-ano-y-se-convirtio-en-heroe-del-ascenso-de-deportivo-madryn-a-primera/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T00:02:54.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/EIQR7VKX7RCVJMY4QSFB6LTLA4.jpg?auth=43264e3550cb75ab140b49f8c0311011513d1f1fcbcc529974cabcbca7eec4b7&smart=true&width=1920&height=1080",
-   "calor": 8.6,
+   "calor": 8.4,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Racing conquistó el Trofeo de Campeonas ante Boca por penales y accedió por primera vez a la Copa Libertadores Femenina",
-   "resumen": "La Academia se impuso por 7-6 en la tanda de penales después de igualar sin goles durante los noventa minutos reglamentarios en Quilmes",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/racing-conquisto-el-trofeo-de-campeonas-ante-boca-por-penales-y-accedio-por-primera-vez-a-la-copa-libertadores-femenina/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T23:55:27.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QNCIQZSHYZBQZACMOVWE2YBYZ4.jpg?auth=48a28ad59fb8f75972991afcaa5ebf689f1db3e3cbf278e19ccc3f2bc328ea83&smart=true&width=2048&height=1152",
-   "calor": 4.6
+   "titulo": "Abdón Prats y Raíllo, ‘supervivientes’ de dos destinos opuestos",
+   "resumen": "El Mallorca regresa al Carlos Belmonte cinco años después de su última visita en Segunda División, en una temporada que terminó con el ascenso balear y el descenso del Albacete.",
+   "enlace": "https://as.com/futbol/segunda/abdon-prats-y-raillo-supervivientes-de-dos-destinos-opuestos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T00:33:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSHOPIDQCVB4NC2NYZVZUDYABI.jpg?auth=58b3b14f7ec61a97a517f4980008aec926cecbe7adc27c1bb15b63a4316d44e4",
+   "calor": 4.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "River, campeón sin piedad",
+   "resumen": "El equipo de Ponzio pasó por encima de Belgrano para llevarse el Trofeo de Campeones y finalizar el año con un nuevo título.",
+   "enlace": "https://as.com/futbol/internacional/river-campeon-sin-piedad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T00:22:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OFWPHI2H6NI4HNZIRAQTC47GOI.jpg?auth=d50ca4a15e49e57507cf778d152071d63ebbb040c410c81d6a8bd04f87a28cd4",
+   "calor": 8.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tercera RFEF Grupo 4: resultados, partidos y clasificación de la jornada 16",
+   "resumen": "Te contamos los resultados, las crónicas y la clasificación de la jornada 16 en el grupo 4 de Tercera RFEF, con los resúmenes de todos los partidos.",
+   "enlace": "https://as.com/futbol/mas_futbol/tercera-rfef-grupo-4-resultados-partidos-y-clasificacion-de-la-jornada-16-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T00:14:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IM67S5FYK5DHFPYSEANV5UXLGM.jpg?auth=fe52cb8b57eeb2d5bd102c47157fde5ea373aeedc0635052e0e1e7d887c4bbec",
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -124,27 +237,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-aguilas-vencen-a-gigantes-en-el-debut-de-perdomo-f028b54c-focus-0.08-0.51-400-300.jpg",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un jugador nacido en Colombia marcó el primer gol del Mundial 2026: esta es la historia de Julián Quiñones",
-   "resumen": "El delantero, que tiene nacionalidad mexicana, abrió el marcador para los locales contra Sudáfrica en Ciudad de México y en los minutos iniciales del encuentro",
-   "enlace": "https://www.infobae.com/colombia/deportes/2026/06/11/un-jugador-nacido-en-colombia-marco-el-primer-gol-del-mundial-2026-esta-es-la-historia-de-julian-quinones/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T23:35:36.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/V47ITCPKBRD5DA7VCGEAQZUHKQ.JPG?auth=f6739614e495aa7d434d5c8af70a2c251c96b761b37fc90e666a817025623b1c&smart=true&width=4381&height=3080",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Histórico: Deportivo Madryn venció 3-2 a Colón y jugará por primera vez en la Liga Profesional",
-   "resumen": "El Aurinegro aprovechó el hombre de más en todo el segundo tiempo, sufrió sobre el final, pero dio el golpe. La figura: el ex Boca Nazareno Solís",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/deportivo-madryn-y-colon-se-enfrentaran-en-busca-del-segundo-ascenso-a-primera-division-hora-tv-y-formaciones/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T23:25:42.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OITJ2T7YURE5XOIO7QEG7YCUPU.png?auth=1886699d0c0ff8616a2643be24cce28ae2b9270beb389d1744b60b832db762f2&smart=true&width=3042&height=1711",
-   "calor": 4.3
+   "calor": 5.9
   },
   {
    "deporte": "beisbol",
@@ -154,7 +247,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-toros-vencen-a-estrellas-y-se-quedan-con-la-serie-de-la-cana-b69a7130-focus-0.1-0.46-400-300.jpg",
-   "calor": 10.3,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -165,70 +258,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-escogido-vence-al-licey-y-asegura-su-boleto-al-round-robin-c6d43eb9-focus-0.03-0.48-400-300.jpg",
-   "calor": 10.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 17 en LaLiga EA Sports",
-   "resumen": "Una vez que vayan acabando los partidos, se publicarán todas las encuestas en las que los lectores de AS han votado al mejor futbolista de cada encuentro.",
-   "enlace": "https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-17-en-laliga-ea-sports-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T23:03:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RGXYNPCO7RIQPOS3ETXX7YNXDA.jpg?auth=3cfcee6aa13134e858583312cba8590f3455104129b1463bb99059ec8bd26369",
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T22:59:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/77UDCK4JCBJSBHPP6V7PQ4B2YQ.jpg?auth=b390e50fdbbfd990f4b1ee782a71e087e8cd51baa6535a5b25d49f55c67abdd0",
-   "calor": 8.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del FC Barcelona vs. Real Sociedad, jornada 17 de LaLiga EA Sports",
-   "resumen": "El Barça pasa por encima de la Real con un Raphinha estelar que marcó un doblete en los primeros 4′. Gerard Martín fue expulsado en la primera parte.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-fc-barcelona-vs-real-sociedad-jornada-17-de-laliga-ea-sports-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T22:48:47.000Z",
-   "imagen": null,
-   "calor": 6.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arnu ‘Schwarzenegger’ hace añicos al Almería",
-   "resumen": "Tres goles de Arnu en los primeros 17 minutos liquidaron al Almería y meten al Valladolid en la pelea por las alturas. Arribas anotó de penalti el 1-3.",
-   "enlace": "https://as.com/futbol/arnu-schwarzenegger-hace-anidos-al-almeria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T22:35:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PY6NZFA2KBEUFDYM4IJ2HMMVYY.jfif?auth=e4c88e26ae53b566bea26c6848d40251ad49ed1207275757de5387471a0386c2",
-   "calor": 3.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Hasta en inferioridad son superiores",
-   "resumen": "El Barça jugó una hora con 10, pero aún así fue intratable para la Real. Nuevo doblete de Raphinha y golazo de Cancelo. Joan García y Gorrotxategi se fueron con golpes en la cara. El Barça cierra el…",
-   "enlace": "https://as.com/futbol/primera/hasta-en-inferioridad-son-superiores-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T22:29:35.000Z",
-   "imagen": null,
-   "calor": 2.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Raphinha marca a los 34 segundos y otro de tiro libre al minuto cinco para Barcelona",
-   "resumen": "Raphinha está firmando una temporada sobresaliente y lidera en goles a las principales ligas de Europa. Ha marcado 24 veces en 17 partidos de liga.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261219/raphinha-marca-34-segundos-tiro-libre-minuto-cinco-barcelona_934372.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-19T22:20:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b270317f1843.webp",
-   "calor": 7.8,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -239,7 +269,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 15.7,
+   "calor": 15.1,
    "medios": 4
   },
   {
@@ -250,7 +280,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:05:14.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 3.7
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -260,7 +290,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 3.1
+   "calor": 2.5
   },
   {
    "deporte": "boxeo",
@@ -270,7 +300,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 7,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -281,7 +311,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 2.9
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -291,7 +321,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 2.4
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -301,7 +331,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:03:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 2.1
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -427,16 +457,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Se busca al campeón de la NBA",
-   "resumen": "Unos Knicks sin jerarquía perdieron por segunda vez este mes contra los Wizards, que no tenían a Anthony Davis. Mike Brown, muy crítico con su quinteto titular.",
-   "enlace": "https://as.com/baloncesto/nba/se-busca-al-campeon-de-la-nba-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T04:22:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7NRPQTX5WROQNL5SRSAIPUS2I4.jpg?auth=c64972bcb33328d05ff93fa7f3e0ff953015de67ad5e3835ce69488f030a4a0b",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Guzmán HR, Leones ganan y quedan solos en segundo",
    "resumen": "Jonathan Guzmán fue el héroe del partido tras conectar un cuadrangular de tres carreras. El Escogido venció a las Estrellas 10-8.",
@@ -445,17 +465,6 @@ window.DATOS = {
    "fecha": "2026-12-19T04:00:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b2600e903afa.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Karl Towns anota 23 puntos y atrapa 15 rebotes en el fracaso de los Knicks ante los Wizards",
-   "resumen": "Pese a la actuación del dominicano los actuales monarcas cayeron vencidos 108 por 105",
-   "enlace": "https://listindiario.com/el-deporte/20261218/karl-towns-anota-23-puntos-atrapa-15-rebotes-fracaso-knicks-wizards_934319.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-19T03:54:44.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25ffb4164fd.jpeg",
-   "calor": 11.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -478,17 +487,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "A pesar de 23 puntos y 15 rebotes de Towns, los Knicks caen",
-   "resumen": "Karl-Anthony Towns volvió a dejar su sello en la cancha con una actuación de 23 puntos y 15 rebotes , pero su esfuerzo no fue suficiente para evitar la derrota de los New York Knicks, que cedieron…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/19/a-pesar-de-23-puntos-y-15-rebotes-de-towns-los-knicks-caen/3753978",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-19T00:49:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.03-0.42-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "beisbol",
    "titulo": "El Escogido se coloca a un empujón del round robin",
    "resumen": "Los Leones pusieron un pie en el round robin la noche del viernes con su victoria 10-8 sobre las Estrellas Orientales en el estadio Quisqueya Juan Marichal , gracias a un rally de tres anotaciones en…",
@@ -496,7 +494,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T00:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/el-escogido-se-coloca-a-un-empujon-del-round-robin-f8bdddee-focus-0-0-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -507,7 +505,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/liranzo-dispara-grand-slam-y-toros-amargan-la-noche-a-gigantes-a5b0f062-focus-0-0-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -518,7 +516,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-18T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -538,7 +536,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": -4.5
+   "calor": -0.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",

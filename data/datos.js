@@ -1,15 +1,15 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T17:05:09.880Z",
+ "actualizado": "2026-12-20T17:57:54.185Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
-   "resumen": "Sigue en directo todos los partidos correspondientes a la jornada 17 de Primera RFEF que se juegan hoy, domingo 20 de diciembre.",
-   "enlace": "https://as.com/futbol/primera-rfef/primera-rfef-hoy-en-directo-resultados-y-partidos-de-la-jornada-17-grupos-1-y-2-en-vivo-f202612-d-2/",
+   "titulo": "Getafe - Levante en directo: LaLiga EA Sports hoy en vivo",
+   "resumen": "Sigue en directo el Getafe - Levante, partido correspondiente a la jornada 17 de LaLiga EA Sports que se juega este domingo en el Coliseum.",
+   "enlace": "https://as.com/futbol/primera/getafe-levante-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:01:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OZTTLCJ6R5FLRHSIX44BQ3AZSE.jpeg?auth=b8ab85426cc1fad85e4016598c0cd10d38968a2910df4076af7c6e3d7d347ef6",
+   "fecha": "2026-12-20T17:56:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ARXJFA7OBFLM7JIWRZP2KK7LPU.jpg?auth=9e79fed29c7848e4affb0be43c6f416a2ba1810d23a5076c35be5fafad97c74e",
    "calor": 7.5
   },
   {
@@ -18,8 +18,8 @@ window.DATOS = {
    "resumen": "Sigue la retransmisión en directo del partido entre Bilbao y Barça, correspondiente a la 13ª jornada de la Liga Endesa 2026-27; hoy, a las 17:00, en As.com.",
    "enlace": "https://as.com/baloncesto/acb/bilbao-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:01:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C2AIVTMLFJFQ5HCLX2I5O4OP2M.jpg?auth=6306ef28e9c6c5bd5ca5c69d72c1d900807236ca18efb1a0f63f1917996e1ba6",
+   "fecha": "2026-12-20T17:56:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QK7TIZ4L4NJWPCVLFZA5A2XVCA.jpg?auth=ed285f9d1381b506a5798a8023fe7796683b2758eb8714d3119b27de01a1fe0b",
    "calor": 7.5
   },
   {
@@ -28,30 +28,140 @@ window.DATOS = {
    "resumen": "Sigue el Arsenal - Manchester United, en vivo y en directo online hoy, partido correspondiente a la 16ª jornada de la Premier League.",
    "enlace": "https://as.com/futbol/internacional/arsenal-manchester-united-en-directo-premier-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:00:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKHV3VVUO5KFTHQ5FTMFVETMUA.jpg?auth=fe5a2bd7dd5ccd5779fa34b1aa10c2bf5ae937210eb4e1a8566b9c45850ca8d0",
-   "calor": 19.5,
-   "medios": 4
+   "fecha": "2026-12-20T17:56:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X4K6LVO3INJ63FKUOLW7GHHBW4.jpg?auth=cd9628204f65e2f9b69be24733fd10c7b17e22ec0c406b84bebd1b481c69b02e",
+   "calor": 15.5,
+   "medios": 3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Ha dejado impactado a todos: ¡regatea así en su debut en Primera con 20 años!",
-   "resumen": "Ángel Arcos, que viene de hacerle un golazo a Las Palmas la semana pasada con el filial, se estrenó con el Celta ante el Atleti y dejó hasta 8 regates, más del doble que cualquier otro jugador del…",
-   "enlace": "https://as.com/futbol/videos/ha-dejado-impactado-a-todos-regatea-asi-en-su-debut-en-primera-con-20-anos-f202612-v/",
+   "deporte": "baloncesto",
+   "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
+   "enlace": "https://as.com/baloncesto/acb/zaragoza-real-madrid-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-20T17:00:07.000Z",
-   "imagen": null,
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Getafe - Levante en directo: LaLiga EA Sports hoy en vivo",
-   "resumen": "Sigue en directo el Getafe - Levante, partido correspondiente a la jornada 17 de LaLiga EA Sports que se juega este domingo en el Coliseum.",
-   "enlace": "https://as.com/futbol/primera/getafe-levante-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T17:00:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MVPA6GOXG5EZDCKSYKHLOQSMDA.JPG?auth=50d79442ea0ac224f1cb0d366643fd8636704c14d7f02e6f9d49abb97ea615a9",
+   "fecha": "2026-12-20T17:55:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JAUBGAYWMRP47HT336Y7GW5WVA.jpg?auth=4dbd411ed73c63137b550d259681ca97937da3836d5579bef3193e6fc097ea45",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Alavés - Elche, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "Sigue en directo el Alavés - Elche, partido correspondiente a la 17ª jornada de LaLiga EA Sports que se juega hoy en Mendizorroza.",
+   "enlace": "https://as.com/futbol/primera/alaves-elche-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:55:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJCNCTASLJC4JDXD4HPVQM35TM.jpeg?auth=248d6b8c18d6cb162b93a06189a11fb81960184e67bb52ccc25ae51886b31820",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al Nassr - Al Kholood, en directo: semifinales de la Supercopa de Arabia Saudí, hoy en vivo",
+   "resumen": "Sigue el Al Nassr vs Al Kholood, partido de semifinales de la Supercopa de Arabia Saudí, en vivo y en directo en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/al-nassr-al-kholood-en-directo-semifinales-de-la-supercopa-de-arabia-saudi-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:52:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y2RBRCTHBJLPLI27R6U2EKTRBI.jpg?auth=4cb91251e3ab1da3c18841c8243c87b9e1da2637c718a1d42f353ed370167dce",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las imágenes del Celta - Atlético de Madrid",
+   "resumen": "El Atlético de Madrid ganó 0-2 al Celta de Vigo en el partido correspondiente a la 17ª jornada de LaLiga EA Sports. Marcos Llorente y Dávid Hancko, los goleadores del partido.",
+   "enlace": "https://as.com/futbol/fotorrelato/las-imagenes-del-celta-atletico-de-madrid-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:50:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/23WH5L4ZWJBKTCBPIXIXTN5JPY.jpg?auth=1c148766cd708b87a721c3cfab3aa4f6ea69e2b8abeb4bf7443480f6ed5086dc",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
+   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:47:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen del Oviedo vs Tenerife, jornada 18 de LaLiga Hypermotion",
+   "resumen": "Pese a la victoria de la semana pasada, nuevo tropiezo del técnico madrileño en un partido cerrado que reparte un punto por barba para dejar a ambos en la insípida mitad de tabla.",
+   "enlace": "https://as.com/futbol/videos/resumen-del-oviedo-vs-tenerife-jornada-18-de-laliga-hypermotion-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:32:24.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arenas y Unionistas reparten puntos bajo el aguacero en Getxo",
+   "resumen": "Un tanto de Kylian, que debutaba en Primera RFEF, puso el definitivo 2-2 en Fadura.",
+   "enlace": "https://as.com/futbol/primera-rfef/arenas-y-unionistas-reparten-puntos-bajo-el-aguacero-en-getxo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:23:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KGGMF72RTFCOZADLEGFIPMGTJY.jpg?auth=e17ac7a7084b2ab1d7d6205d970a370b13526ae7f3050734e0460b282eb51920",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Andorra-Cádiz, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/segunda/andorra-cadiz-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:20:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/74PWHDGJB5CRFNJ2S3QU2V6R74.jpeg?auth=06eac9ef9319de6e0b1cd4055296965c246ce0dab9a429218791817a4388052c",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Justo empate para despedir el año",
+   "resumen": "Tenerife y Oviedo no supieron sacarse ventajas en un duelo intenso, pero con pocas ocasiones de gol. Nacho Vidal fue reemplazado por un fuerte pelotazo en la cara y hubo un recambio extra.",
+   "enlace": "https://as.com/futbol/segunda/justo-empate-para-despedir-el-ano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:19:00.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "1x1 del Atlético: el mejor ataque... son los defensas",
+   "resumen": "Goles de Llorente, asistido por Cuti, y Hancko ante el Celta. Kang-in inició como falso nueve y al equipo le costó generar peligro. Gris Arnau.",
+   "enlace": "https://as.com/futbol/primera/1x1-del-atletico-el-mejor-ataque-son-los-defensas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:15:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/72WTNBBDAZOGZPHBNXJCPHT5XU.jpg?auth=abffd0d9a3f5aa2dcb7e0f76ab3038d2eec396e1baa61da77d0bf16b408b2665",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sporting-Leganés, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/segunda/sporting-leganes-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:13:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FQ7SEBCXWJKOTMQIV7IKOWHM7U.jpg?auth=ccabe7c569d7c982bba487ab6d104ebd9f2d6dfa672ad2074c8e6a0703d3a54d",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jaume: “Con Aguirre, el Valencia saldrá adelante”",
+   "resumen": "El exportero del Valencia recibe el cariño de Almenara en un homenaje cargado de emoción y con un mensaje de confianza.",
+   "enlace": "https://as.com/futbol/jaume-con-aguirre-el-valencia-saldra-adelante-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:11:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KZGWZLIIFNCBBCISW6F2CZRQ74.JPG?auth=097c21c324381004f7d448f1e8d9aebff23effdc0c30401713ebf79718c7bcea",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Atleti se levanta en Cholismo",
+   "resumen": "El Atlético vence con su vieja receta de contundencia en las áreas a un Celta que cae en descenso. Llorente y Hancko los goles. Gran debut de Arcos que no sirvió para arrancarle los miedos a su…",
+   "enlace": "https://as.com/futbol/simeone-recupera-el-cholismo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T17:08:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BJN4AW3PF5N73B3T4HMN55AFBY.jpg?auth=53b9fe76a2ebc049d7834808ba31c5cd5b5861f23c9635cdc749e8aa96cfb7df",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -61,51 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T16:59:45.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251621_165303_still.0000001.jpg",
-   "calor": 11.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal se aprovecha de un débil y United y toma ventaja",
-   "resumen": "Tzolis marcó su primer gol en la Premier ante los Red Devils, que se ubican en zona de descenso.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879204",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T16:56:54.000Z",
-   "imagen": null,
-   "calor": 9.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Alavés - Elche, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "Sigue en directo el Alavés - Elche, partido correspondiente a la 17ª jornada de LaLiga EA Sports que se juega hoy en Mendizorroza.",
-   "enlace": "https://as.com/futbol/primera/alaves-elche-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T16:55:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C6GDHL25EJHJJDK5GGO3WI4M3E.jpg?auth=4f0651794171944ca6dc10823a9e3020465fcb0af2f547a85521a124467d039f",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
-   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T16:50:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Atlético toma ventaja sobre el Celta",
-   "resumen": "Los Colchoneros no se mueven del tercer lugar, pero no deben perder puntos en su carrera por alcanzar al Madrid y al líder Barcelona.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401882764",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T16:45:35.000Z",
-   "imagen": null,
-   "calor": 9.8,
-   "medios": 2
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -115,17 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T16:19:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251606_161728_still.0000001.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Beñat: “Lo importante son los puntos, pero para mí no hay crisis de juego”",
-   "resumen": "El entrenador del Rayo valora el triunfo ante el Málaga y considera que el equipo debe desorganizarse menos cuando va ganando.",
-   "enlace": "https://as.com/futbol/primera/benat-lo-importante-son-los-puntos-pero-para-mi-no-hay-crisis-de-juego-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T16:04:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6VFPU4CGJRLIJDL4OSCHTNV4SA.jpg?auth=7dfb1a3af081b05c51be2c8f67917ecfc5d428ace191826b879c5d272e3c6d69",
-   "calor": 7
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -135,68 +191,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T15:58:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MNWSO3KI4FAKZDALLFJUHJZQDY.jpg?auth=33d556eea89684d367798e5b2c203ba104e76b8ca8d696d80ecd02f0a9d8a54e&smart=true&width=2895&height=1628",
-   "calor": 18.9,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Paco López: “Le vamos a dar la vuelta, estoy convencido”",
-   "resumen": "El técnico del Málaga lamenta los errores propios en Vallecas, mantiene intacta su confianza en la plantilla y advierte sobre las desconexiones defensivas: “Ahí vamos a ser intransigentes”.",
-   "enlace": "https://as.com/futbol/primera/paco-lopez-le-vamos-a-dar-la-vuelta-estoy-convencido-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T15:52:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RYFRJFH3D5JJFB3J6AWWJW4MVQ.jpg?auth=ab6514a41fce612fa4307d759dedde030612309b72c2970b719de3b6bd4d1003",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Alemany, sobre la renovación de Simeone: “Es la pregunta del año”",
-   "resumen": "El director de Fútbol Profesional Masculino del Atlético analizó la situación del equipo en Movistar+. El dirigente habló también de Julián Alvarez.",
-   "enlace": "https://as.com/futbol/primera/alemany-sobre-la-renovacion-de-simeone-es-la-pregunta-del-ano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T15:30:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KKTSTCLCIJMRRDALXDO3BNYPPA.jpg?auth=3f24f34069fbf3b1a7ce40db34bef780390276cc1c5c976b9d0c00d14205ac03",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Rayo echa más sal en la herida del Málaga",
-   "resumen": "El Rayo sacó adelante un partido que le complicó un gran Adrián Niño. Error grosero de Alfonso Herrero. El Málaga, cada vez más hundido.",
-   "enlace": "https://as.com/futbol/el-rayo-echa-mas-sal-en-la-herida-del-malaga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T15:22:18.000Z",
-   "imagen": null,
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aprobados y suspensos del Albacete: rescate desde los once metros",
-   "resumen": "El conjunto manchego consiguió un punto gracias a un gol de Agus Medina desde el punto de penalti. De menos a mucho más el Alba para cerrar el año.",
-   "enlace": "https://as.com/futbol/segunda/aprobados-y-suspensos-del-albacete-rescate-desde-los-once-metros-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T15:21:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFHVFGKZOVK7DMMHGFBQFCQ4ZU.jpg?auth=3ff20f83ebb667bb7390f72a6ad1e12d778e226e7080d467a1522dea47e16010",
-   "calor": 6.6
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Actualización sobre el paro patronal y la negociación del CBA",
-   "resumen": "¿Cuál es la situación actual entre los dueños de MLB y jugadores? Los expertos en MLB de ESPN nos explican dónde estamos parados.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17652637/mlb-actualizacion-paro-patronal-cba-negociacion-estatus",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T15:08:50.000Z",
-   "imagen": null,
-   "calor": 5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB y jugadores terminan año sin acuerdo",
-   "resumen": "Las Grandes Ligas y el sindicato encabezaron su última reunión del año sin discutir el tope salarial, principal punto de conflicto en las negociaciones",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17651978/mlb-jugadores-cierre-patronal-sin-acuerdo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T15:08:50.000Z",
-   "imagen": null,
-   "calor": 5
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T14:00:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -216,7 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 7.8
+   "calor": 7.4
   },
   {
    "deporte": "baloncesto",
@@ -236,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -256,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -266,27 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
-   "calor": 2.7
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
-   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 1
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
-   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 1
+   "calor": 2.3
   },
   {
    "deporte": "boxeo",
@@ -296,7 +272,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T06:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo-eb9bf164-focus-min0.16-0.33-400-300.jpg",
-   "calor": 4.2
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -306,7 +282,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 2.1
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -316,7 +292,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -326,7 +302,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 2
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -336,8 +312,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -414,16 +390,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Unicaja emula al Madrid desde el triple",
-   "resumen": "Los malagueños igualan el récord histórico de la ACB, los 24 triples que anotaron los blancos hace unas semanas en Lleida, y se aferran a la Copa.",
-   "enlace": "https://as.com/baloncesto/el-unicaja-emula-al-madrid-desde-el-triple-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T21:03:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Espectacular doble nocaut que da la vuelta al mundo: se golpearon al mismo tiempo, cayeron a la lona y uno no pudo continuar la pelea",
    "resumen": "La escena que protagonizaron Timmy Healey y Ashley Small en Inglaterra da la vuelta al mundo",
@@ -452,8 +418,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
-   "calor": 17.5,
-   "medios": 5
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -539,24 +505,24 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
+   "deporte": "beisbol",
+   "titulo": "Encarnación y Pujols ingresan al Salón de la Fama del Béisbol Latino",
+   "resumen": "Grandes emociones se vivieron la noche del viernes en el Centro de Bellas Artes de Caguas , el cual sirvió de escenario del XIII Ceremonial de Exaltación del Salón de la Fama del Béisbol Latino , en…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/18/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino/3753956",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-18T23:54:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/19/encarnacion-y-pujols-ingresan-al-salon-de-la-fama-del-beisbol-latino-ed88aaf8-focus-0-0-400-300.jpg",
+   "calor": -4.5
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
+   "deporte": "beisbol",
+   "titulo": "\"Ahí vienen Los Tanques\", la edición de 1953 del Licey",
+   "resumen": "El combinado presentado por el Licey en 1953 fue un escuadrón que escribió una página dorada en la historia de la pelota dominicana a",
+   "enlace": "https://listindiario.com/el-deporte/20261218/vienen-tanques-edicion-1953-licey_934281.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T23:43:31.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -600,6 +566,42 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-laliga-401882764",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T15:15Z",
+   "titulo": "El Atlético se impone 2-0 ante el Celta Vigo",
+   "entradilla": "El Atlético derrotó 2-0 al Celta Vigo el domingo 20 de diciembre en Balaidos, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 45+2, un gol de Marcos Llorente abrió el marcador para el Atlético (0-1). Al minuto 84, un gol de Dávid Hancko amplió la ventaja del Atlético (0-2).",
+    "El Atlético tuvo el 59% de la posesión y remató 17 veces (6 a puerta), frente a 13 remates (3 a puerta) del Celta Vigo.",
+    "Asistieron 20,778 espectadores.",
+    "En la clasificación, el Atlético es 3º con 38 puntos, y el Celta Vigo es 16º con 14 puntos."
+   ],
+   "marcador": {
+    "visita": "Atlético",
+    "vc": 2,
+    "local": "Celta Vigo",
+    "lc": 0
+   },
+   "goles": [
+    {
+     "min": "45'+2'",
+     "jugador": "Marcos Llorente",
+     "equipo": "Atlético",
+     "tipo": ""
+    },
+    {
+     "min": "84'",
+     "jugador": "Dávid Hancko",
+     "equipo": "Atlético",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
   {
    "id": "c-laliga-401882759",
    "tipo": "cronica",
@@ -4400,44 +4402,31 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882768",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T17:30Z",
-   "titulo": "La Real Sociedad derrota 2-0 al Getafe",
-   "entradilla": "La Real Sociedad derrotó 2-0 al Getafe el domingo 13 de diciembre en Reale Arena, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 36, un gol de Carlos Soler abrió el marcador para la Real Sociedad (1-0). Al minuto 63, un penalti transformado por Mikel Oyarzabal amplió la ventaja de la Real Sociedad (2-0).",
-    "Davinchi vio la tarjeta roja al minuto 88 y dejó al Getafe con uno menos.",
-    "La Real Sociedad tuvo el 72% de la posesión y remató 13 veces (5 a puerta), frente a 12 remates (3 a puerta) del Getafe."
-   ],
-   "marcador": {
-    "visita": "Getafe",
-    "vc": 0,
-    "local": "Real Sociedad",
-    "lc": 2
-   },
-   "goles": [
-    {
-     "min": "36'",
-     "jugador": "Carlos Soler",
-     "equipo": "Real Sociedad",
-     "tipo": ""
-    },
-    {
-     "min": "63'",
-     "jugador": "Mikel Oyarzabal",
-     "equipo": "Real Sociedad",
-     "tipo": "pen."
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T17:30Z",
+   "local": "Alavés",
+   "visita": "Elche",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "26'"
+  },
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T17:30Z",
+   "local": "Getafe",
+   "visita": "Levante",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "26'"
+  },
   {
    "deporte": "futbol",
    "liga": "LaLiga",
@@ -4446,8 +4435,8 @@ window.DATOS = {
    "visita": "Atlético",
    "lc": 0,
    "vc": 2,
-   "vivo": true,
-   "estado": "90'+1'"
+   "estado": "Final",
+   "cid": "c-laliga-401882764"
   },
   {
    "deporte": "futbol",
@@ -4613,26 +4602,6 @@ window.DATOS = {
    "vc": 5,
    "estado": "Final",
    "cid": "c-lidom-851534"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T17:30Z",
-   "local": "Alavés",
-   "visita": "Elche",
-   "lc": null,
-   "vc": null,
-   "estado": "1:30 p. m."
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T17:30Z",
-   "local": "Getafe",
-   "visita": "Levante",
-   "lc": null,
-   "vc": null,
-   "estado": "1:30 p. m."
   },
   {
    "deporte": "futbol",
@@ -4866,12 +4835,12 @@ window.DATOS = {
       ],
       [
        "Atlético",
-       17,
-       11,
+       18,
+       12,
        2,
        4,
-       15,
-       35
+       17,
+       38
       ],
       [
        "Betis",
@@ -4983,11 +4952,11 @@ window.DATOS = {
       ],
       [
        "Celta Vigo",
-       16,
+       17,
        2,
        8,
-       6,
-       -5,
+       7,
+       -7,
        14
       ],
       [
@@ -6721,13 +6690,13 @@ window.DATOS = {
      [
       "Atlético",
       "",
-      17,
-      37,
+      18,
+      39,
       22,
-      15,
-      2.176470588235294,
-      1.2941176470588236,
-      35
+      17,
+      2.1666666666666665,
+      1.2222222222222223,
+      38
      ],
      [
       "Betis",
@@ -6864,12 +6833,12 @@ window.DATOS = {
      [
       "Celta Vigo",
       "",
-      16,
+      17,
       14,
-      19,
-      -5,
-      0.875,
-      1.1875,
+      21,
+      -7,
+      0.8235294117647058,
+      1.2352941176470589,
       14
      ],
      [

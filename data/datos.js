@@ -1,16 +1,46 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T10:45:32.557Z",
+ "actualizado": "2026-12-20T11:44:48.586Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Raphinha ‘acosa’ a Neymar",
-   "resumen": "El actual delantero del FC Barcelona está a sólo un gol de alcanzar los 105 que firmó Neymar (2013/17) como blaugrana.",
-   "enlace": "https://as.com/futbol/raphinha-acosa-a-neymar-f202612-n/",
+   "titulo": "Celta de Vigo - Atlético de Madrid Madrid, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Celta de Vigo recibe al Atlético de Madrid (16:15) en su casa.",
+   "enlace": "https://as.com/futbol/primera/celta-de-vigo-atletico-de-madrid-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T10:41:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CRVPP2VL6ZKJLI2YVNDELJRXIM.jpg?auth=34dc7cfbcabeedd58e212a1c28b3879a52b2c8e775ef35a10353836f3546d25c",
+   "fecha": "2026-12-20T11:41:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TEXKOBHPUBCWVGII4OLYMC4MF4.jpg?auth=54b28ef2088546828f3783260aa5ac4c0d6a53572eac735ef6e619e4bfc7310f",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
+   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T11:40:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rayo Vallecano - Málaga, en directo: LaLiga EA Sports hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/primera/rayo-vallecano-malaga-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T11:40:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QSYGO4W7VBMDHH4W77OWE2KXKA.jpg?auth=c598fa3c159b9dac348d2d6345ca9ab661abb77e1fe66f32a6562b3c85c4fee1",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine ‘consigue’ un día más de vacaciones a la plantilla",
+   "resumen": "El Barcelona finalmente regresará el 29 de diciembre de las vacaciones navideñas. Flick concede un día más de fiesta como premio al equipo y porque Yamal no podría estar el 28 al tener un evento en…",
+   "enlace": "https://as.com/futbol/lamine-consigue-un-dia-mas-de-vacaciones-a-la-plantilla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T11:28:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S3AWFWBWMJOVFAE2RNY7HQ6KHE.jpg?auth=53bac96bbc257c27091054468814505d2cd75b0cdf8376eec94f625737cf03c8",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -20,47 +50,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T10:38:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NM4MHYZT5JGHFKVV6GB7ML6FIU.jpg?auth=86a8dc3289bcfe5af81c6c14dc035499a509e73cd46dfd8fe4f780536dea69f7",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
-   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
-   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T10:36:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gorrotxategi sufre una fractura nasal tras el golpe recibido en el Camp Nou",
-   "resumen": "La Real Sociedad confirma una fractura no desplazada de los huesos propios de la nariz tras la patada involuntaria de Gerard Martín en el Camp Nou.",
-   "enlace": "https://as.com/futbol/primera/gorrotxategi-sufre-una-fractura-nasal-tras-el-golpe-recibido-en-el-camp-nou-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T10:32:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OIKDEYC225DANB5ND4Q6LV5KVI.jpg?auth=11513918d5d1680c48323008f0b759a6deb154a48e1e2f0d696fac951daa31d1",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aprobados y suspensos del Almería: pesadilla antes de Navidad",
-   "resumen": "Jorge Pulido, Daijiro Chirino, Mikel Vesga y Leo Baptistao, algunos de los señalados de la derrota contra el Real Valladolid. Sergio Arribas dio una lección de fútbol.",
-   "enlace": "https://as.com/futbol/segunda/aprobados-y-suspensos-del-almeria-pesadilla-antes-de-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T10:32:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VHYT7N3AKVCG5BI2YOILY5O6K4.jpeg?auth=f66e90572e8660aa15d25ecf881cbdf8ef17198750498204f18a12b0ac7678ec",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El vídeo navideño del Bayern del que todo el mundo habla: lo de Olise no se lo explica nadie",
+   "titulo": "Olise ‘da la nota’ en el vídeo navideño del Bayern: las redes no dan crédito con él",
    "resumen": "El Bayern compartió este vídeo navideño cantando el ‘Jingle Bells’. La actitud de Olise ha llamado la actitud de todo el mundo.",
    "enlace": "https://as.com/futbol/videos/el-video-del-bayern-cantando-villancicos-del-que-todo-el-mundo-habla-lo-de-olise-no-se-lo-explica-nadie-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-20T10:27:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIIHUCXUWFBYXECOWJAVJNAXGA.png?auth=0869fc35c73bdd49df52f2fdaad0f4abea4b6de5575d9d29e5cfa14afb558f01",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -70,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:37:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261211/1248435_104933_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:22:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZEL5FIBXVJS7JCBW2DSIUL6IU.jpg?auth=128f25fa6af2bc67cd1d54b08090da6d63f4bcdaf77bbe35fdabcc77f2d5cd63",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -100,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5QEGSQJJNRPX7C4AIUDA44XQ3Y.jpg?auth=90d6ccceb2338274e565780803bc6f58c8280e25a576d40e69c71048e404fce0",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -110,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UM4PHQJ34ZLAJKKJPJHPPFVTDQ.jpg?auth=df8e140e6a5ffd19af1b857f4395f07e60c3b5f2f27a9fbaac1f4f02b0077d4b",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -120,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:59:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFRKMNDKLZK6TPWSWQTUMNDUP4.jpg?auth=839ea1fc72eaf56a456249d8e54da1fddd34bd7473551b58d62508f6e7f4df90",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -130,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -140,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251380_094532_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -150,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:14:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -160,7 +160,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T06:35:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOI46RTVFZFSNBWEJDYJQI4B24.jpg?auth=7897576e91908c8ed296305f8f5cb79160a1be821c0a7000508692e36bfcdbd7&smart=true&width=2048&height=1387",
-   "calor": 5.4
+   "calor": 4.9
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Continental Fight League: Rohan “El Rayo” Polanco noquea a Lugo",
+   "resumen": "El púgil dominicano Rohan “El Rayo” Polanco ofreció una contundente demostración ante su público al derrotar por nocaut en el cuarto asalto al mexicano Jorge “Jorgito” Lugo , en el combate estelar de…",
+   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo/3754499",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-20T06:29:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo-eb9bf164-focus-min0.16-0.33-400-300.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -170,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:24:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G2P2BPG2ZRJANBUUZS3CVLALKI.jpg?auth=e8f9795502497781999aadb067fd376ffe61b17d98abd9ec68ef3c97ba1cc54e",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -200,7 +210,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:12:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PE6HNUBKHZHR7G3SGBOBEOUVP4.jpg?auth=044c5b83e66116ed6c5d02ecc5dbb88e2d9b1795be3fea27283415f356315f93",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -210,7 +220,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -220,7 +230,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 8.1,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -231,7 +241,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -242,7 +252,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:01:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -252,7 +262,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T02:54:07.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2742ef689cc.r_d.626-381-0.jpeg",
-   "calor": 9.6,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -263,7 +273,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-aguilas-vencen-a-gigantes-en-el-debut-de-perdomo-f028b54c-focus-0.08-0.51-400-300.jpg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -273,7 +283,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-toros-vencen-a-estrellas-y-se-quedan-con-la-serie-de-la-cana-b69a7130-focus-0.1-0.46-400-300.jpg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -284,7 +294,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-escogido-vence-al-licey-y-asegura-su-boleto-al-round-robin-c6d43eb9-focus-0.03-0.48-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {

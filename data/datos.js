@@ -1,7 +1,67 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T07:57:30.227Z",
+ "actualizado": "2026-12-20T08:53:54.249Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "El Sevilla le saca un día más de vacaciones a García Plaza",
+   "resumen": "El entrenador concedió que los suyos vuelvan al trabajo en la tarde del 29 de diciembre en lugar del 28 como estaba previsto antes de ganar al Racing",
+   "enlace": "https://as.com/futbol/el-sevilla-le-saca-un-dia-mas-de-vacaciones-a-garcia-plaza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T08:35:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5QEGSQJJNRPX7C4AIUDA44XQ3Y.jpg?auth=90d6ccceb2338274e565780803bc6f58c8280e25a576d40e69c71048e404fce0",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Va hacer saltar la lágrima al madridista: el emotivo saludo de Modric y Nico Paz",
+   "resumen": "Ambos jugadores compartieron este momento tras la disputa del Milan-Como.",
+   "enlace": "https://as.com/futbol/videos/directo-al-corazon-del-madridista-el-emotivo-saludo-de-modric-y-nico-paz-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T08:33:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RYFOOBLLUZHPLNITC2BITJASLA.png?auth=879cfc345157c92bd466ef3e9e069d31a53592515ba5454c5b6150031d863496",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La tangana del fútbol africano que lleva 10M de visitas: cuando lo vean entenderán el porqué",
+   "resumen": "Ocurrió en Uganda. Duula Joshua, árbitro ugandés que acaba de incorporarse a la lista FIFA para 2027, provocó este altercado al atacar a un futbolista con un bolígrafo.",
+   "enlace": "https://as.com/futbol/videos/un-arbitro-agrede-a-un-futbolista-y-provoca-una-tangana-multitudinaria-lo-que-usa-para-hacerlo-es-surrealista-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T08:26:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PSONDFX6ANAS7DE4XBLSHON23U.png?auth=e9cc85dc0ed8470d4afe31d675bd6730978f0920088afe67343511cc1ce34ae4",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Flagg es el futuro",
+   "resumen": "Otro partidazo de Cooper Flagg ilumina a Dallas Mavericks. Por contra, Sergio de Larrea fue descartado en el último momento cuando se preparaba su regreso.",
+   "enlace": "https://as.com/baloncesto/nba/flagg-es-el-futuro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T08:09:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UM4PHQJ34ZLAJKKJPJHPPFVTDQ.jpg?auth=df8e140e6a5ffd19af1b857f4395f07e60c3b5f2f27a9fbaac1f4f02b0077d4b",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Joan García y Livakovic, protagonistas inesperados",
+   "resumen": "El portero de Sallent se fracturó la nariz y, si juega el derbi ante el Espanyol, posiblemente lo haga con máscara. Livakovic tuvo los minutos que no dispuso en la Copa.",
+   "enlace": "https://as.com/futbol/primera/joan-garcia-y-livakovic-protagonistas-inesperados-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T07:59:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFRKMNDKLZK6TPWSWQTUMNDUP4.jpg?auth=839ea1fc72eaf56a456249d8e54da1fddd34bd7473551b58d62508f6e7f4df90",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Cuti recupera el vuelo",
+   "resumen": "El argentino marcó ante el Arosa y es un indiscutible cuando el físico le permite participar. “Nos da jerarquía, talento, personalidad... Es un jugador importantísimo”.",
+   "enlace": "https://as.com/futbol/primera/el-cuti-recupera-el-vuelo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T07:58:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2KWVHUBWNONRFD337KUFEVD6I.jpg?auth=d3f72e7e052cbfb4c46bbdd2318a09e567b38b2bb140d16ba36a25321fcf5f3a",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Joan García quiere jugar el derbi con una máscara transparente",
@@ -10,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:54:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CFZZSX5XPNFMZJ6B6ROAD63E2A.jpg?auth=01684c5b8bab569c899d4712027e46f7870c82bea4dc6034d0f0a9883a9d1a23",
-   "calor": 7.5
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -19,8 +79,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/el-escandalo-de-trent-y-los-bucks-acaba-con-sancion-de-la-nba-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CLDYEO3N4JKOLEWHJ6WMMMBHZY.jpg?auth=f43a6384417bdd6035d381d1dc312041e6f247cee50f6bcc0d117c50be0fea5b",
-   "calor": 7.3
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -30,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:05.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251380_094532_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:14:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NM4MHYZT5JGHFKVV6GB7ML6FIU.jpg?auth=86a8dc3289bcfe5af81c6c14dc035499a509e73cd46dfd8fe4f780536dea69f7",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -50,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:14:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250444_215351_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -60,7 +120,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T06:35:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOI46RTVFZFSNBWEJDYJQI4B24.jpg?auth=7897576e91908c8ed296305f8f5cb79160a1be821c0a7000508692e36bfcdbd7&smart=true&width=2048&height=1387",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -70,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:24:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G2P2BPG2ZRJANBUUZS3CVLALKI.jpg?auth=e8f9795502497781999aadb067fd376ffe61b17d98abd9ec68ef3c97ba1cc54e",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -100,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:12:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PE6HNUBKHZHR7G3SGBOBEOUVP4.jpg?auth=044c5b83e66116ed6c5d02ecc5dbb88e2d9b1795be3fea27283415f356315f93",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -110,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -120,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:03:42.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251489_210835_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -130,7 +190,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VAS3V5JD2BEWDJPA7LODGWZTXM.JPG?auth=b0a5188c474d5f830294ea61a0aa6fbfa4ef18a2f204375782fa594968d1677f&smart=true&width=4600&height=3000",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -140,7 +200,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T04:12:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7D4FGOZIM5CDRCP5G6RIY2HZPA.jpg?auth=14e912a15b9bb50ea61fdba5effb86e9c84f6ed9d48b0cd7d76fc3c328078a24&smart=true&width=1920&height=1080",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -150,7 +210,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 9.5,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -161,7 +221,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 9.3,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -172,7 +232,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:01:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -182,61 +242,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T02:54:07.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2742ef689cc.r_d.626-381-0.jpeg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Palmarés de la Copa BetPlay: quién ha ganado más veces y cuántos títulos tiene Once Caldas",
-   "resumen": "El club de Manizales se coronó campeón de la Copa por primera vez en su historia. Venció a América en penales (4-3).",
-   "enlace": "https://colombia.as.com/futbol/palmares-de-la-copa-betplay-quien-ha-ganado-mas-veces-y-cuantos-titulos-tiene-once-caldas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T01:24:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LUUZGVC4BVC4FIEDMXY3K4VZ64.jpg?auth=14ae1c0cde4516bb001b35a28bffee4200dd8f33baef077f686f1f71ab3ec2d6",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Trofeo de Campeones",
-   "resumen": "River Plate se consagró campeón del Trofeo de Campeones 2026 tras vencer a Belgrano en el Estadio Mario Alberto Kempes de Córdoba . Con este resultado, el Millonario alcanzó su título oficial número…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/20/asi-quedo-la-tabla-de-titulos-del-futbol-argentino-tras-la-consagracion-de-river-plate-en-el-trofeo-de-campeones/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T01:06:28.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/FD3CR5I3JZHMFHWWAFTG3CZJYQ.png?auth=48e41e778b3aa6f32fc72542f0f5f81ef3ea0160c1e44f811fa8ee8a502ee3a8&smart=true&width=2752&height=1536",
-   "calor": 8.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tras la consagración de River Plate, quedaron definidos los 7 campeones del año en el fútbol argentino",
-   "resumen": "Con la victoria del Millonario ante el Pirata en el Mario Alberto Kempes, se repartieron todas las estrellas del fútbol argentino de la temporada",
-   "enlace": "https://www.infobae.com/deportes/2026/12/20/tras-la-consagracion-de-river-plate-quedaron-definidos-los-7-campeones-del-ano-en-el-futbol-argentino/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T01:03:21.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OETRWVVEHBABRDL3UC3YDQGEX4.JPG?auth=85a832c887b4cc973d055d32a7f56f4ed984b1cd42f2ab1992523b24629302dc&smart=true&width=3375&height=1898",
-   "calor": 8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dos pases exquisitos y un gol: la inolvidable actuación de Ángel Correa para el 4-0 de River Plate sobre Belgrano en el Trofeo de Campeones",
-   "resumen": "El delantero argentino participó en los primeros tres goles además de marcar el cuarto tanto en la victoria del equipo dirigido por Leonardo Ponzio en el Trofeo de Campeones",
-   "enlace": "https://www.infobae.com/deportes/2026/12/20/la-inolvidable-actuacion-de-angel-correa-para-liderar-la-goleada-4-0-de-river-plate-sobre-belgrano-en-el-trofeo-de-campeones/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T00:57:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7V3MU4NDUNFJBKRPSRUTIWNLHE.JPG?auth=f66ae31c9ea0be6c34b2a8c67829d9de2200735051bafe5b785a9bd4ae39974c&smart=true&width=2253&height=1267",
-   "calor": 8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Abdón Prats y Raíllo, ‘supervivientes’ de dos destinos opuestos",
-   "resumen": "El Mallorca regresa al Carlos Belmonte cinco años después de su última visita en Segunda División, en una temporada que terminó con el ascenso balear y el descenso del Albacete.",
-   "enlace": "https://as.com/futbol/segunda/abdon-prats-y-raillo-supervivientes-de-dos-destinos-opuestos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T00:33:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSHOPIDQCVB4NC2NYZVZUDYABI.jpg?auth=58b3b14f7ec61a97a517f4980008aec926cecbe7adc27c1bb15b63a4316d44e4",
-   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -246,7 +253,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-aguilas-vencen-a-gigantes-en-el-debut-de-perdomo-f028b54c-focus-0.08-0.51-400-300.jpg",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -256,7 +263,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-toros-vencen-a-estrellas-y-se-quedan-con-la-serie-de-la-cana-b69a7130-focus-0.1-0.46-400-300.jpg",
-   "calor": 9.2,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -267,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T23:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-escogido-vence-al-licey-y-asegura-su-boleto-al-round-robin-c6d43eb9-focus-0.03-0.48-400-300.jpg",
-   "calor": 9.1,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -278,7 +285,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 14.6,
+   "calor": 14.2,
    "medios": 4
   },
   {
@@ -289,7 +296,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:05:14.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -299,7 +306,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 2
+   "calor": 1.6
   },
   {
    "deporte": "boxeo",
@@ -309,7 +316,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -320,7 +327,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -446,16 +453,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Doncic, Reaves y la ley del 77",
-   "resumen": "Los Lakers repiten victoria en pista de los Timberwolves y marcan territorio en la Conferencia Oeste. Sus dos estrellas calcan sus números en los dos partidos.",
-   "enlace": "https://as.com/baloncesto/nba/doncic-reaves-y-la-ley-del-77-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T05:46:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q2QWDX56LRLG7FRI2RD7AEU3BI.jpg?auth=d45aa7354f4f4a558bf85dc0b0f802b4aa6081e2c473b97cfd2b4ea0a194290c",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Guzmán HR, Leones ganan y quedan solos en segundo",
    "resumen": "Jonathan Guzmán fue el héroe del partido tras conectar un cuadrangular de tres carreras. El Escogido venció a las Estrellas 10-8.",
@@ -535,8 +532,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-18T16:08:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": -0.5,
-   "medios": 2
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -6461,8 +6457,8 @@ window.DATOS = {
      [
       "Raphinha",
       "Barcelona",
-      16,
-      22
+      17,
+      24
      ],
      [
       "Kylian Mbappé",
@@ -6473,7 +6469,7 @@ window.DATOS = {
      [
       "Yassir Zabiri",
       "Racing Santander",
-      16,
+      17,
       13
      ],
      [
@@ -6485,19 +6481,25 @@ window.DATOS = {
      [
       "Ante Budimir",
       "Osasuna",
-      16,
+      17,
       10
      ],
      [
       "Fermín López",
       "Barcelona",
-      14,
+      15,
       10
      ],
      [
       "Roberto Fernández",
       "Espanyol",
-      16,
+      17,
+      9
+     ],
+     [
+      "Georges Mikautadze",
+      "Villarreal",
+      17,
       8
      ],
      [
@@ -6539,13 +6541,7 @@ window.DATOS = {
      [
       "Luka Sucic",
       "Real Sociedad",
-      16,
-      6
-     ],
-     [
-      "Álex Berenguer",
-      "Athletic Club",
-      16,
+      17,
       6
      ]
     ]
@@ -6571,21 +6567,21 @@ window.DATOS = {
       11
      ],
      [
+      "Javi Hernandez",
+      "Espanyol",
+      17,
+      7
+     ],
+     [
       "Arda Güler",
       "Real Madrid",
       17,
       7
      ],
      [
-      "Javi Hernandez",
-      "Espanyol",
-      16,
-      7
-     ],
-     [
       "Alberto Moleiro",
       "Villarreal",
-      16,
+      17,
       7
      ],
      [
@@ -6603,7 +6599,7 @@ window.DATOS = {
      [
       "Fermín López",
       "Barcelona",
-      14,
+      15,
       6
      ],
      [
@@ -6615,25 +6611,31 @@ window.DATOS = {
      [
       "Iñigo Vicente",
       "Racing Santander",
-      16,
+      17,
       5
      ],
      [
       "Javi Guerra",
       "Valencia",
-      16,
+      17,
       5
      ],
      [
       "Mikel Oyarzabal",
       "Real Sociedad",
-      16,
+      17,
+      5
+     ],
+     [
+      "Raphinha",
+      "Barcelona",
+      17,
       5
      ],
      [
       "Anthony Gordon",
       "Barcelona",
-      16,
+      17,
       5
      ],
      [
@@ -6647,12 +6649,6 @@ window.DATOS = {
       "Alavés",
       15,
       5
-     ],
-     [
-      "Karim Adeyemi",
-      "Barcelona",
-      17,
-      4
      ]
     ]
    },
@@ -8365,7 +8361,7 @@ window.DATOS = {
      [
       "Raphinha",
       "Barcelona",
-      22
+      24
      ],
      [
       "Kylian Mbappé",
@@ -8390,13 +8386,13 @@ window.DATOS = {
       11
      ],
      [
-      "Arda Güler",
-      "Real Madrid",
+      "Javi Hernandez",
+      "Espanyol",
       7
      ],
      [
-      "Javi Hernandez",
-      "Espanyol",
+      "Arda Güler",
+      "Real Madrid",
       7
      ]
     ]

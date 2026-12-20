@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T14:01:48.170Z",
+ "actualizado": "2026-12-20T14:57:12.269Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,49 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/primera/rayo-vallecano-malaga-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T13:56:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/24TDOX5NHVKITDHKSEJGDPYN24.jpg?auth=af84935ee2d1710098e41ce7c66fb93b3b0ba1be97876b5cdbb448a071d460eb",
+   "fecha": "2026-12-20T14:56:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G74IMCLZDJMBHBT4MCOTIY2VRQ.jpg?auth=ab0b8be97464ad77995649906a2c719b4f74f6b121ecedb879bdbc6e733f1a4d",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Celta de Vigo - Atlético de Madrid Madrid, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Celta de Vigo recibe al Atlético de Madrid (16:15) en su casa.",
+   "enlace": "https://as.com/futbol/primera/celta-de-vigo-atletico-de-madrid-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T14:55:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NRMBY2ZIHJJ4LL6OS3UDC2STOA.jpg?auth=6a9bb5bc0c26a7bb07e31f49ea320c7a68de0561c007d4aa11d7a433ff4c8d6d",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
+   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T14:50:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Jassel Pérez gana como quiere",
+   "resumen": "Un triple frontal de Jassel Pérez a falta de cuatro segundos provocó la remontada y victoria de Fiatc Girona, que va a por la Copa del Rey, en el Nou Congost.",
+   "enlace": "https://as.com/baloncesto/acb/jassel-perez-gana-como-quiere-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T14:00:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Tenerife arrolla al Valencia en el último cuarto",
+   "resumen": "El equipo de Lakovic remontó 16 puntos y acabó el partido con un parcial de 0-11 que le llevó al triunfo.",
+   "enlace": "https://as.com/baloncesto/acb/el-tenerife-arrolla-al-valencia-en-el-ultimo-cuarto-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T13:50:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -20,18 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 9.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
-   "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T13:45:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
-   "calor": 11.4,
-   "medios": 2
+   "calor": 8.9
   },
   {
    "deporte": "futbol",
@@ -41,27 +70,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:37:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QINX4AXCOVALVGPQ5D5RZ2DGGE.png?auth=14fdf2feda8ab63a76e1a0d1c945931788ea55c01f98df1755c50ec4cd0d1540",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
    "titulo": "El Baskonia resuelve el compromiso con un buen cuarto final",
-   "resumen": "Los vitorianos endosaron 64 puntos a su rival tras el paso por vestuarios. 33-18 de parcial en el periodo final",
+   "resumen": "Los vitorianos endosaron 64 puntos a su rival tras el paso por vestuarios. 33-18 de parcial en el periodo final.",
    "enlace": "https://as.com/baloncesto/acb/el-baskonia-resuelve-el-compromiso-con-un-buen-cuarto-final-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Celta de Vigo - Atlético de Madrid Madrid, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "El Celta de Vigo recibe al Atlético de Madrid (16:15) en su casa.",
-   "enlace": "https://as.com/futbol/primera/celta-de-vigo-atletico-de-madrid-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T13:00:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYDKREFBBZHLPOTROX6DI6KQXI.JPG?auth=1d191b7b1589655a261a7b895780ced377305c91cf333347a8dfad03139bc064",
-   "calor": 7
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -71,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T11:52:16.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251376_093020_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -81,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T11:24:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CAHXT42QTJD5TJNK3WQIQQJVQQ.jpeg?auth=02b38f315ff7538676997e2b0de5aa53d738e96cb73c3ed08f572f95f6976e0b",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -91,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T11:20:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RJ6ZWEJFG5LFNJTZLNG3X4EQEA.jpg?auth=5b7d889e50e1c8c48e86b5c9a8b4e2e12db72ead269a4f8d32ef261d933e5d4b",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -101,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T10:42:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251556_105356_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -111,8 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T10:38:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NM4MHYZT5JGHFKVV6GB7ML6FIU.jpg?auth=86a8dc3289bcfe5af81c6c14dc035499a509e73cd46dfd8fe4f780536dea69f7",
-   "calor": 9.8,
-   "medios": 2
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -122,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T10:32:33.000Z",
    "imagen": null,
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -132,8 +150,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T10:17:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5H4LMXTXHVOB3D5D667YAMAZG4.jpg?auth=556bf3d7d26aa34bcf2d3e817cc3fedc84da459f42173af812997cd4a68024d5",
-   "calor": 13.6,
-   "medios": 3
+   "calor": 9.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -143,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:37:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261211/1248435_104933_still.0000001.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -153,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:22:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZEL5FIBXVJS7JCBW2DSIUL6IU.jpg?auth=128f25fa6af2bc67cd1d54b08090da6d63f4bcdaf77bbe35fdabcc77f2d5cd63",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -163,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -173,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5QEGSQJJNRPX7C4AIUDA44XQ3Y.jpg?auth=90d6ccceb2338274e565780803bc6f58c8280e25a576d40e69c71048e404fce0",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -193,37 +211,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:59:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFRKMNDKLZK6TPWSWQTUMNDUP4.jpg?auth=839ea1fc72eaf56a456249d8e54da1fddd34bd7473551b58d62508f6e7f4df90",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
-   "titulo": "El escándalo de Trent y los Bucks acaba con sanción de la NBA",
+   "titulo": "La trampa de Trent y los Bucks acaba con una sanción de la NBA",
    "resumen": "Gary Trent es el epicentro de un contrato que la NBA ha considerado que va contra sus reglas de igualdad salarial. Sanción a todas las partes y bochorno para los implicados.",
    "enlace": "https://as.com/baloncesto/nba/el-escandalo-de-trent-y-los-bucks-acaba-con-sancion-de-la-nba-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
-   "calor": 4.2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
-   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 2.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
-   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 2.5
+   "calor": 3.8
   },
   {
    "deporte": "boxeo",
@@ -233,7 +231,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T06:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo-eb9bf164-focus-min0.16-0.33-400-300.jpg",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 3.5
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -273,19 +271,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 10.5,
-   "medios": 3
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB: No a uniforme especial en Noche del Orgullo",
-   "resumen": "Rob Manfred anunció que los equipos podrán seguir celebrando eventos en apoyo a la comunidad LGBTQ+, pero sin modificar sus uniformes",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17657416/mlb-prohibe-uniformes-noche-orgullo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T03:48:51.000Z",
-   "imagen": null,
-   "calor": 8.9,
-   "medios": 3
+   "calor": 6,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -295,7 +282,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 6.3,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -306,7 +293,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:01:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2744e465f39.r_d.668-265-0.webp",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -316,7 +303,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T02:54:07.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2742ef689cc.r_d.626-381-0.jpeg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -414,24 +401,15 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Barça entra en barrena",
-   "resumen": "El equipo azulgrana encadena siete derrotas consecutivas en la Euroliga y todas las miradas apuntan al entrenador Aleksander Sekulic.",
-   "enlace": "https://as.com/opinion/el-barca-entra-en-barrena-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T19:03:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Scariolo, hasta 2030 en el Hapoel",
-   "resumen": "El italiano, de 65 años, firmará por tres temporadas y media con los israelíes. Se espera que su debut sea este martes 22 ante el Partizán.",
-   "enlace": "https://as.com/baloncesto/euroliga/scariolo-hasta-2030-en-el-hapoel-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-19T17:30:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 1.5
+   "deporte": "futbol",
+   "titulo": "Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el grito de Haaland en el triunfo 2-1 del Manchester City",
+   "resumen": "El mediocampista argentino armó una jugada brillante para facilitar un tanto vital en la victoria de los Ciudadanos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/19/magnifica-pared-y-un-pase-quirurgico-al-gol-la-asistencia-clave-de-enzo-fernandez-para-el-gol-de-haaland-en-el-triunfo-2-1-del-manchester-city/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-19T17:51:37.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -451,8 +429,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
-   "calor": 17.5,
-   "medios": 5
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -462,8 +440,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/08/03/rob-manfred-a0516d96-focus-0.16-0.28-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -548,24 +526,14 @@ window.DATOS = {
    "calor": -4.5
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
+   "deporte": "beisbol",
+   "titulo": "\"Ahí vienen Los Tanques\", la edición de 1953 del Licey",
+   "resumen": "El combinado presentado por el Licey en 1953 fue un escuadrón que escribió una página dorada en la historia de la pelota dominicana a",
+   "enlace": "https://listindiario.com/el-deporte/20261218/vienen-tanques-edicion-1953-licey_934281.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-18T23:43:31.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -609,6 +577,60 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-laliga-401882759",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T13:00Z",
+   "titulo": "El Rayo derrota 3-2 al Málaga",
+   "entradilla": "El Rayo derrotó 3-2 al Málaga el domingo 20 de diciembre en Estadio de Vallecas, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 3, un gol de Adrián Niño abrió el marcador para el Málaga (0-1). Al minuto 23, un autogol de Alfonso Herrero puso el empate para el Rayo (1-1). Al minuto 50, un gol de Adrià Pedrosa adelantó al Rayo (2-1).",
+    "Al minuto 52, un gol de Jorge de Frutos amplió la ventaja del Rayo (3-1). Al minuto 82, un gol de Adrián Niño acortó distancias para el Málaga (3-2).",
+    "El Málaga tuvo el 51% de la posesión y remató 17 veces (4 a puerta), frente a 17 remates (8 a puerta) del Rayo.",
+    "En la clasificación, el Rayo es 14º con 18 puntos, y el Málaga es 20º con 5 puntos."
+   ],
+   "marcador": {
+    "visita": "Málaga",
+    "vc": 2,
+    "local": "Rayo",
+    "lc": 3
+   },
+   "goles": [
+    {
+     "min": "3'",
+     "jugador": "Adrián Niño",
+     "equipo": "Málaga",
+     "tipo": ""
+    },
+    {
+     "min": "23'",
+     "jugador": "Alfonso Herrero",
+     "equipo": "Rayo",
+     "tipo": "p.p."
+    },
+    {
+     "min": "50'",
+     "jugador": "Adrià Pedrosa",
+     "equipo": "Rayo",
+     "tipo": ""
+    },
+    {
+     "min": "52'",
+     "jugador": "Jorge de Frutos",
+     "equipo": "Rayo",
+     "tipo": ""
+    },
+    {
+     "min": "82'",
+     "jugador": "Adrián Niño",
+     "equipo": "Málaga",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910148",
    "tipo": "cronica",
@@ -1092,8 +1114,7 @@ window.DATOS = {
    "parrafos": [
     "Al minuto 1, un gol de Raphinha abrió el marcador para el Barcelona (1-0). Al minuto 5, un tiro libre de Raphinha amplió la ventaja del Barcelona (2-0). Al minuto 51, un gol de João Cancelo aumentó la cuenta (3-0).",
     "Gerard Martín vio la tarjeta roja al minuto 38 y dejó al Barcelona con uno menos.",
-    "El Barcelona tuvo el 61% de la posesión y remató 20 veces (7 a puerta), frente a 11 remates (4 a puerta) de la Real Sociedad.",
-    "En la clasificación, el Barcelona es 1º con 51 puntos, y la Real Sociedad es 7º con 25 puntos."
+    "El Barcelona tuvo el 61% de la posesión y remató 20 veces (7 a puerta), frente a 11 remates (4 a puerta) de la Real Sociedad."
    ],
    "marcador": {
     "visita": "Real Sociedad",
@@ -1136,8 +1157,7 @@ window.DATOS = {
     "Al minuto 35, un gol de Georges Mikautadze amplió la ventaja del Villarreal (1-3).",
     "Enzo Boyomo vio la tarjeta roja al minuto 45+5 y dejó al Osasuna con uno menos.",
     "El Villarreal tuvo el 65% de la posesión y remató 15 veces (6 a puerta), frente a 15 remates (6 a puerta) del Osasuna.",
-    "Asistieron 18,359 espectadores.",
-    "En la clasificación, el Villarreal es 6º con 27 puntos, y el Osasuna es 13º con 19 puntos."
+    "Asistieron 18,359 espectadores."
    ],
    "marcador": {
     "visita": "Villarreal",
@@ -1184,8 +1204,7 @@ window.DATOS = {
    "parrafos": [
     "Al minuto 9, un gol de Roberto Fernández abrió el marcador para el Espanyol (0-1). Al minuto 45+1, un autogol de Copete amplió la ventaja del Espanyol (0-2).",
     "El Valencia tuvo el 51% de la posesión y remató 14 veces (4 a puerta), frente a 13 remates (6 a puerta) del Espanyol.",
-    "Asistieron 43,723 espectadores.",
-    "En la clasificación, el Espanyol es 9º con 21 puntos, y el Valencia es 15º con 17 puntos."
+    "Asistieron 43,723 espectadores."
    ],
    "marcador": {
     "visita": "Espanyol",
@@ -1221,8 +1240,7 @@ window.DATOS = {
     "Al minuto 14, un gol de Robbie Ure abrió el marcador para el Sevilla (1-0). Al minuto 34, un gol de Rubén Vargas amplió la ventaja del Sevilla (2-0). Al minuto 83, un gol de Giorgi Kochorashvili aumentó la cuenta (3-0).",
     "Al minuto 90, un gol de Marc Scuri hizo crecer la diferencia (4-0).",
     "El Racing tuvo el 60% de la posesión y remató 11 veces (3 a puerta), frente a 23 remates (10 a puerta) del Sevilla.",
-    "Asistieron 34,592 espectadores.",
-    "En la clasificación, el Sevilla es 5º con 29 puntos, y el Racing es 11º con 21 puntos."
+    "Asistieron 34,592 espectadores."
    ],
    "marcador": {
     "visita": "Racing",
@@ -4437,10 +4455,10 @@ window.DATOS = {
    "fecha": "2026-12-20T13:00Z",
    "local": "Rayo",
    "visita": "Málaga",
-   "lc": 1,
-   "vc": 1,
-   "vivo": true,
-   "estado": "45'+2'"
+   "lc": 3,
+   "vc": 2,
+   "estado": "Final",
+   "cid": "c-laliga-401882759"
   },
   {
    "deporte": "baloncesto",
@@ -7041,43 +7059,43 @@ window.DATOS = {
       0.48
      ],
      [
+      "Cooper Flagg",
+      "Mavericks",
+      26,
+      35,
+      26.615385,
+      6.8461537,
+      7.6923075,
+      2.1923077,
+      1,
+      48.744998931884766,
+      1.5
+     ],
+     [
       "Jamal Murray",
       "Nuggets",
-      24,
-      36.25,
-      25.916666,
-      4.375,
-      5.3333335,
-      1.3333334,
-      1,
-      49.880001068115234,
-      3.125
+      25,
+      36.32,
+      26.04,
+      4.48,
+      5.52,
+      1.4,
+      0.96,
+      50,
+      3.12
      ],
      [
       "Austin Reaves",
       "Lakers",
-      21,
-      36.285713,
-      25.809525,
-      4.142857,
-      5.047619,
-      1.0476191,
-      0.23809524,
-      48.90700149536133,
-      2.5714285
-     ],
-     [
-      "Cooper Flagg",
-      "Mavericks",
-      25,
-      35.04,
-      25.76,
-      6.84,
-      7.68,
-      2.16,
-      0.96,
-      47.356998443603516,
-      1.48
+      22,
+      36.272728,
+      25.863636,
+      4.1363635,
+      5.181818,
+      1.0909091,
+      0.27272728,
+      48.31999969482422,
+      2.6363637
      ],
      [
       "Devin Booker",
@@ -7173,28 +7191,28 @@ window.DATOS = {
      [
       "Nikola Jokic",
       "Nuggets",
-      25,
-      36.36,
-      24.28,
-      10.44,
-      8.8,
-      1.52,
-      0.8,
-      53.07500076293945,
-      1.32
+      26,
+      36.384617,
+      24.038462,
+      10.192307,
+      8.730769,
+      1.5,
+      0.7692308,
+      52.77199935913086,
+      1.3076923
      ],
      [
       "Deni Avdija",
       "Trail Blazers",
-      25,
-      32.92,
-      24,
-      7.24,
-      6.2,
-      1.08,
-      0.52,
-      48.882999420166016,
-      2.16
+      26,
+      33.153847,
+      23.692308,
+      7.423077,
+      6.3076925,
+      1.0384616,
+      0.5,
+      48.095001220703125,
+      2.1538463
      ],
      [
       "Zion Williamson",
@@ -7290,15 +7308,15 @@ window.DATOS = {
      [
       "Nickeil Alexander-Walker",
       "Hawks",
-      26,
-      31.807692,
-      20.73077,
-      3.3461537,
-      2.8846154,
-      1.1153846,
-      0.46153846,
-      40.323001861572266,
-      3.1923077
+      27,
+      31.814816,
+      20.851852,
+      3.4814816,
+      3,
+      1.1111112,
+      0.4814815,
+      40,
+      3.1851852
      ],
      [
       "Keyonte George",
@@ -7407,15 +7425,15 @@ window.DATOS = {
      [
       "Brandon Miller",
       "Hornets",
-      24,
-      31.125,
-      19.166666,
-      4.7916665,
-      2.9583333,
-      0.9166667,
-      0.7083333,
-      36.507999420166016,
-      2.625
+      25,
+      31.44,
+      19.12,
+      4.68,
+      3,
+      0.92,
+      0.68,
+      36.382999420166016,
+      2.6
      ],
      [
       "Dylan Harper",
@@ -7446,15 +7464,28 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      25,
-      34.24,
-      18.64,
-      3.64,
-      3.08,
-      1.04,
-      0.48,
-      43.220001220703125,
-      4.16
+      26,
+      34.26923,
+      18.76923,
+      3.5769231,
+      3.1153846,
+      1,
+      0.5,
+      43.36000061035156,
+      4.1923075
+     ],
+     [
+      "Coby White",
+      "Hornets",
+      19,
+      26.263159,
+      18.68421,
+      2.6842105,
+      4.3157897,
+      0.7894737,
+      0.31578946,
+      41.1349983215332,
+      2.5789473
      ],
      [
       "Yaxel Lendeborg",
@@ -7468,19 +7499,6 @@ window.DATOS = {
       0.7407407,
       46.01499938964844,
       1.7407408
-     ],
-     [
-      "LaMelo Ball",
-      "Timberwolves",
-      22,
-      29.136364,
-      18.545454,
-      4.318182,
-      6.409091,
-      1.4545455,
-      0.13636364,
-      41.17599868774414,
-      3.5
      ],
      [
       "Domantas Sabonis",
@@ -7498,28 +7516,28 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      26,
-      31.884615,
-      12.576923,
-      11.038462,
-      2.1153846,
-      1.0384616,
-      2.1923077,
-      66.02899932861328,
-      0.03846154
+      27,
+      32,
+      12.555555,
+      11.111111,
+      2.0370371,
+      1.037037,
+      2.2222223,
+      66.51200103759766,
+      0.037037037
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      27,
-      27.518518,
-      11.259259,
+      28,
+      27.642857,
       11,
-      2.2222223,
-      0.5185185,
-      2.1111112,
-      56.30599975585937,
-      0.8148148
+      10.964286,
+      2.1785715,
+      0.53571427,
+      2.0357144,
+      56.19499969482422,
+      0.78571427
      ],
      [
       "Isaiah Hartenstein",
@@ -7563,28 +7581,28 @@ window.DATOS = {
      [
       "Josh Giddey",
       "Bulls",
-      25,
-      28.72,
-      10.76,
-      6.6,
-      8.84,
-      0.52,
-      0.52,
-      42.742000579833984,
-      1.16
+      26,
+      28.538462,
+      10.423077,
+      6.5,
+      8.730769,
+      0.5,
+      0.5,
+      41.3129997253418,
+      1.1153846
      ],
      [
       "Dyson Daniels",
       "Hawks",
-      26,
-      32.384617,
-      9.461538,
-      8.346154,
-      5.8076925,
-      2.8846154,
-      0.34615386,
-      48.847999572753906,
-      0.34615386
+      27,
+      32.444443,
+      9.407408,
+      8.37037,
+      5.851852,
+      2.925926,
+      0.37037036,
+      48.67300033569336,
+      0.33333334
      ],
      [
       "Matisse Thybulle",
@@ -7626,30 +7644,30 @@ window.DATOS = {
       1.7777778
      ],
      [
-      "Anthony Black",
-      "Magic",
-      22,
-      31.318182,
-      13.5,
-      5.0454545,
-      5.181818,
-      1.6818181,
-      0.6818182,
-      42.553001403808594,
-      1.6363636
+      "VJ Edgecombe",
+      "76ers",
+      27,
+      34.296295,
+      13.407408,
+      5.703704,
+      4.5555553,
+      1.6666666,
+      0.44444445,
+      44.444000244140625,
+      1.6296296
      ],
      [
       "Christian Braun",
       "Nuggets",
-      24,
-      33.041668,
-      12.916667,
-      4.4583335,
-      2.5833333,
-      1.6666666,
-      0.33333334,
-      50.2130012512207,
-      1.5833334
+      25,
+      33.04,
+      12.76,
+      4.48,
+      2.64,
+      1.64,
+      0.32,
+      50.20700073242188,
+      1.6
      ],
      [
       "Aday Mara",
@@ -7667,15 +7685,15 @@ window.DATOS = {
      [
       "Daniel Gafford",
       "Mavericks",
-      26,
-      24,
-      10.5,
-      6.1538463,
-      2,
+      27,
+      23.851852,
+      10.37037,
+      6.111111,
+      1.925926,
       1,
-      1.5384616,
-      68.94400024414062,
-      0.30769232
+      1.4814814,
+      68.48500061035156,
+      0.33333334
      ],
      [
       "Joan Beringer",
@@ -7730,17 +7748,30 @@ window.DATOS = {
       3.6153846
      ],
      [
+      "LaMelo Ball",
+      "Timberwolves",
+      22,
+      29.136364,
+      18.545454,
+      4.318182,
+      6.409091,
+      1.4545455,
+      0.13636364,
+      41.17599868774414,
+      3.5
+     ],
+     [
       "Tristan da Silva",
       "Magic",
-      24,
-      29.791666,
-      14.041667,
-      3.625,
-      1.5416666,
-      0.41666666,
-      0.20833333,
-      46.89899826049805,
-      3.4166667
+      25,
+      30.04,
+      14.16,
+      3.64,
+      1.56,
+      0.4,
+      0.2,
+      46.66699981689453,
+      3.4
      ],
      [
       "Lauri Markkanen",
@@ -7832,14 +7863,14 @@ window.DATOS = {
      [
       "Los Angeles Lakers",
       "",
-      117.81481,
-      41.48148,
-      24.592592,
-      10.407408,
-      5.7777777,
-      48.14699935913086,
-      36.2763911485672,
-      15.296296
+      117.67857,
+      41.535713,
+      24.642857,
+      10.5,
+      5.785714,
+      48.12300109863281,
+      36.245352029800415,
+      15.285714
      ],
      [
       "San Antonio Spurs",
@@ -7878,18 +7909,6 @@ window.DATOS = {
       14.862069
      ],
      [
-      "Denver Nuggets",
-      "",
-      115.48,
-      40.92,
-      27.68,
-      8.84,
-      4.44,
-      48.41999816894531,
-      34.50439274311066,
-      13.2
-     ],
-     [
       "Cleveland Cavaliers",
       "",
       115.14286,
@@ -7902,28 +7921,28 @@ window.DATOS = {
       13.892858
      ],
      [
-      "Chicago Bulls",
+      "Denver Nuggets",
       "",
-      114.96296,
-      42.48148,
-      28.074074,
-      7.9259257,
-      5.4074073,
-      46.23699951171875,
-      35.12773811817169,
-      15.444445
+      115.11539,
+      40.846153,
+      27.615385,
+      8.923077,
+      4.3076925,
+      48.321998596191406,
+      34.66183543205261,
+      13.269231
      ],
      [
-      "Atlanta Hawks",
+      "Chicago Bulls",
       "",
-      114.42308,
-      45.5,
-      29.115385,
-      9.692307,
-      3.7692308,
-      44.76900100708008,
-      33.30308496952057,
-      14.692307
+      114.67857,
+      42.214287,
+      27.928572,
+      8,
+      5.464286,
+      46.15999984741211,
+      35.039716958999634,
+      15.392858
      ],
      [
       "New Orleans Pelicans",
@@ -7938,6 +7957,42 @@ window.DATOS = {
       14.448276
      ],
      [
+      "Atlanta Hawks",
+      "",
+      113.85185,
+      45.37037,
+      29.25926,
+      9.592592,
+      3.7407408,
+      44.643001556396484,
+      33.1877738237381,
+      14.407408
+     ],
+     [
+      "Portland Trail Blazers",
+      "",
+      113.82143,
+      46.714287,
+      25.035715,
+      7,
+      5.357143,
+      44.61199951171875,
+      34.743693470954895,
+      15.785714
+     ],
+     [
+      "Dallas Mavericks",
+      "",
+      113.74074,
+      43.296295,
+      26.74074,
+      9.888889,
+      5.5555553,
+      47.00699996948242,
+      33.5046261548996,
+      14.259259
+     ],
+     [
       "Boston Celtics",
       "",
       113.67857,
@@ -7950,18 +8005,6 @@ window.DATOS = {
       14.035714
      ],
      [
-      "Portland Trail Blazers",
-      "",
-      113.62963,
-      46.37037,
-      24.814816,
-      7,
-      5.4814816,
-      44.49100112915039,
-      34.427610039711,
-      15.62963
-     ],
-     [
       "Indiana Pacers",
       "",
       113.40741,
@@ -7972,18 +8015,6 @@ window.DATOS = {
       47.37699890136719,
       34.88371968269348,
       13.296296
-     ],
-     [
-      "Dallas Mavericks",
-      "",
-      113.19231,
-      43.03846,
-      26.653847,
-      9.884615,
-      5.4615383,
-      46.73400115966797,
-      33.544304966926575,
-      14.307693
      ],
      [
       "Phoenix Suns",
@@ -8106,18 +8137,6 @@ window.DATOS = {
       12.678572
      ],
      [
-      "Orlando Magic",
-      "",
-      109.11539,
-      44.153847,
-      26.384615,
-      7.4615383,
-      4.3076925,
-      45.70500183105469,
-      36.660078167915344,
-      15.153846
-     ],
-     [
       "Washington Wizards",
       "",
       109.03571,
@@ -8128,6 +8147,18 @@ window.DATOS = {
       45.41299819946289,
       34.375,
       13.321428
+     ],
+     [
+      "Orlando Magic",
+      "",
+      108.44444,
+      44.555557,
+      26.25926,
+      7.3333335,
+      4.2222223,
+      45.4109992980957,
+      36.268940567970276,
+      15.148149
      ],
      [
       "LA Clippers",
@@ -8156,14 +8187,14 @@ window.DATOS = {
      [
       "Charlotte Hornets",
       "",
-      103.65385,
-      46.115383,
-      22.5,
-      6.8076925,
-      4.4615383,
-      41.979000091552734,
-      33.53927731513977,
-      16.307692
+      103.81481,
+      45.74074,
+      22.518518,
+      7.0740743,
+      4.6666665,
+      41.97700119018555,
+      33.56105983257294,
+      16.11111
      ]
     ]
    }
@@ -8455,9 +8486,9 @@ window.DATOS = {
       8.884615
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      8.84
+      "Nikola Jokic",
+      "Nuggets",
+      8.730769
      ]
     ]
    },
@@ -8469,7 +8500,7 @@ window.DATOS = {
      [
       "Dyson Daniels",
       "Hawks",
-      2.8846154
+      2.925926
      ],
      [
       "Matisse Thybulle",
@@ -8479,7 +8510,7 @@ window.DATOS = {
      [
       "Cooper Flagg",
       "Mavericks",
-      2.16
+      2.1923077
      ]
     ]
    },
@@ -8496,12 +8527,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.1923077
+      2.2222223
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2.1111112
+      2.0357144
      ]
     ]
    },
@@ -8523,7 +8554,7 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      4.16
+      4.1923075
      ]
     ]
    }

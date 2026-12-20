@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T01:55:12.944Z",
+ "actualizado": "2026-12-20T02:53:24.091Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:06:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FD3CR5I3JZHMFHWWAFTG3CZJYQ.png?auth=48e41e778b3aa6f32fc72542f0f5f81ef3ea0160c1e44f811fa8ee8a502ee3a8&smart=true&width=2752&height=1536",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T01:03:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OETRWVVEHBABRDL3UC3YDQGEX4.JPG?auth=85a832c887b4cc973d055d32a7f56f4ed984b1cd42f2ab1992523b24629302dc&smart=true&width=3375&height=1898",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T00:57:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7V3MU4NDUNFJBKRPSRUTIWNLHE.JPG?auth=f66ae31c9ea0be6c34b2a8c67829d9de2200735051bafe5b785a9bd4ae39974c&smart=true&width=2253&height=1267",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T00:02:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EIQR7VKX7RCVJMY4QSFB6LTLA4.jpg?auth=43264e3550cb75ab140b49f8c0311011513d1f1fcbcc529974cabcbca7eec4b7&smart=true&width=1920&height=1080",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:55:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QNCIQZSHYZBQZACMOVWE2YBYZ4.jpg?auth=48a28ad59fb8f75972991afcaa5ebf689f1db3e3cbf278e19ccc3f2bc328ea83&smart=true&width=2048&height=1152",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -60,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:35:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V47ITCPKBRD5DA7VCGEAQZUHKQ.JPG?auth=f6739614e495aa7d434d5c8af70a2c251c96b761b37fc90e666a817025623b1c&smart=true&width=4381&height=3080",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -70,7 +70,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T23:25:42.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OITJ2T7YURE5XOIO7QEG7YCUPU.png?auth=1886699d0c0ff8616a2643be24cce28ae2b9270beb389d1744b60b832db762f2&smart=true&width=3042&height=1711",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T23:03:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RGXYNPCO7RIQPOS3ETXX7YNXDA.jpg?auth=3cfcee6aa13134e858583312cba8590f3455104129b1463bb99059ec8bd26369",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -90,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:59:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/77UDCK4JCBJSBHPP6V7PQ4B2YQ.jpg?auth=b390e50fdbbfd990f4b1ee782a71e087e8cd51baa6535a5b25d49f55c67abdd0",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -101,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:48:47.000Z",
    "imagen": null,
-   "calor": 8.4,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -112,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PY6NZFA2KBEUFDYM4IJ2HMMVYY.jfif?auth=e4c88e26ae53b566bea26c6848d40251ad49ed1207275757de5387471a0386c2",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -122,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T22:29:35.000Z",
    "imagen": null,
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -132,7 +132,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:20:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b270317f1843.webp",
-   "calor": 9.7,
+   "calor": 9.2,
    "medios": 2
   },
   {
@@ -143,7 +143,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 17.7,
+   "calor": 17.2,
    "medios": 4
   },
   {
@@ -154,7 +154,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:05:14.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26ff4f617ee.webp",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -164,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:51:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KTKEYEWYHJJXDBT4YOXVKPYSVA.jpg?auth=5e9122302df26f84604ffc5ad9e216f89b823cf4122121c9af06ca34fd22c044",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T21:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EIVE42C6NH6HDMKZXVGFFBKGI.jpg?auth=b789420a60cbfde44d1a25bcd83f7e87cf7354aa05be49aed5a2e6a029e490cb",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "boxeo",
@@ -184,7 +184,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -194,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T20:32:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JPMDU2YYCRJ3FAVZ3N6NAGNPKY.jpg?auth=140ac774f672ebab19eedc53853f51138fe3c2844132cac7817371a3ae8ceb62",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -204,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T19:03:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ALEO7OCY45JNHORIMWKEBWEIWI.jpg?auth=465d6ba82fbd32d5b9fac4fdc4efe631952084bc8d4df958f963eb4321495368",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -224,7 +224,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T17:51:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 15.5,
+   "calor": 15,
    "medios": 4
   },
   {
@@ -235,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:30:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DHF2RWCRIJJ5NFI76MHCIJMC7U.jpg?auth=bffc7a809aa29af47f78b6b72ebd0a111b1aaf98adf07d128d97aaccbe384562",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -245,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-19T17:17:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -255,7 +255,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:55:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/estrellas-clasifica-y-pone-en-4-su-no-magico-para-ganar-la-regular-c87bff55-focus-0.08-0.52-400-300.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -265,7 +265,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/19/premier-league-manchester-city-vence-al-hull-con-doblete-haaland-2892f839-focus-0-0-400-300.jpg",
-   "calor": 14.4,
+   "calor": 13.9,
    "medios": 4
   },
   {
@@ -276,7 +276,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-19T15:24:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/08/03/rob-manfred-a0516d96-focus-0.16-0.28-400-300.jpg",
-   "calor": 2.2
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -556,6 +556,200 @@ window.DATOS = {
  ],
  "cronicas": [
   {
+   "id": "c-nba-401910146",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T00:00Z",
+   "titulo": "Los Hawks vencen 99-91 a los Magic",
+   "entradilla": "Los Hawks derrotaron 99-91 a los Magic el sábado 19 de diciembre en el State Farm Arena.",
+   "parrafos": [
+    "Por los Hawks, Nickeil Alexander-Walker fue el máximo anotador con 24 puntos y Dyson Daniels capturó 9 rebotes.",
+    "El segundo cuarto marcó la diferencia: los Hawks lo ganaron 39-28.",
+    "En los Magic, Desmond Bane fue el máximo anotador con 22 puntos, Goga Bitadze capturó 12 rebotes y Nikola Vucevic repartió 6 asistencias.",
+    "Los Hawks quedan con récord de 17-10; los Magic, con 14-13."
+   ],
+   "marcador": {
+    "visita": "Magic",
+    "vc": 91,
+    "local": "Hawks",
+    "lc": 99
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Magic",
+      22,
+      28,
+      21,
+      20,
+      91
+     ],
+     [
+      "Hawks",
+      18,
+      39,
+      20,
+      22,
+      99
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-lidom-851493",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-19T23:00:00Z",
+   "titulo": "Paliza de las Águilas Cibaeñas: 10-2 a los Gigantes del Cibao",
+   "entradilla": "Las Águilas Cibaeñas derrotaron 10-2 a los Gigantes del Cibao el sábado 19 de diciembre en el Estadio Julian Javier.",
+   "parrafos": [
+    "Steward Berroa se fue de 5-2 con un jonrón, un doble y tres impulsadas. También destacaron Geraldo Perdomo (2-2, un jonrón, dos impulsadas) y Aderlin Rodríguez (5-1, un jonrón, tres impulsadas). Las Águilas Cibaeñas conectaron 17 imparables por 8 de los Gigantes del Cibao.",
+    "El racimo decisivo llegó en la novena entrada, cuando las Águilas Cibaeñas fabricaron cuatro carreras.",
+    "Wilkin Ramos se llevó la victoria tras lanzar dos entradas, en las que permitió cero carreras limpias y ponchó a un bateador. La derrota fue para Antonio Santos (dos entradas y dos tercios, dos carreras limpias).",
+    "Por los Gigantes del Cibao, Julio Carreras se fue de 4-2 con un doble y una impulsada.",
+    "Con este resultado, las Águilas Cibaeñas quedan con récord de 21-24, mientras que los Gigantes del Cibao caen a 21-24."
+   ],
+   "marcador": {
+    "visita": "Águilas Cibaeñas",
+    "vc": 10,
+    "local": "Gigantes del Cibao",
+    "lc": 2
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Águilas Cibaeñas",
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      4,
+      10,
+      17,
+      1
+     ],
+     [
+      "Gigantes del Cibao",
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      8,
+      0
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-851470",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-19T23:00:00Z",
+   "titulo": "Los Leones del Escogido se imponen 5-2 ante los Tigres del Licey",
+   "entradilla": "Los Leones del Escogido derrotaron 5-2 a los Tigres del Licey el sábado 19 de diciembre en el Estadio Quisqueya Juan Marichal.",
+   "parrafos": [
+    "Erik González se fue de 4-4. Los Leones del Escogido conectaron siete imparables por 7 de los Tigres del Licey.",
+    "El racimo decisivo llegó en la séptima entrada, cuando los Leones del Escogido fabricaron dos carreras.",
+    "Elvis Peguero se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. Héctor Neris se apuntó el salvamento. La derrota fue para Adonis Medina (cuatro entradas, una carrera limpia).",
+    "Por los Tigres del Licey, Lourdes Gurriel Jr. se fue de 4-3 con un jonrón y una impulsada. Los Tigres del Licey cometieron cuatro errores a la defensiva.",
+    "Con este resultado, los Leones del Escogido quedan con récord de 24-21, mientras que los Tigres del Licey caen a 24-21."
+   ],
+   "marcador": {
+    "visita": "Tigres del Licey",
+    "vc": 2,
+    "local": "Leones del Escogido",
+    "lc": 5
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Tigres del Licey",
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      7,
+      4
+     ],
+     [
+      "Leones del Escogido",
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      "X",
+      5,
+      7,
+      0
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
    "id": "c-nba-401910145",
    "tipo": "cronica",
    "deporte": "baloncesto",
@@ -607,6 +801,50 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
+  },
+  {
+   "id": "r-lidom-2026-12-19",
+   "tipo": "cronica",
+   "resumen": true,
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-19T23:00:00.000Z",
+   "titulo": "Resumen LIDOM: triunfos de Águilas y Leones el sábado 19",
+   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
+   "parrafos": [
+    "La LIDOM tuvo 2 juegos el sábado 19 de diciembre. Estos fueron los resultados: Águilas Cibaeñas 10, Gigantes del Cibao 2; Tigres del Licey 2, Leones del Escogido 5.",
+    "Paliza de las Águilas Cibaeñas: 10-2 a los Gigantes del Cibao. Steward Berroa se fue de 5-2 con un jonrón, un doble y tres impulsadas. También destacaron Geraldo Perdomo (2-2, un jonrón, dos impulsadas) y Aderlin Rodríguez (5-1, un jonrón, tres impulsadas). Las Águilas Cibaeñas conectaron 17 imparables por 8 de los Gigantes del Cibao.",
+    "Los Leones del Escogido se imponen 5-2 ante los Tigres del Licey. Erik González se fue de 4-4. Los Leones del Escogido conectaron siete imparables por 7 de los Tigres del Licey.",
+    "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .357; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
+   ],
+   "tabla": {
+    "cabeceras": [
+     "Visitante",
+     "C",
+     "Local",
+     "C"
+    ],
+    "filas": [
+     [
+      "Águilas Cibaeñas",
+      10,
+      "Gigantes del Cibao",
+      2
+     ],
+     [
+      "Tigres del Licey",
+      2,
+      "Leones del Escogido",
+      5
+     ]
+    ]
+   },
+   "cids": [
+    "c-lidom-851493",
+    "c-lidom-851470"
+   ],
+   "datos": "MLB Stats API"
   },
   {
    "id": "c-laliga-401882762",
@@ -1397,8 +1635,7 @@ window.DATOS = {
     "Thayron Liranzo se fue de 3-2 con un jonrón y cinco impulsadas. También destacaron Ronny Simon (4-3, un doble) y Enmanuel Valdez (1-1, un doble, dos impulsadas). Los Toros del Este conectaron doce imparables por 8 de los Gigantes del Cibao.",
     "La carrera del triunfo llegó en la parte baja de la undécima entrada, para delirio de la afición local.",
     "Sal Romano se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. La derrota fue para Cristopher Molina (dos tercios, tres carreras limpias).",
-    "Por los Gigantes del Cibao, Luis García Jr. se fue de 5-2 con un doble y una impulsada.",
-    "Con este resultado, los Toros del Este quedan con récord de 16-29, mientras que los Gigantes del Cibao caen a 21-24."
+    "Por los Gigantes del Cibao, Luis García Jr. se fue de 5-2 con un doble y una impulsada."
    ],
    "marcador": {
     "visita": "Gigantes del Cibao",
@@ -1475,8 +1712,7 @@ window.DATOS = {
     "Jonathan Guzmán se fue de 4-1 con un jonrón y dos impulsadas. También destacaron Victor Robles (2-2, un triple, dos impulsadas) y Marco Hernández (5-1, un doble, una impulsada). Los Leones del Escogido conectaron once imparables por 12 de las Estrellas Orientales.",
     "Tras ir abajo en el marcador, el racimo decisivo llegó en la séptima entrada, cuando los Leones del Escogido fabricaron tres carreras.",
     "Matt Foster se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Robinson Martínez se apuntó el salvamento. La derrota fue para Jefry Yan (una entrada, dos carreras limpias).",
-    "Por las Estrellas Orientales, Leo Bernal se fue de 4-2 con un jonrón y dos impulsadas. Las Estrellas Orientales cometieron dos errores a la defensiva.",
-    "Con este resultado, los Leones del Escogido quedan con récord de 24-21, mientras que las Estrellas Orientales caen a 29-16."
+    "Por las Estrellas Orientales, Leo Bernal se fue de 4-2 con un jonrón y dos impulsadas. Las Estrellas Orientales cometieron dos errores a la defensiva."
    ],
    "marcador": {
     "visita": "Estrellas Orientales",
@@ -1547,8 +1783,7 @@ window.DATOS = {
     "Ezequiel Duran se fue de 4-3 con un jonrón, un doble y dos impulsadas. También destacaron Leody Taveras (4-2, dos impulsadas) y Santiago Espinal (5-2, una impulsada). Las Águilas Cibaeñas conectaron doce imparables por 9 de los Tigres del Licey.",
     "Tras ir abajo en el marcador, el racimo decisivo llegó en la cuarta entrada, cuando las Águilas Cibaeñas fabricaron tres carreras.",
     "Luis Pena se llevó la victoria tras lanzar cinco entradas, en las que permitió dos carreras limpias y ponchó a cinco bateadores. Raul Brito se apuntó el salvamento. La derrota fue para Albert Abreu (tres entradas y dos tercios, tres carreras limpias).",
-    "Por los Tigres del Licey, Cristhian Adames se fue de 5-1 con un jonrón y dos impulsadas. Los Tigres del Licey cometieron cuatro errores a la defensiva.",
-    "Con este resultado, las Águilas Cibaeñas quedan con récord de 21-24, mientras que los Tigres del Licey caen a 24-21."
+    "Por los Tigres del Licey, Cristhian Adames se fue de 5-1 con un jonrón y dos impulsadas. Los Tigres del Licey cometieron cuatro errores a la defensiva."
    ],
    "marcador": {
     "visita": "Tigres del Licey",
@@ -4015,10 +4250,43 @@ window.DATOS = {
    "fecha": "2026-12-19T23:00:00Z",
    "local": "Estrellas Orientales",
    "visita": "Toros del Este",
-   "lc": 2,
-   "vc": 10,
+   "lc": 4,
+   "vc": 12,
    "vivo": true,
-   "estado": "Baja 7ª"
+   "estado": "Baja 9ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T01:00Z",
+   "local": "Mavericks",
+   "visita": "Bulls",
+   "lc": 92,
+   "vc": 78,
+   "vivo": true,
+   "estado": "11:00 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T02:00Z",
+   "local": "Nuggets",
+   "visita": "Lakers",
+   "lc": 42,
+   "vc": 47,
+   "vivo": true,
+   "estado": "5:45 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-20T00:00Z",
+   "local": "Hawks",
+   "visita": "Magic",
+   "lc": 99,
+   "vc": 91,
+   "estado": "Final",
+   "cid": "c-nba-401910146"
   },
   {
    "deporte": "beisbol",
@@ -4027,9 +4295,9 @@ window.DATOS = {
    "local": "Gigantes del Cibao",
    "visita": "Águilas Cibaeñas",
    "lc": 2,
-   "vc": 6,
-   "vivo": true,
-   "estado": "Alta 8ª"
+   "vc": 10,
+   "estado": "Final",
+   "cid": "c-lidom-851493"
   },
   {
    "deporte": "beisbol",
@@ -4039,30 +4307,8 @@ window.DATOS = {
    "visita": "Tigres del Licey",
    "lc": 5,
    "vc": 2,
-   "vivo": true,
-   "estado": "Alta 8ª"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T00:00Z",
-   "local": "Hawks",
-   "visita": "Magic",
-   "lc": 77,
-   "vc": 71,
-   "vivo": true,
-   "estado": "End of 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T01:00Z",
-   "local": "Mavericks",
-   "visita": "Bulls",
-   "lc": 49,
-   "vc": 35,
-   "vivo": true,
-   "estado": "5:27 - 2nd"
+   "estado": "Final",
+   "cid": "c-lidom-851470"
   },
   {
    "deporte": "baloncesto",
@@ -4316,16 +4562,6 @@ window.DATOS = {
    "vc": 6,
    "estado": "Final",
    "cid": "c-lidom-851494"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T02:00Z",
-   "local": "Nuggets",
-   "visita": "Lakers",
-   "lc": null,
-   "vc": null,
-   "estado": "10:00 p. m."
   }
  ],
  "posiciones": {
@@ -4618,10 +4854,10 @@ window.DATOS = {
       ],
       [
        "Atlanta Hawks",
-       16,
+       17,
        10,
-       ".615",
-       "3"
+       ".630",
+       "2.5"
       ],
       [
        "Detroit Pistons",
@@ -4631,18 +4867,18 @@ window.DATOS = {
        "3.5"
       ],
       [
-       "Orlando Magic",
-       14,
-       12,
-       ".538",
-       "5"
-      ],
-      [
        "New York Knicks",
        15,
        13,
        ".536",
        "5"
+      ],
+      [
+       "Orlando Magic",
+       14,
+       13,
+       ".519",
+       "5.5"
       ],
       [
        "Chicago Bulls",
@@ -4886,49 +5122,49 @@ window.DATOS = {
       0.357
      ],
      [
-      "Gustavo Nunez",
-      "Tigres del Licey",
-      39,
-      152,
-      20,
-      47,
-      9,
-      0,
-      14,
-      18,
-      0.361,
-      0.756,
-      0.309
-     ],
-     [
-      "Luis Liberato",
-      "Águilas Cibaeñas",
-      36,
-      144,
-      25,
-      44,
-      10,
-      0,
-      21,
-      2,
-      0.363,
-      0.738,
-      0.306
-     ],
-     [
       "Erik González",
       "Leones del Escogido",
-      42,
-      169,
-      17,
-      51,
+      43,
+      173,
+      21,
+      55,
       12,
       0,
       17,
       8,
-      0.349,
-      0.745,
-      0.302
+      0.363,
+      0.773,
+      0.318
+     ],
+     [
+      "Luis Liberato",
+      "Águilas Cibaeñas",
+      37,
+      148,
+      25,
+      46,
+      10,
+      0,
+      21,
+      2,
+      0.366,
+      0.744,
+      0.311
+     ],
+     [
+      "Gustavo Nunez",
+      "Tigres del Licey",
+      40,
+      157,
+      20,
+      48,
+      9,
+      0,
+      14,
+      18,
+      0.357,
+      0.746,
+      0.306
      ],
      [
       "Harold Ramírez",
@@ -4946,48 +5182,33 @@ window.DATOS = {
       0.294
      ],
      [
+      "Steward Berroa",
+      "Águilas Cibaeñas",
+      39,
+      124,
+      32,
+      36,
+      6,
+      4,
+      20,
+      8,
+      0.397,
+      0.849,
+      0.29
+     ],
+     [
       "Noelvi Marte",
       "Gigantes del Cibao",
-      42,
-      171,
+      43,
+      175,
       34,
       50,
       10,
       8,
       27,
       17,
-      0.351,
-      0.842,
-      0.292
-     ],
-     [
-      "Deyvison De Los Santos",
-      "Gigantes del Cibao",
-      40,
-      153,
-      18,
-      44,
-      6,
-      6,
-      28,
-      3,
-      0.347,
-      0.791,
-      0.288
-     ],
-     [
-      "Steward Berroa",
-      "Águilas Cibaeñas",
-      38,
-      119,
-      31,
-      34,
-      5,
-      3,
-      17,
-      7,
-      0.397,
-      0.817,
+      0.344,
+      0.824,
       0.286
      ],
      [
@@ -5004,6 +5225,21 @@ window.DATOS = {
       0.407,
       0.855,
       0.283
+     ],
+     [
+      "Deyvison De Los Santos",
+      "Gigantes del Cibao",
+      41,
+      157,
+      18,
+      44,
+      6,
+      6,
+      29,
+      3,
+      0.339,
+      0.772,
+      0.28
      ],
      [
       "Raimel Tapia",
@@ -5023,17 +5259,17 @@ window.DATOS = {
      [
       "José Marmolejos",
       "Leones del Escogido",
-      45,
-      153,
+      46,
+      157,
       17,
       42,
       11,
       6,
       27,
       1,
-      0.392,
-      0.856,
-      0.275
+      0.384,
+      0.836,
+      0.268
      ],
      [
       "Gilberto Celestino",
@@ -5053,32 +5289,47 @@ window.DATOS = {
      [
       "Marcell Ozuna",
       "Gigantes del Cibao",
-      42,
-      144,
-      30,
-      36,
+      43,
+      147,
+      31,
+      37,
       9,
       9,
       27,
       1,
-      0.395,
-      0.895,
-      0.25
+      0.397,
+      0.894,
+      0.252
      ],
      [
       "Cristhian Adames",
       "Tigres del Licey",
-      36,
-      126,
+      37,
+      129,
       23,
       29,
       7,
       2,
       16,
       5,
-      0.355,
-      0.688,
-      0.23
+      0.353,
+      0.679,
+      0.225
+     ],
+     [
+      "J.C. Escarra",
+      "Águilas Cibaeñas",
+      38,
+      132,
+      21,
+      25,
+      5,
+      2,
+      21,
+      0,
+      0.316,
+      0.619,
+      0.189
      ],
      [
       "Leo Bernal",
@@ -5096,24 +5347,9 @@ window.DATOS = {
       0.182
      ],
      [
-      "J.C. Escarra",
-      "Águilas Cibaeñas",
-      37,
-      127,
-      19,
-      23,
-      4,
-      2,
-      21,
-      0,
-      0.314,
-      0.605,
-      0.181
-     ],
-     [
       "Junior Lake",
       "Leones del Escogido",
-      40,
+      41,
       134,
       21,
       24,
@@ -5158,20 +5394,20 @@ window.DATOS = {
      [
       "Marcell Ozuna",
       "Gigantes del Cibao",
-      42,
+      43,
       9,
       27,
-      0.5,
-      0.25
+      0.497,
+      0.252
      ],
      [
       "Noelvi Marte",
       "Gigantes del Cibao",
-      42,
+      43,
       8,
       27,
-      0.491,
-      0.292
+      0.48,
+      0.286
      ],
      [
       "Leo Bernal",
@@ -5185,11 +5421,11 @@ window.DATOS = {
      [
       "Deyvison De Los Santos",
       "Gigantes del Cibao",
-      40,
+      41,
       6,
-      28,
-      0.444,
-      0.288
+      29,
+      0.433,
+      0.28
      ],
      [
       "Marco Luciano",
@@ -5203,11 +5439,11 @@ window.DATOS = {
      [
       "José Marmolejos",
       "Leones del Escogido",
-      45,
+      46,
       6,
       27,
-      0.464,
-      0.275
+      0.452,
+      0.268
      ],
      [
       "Kevin Alcántara",
@@ -5217,6 +5453,15 @@ window.DATOS = {
       10,
       0.523,
       0.277
+     ],
+     [
+      "Steward Berroa",
+      "Águilas Cibaeñas",
+      39,
+      4,
+      20,
+      0.452,
+      0.29
      ],
      [
       "Rodolfo Castro",
@@ -5230,11 +5475,11 @@ window.DATOS = {
      [
       "Luis García Jr.",
       "Gigantes del Cibao",
-      12,
+      13,
       4,
       11,
-      0.813,
-      0.438
+      0.784,
+      0.431
      ],
      [
       "Jorge Mateo",
@@ -5248,20 +5493,29 @@ window.DATOS = {
      [
       "Gregory Polanco",
       "Leones del Escogido",
-      24,
+      25,
       4,
-      19,
-      0.542,
-      0.264
+      20,
+      0.533,
+      0.267
      ],
      [
       "Pablo Reyes",
       "Gigantes del Cibao",
-      30,
+      31,
       4,
       14,
-      0.465,
-      0.277
+      0.457,
+      0.276
+     ],
+     [
+      "Aderlin Rodríguez",
+      "Águilas Cibaeñas",
+      35,
+      4,
+      24,
+      0.435,
+      0.29
      ],
      [
       "Ronny Simon",
@@ -5284,29 +5538,29 @@ window.DATOS = {
      [
       "Leody Taveras",
       "Águilas Cibaeñas",
-      22,
+      23,
       4,
-      17,
-      0.57,
-      0.329
+      18,
+      0.56,
+      0.333
      ],
      [
-      "Steward Berroa",
+      "Adael Amador",
       "Águilas Cibaeñas",
-      38,
+      32,
       3,
-      17,
-      0.42,
-      0.286
+      13,
+      0.396,
+      0.264
      ],
      [
       "Vidal Bruján",
       "Leones del Escogido",
-      30,
+      31,
       3,
       13,
-      0.481,
-      0.298
+      0.459,
+      0.284
      ],
      [
       "Jasson Domínguez",
@@ -5316,24 +5570,6 @@ window.DATOS = {
       19,
       0.563,
       0.35
-     ],
-     [
-      "Jonathan Guzmán",
-      "Leones del Escogido",
-      37,
-      3,
-      15,
-      0.442,
-      0.31
-     ],
-     [
-      "Josh Lester",
-      "Estrellas Orientales",
-      32,
-      3,
-      14,
-      0.394,
-      0.257
      ]
     ]
    },
@@ -5436,6 +5672,17 @@ window.DATOS = {
       2.25
      ],
      [
+      "Adonis Medina",
+      "Tigres del Licey",
+      2,
+      6,
+      40,
+      35,
+      11,
+      1.5,
+      6.08
+     ],
+     [
       "Oscar De La Cruz",
       "Estrellas Orientales",
       2,
@@ -5458,17 +5705,6 @@ window.DATOS = {
       1.85
      ],
      [
-      "Adonis Medina",
-      "Tigres del Licey",
-      2,
-      5,
-      36,
-      31,
-      10,
-      1.53,
-      6.5
-     ],
-     [
       "Luis Pena",
       "Águilas Cibaeñas",
       4,
@@ -5478,6 +5714,17 @@ window.DATOS = {
       5,
       0.86,
       1.34
+     ],
+     [
+      "Antonio Santos",
+      "Gigantes del Cibao",
+      0,
+      5,
+      33.2,
+      29,
+      10,
+      1.57,
+      5.88
      ],
      [
       "Phillips Valdez",
@@ -5513,17 +5760,6 @@ window.DATOS = {
       4.31
      ],
      [
-      "Antonio Santos",
-      "Gigantes del Cibao",
-      0,
-      4,
-      31,
-      27,
-      9,
-      1.52,
-      5.81
-     ],
-     [
       "Joan Adon",
       "Águilas Cibaeñas",
       3,
@@ -5533,6 +5769,28 @@ window.DATOS = {
       9,
       1.24,
       3.72
+     ],
+     [
+      "Héctor Neris",
+      "Leones del Escogido",
+      1,
+      0,
+      27.2,
+      29,
+      7,
+      0.9,
+      1.95
+     ],
+     [
+      "Luis Frías",
+      "Tigres del Licey",
+      1,
+      1,
+      27.1,
+      28,
+      14,
+      1.24,
+      3.29
      ],
      [
       "Cristopher Molina",
@@ -5546,28 +5804,6 @@ window.DATOS = {
       4.28
      ],
      [
-      "Luis Frías",
-      "Tigres del Licey",
-      1,
-      1,
-      26.1,
-      27,
-      14,
-      1.29,
-      3.42
-     ],
-     [
-      "Héctor Neris",
-      "Leones del Escogido",
-      1,
-      0,
-      26,
-      28,
-      7,
-      0.96,
-      2.08
-     ],
-     [
       "Angel Sánchez",
       "Leones del Escogido",
       0,
@@ -5577,6 +5813,17 @@ window.DATOS = {
       12,
       1.36,
       2.88
+     ],
+     [
+      "Enmanuel Mejia",
+      "Gigantes del Cibao",
+      3,
+      1,
+      24.1,
+      24,
+      12,
+      1.19,
+      2.96
      ],
      [
       "Juan Mercedes",
@@ -5590,6 +5837,17 @@ window.DATOS = {
       2.22
      ],
      [
+      "Jonathan Aro",
+      "Águilas Cibaeñas",
+      3,
+      1,
+      24,
+      23,
+      8,
+      1.17,
+      3
+     ],
+     [
       "Leandro Lopez",
       "Águilas Cibaeñas",
       3,
@@ -5601,26 +5859,15 @@ window.DATOS = {
       1.14
      ],
      [
-      "Enmanuel Mejia",
-      "Gigantes del Cibao",
+      "Wander Suero",
+      "Tigres del Licey",
+      0,
       3,
-      1,
-      23.2,
-      24,
-      12,
-      1.14,
-      2.28
-     ],
-     [
-      "Jonathan Aro",
-      "Águilas Cibaeñas",
-      3,
-      1,
-      23,
-      21,
-      8,
-      1.22,
-      3.13
+      23.1,
+      17,
+      11,
+      1.24,
+      3.09
      ],
      [
       "J.C. Mejía",
@@ -5643,17 +5890,6 @@ window.DATOS = {
       8,
       1.48,
       5.24
-     ],
-     [
-      "Wander Suero",
-      "Tigres del Licey",
-      0,
-      3,
-      22.1,
-      17,
-      11,
-      1.3,
-      3.22
      ],
      [
       "Raul Brito",
@@ -5773,18 +6009,18 @@ window.DATOS = {
       "Águilas Cibaeñas",
       8,
       9,
+      24,
       23,
-      21,
-      3.13
+      3
      ],
      [
       "Anderson Pilar",
       "Gigantes del Cibao",
       4,
       6,
-      13.2,
-      16,
-      3.95
+      14,
+      17,
+      5.79
      ],
      [
       "Kelly Austin",
@@ -5827,9 +6063,9 @@ window.DATOS = {
       "Tigres del Licey",
       2,
       4,
-      22.1,
+      23.1,
       17,
-      3.22
+      3.09
      ],
      [
       "Patrick Weigel",
@@ -5863,9 +6099,9 @@ window.DATOS = {
       "Gigantes del Cibao",
       1,
       2,
-      13.2,
+      14,
       3,
-      3.95
+      3.86
      ],
      [
       "Jimmy Cordero",
@@ -5936,14 +6172,14 @@ window.DATOS = {
      [
       "Gigantes del Cibao",
       "",
-      252,
-      406,
+      254,
+      414,
       56,
-      52,
-      0.264,
-      0.785,
-      5.35,
-      380
+      53,
+      0.263,
+      0.78,
+      5.45,
+      388
      ],
      [
       "Toros del Este",
@@ -5958,40 +6194,40 @@ window.DATOS = {
       371
      ],
      [
-      "Leones del Escogido",
-      "",
-      244,
-      400,
-      30,
-      75,
-      0.256,
-      0.72,
-      4.77,
-      338
-     ],
-     [
       "Águilas Cibaeñas",
       "",
-      228,
-      386,
-      26,
-      51,
-      0.254,
-      0.709,
-      4.25,
-      383
+      238,
+      403,
+      30,
+      53,
+      0.259,
+      0.723,
+      4.18,
+      392
+     ],
+     [
+      "Leones del Escogido",
+      "",
+      249,
+      407,
+      30,
+      77,
+      0.256,
+      0.718,
+      4.71,
+      344
      ],
      [
       "Tigres del Licey",
       "",
-      226,
-      392,
-      23,
-      68,
-      0.254,
+      228,
+      399,
+      24,
+      69,
+      0.253,
       0.701,
-      3.88,
-      377
+      3.87,
+      384
      ]
     ]
    }
@@ -7743,14 +7979,14 @@ window.DATOS = {
       0.357
      ],
      [
-      "Gustavo Nunez",
-      "Tigres del Licey",
-      0.309
+      "Erik González",
+      "Leones del Escogido",
+      0.318
      ],
      [
       "Luis Liberato",
       "Águilas Cibaeñas",
-      0.306
+      0.311
      ]
     ]
    },
@@ -7789,7 +8025,7 @@ window.DATOS = {
      [
       "Deyvison De Los Santos",
       "Gigantes del Cibao",
-      28
+      29
      ],
      [
       "Marco Luciano",

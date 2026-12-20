@@ -1,15 +1,15 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-20T14:57:12.269Z",
+ "actualizado": "2026-12-20T15:48:40.185Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Rayo Vallecano - Málaga, en directo: LaLiga EA Sports hoy, en vivo",
+   "titulo": "Sigue en directo el Huesca-Real Madrid Castilla de Primera RFEF",
    "resumen": "",
-   "enlace": "https://as.com/futbol/primera/rayo-vallecano-malaga-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "enlace": "https://as.com/futbol/primera-rfef/sigue-en-directo-el-huesca-real-madrid-castilla-de-primera-rfef-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T14:56:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G74IMCLZDJMBHBT4MCOTIY2VRQ.jpg?auth=ab0b8be97464ad77995649906a2c719b4f74f6b121ecedb879bdbc6e733f1a4d",
+   "fecha": "2026-12-20T15:46:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5P4JUBMNTJDTZMKIR2MKALOR4U.jpg?auth=86aade1696bbebf69f5a9b786c0c145b7475f1b8e433c8818615b096a2f19826",
    "calor": 7.5
   },
   {
@@ -18,9 +18,40 @@ window.DATOS = {
    "resumen": "El Celta de Vigo recibe al Atlético de Madrid (16:15) en su casa.",
    "enlace": "https://as.com/futbol/primera/celta-de-vigo-atletico-de-madrid-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T14:55:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NRMBY2ZIHJJ4LL6OS3UDC2STOA.jpg?auth=6a9bb5bc0c26a7bb07e31f49ea320c7a68de0561c007d4aa11d7a433ff4c8d6d",
+   "fecha": "2026-12-20T15:46:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OUPD3AD6P5MF5N6N2GDT36JNG4.jpg?auth=ba7bc2db0c3393c16f9ba9ce8e3ed9d5415805269bd580b48fcf0b8692d386e4",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arsenal - Manchester United en directo: Premier League hoy, en vivo",
+   "resumen": "Sigue el Arsenal - Manchester United, en vivo y en directo online hoy, partido correspondiente a la 16ª jornada de la Premier League.",
+   "enlace": "https://as.com/futbol/internacional/arsenal-manchester-united-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:37:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BTIXCPMWIJK4RPAHKUFYQWZXCU.jpg?auth=1821172e468dc1f06b21aedba5189992860f4a2d69e7d7e8ca2781b61ad00c08",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aguirre es un show constante y este momentazo con un fan es el ejemplo: “No sé qué es eso, cabr...”",
+   "resumen": "Se ha hecho viral esta secuencia con un chico que le hablaba sobre un juego en el que le pedía que como técnico le diera puntos.",
+   "enlace": "https://as.com/futbol/videos/aguirre-es-un-show-constante-y-este-momentazo-con-un-fan-es-el-ejemplo-no-se-que-es-eso-cabr-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:31:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3QO4DM7UGNHLHO3L2W5WPITYFU.png?auth=6ba6f3996173756f6b800ad51663e477719f09393bede20e6233f76fe547aa8a",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Alemany, sobre la renovación de Simeone: “Es la pregunta del año”",
+   "resumen": "El director de Fútbol Profesional Masculino del Atlético analizó la situación del equipo en Movistar+. El dirigente habló también de Julián Alvarez.",
+   "enlace": "https://as.com/futbol/primera/alemany-sobre-la-renovacion-de-simeone-es-la-pregunta-del-ano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:30:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KKTSTCLCIJMRRDALXDO3BNYPPA.jpg?auth=3f24f34069fbf3b1a7ce40db34bef780390276cc1c5c976b9d0c00d14205ac03",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -28,9 +59,99 @@ window.DATOS = {
    "resumen": "El Deportivo de la Coruña recibe en Riazor al Real Madrid (21:00) en plena lucha por la Liga.",
    "enlace": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-20T14:50:00.000Z",
+   "fecha": "2026-12-20T15:30:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NAUIIDM57VCAZOV4L3DX6GPGAQ.jpeg?auth=d5046901744ab72988cf4e4a232927cc3340e90ff5804f99595cb9b6e2c14eb6",
-   "calor": 7.4
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al Nassr - Al Kholood, en directo: semifinales de la Supercopa de Arabia Saudí, hoy en vivo",
+   "resumen": "Sigue el Al Nassr vs Al Kholood, partido de semifinales de la Supercopa de Arabia Saudí, en vivo y en directo en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/al-nassr-al-kholood-en-directo-semifinales-de-la-supercopa-de-arabia-saudi-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:25:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQ32ZGRPNBAX7H5KPD2V6BT5HY.jpg?auth=de49764a05bbbc000607da9cfc336cd8919a924c0b1c6bde9e8f19532dc4a111",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Rayo echa más sal en la herida del Málaga",
+   "resumen": "El Rayo sacó adelante un partido que le complicó un gran Adrián Niño. Error grosero de Alfonso Herrero. El Málaga, cada vez más hundido.",
+   "enlace": "https://as.com/futbol/el-rayo-echa-mas-sal-en-la-herida-del-malaga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:22:18.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aprobados y suspensos del Albacete: rescate desde los once metros",
+   "resumen": "El conjunto manchego consiguió un punto gracias a un gol de Agus Medina desde el punto de penalti. De menos a mucho más el Alba para cerrar el año.",
+   "enlace": "https://as.com/futbol/segunda/aprobados-y-suspensos-del-albacete-rescate-desde-los-once-metros-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:21:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFHVFGKZOVK7DMMHGFBQFCQ4ZU.jpg?auth=3ff20f83ebb667bb7390f72a6ad1e12d778e226e7080d467a1522dea47e16010",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Agus Medina le niega al Mallorca una victoria que ya saboreaba",
+   "resumen": "Cerdá adelantó a los baleares en la primera mitad y Agus Medina empató el encuentro de penalti llegando el final del encuentro.",
+   "enlace": "https://as.com/futbol/segunda/agus-medina-le-niega-al-mallorca-una-victoria-que-ya-saboreaba-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:13:58.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vallecas vive una tregua y una fiesta",
+   "resumen": "El marcador fue el centro de atención al poner durante unos minutos 3-3, 3-4 y 4-3, en vez del 3-1 real en esos momentos.",
+   "enlace": "https://as.com/futbol/primera/vallecas-vive-una-tregua-y-una-fiesta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:12:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WHUDIWG5IVCFVBAJSXMX2GWQ4I.jpeg?auth=66ff067fc2560172459013710b40b8ac95491aa85b061db869af2d1ca16df8bb",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tenerife-Oviedo, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/segunda/tenerife-oviedo-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T15:04:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FKMNTLJK5NPGPPSXRD77A42FLA.jpg?auth=a3182b396a4cc662bd965997d7a27f23014c221b627fc330ba138d1eae073c33",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sarabia ya gana derbis",
+   "resumen": "Tras el “partidazo” de Mestalla, el entrenador asiste a la victoria del Espanyol juvenil sobre el Barcelona, en un fin de semana pletórico, con liderato también para el filial de Sergio García.",
+   "enlace": "https://as.com/futbol/primera/sarabia-ya-gana-derbis-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T14:53:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P3YIXCWJ7ZHKNKJC6USUBVAW24.jpg?auth=c1e3bae6a233d73f9ca743ca3153d96e3fdef1cf7a378ea4e6e19cf49cfe27d5",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rebelión por el ‘nuevo Marcelo’: Wendel",
+   "resumen": "El canterano de Fluminense fue la gran revelación de Brasil en el pasado Mundial Sub-17. Europa pone los ojos en su evolución.",
+   "enlace": "https://as.com/futbol/internacional/rebelion-por-el-nuevo-marcelo-wendel-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T14:52:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BHRWWOT2AFFMRGIQ2BUAVMYQ5M.jpg?auth=6f8742f1537602235022f2097ae3a36bdb67e526ce90f9a864351ab59a76e9a7",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Primera RFEF hoy, en directo: resultados y partidos de la jornada 17, grupos 1 y 2, en vivo",
+   "resumen": "Sigue en directo todos los partidos correspondientes a la jornada 17 de Primera RFEF que se juegan hoy, domingo 20 de diciembre.",
+   "enlace": "https://as.com/futbol/primera-rfef/primera-rfef-hoy-en-directo-resultados-y-partidos-de-la-jornada-17-grupos-1-y-2-en-vivo-f202612-d-2/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T14:45:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNNWASCWJFCEROJR5CV7TMXR4U.jpeg?auth=bae2ce1bf55c1e70d38dd44e8771dae19299d8a327d8d663cd3f9c74dedd67d0",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T14:00:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LA4FGHMOLVNFTC36LJD2YEPFIE.jpg?auth=904ced29f4d27751e1d83a52338c82096cb4e576f2a3976623616d084f7f6b98",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:50:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFFS77IQIZIPPFXHJU32I3W24E.jpg?auth=368496c87418fea67a4375471d8706e5322caa71f9b88df4eb133d78392b8c07",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -60,17 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:47:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
-   "calor": 8.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La interacción entre Aguirre y un fan del Valencia con el fantasy de por medio: la reacción del mexicano no tiene pérdida",
-   "resumen": "Un aficionado del Valencia compartió este gran momento con el técnico méxicano. La secuencia es puro Javier Aguirre.",
-   "enlace": "https://as.com/futbol/videos/la-interaccion-entre-aguirre-y-un-fan-del-valencia-con-el-fantasy-de-por-medio-la-reaccion-del-mexicano-no-tiene-perdida-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T13:37:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QINX4AXCOVALVGPQ5D5RZ2DGGE.png?auth=14fdf2feda8ab63a76e1a0d1c945931788ea55c01f98df1755c50ec4cd0d1540",
-   "calor": 6.8
+   "calor": 8.5
   },
   {
    "deporte": "baloncesto",
@@ -80,98 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T13:35:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X3NXBDBHWBPLFH4UCBOAHPTA4I.jpg?auth=d8f52732ee9bd1f249b4864b7f05b8534dfd97d63fa44e89730833056257ccd1",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mourinho vuelve al plan A",
-   "resumen": "El entrenador del Real Madrid recupera para Riazor un equipo de gala después de la rotación extrema en Copa en Ávila. Regresan los Mbappé, Bellingham, Güler, Valverde...",
-   "enlace": "https://as.com/futbol/primera/mourinho-vuelve-al-plan-a-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T11:52:16.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251376_093020_still.0000001.jpg",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Ceuta, una recaída en plena agonía",
-   "resumen": "El retroceso ante el Eibar desvirtúa los síntomas de mejoría apreciados en Leganés y obliga a una profunda reflexión en el Murube, con Lobera aún sin ganar y la permanencia en chino.",
-   "enlace": "https://as.com/futbol/segunda/el-ceuta-una-recaida-en-plena-agonia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T11:24:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CAHXT42QTJD5TJNK3WQIQQJVQQ.jpeg?auth=02b38f315ff7538676997e2b0de5aa53d738e96cb73c3ed08f572f95f6976e0b",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fiorentina-Bolonia, en directo: Serie A, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/fiorentina-bolonia-en-directo-serie-a-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T11:20:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RJ6ZWEJFG5LFNJTZLNG3X4EQEA.jpg?auth=5b7d889e50e1c8c48e86b5c9a8b4e2e12db72ead269a4f8d32ef261d933e5d4b",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Qué hay detrás de los pitos a Márquez en el Camp Nou",
-   "resumen": "Un sector del público blaugrana recibió con abucheos y gritos de “Independencia” al piloto, que celebró su último título con la bandera de España y al grito de “Yo soy español”.",
-   "enlace": "https://as.com/futbol/primera/que-hay-detras-de-los-pitos-a-marquez-en-el-camp-nou-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T10:42:58.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251556_105356_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 20 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-20/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T10:38:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NM4MHYZT5JGHFKVV6GB7ML6FIU.jpg?auth=86a8dc3289bcfe5af81c6c14dc035499a509e73cd46dfd8fe4f780536dea69f7",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gorrotxa sufre una fractura nasal y a Gerard Martín pueden caerle hasta tres partidos",
-   "resumen": "La Real Sociedad confirma una fractura no desplazada de los huesos propios de la nariz tras la patada involuntaria del defensor culé en el Camp Nou.",
-   "enlace": "https://as.com/futbol/primera/gorrotxategi-sufre-una-fractura-nasal-tras-el-golpe-recibido-en-el-camp-nou-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T10:32:33.000Z",
-   "imagen": null,
-   "calor": 3.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fort: “Encajar dos goles tan rápido no es la forma de venir a jugar a Barcelona”",
-   "resumen": "El jugador de la Real Sociedad, ex del conjunto azulgrana, fue duro con la actuación de su equipo en los primeros minutos del partido.",
-   "enlace": "https://as.com/futbol/primera/fort-encajar-dos-goles-tan-rapido-no-es-la-forma-de-venir-a-jugar-a-barcelona-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T10:17:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5H4LMXTXHVOB3D5D667YAMAZG4.jpg?auth=556bf3d7d26aa34bcf2d3e817cc3fedc84da459f42173af812997cd4a68024d5",
-   "calor": 9.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Laporta mueve el árbol de Haaland…",
-   "resumen": "El año pasado, el Barça deslizaba a estas alturas que el objetivo era Julián. Este curso cambia de cromo pero no de estrategia. En el fondo, hace un sondeo de mercado a sus rivales estratégicos.",
-   "enlace": "https://as.com/futbol/primera/laporta-mueve-el-arbol-de-haaland-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T09:37:31.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261211/1248435_104933_still.0000001.jpg",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Tiene el Barça encarrilada ya LaLiga?",
-   "resumen": "Otro triunfo incontestable del Barcelona, que no da tregua a sus perseguidores. Distancia a 11 puntos al Real Madrid y a 16 al Atlético, que juegan hoy.",
-   "enlace": "https://as.com/futbol/primera/tiene-el-barca-encarrilada-ya-laliga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T09:22:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZEL5FIBXVJS7JCBW2DSIUL6IU.jpg?auth=128f25fa6af2bc67cd1d54b08090da6d63f4bcdaf77bbe35fdabcc77f2d5cd63",
-   "calor": 4.7
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -181,16 +201,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T09:20:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCAPZFTXZZC2DAAIMCG2HM4WVY.jpeg?auth=7190ca77056ae1954659d6f4851f5ec74452b3f2a67dc4240faaf4d7ad2537c7",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Sevilla le saca un día más de vacaciones a García Plaza",
-   "resumen": "El entrenador concedió que los suyos vuelvan al trabajo en la tarde del 29 de diciembre en lugar del 28 como estaba previsto antes de ganar al Racing",
-   "enlace": "https://as.com/futbol/el-sevilla-le-saca-un-dia-mas-de-vacaciones-a-garcia-plaza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T08:35:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5QEGSQJJNRPX7C4AIUDA44XQ3Y.jpg?auth=90d6ccceb2338274e565780803bc6f58c8280e25a576d40e69c71048e404fce0",
    "calor": 4.3
   },
   {
@@ -201,17 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T08:09:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251567_113129_still.0000001.jpg",
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Joan García y Livakovic, protagonistas inesperados",
-   "resumen": "El portero de Sallent se fracturó la nariz y, si juega el derbi ante el Espanyol, posiblemente lo haga con máscara. Livakovic tuvo los minutos que no dispuso en la Copa.",
-   "enlace": "https://as.com/futbol/primera/joan-garcia-y-livakovic-protagonistas-inesperados-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T07:59:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFRKMNDKLZK6TPWSWQTUMNDUP4.jpg?auth=839ea1fc72eaf56a456249d8e54da1fddd34bd7473551b58d62508f6e7f4df90",
-   "calor": 4
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T07:28:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251533_073357_still.0000001.jpg",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "boxeo",
@@ -231,7 +231,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T06:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo-eb9bf164-focus-min0.16-0.33-400-300.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -241,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:16:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7EZGY5XPZVOLFGU6LBQKFZRH2A.jpg?auth=7cc7962792912c59cf6652c865ae1fa9d4574dfdcfee7903baa07256603951a8",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -251,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:14:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UZYLJSQN3ZIDLPKJKZ2WA3EENI.jpg?auth=3f14ccb56f2d43bf9214b3959cf6316ce98d8559b83d8f8730319ceb1d46b999",
-   "calor": 3.1
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -261,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T06:07:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251535_074237_still.0000001.jpg",
-   "calor": 3.1
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -271,7 +271,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2022/05/17/6430ca8c5496d.jpeg",
-   "calor": 6,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -282,7 +282,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T03:39:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b274d9eabad2.jpeg",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -346,8 +346,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-19T22:13:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b2701321e799.r_d.692-367-0.webp",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -399,17 +399,6 @@ window.DATOS = {
    "fecha": "2026-12-19T19:29:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A7FOOKBV6FOKRAAXTVTUPIPMO4.jpg?auth=eb7711b3d6339a2c3f62760f2a25a3aa6e78d1e7959d8e35e01aa5591861d18d",
    "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el grito de Haaland en el triunfo 2-1 del Manchester City",
-   "resumen": "El mediocampista argentino armó una jugada brillante para facilitar un tanto vital en la victoria de los Ciudadanos",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/magnifica-pared-y-un-pase-quirurgico-al-gol-la-asistencia-clave-de-enzo-fernandez-para-el-gol-de-haaland-en-el-triunfo-2-1-del-manchester-city/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T17:51:37.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "calor": 13.5,
-   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -588,8 +577,8 @@ window.DATOS = {
    "parrafos": [
     "Al minuto 3, un gol de Adrián Niño abrió el marcador para el Málaga (0-1). Al minuto 23, un autogol de Alfonso Herrero puso el empate para el Rayo (1-1). Al minuto 50, un gol de Adrià Pedrosa adelantó al Rayo (2-1).",
     "Al minuto 52, un gol de Jorge de Frutos amplió la ventaja del Rayo (3-1). Al minuto 82, un gol de Adrián Niño acortó distancias para el Málaga (3-2).",
-    "El Málaga tuvo el 51% de la posesión y remató 17 veces (4 a puerta), frente a 17 remates (8 a puerta) del Rayo.",
-    "En la clasificación, el Rayo es 14º con 18 puntos, y el Málaga es 20º con 5 puntos."
+    "El Málaga tuvo el 52% de la posesión y remató 17 veces (4 a puerta), frente a 17 remates (8 a puerta) del Rayo.",
+    "En la clasificación, el Rayo es 11º con 21 puntos, y el Málaga es 20º con 5 puntos."
    ],
    "marcador": {
     "visita": "Málaga",
@@ -4412,43 +4401,20 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882774",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-13T15:15Z",
-   "titulo": "Reparto de puntos: Deportivo 1, Athletic 1",
-   "entradilla": "El Deportivo y el Athletic empataron 1-1 el domingo 13 de diciembre en Riazor, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 19, un gol de Bil Nsongo abrió el marcador para el Deportivo (1-0). Al minuto 85, un autogol de Diego Villares puso el empate para el Athletic (1-1).",
-    "El Athletic tuvo el 71% de la posesión y remató 25 veces (4 a puerta), frente a 4 remates (1 a puerta) del Deportivo."
-   ],
-   "marcador": {
-    "visita": "Athletic",
-    "vc": 1,
-    "local": "Deportivo",
-    "lc": 1
-   },
-   "goles": [
-    {
-     "min": "19'",
-     "jugador": "Bil Nsongo",
-     "equipo": "Deportivo",
-     "tipo": ""
-    },
-    {
-     "min": "85'",
-     "jugador": "Diego Villares",
-     "equipo": "Athletic",
-     "tipo": "p.p."
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-20T15:15Z",
+   "local": "Celta Vigo",
+   "visita": "Atlético",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "33'"
+  },
   {
    "deporte": "futbol",
    "liga": "LaLiga",
@@ -4613,16 +4579,6 @@ window.DATOS = {
    "vc": 5,
    "estado": "Final",
    "cid": "c-lidom-851534"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T15:15Z",
-   "local": "Celta Vigo",
-   "visita": "Atlético",
-   "lc": null,
-   "vc": null,
-   "estado": "11:15 a. m."
   },
   {
    "deporte": "futbol",
@@ -4947,6 +4903,15 @@ window.DATOS = {
        21
       ],
       [
+       "Rayo",
+       17,
+       6,
+       3,
+       8,
+       -11,
+       21
+      ],
+      [
        "Racing",
        17,
        6,
@@ -4972,15 +4937,6 @@ window.DATOS = {
        8,
        -15,
        19
-      ],
-      [
-       "Rayo",
-       16,
-       5,
-       3,
-       8,
-       -12,
-       18
       ],
       [
        "Valencia",
@@ -5029,11 +4985,11 @@ window.DATOS = {
       ],
       [
        "Málaga",
-       16,
+       17,
        0,
        5,
-       11,
-       -27,
+       12,
+       -28,
        5
       ]
      ]
@@ -6817,6 +6773,17 @@ window.DATOS = {
       21
      ],
      [
+      "Rayo",
+      "",
+      17,
+      21,
+      32,
+      -11,
+      1.2352941176470589,
+      1.8823529411764706,
+      21
+     ],
+     [
       "Racing",
       "",
       17,
@@ -6848,17 +6815,6 @@ window.DATOS = {
       1,
       1.8823529411764706,
       19
-     ],
-     [
-      "Rayo",
-      "",
-      16,
-      18,
-      30,
-      -12,
-      1.125,
-      1.875,
-      18
      ],
      [
       "Valencia",
@@ -6918,12 +6874,12 @@ window.DATOS = {
      [
       "Málaga",
       "",
-      16,
-      13,
-      40,
-      -27,
-      0.8125,
-      2.5,
+      17,
+      15,
+      43,
+      -28,
+      0.8823529411764706,
+      2.5294117647058822,
       5
      ]
     ]

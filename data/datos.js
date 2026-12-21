@@ -1,17 +1,68 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T15:58:55.849Z",
+ "actualizado": "2026-12-21T16:58:54.897Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T15:51:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MBWFRTHDCREDJIGJEJIQ4AM3EI.jpg?auth=5c0511958af0d75728139a27e4cc7312aff977567f9b3e5d34c84f94749a0080",
+   "deporte": "baloncesto",
+   "titulo": "Manu Ginóbili entrará al Salón de la Fama del básquet internacional: \"La grandeza merece su lugar en la historia\"",
+   "resumen": "El histórico jugador de la selección argentina, campeón olímpico y ganador de cuatro anillos de la NBA con los San Antonio Spurs, fue elegido por la FIBA",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/manu-ginobili-entrara-al-salon-de-la-fama-del-basquet-internacional-la-grandeza-merece-su-lugar-en-la-historia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T16:52:17.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
    "calor": 11.4,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Tony Parker, Manu Ginóbili, Lauren Jackson... en el Hall of Fame de la FIBA",
+   "resumen": "La nueva promoción ingresará durante la Copa del Mundo del próximo septiembre en Doha.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/tony-parker-manu-ginobili-lauren-jackson-en-el-hall-of-fame-de-la-fiba-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T16:52:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "United, ruina total",
+   "resumen": "El Manchester United pasa uno de los peores momentos de su centenaria historia. Son colistas y la amenaza del descenso es real. La fractura interna es más seria de lo que parece.",
+   "enlace": "https://as.com/futbol/internacional/united-ruina-total-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T16:27:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KPADV4L5YRC5ZL2JZLINFRJTSA.JPG?auth=3aa9f868ce78054fd0421be6c0c105fd007d09727e71ea63ded3eb580e4c75bb",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Xavi Espart vuelve a empezar",
+   "resumen": "El jugador del Barcelona reapareció ante la Real Sociedad y habrá que esperar a ver su nuevo rol tras los cambios en defensa.",
+   "enlace": "https://as.com/futbol/primera/xavi-espart-vuelve-a-empezar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T16:23:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MFTTSZHCPVPLTDIT3R3R3UIARM.jpg?auth=6076c70de71cddc211019e77c408d011c7502d3ddfb5f0e8ec3f66715e6df8e9",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pithwise sigue esperando y Braulio hace marcha con lo que tiene",
+   "resumen": "El Consejo de Ministros tampoco aborda en su última reunión del año el desembarco del consorcio norteamericano en el Valencia CF.",
+   "enlace": "https://as.com/futbol/primera/pithwise-sigue-esperando-y-braulio-hace-marcha-con-lo-que-tiene-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T16:02:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C7OXBMUIQRNIFLHL3VM4BHLIHE.jpg?auth=5168fd6f796addb6c2c5744ef0ee8480daa3f1df20bbfae4ff0591a1f1184b3d",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Barça, Bartomeu y un hermano de Messi, imputados por delito fiscal",
+   "resumen": "Según El Mundo, el Ministerio Público atribuye a la anterior directiva y a varios representantes, entre los que sitúa en una posición destacada a Rodrigo Messi, la comisión de un rosario de delitos…",
+   "enlace": "https://as.com/futbol/bartomeu-y-un-hermano-de-messi-imputados-por-un-delito-fiscal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T15:27:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EJ5SHTFX6NLQDGXFMQK7B2CD7M.jpg?auth=37d41f58a4bc2cc857f3c137401d70500e0c8c91348451a01cc9f1af2c760fa1",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -21,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T15:12:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2R3CK5CIVZB45PLJF6SRMJWUUI.jpg?auth=e5ef17bd8a1b893ba4bf710bf45bc2d9ebcc36fc2f2e5f78342272238dd53866&smart=true&width=1920&height=1080",
-   "calor": 15.1,
+   "calor": 14.6,
    "medios": 3
   },
   {
@@ -32,7 +83,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T14:56:46.000Z",
    "imagen": "https://vdmedia.as.com/diarioas/imagenes/202612/21/1797864973_still.jpg",
-   "calor": 7
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Premier League llama a la puerta de Carlos Corberán",
+   "resumen": "El Ipswich Town se interesa por el técnico valenciano tras la destitución de Gary O’Neil.",
+   "enlace": "https://as.com/futbol/internacional/la-premier-league-llama-a-la-puerta-de-carlos-corberan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T14:45:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
+   "calor": 18.4,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Oficial: Roberto Martínez por Pochettino",
+   "resumen": "La federación de EE UU firma hasta 2030 al técnico catalán. El proyecto joven y en crecimiento del US Team le ha convencido. También le quisieron Qatar y Argelia.",
+   "enlace": "https://as.com/futbol/internacional/oficial-roberto-martinez-por-pochettino-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T14:10:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L3IHHSZSSNBXRBGYU5UBFZJIAU.jpg?auth=db665e789fece7a7ebbe7f9cf5d2d127cfd5d054ac09e55514a556fe4e051d00",
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -42,7 +114,47 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T13:10:43.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/F5IFOADNTRAKND2FT5JXEPQIGY.JPG?auth=f45c883cf98489bad81805e1b81a851927fb9b8f497ba1b930dd4830482b73fd&smart=true&width=4700&height=3133",
-   "calor": 6.1
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vía de escape para Richarlison",
+   "resumen": "Según pudo confirmar AS, el brasileño está a un paso de firmar con el Trabzonspor turco tras casi cinco meses de inactividad. El Tottenham facilitará su salida.",
+   "enlace": "https://as.com/futbol/internacional/via-de-escape-para-richarlison-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T12:56:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IHED7ZRVFBFIZDFKZ7MCER4PEE.JPG?auth=02c56a7d9ba00e06df6415ad8c01f16a1aee23884ff981873ed23ee7ae029831",
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las razones por las que Giráldez es intocable",
+   "resumen": "Pese a que el Celta lleva más de dos meses sin ganar en la Liga y está al borde del descenso, no hay debate sobre la continuidad del joven técnico.",
+   "enlace": "https://as.com/futbol/primera/las-razones-por-las-que-giraldez-es-intocable-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T12:39:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6HSLZWE3DFENNCVLWKVVZTDRIE.jpg?auth=22a685f304fc632ba0c05c205f7158a8c8c0245aa6ca60266bf19fd097c9f97f",
+   "calor": 5.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sergio Akieme, el primer fichaje de Corona",
+   "resumen": "El Málaga anuncia la incorporación del lateral izquierdo, de 29 años, que llega del Stade de Reims hasta final de temporada para reforzar una de las posiciones más castigadas del equipo.",
+   "enlace": "https://as.com/futbol/primera/sergio-akieme-el-primer-fichaje-de-corona-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T12:21:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W7LDVLW7KRB4DMUIVDQMAHUHPI.jpeg?auth=f52c8b9a1b26c97acf5e6667f0f111b9898925c39608c571d455c658b35d4654",
+   "calor": 5.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vlachodimos suma más porterías a cero que en todo el año pasado",
+   "resumen": "El portero griego, que volvió a llegar cedido en verano, es el principal beneficiado de la mejoría defensiva del Sevilla",
+   "enlace": "https://as.com/futbol/vlachodimos-suma-mas-porterias-a-cero-que-en-todo-el-ano-pasado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T12:14:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/44IU7I5JUFJHVCUZBYXKJ6ASAA.jpg?auth=6fd8057765c53cb9bb6a0cbbee795e580043e783db1acd2232090d2e13084164",
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -52,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T12:04:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TNDLTD43KVDGDAHGP6D7B4BYEQ.png?auth=9823ea71a291e7f7dcb4374a0256fea6a5881ad375d84e0a148ef61a6be92fe0",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T11:42:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDR33H5R5RJ4NKGBXJNJEIY3LU.jpg?auth=13ff38543a857a89a1bc57c900056d143be7ba8ce0c18132b267c7ff854b52fe",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -72,27 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T11:30:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WF6RZRNEMFHHXHXHJ4QXBTKGGA.jpeg?auth=1a70dd8cd87d3c595f2fa57764ea470bece87293e2c60873c41d5324564baa13",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Megaestadio para el Newcastle",
-   "resumen": "Aunque la decisión no ha sido ratificada, el club está considerando la construcción de un estadio con una capacidad para más de 66.000 aficionados. Podría estar listo a principios de la próxima…",
-   "enlace": "https://as.com/futbol/internacional/megaestadio-para-el-newcastle-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T11:29:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TZ3QOQGH5VH63JRORM5TCSREBA.jpeg?auth=20cd3d273feeeb69f883034bc6d8753bdded21fedf1dec2a5e9522a38462b1d4",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Última cita navideña con Mestalla",
-   "resumen": "El Valencia abrirá para su afición el estadio para presenciar el entrenamiento del equipo el lunes 28 de diciembre.",
-   "enlace": "https://as.com/futbol/ultima-cita-navidena-con-mestalla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T11:29:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SUA5PYN5ZRO3BCGGJBPOGLUEYE.jpg?auth=f5fbb9e2f499c5a4cb509a028ba9f431f3e93644c649209387c8f053bb2e5bcf",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -102,27 +194,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T11:08:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La charla íntima entre Tevez y Messi en el vestuario de la Bombonera y podría revelar dónde vivirá “La Pulga” tras su retiro",
-   "resumen": "Antes de salir a la cancha para el partido despedida del Apache, ambos protagonistas tuvieron un distendido diálogo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-intima-charla-entre-tevez-y-messi-en-el-vestuario-de-la-bombonera-la-respuesta-de-leo-sobre-donde-podria-vivir-tras-su-retiro-que-causo-furor/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T11:04:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7IIQ4IFFARGCJJWXRRDEO2X2FU.jpg?auth=26f1744b1d0f64b3bb440d34b8a2d7897e83b3daf06674b7eab3fbeb0c968353&smart=true&width=1920&height=1080",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Málaga y la perspectiva de un calvario interminable",
-   "resumen": "El equipo se marcha de vacaciones a nueve puntos de la permanencia, con las fragilidades de siempre y la enésima constatación en Vallecas de lo poco que le basta a cualquier rival para desarbolarle.",
-   "enlace": "https://as.com/futbol/primera/el-malaga-y-la-perspectiva-de-un-calvario-interminable-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T11:03:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CVPCPCBGJNK4BJPYUECYUY4Z2A.jpg?auth=dc6a034143339faf83cca68573955957f2a20de823e8e4648faaad03b7e8f1b2",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -132,48 +204,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T10:55:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/X55SJ7YDMVDDRK5WBHITLEUF34.JPG?auth=1f4328a19a08fed49e143fdf84c013afc15afc92e770cdd6cd6895ca2314e474&smart=true&width=4055&height=2798",
-   "calor": 17,
+   "calor": 16.5,
    "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Apelación retira la multa al Barça por Julián Alvarez",
-   "resumen": "El comité ha estimado el recurso del club azulgrana, que no deberá pagar los 602 euros de sanción que se le impusieron tras la denuncia del Atlético.",
-   "enlace": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T10:50:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MSJEW4H7UVJCZMK64X5IVPVXCA.jpg?auth=06ec4088a7f02d89a60b07faa509009528109dca67a03a74e234549f74059360",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Emery lo ‘clava’ con Jackson",
-   "resumen": "Apostó hasta el último día en fichar al delantero y el tiempo le ha dado la razón. Es el máximo goleador del Aston Villa y apunta a disputarle la Bota de Oro a Haaland.",
-   "enlace": "https://as.com/futbol/internacional/emery-lo-clava-con-jackson-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T10:48:05.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261213/1249077_190324_still.0000001.jpg",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pasillo de leyendas, operación despiste de Messi y el termómetro en las tribunas: lo que no se vio de la despedida de Tevez en La Bombonera",
-   "resumen": "Del emotivo gesto y recuerdo al Loco Banderita, el campeón con Boca Juniors que lo vivió como un hincha más en la platea y el tenso termómetro de la tribuna. Las perlitas del homenaje al Apache",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/pasillo-de-leyendas-operacion-despiste-de-messi-y-el-termometro-en-las-tribunas-lo-que-no-se-vio-de-la-despedida-de-tevez-en-la-bombonera/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T10:28:40.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QJMQ25S2XNHPPHK7WMGN52YK3Y.JPG?auth=0fcd94f9077e4a6eff2ec2bb91799b13af90287fd96160406d0a9dde08c672de&smart=true&width=1920&height=1080",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Remiro y Aihen arrancarán 2027 libres para negociar su futuro",
-   "resumen": "El portero de Cascante y el lateral de Etxauri llegan al partido frente a Osasuna sin ningún acuerdo firmado para prolongar sus contratos con la Real.",
-   "enlace": "https://as.com/futbol/primera/remiro-y-aihen-arrancaran-2027-libres-para-negociar-su-futuro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T09:16:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QHU2OHJ3PFJ6ZN3YYVKLIJIJH4.jpg?auth=54eabb650e58799aee7f1dc1d8137e42e2c15fa1f09275d4558be7c73523e8d8",
-   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:50:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7LDVB2Y5YJATLLM5R3UQM3LSHU.png?auth=accc76ca2f407a0f68a170424f477e38e71024bb51f8e29531a90938c16328d4",
-   "calor": 7.4,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -194,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:44:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AIKR4RDHENF63C3JAEREUCPQTA.jpg?auth=019cbdc339e2b8b8a91775ede8d6130b41437a78a0f0ea98a2c7fef93c9cb2cc",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -204,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:19:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251732_070658_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:04:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/36HZLS24CRONJCBGLMR4YGM52E.jpg?auth=c4c95a630d735f3e00d58bf90af9fb57c7e692621c9e80dac031644b474f0f1e",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T05:48:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251731_070654_still.0000001.jpg",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -234,7 +266,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T05:20:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/mlb-el-experimento-de-los-cubs-sin-dirigente-195080a6-focus-0.06-0.39-400-300.png",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -331,17 +363,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "LaLiga: Mbappé mantiene al Real Madrid tras la estela del Barça",
-   "resumen": "El Real Madrid pudo mantenerse a ocho puntos del líder FC Barcelona gracias a un triunfo 3-0 en su visita al Deportivo La Coruña, este domingo en la 17ª jornada de LaLiga , donde Kylian Mbappé fue…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/20/laliga-mbappe-mantiene-al-real-madrid-tras-la-estela-del-barca/3754960",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T21:45:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/laliga-mbappe-mantiene-al-real-madrid-tras-la-estela-del-barca-a22904fa-focus-min0.06-0.53-400-300.jpg",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Joel Soriano hace doble-doble y El Monbus Obradoiro decide derbi gallego en tramo final",
    "resumen": "El centro de la selección dominicana terminó el encuentro de la Liga Endesa ACB con 16 puntos y 10 rebotes.",
@@ -433,27 +454,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:53:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Liga Endesa: Joel Soriano firma doble-doble y lidera al Obradoiro",
-   "resumen": "El dominicano Joel Soriano firmó un doble-doble de 16 puntos y 10 rebotes para contribuir al triunfo del Monbus Obradoiro 91-79 sobre el Leyma Coruña , en el derbi gallego correspondiente a la jornada…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/20/liga-endesa-joel-soriano-firma-doble-doble-y-lidera-al-obradoiro/3754902",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T19:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/20/liga-endesa-joel-soriano-firma-doble-doble-y-lidera-al-obradoiro-44ae1110-focus-min0.04-0.4-400-300.jpg",
-   "calor": 11.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sekulic, lacónico: “Hay mucha incertidumbre”",
-   "resumen": "El esloveno, tras la derrota en Bilbao, volvió a hablar del calendario y de las lesiones. También reconoce que la situación no es buena, pero no aclara nada sobre su futuro.",
-   "enlace": "https://as.com/baloncesto/sekulic-laconico-hay-mucha-incertidumbre-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T19:24:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YQ7YK776GBE63JFTJKVQ62BPRA.jpeg?auth=58b42f53fbcc137e8d127f9899f6ebc3bcdd867c0eaafeb6450149f938681540",
    "calor": 1.5
   },
   {
@@ -7562,15 +7562,15 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      27,
-      31.555555,
-      32.037037,
-      12.555555,
-      3.148148,
-      1.3703704,
-      3.7407408,
-      53.277000427246094,
-      2.2222223
+      28,
+      31.678572,
+      31.857143,
+      12.535714,
+      3.0714285,
+      1.3214285,
+      3.75,
+      53.10499954223633,
+      2.142857
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -7705,15 +7705,15 @@ window.DATOS = {
      [
       "Darius Acuff Jr.",
       "Kings",
-      26,
-      36.884617,
-      24.73077,
-      3.6538463,
-      7,
-      0.8076923,
-      0.26923078,
-      39.89899826049805,
-      2.8846154
+      27,
+      36.74074,
+      24.74074,
+      3.6296296,
+      7.2222223,
+      0.8148148,
+      0.25925925,
+      40.09700012207031,
+      2.851852
      ],
      [
       "Franz Wagner",
@@ -8041,6 +8041,19 @@ window.DATOS = {
       1.0434783
      ],
      [
+      "Yaxel Lendeborg",
+      "Warriors",
+      28,
+      31.928572,
+      18.821428,
+      7.214286,
+      4.035714,
+      0.9285714,
+      0.78571427,
+      46.66699981689453,
+      1.75
+     ],
+     [
       "Desmond Bane",
       "Magic",
       26,
@@ -8052,19 +8065,6 @@ window.DATOS = {
       0.5,
       43.36000061035156,
       4.1923075
-     ],
-     [
-      "Coby White",
-      "Hornets",
-      19,
-      26.263159,
-      18.68421,
-      2.6842105,
-      4.3157897,
-      0.7894737,
-      0.31578946,
-      41.1349983215332,
-      2.5789473
      ],
      [
       "Domantas Sabonis",
@@ -8225,15 +8225,15 @@ window.DATOS = {
      [
       "Aday Mara",
       "Thunder",
-      22,
-      23.59091,
-      10.909091,
-      7.7727275,
-      1.9090909,
-      0.22727273,
-      1.7272727,
-      62.6510009765625,
-      0.045454547
+      23,
+      23.652174,
+      10.956522,
+      7.7391305,
+      1.9130435,
+      0.3478261,
+      1.6956521,
+      61.452999114990234,
+      0.04347826
      ],
      [
       "Daniel Gafford",
@@ -8979,7 +8979,7 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      32.037037
+      31.857143
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -9062,7 +9062,7 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      3.7407408
+      3.75
      ],
      [
       "Walker Kessler",

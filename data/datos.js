@@ -1,57 +1,7 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T04:07:14.471Z",
+ "actualizado": "2026-12-21T05:11:33.561Z",
  "noticias": [
-  {
-   "deporte": "baloncesto",
-   "titulo": "Con las uñas, Celtics vence a Pistons y sigue invicto en diciembre",
-   "resumen": "Boston mejoró su marca a 9-0 en diciembre --incluyendo el triunfo del título en la NBA Cup--, tras vencer en un gran duelo a Detroit.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910156/pistons-celtics",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T03:52:40.000Z",
-   "imagen": null,
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liga MX: calificaciones a los fichajes del Clausura 2027",
-   "resumen": "Atlas, Chivas, Toluca y Tigres destacan por sus movimientos de invierno. Estas son las calificaciones a las incorporaciones, salidas y cambios de técnico.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17664210/liga-mx-calificaciones-fichajes-bajas-clausura-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T03:14:35.000Z",
-   "imagen": null,
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liga MX: Los fichajes más relevantes rumbo al Clausura 2027",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T03:04:56.000Z",
-   "imagen": null,
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "FIFA levanta castigo al León y le permite fichar",
-   "resumen": "Debido a un error administrativo, el equipo esmeralda no podía contratar refuerzos, situación que ya fue resuelta.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17663786/fifa-castigo-leon-deudas-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T02:25:34.000Z",
-   "imagen": null,
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oficial, Diego Alonso será DT del Toluca",
-   "resumen": "Toluca hizo oficial la llegada de Diego Alonso al banquillo escarlata; el uruguayo ya ha sido campeón de la Liga MX con Pachuca.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17662471/toluca-diego-alonso-nuevo-tecnico-clausura-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T02:25:34.000Z",
-   "imagen": null,
-   "calor": 5.2
-  },
   {
    "deporte": "futbol",
    "titulo": "La actuación de Colapinto en la despedida de Tevez: del abrazo con Messi y la chance fallida al gol que le cedió a Carlitos",
@@ -60,8 +10,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T02:09:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOA7NDHQI5AERLF55XHXYURDKQ.jfif?auth=66c84a367cf95e4a2c515a26d6a89ce5d07f189c66580c8d2125d83fc74c8e75&smart=true&width=3126&height=1781",
-   "calor": 10.5,
-   "medios": 2
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -71,18 +20,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:58:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2887c77ad2c.jpeg",
-   "calor": 8.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Adiós Apache: Tevez vivió una despedida soñada y mágica en La Bombonera",
-   "resumen": "El ídolo de Boca tuvo su homenaje, en una jornada que tuvo de todo: lágrimas, alegrías y un reencuentro con grandes figuras del mundo del fútbol.",
-   "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17663590/carlos-tevez-despedida-sonada-magica-emotiva-boca-adios-apache",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T01:49:42.000Z",
-   "imagen": null,
-   "calor": 8.9,
-   "medios": 2
+   "calor": 7.9
   },
   {
    "deporte": "beisbol",
@@ -92,7 +30,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:47:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2885024cfcf.jpeg",
-   "calor": 12.3,
+   "calor": 11.8,
    "medios": 2
   },
   {
@@ -103,7 +41,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:24:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -113,8 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T01:15:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YNRC5XNML5DZ7ADLKD664JA4GE.JPG?auth=828f741454b71c8f867bc7cd5c45856c1cf5b4f1d946e3760a4586a928ccc1de&smart=true&width=4066&height=2626",
-   "calor": 10.1,
-   "medios": 2
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -124,8 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T01:05:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R3AF22KS65EMFBCSHZH4K5VSIY.JPG?auth=f829efce565d78a2c82cd248ada9cf2e7e3e5729fc7e298a10eee1f069c0e074&smart=true&width=1967&height=1360",
-   "calor": 10,
-   "medios": 2
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -135,8 +71,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T00:44:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2875f75b88e.r_d.286-344-0.jpeg",
-   "calor": 11.8,
+   "calor": 11.3,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Invitado de Tévez entró a la cancha y los hinchas quisieron burlarse de él, pero quedaron en ridículo por esto",
+   "resumen": "Los fanáticos cantaron ‘el que no salta es un inglés’ cuando Ryan Giggs ingresó a La Bombonera. Sin embargo, se olvidaron de que el zurdo es galés.",
+   "enlace": "https://chile.as.com/videos/invitado-de-tevez-entro-a-la-cancha-y-los-hinchas-quisieron-burlarse-de-el-pero-quedaron-en-ridiculo-por-esto-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T00:11:18.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251696_000542_still.0000001.jpg",
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -146,8 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T23:37:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/XMYL7JTEGBHJDO67L2DVDKO5NQ.jpg?auth=0f7b8e6599c7b553734a12680e47ab847ed7720d5d3eab959e419c0cd0968fa0&smart=true&width=1920&height=1280",
-   "calor": 9.3,
-   "medios": 2
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -157,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T23:21:22.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHJGM2RP2NC6TJ7L2VL7R5HXYE.JPG?auth=eb54dfea068b2503c56fcf34c9d3c792744d39929ee08701815996548935bb64&smart=true&width=4996&height=3331",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -167,7 +112,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T23:15:54.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2862858d591.jpeg",
-   "calor": 5.1
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -177,8 +122,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T23:15:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LAD57XVO7JK57PZ3EEDQVX6F3A.jpg?auth=853661dbd3a6cf8ea4251409d7a30d7f1804b7e6cfb4d30f1837e20d336dbafc",
-   "calor": 13.1,
-   "medios": 3
+   "calor": 8.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -188,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T23:13:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DM2ZMDR3S5HSFPRTTXSSSIXS2M.jfif?auth=de1498f8354d7c9ddf41cb0f6c07c381429a610badf8089719c6073021e18d3c",
-   "calor": 5.1
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -198,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T23:12:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R56LALXMOFFGRFZXLXLFWBHAGU.jpg?auth=ea3dbd3a82f9c2d2f924abe2d6e553918f1a255597e8341d63b0671b42be1056",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -208,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T23:11:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CWLXTKEN3FMCJO7ZU6XSNOTOEM.jpg?auth=765a1d3a815748ed0fd399271a6587fc0391ae7d4fad9759a38c4aa5d6301165",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -218,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T23:06:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IDI7U32POFE6NLXKWKRDWXET6M.jpg?auth=5f1cd5caee52e018cbe501c46a9857c14a56dbe691d7682e15077aee62187ecb",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -228,7 +173,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T23:04:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EUMXILG5ZFIZLLJFOSBMLHBOWE.jpg?auth=f1c2dfee99aeb3c4e3d44d7f2ca087ae3eb4f7d234a42823177709fbee2d8dc7",
-   "calor": 5
+   "calor": 4.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mourinho: “Perdimos puntos por la mano negra”",
+   "resumen": "El portugués se congratuló por el triunfo en Riazor y por la evolución positiva de su Real Madrid, pero dejó un nuevo recado sobre los arbitrajes recibidos...",
+   "enlace": "https://as.com/futbol/mourinho-perdimos-puntos-por-la-mano-negra-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T22:21:13.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251674_223241_still.0000001.jpg",
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -238,8 +193,39 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T22:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/el-duro-castigo-de-la-nba-a-los-bucks-por-eludir-el-tope-salarial-3b3546d5-focus-0-0-400-300.jpg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Castellón, más líder",
+   "resumen": "Los albinegros aprovechan los pinchazos de los rivales y alcanzan los 13 puntos de ventaja con el tercer clasificado.",
+   "enlace": "https://as.com/futbol/el-castellon-mas-lider-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T22:04:05.000Z",
+   "imagen": null,
+   "calor": 2.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así está la clasificación de Primera y así estaría sin el VAR: 17ª jornada",
+   "resumen": "LaLiga despide el año con el Barça líder y ocho puntos de ventaja sobre el Real Madrid, que ganó al Deportivo.",
+   "enlace": "https://as.com/futbol/asi-esta-la-clasificacion-de-primera-y-asi-estaria-sin-el-var-17-jornada-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T21:59:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUQHZXKF3NEGJLX3V4PCWW5OXU.png?auth=02575556c2fca3ced4608fed560dffbe6e2e8330dff1afbb2c826f2be2e5a427",
+   "calor": 3.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/polemica-analisis-y-reacciones-del-deportivo-real-madrid-de-laliga-ea-sports-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T21:59:33.000Z",
+   "imagen": "https://www.youtube.com/watch?v=47QkfY5Eu1s",
+   "calor": 11.9,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -249,7 +235,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T21:31:39.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b284860035d0.jpeg",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -260,7 +246,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T21:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/mlb-propone-draft-internacional-a-los-18-anos-con-us200-millones-ac3be841-focus-0-0-400-300.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "beisbol",
@@ -270,7 +256,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T21:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-licey-asegura-boleto-al-round-robin-estrellas-quedan-primero-452a872d-focus-0.26-0.26-400-300.jpg",
-   "calor": 10.2,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -281,8 +267,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 16,
-   "medios": 4
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -292,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:05:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA5PT4MFIVMBNOQK3K6C4MLCBI.jpg?auth=8557ac33800c9bb4bd9572f2b29d6485c99f5ff6815eb7d9c9dc9bf0e3df03b5",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -302,8 +288,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T20:49:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UPCZHGU3ZJE7RLLGHVE4A7ECQM.JPG?auth=b8f50ded53ad678710d5df9e44c79a5ca1018cde33ade4d6ca9ed6862c1d69cf&smart=true&width=1959&height=1338",
-   "calor": 19.9,
-   "medios": 5
+   "calor": 15.3,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -313,7 +299,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T20:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-aguilas-vencen-al-escogido-y-quedan-a-un-paso-del-rr-f3c99b8d-focus-min0.05-0.3-400-300.jpg",
-   "calor": 9.8,
+   "calor": 9.2,
    "medios": 2
   },
   {
@@ -324,18 +310,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:37:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 3.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal manda al Manchester United al fondo de la Premier League",
-   "resumen": "Los Red Devils mostraron una mejor cara, pero la derrota y el empate del Palace lo dejan como último lugar de la tabla.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17662035/arsenal-gano-un-partidazo-y-hundio-mas-a-manchester-united-en-la-premier-league",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T20:32:38.000Z",
-   "imagen": null,
-   "calor": 18.2,
-   "medios": 5
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -345,8 +320,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:17:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 15.6,
-   "medios": 4
+   "calor": 11.1,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -356,7 +331,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T20:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-de-los-santos-pega-jonron-y-los-gigantes-viven-b9603986-focus-0.09-0.39-400-300.jpg",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -366,7 +341,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:53:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
-   "calor": 3.4
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -376,7 +351,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T19:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/liga-endesa-joel-soriano-firma-doble-doble-y-lidera-al-obradoiro-44ae1110-focus-min0.04-0.4-400-300.jpg",
-   "calor": 13.2,
+   "calor": 12.7,
    "medios": 3
   },
   {
@@ -387,7 +362,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:24:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YQ7YK776GBE63JFTJKVQ62BPRA.jpeg?auth=58b42f53fbcc137e8d127f9899f6ebc3bcdd867c0eaafeb6450149f938681540",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -397,7 +372,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T19:23:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TK4GHURNEBHILHXNIAXEOBCFXU.JPG?auth=726d4e2d23dfccbf3c4a5229a343272662295fa8bfc51377d4286795b077d7e9&smart=true&width=4105&height=2739",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -407,7 +382,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:17:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
-   "calor": 3.1
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -417,8 +392,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T19:02:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28260ab0477.jpeg",
-   "calor": 19,
-   "medios": 5
+   "calor": 14.4,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -428,8 +403,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T18:48:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/21/euroliga-olympiacos-derrota-al-real-madrid-de-andres-feliz-f28cb9bf-focus-0.27-0.49-400-300.jpg",
-   "calor": 14.8,
-   "medios": 4
+   "calor": 10.3,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -439,7 +414,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": 2.5
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -449,7 +424,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T17:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-vladimir-guerrero-jr-debutara-este-lunes-con-los-tigres-4c45a2da-focus-min0.09-0.53-400-300.jpg",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -482,6 +457,17 @@ window.DATOS = {
    "calor": 1.5
   },
   {
+   "deporte": "baloncesto",
+   "titulo": "El Monbus Obradoiro se lleva un derbi eléctrico",
+   "resumen": "Triunfo coral de los de Epifanio. Joel Soriano y Diogo Brito fueron letales para impulsar a los de Santiago hasta la sexta victoria. El Leyma sigue sin ganar lejos de A Coruña.",
+   "enlace": "https://as.com/baloncesto/acb/el-monbus-obradoiro-se-lleva-un-derbi-electrico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T13:47:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/644X2UTQ2RKWBG2GHM225GMCDU.jpg?auth=2b52ea603a492141a2c0962cba786e5cc0930ccff8c6a4803d3ec909f487894a",
+   "calor": 11.5,
+   "medios": 3
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Bruce Meyer garantiza que no habrá tope salarial en la MLB",
    "resumen": "En medio del paro patronal en MLB que se mantiene activo desde el miércoles 2 de este mes, Bruce Meyer , director ejecutivo interino del Sindicato de Peloteros de las Grandes Ligas (MLBPA en inglés)…",
@@ -490,26 +476,6 @@ window.DATOS = {
    "fecha": "2026-12-20T13:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/20/bruce-meyer-afrima-que-no-habra-tope-salarial-en-la-mlb-765d7a79-focus-min0.41-0.34-400-300.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
-   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
-   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -573,26 +539,6 @@ window.DATOS = {
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
    "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
   },
   {
    "deporte": "boxeo",
@@ -4891,10 +4837,10 @@ window.DATOS = {
    "fecha": "2026-12-21T03:00Z",
    "local": "Clippers",
    "visita": "Pacers",
-   "lc": 66,
-   "vc": 67,
+   "lc": 112,
+   "vc": 117,
    "vivo": true,
-   "estado": "36.5 - 2nd"
+   "estado": "5:40 - 4th"
   },
   {
    "deporte": "baloncesto",

@@ -1,16 +1,36 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T22:52:00.882Z",
+ "actualizado": "2026-12-21T23:47:49.432Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Emery frustra a Xabi",
+   "titulo": "“¿Quién quiere a un jugador de 42 años?”: la filosa reflexión sobre los 1000 goles que está cerca de alcanzar Cristiano Ronaldo",
+   "resumen": "Una leyenda del Al Nassr se refirió a las 991 conquistas del portugués y generó polémica",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/quien-quiere-a-un-jugador-de-42-anos-la-filosa-reflexion-sobre-los-1000-goles-que-esta-cerca-de-alcanzar-cristiano-ronaldo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T23:41:54.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/J7OHR6R3CVBV3D6R76U57EWX4E.JPG?auth=346f9251d14a89da9ab9b358f8af543f27339bb8fcead955302e7d626ced7792&smart=true&width=5505&height=3286",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
+   "resumen": "El ‘6’ del Athletic sufrió un percance en el 85′ en una acción en la que se lanzó a presionar a Marc Roca. Los gestos son reveladores, se marchó del campo entre lágrimas.",
+   "enlace": "https://as.com/futbol/videos/dejo-en-silencio-a-todo-san-mames-la-impactante-secuencia-de-la-lesion-de-benat-prados-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T23:04:29.000Z",
+   "imagen": null,
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Emery desespera a Xabi",
    "resumen": "El Aston Villa suma su duodécima victoria consecutiva y asalta Stamford Bridge con un doblete de Alysson que aleja al equipo de Xabi de los puestos europeos.",
    "enlace": "https://as.com/futbol/internacional/emery-frustra-a-xabi-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-21T22:31:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AHLGKSOIQ5PX3EK2OEYYAGIT3A.jpg?auth=a7fc8ade786d49c9d22a552bab27839e59ac93aecd7e8325394933d199d2dc79",
-   "calor": 7.3
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252060_215834_still.0000001.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -19,8 +39,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/prados-la-mas-grave-gere-y-galarreta-caen-en-combate-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-21T22:26:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EUIF475ZHVIDVDAW7GH7ARRE2E.jpg?auth=e66ad78453581c86d4f9c18b63dfe0aaae3c1fb118ff6dba9ed1b2e3480d65c1",
-   "calor": 7.3
+   "imagen": null,
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:24:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DLMQHZRMXVM75PI5IB7GURDYEE.jpg?auth=04a635c3dc8c12bbd81ef1b917e4a3e0674c97e081a3a27591774bcaaca271bd",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,28 +60,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T22:12:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/Y7D2GC43VVD3FKCDNC6NVHDCZ4.jpg?auth=43010556f8609d0b726207a7f77f698f885735170043dd8a92172c3d49fccea7&smart=true&width=1920&height=1080",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
-   "titulo": "Un Athletic es indestructible",
-   "resumen": "Remontada ante el Betis que se recordará durante años en San Mamés. Los leones acaban con nueve y con tres medioscentros lesionados. La de Prados parece grave.",
+   "titulo": "Un Athletic indestructible",
+   "resumen": "Remontada ante el Betis que se recordará durante años en San Mamés. Los leones acaban con nueve y con lesión de tres medioscentros. La de Prados parece grave.",
    "enlace": "https://as.com/futbol/el-athletic-es-indestructible-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-21T22:08:51.000Z",
    "imagen": null,
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Athletic Club vs. Real Betis, jornada 17 de LaLiga EA Sports",
-   "resumen": "El Athletic remonta en casa un partido que empezó cuesta arriba con el gol de Deossa. Tras la expulsión de Iñaki Williams, los goles de Navarro y Nico devolvieron la alegría en San Mamés.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-athletic-club-vs-real-betis-jornada-17-de-laliga-ea-sports-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T22:06:59.000Z",
-   "imagen": null,
-   "calor": 9.6,
-   "medios": 2
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -71,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:59:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
-   "calor": 15.1,
+   "calor": 14.6,
    "medios": 3
   },
   {
@@ -82,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:55:09.000Z",
    "imagen": null,
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -92,7 +101,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:46:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -102,7 +111,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:40:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OJ5YLI2SQ5AWDLIH4ZLCNWUGJU.jpeg?auth=d6fbfd5fad5f8e025343eb4337129651f1f8d26854df61c7b7164f553e906af0&smart=true&width=1100&height=619",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -112,7 +121,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T21:37:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/11/18/6afdc67cd58c0.webp",
-   "calor": 18.9,
+   "calor": 18.4,
    "medios": 4
   },
   {
@@ -123,7 +132,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:24:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MFWHDP4TGJAWLKPRDUUV7ABWI4.jpg?auth=b59f40837d106cea5952abf6ae9c9c63fd1f763601a7d35c4f1256623be6f45e&smart=true&width=1920&height=1080",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -134,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T20:48:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVYGU4O7NZAEHJ7H3WQWPFMBYE.jpg?auth=3327377987e2574479e5adfe7583f4c8af1968c86bc1e5eec074c1cc54507e11",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -144,17 +153,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T20:39:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NGRWO36V7ZCGXPFKBTN6STMTTE.jpg?auth=937e46e31710d020a9bca57314b38c51ced24fb78c188cc6920b248cf5550bd7&smart=true&width=1920&height=1080",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Los 31 trucos sucios que Argentina empleó ante Inglaterra”: el insólito informe de un diario inglés tras dejar escapar la semifinal en 6 minutos",
-   "resumen": "Inglaterra ganaba el partido del Mundial hasta el minuto 85, pero la Albiceleste lo revirtió con una ráfaga de goles. Los medios de ese país hicieron foco en las supuestas “artimañas” que desarrolló…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/16/los-31-trucos-sucios-que-argentina-empleo-ante-inglaterra-el-insolito-informe-de-un-diario-ingles-tras-dejar-escapar-la-semifinal-en-6-minutos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T20:04:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/4TRULQ7UGNBYZJISABTU3HPELA.JPG?auth=2178fe2276c34d1966989b5d8b07c811df67a7ad99e4ab4ba7a43c28138f2017&smart=true&width=2460&height=1568",
-   "calor": 6.1
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -164,7 +163,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T16:52:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -175,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:52:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -186,7 +185,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T15:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela-0764dfd9-focus-min0.09-0.49-400-300.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -196,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T14:45:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
-   "calor": 15.4,
+   "calor": 15,
    "medios": 4
   },
   {
@@ -207,7 +206,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T11:42:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDR33H5R5RJ4NKGBXJNJEIY3LU.jpg?auth=13ff38543a857a89a1bc57c900056d143be7ba8ce0c18132b267c7ff854b52fe",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +216,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T11:08:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -1182,8 +1181,7 @@ window.DATOS = {
     "Las Águilas Cibaeñas remontan y vencen 9-3 a los Leones del Escogido. Santiago Espinal se fue de 4-2 con dos impulsadas. También destacaron Aderlin Rodríguez (4-1, dos impulsadas) y Leody Taveras (4-2). Las Águilas Cibaeñas conectaron nueve imparables por 7 de los Leones del Escogido.",
     "Los Tigres del Licey remontan y vencen 14-6 a las Estrellas Orientales. Triston Casas se fue de 5-3 con un jonrón y cuatro impulsadas. También destacaron Lourdes Gurriel Jr. (5-3, tres impulsadas) y José Barrero (4-3, dos impulsadas). Los Tigres del Licey conectaron 15 imparables por 9 de las Estrellas Orientales.",
     "Así va la tabla: Estrellas Orientales (29-19) tiene el primer lugar. Les siguen Leones del Escogido (26-22, a 3.0 juegos), Tigres del Licey (25-23, a 4.0 juegos), Águilas Cibaeñas (24-24, a 5.0 juegos), Gigantes del Cibao (22-26, a 7.0 juegos), Toros del Este (18-30, a 11.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Marco Hernández (Leones del Escogido) en promedio de bateo con .355; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14.",
-    "Próximos juegos: Gigantes del Cibao en casa de Toros del Este (7:15 p. m.); Leones del Escogido en casa de Águilas Cibaeñas (7:15 p. m.); Estrellas Orientales en casa de Tigres del Licey (7:15 p. m.)."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Marco Hernández (Leones del Escogido) en promedio de bateo con .355; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
    ],
    "tabla": {
     "cabeceras": [
@@ -4756,6 +4754,39 @@ window.DATOS = {
  ],
  "partidos": [
   {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-21T23:15:00Z",
+   "local": "Toros del Este",
+   "visita": "Gigantes del Cibao",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Fin 1ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-21T23:15:00Z",
+   "local": "Águilas Cibaeñas",
+   "visita": "Leones del Escogido",
+   "lc": 0,
+   "vc": 3,
+   "vivo": true,
+   "estado": "Alta 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-21T23:15:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Estrellas Orientales",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Baja 2ª"
+  },
+  {
    "deporte": "futbol",
    "liga": "LaLiga",
    "fecha": "2026-12-21T20:00Z",
@@ -5073,36 +5104,6 @@ window.DATOS = {
    "vc": 5,
    "estado": "Final",
    "cid": "c-lidom-851534"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00Z",
-   "local": "Toros del Este",
-   "visita": "Gigantes del Cibao",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:15 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Leones del Escogido",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:15 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00Z",
-   "local": "Tigres del Licey",
-   "visita": "Estrellas Orientales",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:15 p. m."
   },
   {
    "deporte": "baloncesto",

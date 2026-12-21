@@ -1,17 +1,88 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T21:52:45.240Z",
+ "actualizado": "2026-12-21T22:52:00.882Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Chelsea - Aston Villa, en directo: Premier League, hoy en vivo",
-   "resumen": "Sigue el Chelsea vs Aston Villa, partido de la jornada 16 de la Premier League, en vivo y en directo a través de AS.com.",
-   "enlace": "https://as.com/futbol/internacional/chelsea-aston-villa-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "titulo": "Emery frustra a Xabi",
+   "resumen": "El Aston Villa suma su duodécima victoria consecutiva y asalta Stamford Bridge con un doblete de Alysson que aleja al equipo de Xabi de los puestos europeos.",
+   "enlace": "https://as.com/futbol/internacional/emery-frustra-a-xabi-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-21T21:46:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LZZQLXCO6FLFPGBUMEI4ZVISS4.jpg?auth=4cc8a88c746046bf197abf3bb24659a981e92b088e31891499077c67931a9bab",
-   "calor": 23.4,
-   "medios": 5
+   "fecha": "2026-12-21T22:31:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AHLGKSOIQ5PX3EK2OEYYAGIT3A.jpg?auth=a7fc8ade786d49c9d22a552bab27839e59ac93aecd7e8325394933d199d2dc79",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Prados, la más grave, Gere y Galarreta caen en combate",
+   "resumen": "Especialmente preocupante la rodilla derecha del mediocentro navarro, que salió en camilla en la heroica victoria ente el Betis.",
+   "enlace": "https://as.com/futbol/prados-la-mas-grave-gere-y-galarreta-caen-en-combate-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:26:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EUIF475ZHVIDVDAW7GH7ARRE2E.jpg?auth=e66ad78453581c86d4f9c18b63dfe0aaae3c1fb118ff6dba9ed1b2e3480d65c1",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pellegrini: “Fue un exceso de confianza”",
+   "resumen": "El técnico del Betis lamenta la derrota de su equipo ante el Athletic: “Perdimos los puntos de forma inexplicable, es una sensación de amargura”.",
+   "enlace": "https://as.com/futbol/primera/pellegrini-fue-un-exceso-de-confianza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:24:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DLMQHZRMXVM75PI5IB7GURDYEE.jpg?auth=04a635c3dc8c12bbd81ef1b917e4a3e0674c97e081a3a27591774bcaaca271bd",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Quiénes son los 10 futbolistas argentinos más cotizados al cierre de 2026: la distancia con Lamine Yamal, el jugador más caro del mundo",
+   "resumen": "Tras su pase al Manchester City, Enzo Fernández encabeza la nómina albiceleste",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/quienes-son-los-10-futbolistas-argentinos-mas-cotizados-al-cierre-de-2026-la-distancia-con-lamine-yamal-el-jugador-mas-caro-del-mundo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T22:12:35.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/Y7D2GC43VVD3FKCDNC6NVHDCZ4.jpg?auth=43010556f8609d0b726207a7f77f698f885735170043dd8a92172c3d49fccea7&smart=true&width=1920&height=1080",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un Athletic es indestructible",
+   "resumen": "Remontada ante el Betis que se recordará durante años en San Mamés. Los leones acaban con nueve y con tres medioscentros lesionados. La de Prados parece grave.",
+   "enlace": "https://as.com/futbol/el-athletic-es-indestructible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:08:51.000Z",
+   "imagen": null,
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Athletic Club vs. Real Betis, jornada 17 de LaLiga EA Sports",
+   "resumen": "El Athletic remonta en casa un partido que empezó cuesta arriba con el gol de Deossa. Tras la expulsión de Iñaki Williams, los goles de Navarro y Nico devolvieron la alegría en San Mamés.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-athletic-club-vs-real-betis-jornada-17-de-laliga-ea-sports-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:06:59.000Z",
+   "imagen": null,
+   "calor": 9.6,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T21:59:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Roberto López baila bajo la lluvia",
+   "resumen": "El delantero maño lideró la remontada del Eldense con dos goles y una asistencia. Incluso le anularon otro tanto. Álvaro Marín había adelantado al Fortuna",
+   "enlace": "https://as.com/futbol/segunda/roberto-lopez-baila-bajo-la-lluvia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T21:55:09.000Z",
+   "imagen": null,
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -21,18 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:46:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Athletic Club - Betis en directo: LaLiga EA Sports hoy, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/athletic-club-betis-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T21:45:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NZZQS2FY6NL5JI4XDOYV64PTI4.jpg?auth=cdec1b166525ebd1e34fbc4c9db7483b54497cc0fc0a2ab032178adf9a083f78",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -42,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:40:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OJ5YLI2SQ5AWDLIH4ZLCNWUGJU.jpeg?auth=d6fbfd5fad5f8e025343eb4337129651f1f8d26854df61c7b7164f553e906af0&smart=true&width=1100&height=619",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -52,61 +112,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T21:37:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/11/18/6afdc67cd58c0.webp",
-   "calor": 19.4,
+   "calor": 18.9,
    "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Chelsea busca la remontada ante un Aston Villa que juega con 10",
-   "resumen": "Para cerrar la jornada 16, Blues y Villanos se verán las caras en un duelo clave por la disputa para entrar en puestos de Champions.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879202/aston-villa-chelsea",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T21:35:14.000Z",
-   "imagen": null,
-   "calor": 13.9,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Anulan multa al Barcelona por caso Julián Álvarez",
-   "resumen": "El organismo consideró que \"la infracción leve\" del Barça al tener contactos con Julián ya había prescrito cuando se inició la apertura del procedimiento.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665544/barcelona-comite-apelacion-anula-multa-caso-julian-alvarez-atletico",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T21:32:51.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Mourinho ve 'mano negra' en derrotas",
-   "resumen": "El técnico del Real Madrid dijo estar convencido de que en las derrotas ante el Atlético y Betis su equipo sufrió \"mano negra\".",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17663294/real-madrid-mourinho-vinicius-banquillo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T21:32:51.000Z",
-   "imagen": null,
-   "calor": 21.8,
-   "medios": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona dejará otra vez el Camp Nou en 2027",
-   "resumen": "El Barcelona tiene previsto retomar las obras del Camp Nou en mayo de 2027 y volverá a mudarse al Estadi Olímpic a la espera de que su casa quede finalizada a inicios de 2028.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665086/barcelona-cierre-camp-nou-febrero-2028-obras",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T21:32:51.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Celta Fortuna 1 - 3 CD Eldense: resumen, goles y resultado",
-   "resumen": "Comenzó ganando el Celta Fortuna en Balaídos, pero en tan solo diez minutos el Eldense le dio la vuelta al marcador para acabar 2026 con siete puntos de ventaja sobre el descenso.",
-   "enlace": "https://as.com/futbol/segunda/celta-fortuna-cd-eldense-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T21:32:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I7GHPCVSMVLHNNFMFIB3LN2DWY.jpg?auth=874307fe559c2462921093b011c934dd9ac73d4e1add10b1c07b18872835a44d",
-   "calor": 11.3,
-   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -116,7 +123,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:24:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MFWHDP4TGJAWLKPRDUUV7ABWI4.jpg?auth=b59f40837d106cea5952abf6ae9c9c63fd1f763601a7d35c4f1256623be6f45e&smart=true&width=1920&height=1080",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -127,27 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T20:48:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVYGU4O7NZAEHJ7H3WQWPFMBYE.jpg?auth=3327377987e2574479e5adfe7583f4c8af1968c86bc1e5eec074c1cc54507e11",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "NFL: ¿Qué dejó la Semana 15 después de la jornada dominical?",
-   "resumen": "¿Cuáles fueron las lecciones más importantes que aprendieron los equipos de la liga en el décimo quinto fin de semana de la temporada 2026?",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17664731/nfl-conclusiones-partidos-jornada-dominical-semana-15",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T20:48:07.000Z",
-   "imagen": null,
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liga MX: calificaciones a los fichajes del Clausura 2027",
-   "resumen": "Atlas, Chivas, Toluca y Tigres destacan por sus movimientos de invierno. Estas son las calificaciones a las incorporaciones, salidas y cambios de técnico.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17664210/liga-mx-calificaciones-fichajes-bajas-clausura-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T20:39:50.000Z",
-   "imagen": null,
-   "calor": 5.4
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -157,17 +144,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T20:39:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NGRWO36V7ZCGXPFKBTN6STMTTE.jpg?auth=937e46e31710d020a9bca57314b38c51ced24fb78c188cc6920b248cf5550bd7&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
-   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T19:01:09.000Z",
-   "imagen": null,
-   "calor": 4.6
+   "deporte": "futbol",
+   "titulo": "“Los 31 trucos sucios que Argentina empleó ante Inglaterra”: el insólito informe de un diario inglés tras dejar escapar la semifinal en 6 minutos",
+   "resumen": "Inglaterra ganaba el partido del Mundial hasta el minuto 85, pero la Albiceleste lo revirtió con una ráfaga de goles. Los medios de ese país hicieron foco en las supuestas “artimañas” que desarrolló…",
+   "enlace": "https://www.infobae.com/deportes/2026/07/16/los-31-trucos-sucios-que-argentina-empleo-ante-inglaterra-el-insolito-informe-de-un-diario-ingles-tras-dejar-escapar-la-semifinal-en-6-minutos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T20:04:11.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/4TRULQ7UGNBYZJISABTU3HPELA.JPG?auth=2178fe2276c34d1966989b5d8b07c811df67a7ad99e4ab4ba7a43c28138f2017&smart=true&width=2460&height=1568",
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -177,7 +164,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T16:52:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -188,7 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:52:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
-   "calor": 9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -199,7 +186,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T15:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela-0764dfd9-focus-min0.09-0.49-400-300.jpg",
-   "calor": 6.4
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Premier League llama a la puerta de Carlos Corberán",
+   "resumen": "El Ipswich Town se interesa por el técnico valenciano tras la destitución de Gary O’Neil.",
+   "enlace": "https://as.com/futbol/internacional/la-premier-league-llama-a-la-puerta-de-carlos-corberan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T14:45:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
+   "calor": 15.4,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -209,7 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T11:42:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDR33H5R5RJ4NKGBXJNJEIY3LU.jpg?auth=13ff38543a857a89a1bc57c900056d143be7ba8ce0c18132b267c7ff854b52fe",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -219,7 +217,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T11:08:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -415,8 +413,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 17.5,
-   "medios": 5
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -508,29 +506,51 @@ window.DATOS = {
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
    "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
   }
  ],
  "cronicas": [
+  {
+   "id": "c-laliga-401882765",
+   "tipo": "cronica",
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2026-12-21T20:00Z",
+   "titulo": "El Athletic derrota 2-1 al Betis",
+   "entradilla": "El Athletic derrotó 2-1 al Betis el lunes 21 de diciembre en San Mamés, en partido de LaLiga.",
+   "parrafos": [
+    "Al minuto 10, un gol de Nelson Deossa abrió el marcador para el Betis (0-1). Al minuto 49, un gol de Robert Navarro puso el empate para el Athletic (1-1). Al minuto 66, un tiro libre de Nico Williams adelantó al Athletic (2-1).",
+    "Iñaki Williams vio la tarjeta roja al minuto 44 y dejó al Athletic con uno menos.",
+    "El Betis tuvo el 52% de la posesión y remató 11 veces (4 a puerta), frente a 18 remates (4 a puerta) del Athletic.",
+    "En la clasificación, el Athletic es 6º con 27 puntos, y el Betis es 4º con 31 puntos."
+   ],
+   "marcador": {
+    "visita": "Betis",
+    "vc": 1,
+    "local": "Athletic",
+    "lc": 2
+   },
+   "goles": [
+    {
+     "min": "10'",
+     "jugador": "Nelson Deossa",
+     "equipo": "Betis",
+     "tipo": ""
+    },
+    {
+     "min": "49'",
+     "jugador": "Robert Navarro",
+     "equipo": "Athletic",
+     "tipo": ""
+    },
+    {
+     "min": "66'",
+     "jugador": "Nico Williams",
+     "equipo": "Athletic",
+     "tipo": ""
+    }
+   ],
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910158",
    "tipo": "cronica",
@@ -1260,8 +1280,7 @@ window.DATOS = {
    "entradilla": "El Real Madrid derrotó 3-0 al Deportivo el domingo 20 de diciembre en Riazor, en partido de LaLiga.",
    "parrafos": [
     "Al minuto 20, un penalti transformado por Kylian Mbappé abrió el marcador para el Real Madrid (0-1). Al minuto 65, un gol de Kylian Mbappé amplió la ventaja del Real Madrid (0-2). Al minuto 78, un gol de Jude Bellingham aumentó la cuenta (0-3).",
-    "El Real Madrid tuvo el 56% de la posesión y remató 14 veces (6 a puerta), frente a 14 remates (7 a puerta) del Deportivo.",
-    "En la clasificación, el Real Madrid es 2º con 43 puntos, y el Deportivo es 13º con 19 puntos."
+    "El Real Madrid tuvo el 56% de la posesión y remató 14 veces (6 a puerta), frente a 14 remates (7 a puerta) del Deportivo."
    ],
    "marcador": {
     "visita": "Real Madrid",
@@ -1352,8 +1371,7 @@ window.DATOS = {
    "parrafos": [
     "Al minuto 59, un gol de Toni Martínez abrió el marcador para el Alavés (1-0). Al minuto 71, un cabezazo de Lucas Boyé amplió la ventaja del Alavés (2-0).",
     "El Elche tuvo el 58% de la posesión y remató 7 veces (2 a puerta), frente a 18 remates (7 a puerta) del Alavés.",
-    "Asistieron 15,773 espectadores.",
-    "En la clasificación, el Alavés es 9º con 24 puntos, y el Elche es 19º con 12 puntos."
+    "Asistieron 15,773 espectadores."
    ],
    "marcador": {
     "visita": "Elche",
@@ -1389,8 +1407,7 @@ window.DATOS = {
     "Al minuto 90+1, un penalti transformado por Enes Ünal abrió el marcador para el Getafe (1-0).",
     "Nacho Pérez vio la tarjeta roja al minuto 90+2 y dejó al Levante con uno menos.",
     "El Levante tuvo el 52% de la posesión y remató 5 veces (2 a puerta), frente a 16 remates (2 a puerta) del Getafe.",
-    "Asistieron 7,349 espectadores.",
-    "En la clasificación, el Getafe es 16º con 16 puntos, y el Levante es 18º con 13 puntos."
+    "Asistieron 7,349 espectadores."
    ],
    "marcador": {
     "visita": "Levante",
@@ -1419,8 +1436,7 @@ window.DATOS = {
    "parrafos": [
     "Al minuto 45+2, un gol de Marcos Llorente abrió el marcador para el Atlético (0-1). Al minuto 84, un gol de Dávid Hancko amplió la ventaja del Atlético (0-2).",
     "El Atlético tuvo el 59% de la posesión y remató 17 veces (6 a puerta), frente a 13 remates (3 a puerta) del Celta Vigo.",
-    "Asistieron 20,778 espectadores.",
-    "En la clasificación, el Atlético es 3º con 38 puntos, y el Celta Vigo es 17º con 14 puntos."
+    "Asistieron 20,778 espectadores."
    ],
    "marcador": {
     "visita": "Atlético",
@@ -1455,8 +1471,7 @@ window.DATOS = {
    "parrafos": [
     "Al minuto 3, un gol de Adrián Niño abrió el marcador para el Málaga (0-1). Al minuto 23, un autogol de Alfonso Herrero puso el empate para el Rayo (1-1). Al minuto 50, un gol de Adrià Pedrosa adelantó al Rayo (2-1).",
     "Al minuto 52, un gol de Jorge de Frutos amplió la ventaja del Rayo (3-1). Al minuto 82, un gol de Adrián Niño acortó distancias para el Málaga (3-2).",
-    "El Málaga tuvo el 52% de la posesión y remató 17 veces (4 a puerta), frente a 17 remates (8 a puerta) del Rayo.",
-    "En la clasificación, el Rayo es 11º con 21 puntos, y el Málaga es 20º con 5 puntos."
+    "El Málaga tuvo el 52% de la posesión y remató 17 veces (4 a puerta), frente a 17 remates (8 a puerta) del Rayo."
    ],
    "marcador": {
     "visita": "Málaga",
@@ -4737,56 +4752,6 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910107",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T00:30Z",
-   "titulo": "Los Celtics arrollan 134-103 a los Wizards",
-   "entradilla": "Los Celtics derrotaron 134-103 a los Wizards el lunes 14 de diciembre en el TD Garden.",
-   "parrafos": [
-    "Por los Celtics, Baylor Scheierman fue el máximo anotador con 25 puntos y 14 rebotes y Derrick White repartió 9 asistencias.",
-    "El primer cuarto marcó la diferencia: los Celtics lo ganaron 40-22.",
-    "En los Wizards, Anthony Davis fue el máximo anotador con 25 puntos y 13 rebotes y Trae Young repartió 6 asistencias.",
-    "Los Celtics quedan con récord de 18-8; los Wizards, con 9-17."
-   ],
-   "marcador": {
-    "visita": "Wizards",
-    "vc": 103,
-    "local": "Celtics",
-    "lc": 134
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Wizards",
-      22,
-      25,
-      29,
-      27,
-      103
-     ],
-     [
-      "Celtics",
-      40,
-      31,
-      33,
-      30,
-      134
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -4798,8 +4763,8 @@ window.DATOS = {
    "visita": "Betis",
    "lc": 2,
    "vc": 1,
-   "vivo": true,
-   "estado": "89'"
+   "estado": "Final",
+   "cid": "c-laliga-401882765"
   },
   {
    "deporte": "baloncesto",
@@ -5115,8 +5080,8 @@ window.DATOS = {
    "fecha": "2026-12-21T23:15:00Z",
    "local": "Toros del Este",
    "visita": "Gigantes del Cibao",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {
@@ -5125,8 +5090,8 @@ window.DATOS = {
    "fecha": "2026-12-21T23:15:00Z",
    "local": "Águilas Cibaeñas",
    "visita": "Leones del Escogido",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {
@@ -5340,11 +5305,11 @@ window.DATOS = {
       ],
       [
        "Betis",
-       16,
+       17,
        9,
        4,
-       3,
-       5,
+       4,
+       4,
        31
       ],
       [
@@ -5355,6 +5320,15 @@ window.DATOS = {
        4,
        9,
        29
+      ],
+      [
+       "Athletic",
+       17,
+       7,
+       6,
+       4,
+       10,
+       27
       ],
       [
        "Villarreal",
@@ -5373,15 +5347,6 @@ window.DATOS = {
        9,
        -9,
        25
-      ],
-      [
-       "Athletic",
-       16,
-       6,
-       6,
-       4,
-       9,
-       24
       ],
       [
        "Alavés",
@@ -7302,12 +7267,12 @@ window.DATOS = {
      [
       "Betis",
       "",
-      16,
-      28,
-      23,
-      5,
-      1.75,
-      1.4375,
+      17,
+      29,
+      25,
+      4,
+      1.7058823529411764,
+      1.4705882352941178,
       31
      ],
      [
@@ -7320,6 +7285,17 @@ window.DATOS = {
       1.8823529411764706,
       1.3529411764705883,
       29
+     ],
+     [
+      "Athletic",
+      "",
+      17,
+      28,
+      18,
+      10,
+      1.6470588235294117,
+      1.0588235294117647,
+      27
      ],
      [
       "Villarreal",
@@ -7342,17 +7318,6 @@ window.DATOS = {
       1.5555555555555556,
       2.0555555555555554,
       25
-     ],
-     [
-      "Athletic",
-      "",
-      16,
-      26,
-      17,
-      9,
-      1.625,
-      1.0625,
-      24
      ],
      [
       "Alavés",

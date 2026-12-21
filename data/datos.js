@@ -1,7 +1,78 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T17:53:36.184Z",
+ "actualizado": "2026-12-21T19:00:38.868Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Los 19 goles en 7 partidos que anotó Argentina para llegar a la final del Mundial 2026",
+   "resumen": "La Selección se impuso ante Argelia, Austria y Jordania en la fase de grupos. Luego, protagonizó llaves infartantes contra Cabo Verde, Egipto, Suiza e Inglaterra. El domingo 19 buscará la gloria ante…",
+   "enlace": "https://www.infobae.com/deportes/2026/07/18/los-19-goles-en-7-partidos-que-anoto-argentina-para-llegar-a-la-final-del-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T18:58:19.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/N4OKVHBR7JCWPM3LV5AZUPZGGM.JPG?auth=8f3e35a64d240e6aa6c77d47995bf2d9042d05634fba6cb59bb7c841bf07e4a2&smart=true&width=2080&height=1170",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Athletic Club - Betis en directo: LaLiga EA Sports hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/athletic-club-betis-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T18:56:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QN5AYTES3VDGNE42S2TKNXDSXI.jpg?auth=72d04d7e3d2802aed3dc3e0f35c65b99f0c74897a2e80be1c124610e01d1c069",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Celta Fortuna - CD Eldense, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "Sigue en directo el partido entre el Celta Fortuna y el Eldense correspondiente a la 19ª jornada de LaLiga Hypermotion que se juega hoy, lunes 21 de diciembre, a las 20:30 horas.",
+   "enlace": "https://as.com/futbol/segunda/celta-fortuna-cd-eldense-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T18:55:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZL66UIEITROARDK5A3OVW3DQKM.jpg?auth=4b2701e26470557f5663dbfbbe1849eb8437be6f54039cc0c8e2c8f50ad27e97",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Llorente: “Ganar la Champions en casa sería más especial que el Mundial”",
+   "resumen": "El jugador del Atlético se sincera en ‘El camino de Mario’. “Empecé a entrenarme por mi cuenta por 15 años. No jugaba nada en la cantera del Madrid”.",
+   "enlace": "https://as.com/futbol/primera/llorente-ganar-la-champions-en-casa-seria-mas-especial-que-el-mundial-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T18:50:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BSK6BUCJ7NPJ7GOJYHT4PILX3A.jpg?auth=970d2c890a523cc273b042d247e70b9f25fc2e2cf57f82d4cb34f7a34cfb2d4b",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La confesión de Llorente con la que muchos no darán crédito: el título que elegiría por encima de todos",
+   "resumen": "En una entrevista concedida a Mario Suárez, Marcos Llorente se sincera y desvela qué título elegiría por encima de todos los demás. Una confesión que sorprende al poner sobre la mesa algunos de los…",
+   "enlace": "https://as.com/futbol/videos/la-confesion-de-llorente-con-la-que-muchos-no-daran-credito-el-titulo-que-elegiria-por-encima-de-todos-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T18:39:43.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252017_183301_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Argentina hace historia: le dio vuelta el partido a Inglaterra, ganó 2-1 y jugará la final del Mundial por segunda vez consecutiva",
+   "resumen": "El campeón remontó un complicado encuentro en Atlanta con los goles de Enzo Fernández y Lautaro Martínez. El próximo domingo se enfrentará a España en Nueva Jersey",
+   "enlace": "https://www.infobae.com/deportes/2026/07/15/inglaterra-argentina-en-vivo-por-las-semifinales-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T18:09:50.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/JXBZGPQZGBDKJAJRULUTAMKNBQ.JPG?auth=05061ac12328df515d80fe1cbc9356e19b1ce18968403c5dd73d3a9ce0645a39&smart=true&width=5026&height=2827",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Indies Rojiblancos o como convertir la Sala Sol “en un pequeño Calderón”",
+   "resumen": "La segunda edición de Indies Rojiblancos, organizada por Los 50 bajo la batuta del mítico locutor de radio Julio Ruiz, se celebrará los 29 y 30 de diciembre.",
+   "enlace": "https://as.com/futbol/primera/indies-rojiblancos-o-como-convertir-la-sala-sol-en-un-pequeno-calderon-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T17:58:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SRFOVZBNXBAWRHXB2BUDGLIGDA.jpeg?auth=4cce5ad9cc9bc5ca6835c49f948f5732675f3a373e9fd53eb70ba0d583e0b80d",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Fue una leyenda del fútbol, jugó tres Mundiales y quedó sorprendido al conocer La Bombonera: “Nunca experimenté algo así”",
@@ -10,28 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T17:42:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3OV2TVZB2JDPZJHAXBOKMD6T4M.JPG?auth=b3e528624d8c140bb1cb22701c5575ce8909715570a965dffd5aa93859c4b2f5&smart=true&width=2770&height=1846",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Mourinho ve 'mano negra' en derrotas",
-   "resumen": "El técnico del Real Madrid dijo estar convencido de que en las derrotas ante el Atlético y Betis su equipo sufrió \"mano negra\".",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17663294/real-madrid-mourinho-vinicius-banquillo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T17:39:19.000Z",
-   "imagen": null,
-   "calor": 21.9,
-   "medios": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona dejará otra vez el Camp Nou en 2027",
-   "resumen": "El Barcelona tiene previsto retomar las obras del Camp Nou en mayo de 2027 y volverá a mudarse al Estadi Olímpic a la espera de que su casa quede finalizada a inicios de 2028.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665086/barcelona-cierre-camp-nou-febrero-2028-obras",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T17:39:19.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -41,7 +91,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T17:08:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BHCDVQ2NW5DFTEV57ML2PJLHF4.JPG?auth=b875c41f7b2206c37823ff56265672b35b8d8008fdd49d17d95084890c85b49d&smart=true&width=2300&height=1693",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +101,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T16:52:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 11,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -62,19 +112,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:52:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
-   "calor": 11,
+   "calor": 10.4,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Anulan multa al Barcelona por caso Julián Álvarez",
-   "resumen": "El organismo consideró que \"la infracción leve\" del Barça al tener contactos con Julián ya había prescrito cuando se inició la apertura del procedimiento.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665544/barcelona-comite-apelacion-anula-multa-caso-julian-alvarez-atletico",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T16:33:50.000Z",
-   "imagen": null,
-   "calor": 9.3,
-   "medios": 2
+   "titulo": "Monchi: “Sarabia era el traje perfecto para lo que queríamos”",
+   "resumen": "“Estamos construyendo los cimientos de algo que puede ser interesante”, augura el director general deportivo del Espanyol, que ya elabora listas de para el mercado de invierno.",
+   "enlace": "https://as.com/futbol/primera/monchi-sarabia-era-el-traje-perfecto-para-lo-que-queriamos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T16:43:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XTBA4KXHGBARVLHDGJ3Z6PH3SI.jpeg?auth=f2b9ba929db3dfcde16a9bcf5b6ef0e10d95c11ae66f98e1ea154be69dd87331",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -84,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:27:33.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251637_184059_still.0000001.jpg",
-   "calor": 10.8,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -95,17 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:23:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MFTTSZHCPVPLTDIT3R3R3UIARM.jpg?auth=6076c70de71cddc211019e77c408d011c7502d3ddfb5f0e8ec3f66715e6df8e9",
-   "calor": 6.7
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
-   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T16:08:15.000Z",
-   "imagen": null,
-   "calor": 5.1
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -115,27 +154,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:02:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/C7OXBMUIQRNIFLHL3VM4BHLIHE.jpg?auth=5168fd6f796addb6c2c5744ef0ee8480daa3f1df20bbfae4ff0591a1f1184b3d",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
-   "titulo": "¿Cómo pasó Bellingham de discutido a uno de los mejores jugadores del mundo?",
-   "resumen": "Bellingham trasladó su gran nivel del Mundial al Real Madrid y vive uno de los mejores momentos de su carrera, en gran parte gracias al trabajo y convencimiento de Mourinho.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17664930/real-madrid-jude-bellingham-mourinho-gran-momento",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T15:35:17.000Z",
-   "imagen": null,
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Barça, Bartomeu y un hermano de Messi, imputados por delito fiscal",
-   "resumen": "Según El Mundo, el Ministerio Público atribuye a la anterior directiva y a varios representantes, entre los que sitúa en una posición destacada a Rodrigo Messi, la comisión de un rosario de delitos…",
-   "enlace": "https://as.com/futbol/bartomeu-y-un-hermano-de-messi-imputados-por-un-delito-fiscal-f202612-n/",
+   "titulo": "El Barça y Bartomeu, imputados por delito fiscal",
+   "resumen": "Según El Mundo, el Ministerio Público atribuye a la anterior directiva y a varios representantes, la comisión de un rosario de delitos contra la Hacienda pública entre los ejercicios 2020 y 2021 por…",
+   "enlace": "https://as.com/futbol/el-barca-y-bartomeu-imputados-por-delito-fiscal-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-21T15:27:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EJ5SHTFX6NLQDGXFMQK7B2CD7M.jpg?auth=37d41f58a4bc2cc857f3c137401d70500e0c8c91348451a01cc9f1af2c760fa1",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -145,28 +174,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T15:12:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2R3CK5CIVZB45PLJF6SRMJWUUI.jpg?auth=e5ef17bd8a1b893ba4bf710bf45bc2d9ebcc36fc2f2e5f78342272238dd53866&smart=true&width=1920&height=1080",
-   "calor": 14.2,
+   "calor": 13.6,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así salió Endrick de Riazor tras jugar apenas 5′",
-   "resumen": "El brasileño jugó los últimos minutos del partido ante el Deportivo y, tras el pitido del colegiado, fue el primer jugador en marcharse del verde.",
-   "enlace": "https://as.com/futbol/videos/asi-fue-la-salida-de-endrick-del-cesped-de-riazor-directo-al-tunel-un-gesto-claro-y-dos-apoyos-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T14:56:46.000Z",
-   "imagen": "https://vdmedia.as.com/diarioas/imagenes/202612/21/1797864973_still.jpg",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Liga MX: calificaciones a los fichajes del Clausura 2027",
-   "resumen": "Atlas, Chivas, Toluca y Tigres destacan por sus movimientos de invierno. Estas son las calificaciones a las incorporaciones, salidas y cambios de técnico.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17664210/liga-mx-calificaciones-fichajes-bajas-clausura-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T14:55:59.000Z",
-   "imagen": null,
-   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -176,52 +185,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T14:45:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
-   "calor": 21.9,
-   "medios": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Atlético supera al Celta y sigue firme en el top 3 de LaLiga",
-   "resumen": "El equipo del Cholo logró el objetivo y sumó un triunfo importante.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17662066/atletico-de-madrid-vencio-celta-sigue-firme-laliga-espana",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T14:20:59.000Z",
-   "imagen": null,
-   "calor": 12.2,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal manda al Manchester United al fondo de la Premier League",
-   "resumen": "Los Red Devils mostraron una mejor cara, pero la derrota y el empate del Palace lo dejan como último lugar de la tabla.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17662035/arsenal-gano-un-partidazo-y-hundio-mas-a-manchester-united-en-la-premier-league",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T14:20:56.000Z",
-   "imagen": null,
-   "calor": 20.2,
-   "medios": 5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Con las uñas, Celtics vence a Pistons y sigue invicto en diciembre",
-   "resumen": "Boston mejoró su marca a 9-0 en diciembre --incluyendo el triunfo del título en la NBA Cup--, tras vencer en un gran duelo a Detroit.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910156/pistons-celtics",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T13:48:39.000Z",
-   "imagen": null,
-   "calor": 8,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Boston Celtics, imparable en la NBA; Booker, Wembanyama, Giannis y Adebayo sobresalieron",
-   "resumen": "El equipo de Joe Mazzulla sumó su noveno triunfo seguido y se ubica como el mejor de la Conferencia Este.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17664953/resumen-nba-domingo-boston-celtics-imparable-booker-wembanyama-giannis-adebayo-sobresalieron",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T13:46:41.000Z",
-   "imagen": null,
-   "calor": 7.9,
-   "medios": 2
+   "calor": 17.4,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -231,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T11:42:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDR33H5R5RJ4NKGBXJNJEIY3LU.jpg?auth=13ff38543a857a89a1bc57c900056d143be7ba8ce0c18132b267c7ff854b52fe",
-   "calor": 4.4
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -241,7 +206,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T11:08:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
-   "calor": 4.1
+   "calor": 3.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La decisión que tomó Chelsea con Garnacho de cara al próximo mercado de pases y su incierto futuro en la Premier League",
+   "resumen": "El entrenador español Xabi Alonso fue consultado sobre el irregular presente del atacante en Aston Villa",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-chelsea-con-garnacho-de-cara-al-proximo-mercado-de-pases-y-su-incierto-futuro-en-la-premier-league/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T10:55:14.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/X55SJ7YDMVDDRK5WBHITLEUF34.JPG?auth=1f4328a19a08fed49e143fdf84c013afc15afc92e770cdd6cd6895ca2314e474&smart=true&width=4055&height=2798",
+   "calor": 15.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -251,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:50:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7LDVB2Y5YJATLLM5R3UQM3LSHU.png?auth=accc76ca2f407a0f68a170424f477e38e71024bb51f8e29531a90938c16328d4",
-   "calor": 6.5,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -262,7 +238,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:44:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AIKR4RDHENF63C3JAEREUCPQTA.jpg?auth=019cbdc339e2b8b8a91775ede8d6130b41437a78a0f0ea98a2c7fef93c9cb2cc",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +248,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:19:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251732_070658_still.0000001.jpg",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -282,7 +258,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:04:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/36HZLS24CRONJCBGLMR4YGM52E.jpg?auth=c4c95a630d735f3e00d58bf90af9fb57c7e692621c9e80dac031644b474f0f1e",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -438,8 +414,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 17.5,
-   "medios": 5
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -463,6 +439,16 @@ window.DATOS = {
    "medios": 2
   },
   {
+   "deporte": "baloncesto",
+   "titulo": "El Madrid abre una sima",
+   "resumen": "El líder suma en Zaragoza su 13ª victoria sin fallo en la Liga Endesa y aventaja en cuatro triunfos al Valencia y en cinco al Barça. Tavares es decisivo el día que iguala a Carroll.",
+   "enlace": "https://as.com/baloncesto/el-madrid-abre-una-sima-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T20:37:49.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
+   "calor": 1.5
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Lidom: De los Santos pega jonrón y los Gigantes viven",
    "resumen": "Deyvison De los Santos conectó un jonrón de tres carreras en el primer episodio y los Gigantes derrotaron 7-1 a los Toros del Este la tarde-noche de este domingo en el estadio Julián Javier. Así…",
@@ -471,6 +457,16 @@ window.DATOS = {
    "fecha": "2026-12-20T20:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-de-los-santos-pega-jonron-y-los-gigantes-viven-b9603986-focus-0.09-0.39-400-300.jpg",
    "calor": 3.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen y resultado del Bilbao - Barcelona: Liga Endesa 2026-27",
+   "resumen": "El Barça pierde, esta vez en ACB, ante un bravísimo Bilbao. Los azulgranas protagonizan su enésimo mal final. Sekulic, más cuestionado que nunca.",
+   "enlace": "https://as.com/baloncesto/acb/bilbao-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-20T19:53:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -504,26 +500,6 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
-   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
-   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
-   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-20T07:00:28.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
    "titulo": "Continental Fight League: Rohan “El Rayo” Polanco noquea a Lugo",
    "resumen": "El púgil dominicano Rohan “El Rayo” Polanco ofreció una contundente demostración ante su público al derrotar por nocaut en el cuarto asalto al mexicano Jorge “Jorgito” Lugo , en el combate estelar de…",
    "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo/3754499",
@@ -550,46 +526,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Los detalles del primer Boca-River en un Párense de Manos: Renzo Pantich-Joaco López, y las comparaciones con Ponzio y Enner Valencia",
-   "resumen": "El periodista correntino y el streamer xeneize protagonizaron el pesaje, en el que cada declaración tuvo peso futbolístico",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/los-detalles-del-primer-boca-river-en-un-parense-de-manos-renzo-pantich-joaco-lopez-y-las-comparaciones-con-ponzio-y-enner-valencia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T16:08:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/IMBNRX6UOJFD3K7LO2C2WDAC6Y.png?auth=955c4334bc013e94874bed17a69da47529ad38e81e3fef67bb37714854097948&smart=true&width=2752&height=1536",
-   "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Vecchio anticipó que va por el nocaut y Sarmiento respondió que levantará el cinturón en Párense de Manos IV: \"Siempre ganador\"",
-   "resumen": "Con más de 16 kilos de diferencia en la balanza, los ex futbolistas dejaron el pesaje oficial con risas y gestos de camaradería, aunque cada uno ya tiene clara su estrategia para el combate pactado a…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/18/vecchio-anticipo-que-va-por-el-nocaut-y-sarmiento-respondio-que-levantara-el-cinturon-en-parense-de-manos-iv-siempre-ganador/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-18T16:07:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/PVAYJXBCZJH6VGLQLXLOXOAJFY.png?auth=44315666a8fa9af2fa52881a2a0d7f67690bf4fd4d19c684781f401d37fc2d2f&smart=true&width=2752&height=1536",
    "calor": -4.5
   }
  ],

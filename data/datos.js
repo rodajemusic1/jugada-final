@@ -1,7 +1,101 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T09:15:49.747Z",
+ "actualizado": "2026-12-21T11:02:30.678Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T11:00:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNCZCK52IJDKDBYZ2JYMZEYGDM.jpeg?auth=d4a806a514f27350ef4d126915ad176f9a3f1b256b283a92de5e3ee7da512525",
+   "calor": 15.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La decisión que tomó Chelsea con Garnacho de cara al próximo mercado de pases y su incierto futuro en la Premier League",
+   "resumen": "El entrenador español Xabi Alonso fue consultado sobre el irregular presente del atacante en Aston Villa",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-chelsea-con-garnacho-de-cara-al-proximo-mercado-de-pases-y-su-incierto-futuro-en-la-premier-league/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T10:55:14.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/X55SJ7YDMVDDRK5WBHITLEUF34.JPG?auth=1f4328a19a08fed49e143fdf84c013afc15afc92e770cdd6cd6895ca2314e474&smart=true&width=4055&height=2798",
+   "calor": 23.4,
+   "medios": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La predicción de Edu Aguirre que dejó ‘helado’ al plató de El Chiringuito al completo: el culé no va a dar crédito",
+   "resumen": "El periodista de El Chiringuito dejó esta predicción sobre Mbappé, Raphinha y el Pichichi. Nadie podía creer lo que estaba diciendo.",
+   "enlace": "https://as.com/futbol/videos/la-prediccion-de-edu-aguirre-que-dejo-helado-al-plato-de-el-chiringuito-al-completo-el-cule-no-va-a-dar-credito-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T10:53:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ENBKLC5L4BCVRKJEL53X36O7YI.png?auth=1f491cde1012797bc7e6e273d65005559963f02ee7e0bab613ae60fdc370af63",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Apelación retira la multa al Barça por Julián Álvarez",
+   "resumen": "El comité ha estimado el recurso del club azulgrana, que no deberá pagar los 602 euros de sanción que se le impusieron tras la denuncia del Atlético.",
+   "enlace": "https://as.com/futbol/primera/apelacion-retira-la-multa-al-barca-por-julian-alvarez-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T10:50:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MSJEW4H7UVJCZMK64X5IVPVXCA.jpg?auth=06ec4088a7f02d89a60b07faa509009528109dca67a03a74e234549f74059360",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Emery lo ‘clava’ con Jackson",
+   "resumen": "Apostó hasta el último día en fichar al delantero y el tiempo le ha dado la razón. Es el máximo goleador del Aston Villa y apunta a disputarle la Bota de Oro a Haaland.",
+   "enlace": "https://as.com/futbol/internacional/emery-lo-clava-con-jackson-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T10:48:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWWKHCV4N5PGXDMOXFNP2E4NUQ.jpg?auth=d4e4360c69a562562cea0fa80d92af9d2498892f07713e6e75b418289d889bac",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pasillo de leyendas, operación despiste de Messi y el termómetro en las tribunas: lo que no se vio de la despedida de Tevez en La Bombonera",
+   "resumen": "Del emotivo gesto y recuerdo al Loco Banderita, el campeón con Boca Juniors que lo vivió como un hincha más en la platea y el tenso termómetro de la tribuna. Las perlitas del homenaje al Apache",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/pasillo-de-leyendas-operacion-despiste-de-messi-y-el-termometro-en-las-tribunas-lo-que-no-se-vio-de-la-despedida-de-tevez-en-la-bombonera/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T10:28:40.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QJMQ25S2XNHPPHK7WMGN52YK3Y.JPG?auth=0fcd94f9077e4a6eff2ec2bb91799b13af90287fd96160406d0a9dde08c672de&smart=true&width=1920&height=1080",
+   "calor": 15.2,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La íntima charla entre Tevez y Messi en el vestuario de la Bombonera: la respuesta de Leo sobre dónde podría vivir tras su retiro que causó furor",
+   "resumen": "Antes de salir a la cancha para el partido despedida del Apache, ambos protagonistas tuvieron un distendido diálogo",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-intima-charla-entre-tevez-y-messi-en-el-vestuario-de-la-bombonera-la-respuesta-de-leo-sobre-donde-podria-vivir-tras-su-retiro-que-causo-furor/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T10:22:26.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7IIQ4IFFARGCJJWXRRDEO2X2FU.jpg?auth=26f1744b1d0f64b3bb440d34b8a2d7897e83b3daf06674b7eab3fbeb0c968353&smart=true&width=1920&height=1080",
+   "calor": 15.2,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Remiro y Aihen arrancarán 2027 libres para negociar su futuro",
+   "resumen": "El portero de Cascante y el lateral de Etxauri llegan al partido frente a Osasuna sin ningún acuerdo firmado para prolongar sus contratos con la Real.",
+   "enlace": "https://as.com/futbol/primera/remiro-y-aihen-arrancaran-2027-libres-para-negociar-su-futuro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T09:16:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QHU2OHJ3PFJ6ZN3YYVKLIJIJH4.jpg?auth=54eabb650e58799aee7f1dc1d8137e42e2c15fa1f09275d4558be7c73523e8d8",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aniversario ruinoso de Marcao: un año sin jugar un partido oficial",
+   "resumen": "El central brasileño es ahora mismo el jugador mejor pagado de la plantilla y acumula 365 días sin ponerse la camiseta por su paupérrimo físico.",
+   "enlace": "https://as.com/futbol/aniversario-ruinoso-de-marcao-un-ano-sin-jugar-un-partido-oficial-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T08:56:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KVFV7GNWW5NWPGWGZFEJT3LCWA.jpg?auth=728fabd0f4523c8bb131e3d449a385265898e3290191e33b44ee46801a1327c5",
+   "calor": 6.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Hasta Casillas clama con el United",
@@ -10,27 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T08:36:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JWDIASDCZ76FCKFKAJIZFYDPOA.jpg?auth=b24bd3d06f65aafb974172e1aca85dff9667f64d3318135528dc0fc48c828737",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T08:30:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNCZCK52IJDKDBYZ2JYMZEYGDM.jpeg?auth=d4a806a514f27350ef4d126915ad176f9a3f1b256b283a92de5e3ee7da512525",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Imposible quitarle el balón: lo de Neymar regateándose a todo el mundo es hipnótico",
-   "resumen": "Neymar volvió a demostrar que su calidad sigue intacta a pesar del paso del tiempo. Lo que hace en este vídeo jugando al fútbol sala es tremendo.",
-   "enlace": "https://as.com/futbol/videos/imposible-quitarle-el-balon-lo-de-neymar-regateandose-a-todo-el-mundo-es-hipnotico-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T08:22:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2YKTCROTZHFZIYBQMGORVDOLA.png?auth=cbaabf620586f5036b3f62481ff06a32b22e271125ee1f32ac8ddffc6574344b",
-   "calor": 7.1
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -40,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T08:18:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251677_224007_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -50,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:57:33.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251508_230327_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +134,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:50:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7LDVB2Y5YJATLLM5R3UQM3LSHU.png?auth=accc76ca2f407a0f68a170424f477e38e71024bb51f8e29531a90938c16328d4",
-   "calor": 6.8
+   "calor": 9.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -70,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:27:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GJI2TMSH4BGOXJPU75YNNU4XQM.jpg?auth=8e87161b7a0044601c5f350131fd4d4f0729062fb21763734b2a5acddf3af6a4",
-   "calor": 6.6
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -80,7 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:24:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O6MPC3CO6VPMBBSVZARCB2IU3E.jpg?auth=3a72e44f7531908a278f2ca2de4482fd8cfc8d20637784200e2230f8a49f695a",
-   "calor": 6.6
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -90,7 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:56:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CBXQ4WFOIRMNHPCZOP3ILIBU5U.jpg?auth=b6ef5a0d870965d7236daa11c3de8eb6048de2619a2221d71d228b93fc08f4ed",
-   "calor": 6.3
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -100,17 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:44:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AIKR4RDHENF63C3JAEREUCPQTA.jpg?auth=019cbdc339e2b8b8a91775ede8d6130b41437a78a0f0ea98a2c7fef93c9cb2cc",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cuatro generaciones detrás de un mismo ídolo en la despedida de Tevez: “Un pibe de barrio puede lograr sus sueños”",
-   "resumen": "Una invitación inesperada, un viaje a la Bombonera y cuatro hombres nacidos en décadas diferentes. La noche en que Carlitos dijo adiós como punto de encuentro entre el fútbol, la memoria familiar y la…",
-   "enlace": "https://www.infobae.com/generacion-silver/2026/12/21/cuatro-generaciones-detras-de-un-mismo-idolo-en-la-despedida-de-tevez-un-pibe-de-barrio-puede-lograr-sus-suenos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T06:42:35.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/4Z6543OD6JHSNNFREWA7PCR2UQ.jpg?auth=48bbab8602274682602af2cd59819b6c598e63b06b1a0e56f359719e6033df74&smart=true&width=1920&height=1080",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -120,17 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:19:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251732_070658_still.0000001.jpg",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En busca del mejor Mbappé",
-   "resumen": "El francés, con 25 goles en 24 partidos, proyecta su mejor promedio goleador de siempre. El reto es mantener el ritmo; el curso pasado hizo 27 hasta fin de año y sólo 15 después...",
-   "enlace": "https://as.com/futbol/primera/en-busca-del-mejor-mbappe-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T06:15:40.000Z",
-   "imagen": null,
-   "calor": 4.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -140,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:04:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/36HZLS24CRONJCBGLMR4YGM52E.jpg?auth=c4c95a630d735f3e00d58bf90af9fb57c7e692621c9e80dac031644b474f0f1e",
-   "calor": 5.9
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -150,17 +205,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T05:48:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251731_070654_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 4.9
   },
   {
-   "deporte": "futbol",
-   "titulo": "La actuación de Colapinto en la despedida de Tevez: del abrazo con Messi y la chance fallida al gol que le cedió a Carlitos",
-   "resumen": "El piloto argentino de Fórmula 1 fue una de las principales atracciones. En el campo de juego no desentonó: tuvo su oportunidad para marcar y fue clave en el último tanto del partido",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-actuacion-de-colapinto-en-la-despedida-de-tevez-del-abrazo-con-messi-y-la-chance-fallida-al-gol-que-le-cedio-a-carlitos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T02:09:47.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/TOA7NDHQI5AERLF55XHXYURDKQ.jfif?auth=66c84a367cf95e4a2c515a26d6a89ce5d07f189c66580c8d2125d83fc74c8e75&smart=true&width=3126&height=1781",
-   "calor": 7.9,
+   "deporte": "beisbol",
+   "titulo": "MLB: El experimento de los Cubs sin dirigente",
+   "resumen": "\"Un hombre con una idea nueva es un loco hasta que la idea triunfa\" Mark Twain “ Si bien es cierto que no son iguales dos juegos de béisbol, para el Licey dar un golpe de efecto debe recurrir a la…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/21/mlb-el-experimento-de-los-cubs-sin-dirigente/3754978",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-21T05:20:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/21/mlb-el-experimento-de-los-cubs-sin-dirigente-195080a6-focus-0.06-0.39-400-300.png",
+   "calor": 6.6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Con las uñas, Celtics vence a Pistons y sigue invicto en diciembre",
+   "resumen": "Boston mejoró su marca a 9-0 en diciembre --incluyendo el triunfo del título en la NBA Cup--, tras vencer en un gran duelo a Detroit.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910156/pistons-celtics",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T04:47:18.000Z",
+   "imagen": null,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -171,7 +236,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:58:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2887c77ad2c.jpeg",
-   "calor": 9.9,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -182,7 +247,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:47:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2885024cfcf.jpeg",
-   "calor": 9.8,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -193,28 +258,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:24:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El show de Messi en la despedida de Tevez: tres golazos, dos asistencias y una definición fantástica ante una leyenda de Boca",
-   "resumen": "El goleador histórico de la selección argentina tuvo una actuación espectacular en la fiesta del Apache en La Bombonera",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/el-show-de-messi-en-la-despedida-de-tevez-tres-golazos-dos-asistencias-y-una-definicion-fantastica-ante-una-leyenda-de-boca/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T01:15:33.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YNRC5XNML5DZ7ADLKD664JA4GE.JPG?auth=828f741454b71c8f867bc7cd5c45856c1cf5b4f1d946e3760a4586a928ccc1de&smart=true&width=4066&height=2626",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El particular homenaje de Tevez a Diego Maradona durante su partido de despedida: los goles que marcó con una camiseta icónica",
-   "resumen": "El Apache detuvo el encuentro en La Bombonera para recordar al astro argentino con un atuendo especial",
-   "enlace": "https://www.infobae.com/deportes/2026/12/20/el-particular-homenaje-de-tevez-a-diego-maradona-durante-su-partido-de-despedida-los-goles-que-marco-con-una-camiseta-iconica/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T01:05:58.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/R3AF22KS65EMFBCSHZH4K5VSIY.JPG?auth=f829efce565d78a2c82cd248ada9cf2e7e3e5729fc7e298a10eee1f069c0e074&smart=true&width=1967&height=1360",
-   "calor": 3.4
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -224,7 +268,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio-90159ec2-focus-min0.13-0.49-400-300.jpg",
-   "calor": 9.4,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -235,18 +279,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/valor-desempeno-y-ronny-simon-debate-que-no-aclara-ni-arjona-779e1756-focus-0-0-400-300.jpg",
-   "calor": 3.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tevez se despide con show de Messi",
-   "resumen": "El Apache vivió una noche inolvidable en la Bombonera rodeado de ilustres de la talla de Buffon o Giggs. El de Inter Miami hizo tres goles.",
-   "enlace": "https://as.com/futbol/internacional/tevez-se-despide-con-show-de-messi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T00:57:35.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251729_065341_still.0000001.jpg",
-   "calor": 7.3,
-   "medios": 2
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -256,18 +289,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T00:44:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2875f75b88e.r_d.286-344-0.jpeg",
-   "calor": 9.2,
+   "calor": 8.3,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Saúl: “A muerte con Simeone y hasta que él decida”",
-   "resumen": "“Pensaba que era positivo porque podía jugar en cualquier parte, pero cuando volvía a ser regular, uno dejó de disfrutar y de ser quien era. En ese proceso yo me perdí”, afirma en RNE.",
-   "enlace": "https://as.com/futbol/primera/saul-a-muerte-con-simeone-y-hasta-que-el-decida-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T00:38:25.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251721_063250_still.0000001.jpg",
-   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -277,7 +300,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T23:21:22.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHJGM2RP2NC6TJ7L2VL7R5HXYE.JPG?auth=eb54dfea068b2503c56fcf34c9d3c792744d39929ee08701815996548935bb64&smart=true&width=4996&height=3331",
-   "calor": 2.5
+   "calor": 1.7
   },
   {
    "deporte": "beisbol",
@@ -287,7 +310,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T23:15:54.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2862858d591.jpeg",
-   "calor": 2.5
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -297,7 +320,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T22:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/el-duro-castigo-de-la-nba-a-los-bucks-por-eludir-el-tope-salarial-3b3546d5-focus-0-0-400-300.jpg",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -308,7 +331,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T21:31:39.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b284860035d0.jpeg",
-   "calor": 11.6,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -319,7 +342,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T21:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/mlb-propone-draft-internacional-a-los-18-anos-con-us200-millones-ac3be841-focus-0-0-400-300.jpg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -329,7 +352,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T21:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-licey-asegura-boleto-al-round-robin-estrellas-quedan-primero-452a872d-focus-0.26-0.26-400-300.jpg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -340,8 +363,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -361,8 +384,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T20:49:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UPCZHGU3ZJE7RLLGHVE4A7ECQM.JPG?auth=b8f50ded53ad678710d5df9e44c79a5ca1018cde33ade4d6ca9ed6862c1d69cf&smart=true&width=1959&height=1338",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -437,16 +460,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Barça se empadrona en el abismo",
-   "resumen": "El Bilbao Basket impone su fortaleza mental en otro día memorable y deja a Sekulic más cerca del adiós. Final agónico para los locales.",
-   "enlace": "https://as.com/baloncesto/el-barca-vive-en-el-abismo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T19:17:09.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251646_193417_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "futbol",
    "titulo": "El Man United ocupa el último lugar de la Premier League tras perder contra el líder Arsenal",
    "resumen": "El Manchester United cayó al último puesto de la Premier League tras perder 3-2 ante el líder Arsenal el domingo.",
@@ -454,8 +467,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T19:02:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b28260ab0477.jpeg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "boxeo",
@@ -478,17 +491,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Premier League: Manchester United pierde ante Arsenal y es colista",
-   "resumen": "El Manchester United del entrenador argentino Mauricio Pochettino perdió 3-2 en casa del líder Arsenal este domingo en la 16ª jornada y quedó colista de la Premier League justo en vísperas de la…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/20/premier-league-manchester-united-pierde-ante-arsenal-y-es-colista/3754833",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T17:11:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/20/premier-league-manchester-united-pierde-ante-arsenal-y-es-colista-c70f4514-focus-0.53-0.33-400-300.jpg",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "beisbol",
    "titulo": "La MLB ve insostenible actual sistema internacional de firmas",
    "resumen": "Grandes Ligas ( MLB ) defendió la visión económica y laboral de la oficina del comisionado frente a la Asociación de Jugadores ( MLBPA ), asegurando que la liga ha planteado un modelo de competencia…",
@@ -499,14 +501,24 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Bruce Meyer garantiza que no habrá tope salarial en la MLB",
-   "resumen": "En medio del paro patronal en MLB que se mantiene activo desde el miércoles 2 de este mes, Bruce Meyer , director ejecutivo interino del Sindicato de Peloteros de las Grandes Ligas (MLBPA en inglés)…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/bruce-meyer-garantiza-que-no-habra-tope-salarial-en-la-mlb/3754733",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T13:37:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/20/bruce-meyer-afrima-que-no-habra-tope-salarial-en-la-mlb-765d7a79-focus-min0.41-0.34-400-300.jpg",
-   "calor": 1.5
+   "deporte": "boxeo",
+   "titulo": "Haney arrebata faja a Paro; busca al ganador de Ryan-Teófimo",
+   "resumen": "Devin Haney dijo estar listo para enfrentar a Ryan García o Teofimo López por los 4 cinturones welter tras derrotar a Liam Paro y unificar las fajas OMB y FIB.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17660650/devin-haney-vs-liam-para-resultado-ryan-garcia-teofimo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-20T07:00:28.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Haney vence a Paro y unifica cinturones welter, así lo vivimos",
+   "resumen": "Devin Haney derrotó unánime a Liam Paro para unificar los cinturones welter OMB y FIB. Su agenda continuará contra el vencedor de Ryan García vs Teófimo López.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17659871/haney-vs-liam-paro-en-vivo-resultados-minuto-a-minuto",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-20T07:00:28.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -526,8 +538,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": 3.5,
-   "medios": 3
+   "calor": -0.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -538,6 +550,26 @@ window.DATOS = {
    "fecha": "2026-12-19T01:17:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
    "calor": -4.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores de Mayweather exigen claridad financiera",
+   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
   },
   {
    "deporte": "boxeo",

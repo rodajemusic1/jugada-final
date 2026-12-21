@@ -1,37 +1,153 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T20:54:49.188Z",
+ "actualizado": "2026-12-21T21:52:45.240Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Athletic Club - Betis en directo: LaLiga EA Sports hoy, en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/athletic-club-betis-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T20:51:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DMSPUITAUBM6VFV3D6K2NWMME4.jpg?auth=4d0e43d3ac294ee4f8ea8a87f871cc22e3a5fe3d2ddc8e897e6232acfa2a2254",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Celta Fortuna - CD Eldense, en directo: LaLiga Hypermotion, hoy en vivo",
-   "resumen": "Sigue en directo el partido entre el Celta Fortuna y el Eldense correspondiente a la 19ª jornada de LaLiga Hypermotion que se juega hoy, lunes 21 de diciembre, a las 20:30 horas.",
-   "enlace": "https://as.com/futbol/segunda/celta-fortuna-cd-eldense-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T20:50:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSIGDYXE3ZPTDJZV2JOY55G7TQ.jpg?auth=b3702ac16425eb3bc319c25c6190b1037602fe8e17deea2b6f0e414a988d4be0",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "Chelsea - Aston Villa, en directo: Premier League, hoy en vivo",
    "resumen": "Sigue el Chelsea vs Aston Villa, partido de la jornada 16 de la Premier League, en vivo y en directo a través de AS.com.",
    "enlace": "https://as.com/futbol/internacional/chelsea-aston-villa-en-directo-premier-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-21T20:49:57.000Z",
+   "fecha": "2026-12-21T21:46:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LZZQLXCO6FLFPGBUMEI4ZVISS4.jpg?auth=4cc8a88c746046bf197abf3bb24659a981e92b088e31891499077c67931a9bab",
-   "calor": 19.5,
+   "calor": 23.4,
+   "medios": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En video: Julián Quiñones anotó 17 goles en un solo partido en Colombia, esta es la historia",
+   "resumen": "El nacido en Magüí Payán y nacionalizado mexicano, se formó hasta los 13 años en escuelas colombianas de fútbol",
+   "enlace": "https://www.infobae.com/colombia/deportes/2026/06/12/en-video-julian-quinones-anoto-17-goles-en-un-solo-partido-en-colombia-esta-es-la-historia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T21:46:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Athletic Club - Betis en directo: LaLiga EA Sports hoy, en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/athletic-club-betis-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T21:45:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NZZQS2FY6NL5JI4XDOYV64PTI4.jpg?auth=cdec1b166525ebd1e34fbc4c9db7483b54497cc0fc0a2ab032178adf9a083f78",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los asesinatos por los que dos barras recibieron dos de las condenas más altas en la historia del fútbol argentino",
+   "resumen": "El crimen de Pablo Zapata, a quien confundieron con un barra de Sarmiento, y el de Jonathan Borda, en medio de la interna de la barra de Lanús, tuvieron justicia",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/los-asesinatos-por-los-que-dos-barras-recibieron-dos-de-las-condenas-mas-altas-en-la-historia-del-futbol-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T21:40:55.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OJ5YLI2SQ5AWDLIH4ZLCNWUGJU.jpeg?auth=d6fbfd5fad5f8e025343eb4337129651f1f8d26854df61c7b7164f553e906af0&smart=true&width=1100&height=619",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Manchester United, ante un mercado crucial para su salvación",
+   "resumen": "La derrota el domingo en la cancha del Arsenal por 3-2 llevó al United a ser el colista de la Premier League, una situación insólita para el club que comparte el récord de 20 títulos de campeón.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261221/manchester-united-mercado-crucial-salvacion_934570.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-21T21:37:28.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/11/18/6afdc67cd58c0.webp",
+   "calor": 19.4,
    "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Chelsea busca la remontada ante un Aston Villa que juega con 10",
+   "resumen": "Para cerrar la jornada 16, Blues y Villanos se verán las caras en un duelo clave por la disputa para entrar en puestos de Champions.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879202/aston-villa-chelsea",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T21:35:14.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Anulan multa al Barcelona por caso Julián Álvarez",
+   "resumen": "El organismo consideró que \"la infracción leve\" del Barça al tener contactos con Julián ya había prescrito cuando se inició la apertura del procedimiento.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665544/barcelona-comite-apelacion-anula-multa-caso-julian-alvarez-atletico",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T21:32:51.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid: Mourinho ve 'mano negra' en derrotas",
+   "resumen": "El técnico del Real Madrid dijo estar convencido de que en las derrotas ante el Atlético y Betis su equipo sufrió \"mano negra\".",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17663294/real-madrid-mourinho-vinicius-banquillo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T21:32:51.000Z",
+   "imagen": null,
+   "calor": 21.8,
+   "medios": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona dejará otra vez el Camp Nou en 2027",
+   "resumen": "El Barcelona tiene previsto retomar las obras del Camp Nou en mayo de 2027 y volverá a mudarse al Estadi Olímpic a la espera de que su casa quede finalizada a inicios de 2028.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665086/barcelona-cierre-camp-nou-febrero-2028-obras",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T21:32:51.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Celta Fortuna 1 - 3 CD Eldense: resumen, goles y resultado",
+   "resumen": "Comenzó ganando el Celta Fortuna en Balaídos, pero en tan solo diez minutos el Eldense le dio la vuelta al marcador para acabar 2026 con siete puntos de ventaja sobre el descenso.",
+   "enlace": "https://as.com/futbol/segunda/celta-fortuna-cd-eldense-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T21:32:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I7GHPCVSMVLHNNFMFIB3LN2DWY.jpg?auth=874307fe559c2462921093b011c934dd9ac73d4e1add10b1c07b18872835a44d",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así fue la preparación de Julián Quiñones para la Copa del Mundo 2026 que lo llevó a anotar el primer gol para México",
+   "resumen": "César Valencia, entrenador de fútbol que acercó a Julián Quiñones a Tigres de México, confesó desde cuándo se preparó Quiñones para el Mundial de México, Estados Unidos y Canadá",
+   "enlace": "https://www.infobae.com/colombia/deportes/2026/06/12/asi-fue-la-preparacion-de-julian-quinones-para-la-copa-del-mundo-2026-que-lo-llevo-a-anotar-el-primer-gol-para-mexico/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T21:24:20.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MFWHDP4TGJAWLKPRDUUV7ABWI4.jpg?auth=b59f40837d106cea5952abf6ae9c9c63fd1f763601a7d35c4f1256623be6f45e&smart=true&width=1920&height=1080",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sorpresón con el ‘Spanish Arouca’",
+   "resumen": "Siete futbolistas españoles vertebran la plantilla del conjunto luso, quinto equipo de las siete grandes ligas que más goles evita y en pleno desafío por firmar su mejor primera vuelta histórica.",
+   "enlace": "https://as.com/futbol/internacional/sorpreson-con-el-spanish-arouca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T20:48:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVYGU4O7NZAEHJ7H3WQWPFMBYE.jpg?auth=3327377987e2574479e5adfe7583f4c8af1968c86bc1e5eec074c1cc54507e11",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "NFL: ¿Qué dejó la Semana 15 después de la jornada dominical?",
+   "resumen": "¿Cuáles fueron las lecciones más importantes que aprendieron los equipos de la liga en el décimo quinto fin de semana de la temporada 2026?",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17664731/nfl-conclusiones-partidos-jornada-dominical-semana-15",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T20:48:07.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Liga MX: calificaciones a los fichajes del Clausura 2027",
+   "resumen": "Atlas, Chivas, Toluca y Tigres destacan por sus movimientos de invierno. Estas son las calificaciones a las incorporaciones, salidas y cambios de técnico.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17664210/liga-mx-calificaciones-fichajes-bajas-clausura-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T20:39:50.000Z",
+   "imagen": null,
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -41,119 +157,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T20:39:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NGRWO36V7ZCGXPFKBTN6STMTTE.jpg?auth=937e46e31710d020a9bca57314b38c51ced24fb78c188cc6920b248cf5550bd7&smart=true&width=1920&height=1080",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
-   "deporte": "futbol",
-   "titulo": "El último invento de Llorente con el que van a alucinar: tienen que verlo",
-   "resumen": "En una entrevista concedida a Mario Suárez, Marcos Llorente apareció con este instrumento que no ha tardado en llamar la atención de muchos.",
-   "enlace": "https://as.com/futbol/videos/el-ultimo-invento-de-llorente-con-el-que-van-a-alucinar-tienen-que-verlo-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T20:37:38.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252047_203435_still.0000001.jpg",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Los 31 trucos sucios que Argentina empleó ante Inglaterra”: el insólito informe de un diario inglés tras dejar escapar la semifinal en 6 minutos",
-   "resumen": "Inglaterra ganaba el partido del Mundial hasta el minuto 85, pero la Albiceleste lo revirtió con una ráfaga de goles. Los medios de ese país hicieron foco en las supuestas “artimañas” que desarrolló…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/16/los-31-trucos-sucios-que-argentina-empleo-ante-inglaterra-el-insolito-informe-de-un-diario-ingles-tras-dejar-escapar-la-semifinal-en-6-minutos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T20:04:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/4TRULQ7UGNBYZJISABTU3HPELA.JPG?auth=2178fe2276c34d1966989b5d8b07c811df67a7ad99e4ab4ba7a43c28138f2017&smart=true&width=2460&height=1568",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En uno de los partidos con más goles en la historia de los Mundiales, Inglaterra venció 6-4 a Francia y se quedó con el tercer puesto",
-   "resumen": "Los británicos consumaron su segundo mejor resultado en una Copa del Mundo al imponerse sobre Les Bleus en un vibrante enfrentamiento. Fue el quinto encuentro con más tantos entre todas las ediciones…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/18/francia-vs-inglaterra-en-vivo-por-el-tercer-puesto-del-mundial-2026-hora-tv-y-todo-lo-que-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T19:54:12.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/FL5VV6OBKBGO7JGGBMN4Z2ZMRA.JPG?auth=d2373783dddb6f91085c12ae5fc4724cbcff3a88a7a91824ed8bbd653585b66e&smart=true&width=4704&height=2646",
-   "calor": 11,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así fueron los 6 minutos de furia en los que Argentina anotó dos goles y revirtió una semifinal histórica ante Inglaterra en el Mundial",
-   "resumen": "¡SÍ, ENZO SÍ! GOOOOOOOOOOOL ARGENTINO Tremendo remate de Enzo Fernández para que la Selección se lo empate 1-1 a Inglaterra en el final del partido. https://t.co/0vXnBSoGrT &mdash; DSPORTS (@DSports)…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/15/asi-fueron-los-6-minutos-de-furia-en-los-que-argentina-anoto-dos-goles-y-revirtio-una-semifinal-historica-ante-inglaterra-en-el-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T19:48:49.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MY4JEXICYZHHLOVTF5CGBHQZJI.JPG?auth=3412ae2de92a934adf47a8ddf56147399d211a367acaa32f946057572137ba99&smart=true&width=5693&height=3202",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los 19 goles en 7 partidos que anotó Argentina para llegar a la final del Mundial 2026",
-   "resumen": "La Selección se impuso ante Argelia, Austria y Jordania en la fase de grupos. Luego, protagonizó llaves infartantes contra Cabo Verde, Egipto, Suiza e Inglaterra. El domingo 19 buscará la gloria ante…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/18/los-19-goles-en-7-partidos-que-anoto-argentina-para-llegar-a-la-final-del-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T19:43:45.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/N4OKVHBR7JCWPM3LV5AZUPZGGM.JPG?auth=8f3e35a64d240e6aa6c77d47995bf2d9042d05634fba6cb59bb7c841bf07e4a2&smart=true&width=2080&height=1170",
-   "calor": 10.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "José María Muñoz, a escena en plena tormenta",
-   "resumen": "El administrador judicial comparecerá tras la Junta General de Accionistas después de un largo silencio, cada vez más cuestionado por su gestión, formas y el desgaste de una provisionalidad que se…",
-   "enlace": "https://as.com/futbol/primera/jose-maria-munoz-a-escena-en-plena-tormenta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T19:19:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WTI7AWURDJHW3BV633NQJSMXOY.jpg?auth=eeb7e798a8eb093ecc403d502c9fe6e7eb35c8b27c04f47f6bcd33ba26f3128b",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tras una remontada épica, Argentina venció 3-2 a Egipto y clasificó a los cuartos de final del Mundial",
-   "resumen": "La selección de Lionel Scaloni perdía 2-0, pero revirtió el marcador gracias a los goles de Cristian Romero, Lionel Messi y Enzo Fernández",
-   "enlace": "https://www.infobae.com/deportes/2026/07/07/argentina-egipto-en-vivo-por-los-octavos-de-final-del-mundial-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T19:15:25.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/HJZEK5ZDT5AGPENFY2XWIOGT4Q.JPG?auth=f88040de144455c690f7e37e4cb543e33f8bc56ff0b508b8312312e5830c54a8&smart=true&width=2200&height=1452",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Llorente: “Ganar la Champions en casa sería más especial que el Mundial”",
-   "resumen": "El jugador del Atlético se sincera en ‘El camino de Mario’. “Empecé a entrenarme por mi cuenta por 15 años. No jugaba nada en la cantera del Madrid”.",
-   "enlace": "https://as.com/futbol/primera/llorente-ganar-la-champions-en-casa-seria-mas-especial-que-el-mundial-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T18:50:58.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252017_183301_still.0000001.jpg",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fechas y horarios de los octavos de final de la Copa del Rey",
-   "resumen": "El Rayo Majadahonda-Atlético será el martes, el Europa-Real Madrid queda para el miércoles, mientras que el Sporting-Barça queda para el jueves.",
-   "enlace": "https://as.com/futbol/copa_del_rey/fechas-y-horarios-de-los-octavos-de-final-de-la-copa-del-rey-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T18:47:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AANWH3V42BHGDOD7CK4V4UZUTI.webp?auth=3a55fca9ebf82ccb9459e8d696dc3fae25b63d5d67c994e30ad2ea2d30495655",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Argentina hace historia: le dio vuelta el partido a Inglaterra, ganó 2-1 y jugará la final del Mundial por segunda vez consecutiva",
-   "resumen": "El campeón remontó un complicado encuentro en Atlanta con los goles de Enzo Fernández y Lautaro Martínez. El próximo domingo se enfrentará a España en Nueva Jersey",
-   "enlace": "https://www.infobae.com/deportes/2026/07/15/inglaterra-argentina-en-vivo-por-las-semifinales-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T18:09:50.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/JXBZGPQZGBDKJAJRULUTAMKNBQ.JPG?auth=05061ac12328df515d80fe1cbc9356e19b1ce18968403c5dd73d3a9ce0645a39&smart=true&width=5026&height=2827",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Indies Rojiblancos o como convertir la Sala Sol “en un pequeño Calderón”",
-   "resumen": "La segunda edición de Indies Rojiblancos, organizada por Los 50 bajo la batuta del mítico locutor de radio Julio Ruiz, se celebrará los 29 y 30 de diciembre.",
-   "enlace": "https://as.com/futbol/primera/indies-rojiblancos-o-como-convertir-la-sala-sol-en-un-pequeno-calderon-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T17:58:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SRFOVZBNXBAWRHXB2BUDGLIGDA.jpeg?auth=4cce5ad9cc9bc5ca6835c49f948f5732675f3a373e9fd53eb70ba0d583e0b80d",
-   "calor": 6
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
+   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T19:01:09.000Z",
+   "imagen": null,
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -163,7 +177,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T16:52:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 9.5,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -174,7 +188,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:52:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
-   "calor": 9.5,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -185,18 +199,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T15:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela-0764dfd9-focus-min0.09-0.49-400-300.jpg",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Premier League llama a la puerta de Carlos Corberán",
-   "resumen": "El Ipswich Town se interesa por el técnico valenciano tras la destitución de Gary O’Neil.",
-   "enlace": "https://as.com/futbol/internacional/la-premier-league-llama-a-la-puerta-de-carlos-corberan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T14:45:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
-   "calor": 16.4,
-   "medios": 4
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +209,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T11:42:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDR33H5R5RJ4NKGBXJNJEIY3LU.jpg?auth=13ff38543a857a89a1bc57c900056d143be7ba8ce0c18132b267c7ff854b52fe",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -216,18 +219,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T11:08:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
-   "calor": 2.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La decisión que tomó Chelsea con Garnacho de cara al próximo mercado de pases y su incierto futuro en la Premier League",
-   "resumen": "El entrenador español Xabi Alonso fue consultado sobre el irregular presente del atacante en Aston Villa",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-chelsea-con-garnacho-de-cara-al-proximo-mercado-de-pases-y-su-incierto-futuro-en-la-premier-league/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T10:55:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/X55SJ7YDMVDDRK5WBHITLEUF34.JPG?auth=1f4328a19a08fed49e143fdf84c013afc15afc92e770cdd6cd6895ca2314e474&smart=true&width=4055&height=2798",
-   "calor": 14.5,
-   "medios": 4
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -423,8 +415,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -519,13 +511,23 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
-   "titulo": "Emiliano Vecchio venció por fallo dividido a Brian Sarmiento en el combate de futbolistas del Párense de Manos IV",
-   "resumen": "El jugador surgido en Rosario Central se quedó con el duelo ante el ex Newell’s en el cuadrilátero",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/emiliano-vecchio-vencio-por-fallo-dividido-a-brian-sarmiento-en-el-combate-de-futbolistas-del-parense-de-manos-iv/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T01:17:15.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VIANJKWVQZCDJCMI5O5FNBSHLI.png?auth=4bb811fd6e807dbb3a2cf186618a604a173cf9838727897ce2f3143a48aebf2f&smart=true&width=2752&height=1536",
-   "calor": -4.5
+   "titulo": "Acreedores de Mayweather exigen claridad financiera",
+   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
   }
  ],
  "cronicas": [
@@ -4794,10 +4796,10 @@ window.DATOS = {
    "fecha": "2026-12-21T20:00Z",
    "local": "Athletic",
    "visita": "Betis",
-   "lc": 0,
+   "lc": 2,
    "vc": 1,
    "vivo": true,
-   "estado": "45'+6'"
+   "estado": "89'"
   },
   {
    "deporte": "baloncesto",
@@ -5133,8 +5135,8 @@ window.DATOS = {
    "fecha": "2026-12-21T23:15:00Z",
    "local": "Tigres del Licey",
    "visita": "Estrellas Orientales",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {

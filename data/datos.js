@@ -1,7 +1,67 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T07:45:00.603Z",
+ "actualizado": "2026-12-21T09:15:49.747Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Hasta Casillas clama con el United",
+   "resumen": "Con su derrota frente al Arsenal, y el empate previo del Crystal Palace en casa del Arsenal, el Manchester United cayó al último puesto de la clasificación. “No os podéis imaginar lo que me duele…",
+   "enlace": "https://as.com/futbol/internacional/hasta-casillas-clama-con-el-united-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T08:36:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JWDIASDCZ76FCKFKAJIZFYDPOA.jpg?auth=b24bd3d06f65aafb974172e1aca85dff9667f64d3318135528dc0fc48c828737",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T08:30:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNCZCK52IJDKDBYZ2JYMZEYGDM.jpeg?auth=d4a806a514f27350ef4d126915ad176f9a3f1b256b283a92de5e3ee7da512525",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Imposible quitarle el balón: lo de Neymar regateándose a todo el mundo es hipnótico",
+   "resumen": "Neymar volvió a demostrar que su calidad sigue intacta a pesar del paso del tiempo. Lo que hace en este vídeo jugando al fútbol sala es tremendo.",
+   "enlace": "https://as.com/futbol/videos/imposible-quitarle-el-balon-lo-de-neymar-regateandose-a-todo-el-mundo-es-hipnotico-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T08:22:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2YKTCROTZHFZIYBQMGORVDOLA.png?auth=cbaabf620586f5036b3f62481ff06a32b22e271125ee1f32ac8ddffc6574344b",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Es difícil ser Vinicius",
+   "resumen": "Mourinho defiende al brasileño más por lo que dice en la sala de prensa que por sus decisiones en el campo. El brasileño pierde fuerza en el proyecto.",
+   "enlace": "https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T08:18:41.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251677_224007_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick y la paradoja del Barça con ‘10′",
+   "resumen": "Desde que aterrizó, el equipo demuestra mucha estabilidad cuando se queda con uno menos. Choca con la sensación de inseguridad que ha transmitido en ocasiones once contra once.",
+   "enlace": "https://as.com/futbol/primera/flick-y-la-paradoja-del-barca-con-10-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T07:57:33.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261219/1251508_230327_still.0000001.jpg",
+   "calor": 6.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Está conquistando la NBA y tiene el futuro del baloncesto español en sus manos: el show de Aday Mara que deben ver",
+   "resumen": "El jugadore de los Thunder firmo 12 puntos, 7 rebotes, 3 robos y 1 tapón en su última aparición en las canchas de la NBA.",
+   "enlace": "https://as.com/baloncesto/videos/esta-conquistando-la-nba-y-tiene-el-futuro-del-baloncesto-espanol-en-sus-manos-el-show-de-aday-mara-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T07:50:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7LDVB2Y5YJATLLM5R3UQM3LSHU.png?auth=accc76ca2f407a0f68a170424f477e38e71024bb51f8e29531a90938c16328d4",
+   "calor": 6.8
+  },
   {
    "deporte": "futbol",
    "titulo": "En el Atleti, el mejor ataque... son los defensas",
@@ -10,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:27:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GJI2TMSH4BGOXJPU75YNNU4XQM.jpg?auth=8e87161b7a0044601c5f350131fd4d4f0729062fb21763734b2a5acddf3af6a4",
-   "calor": 7.4
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -20,28 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T07:24:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O6MPC3CO6VPMBBSVZARCB2IU3E.jpg?auth=3a72e44f7531908a278f2ca2de4482fd8cfc8d20637784200e2230f8a49f695a",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El brutal recibimiento de La Bombonera a Messi: pelos de punta",
-   "resumen": "El 10 participó en la despedida de Carlos Tevez. Así le recibió el estadio de Boca Juniors.",
-   "enlace": "https://as.com/futbol/videos/el-brutal-recibimiento-de-la-bombonera-a-messi-pelos-de-punta-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T07:20:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3CEHWVIUWJBQHHLJAL6GYYFORI.png?auth=0256ae068ce255363440aa3440c28a1da841f9f97d1c532ad2910b3e4ce394ee",
-   "calor": 11.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T07:01:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSBAH73ASBMKFHMAWTE26NSF6I.jpg?auth=b16e1da8516c174fb54fec2bc84a9bc64d8b321b8567226658c3e8143f287dd3",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -51,17 +90,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:56:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CBXQ4WFOIRMNHPCZOP3ILIBU5U.jpg?auth=b6ef5a0d870965d7236daa11c3de8eb6048de2619a2221d71d228b93fc08f4ed",
-   "calor": 7.1
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Juan Núñez, ¿en el radar de los Spurs?",
+   "titulo": "Juan Núñez, ¿rumbo a Wembanyama?",
    "resumen": "La franquicia texana sigue teniendo los derechos del base del Barça y están atentos a su evolución. Fue elegido en el draft de 2024.",
    "enlace": "https://as.com/baloncesto/nba/juan-nunez-en-el-radar-de-los-spurs-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-21T06:44:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VNQU4VCZZEGJMVNCHPOGTI77E.jpg?auth=d3acc88653c9465de6417a0cbb17613548aea8345fcfac25d0099ef35f826d71",
-   "calor": 7
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AIKR4RDHENF63C3JAEREUCPQTA.jpg?auth=019cbdc339e2b8b8a91775ede8d6130b41437a78a0f0ea98a2c7fef93c9cb2cc",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -71,8 +110,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T06:42:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4Z6543OD6JHSNNFREWA7PCR2UQ.jpg?auth=48bbab8602274682602af2cd59819b6c598e63b06b1a0e56f359719e6033df74&smart=true&width=1920&height=1080",
-   "calor": 11,
-   "medios": 2
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:19:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251732_070658_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -92,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:15:40.000Z",
    "imagen": null,
-   "calor": 5.3
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T06:04:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/36HZLS24CRONJCBGLMR4YGM52E.jpg?auth=c4c95a630d735f3e00d58bf90af9fb57c7e692621c9e80dac031644b474f0f1e",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T05:48:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251731_070654_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -122,7 +160,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T02:09:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOA7NDHQI5AERLF55XHXYURDKQ.jfif?auth=66c84a367cf95e4a2c515a26d6a89ce5d07f189c66580c8d2125d83fc74c8e75&smart=true&width=3126&height=1781",
-   "calor": 8.7,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -133,7 +171,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:58:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2887c77ad2c.jpeg",
-   "calor": 10.6,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -144,7 +182,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:47:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2885024cfcf.jpeg",
-   "calor": 10.5,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -155,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T01:24:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.3
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -165,7 +203,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T01:15:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YNRC5XNML5DZ7ADLKD664JA4GE.JPG?auth=828f741454b71c8f867bc7cd5c45856c1cf5b4f1d946e3760a4586a928ccc1de&smart=true&width=4066&height=2626",
-   "calor": 8.3,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -176,8 +214,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T01:05:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R3AF22KS65EMFBCSHZH4K5VSIY.JPG?auth=f829efce565d78a2c82cd248ada9cf2e7e3e5729fc7e298a10eee1f069c0e074&smart=true&width=1967&height=1360",
-   "calor": 8.2,
-   "medios": 2
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -187,7 +224,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio-90159ec2-focus-min0.13-0.49-400-300.jpg",
-   "calor": 10.1,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -198,7 +235,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/valor-desempeno-y-ronny-simon-debate-que-no-aclara-ni-arjona-779e1756-focus-0-0-400-300.jpg",
-   "calor": 4.1
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -208,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T00:57:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251729_065341_still.0000001.jpg",
-   "calor": 8.1,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -219,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T00:44:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2875f75b88e.r_d.286-344-0.jpeg",
-   "calor": 10,
+   "calor": 9.2,
    "medios": 2
   },
   {
@@ -230,18 +267,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T00:38:25.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251721_063250_still.0000001.jpg",
-   "calor": 3.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El emotivo recuerdo de Lionel Messi a su padre Jorge en la despedida de Carlos Tevez: “Quería que disfrutara de mi último Mundial”",
-   "resumen": "El goleador histórico de la selección argentina fue uno de los grandes invitados del Apache y antes del partido destacó la importancia de su familia",
-   "enlace": "https://www.infobae.com/deportes/2026/12/20/el-emotivo-recuerdo-de-lionel-messi-a-su-padre-jorge-en-la-despedida-de-carlos-tevez-queria-que-disfrutara-de-mi-ultimo-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T23:37:45.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/XMYL7JTEGBHJDO67L2DVDKO5NQ.jpg?auth=0f7b8e6599c7b553734a12680e47ab847ed7720d5d3eab959e419c0cd0968fa0&smart=true&width=1920&height=1280",
-   "calor": 7.4,
-   "medios": 2
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -251,7 +277,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T23:21:22.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHJGM2RP2NC6TJ7L2VL7R5HXYE.JPG?auth=eb54dfea068b2503c56fcf34c9d3c792744d39929ee08701815996548935bb64&smart=true&width=4996&height=3331",
-   "calor": 3.3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -261,28 +287,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T23:15:54.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2862858d591.jpeg",
-   "calor": 3.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El mejor Sevilla del último lustro, el más goleador de la última década",
-   "resumen": "Los de Nervión no sumaban tantos puntos a estas alturas del campeonato desde 2021, con Lopetegui, mientras que no hacía tantos goles desde Sampaoli.",
-   "enlace": "https://as.com/futbol/el-mejor-sevilla-del-ultimo-lustro-el-mas-goleador-de-la-ultima-decada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T23:15:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LAD57XVO7JK57PZ3EEDQVX6F3A.jpg?auth=853661dbd3a6cf8ea4251409d7a30d7f1804b7e6cfb4d30f1837e20d336dbafc",
-   "calor": 7.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bryan Zaragoza saca el genio de la lámpara y ya le tiene ganas al Barça",
-   "resumen": "Cuajó el extremo en Mestalla su mejor partido con el Espanyol, culminado con una sublime asistencia: “Irse a la Navidad con esta victoria y al volver tener el derbi es espectacular”.",
-   "enlace": "https://as.com/futbol/primera/bryan-zaragoza-saca-el-genio-de-la-lampara-y-ya-le-tiene-ganas-al-barca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T23:14:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMFQGX3PARNITM77TAFLO6PXE4.jpg?auth=eb80de942c947aca6fcc5ca71868bc7522e178d1aa7bf6940037cc96edd273a5",
-   "calor": 3.2
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -292,7 +297,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T22:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/el-duro-castigo-de-la-nba-a-los-bucks-por-eludir-el-tope-salarial-3b3546d5-focus-0-0-400-300.jpg",
-   "calor": 6.7,
+   "calor": 6,
    "medios": 2
   },
   {
@@ -303,7 +308,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T21:31:39.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b284860035d0.jpeg",
-   "calor": 12.4,
+   "calor": 11.6,
    "medios": 3
   },
   {
@@ -314,7 +319,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T21:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/mlb-propone-draft-internacional-a-los-18-anos-con-us200-millones-ac3be841-focus-0-0-400-300.jpg",
-   "calor": 4.4
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -324,7 +329,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T21:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-licey-asegura-boleto-al-round-robin-estrellas-quedan-primero-452a872d-focus-0.26-0.26-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -335,7 +340,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:08:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 10.2,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -346,7 +351,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T21:05:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA5PT4MFIVMBNOQK3K6C4MLCBI.jpg?auth=8557ac33800c9bb4bd9572f2b29d6485c99f5ff6815eb7d9c9dc9bf0e3df03b5",
-   "calor": 2.2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -356,7 +361,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T20:49:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UPCZHGU3ZJE7RLLGHVE4A7ECQM.JPG?auth=b8f50ded53ad678710d5df9e44c79a5ca1018cde33ade4d6ca9ed6862c1d69cf&smart=true&width=1959&height=1338",
-   "calor": 14,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -367,7 +372,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T20:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-aguilas-vencen-al-escogido-y-quedan-a-un-paso-del-rr-f3c99b8d-focus-min0.05-0.3-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -378,18 +383,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T20:37:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 1.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Casademont Zaragoza vs Real Madrid , jornada 13 de la Liga Endesa",
-   "resumen": "El Real Madrid consolida el liderato ante un Zaragoza que luchó hasta el final del encuentro. El máximo anotador del Real Madrid fue Edy Tavares.",
-   "enlace": "https://as.com/videos/acb/resumen-del-casademont-zaragoza-vs-real-madrid-jornada-13-de-la-liga-endesa-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-20T20:17:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
-   "calor": 9.8,
-   "medios": 3
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -399,7 +393,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T20:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-de-los-santos-pega-jonron-y-los-gigantes-viven-b9603986-focus-0.09-0.39-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -409,7 +403,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-20T19:53:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLF4MLXLRFLSXFV4GRHZM5KVVM.jpg?auth=cb9fb2143735c00ef81ef12272ee3bf495b37b41e0e87c3b2568fdd1f2589233",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -532,8 +526,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
-   "calor": -0.5,
-   "medios": 2
+   "calor": 3.5,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -7072,8 +7066,8 @@ window.DATOS = {
      [
       "Kylian Mbappé",
       "Real Madrid",
-      17,
-      15
+      18,
+      17
      ],
      [
       "Yassir Zabiri",
@@ -7106,16 +7100,34 @@ window.DATOS = {
       9
      ],
      [
+      "Adrián Niño",
+      "Málaga",
+      13,
+      9
+     ],
+     [
+      "Alejandro Grimaldo",
+      "Atlético Madrid",
+      17,
+      8
+     ],
+     [
       "Georges Mikautadze",
       "Villarreal",
       17,
       8
      ],
      [
-      "Alejandro Grimaldo",
-      "Atlético Madrid",
-      16,
+      "Lucas Boyé",
+      "Alavés",
+      14,
       8
+     ],
+     [
+      "Sergio Camello",
+      "Rayo Vallecano",
+      16,
+      7
      ],
      [
       "Álex Baena",
@@ -7124,32 +7136,14 @@ window.DATOS = {
       7
      ],
      [
-      "Sergio Camello",
-      "Rayo Vallecano",
-      15,
-      7
-     ],
-     [
-      "Lucas Boyé",
-      "Alavés",
-      13,
-      7
-     ],
-     [
       "Pierre-Emerick Aubameyang",
       "Deportivo",
-      13,
+      14,
       7
      ],
      [
-      "Adrián Niño",
-      "Málaga",
-      12,
-      7
-     ],
-     [
-      "Luka Sucic",
-      "Real Sociedad",
+      "Jude Bellingham",
+      "Real Madrid",
       17,
       6
      ]
@@ -7176,14 +7170,14 @@ window.DATOS = {
       11
      ],
      [
-      "Javi Hernandez",
-      "Espanyol",
-      17,
-      7
-     ],
-     [
       "Arda Güler",
       "Real Madrid",
+      18,
+      8
+     ],
+     [
+      "Javi Hernandez",
+      "Espanyol",
       17,
       7
      ],
@@ -7196,6 +7190,12 @@ window.DATOS = {
      [
       "Jude Bellingham",
       "Real Madrid",
+      17,
+      6
+     ],
+     [
+      "Ángel Pérez",
+      "Alavés",
       16,
       6
      ],
@@ -7250,13 +7250,7 @@ window.DATOS = {
      [
       "Mariano Díaz",
       "Alavés",
-      16,
-      5
-     ],
-     [
-      "Ángel Pérez",
-      "Alavés",
-      15,
+      17,
       5
      ]
     ]
@@ -8988,7 +8982,7 @@ window.DATOS = {
      [
       "Kylian Mbappé",
       "Real Madrid",
-      15
+      17
      ],
      [
       "Yassir Zabiri",
@@ -9008,13 +9002,13 @@ window.DATOS = {
       11
      ],
      [
-      "Javi Hernandez",
-      "Espanyol",
-      7
-     ],
-     [
       "Arda Güler",
       "Real Madrid",
+      8
+     ],
+     [
+      "Javi Hernandez",
+      "Espanyol",
       7
      ]
     ]

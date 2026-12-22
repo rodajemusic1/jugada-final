@@ -1,7 +1,59 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T15:59:13.204Z",
+ "actualizado": "2026-12-22T17:01:37.263Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T16:49:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las entradas para River-Inter Miami serán hasta un 41% más baratas que las del último partido de la Selección en el Monumental",
+   "resumen": "El encuentro del próximo 19 de enero marcará el regreso de Lionel Messi al estadio Monumental. Los precios de las localidades serán notablemente inferiores a los del partido que disputó la Argentina…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/las-entradas-para-river-inter-miami-seran-hasta-un-41-mas-baratas-que-las-del-ultimo-partido-de-la-seleccion-en-el-monumental/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T16:40:24.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
+   "resumen": "En el predio Lionel Andrés Messi de Ezeiza, se conocieron detalles del campeonato del próximo año",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T16:39:04.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/NSUO6NTC6NDZXDIWDSQCW2224U.png?auth=d173cc6a40ebdbc4de91910a2b215fffc92c62a5a7d528243359e14d162a7d21&smart=true&width=2752&height=1536",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Austria venció 3-1 a Jordania por el grupo de Argentina del Mundial 2026",
+   "resumen": "El seleccionado europeo se impuso en Santa Clara gracias a los goles de Romano Schmid, Yasan Al-Arab, en contra, y Marko Arnautovic, de penal. Había empatado Ali Alowan con un golazo",
+   "enlace": "https://www.infobae.com/deportes/2026/06/16/austria-vs-jordania-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T16:28:16.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/EQUZ6UHIXZBJ5AQFDLQ2QUZTPY.JPG?auth=e6eb5b18a1639f415fa5c3acd5394f8fd0bbd4c1ae702c3a1a1fb616b8dbfe3f&smart=true&width=4463&height=2840",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mensaje de Dro a Luis Enrique",
+   "resumen": "El español, tras un inicio de temporada complicado, ha dejado buenas sensaciones en sus últimos partidos y reivindica su plaza en el PSG.",
+   "enlace": "https://as.com/futbol/internacional/dro-pide-sitio-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T16:23:52.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260209/1136038_071001_still.0000001.jpg",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "De la mano de Kylian Mbappé, Francia expuso su potencial y venció 3-1 a Senegal en el inicio del Mundial",
@@ -10,17 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:54:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/N52BULJ7QRFGBICG5H5UHED72I.JPG?auth=851ac65bdcd9e5e8c1f9cd01c34937d55bf0804bdb21a8dc686e01fa54f285d7&smart=true&width=3780&height=2526",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
-   "resumen": "En el predio Lionel Andrés Messi de Ezeiza, se conocieron detalles del campeonato del próximo año. Además, la Copa Argentina y los de ascenso",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:52:12.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/NSUO6NTC6NDZXDIWDSQCW2224U.png?auth=d173cc6a40ebdbc4de91910a2b215fffc92c62a5a7d528243359e14d162a7d21&smart=true&width=2752&height=1536",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:49:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CRYXZO67OJBUVEH5YXX4AELL2I.JPG?auth=bf05f9141e01d9b9f7e57da044fdc49be03b65bbf4021a7dd60002fbf7bc5eaf&smart=true&width=4513&height=2539",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -41,7 +83,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:43:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CC7CZ4HC2BAJPADBJ3S4RZTRAA.JPG?auth=a51a2f7b4a6ce4a2010089f01677bca03954405504838ffb7f49c19a6854e05d&smart=true&width=5334&height=3000",
-   "calor": 11.4,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -52,7 +94,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:40:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MS3ZFAQ6LJALRE4GWDMJBFJRMI.JPG?auth=13c4d919c8516d59655f94b31a9865df5981ae46e793e9668ea4b51559e24684&smart=true&width=2467&height=1388",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -63,7 +105,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T15:37:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FY5KYJJB5JBIFCCYTSLJNOXRQM.jpg?auth=17c3dda396adaa37d9b4125f8774640761d1d503f390df3cf3f477369f47e893",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -74,7 +116,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:36:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2DLV67Y365DUPL55Q65IUUYLEI.JPG?auth=79a90f3a823a77184276c7555e1e74f137439ef1cc8138dbccec7da92bb4309e&smart=true&width=5991&height=3370",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -85,7 +127,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:31:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G5XGI7TABZDBJDSNYYQXQO4VA4.JPG?auth=cf869ee06bd68d84d0eb4f9efdf67ced5cdcffebf86e29d9e99e5bc6d8923067&smart=true&width=5585&height=3142",
-   "calor": 15.3,
+   "calor": 14.8,
    "medios": 3
   },
   {
@@ -96,7 +138,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:28:22.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/64XCIQBRXBCMDDCJPI3WFEBXBQ.JPG?auth=6bc9dc1137aa2c9fa4f1f4689cbbe0b35b57cee94a6fa67a8bc7fbf470ef96d6&smart=true&width=2362&height=1328",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -107,59 +149,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T15:26:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252306_151934_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
-   "titulo": "Argentina dio pelea hasta el final, pero fue superado por España que ganó 1 a 0 y se consagró campeón del mundo",
-   "resumen": "La Albiceleste cayó en Nueva Jersey con un gol de Ferrán Torres a los 105 minutos después de un trámite con muchos imponderables porque se lesionaron sus dos centrales y afrontó la prórroga con 10…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/19/argentina-espana-en-vivo-por-la-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:05:54.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/GZS6GV2VS5AIZHUCA7M4QRHKAQ.JPG?auth=9a2d652ff0f53f94f3ce8105a6231de3e9b1e7e31b05025bdc2d3e31d86def05&smart=true&width=6190&height=3482",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En un infartante partido, Argentina sufrió más de la cuenta y avanzó a los octavos del Mundial tras ganarle en tiempo extra a Cabo Verde",
-   "resumen": "La Albiceleste estuvo dos veces al frente en el marcador, pero falló en momentos clave y los africanos forzaron el suplementario. Messi, Licha Martínez y Cuti Romero anotaron los goles de la victoria…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/03/argentina-cabo-verde-en-vivo-por-los-16avos-de-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:01:36.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/TV76RVWCSJHA5GUW7CJ3MCBFHQ.JPG?auth=f1acb572ce8507c3d47923ce0442135a7be746a199169cc05a2655cfee0250fc&smart=true&width=2448&height=1377",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Milagro”, “drama” y “evitó el desastre”: las portadas de los medios del mundo tras el duro triunfo de Argentina ante Cabo Verde",
-   "resumen": "El campeón defensor se impuso por 3 a 2 en la prórroga y avanzó a los octavos de final del Mundial 2026",
-   "enlace": "https://www.infobae.com/deportes/2026/07/04/milagro-drama-y-evito-el-desastre-las-portadas-de-los-medios-del-mundo-tras-el-duro-triunfo-de-argentina-ante-cabo-verde/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T14:58:32.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OVUMYXOQ6RHYJLPR66YABPA6VA.jpg?auth=7a38b9901d0602dd1c19d61d03eaa10774d70716d5493fefcf0d8c576fb97927&smart=true&width=1920&height=1080",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Con otro gol de Messi, Argentina brilló ante Jordania y cerró la fase de grupos del Mundial con puntaje ideal",
-   "resumen": "La Albiceleste se impuso 3-1 con los tantos de Lo Celso, Lautaro Martínez y la Pulga, quien jugó la media hora final. Mousa Altamari descontó para los asiáticos. El campeón del mundo volverá a jugar…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/27/argentina-jordania-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T14:52:57.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/D6GZLKIQGNGHBOPNCW6CS3Y4MM.JPG?auth=f97d82bfbd2fe92d2d5bb0d94b6bf46a9270848b1818387b8e136644d21cef4c&smart=true&width=2306&height=1297",
-   "calor": 10.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
+   "titulo": "Boca ata a su estrella por miedo a Europa",
+   "resumen": "El conjunto Xeneize renueva a su defensa central, de 20 años, hasta 2030 ante el temor de que el PSG y el Manchester United se lo lleven.",
+   "enlace": "https://as.com/futbol/internacional/boca-ata-a-su-estrella-por-miedo-a-europa-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-22T14:50:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
-   "calor": 14.9,
-   "medios": 3
+   "fecha": "2026-12-22T15:11:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LYDY7SPX5FAAXJQKLRGZQRTEDI.jpeg?auth=16cef4d4292b941042efa789a37f601ac36a885411a40888b2f3f30e8efd1252",
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -169,7 +169,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -179,7 +179,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 13.4,
+   "calor": 12.9,
    "medios": 3
   },
   {
@@ -190,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -210,7 +210,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T07:38:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +220,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:37:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -230,7 +230,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -240,7 +240,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -250,7 +250,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.141-448-0.jpeg",
-   "calor": 8.1,
+   "calor": 7.6,
    "medios": 2
   },
   {

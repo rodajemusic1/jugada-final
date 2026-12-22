@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T09:59:46.438Z",
+ "actualizado": "2026-12-22T10:57:37.590Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:48:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252150_094429_still.0000001.jpg",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -21,7 +21,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:42:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TFKUER2Y7ZFL5FRN47AJ4H6FMM.jpg?auth=83576a195b7b6ab032e77ba41692b3aea3fb8ae7036b8082d130387a51ba68a1",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "boxeo",
@@ -31,7 +31,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -41,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:08:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVXOAU4RWNMQVBSUAOCOMIRP3A.jpg?auth=9f1dd6ec5cdc3e5b7ba66ea3095453d35838571498a1d10e33fe0f56561765b7",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -51,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:59:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YW4PNFEZCVKXFMLNITIOVLM6QU.jpg?auth=d6684d70a1410a0060cd954540292d2d47d0f96042c83993a1f4ef4f58e57b11",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -61,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:52:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UFMXZGEZCZJIZI2P7A36KEZJOM.jpg?auth=558b01b968d7052335505f24abfcc396e210df986b7d1b8d2346fb73c96acc3a",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -71,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:51:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ON45DNNWJZMPRBHT57NWIAKMPQ.jpg?auth=d569d2ddf1a7e7a3ffc8fe662e7ac7f89f0700b66750dba95669960a0fcd3ab0",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -91,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:36:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BROWN7JIF5M5HOAXM37GWJYJAU.jpg?auth=f933cc67cbca2cfa39137baac01092310a81516523ff0551e478db7dce25ec05",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -101,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:34:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TV5VYUPM3ZF45EJZM3DGJI5QWI.jfif?auth=cd633c2709ed4b8fc0b59cf46ac68e3e6089c14eff6c8b815452eada983df268",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -111,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:23:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3364X3K4PFA7HIRL6QZDTC66WE.jfif?auth=66f52e9f270fcdf99edd8ad06e7d6f46be306fc0a20472782542c16fa11c3521",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -121,48 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T07:38:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Santiago Baños queda fuera del América, fuentes",
-   "resumen": "Según fuentes consultadas por ESPN aseguran que Santiago Baños todavía estará presente este martes en el Estadio Banorte en la Final de la Liga MX Femenil, donde las Águilas se medirán a Rayadas en…",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17666443/america-santiago-banos-queda-fuera-liga-mx",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "FMF suspende a 10 jugadores por amaño de partidos",
-   "resumen": "La FMF impuso un total de 100 años de castigo a 10 futbolistas de la Liga Premier y la Liga de Expansión MX por amaño de partidos; la sanción más severa alcanzó los 18 años.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667126/fmf-suspende-10-jugadores-amano-partidos-liga-expansion-premier",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 4.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Mourinho ve 'mano negra' en derrotas",
-   "resumen": "El técnico del Real Madrid dijo estar convencido de que en las derrotas ante el Atlético y Betis su equipo sufrió \"mano negra\".",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17663294/real-madrid-mourinho-vinicius-banquillo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 12.5,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona dejará otra vez el Camp Nou en 2027",
-   "resumen": "El Barcelona tiene previsto retomar las obras del Camp Nou en mayo de 2027 y volverá a mudarse al Estadi Olímpic a la espera de que su casa quede finalizada a inicios de 2028.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665086/barcelona-cierre-camp-nou-febrero-2028-obras",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 4.5
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -172,7 +131,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T06:38:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/Y7W6PGOTU5BRZJPFVHUJ4BMABE.jpg?auth=acea47af0e839575a84f251f88c6f64c0e6784f3ed405e5cca7ca9dd5118bee7&smart=true&width=1920&height=1080",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -182,17 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:37:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 5.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Un dato demoledor de Tavares: +1.786",
-   "resumen": "El pívot visita la guarida de Aliou Diarra como el jugador con más impacto en la Euroliga desde 2017. En Bolonia batirá a Carroll.",
-   "enlace": "https://as.com/baloncesto/euroliga/un-dato-demoledor-de-tavares-1786-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:33:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -202,7 +151,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 5.8
+   "calor": 5.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Un dato demoledor de Tavares: +1.786",
+   "resumen": "El pívot visita la guarida de Aliou Diarra como el jugador con más impacto en la Euroliga desde 2017. En Bolonia batirá a Carroll.",
+   "enlace": "https://as.com/baloncesto/euroliga/un-dato-demoledor-de-tavares-1786-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T06:33:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -212,18 +171,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:11:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FY5KYJJB5JBIFCCYTSLJNOXRQM.jpg?auth=17c3dda396adaa37d9b4125f8774640761d1d503f390df3cf3f477369f47e893",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
-   "titulo": "Aston Villa da la sorpresa y vence, con diez, a Chelsea en Stamford Bridge",
-   "resumen": "Un doblete de Alysson sentenció a los Blues y los aleja de los puestos de Champions.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879202/aston-villa-chelsea",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T05:18:30.000Z",
-   "imagen": null,
-   "calor": 11.7,
-   "medios": 3
+   "titulo": "Supermán Diomande",
+   "resumen": "Otro partido mayúsculo en Riazor. Creativo, decisivo y una bala: con 35,08 km/h fue el más veloz en A Coruña... Inabarcable para su competidor Vinicius.",
+   "enlace": "https://as.com/futbol/primera/superman-diomande-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T06:05:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F6QW25TQPBN7DNY5HU5L3IYFYU.jpg?auth=a4602432586374a65cb06905950b9a85fa0b641d0ec046806e7cea56f50be10b",
+   "calor": 5.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sarabia firma ya el tercer mejor debut en la historia del Espanyol",
+   "resumen": "El entrenador alcanza la Navidad invicto tras sus seis primeras jornadas de Liga, algo que solo lograron Scopelli, quien alargó la racha a 11, y Miera, que se quedó en ocho.",
+   "enlace": "https://as.com/futbol/primera/sarabia-firma-ya-el-tercer-mejor-debut-en-la-historia-del-espanyol-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T05:35:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BAAFAXAYN5NITFQGBU5IDDV7A4.jpg?auth=75524f2b717ff42d82510a423028a13640a4896323c731c3b576ef8eba19b491",
+   "calor": 8.8,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -233,7 +202,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.562-1000-0.jpeg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -244,7 +213,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -255,8 +224,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:22:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Leandro Paredes logró el Olimpia de Oro: los premios para Messi, Colapinto, Faustino Oro y todos los ganadores",
+   "resumen": "El capitán de Boca Juniors se consagró con el máximo galardón del deporte argentino, en una gala que también reconoció a Riquelme, Fangio, Scaloni, Tapia y Las Murciélagas",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T03:22:16.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1280&height=720",
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -266,7 +245,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:08:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -277,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 7.8,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -288,7 +267,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -298,7 +277,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T01:52:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.4
+   "calor": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino",
+   "resumen": "El delantero de 33 años es agente libre y fue vinculado a un importante club. Ya había sonado en River Plate",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T01:07:53.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RFL6IP3L7JDQPEWKCORNXF72TQ.jpg?auth=04844f2d721790bf78e780858e277413fb146018230414a1c63d391aeb28e9fd&smart=true&width=864&height=486",
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -308,7 +297,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/la-data-que-empuja-a-la-mlb-a-los-18-anos-724e7856-focus-0-0-400-300.jpg",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -318,7 +307,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:26:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
-   "calor": 6.7,
+   "calor": 6.2,
    "medios": 2
   },
   {
@@ -329,7 +318,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:05:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -339,7 +328,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-pena-lopez-y-lao-al-frente-por-el-novato-del-ano-de-lidom-a9d36aa6-focus-min0.01-0.24-400-300.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -349,7 +338,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/toros-desatan-el-torolio-con-triunfo-12-2-y-sepultan-a-gigantes-422a19ad-focus-min0.09-0.86-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -360,7 +349,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/las-aguilas-se-clasificaron-a-pesar-de-caer-ante-el-escogido-71866632-focus-0-0-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -371,29 +360,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T22:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-licey-vence-a-las-estrellas-en-el-debut-de-guerrero-jr-y-uribe-8f65ddff-focus-0-0.27-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
-   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T22:18:23.000Z",
-   "imagen": null,
-   "calor": 0.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T21:59:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
-   "calor": 13.5,
-   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -530,26 +498,6 @@ window.DATOS = {
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
    "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
   }
  ],
  "cronicas": [

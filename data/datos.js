@@ -1,17 +1,133 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T17:01:37.263Z",
+ "actualizado": "2026-12-22T17:55:10.322Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Aprobados, reprobados y las notas del Real Madrid en 2026",
+   "resumen": "Vinicius Júnior representa la imagen del suspenso, perdiendo la titularidad este nuevo curso, con su futuro en vilo después de renovar",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17667846/real-madrid-aprobados-suspensos-y-notas-en-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:30:35.000Z",
+   "imagen": null,
+   "calor": 13.8,
+   "medios": 3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "MLB 2026: ¿Qué aficiones fueron las más frustradas del año?",
+   "resumen": "Todos los aficionados están descontentos con el paro patronal y el riesgo que corre la temporada 2027, pero revisemos qué paso en 2026.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17668555/mlb-aficiones-mas-frustradas-2026-yankees-mets-phillies",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:24:27.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Justicia confirma condena a Rubiales por beso a Hermoso",
+   "resumen": "Además, el expresidente de la RFEF tampoco se podrá acercar a menos de 200 metros de la futbolista.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17667612/rubiales-jenni-hermoso-multa-beso-no-consentido",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:19:15.000Z",
+   "imagen": null,
+   "calor": 9.7,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Klay Thompson llega a 3,000 triples en su carrera",
+   "resumen": "Es el tercer jugador en la historia de la NBA en alcanzar esa cifra, después de su excompañero Stephen Curry y de James Harden.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17667294/nba-miami-heat-klay-thompson-llega-3000-triples-carrera",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:19:15.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi celebra triunfo de Eldense en LaLiga 2",
+   "resumen": "El conjunto valenciano se impuso por 3-1 a Celta B el lunes.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17667503/messi-eldense-celebra-victoria-aleja-descenso-laliga-2",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:19:15.000Z",
+   "imagen": null,
+   "calor": 9.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FMF suspende a 10 jugadores por amaño",
+   "resumen": "La FMF impuso un total de 100 años de castigo a 10 futbolistas de la Liga Premier y la Liga de Expansión MX por amaño de partidos; la sanción más severa alcanzó los 18 años.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667126/fmf-suspende-10-jugadores-amano-partidos-liga-expansion-premier",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:19:15.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cargos contra Man City: concluye audiencia de apelación",
+   "resumen": "El reglamento de la Premier League establece que el comité de apelación debe publicar su decisión en un plazo de 30 días tras la finalización de la audiencia.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17668308/manchester-city-concluyo-audiencia-apelacion-veredicto",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:14:05.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Qué necesita cada uno de los 20 equipos de la Premier League en este mercado de pases",
+   "resumen": "Refuerzos, salidas y decisiones clave: las prioridades de los clubes de la Premier League para afrontar la segunda mitad de la temporada.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17668067/premier-league-que-necesita-cada-equipo-en-este-mercado-de-pases",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:13:57.000Z",
+   "imagen": null,
+   "calor": 17.7,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿La Premier League sigue siendo la mejor liga del mundo?",
+   "resumen": "Analistas de ESPN debaten sobre la extendida sombra de negatividad que priva en la liga y qué se puede hacer para revertirla.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17666739/premier-league-mejor-liga-mundo-cual-es",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:13:57.000Z",
+   "imagen": null,
+   "calor": 17.7,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "América y Rayadas: Las claves en ataque para la final",
+   "resumen": "En el encuentro de ida se marcaron seis goles, para el partido final se espera un espectáculo de anotaciones en el cierre del torneo.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17668037/america-vs-rayadas-las-claves-ofensivas-para-la-final",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:13:52.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
    "fuente": "AS",
-   "fecha": "2026-12-22T16:49:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
-   "calor": 15.4,
-   "medios": 3
+   "fecha": "2026-12-22T17:00:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
+   "calor": 19,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La liga de futbol más pequeña del mundo: dos equipos juegan entre sí cada semana",
+   "resumen": "En las Islas Sorlingas, el punto más sudoccidental de la Inglaterra continental, los Garrison Gunners y los Woolpack Wanderers conforman la liga.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17668322/islas-sorlingas-liga-mas-pequena-mundo-inglaterra-occidental",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T16:57:51.000Z",
+   "imagen": null,
+   "calor": 9.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -21,7 +137,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T16:40:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 10.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -31,7 +148,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T16:39:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/NSUO6NTC6NDZXDIWDSQCW2224U.png?auth=d173cc6a40ebdbc4de91910a2b215fffc92c62a5a7d528243359e14d162a7d21&smart=true&width=2752&height=1536",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -41,7 +158,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T16:28:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EQUZ6UHIXZBJ5AQFDLQ2QUZTPY.JPG?auth=e6eb5b18a1639f415fa5c3acd5394f8fd0bbd4c1ae702c3a1a1fb616b8dbfe3f&smart=true&width=4463&height=2840",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -51,8 +168,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/dro-pide-sitio-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-22T16:23:52.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260209/1136038_071001_still.0000001.jpg",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252350_170442_still.0000001.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -62,104 +179,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:54:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/N52BULJ7QRFGBICG5H5UHED72I.JPG?auth=851ac65bdcd9e5e8c1f9cd01c34937d55bf0804bdb21a8dc686e01fa54f285d7&smart=true&width=3780&height=2526",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "A puro empuje, Uruguay empató 1-1 ante Arabia Saudita en su debut en el Mundial 2026",
-   "resumen": "Por el Grupo H, la Celeste se repuso de un comienzo desfavorable con su característica garra charrúa. En la próxima fecha, el equipo de Marcelo Bielsa se enfrentará a Cabo Verde",
-   "enlace": "https://www.infobae.com/deportes/2026/06/15/arabia-saudita-vs-uruguay-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:49:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CRYXZO67OJBUVEH5YXX4AELL2I.JPG?auth=bf05f9141e01d9b9f7e57da044fdc49be03b65bbf4021a7dd60002fbf7bc5eaf&smart=true&width=4513&height=2539",
-   "calor": 10.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En un partido vibrante, Países Bajos y Japón igualaron 2-2 por el Mundial 2026",
-   "resumen": "El Grupo F de la Copa del Mundo ofreció uno de los encuentros más atractivos de esta primera fecha",
-   "enlace": "https://www.infobae.com/deportes/2026/06/14/paises-bajos-vs-japon-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:43:33.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CC7CZ4HC2BAJPADBJ3S4RZTRAA.JPG?auth=a51a2f7b4a6ce4a2010089f01677bca03954405504838ffb7f49c19a6854e05d&smart=true&width=5334&height=3000",
-   "calor": 10.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Alemania mostró todo su potencial en su debut en el Mundial 2026: goleó 7-1 a Curazao",
-   "resumen": "Tras quedar afuera en primera fase en dos Copas consecutivas, el elenco teutón inició su camino en el grupo E con un abultado triunfo sobre los caribeños",
-   "enlace": "https://www.infobae.com/deportes/2026/06/14/alemania-vs-curazao-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:40:23.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MS3ZFAQ6LJALRE4GWDMJBFJRMI.JPG?auth=13c4d919c8516d59655f94b31a9865df5981ae46e793e9668ea4b51559e24684&smart=true&width=2467&height=1388",
-   "calor": 10.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arthur: “Estaba en la playa jugando con Messi y Suárez, pensé que era el mejor día de mi vida”",
-   "resumen": "El medio brasileño, ex del Barça, pasó también por Juventus, Liverpool, Fiorentina, Girona… Acaba de terminar su temporada en Santos.",
-   "enlace": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T15:37:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FY5KYJJB5JBIFCCYTSLJNOXRQM.jpg?auth=17c3dda396adaa37d9b4125f8774640761d1d503f390df3cf3f477369f47e893",
-   "calor": 10.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brasil y Marruecos empataron 1-1 en un atractivo partido del Grupo C en el Mundial 2026",
-   "resumen": "El pentacampeón empezó abajo en el resultado, pero reaccionó a tiempo de la mano de Vinicius Júnior y se llevó un punto que puede ser valioso en la definición de la zona",
-   "enlace": "https://www.infobae.com/deportes/2026/06/13/brasil-vs-marruecos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:36:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2DLV67Y365DUPL55Q65IUUYLEI.JPG?auth=79a90f3a823a77184276c7555e1e74f137439ef1cc8138dbccec7da92bb4309e&smart=true&width=5991&height=3370",
-   "calor": 10.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así fue la última ceremonia inaugural del Mundial 2026 en los Estados Unidos",
-   "resumen": "Antes del enfrentamiento entre la selección dirigida por Mauricio Pochetino y Paraguay, el SoFi Stadium de Los Ángeles acogió la última gala de presentación",
-   "enlace": "https://www.infobae.com/deportes/2026/06/12/la-tercera-ceremonia-del-mundial-2026-en-vivo-estados-unidos-cerrara-la-fiesta-de-inauguraciones/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:31:46.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/G5XGI7TABZDBJDSNYYQXQO4VA4.JPG?auth=cf869ee06bd68d84d0eb4f9efdf67ced5cdcffebf86e29d9e99e5bc6d8923067&smart=true&width=5585&height=3142",
-   "calor": 14.8,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Canadá empató 1-1 con Bosnia-Herzegovina en un atractivo primer partido del Grupo B en el Mundial 2026",
-   "resumen": "Luego de la segunda ceremonia de inauguración, el combinado local empezó abajo en el resultado, pero finalmente se quedó con un valioso punto en Toronto con vistas a sus próximos cruces contra Qatar y…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/12/en-vivo-canada-debutara-contra-bosnia-y-herzegovina-en-el-mundial-2026-hora-tv-y-formaciones/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:28:22.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/64XCIQBRXBCMDDCJPI3WFEBXBQ.JPG?auth=6bc9dc1137aa2c9fa4f1f4689cbbe0b35b57cee94a6fa67a8bc7fbf470ef96d6&smart=true&width=2362&height=1328",
-   "calor": 10.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Le pregunta el Madrid a Cucurella por su familia y deja este momentazo único",
-   "resumen": "Se pudo ver al lateral español visiblemente emocionado en este vídeo sobre la Navidad que compartió el equipo blanco en redes.",
-   "enlace": "https://as.com/futbol/videos/cucurella-se-emociona-hablando-de-su-familia-me-estoy-aguantando-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T15:26:13.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252306_151934_still.0000001.jpg",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Boca ata a su estrella por miedo a Europa",
-   "resumen": "El conjunto Xeneize renueva a su defensa central, de 20 años, hasta 2030 ante el temor de que el PSG y el Manchester United se lo lleven.",
-   "enlace": "https://as.com/futbol/internacional/boca-ata-a-su-estrella-por-miedo-a-europa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T15:11:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LYDY7SPX5FAAXJQKLRGZQRTEDI.jpeg?auth=16cef4d4292b941042efa789a37f601ac36a885411a40888b2f3f30e8efd1252",
-   "calor": 6.6
+   "deporte": "baloncesto",
+   "titulo": "¿El dúo más temible de la NBA? Podrían ser Wemby y el tablero",
+   "resumen": "La superestrella de San Antonio, 2.24 metros (7 pies, 4 pulgadas) de estatura, ha encontrado una nueva forma de atormentar a las defensas de la NBA.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17667745/nba-wembanyama-spurs-alley-oop-tablero",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T14:40:57.000Z",
+   "imagen": null,
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -169,7 +199,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -179,7 +209,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 12.9,
+   "calor": 12.5,
    "medios": 3
   },
   {
@@ -190,7 +220,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 3.7
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +230,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 3.3
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -210,7 +240,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T07:38:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +250,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:37:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -230,7 +260,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -240,7 +270,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -250,7 +280,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.141-448-0.jpeg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -392,6 +422,16 @@ window.DATOS = {
    "medios": 2
   },
   {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
+   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T22:18:23.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
    "deporte": "beisbol",
    "titulo": "MLB: Ligas de México y Venezuela abren cupos para peloteros",
    "resumen": "Las ligas de béisbol de América Latina han establecido cuotas en sus plantillas ante la expectativa de que los jugadores busquen trabajo fuera del cierre patronal ( lockout ) de la MLB . La Liga…",
@@ -435,16 +475,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Abogado Martín Valerio favorece draft internacional de béisbol",
-   "resumen": "El abogado Martín Valerio , especialista en derecho deportivo y ejecutivo de béisbol profesional con amplia experiencia en Major League Baseball (MLB) y la Liga de Béisbol Profesional de la República…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol/3755704",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-21T18:58:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol-08e5894c-focus-0-0-400-300.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Manu Ginóbili entrará al Salón de la Fama del básquet internacional: \"La grandeza merece su lugar en la historia\"",
    "resumen": "El histórico jugador de la selección argentina, campeón olímpico y ganador de cuatro anillos de la NBA con los San Antonio Spurs, fue elegido por la FIBA",
@@ -467,26 +497,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Un ex de la NBA para Sergio Scariolo",
-   "resumen": "El entrenador italiano regresa a la Euroliga con el Hapoel, al que dirigirá mañana por primera vez. Jared Butler, fichaje de peso.",
-   "enlace": "https://as.com/baloncesto/euroliga/un-ex-de-la-nba-para-sergio-scariolo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T11:42:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDR33H5R5RJ4NKGBXJNJEIY3LU.jpg?auth=13ff38543a857a89a1bc57c900056d143be7ba8ce0c18132b267c7ff854b52fe",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Wemby afianza a los Spurs y Tatum prolonga la buena racha de Boston en la NBA",
-   "resumen": "El equipo de los Heat de Miami se apoyó en la labor de Giannis Antetokounmpo para doblegar a los Kings de Sacramento.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261221/wemby-afianza-spurs-tatum-prolonga-buena-racha-boston-nba_934501.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-21T11:08:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "El espectacular nocaut a los 8 segundos de la pelea que se convirtió en el más rápido de la historia en una plataforma de MMA",
    "resumen": "Bafodé Gassama se impuso a Coby Bradford en la división de peso semipesado de la compañía norteamericana PFL",
@@ -495,6 +505,26 @@ window.DATOS = {
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
    "calor": -4.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores de Mayweather exigen claridad financiera",
+   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
   }
  ],
  "cronicas": [
@@ -7926,28 +7956,28 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      27,
-      31.222221,
-      14.148149,
-      12.925926,
-      4.5185184,
-      0.5555556,
-      0.22222222,
-      59.599998474121094,
-      0.18518518
+      26,
+      31.576923,
+      14.346154,
+      13.076923,
+      4.576923,
+      0.53846157,
+      0.23076923,
+      59.42599868774414,
+      0.1923077
      ],
      [
       "Walker Kessler",
       "Lakers",
-      28,
-      32.07143,
-      12.714286,
-      11.428572,
-      2.0714285,
-      1,
-      2.25,
-      66.96399688720703,
-      0.035714287
+      27,
+      32,
+      12.555555,
+      11.111111,
+      2.0370371,
+      1.037037,
+      2.2222223,
+      66.51200103759766,
+      0.037037037
      ],
      [
       "Isaiah Hartenstein",
@@ -7965,15 +7995,15 @@ window.DATOS = {
      [
       "Donovan Clingan",
       "Trail Blazers",
-      29,
-      27.413794,
-      11.068966,
-      10.896552,
-      2.1034484,
-      0.55172414,
-      2,
-      56.652000427246094,
-      0.7586207
+      28,
+      27.642857,
+      11,
+      10.964286,
+      2.1785715,
+      0.53571427,
+      2.0357144,
+      56.19499969482422,
+      0.78571427
      ],
      [
       "Trae Young",
@@ -7989,43 +8019,43 @@ window.DATOS = {
       2.3793104
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      27,
-      28.777779,
-      10.555555,
-      6.6296296,
-      8.925926,
-      0.5185185,
-      0.5185185,
-      41.85200119018555,
-      1.1481482
-     ],
-     [
       "Davion Mitchell",
       "Heat",
-      28,
-      35.214287,
-      15.428572,
-      2.5714285,
-      8.892858,
-      1.1428572,
+      27,
+      35.296295,
+      15.481482,
+      2.5555556,
+      8.888889,
+      1.1851852,
+      0.5185185,
+      49.21099853515625,
+      2.0370371
+     ],
+     [
+      "Josh Giddey",
+      "Bulls",
+      26,
+      28.538462,
+      10.423077,
+      6.5,
+      8.730769,
       0.5,
-      49.84600067138672,
-      2
+      0.5,
+      41.3129997253418,
+      1.1153846
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      25,
-      32.68,
-      13.4,
-      2.56,
-      7.56,
-      0.84,
-      0.16,
-      39.930999755859375,
-      1.92
+      24,
+      32.5,
+      13.458333,
+      2.5833333,
+      7.5,
+      0.7916667,
+      0.16666667,
+      40.51100158691406,
+      1.9166666
      ],
      [
       "Dyson Daniels",
@@ -8043,28 +8073,15 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      28,
-      23.571428,
-      6.607143,
-      2.392857,
-      1.0714285,
-      2.2857144,
-      0.78571427,
-      44,
-      1.3928572
-     ],
-     [
-      "Kris Dunn",
-      "Nuggets",
       27,
-      23.25926,
-      6,
-      3.7037036,
-      3.7407408,
-      1.7777778,
-      0.44444445,
-      43.97200012207031,
-      0.5925926
+      23.555555,
+      6.740741,
+      2.4444444,
+      1,
+      2.2962964,
+      0.7777778,
+      44.520999908447266,
+      1.4074074
      ],
      [
       "Devin Vassell",
@@ -8082,15 +8099,15 @@ window.DATOS = {
      [
       "VJ Edgecombe",
       "76ers",
-      28,
-      34.357143,
-      13.25,
-      5.75,
-      4.571429,
-      1.6785715,
-      0.42857143,
-      44.582000732421875,
-      1.5714285
+      27,
+      34.296295,
+      13.407408,
+      5.703704,
+      4.5555553,
+      1.6666666,
+      0.44444445,
+      44.444000244140625,
+      1.6296296
      ],
      [
       "Aday Mara",
@@ -8147,28 +8164,28 @@ window.DATOS = {
      [
       "Klay Thompson",
       "Heat",
-      28,
-      24.892857,
-      14.25,
-      1.9642857,
-      2.1785715,
-      0.53571427,
-      0.71428573,
-      41.95600128173828,
-      3.607143
+      27,
+      24.703703,
+      14.111111,
+      2,
+      2.1851852,
+      0.37037036,
+      0.7037037,
+      41.694000244140625,
+      3.5925925
      ],
      [
       "Tristan da Silva",
       "Magic",
-      26,
-      30.076923,
-      14.115385,
-      3.6538463,
-      1.5769231,
-      0.42307693,
-      0.1923077,
-      46.290000915527344,
-      3.3846154
+      25,
+      30.04,
+      14.16,
+      3.64,
+      1.56,
+      0.4,
+      0.2,
+      46.66699981689453,
+      3.4
      ],
      [
       "Duncan Robinson",
@@ -8182,19 +8199,6 @@ window.DATOS = {
       0.1904762,
       42.24100112915039,
       3.2857144
-     ],
-     [
-      "Lauri Markkanen",
-      "Jazz",
-      14,
-      30.142857,
-      17.142857,
-      6.214286,
-      1.7857143,
-      0.64285713,
-      0.5714286,
-      39.0629997253418,
-      3.2142856
      ]
     ]
    },
@@ -8871,7 +8875,7 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      12.925926
+      13.076923
      ],
      [
       "Giannis Antetokounmpo",
@@ -8891,14 +8895,14 @@ window.DATOS = {
       8.931034
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      8.925926
-     ],
-     [
       "Davion Mitchell",
       "Heat",
-      8.892858
+      8.888889
+     ],
+     [
+      "Nikola Jokic",
+      "Nuggets",
+      8.851851
      ]
     ]
    },
@@ -8915,7 +8919,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.2857144
+      2.2962964
      ],
      [
       "Cooper Flagg",
@@ -8937,12 +8941,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.25
+      2.2222223
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2
+      2.0357144
      ]
     ]
    },

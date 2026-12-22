@@ -1,15 +1,15 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T19:06:35.426Z",
+ "actualizado": "2026-12-22T19:58:28.486Z",
  "noticias": [
   {
-   "deporte": "baloncesto",
-   "titulo": "Asvel - Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo del partido entre Asvel y Barça, correspondiente a la 19ª jornada de la Euroliga 2026-27; hoy, a las 20:00, en As.com.",
-   "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "deporte": "futbol",
+   "titulo": "Inter - Lazio, en vivo: Supercopa de Italia, en directo hoy",
+   "resumen": "Sigue en vivo online la retransmisión de la Supercopa de Italia entre Inter y Lazio que se disputa hoy, a través de As.com.",
+   "enlace": "https://as.com/futbol/internacional/inter-lazio-en-vivo-supercopa-de-italia-en-directo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-22T19:01:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4CFHDK4DJRMUPCPRTEYRZQNI6A.jpg?auth=a54e04872d36a00687819008123f3e10d3fb4d1384a2f8b319cf514054c589a4",
+   "fecha": "2026-12-22T19:56:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HKIANMV4Y5MS3P46SPVALORA6Y.jpg?auth=42a844e82585536e83aaf4e250e3e1fd3edb16d79dd9d8f6f9881311e9b5cb84",
    "calor": 7.5
   },
   {
@@ -18,31 +18,20 @@ window.DATOS = {
    "resumen": "Sigue la retransmisión en directo de la jornada 19 de la Euroliga de baloncesto entre Virtus Roma y Real Madrid; hoy, a las 20:30, en As.com.",
    "enlace": "https://as.com/baloncesto/euroliga/virtus-real-madrid-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-22T18:55:25.000Z",
+   "fecha": "2026-12-22T19:55:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKXESCKY5FF7RNXVRLRGFYWW44.jpg?auth=a338327b8621d93d1669b5f107bfed8a06d25523153bf0303316d2604ead4bb5",
-   "calor": 11.4,
+   "calor": 11.5,
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "El mensaje de Vinicus a los aficionados del Barça y el Atleti: para reflexionar...",
-   "resumen": "El delantero brasileño concedió una entrevista a #ABtalks y se sinceró en muchos temas. Esto decía sobre su relación con las aficiones de los grandes rivales del Real Madrid.",
-   "enlace": "https://as.com/futbol/videos/el-mensaje-de-vinicus-a-los-aficionados-del-barca-y-el-atleti-para-reflexionar-f202612-v/",
+   "deporte": "baloncesto",
+   "titulo": "Asvel - Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo del partido entre Asvel y Barça, correspondiente a la 19ª jornada de la Euroliga 2026-27; hoy, a las 20:00, en As.com.",
+   "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-22T18:50:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252373_184641_still.0000001.jpg",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Una leyenda del Manchester United vapuleó al capitán de los Diablos Rojos en medio de la despedida de Tevez: “Que se vaya, no es un líder”",
-   "resumen": "Patrice Evra y Rio Ferdinand debatieron sobre el presente del conjunto inglés tras la derrota frente al Arsenal por Premier League. El francés apuntó contra Bruno Fernandes",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/una-leyenda-del-manchester-united-vapuleo-al-capitan-de-los-diablos-rojos-en-medio-de-la-despedida-de-tevez-que-se-vaya-no-es-un-lider/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T18:31:21.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YG2N4XK5MZBBTAPW5G34DMEWWQ.jpg?auth=74dbe9017e061355dd3712a84bab4e82628057d6d58a9cf1d40edf7e6c044949&smart=true&width=1920&height=1080",
-   "calor": 15.2,
-   "medios": 3
+   "fecha": "2026-12-22T19:53:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/74X4YRJFIJENBFSKD6I6JULGPM.jpeg?auth=b490dc292373ec31ebd1ebcb571b6dc9ce08a5fb7f09482bc65adb56cd2c65b6",
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -50,10 +39,51 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
    "fuente": "AS",
-   "fecha": "2026-12-22T18:24:13.000Z",
+   "fecha": "2026-12-22T19:50:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
-   "calor": 15.1,
+   "calor": 15.4,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sale a la luz cómo vivió Márquez los pitos en el Camp Nou",
+   "resumen": "El diez veces campeón del mundo fue pitado en el feudo blaugrana. La RefCam del árbitro permite con claridad ver toda la escena.",
+   "enlace": "https://as.com/futbol/videos/sale-a-la-luz-como-vivio-marquez-los-pitos-en-el-camp-nou-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T19:27:29.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252380_192406_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vinicius: “No van a conseguir hundirme, voy a seguir jugando y bailando”",
+   "resumen": "El brasileño concedió una extensa entrevista al canal ABtalks en la que repasó su trayectoria y su vida personal, su mal momento deportivo, su lucha contra el racismo...",
+   "enlace": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T19:21:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DAW6VEOVNJHB5MKSFXVVOS5LR4.JPG?auth=340772a30f7b718e228d1fa035b2ed78cbf12804087a9c7533e60054801b0357",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Marruecos, de la mano de FIFA hacia el Mundial 2030",
+   "resumen": "El nigeriano Amaju Pinnick, nombrado miembro del Consejo Consultivo de la Fundación Marruecos 2030.",
+   "enlace": "https://as.com/futbol/internacional/marruecos-de-la-mano-de-fifa-hacia-el-mundial-2030-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T18:55:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6PTSCU3BHBCVNLTRS4UPFXJZ74.png?auth=ca36857c4c6f152ed7387e646023e64a6183490ff01a0da80084b7d37d145e9e",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Otro hito de Vicente Moreno en Qatar",
+   "resumen": "El técnico español es el mejor entrenador de la QSL en noviembre y diciembre, con tres victorias y un empate.",
+   "enlace": "https://as.com/futbol/internacional/otro-hito-de-vicente-moreno-en-qatar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T18:22:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QH2BX4VJF3VJHMTU2UM2O2TQ7A.jpg?auth=21454183954ed4c994f2c37a852439bb4097fc146eadf6634fe7df2f55f6ac07",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -63,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:21:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -73,27 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:20:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UIXA5GMO2NNFHFUWSZHKX57Z7U.jpg?auth=2183f62121811914014b6fd9d1df46176bb6477e42fb8dac61727f933bcbc234",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lionel Messi compartió sus mejores fotos en el casamiento de Tini Stoessel y De Paul y la despedida de Tevez: “Gracias por tanto cariño”",
-   "resumen": "El delantero publicó un posteo e su cuenta de Instagram con nueve imágenes de su participación en los dos grandes eventos del fin de semana",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/lionel-messi-compartio-sus-mejores-fotos-en-el-casamiento-de-tini-stoessel-y-de-paul-y-la-despedida-de-tevez-gracias-por-tanto-carino/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T18:09:12.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/KT7Q6N6QAJA35O2AXJ4QRGUOJA.png?auth=bdb88008242dab0d47b50536c845bbf0218fde9f645fcb8172035f9e9896b286&smart=true&width=2046&height=1357",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
-   "resumen": "En el predio Lionel Andrés Messi de Ezeiza, se conocieron detalles del campeonato del próximo año",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T18:04:40.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/NSUO6NTC6NDZXDIWDSQCW2224U.png?auth=d173cc6a40ebdbc4de91910a2b215fffc92c62a5a7d528243359e14d162a7d21&smart=true&width=2752&height=1536",
-   "calor": 7
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -103,29 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:57:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCINJDDILJNOTLLMPPHYDALAQY.jpg?auth=bf6c5f46869e4b7ba3eb82bac2bb60cc3170594b598708f48c0e47f61e9d4339",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Uruguay empató 2-2 con Cabo Verde y definirá su futuro en el Mundial 2026 ante España",
-   "resumen": "En un frenético encuentro en Miami, la Celeste no pudo superar al combinado africano y el Grupo H tendrá un cierre apasionante: los cuatro competidores pueden clasificar a los 16avos",
-   "enlace": "https://www.infobae.com/deportes/2026/06/21/uruguay-vs-cabo-verde-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T17:57:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2NZRYZ7XWBABBBG3EYN5HHSUVM.JPG?auth=143e430dd832bf45c537042e13d6b18726c9a40f0d4092d891576fd28e7a67a1&smart=true&width=1857&height=1044",
-   "calor": 10.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Alemania revirtió el partido, le ganó a Costa de Marfil en la última jugada y se clasificó a 16avos del Mundial 2026",
-   "resumen": "Los alemanes empezaron abajo en el resultado por el gol de Frank Kessié, pero el ingreso de Deniz Undav fue clave para sellar la victoria 2-1 con un doblete",
-   "enlace": "https://www.infobae.com/deportes/2026/06/20/alemania-vs-costa-de-marfil-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T17:51:44.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/5JLRKAF3YZDIRL4IOAPCWWM5QA.JPG?auth=e2fbb159124b7b104fbb4b0e370d5de6ceaaaef61332fa4f1ecab9a0ce0e624b&smart=true&width=3579&height=2299",
-   "calor": 10.9,
-   "medios": 2
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -135,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:33:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GGH2HB5B2RJDAO3SBTVLPDX7SU.JPG?auth=f8618cd01393f788bb3bbffbd932b56699a5cd3164d24a43b86c9625d6967b2f",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -145,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:32:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4BDAHNTJGVDFVJO7DAVAWJXIFU.jpeg?auth=875937de3f06eadfde4b4a532b2dc18d4185fb2a827826c2a5885c0ef162f96a",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -155,40 +143,58 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:31:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3TNLSNV2KZL2ZKEUIEBDEBOLNM.jpg?auth=48d14f877a7f9f3efc2e0020719500125db4e28337d7ae7c6c5f57a0069e0d04",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Países Bajos pisó fuerte en el Mundial 2026: goleó 5-1 a Suecia y lidera el Grupo F",
-   "resumen": "El equipo neerlandés superó de forma contundente a su par europeo en Houston y alcanzó los cuatro puntos en su zona. Definirá su clasificación en la última fecha contra Túnez",
-   "enlace": "https://www.infobae.com/deportes/2026/06/20/paises-bajos-vs-suecia-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T17:19:07.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6VXUXOBLEJCRDDAIQK4LDGKGZM.JPG?auth=2bc9b42c350e010c18b654daba9d48775020bac2ce5a72af76f81eac7633ee7e&smart=true&width=5678&height=3194",
-   "calor": 10.6,
-   "medios": 2
+   "titulo": "Angelito Arcos, forjado a fuego en A Madroa",
+   "resumen": "El Celta ya se puso en contacto con su familia en benjamines, pero acordaron que se quedara más tiempo en O Rosal. El año pasado hubo un momento clave",
+   "enlace": "https://as.com/futbol/angelito-arcos-forjado-a-fuego-en-a-madroa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T17:12:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISBWO3EAJRACDNA2JLNCD66WYQ.JPG?auth=be20d2cb16878d249d150784855004d5a5dba2d98181fa574eb6f2108933a785",
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
-   "titulo": "República Checa y Sudáfrica empataron 1-1 por la segunda fecha del Mundial 2026 y siguen sin poder ganar",
-   "resumen": "Los europeos comenzaron ganando con un tanto de Sadilek al comienzo del partido, pero Mokoena igualó de penal",
-   "enlace": "https://www.infobae.com/deportes/2026/06/18/republica-checa-vs-sudafrica-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T17:13:28.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/KLT657IPRREYXLUVWA5W4W4H6I.JPG?auth=6a06f0bd69c724a32ddb3c482939299ad5cd0e06ddf6262288839f2178b9edf1&smart=true&width=3587&height=2452",
-   "calor": 10.6,
-   "medios": 2
+   "titulo": "Cerezo y Gil Marín brindaron por un rojiblanco 2027 ante mil empleados",
+   "resumen": "El Atlético ha tenido su habitual encuentro navideño con sus empleados. La Ciudad Deportiva y la final de Champions del Metropolitano, los grandes retos del club. Se impuso la insignia de oro y…",
+   "enlace": "https://as.com/futbol/cerezo-y-gil-marin-brindaron-por-un-rojiblanco-2027-ante-mil-empleados-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T17:11:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ZI6KZZ27NH2NOZQNUHVX6BI4M.jpg?auth=85b7bdcf852706cf42f6bbbfd4d0db04b32f1d8faa324e3d1078d01feac10449",
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
-   "titulo": "Brasil goleó 3-0 a Haití y quedó líder en el Grupo C del Mundial 2026",
-   "resumen": "La Verdeamarela logró su primera victoria en la Copa del Mundo ante el combinado de Concacaf y alcanzó los cuatro puntos en el arranque del certamen",
-   "enlace": "https://www.infobae.com/deportes/2026/06/19/brasil-vs-haiti-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "titulo": "Aguirre está subido en la montaña rusa del Valencia",
+   "resumen": "El efecto del Vasco solo se ha traducido en resultados lejos de Mestalla",
+   "enlace": "https://as.com/futbol/primera/aguirre-esta-subido-en-la-montana-rusa-del-valencia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T17:08:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CW777XOEZFMKZOITMDPC73PHLA.jpg?auth=2c74b531d7327657f533d9e1e75fb280a5d154ae7726488142faa9590ba51e26",
+   "calor": 6.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
+   "resumen": "El portugués concedió una entrevista a Panini España en la que habló de su fichaje por el club blanco, Mourinho, Mbappé y Vinicius, entre otros temas.",
+   "enlace": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T16:50:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FD5EBGFVB5HZJCDAQ37LSCPYDM.JPG?auth=4805f7dab3b22d71e107988259e6b5ceb2c849f033fc1dea80a75686e2de83b5",
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brasil y Marruecos empataron 1-1 en un atractivo partido del Grupo C en el Mundial 2026",
+   "resumen": "El pentacampeón empezó abajo en el resultado, pero reaccionó a tiempo de la mano de Vinicius Júnior y se llevó un punto que puede ser valioso en la definición de la zona",
+   "enlace": "https://www.infobae.com/deportes/2026/06/13/brasil-vs-marruecos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
    "fuente": "Infobae",
-   "fecha": "2026-12-22T17:13:08.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WZX5FMJ3SRCBXORQZGYJHOTSGU.JPG?auth=9775e8dd18ed2143a6635a581925158fc7286d9df23f702cccc4b52859d7cf43&smart=true&width=6397&height=3598",
-   "calor": 10.6,
-   "medios": 2
+   "fecha": "2026-12-22T15:36:26.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/2DLV67Y365DUPL55Q65IUUYLEI.JPG?auth=79a90f3a823a77184276c7555e1e74f137439ef1cc8138dbccec7da92bb4309e&smart=true&width=5991&height=3370",
+   "calor": 13.3,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -198,7 +204,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:31:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G5XGI7TABZDBJDSNYYQXQO4VA4.JPG?auth=cf869ee06bd68d84d0eb4f9efdf67ced5cdcffebf86e29d9e99e5bc6d8923067&smart=true&width=5585&height=3142",
-   "calor": 13.7,
+   "calor": 13.3,
    "medios": 3
   },
   {
@@ -209,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -219,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 11.9,
+   "calor": 11.4,
    "medios": 3
   },
   {
@@ -230,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -240,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -250,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T07:38:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",

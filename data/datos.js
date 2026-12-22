@@ -1,7 +1,28 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T13:13:44.165Z",
+ "actualizado": "2026-12-22T14:16:02.860Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Con un show de Messi, Argentina jugó como campeón y venció 3-0 a Argelia en su debut en el Mundial",
+   "resumen": "La Pulga tuvo una descomunal actuación en Kansas City para estrenarse de la mejor manera en su sexta Copa del Mundo. Se puso el equipo al hombro hasta su salida a los 79 minutos. La Albiceleste se…",
+   "enlace": "https://www.infobae.com/deportes/2026/06/16/argentina-vs-argelia-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T14:12:48.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/GRQGUFK6PJDTTPJSX5MS6P6X5M.JPG?auth=0e259b3550f20f2dd53411d8908c40743864ba7f9d9bbb3404289e0c2cd947aa&smart=true&width=1906&height=1072",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T14:00:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
+   "calor": 15.4,
+   "medios": 3
+  },
   {
    "deporte": "baloncesto",
    "titulo": "El peor Barça de la historia",
@@ -10,7 +31,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T12:58:57.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252238_125115_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,19 +51,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T12:39:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GHCFFUH2URFC3HLZDSA532J2Q4.jpg?auth=00ccb067c6a3e636e03019374b05be79838a1ccea8385adc9f633f50325901c2&smart=true&width=1920&height=1080",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T12:38:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
-   "calor": 15.2,
-   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -52,7 +62,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T12:31:07.000Z",
    "imagen": null,
-   "calor": 5.6
+   "calor": 5.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Courtois se une al Kun Agüero como dueño de KRÜ Padel en las Hexagon World Series",
+   "resumen": "El portero belga del Real Madrid se une al exfutbolista de Atlético de Madrid, Manchester City y Barcelona para formar equipo en la Hexagon World Series de pádel.",
+   "enlace": "https://as.com/masdeporte/polideportivo/courtois-se-une-al-kun-aguero-como-dueno-de-kru-padel-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T12:17:49.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252231_122626_still.0000001.jpg",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -62,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T12:03:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251637_184059_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -72,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T12:03:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKMOC7ZTEJJJHA57H45KLKQG6U.jpg?auth=61f4d0f174f5b482b2c3ff0467c66adb9a194adaa9383d265cf01c8954479c1a",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 14.8,
+   "calor": 14.3,
    "medios": 3
   },
   {
@@ -93,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:35:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XOTHTNWEJVDDZNTLSWGWFE6UG4.jpg?auth=e2a746ebf14b8a032beaf84a7385a52245c02f5ff59b9aaa44fb77100d6fd89e",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -103,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:23:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -114,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:19:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SADTNBTIEBK2JDOBJUW3JGFIXQ.jpg?auth=369a11d9b25644a892cba47a7c587363edc81e8ab58c279e09990138a99ae67d",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -124,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:05:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGYYBMSIZBHATIJ5K5RD7MVCZ4.jpg?auth=00da30f0784fcb1371e3d90a64f3b99baf871a6aed5bc132230b8c3ac8f8cf79",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -134,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T10:19:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BZV7VEJ34NC7DNQHIXL2SXXRWI.webp?auth=afaf0bd71114d8f2666ac5fd56e167c3e5728934fa912ac847a41bdd11343a7d",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -144,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T10:19:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/67F7TXXGXJL2BAO4WXRHUPMQ24.jpg?auth=62c571dd877d1ae4c145876c504ee302b2224788b8c55c120949aab69dad7f25",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -155,17 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T10:13:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H5QKL7KD6NEOLCOJ4DCFEFOZKA.jpg?auth=b43b8a71df1a2ce866ebe0f5bff4783e2c3629247dcd0170df671df429977485",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Neymar es eterno",
-   "resumen": "El brasileño ha cambiado la historia reciente del Santos. De pelear por la permanencia en su primer curso a volver a disputar la Copa Libertadores.",
-   "enlace": "https://as.com/futbol/internacional/neymar-es-eterno-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T09:42:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TFKUER2Y7ZFL5FRN47AJ4H6FMM.jpg?auth=83576a195b7b6ab032e77ba41692b3aea3fb8ae7036b8082d130387a51ba68a1",
-   "calor": 5.7
+   "calor": 5.5
   },
   {
    "deporte": "boxeo",
@@ -175,17 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sucic se echa el ataque de la Real Sociedad a la espalda",
-   "resumen": "El croata sostiene ahora al equipo txuri-urdin con seis goles en la Liga tras adelantar su posición y firmar los mejores números de toda su carrera.",
-   "enlace": "https://as.com/futbol/primera/sucic-se-echa-el-ataque-de-la-real-sociedad-a-la-espalda-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T09:08:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVXOAU4RWNMQVBSUAOCOMIRP3A.jpg?auth=9f1dd6ec5cdc3e5b7ba66ea3095453d35838571498a1d10e33fe0f56561765b7",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -205,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T07:38:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -215,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:37:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 4.2
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -235,17 +235,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 4.2
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
    "titulo": "Vladimir Guerrero Jr., un refuerzo de U$500 millones para el Licey",
-   "resumen": "El draft de reingreso está a pocos días de celebrarse. Sin embargo, los Tigres del Licey no tuvieron que esperar a ese proceso para sumar un",
+   "resumen": "Su nuevo refuerzo tiene un nombre que sobresale por encima de cualquier presentación: Vladimir Guerrero Jr., dueño de un contrato de 500 millones de dólares en las Grandes Ligas",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/vladimir-guerrero-jr-refuerzo-u-500-millones-licey_934619.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.141-448-0.jpeg",
-   "calor": 9.5,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -256,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 6.6,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -267,7 +267,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:22:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 8.6,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -278,7 +278,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:08:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 8.5,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -289,7 +289,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 3
   },
   {
@@ -300,7 +300,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -310,7 +310,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T01:52:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.8
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -489,16 +489,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Espectacular doble nocaut que da la vuelta al mundo: se golpearon al mismo tiempo, cayeron a la lona y uno no pudo continuar la pelea",
-   "resumen": "La escena que protagonizaron Timmy Healey y Ashley Small en Inglaterra da la vuelta al mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/19/espectacular-doble-nocaut-que-da-la-vuelta-al-mundo-se-golpearon-al-mismo-tiempo-cayeron-a-la-lona-y-uno-no-pudo-continuar-la-pelea/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-19T20:46:16.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
    "calor": -4.5
   }
  ],
@@ -1235,7 +1225,7 @@ window.DATOS = {
     "Paliza de los Tigres del Licey: 8-2 a las Estrellas Orientales. Ronny Mauricio se fue de 5-1 con un doble y tres impulsadas. También destacaron Gustavo Nunez (4-1, un doble, dos impulsadas). Los Tigres del Licey conectaron ocho imparables por 8 de las Estrellas Orientales.",
     "Así va la tabla: Estrellas Orientales (29-20) tiene el primer lugar. Les siguen Leones del Escogido (27-22, a 2.0 juegos), Tigres del Licey (26-23, a 3.0 juegos), Águilas Cibaeñas (24-25, a 5.0 juegos), Gigantes del Cibao (22-27, a 7.0 juegos), Toros del Este (19-30, a 10.0 juegos).",
     "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .354; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14.",
-    "Próximos juegos: Águilas Cibaeñas en casa de Toros del Este (7:15 p. m.); Estrellas Orientales en casa de Gigantes del Cibao (7:15 p. m.); Leones del Escogido en casa de Tigres del Licey (7:15 p. m.)."
+    "Próximos juegos: Estrellas Orientales en casa de Gigantes del Cibao (5:00 p. m.); Águilas Cibaeñas en casa de Toros del Este (7:15 p. m.); Leones del Escogido en casa de Tigres del Licey (7:15 p. m.)."
    ],
    "tabla": {
     "cabeceras": [
@@ -5050,19 +5040,19 @@ window.DATOS = {
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
-   "fecha": "2026-12-22T23:15:00Z",
-   "local": "Toros del Este",
-   "visita": "Águilas Cibaeñas",
+   "fecha": "2026-12-22T21:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Estrellas Orientales",
    "lc": null,
    "vc": null,
-   "estado": "7:15 p. m."
+   "estado": "5:00 p. m."
   },
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
    "fecha": "2026-12-22T23:15:00Z",
-   "local": "Gigantes del Cibao",
-   "visita": "Estrellas Orientales",
+   "local": "Toros del Este",
+   "visita": "Águilas Cibaeñas",
    "lc": null,
    "vc": null,
    "estado": "7:15 p. m."
@@ -7944,15 +7934,15 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      27,
-      32,
-      12.555555,
-      11.111111,
-      2.0370371,
-      1.037037,
-      2.2222223,
-      66.51200103759766,
-      0.037037037
+      28,
+      32.07143,
+      12.714286,
+      11.428572,
+      2.0714285,
+      1,
+      2.25,
+      66.96399688720703,
+      0.035714287
      ],
      [
       "Isaiah Hartenstein",
@@ -7970,15 +7960,15 @@ window.DATOS = {
      [
       "Donovan Clingan",
       "Trail Blazers",
-      28,
-      27.642857,
-      11,
-      10.964286,
-      2.1785715,
-      0.53571427,
-      2.0357144,
-      56.19499969482422,
-      0.78571427
+      29,
+      27.413794,
+      11.068966,
+      10.896552,
+      2.1034484,
+      0.55172414,
+      2,
+      56.652000427246094,
+      0.7586207
      ],
      [
       "Trae Young",
@@ -7994,6 +7984,19 @@ window.DATOS = {
       2.3793104
      ],
      [
+      "Josh Giddey",
+      "Bulls",
+      27,
+      28.777779,
+      10.555555,
+      6.6296296,
+      8.925926,
+      0.5185185,
+      0.5185185,
+      41.85200119018555,
+      1.1481482
+     ],
+     [
       "Davion Mitchell",
       "Heat",
       28,
@@ -8005,19 +8008,6 @@ window.DATOS = {
       0.5,
       49.84600067138672,
       2
-     ],
-     [
-      "Josh Giddey",
-      "Bulls",
-      26,
-      28.538462,
-      10.423077,
-      6.5,
-      8.730769,
-      0.5,
-      0.5,
-      41.3129997253418,
-      1.1153846
      ],
      [
       "Andrew Nembhard",
@@ -8087,15 +8077,15 @@ window.DATOS = {
      [
       "VJ Edgecombe",
       "76ers",
-      27,
-      34.296295,
-      13.407408,
-      5.703704,
-      4.5555553,
-      1.6666666,
-      0.44444445,
-      44.444000244140625,
-      1.6296296
+      28,
+      34.357143,
+      13.25,
+      5.75,
+      4.571429,
+      1.6785715,
+      0.42857143,
+      44.582000732421875,
+      1.5714285
      ],
      [
       "Aday Mara",
@@ -8165,15 +8155,15 @@ window.DATOS = {
      [
       "Tristan da Silva",
       "Magic",
-      25,
-      30.04,
-      14.16,
-      3.64,
-      1.56,
-      0.4,
-      0.2,
-      46.66699981689453,
-      3.4
+      26,
+      30.076923,
+      14.115385,
+      3.6538463,
+      1.5769231,
+      0.42307693,
+      0.1923077,
+      46.290000915527344,
+      3.3846154
      ],
      [
       "Duncan Robinson",
@@ -8896,14 +8886,14 @@ window.DATOS = {
       8.931034
      ],
      [
+      "Josh Giddey",
+      "Bulls",
+      8.925926
+     ],
+     [
       "Davion Mitchell",
       "Heat",
       8.892858
-     ],
-     [
-      "Nikola Jokic",
-      "Nuggets",
-      8.851851
      ]
     ]
    },
@@ -8942,12 +8932,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.2222223
+      2.25
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2.0357144
+      2
      ]
     ]
    },

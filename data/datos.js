@@ -1,16 +1,78 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-21T23:47:49.432Z",
+ "actualizado": "2026-12-22T01:19:09.989Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino",
+   "resumen": "El delantero de 33 años es agente libre y fue vinculado a un importante club. Ya había sonado en River Plate",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T01:07:53.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RFL6IP3L7JDQPEWKCORNXF72TQ.jpg?auth=04844f2d721790bf78e780858e277413fb146018230414a1c63d391aeb28e9fd&smart=true&width=864&height=486",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
+   "resumen": "Imágenes nunca antes vistas muestran al presidente xeneize abrazado con Messi, Buffon y otros excompañeros antes del partido homenaje al Apache en la Bombonera",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T00:45:08.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KKVCWBUTKZGLTBVEYASQV7VQ2I.png?auth=199fec0d8b9669c9959228fe3795d7cdfab694757ed2b265f4ec288649870a3b&smart=true&width=2752&height=1536",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La fuerte canción que le dedicaron los fanáticos del Aston Villa a Dibu Martínez y el duro puntaje que recibió en la caída del Chelsea",
+   "resumen": "Dibu fue silbado e insultado durante el triunfo de los Villanos por 2 a 0 por la Premier League",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T00:32:27.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TOT6U5P6HBBULGFT4TCC3LQ54E.JPG?auth=59b077e3296ea575e12807592748e342084741173c980f5a5546c305c2f2f7d5&smart=true&width=2737&height=1540",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Venezuela y los Cerveceros con más brillantes méritos en un año de paro en Grandes Ligas",
+   "resumen": "Los venezolanos conquistaron su primer Clásico Mundial y Milwaukee obtuvo su primera corona en sus 59 años en las Mayores; Clase y Ortiz pusieron las notas más discordantes",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/venezuela-cerveceros-mas-brillantes-meritos-ano-paro-grandes-ligas_934602.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T00:26:15.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Fedosa apuesta al Baseball5 y proyecta su masificación",
+   "resumen": "La Federación Dominicana de Softbol Aficionado (Fedosa) presentó ante las máximas autoridades de la Confederación Mundial de Béisbol y Softb",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/fedosa-apuesta-baseball5-proyecta-masificacion_934600.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T00:05:49.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
+   "calor": 8.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El sorprendente mensaje que Morena Beltrán le envió a Messi tras la despedida de Tevez: “A vos te hablo”",
+   "resumen": "Durante el partido en La Bombonera, la periodista invitó al capitán del Inter Miami a animarse a vivir un homenaje en continuado en el fútbol argentino",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/el-sorprendente-mensaje-que-morena-beltran-le-envio-a-messi-tras-la-despedida-de-tevez-a-vos-te-hablo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T23:56:05.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5VTYS3MEB5HQNEGXQN7AOLUQ34.jpg?auth=d851dd493ecef02b5ce8587b0e8992dfe40329a25344a0618451db480b73a826&smart=true&width=1920&height=1080",
+   "calor": 6.8
+  },
   {
    "deporte": "futbol",
    "titulo": "“¿Quién quiere a un jugador de 42 años?”: la filosa reflexión sobre los 1000 goles que está cerca de alcanzar Cristiano Ronaldo",
    "resumen": "Una leyenda del Al Nassr se refirió a las 991 conquistas del portugués y generó polémica",
    "enlace": "https://www.infobae.com/deportes/2026/12/21/quien-quiere-a-un-jugador-de-42-anos-la-filosa-reflexion-sobre-los-1000-goles-que-esta-cerca-de-alcanzar-cristiano-ronaldo/",
    "fuente": "Infobae",
-   "fecha": "2026-12-21T23:41:54.000Z",
+   "fecha": "2026-12-21T23:48:57.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7OHR6R3CVBV3D6R76U57EWX4E.JPG?auth=346f9251d14a89da9ab9b358f8af543f27339bb8fcead955302e7d626ced7792&smart=true&width=5505&height=3286",
-   "calor": 7.5
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T23:04:29.000Z",
    "imagen": null,
-   "calor": 5.6
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:31:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252060_215834_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -40,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:26:06.000Z",
    "imagen": null,
-   "calor": 5.3
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -50,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:24:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DLMQHZRMXVM75PI5IB7GURDYEE.jpg?auth=04a635c3dc8c12bbd81ef1b917e4a3e0674c97e081a3a27591774bcaaca271bd",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -60,7 +122,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T22:12:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/Y7D2GC43VVD3FKCDNC6NVHDCZ4.jpg?auth=43010556f8609d0b726207a7f77f698f885735170043dd8a92172c3d49fccea7&smart=true&width=1920&height=1080",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -70,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:08:51.000Z",
    "imagen": null,
-   "calor": 5.2
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -80,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:59:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
-   "calor": 14.6,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -91,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:55:09.000Z",
    "imagen": null,
-   "calor": 5.1
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -101,7 +163,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:46:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
-   "calor": 6.5
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -111,7 +173,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:40:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OJ5YLI2SQ5AWDLIH4ZLCNWUGJU.jpeg?auth=d6fbfd5fad5f8e025343eb4337129651f1f8d26854df61c7b7164f553e906af0&smart=true&width=1100&height=619",
-   "calor": 6.4
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -121,39 +183,28 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T21:37:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/11/18/6afdc67cd58c0.webp",
-   "calor": 18.4,
+   "calor": 17.7,
    "medios": 4
   },
   {
-   "deporte": "futbol",
-   "titulo": "Así fue la preparación de Julián Quiñones para la Copa del Mundo 2026 que lo llevó a anotar el primer gol para México",
-   "resumen": "César Valencia, entrenador de fútbol que acercó a Julián Quiñones a Tigres de México, confesó desde cuándo se preparó Quiñones para el Mundial de México, Estados Unidos y Canadá",
-   "enlace": "https://www.infobae.com/colombia/deportes/2026/06/12/asi-fue-la-preparacion-de-julian-quinones-para-la-copa-del-mundo-2026-que-lo-llevo-a-anotar-el-primer-gol-para-mexico/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T21:24:20.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MFWHDP4TGJAWLKPRDUUV7ABWI4.jpg?auth=b59f40837d106cea5952abf6ae9c9c63fd1f763601a7d35c4f1256623be6f45e&smart=true&width=1920&height=1080",
-   "calor": 10.3,
-   "medios": 2
+   "deporte": "beisbol",
+   "titulo": "Lidom: Vladimir Guerrero Jr. recibe dos boletos en estreno con Licey",
+   "resumen": "Vladimir Guerrero Jr. ya es, oficialmente, un tigre. El inicialista de los Azulejos de Toronto vistió por primera vez el uniforme del Licey la noche de este lunes, en el estadio Quisqueya Juan…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/lidom-vladimir-guerrero-jr-recibe-dos-boletos-en-estreno-con-licey/3755774",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-21T20:58:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-vladimir-guerrero-jr-recibe-dos-boletos-en-estreno-con-licey-c8426b0e-focus-0.09-0.15-400-300.jpg",
+   "calor": 7.3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Sorpresón con el ‘Spanish Arouca’",
-   "resumen": "Siete futbolistas españoles vertebran la plantilla del conjunto luso, quinto equipo de las siete grandes ligas que más goles evita y en pleno desafío por firmar su mejor primera vuelta histórica.",
-   "enlace": "https://as.com/futbol/internacional/sorpreson-con-el-spanish-arouca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T20:48:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NVYGU4O7NZAEHJ7H3WQWPFMBYE.jpg?auth=3327377987e2574479e5adfe7583f4c8af1968c86bc1e5eec074c1cc54507e11",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los románticos videos y fotos de Nico Paz y su novia Emma Ramírez en la nieve",
-   "resumen": "La pareja compartió imágenes de su escapada romántica tras el cierre de la actividad del Como en la Serie A italiana durante el fin de año",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/los-romanticos-videos-y-fotos-de-nico-paz-y-su-novia-emma-ramirez-en-la-nieve/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T20:39:37.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/NGRWO36V7ZCGXPFKBTN6STMTTE.jpg?auth=937e46e31710d020a9bca57314b38c51ced24fb78c188cc6920b248cf5550bd7&smart=true&width=1920&height=1080",
-   "calor": 5.9
+   "deporte": "beisbol",
+   "titulo": "Abogado Martín Valerio favorece draft internacional de béisbol",
+   "resumen": "El abogado Martín Valerio , especialista en derecho deportivo y ejecutivo de béisbol profesional con amplia experiencia en Major League Baseball (MLB) y la Liga de Béisbol Profesional de la República…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol/3755704",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-21T18:58:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol-08e5894c-focus-0-0-400-300.jpg",
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -163,7 +214,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T16:52:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 8,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -174,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:52:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
-   "calor": 8,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -185,7 +236,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T15:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela-0764dfd9-focus-min0.09-0.49-400-300.jpg",
-   "calor": 5.4
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -195,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T14:45:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
-   "calor": 15,
+   "calor": 14.2,
    "medios": 4
   },
   {
@@ -394,17 +445,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Licey asegura boleto al Round Robin; Estrellas quedan primero",
-   "resumen": "Los Tigres del Licey aseguraron este domingo su clasificación al Round Robin al vencer 14-6 a las Estrellas Orientales en el estadio Tetelo Vargas. Las Estrellas , a pesar de la derrota, se quedaron…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-licey-asegura-boleto-al-round-robin-estrellas-quedan-primero/3754950",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T21:26:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-licey-asegura-boleto-al-round-robin-estrellas-quedan-primero-452a872d-focus-0.26-0.26-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Zaragoza - Real Madrid, en directo: Liga Endesa 2026-27 en vivo hoy",
    "resumen": "Sigue la retransmisión en directo del partido de la 13ª jornada de la Liga Endesa entre Casademont Zaragoza y Real Madrid; hoy, a las 19:00, en As.com.",
@@ -426,17 +466,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Águilas vencen al Escogido y quedan a un paso del RR",
-   "resumen": "Las Águilas Cibaeñas fabricaron ocho carreras entre el tercer y el cuarto episodio y derrotaron 9-3 a los Leones del Escogido la noche de este domingo en el estadio Quisqueya Juan Marichal. Con el…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-aguilas-vencen-al-escogido-y-quedan-a-un-paso-del-rr/3754932",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T20:38:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-aguilas-vencen-al-escogido-y-quedan-a-un-paso-del-rr-f3c99b8d-focus-min0.05-0.3-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El Madrid abre una sima",
    "resumen": "El líder suma en Zaragoza su 13ª victoria sin fallo en la Liga Endesa y aventaja en cuatro triunfos al Valencia y en cinco al Barça. Tavares es decisivo el día que iguala a Carroll.",
@@ -445,16 +474,6 @@ window.DATOS = {
    "fecha": "2026-12-20T20:37:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251651_201501_still.0000001.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: De los Santos pega jonrón y los Gigantes viven",
-   "resumen": "Deyvison De los Santos conectó un jonrón de tres carreras en el primer episodio y los Gigantes derrotaron 7-1 a los Toros del Este la tarde-noche de este domingo en el estadio Julián Javier. Así…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-de-los-santos-pega-jonron-y-los-gigantes-viven/3754923",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T20:04:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/lidom-de-los-santos-pega-jonron-y-los-gigantes-viven-b9603986-focus-0.09-0.39-400-300.jpg",
-   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -474,17 +493,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-20T18:04:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Vladimir Guerrero Jr. debutará este lunes con los Tigres",
-   "resumen": "Vladimir Guerrero Jr. tendrá este lunes un nuevo capítulo en su historia dentro del béisbol dominicano cuando haga su debut con los Tigres del Licey , que recibirán a las Estrellas Orientales en el…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/20/lidom-vladimir-guerrero-jr-debutara-este-lunes-con-los-tigres/3754857",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T17:59:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/20/lidom-vladimir-guerrero-jr-debutara-este-lunes-con-los-tigres-4c45a2da-focus-min0.09-0.53-400-300.jpg",
-   "calor": 3.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -4600,156 +4609,6 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910108",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T01:00Z",
-   "titulo": "Bam Adebayo anota 30 y los Heat vencen a los Bulls",
-   "entradilla": "Los Heat derrotaron 125-120 a los Bulls el lunes 14 de diciembre en el United Center.",
-   "parrafos": [
-    "Por los Heat, Bam Adebayo fue el máximo anotador con 30 puntos, Giannis Antetokounmpo capturó 13 rebotes y Davion Mitchell repartió 14 asistencias.",
-    "El segundo cuarto marcó la diferencia: los Heat lo ganaron 47-24.",
-    "En los Bulls, Norman Powell fue el máximo anotador con 34 puntos y Josh Giddey capturó 8 rebotes.",
-    "Los Heat quedan con récord de 17-8; los Bulls, con 10-15."
-   ],
-   "marcador": {
-    "visita": "Heat",
-    "vc": 125,
-    "local": "Bulls",
-    "lc": 120
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Heat",
-      27,
-      47,
-      28,
-      23,
-      125
-     ],
-     [
-      "Bulls",
-      33,
-      24,
-      34,
-      29,
-      120
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910109",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T01:00Z",
-   "titulo": "Cooper Flagg anota 35 y los Mavericks vencen a los Bucks",
-   "entradilla": "Los Mavericks derrotaron 119-104 a los Bucks el lunes 14 de diciembre en el American Airlines Center.",
-   "parrafos": [
-    "Por los Mavericks, Cooper Flagg fue el máximo anotador con 35 puntos y Daniel Gafford capturó 11 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Mavericks lo ganaron 40-24.",
-    "En los Bucks, Ryan Rollins fue el máximo anotador con 24 puntos, Kel'el Ware capturó 8 rebotes y Tyler Herro repartió 5 asistencias.",
-    "Los Mavericks quedan con récord de 14-10; los Bucks, con 5-22."
-   ],
-   "marcador": {
-    "visita": "Bucks",
-    "vc": 104,
-    "local": "Mavericks",
-    "lc": 119
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Bucks",
-      26,
-      26,
-      24,
-      28,
-      104
-     ],
-     [
-      "Mavericks",
-      20,
-      28,
-      40,
-      31,
-      119
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910110",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-15T01:00Z",
-   "titulo": "Cedric Coward anota 44 y los Grizzlies vencen a los Warriors",
-   "entradilla": "Los Grizzlies derrotaron 135-129 a los Warriors el lunes 14 de diciembre en el FedExForum.",
-   "parrafos": [
-    "Por los Grizzlies, Cedric Coward fue el máximo anotador con 44 puntos, Isaiah Stewart capturó 8 rebotes y Javon Small repartió 7 asistencias.",
-    "El primer cuarto marcó la diferencia: los Grizzlies lo ganaron 43-34.",
-    "En los Warriors, Stephen Curry fue el máximo anotador con 40 puntos, Yaxel Lendeborg capturó 8 rebotes y Draymond Green repartió 7 asistencias.",
-    "Los Grizzlies quedan con récord de 18-9; los Warriors, con 14-11."
-   ],
-   "marcador": {
-    "visita": "Warriors",
-    "vc": 129,
-    "local": "Grizzlies",
-    "lc": 135
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Warriors",
-      34,
-      29,
-      35,
-      31,
-      129
-     ],
-     [
-      "Grizzlies",
-      43,
-      24,
-      34,
-      34,
-      135
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -4759,10 +4618,10 @@ window.DATOS = {
    "fecha": "2026-12-21T23:15:00Z",
    "local": "Toros del Este",
    "visita": "Gigantes del Cibao",
-   "lc": 0,
+   "lc": 7,
    "vc": 0,
    "vivo": true,
-   "estado": "Fin 1ª"
+   "estado": "Baja 5ª"
   },
   {
    "deporte": "beisbol",
@@ -4770,10 +4629,10 @@ window.DATOS = {
    "fecha": "2026-12-21T23:15:00Z",
    "local": "Águilas Cibaeñas",
    "visita": "Leones del Escogido",
-   "lc": 0,
-   "vc": 3,
+   "lc": 2,
+   "vc": 7,
    "vivo": true,
-   "estado": "Alta 2ª"
+   "estado": "Baja 5ª"
   },
   {
    "deporte": "beisbol",
@@ -4781,10 +4640,98 @@ window.DATOS = {
    "fecha": "2026-12-21T23:15:00Z",
    "local": "Tigres del Licey",
    "visita": "Estrellas Orientales",
-   "lc": 0,
-   "vc": 0,
+   "lc": 7,
+   "vc": 1,
    "vivo": true,
-   "estado": "Baja 2ª"
+   "estado": "Baja 6ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T00:00Z",
+   "local": "Hornets",
+   "visita": "76ers",
+   "lc": 61,
+   "vc": 55,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T00:00Z",
+   "local": "Cavaliers",
+   "visita": "Knicks",
+   "lc": 53,
+   "vc": 47,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T00:00Z",
+   "local": "Magic",
+   "visita": "Kings",
+   "lc": 70,
+   "vc": 49,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T00:30Z",
+   "local": "Nets",
+   "visita": "Trail Blazers",
+   "lc": 41,
+   "vc": 35,
+   "vivo": true,
+   "estado": "8:01 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T00:30Z",
+   "local": "Heat",
+   "visita": "Bulls",
+   "lc": 50,
+   "vc": 44,
+   "vivo": true,
+   "estado": "7:31 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "local": "Timberwolves",
+   "visita": "Suns",
+   "lc": 8,
+   "vc": 11,
+   "vivo": true,
+   "estado": "6:10 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "local": "Pelicans",
+   "visita": "Grizzlies",
+   "lc": 14,
+   "vc": 16,
+   "vivo": true,
+   "estado": "6:28 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "local": "Spurs",
+   "visita": "Bucks",
+   "lc": 12,
+   "vc": 5,
+   "vivo": true,
+   "estado": "7:51 - 1st"
   },
   {
    "deporte": "futbol",
@@ -5104,86 +5051,6 @@ window.DATOS = {
    "vc": 5,
    "estado": "Final",
    "cid": "c-lidom-851534"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:00Z",
-   "local": "Hornets",
-   "visita": "76ers",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:00Z",
-   "local": "Cavaliers",
-   "visita": "Knicks",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:00Z",
-   "local": "Magic",
-   "visita": "Kings",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:30Z",
-   "local": "Nets",
-   "visita": "Trail Blazers",
-   "lc": null,
-   "vc": null,
-   "estado": "8:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:30Z",
-   "local": "Heat",
-   "visita": "Bulls",
-   "lc": null,
-   "vc": null,
-   "estado": "8:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "local": "Timberwolves",
-   "visita": "Suns",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "local": "Pelicans",
-   "visita": "Grizzlies",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "local": "Spurs",
-   "visita": "Bucks",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",

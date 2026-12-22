@@ -1,7 +1,90 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T10:57:37.590Z",
+ "actualizado": "2026-12-22T11:55:07.212Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T11:41:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Supremo confirma la condena a Rubiales por su beso a Jenni Hermoso",
+   "resumen": "El alto tribunal ha revisado la sentencia de la Audiencia Nacional y mantiene, por cuatro votos a uno, el delito de agresión sexual en un momento en el que el nombre del exdirigente suena para volver…",
+   "enlace": "https://as.com/futbol/el-supremo-confirma-la-condena-a-rubiales-por-su-beso-a-jenni-hermoso-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T11:35:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XOTHTNWEJVDDZNTLSWGWFE6UG4.jpg?auth=e2a746ebf14b8a032beaf84a7385a52245c02f5ff59b9aaa44fb77100d6fd89e",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Evra: “Que se vaya Bruno, que se marche en enero al Barcelona o al Real Madrid”",
+   "resumen": "Patrice Evra, quien partició en el podcast de Rio Ferdinand, quiere que el capitán del Manchester United se vaya del club y, además, no le considera un líder.",
+   "enlace": "https://as.com/futbol/internacional/que-se-vaya-bruno-que-se-marche-en-enero-al-barcelona-o-al-real-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T11:23:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Marc Scuri, el último golpe de Luis García",
+   "resumen": "El atacante catalán marca en su debut en Primera en otra demostración del peso que tiene la cantera para el técnico sevillista.",
+   "enlace": "https://as.com/futbol/primera/marc-scuri-el-ultimo-golpe-de-luis-garcia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T11:19:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SADTNBTIEBK2JDOBJUW3JGFIXQ.jpg?auth=369a11d9b25644a892cba47a7c587363edc81e8ab58c279e09990138a99ae67d",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aidivandi contradice a Beristáin",
+   "resumen": "El empresario iraní habló para Granada Hoy y aseguró que está intentado comprar el Granada a pesar de que el copresidente aseguró que solo hay una propuesta sobre la mesa, no lo mencionó, pero se…",
+   "enlace": "https://as.com/futbol/segunda/aidivandi-contradice-a-beristain-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T11:05:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGYYBMSIZBHATIJ5K5RD7MVCZ4.jpg?auth=00da30f0784fcb1371e3d90a64f3b99baf871a6aed5bc132230b8c3ac8f8cf79",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cancelo: el defensa con alma de delantero",
+   "resumen": "Su posición en el campo es la de lateral pero su mentalidad es atacante y sus números así lo demuestran.",
+   "enlace": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T10:19:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BZV7VEJ34NC7DNQHIXL2SXXRWI.webp?auth=afaf0bd71114d8f2666ac5fd56e167c3e5728934fa912ac847a41bdd11343a7d",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Julián Alvarez, solo trece goles en un 2026 horrible",
+   "resumen": "El jugador del Atlético ha marcado trece tantos y repartido once asistencias en este año. En esta Liga lleva dos goles y en la segunda parte de la 25-26 hizo uno, ante el Oviedo. Sí fue determinante…",
+   "enlace": "https://as.com/futbol/primera/julian-alvarez-solo-trece-goles-en-un-2026-horrible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T10:19:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/67F7TXXGXJL2BAO4WXRHUPMQ24.jpg?auth=62c571dd877d1ae4c145876c504ee302b2224788b8c55c120949aab69dad7f25",
+   "calor": 10.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Madrid renueva a Beltrán Capote: “Es una bestia”",
+   "resumen": "Nuevo contrato hasta 2029 para el mediapunta. Un ‘diez’ con olfato de ‘nueve’. Sin ser delantero, pichichi liguero con el Juvenil B. En año y medio, 36 goles y 30 asistencias.",
+   "enlace": "https://as.com/futbol/mas_futbol/el-madrid-renueva-a-beltran-capote-es-una-bestia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T10:13:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H5QKL7KD6NEOLCOJ4DCFEFOZKA.jpg?auth=b43b8a71df1a2ce866ebe0f5bff4783e2c3629247dcd0170df671df429977485",
+   "calor": 6.7
+  },
   {
    "deporte": "futbol",
    "titulo": "Lleva 4M de visualizaciones solo en ‘X’: El Día Después capta uno de sus vídeos más históricos de largo con esta pareja del Levante",
@@ -10,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:48:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252150_094429_still.0000001.jpg",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -21,7 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:42:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TFKUER2Y7ZFL5FRN47AJ4H6FMM.jpg?auth=83576a195b7b6ab032e77ba41692b3aea3fb8ae7036b8082d130387a51ba68a1",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "boxeo",
@@ -31,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -41,17 +124,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:08:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVXOAU4RWNMQVBSUAOCOMIRP3A.jpg?auth=9f1dd6ec5cdc3e5b7ba66ea3095453d35838571498a1d10e33fe0f56561765b7",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
-   "titulo": "Roberto, alternativa del Milan a Endrick",
-   "resumen": "La lesión del canterano perico Mario Gila, según la ‘Gazzetta dello Sport’, ha reordenado las prioridades en enero del club italiano, que ve en el ariete del Espanyol una opción asequible.",
+   "titulo": "Roberto, alternativa del Milan a Endrick y apuesta firme de la Premier",
+   "resumen": "La lesión del canterano perico Mario Gila, según la ‘Gazzetta dello Sport’, hace al ariete del Espanyol más asequible para el ataque. Un club de la Premier, dispuesto a abonar su cláusula.",
    "enlace": "https://as.com/futbol/primera/roberto-alternativa-del-milan-a-endrick-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-22T08:59:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YW4PNFEZCVKXFMLNITIOVLM6QU.jpg?auth=d6684d70a1410a0060cd954540292d2d47d0f96042c83993a1f4ef4f58e57b11",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -61,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:52:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UFMXZGEZCZJIZI2P7A36KEZJOM.jpg?auth=558b01b968d7052335505f24abfcc396e210df986b7d1b8d2346fb73c96acc3a",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -71,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:51:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ON45DNNWJZMPRBHT57NWIAKMPQ.jpg?auth=d569d2ddf1a7e7a3ffc8fe662e7ac7f89f0700b66750dba95669960a0fcd3ab0",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -91,27 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:36:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BROWN7JIF5M5HOAXM37GWJYJAU.jpg?auth=f933cc67cbca2cfa39137baac01092310a81516523ff0551e478db7dce25ec05",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Cádiz, en situación crítica",
-   "resumen": "El equipo amarillo va camino de descender a Primera Federación si no lo remedia a corto plazo. Solo ha ganado seis partidos en 2026 y ha tenido cinco entrenadores. Juanito, tras su salida del Córdoba…",
-   "enlace": "https://as.com/futbol/segunda/el-cadiz-en-situacion-critica-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T08:34:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TV5VYUPM3ZF45EJZM3DGJI5QWI.jfif?auth=cd633c2709ed4b8fc0b59cf46ac68e3e6089c14eff6c8b815452eada983df268",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Muere Jack Bicknell, leyenda de Boston College y de los Barcelona Dragons, a los 88 años",
-   "resumen": "El entrenador falleció este lunes, según confirmó Boston College en redes sociales. Entrenó también a los Barcelona Dragons en la década de los 90.",
-   "enlace": "https://as.com/masdeporte/polideportivo/muere-jack-bicknell-leyenda-de-boston-college-y-de-los-barcelona-dragons-a-los-88-anos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T08:23:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3364X3K4PFA7HIRL6QZDTC66WE.jfif?auth=66f52e9f270fcdf99edd8ad06e7d6f46be306fc0a20472782542c16fa11c3521",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -121,17 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T07:38:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gol de Suñé que pasó del mito a la realidad y las increíbles vivencias del árbitro: a 50 años de la primera final entre Boca y River",
-   "resumen": "El 22 de diciembre de 1976, el conjunto de la Ribera se impuso sobre los Millonarios en el estadio de Racing y logró el título del Nacional de aquel año",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/el-gol-de-sune-que-paso-del-mito-a-la-realidad-y-las-increibles-vivencias-del-arbitro-a-50-anos-de-la-primera-final-entre-boca-y-river/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T06:38:45.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/Y7W6PGOTU5BRZJPFVHUJ4BMABE.jpg?auth=acea47af0e839575a84f251f88c6f64c0e6784f3ed405e5cca7ca9dd5118bee7&smart=true&width=1920&height=1080",
-   "calor": 5.3
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -141,17 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:37:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 5.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Tony Parker: cuando quieres hacerlo todo",
-   "resumen": "Propietario y presidente del Asvel, que hoy recibe al Barça, el que fuera base de los Spurs intenta aplicar conceptos de la NBA a la Euroliga como entrenador. Y eso, claro, no siempre resulta.",
-   "enlace": "https://as.com/baloncesto/euroliga/tony-parker-cuando-quieres-hacerlo-todo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:33:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -161,38 +204,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
-   "deporte": "futbol",
-   "titulo": "Arthur: “Nunca me molestó la comparación con Xavi e Iniesta”",
-   "resumen": "El medio brasileño llegó al Barça con estatus de estrella. No terminó de cuajar. Se pasó por Juventus, Liverpool, Fiorentina, Girona y ahora está en el Santos tras volver a Gremio.",
-   "enlace": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n/",
+   "deporte": "baloncesto",
+   "titulo": "Tony Parker: cuando quieres hacerlo todo",
+   "resumen": "Propietario y presidente del Asvel, que hoy recibe al Barça, el que fuera base de los Spurs intenta aplicar conceptos de la NBA a la Euroliga como entrenador. Y eso, claro, no siempre resulta.",
+   "enlace": "https://as.com/baloncesto/euroliga/tony-parker-cuando-quieres-hacerlo-todo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-22T06:11:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FY5KYJJB5JBIFCCYTSLJNOXRQM.jpg?auth=17c3dda396adaa37d9b4125f8774640761d1d503f390df3cf3f477369f47e893",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Supermán Diomande",
-   "resumen": "Otro partido mayúsculo en Riazor. Creativo, decisivo y una bala: con 35,08 km/h fue el más veloz en A Coruña... Inabarcable para su competidor Vinicius.",
-   "enlace": "https://as.com/futbol/primera/superman-diomande-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:05:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F6QW25TQPBN7DNY5HU5L3IYFYU.jpg?auth=a4602432586374a65cb06905950b9a85fa0b641d0ec046806e7cea56f50be10b",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sarabia firma ya el tercer mejor debut en la historia del Espanyol",
-   "resumen": "El entrenador alcanza la Navidad invicto tras sus seis primeras jornadas de Liga, algo que solo lograron Scopelli, quien alargó la racha a 11, y Miera, que se quedó en ocho.",
-   "enlace": "https://as.com/futbol/primera/sarabia-firma-ya-el-tercer-mejor-debut-en-la-historia-del-espanyol-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T05:35:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BAAFAXAYN5NITFQGBU5IDDV7A4.jpg?auth=75524f2b717ff42d82510a423028a13640a4896323c731c3b576ef8eba19b491",
-   "calor": 8.8,
-   "medios": 2
+   "fecha": "2026-12-22T06:33:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -202,7 +224,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.562-1000-0.jpeg",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -213,7 +235,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 7.8,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -224,18 +246,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:22:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 9.7,
+   "calor": 9.2,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Leandro Paredes logró el Olimpia de Oro: los premios para Messi, Colapinto, Faustino Oro y todos los ganadores",
-   "resumen": "El capitán de Boca Juniors se consagró con el máximo galardón del deporte argentino, en una gala que también reconoció a Riquelme, Fangio, Scaloni, Tapia y Las Murciélagas",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T03:22:16.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1280&height=720",
-   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -245,7 +257,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:08:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 9.6,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -256,7 +268,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 7.3,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -267,7 +279,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -277,17 +289,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T01:52:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino",
-   "resumen": "El delantero de 33 años es agente libre y fue vinculado a un importante club. Ya había sonado en River Plate",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T01:07:53.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RFL6IP3L7JDQPEWKCORNXF72TQ.jpg?auth=04844f2d721790bf78e780858e277413fb146018230414a1c63d391aeb28e9fd&smart=true&width=864&height=486",
-   "calor": 2.6
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -297,7 +299,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/la-data-que-empuja-a-la-mlb-a-los-18-anos-724e7856-focus-0-0-400-300.jpg",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -307,7 +309,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:26:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
-   "calor": 6.2,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -318,7 +320,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:05:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -328,7 +330,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-pena-lopez-y-lao-al-frente-por-el-novato-del-ano-de-lidom-a9d36aa6-focus-min0.01-0.24-400-300.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -338,7 +340,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/toros-desatan-el-torolio-con-triunfo-12-2-y-sepultan-a-gigantes-422a19ad-focus-min0.09-0.86-400-300.jpg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -349,7 +351,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/las-aguilas-se-clasificaron-a-pesar-de-caer-ante-el-escogido-71866632-focus-0-0-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {

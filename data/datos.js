@@ -1,7 +1,18 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T05:02:12.051Z",
+ "actualizado": "2026-12-22T05:58:50.521Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "Vladimir Guerrero Jr., un refuerzo de U$500 millones para el Licey",
+   "resumen": "El draft de reingreso está a pocos días de celebrarse. Sin embargo, los Tigres del Licey no tuvieron que esperar a ese proceso para sumar un",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/vladimir-guerrero-jr-refuerzo-u-500-millones-licey_934619.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T05:10:27.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.562-1000-0.jpeg",
+   "calor": 13.1,
+   "medios": 2
+  },
   {
    "deporte": "beisbol",
    "titulo": "Con pitcheo de Courtney y tres jonrones, Toros eliminan a los Gigantes",
@@ -10,7 +21,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 10.7,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -21,7 +32,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:22:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 12.7,
+   "calor": 12.2,
    "medios": 2
   },
   {
@@ -32,7 +43,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T03:22:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1280&height=720",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -42,7 +53,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:08:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 12.5,
+   "calor": 12.1,
    "medios": 2
   },
   {
@@ -53,7 +64,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -64,7 +75,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
-   "calor": 8
+   "calor": 7.5
   },
   {
    "deporte": "baloncesto",
@@ -74,7 +85,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T01:52:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.9
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -84,7 +95,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T01:07:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RFL6IP3L7JDQPEWKCORNXF72TQ.jpg?auth=04844f2d721790bf78e780858e277413fb146018230414a1c63d391aeb28e9fd&smart=true&width=864&height=486",
-   "calor": 5.5
+   "calor": 5.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "La data que empuja a la MLB a los 18 años",
+   "resumen": "En Grandes Ligas las decisiones se toman por lo que dictan los números grandes, por tendencias y gráficos que ilustran hacia donde apuntan las agujas; no solo en el terreno. Igual en las oficinas, los…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/22/la-data-que-empuja-a-la-mlb-a-los-18-anos/3755788",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-22T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/22/la-data-que-empuja-a-la-mlb-a-los-18-anos-724e7856-focus-0-0-400-300.jpg",
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -94,7 +115,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T00:45:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KKVCWBUTKZGLTBVEYASQV7VQ2I.png?auth=199fec0d8b9669c9959228fe3795d7cdfab694757ed2b265f4ec288649870a3b&smart=true&width=2752&height=1536",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -104,7 +125,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T00:32:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOT6U5P6HBBULGFT4TCC3LQ54E.JPG?auth=59b077e3296ea575e12807592748e342084741173c980f5a5546c305c2f2f7d5&smart=true&width=2737&height=1540",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -115,7 +136,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:26:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
-   "calor": 13.2,
+   "calor": 12.7,
    "medios": 3
   },
   {
@@ -126,7 +147,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:05:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "beisbol",
@@ -136,7 +157,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-pena-lopez-y-lao-al-frente-por-el-novato-del-ano-de-lidom-a9d36aa6-focus-min0.01-0.24-400-300.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -146,7 +167,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T23:56:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5VTYS3MEB5HQNEGXQN7AOLUQ34.jpg?auth=d851dd493ecef02b5ce8587b0e8992dfe40329a25344a0618451db480b73a826&smart=true&width=1920&height=1080",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -156,7 +177,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T23:48:57.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7OHR6R3CVBV3D6R76U57EWX4E.JPG?auth=346f9251d14a89da9ab9b358f8af543f27339bb8fcead955302e7d626ced7792&smart=true&width=5505&height=3286",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -166,7 +187,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/toros-desatan-el-torolio-con-triunfo-12-2-y-sepultan-a-gigantes-422a19ad-focus-min0.09-0.86-400-300.jpg",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -177,7 +198,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/las-aguilas-se-clasificaron-a-pesar-de-caer-ante-el-escogido-71866632-focus-0-0-400-300.jpg",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -188,7 +209,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T23:04:29.000Z",
    "imagen": null,
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -198,7 +219,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:31:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252060_215834_still.0000001.jpg",
-   "calor": 4.2
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -208,7 +229,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:26:06.000Z",
    "imagen": null,
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "futbol",
@@ -218,7 +239,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:24:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DLMQHZRMXVM75PI5IB7GURDYEE.jpg?auth=04a635c3dc8c12bbd81ef1b917e4a3e0674c97e081a3a27591774bcaaca271bd",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -228,7 +249,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T22:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-licey-vence-a-las-estrellas-en-el-debut-de-guerrero-jr-y-uribe-8f65ddff-focus-0-0.27-400-300.jpg",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -239,7 +260,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T22:12:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/Y7D2GC43VVD3FKCDNC6NVHDCZ4.jpg?auth=43010556f8609d0b726207a7f77f698f885735170043dd8a92172c3d49fccea7&smart=true&width=1920&height=1080",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -249,7 +270,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T22:08:51.000Z",
    "imagen": null,
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -259,7 +280,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:59:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
-   "calor": 12,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -270,7 +291,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:55:09.000Z",
    "imagen": null,
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -280,7 +301,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:52:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/mlb-ligas-de-mexico-y-venezuela-abren-cupos-para-peloteros-636ce124-focus-min0.08-0.41-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.4,
    "medios": 2
   },
   {
@@ -291,7 +312,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T21:46:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -301,18 +322,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/01/shohei-ohtani-dodgers-le-entregan-a-ohtani-el-ultimo-chance-52203ac2-focus-min0.46-0.58-400-300.jpg",
-   "calor": 3.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Manchester United, ante un mercado crucial para su salvación",
-   "resumen": "La derrota el domingo en la cancha del Arsenal por 3-2 llevó al United a ser el colista de la Premier League, una situación insólita para el club que comparte el récord de 20 títulos de campeón.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261221/manchester-united-mercado-crucial-salvacion_934570.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-21T21:37:28.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/11/18/6afdc67cd58c0.webp",
-   "calor": 15.8,
-   "medios": 4
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -322,7 +332,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/04/26/nba-kevin-durant-no-estara-con-houston-en-cuarto-partido-31c26083-focus-0.3-0.54-400-300.jpg",
-   "calor": 7.6,
+   "calor": 7.1,
    "medios": 2
   },
   {
@@ -333,7 +343,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T20:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-vladimir-guerrero-jr-recibe-dos-boletos-en-estreno-con-licey-c8426b0e-focus-0.09-0.15-400-300.jpg",
-   "calor": 5.5
+   "calor": 9,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -343,7 +354,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T18:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol-08e5894c-focus-0-0-400-300.jpg",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -368,27 +379,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Fernando Tatis Sr. deja la dirigencia de Tiburones en Venezuela",
-   "resumen": "Fernando Tatis Sr. renunció de manera irrevocable como mánager de los Tiburones de La Guaira , por lo que el estratega dominicano no seguirá dirigiendo al conjunto salado en lo que resta de la campaña…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela/3755554",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-21T15:39:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela-0764dfd9-focus-min0.09-0.49-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Premier League llama a la puerta de Carlos Corberán",
-   "resumen": "El Ipswich Town se interesa por el técnico valenciano tras la destitución de Gary O’Neil.",
-   "enlace": "https://as.com/futbol/internacional/la-premier-league-llama-a-la-puerta-de-carlos-corberan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T14:45:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Un ex de la NBA para Sergio Scariolo",
    "resumen": "El entrenador italiano regresa a la Euroliga con el Hapoel, al que dirigirá mañana por primera vez. Jared Butler, fichaje de peso.",
@@ -407,17 +397,6 @@ window.DATOS = {
    "fecha": "2026-12-21T11:08:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
    "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La decisión que tomó Chelsea con Garnacho de cara al próximo mercado de pases y su incierto futuro en la Premier League",
-   "resumen": "El entrenador español Xabi Alonso fue consultado sobre el irregular presente del atacante en Aston Villa",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-chelsea-con-garnacho-de-cara-al-proximo-mercado-de-pases-y-su-incierto-futuro-en-la-premier-league/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T10:55:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/X55SJ7YDMVDDRK5WBHITLEUF34.JPG?auth=1f4328a19a08fed49e143fdf84c013afc15afc92e770cdd6cd6895ca2314e474&smart=true&width=4055&height=2798",
-   "calor": 13.5,
-   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -471,16 +450,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "MLB: El experimento de los Cubs sin dirigente",
-   "resumen": "\"Un hombre con una idea nueva es un loco hasta que la idea triunfa\" Mark Twain “ Si bien es cierto que no son iguales dos juegos de béisbol, para el Licey dar un golpe de efecto debe recurrir a la…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/21/mlb-el-experimento-de-los-cubs-sin-dirigente/3754978",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-21T05:20:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/mlb-el-experimento-de-los-cubs-sin-dirigente-195080a6-focus-0.06-0.39-400-300.png",
-   "calor": 3.5
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El duro castigo de la NBA a los Bucks por eludir el tope salarial",
    "resumen": "Tras una investigación que duró casi seis meses, la NBA determinó el sábado que los Milwaukee Bucks eludieron el tope salarial . Como consecuencia, la liga despojará a la franquicia de dos selecciones…",
@@ -523,6 +492,106 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910168",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T03:30Z",
+   "titulo": "Los Nuggets arrollan 126-88 a los Clippers",
+   "entradilla": "Los Nuggets derrotaron 126-88 a los Clippers el lunes 21 de diciembre en el Intuit Dome.",
+   "parrafos": [
+    "Por los Nuggets, Rui Hachimura fue el máximo anotador con 23 puntos, Derrick Jones Jr. capturó 11 rebotes y Nikola Jokic repartió 12 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Nuggets lo ganaron 33-16.",
+    "En los Clippers, Aaron Gordon fue el máximo anotador con 13 puntos, Gradey Dick capturó 11 rebotes y Jalen Pickett repartió 5 asistencias.",
+    "Los Nuggets quedan con récord de 15-12; los Clippers, con 5-23."
+   ],
+   "marcador": {
+    "visita": "Nuggets",
+    "vc": 126,
+    "local": "Clippers",
+    "lc": 88
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Nuggets",
+      32,
+      29,
+      33,
+      32,
+      126
+     ],
+     [
+      "Clippers",
+      20,
+      26,
+      16,
+      26,
+      88
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910167",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T03:00Z",
+   "titulo": "Luka Doncic anota 39 y los Lakers vencen a los Pacers",
+   "entradilla": "Los Lakers derrotaron 109-108 a los Pacers el lunes 21 de diciembre en el crypto.com Arena.",
+   "parrafos": [
+    "Por los Lakers, Luka Doncic fue el máximo anotador con 39 puntos y Walker Kessler capturó 20 rebotes.",
+    "El primer cuarto marcó la diferencia: los Lakers lo ganaron 32-20.",
+    "En los Pacers, Aaron Nesmith fue el máximo anotador con 23 puntos, Ivica Zubac capturó 9 rebotes y Andrew Nembhard repartió 9 asistencias.",
+    "Los Lakers quedan con récord de 23-6; los Pacers, con 12-17."
+   ],
+   "marcador": {
+    "visita": "Pacers",
+    "vc": 108,
+    "local": "Lakers",
+    "lc": 109
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Pacers",
+      20,
+      35,
+      26,
+      27,
+      108
+     ],
+     [
+      "Lakers",
+      32,
+      23,
+      29,
+      25,
+      109
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910164",
    "tipo": "cronica",
@@ -4645,153 +4714,30 @@ window.DATOS = {
     ]
    },
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "r-lidom-2026-12-16",
-   "tipo": "cronica",
-   "resumen": true,
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:30:00.000Z",
-   "titulo": "Resumen LIDOM: triunfos de Gigantes, Estrellas y Tigres el miércoles 16",
-   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
-   "parrafos": [
-    "La LIDOM tuvo 3 juegos el miércoles 16 de diciembre. Estos fueron los resultados: Leones del Escogido 6, Gigantes del Cibao 15; Águilas Cibaeñas 2, Estrellas Orientales 4; Toros del Este 5, Tigres del Licey 9.",
-    "Los Gigantes del Cibao aplastan 15-6 a los Leones del Escogido. Marcell Ozuna se fue de 4-3 con dos jonrones, un doble y cuatro impulsadas. También destacaron Julio Carreras (2-1, un jonrón, tres impulsadas) y Noelvi Marte (4-2, dos impulsadas). Los Gigantes del Cibao conectaron doce imparables por 12 de los Leones del Escogido.",
-    "Las Estrellas Orientales derrotan 4-2 a las Águilas Cibaeñas. Robinson Canó se fue de 4-2 con una impulsada. Las Estrellas Orientales conectaron cinco imparables por 5 de las Águilas Cibaeñas.",
-    "Los Tigres del Licey remontan y vencen 9-5 a los Toros del Este. Elier Hernandez se fue de 4-3 con dos impulsadas. También destacaron Bryan Lavastida (5-3, dos impulsadas) y Gustavo Nunez (5-3, una impulsada). Los Tigres del Licey conectaron 14 imparables por 11 de los Toros del Este.",
-    "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .346; Luis Pena (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 0.94."
-   ],
-   "tabla": {
-    "cabeceras": [
-     "Visitante",
-     "C",
-     "Local",
-     "C"
-    ],
-    "filas": [
-     [
-      "Leones del Escogido",
-      6,
-      "Gigantes del Cibao",
-      15
-     ],
-     [
-      "Águilas Cibaeñas",
-      2,
-      "Estrellas Orientales",
-      4
-     ],
-     [
-      "Toros del Este",
-      5,
-      "Tigres del Licey",
-      9
-     ]
-    ]
-   },
-   "cids": [
-    "c-lidom-851494",
-    "c-lidom-851511",
-    "c-lidom-851443"
-   ],
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851494",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:00:00Z",
-   "titulo": "Los Gigantes del Cibao aplastan 15-6 a los Leones del Escogido",
-   "entradilla": "Los Gigantes del Cibao derrotaron 15-6 a los Leones del Escogido el miércoles 16 de diciembre en el Estadio Julian Javier.",
-   "parrafos": [
-    "Marcell Ozuna se fue de 4-3 con dos jonrones, un doble y cuatro impulsadas. También destacaron Julio Carreras (2-1, un jonrón, tres impulsadas) y Noelvi Marte (4-2, dos impulsadas). Los Gigantes del Cibao conectaron doce imparables por 12 de los Leones del Escogido.",
-    "El racimo decisivo llegó en la cuarta entrada, cuando los Gigantes del Cibao fabricaron cuatro carreras.",
-    "Wily Peralta se llevó la victoria tras lanzar cinco entradas, en las que permitió dos carreras limpias y ponchó a tres bateadores. La derrota fue para Zach Plesac (dos entradas, tres carreras limpias).",
-    "Por los Leones del Escogido, Vidal Bruján se fue de 5-2 con un jonrón y una impulsada. Los Leones del Escogido cometieron dos errores a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Leones del Escogido",
-    "vc": 6,
-    "local": "Gigantes del Cibao",
-    "lc": 15
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Leones del Escogido",
-      0,
-      0,
-      1,
-      0,
-      2,
-      0,
-      0,
-      2,
-      1,
-      6,
-      12,
-      2
-     ],
-     [
-      "Gigantes del Cibao",
-      2,
-      1,
-      0,
-      4,
-      3,
-      1,
-      0,
-      4,
-      "X",
-      15,
-      12,
-      1
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-22T03:00Z",
-   "local": "Lakers",
-   "visita": "Pacers",
-   "lc": 90,
-   "vc": 96,
-   "vivo": true,
-   "estado": "8:11 - 4th"
+   "fecha": "2026-12-22T03:30Z",
+   "local": "Clippers",
+   "visita": "Nuggets",
+   "lc": 88,
+   "vc": 126,
+   "estado": "Final",
+   "cid": "c-nba-401910168"
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-22T03:30Z",
-   "local": "Clippers",
-   "visita": "Nuggets",
-   "lc": 52,
-   "vc": 78,
-   "vivo": true,
-   "estado": "5:21 - 3rd"
+   "fecha": "2026-12-22T03:00Z",
+   "local": "Lakers",
+   "visita": "Pacers",
+   "lc": 109,
+   "vc": 108,
+   "estado": "Final",
+   "cid": "c-nba-401910167"
   },
   {
    "deporte": "baloncesto",
@@ -5482,14 +5428,14 @@ window.DATOS = {
        "8.5"
       ],
       [
-       "Indiana Pacers",
+       "Chicago Bulls",
        12,
-       16,
-       ".429",
-       "8.5"
+       17,
+       ".414",
+       "9"
       ],
       [
-       "Chicago Bulls",
+       "Indiana Pacers",
        12,
        17,
        ".414",
@@ -5537,10 +5483,10 @@ window.DATOS = {
       ],
       [
        "Los Angeles Lakers",
-       22,
+       23,
        6,
-       ".786",
-       "1.5"
+       ".793",
+       "1"
       ],
       [
        "Houston Rockets",
@@ -5579,10 +5525,10 @@ window.DATOS = {
       ],
       [
        "Denver Nuggets",
-       14,
+       15,
        12,
-       ".538",
-       "8.5"
+       ".556",
+       "8"
       ],
       [
        "Oklahoma City Thunder",
@@ -5622,9 +5568,9 @@ window.DATOS = {
       [
        "LA Clippers",
        5,
-       22,
-       ".185",
-       "18"
+       23,
+       ".179",
+       "18.5"
       ],
       [
        "Sacramento Kings",

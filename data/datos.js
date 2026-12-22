@@ -1,48 +1,7 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T04:00:16.170Z",
+ "actualizado": "2026-12-22T05:02:12.051Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Adiós Apache: Tevez vivió una despedida soñada y mágica en La Bombonera",
-   "resumen": "El ídolo de Boca tuvo su homenaje, en una jornada que tuvo de todo: lágrimas, alegrías y un reencuentro con grandes figuras del mundo del fútbol.",
-   "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17663590/carlos-tevez-despedida-sonada-magica-emotiva-boca-adios-apache",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:32:49.000Z",
-   "imagen": null,
-   "calor": 9.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "NFL: ¿Qué dejó la Semana 15 después de la jornada dominical?",
-   "resumen": "¿Cuáles fueron las lecciones más importantes que aprendieron los equipos de la liga en el décimo quinto fin de semana de la temporada 2026?",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17664731/nfl-conclusiones-partidos-jornada-dominical-semana-15",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:31:53.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Cuáles son los rivales de los equipos mexicanos en Champions Cup?",
-   "resumen": "La Liga MX cuenta con una representación de nueve equipos en el torneo de Concacaf, que se pone en marcha el 2 de febrero.",
-   "enlace": "https://espndeportes.espn.com/futbol/norte-centro-america/nota/_/id/17666827/concacaf-champions-cup-sorteo-equipos-mexicanos-rivales",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:30:25.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Messi vs. Cartaginés y Chivas frente a Saprissa en Champions Cup",
-   "resumen": "Inter Miami se medirá a Cartaginés, Guadalajara enfrentará a Saprissa y Alajuelense podría cruzarse con América en octavos de final",
-   "enlace": "https://espndeportes.espn.com/futbol/costa-rica/nota/_/id/17666862/messi-chivas-sorteo-concachampions",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:30:25.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
   {
    "deporte": "beisbol",
    "titulo": "Con pitcheo de Courtney y tres jonrones, Toros eliminan a los Gigantes",
@@ -51,7 +10,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 11.3,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -62,7 +21,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:22:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 13.2,
+   "calor": 12.7,
    "medios": 2
   },
   {
@@ -73,48 +32,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T03:22:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1280&height=720",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Santiago Baños queda fuera del América, fuentes",
-   "resumen": "Según fuentes consultadas por ESPN aseguran que Santiago Baños todavía estará presente este martes en el Estadio Banorte en la Final de la Liga MX Femenil, donde las Águilas se medirán a Rayadas en…",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17666443/america-santiago-banos-queda-fuera-liga-mx",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:10:15.000Z",
-   "imagen": null,
-   "calor": 7.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "FMF suspende a 10 jugadores por amaño de partidos",
-   "resumen": "La FMF impuso un total de 100 años de castigo a 10 futbolistas de la Liga Premier y la Liga de Expansión MX por amaño de partidos; la sanción más severa alcanzó los 18 años.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667126/fmf-suspende-10-jugadores-amano-partidos-liga-expansion-premier",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:10:15.000Z",
-   "imagen": null,
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid: Mourinho ve 'mano negra' en derrotas",
-   "resumen": "El técnico del Real Madrid dijo estar convencido de que en las derrotas ante el Atlético y Betis su equipo sufrió \"mano negra\".",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17663294/real-madrid-mourinho-vinicius-banquillo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:10:15.000Z",
-   "imagen": null,
-   "calor": 21.6,
-   "medios": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona dejará otra vez el Camp Nou en 2027",
-   "resumen": "El Barcelona tiene previsto retomar las obras del Camp Nou en mayo de 2027 y volverá a mudarse al Estadi Olímpic a la espera de que su casa quede finalizada a inicios de 2028.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665086/barcelona-cierre-camp-nou-febrero-2028-obras",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:10:15.000Z",
-   "imagen": null,
-   "calor": 5.6
+   "calor": 6.7
   },
   {
    "deporte": "beisbol",
@@ -124,7 +42,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:08:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 13.1,
+   "calor": 12.5,
    "medios": 2
   },
   {
@@ -135,7 +53,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -146,7 +64,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
-   "calor": 8.5
+   "calor": 8
   },
   {
    "deporte": "baloncesto",
@@ -156,18 +74,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T01:52:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aston Villa da la sorpresa y vence, con diez, a Chelsea en Stamford Bridge",
-   "resumen": "Un doblete de Alysson sentenció a los Blues y los aleja de los puestos de Champions.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879202/aston-villa-chelsea",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T01:33:29.000Z",
-   "imagen": null,
-   "calor": 12.8,
-   "medios": 3
+   "calor": 7.9
   },
   {
    "deporte": "futbol",
@@ -177,7 +84,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T01:07:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RFL6IP3L7JDQPEWKCORNXF72TQ.jpg?auth=04844f2d721790bf78e780858e277413fb146018230414a1c63d391aeb28e9fd&smart=true&width=864&height=486",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -187,8 +94,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T00:45:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KKVCWBUTKZGLTBVEYASQV7VQ2I.png?auth=199fec0d8b9669c9959228fe3795d7cdfab694757ed2b265f4ec288649870a3b&smart=true&width=2752&height=1536",
-   "calor": 9.9,
-   "medios": 2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -198,8 +104,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T00:32:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOT6U5P6HBBULGFT4TCC3LQ54E.JPG?auth=59b077e3296ea575e12807592748e342084741173c980f5a5546c305c2f2f7d5&smart=true&width=2737&height=1540",
-   "calor": 13.8,
-   "medios": 3
+   "calor": 9.3,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -209,7 +115,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:26:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
@@ -220,7 +126,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:05:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
-   "calor": 7.5
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Peña, López y Lao, al frente por el Novato del Año de Lidom",
+   "resumen": "Los lanzadores Luis Peña y Leandro López , de las Águilas , y Sauryn Lao , del Escogido, encabezan la carrera por el premio Novato del Año de la campaña actual de la Lidom . Los tres llegan al tramo…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/lidom-pena-lopez-y-lao-al-frente-por-el-novato-del-ano-de-lidom/3755723",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-21T23:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-pena-lopez-y-lao-al-frente-por-el-novato-del-ano-de-lidom-a9d36aa6-focus-min0.01-0.24-400-300.jpg",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -230,8 +146,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T23:56:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5VTYS3MEB5HQNEGXQN7AOLUQ34.jpg?auth=d851dd493ecef02b5ce8587b0e8992dfe40329a25344a0618451db480b73a826&smart=true&width=1920&height=1080",
-   "calor": 9.5,
-   "medios": 2
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -241,7 +156,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T23:48:57.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7OHR6R3CVBV3D6R76U57EWX4E.JPG?auth=346f9251d14a89da9ab9b358f8af543f27339bb8fcead955302e7d626ced7792&smart=true&width=5505&height=3286",
-   "calor": 5.4
+   "calor": 4.9
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Toros desatan el “Torolío” con triunfo 12-2 y sepultan a Gigantes",
+   "resumen": "Los Toros del Este (19-30) encontraron demasiado tarde la fórmula ofensiva que necesitaban para mantenerse en la lucha por la clasificación, pero a tiempo para amargar las aspiraciones de los Gigantes…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/toros-desatan-el-torolio-con-triunfo-12-2-y-sepultan-a-gigantes/3755903",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-21T23:38:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/22/toros-desatan-el-torolio-con-triunfo-12-2-y-sepultan-a-gigantes-422a19ad-focus-min0.09-0.86-400-300.jpg",
+   "calor": 10.8,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -251,8 +177,48 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/las-aguilas-se-clasificaron-a-pesar-de-caer-ante-el-escogido-71866632-focus-0-0-400-300.jpg",
-   "calor": 11.2,
+   "calor": 10.6,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
+   "resumen": "El ‘6’ del Athletic sufrió un percance en el 85′ en una acción en la que se lanzó a presionar a Marc Roca. Los gestos son reveladores, se marchó del campo entre lágrimas.",
+   "enlace": "https://as.com/futbol/videos/dejo-en-silencio-a-todo-san-mames-la-impactante-secuencia-de-la-lesion-de-benat-prados-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T23:04:29.000Z",
+   "imagen": null,
+   "calor": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Emery desespera a Xabi",
+   "resumen": "El Aston Villa suma su duodécima victoria consecutiva y asalta Stamford Bridge con un doblete de Alysson que aleja al equipo de Xabi de los puestos europeos.",
+   "enlace": "https://as.com/futbol/internacional/emery-frustra-a-xabi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:31:01.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252060_215834_still.0000001.jpg",
+   "calor": 4.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Prados, la más grave, Gere y Galarreta caen en combate",
+   "resumen": "Especialmente preocupante la rodilla derecha del mediocentro navarro, que salió en camilla en la heroica victoria ente el Betis.",
+   "enlace": "https://as.com/futbol/prados-la-mas-grave-gere-y-galarreta-caen-en-combate-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:26:06.000Z",
+   "imagen": null,
+   "calor": 2.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pellegrini: “Fue un exceso de confianza”",
+   "resumen": "El técnico del Betis lamenta la derrota de su equipo ante el Athletic: “Perdimos los puntos de forma inexplicable, es una sensación de amargura”.",
+   "enlace": "https://as.com/futbol/primera/pellegrini-fue-un-exceso-de-confianza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:24:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DLMQHZRMXVM75PI5IB7GURDYEE.jpg?auth=04a635c3dc8c12bbd81ef1b917e4a3e0674c97e081a3a27591774bcaaca271bd",
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -262,18 +228,28 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T22:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-licey-vence-a-las-estrellas-en-el-debut-de-guerrero-jr-y-uribe-8f65ddff-focus-0-0.27-400-300.jpg",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
-   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T22:18:23.000Z",
+   "deporte": "futbol",
+   "titulo": "Quiénes son los 10 futbolistas argentinos más cotizados al cierre de 2026: la distancia con Lamine Yamal, el jugador más caro del mundo",
+   "resumen": "Tras su pase al Manchester City, Enzo Fernández encabeza la nómina albiceleste",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/quienes-son-los-10-futbolistas-argentinos-mas-cotizados-al-cierre-de-2026-la-distancia-con-lamine-yamal-el-jugador-mas-caro-del-mundo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T22:12:35.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/Y7D2GC43VVD3FKCDNC6NVHDCZ4.jpg?auth=43010556f8609d0b726207a7f77f698f885735170043dd8a92172c3d49fccea7&smart=true&width=1920&height=1080",
+   "calor": 4.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un Athletic indestructible",
+   "resumen": "Remontada ante el Betis que se recordará durante años en San Mamés. Los leones acaban con nueve y con lesión de tres medioscentros. La de Prados parece grave.",
+   "enlace": "https://as.com/futbol/el-athletic-es-indestructible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T22:08:51.000Z",
    "imagen": null,
-   "calor": 3.2
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -283,8 +259,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:59:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
-   "calor": 16.5,
-   "medios": 4
+   "calor": 12,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Roberto López baila bajo la lluvia",
+   "resumen": "El delantero maño lideró la remontada del Eldense con dos goles y una asistencia. Incluso le anularon otro tanto. Álvaro Marín había adelantado al Fortuna",
+   "enlace": "https://as.com/futbol/segunda/roberto-lopez-baila-bajo-la-lluvia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T21:55:09.000Z",
+   "imagen": null,
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -294,8 +280,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:52:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/mlb-ligas-de-mexico-y-venezuela-abren-cupos-para-peloteros-636ce124-focus-min0.08-0.41-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En video: Julián Quiñones anotó 17 goles en un solo partido en Colombia, esta es la historia",
+   "resumen": "El nacido en Magüí Payán y nacionalizado mexicano, se formó hasta los 13 años en escuelas colombianas de fútbol",
+   "enlace": "https://www.infobae.com/colombia/deportes/2026/06/12/en-video-julian-quinones-anoto-17-goles-en-un-solo-partido-en-colombia-esta-es-la-historia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T21:46:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -305,7 +301,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/01/shohei-ohtani-dodgers-le-entregan-a-ohtani-el-ultimo-chance-52203ac2-focus-min0.46-0.58-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -315,7 +311,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T21:37:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/11/18/6afdc67cd58c0.webp",
-   "calor": 16.3,
+   "calor": 15.8,
    "medios": 4
   },
   {
@@ -326,7 +322,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/04/26/nba-kevin-durant-no-estara-con-houston-en-cuarto-partido-31c26083-focus-0.3-0.54-400-300.jpg",
-   "calor": 8.1,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -337,7 +333,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T20:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-vladimir-guerrero-jr-recibe-dos-boletos-en-estreno-con-licey-c8426b0e-focus-0.09-0.15-400-300.jpg",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -347,7 +343,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T18:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol-08e5894c-focus-0-0-400-300.jpg",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -357,7 +353,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T16:52:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -368,7 +364,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:52:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -380,6 +376,17 @@ window.DATOS = {
    "fecha": "2026-12-21T15:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela-0764dfd9-focus-min0.09-0.49-400-300.jpg",
    "calor": 3.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Premier League llama a la puerta de Carlos Corberán",
+   "resumen": "El Ipswich Town se interesa por el técnico valenciano tras la destitución de Gary O’Neil.",
+   "enlace": "https://as.com/futbol/internacional/la-premier-league-llama-a-la-puerta-de-carlos-corberan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T14:45:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -400,6 +407,17 @@ window.DATOS = {
    "fecha": "2026-12-21T11:08:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b290815cfb12.r_d.472-247-0.webp",
    "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La decisión que tomó Chelsea con Garnacho de cara al próximo mercado de pases y su incierto futuro en la Premier League",
+   "resumen": "El entrenador español Xabi Alonso fue consultado sobre el irregular presente del atacante en Aston Villa",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-chelsea-con-garnacho-de-cara-al-proximo-mercado-de-pases-y-su-incierto-futuro-en-la-premier-league/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T10:55:14.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/X55SJ7YDMVDDRK5WBHITLEUF34.JPG?auth=1f4328a19a08fed49e143fdf84c013afc15afc92e770cdd6cd6895ca2314e474&smart=true&width=4055&height=2798",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -463,28 +481,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "El Licey está clasificado y las Águilas aseguran empate",
-   "resumen": "Los Tigres logran el boleto al vencer a las Estrellas. las Águilas superaron al Escogido y están a solo un paso de conseguirlo",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261220/licey-esta-clasificado-aguilas-aseguran-empate_934478.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-21T01:58:42.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2887c77ad2c.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Triston Casas da un grand slam, Licey vence Estrellas y avanza al Round Robin",
-   "resumen": "Los Tigres del Licey firmaron su mejor partido ofensivo de la temporada encabezados por un grand slam de Triston Casas y consiguieron su cla",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261220/triston-casas-da-grand-slam-licey-vence-estrellas-avanza-round-robin_934477.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-21T01:47:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b2885024cfcf.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El duro castigo de la NBA a los Bucks por eludir el tope salarial",
    "resumen": "Tras una investigación que duró casi seis meses, la NBA determinó el sábado que los Milwaukee Bucks eludieron el tope salarial . Como consecuencia, la liga despojará a la franquicia de dos selecciones…",
@@ -492,7 +488,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-20T22:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/el-duro-castigo-de-la-nba-a-los-bucks-por-eludir-el-tope-salarial-3b3546d5-focus-0-0-400-300.jpg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "baloncesto",
@@ -524,26 +520,6 @@ window.DATOS = {
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
    "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
   }
  ],
  "cronicas": [
@@ -4801,10 +4777,10 @@ window.DATOS = {
    "fecha": "2026-12-22T03:00Z",
    "local": "Lakers",
    "visita": "Pacers",
-   "lc": 48,
-   "vc": 46,
+   "lc": 90,
+   "vc": 96,
    "vivo": true,
-   "estado": "3:03 - 2nd"
+   "estado": "8:11 - 4th"
   },
   {
    "deporte": "baloncesto",
@@ -4812,10 +4788,10 @@ window.DATOS = {
    "fecha": "2026-12-22T03:30Z",
    "local": "Clippers",
    "visita": "Nuggets",
-   "lc": 17,
-   "vc": 29,
+   "lc": 52,
+   "vc": 78,
    "vivo": true,
-   "estado": "1:36 - 1st"
+   "estado": "5:21 - 3rd"
   },
   {
    "deporte": "baloncesto",

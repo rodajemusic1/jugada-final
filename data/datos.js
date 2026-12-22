@@ -1,37 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T19:58:28.486Z",
+ "actualizado": "2026-12-22T20:55:50.167Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Inter - Lazio, en vivo: Supercopa de Italia, en directo hoy",
-   "resumen": "Sigue en vivo online la retransmisión de la Supercopa de Italia entre Inter y Lazio que se disputa hoy, a través de As.com.",
-   "enlace": "https://as.com/futbol/internacional/inter-lazio-en-vivo-supercopa-de-italia-en-directo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T19:56:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HKIANMV4Y5MS3P46SPVALORA6Y.jpg?auth=42a844e82585536e83aaf4e250e3e1fd3edb16d79dd9d8f6f9881311e9b5cb84",
-   "calor": 7.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Virtus - Real Madrid, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la jornada 19 de la Euroliga de baloncesto entre Virtus Roma y Real Madrid; hoy, a las 20:30, en As.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/virtus-real-madrid-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T19:55:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKXESCKY5FF7RNXVRLRGFYWW44.jpg?auth=a338327b8621d93d1669b5f107bfed8a06d25523153bf0303316d2604ead4bb5",
-   "calor": 11.5,
-   "medios": 2
-  },
   {
    "deporte": "baloncesto",
    "titulo": "Asvel - Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
    "resumen": "Sigue la retransmisión en directo del partido entre Asvel y Barça, correspondiente a la 19ª jornada de la Euroliga 2026-27; hoy, a las 20:00, en As.com.",
    "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-22T19:53:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/74X4YRJFIJENBFSKD6I6JULGPM.jpeg?auth=b490dc292373ec31ebd1ebcb571b6dc9ce08a5fb7f09482bc65adb56cd2c65b6",
+   "fecha": "2026-12-22T20:51:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/APKAB5R4TZDAHJNX6TGSKO72SM.png?auth=48ffc204bd48a21c0511a4bee777d3150def20d2292b4f4198e987ad9cf6afd1",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Inter - Lazio, en vivo: Supercopa de Italia, en directo hoy",
+   "resumen": "Sigue en vivo online la retransmisión de la Supercopa de Italia entre Inter y Lazio que se disputa hoy, a través de As.com.",
+   "enlace": "https://as.com/futbol/internacional/inter-lazio-en-vivo-supercopa-de-italia-en-directo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T20:49:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U5N3375XEJICXI6SALSVE27J2Y.jpg?auth=3eaffdcebe6c60ab61e7e6c07815dc7fefed8d41db0167888b37b57b148c5452",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -39,7 +28,7 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
    "fuente": "AS",
-   "fecha": "2026-12-22T19:50:18.000Z",
+   "fecha": "2026-12-22T20:48:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
    "calor": 15.4,
    "medios": 3
@@ -52,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:27:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252380_192406_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -61,8 +50,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-22T19:21:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DAW6VEOVNJHB5MKSFXVVOS5LR4.JPG?auth=340772a30f7b718e228d1fa035b2ed78cbf12804087a9c7533e60054801b0357",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252387_200406_still.0000001.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -72,7 +61,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:55:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6PTSCU3BHBCVNLTRS4UPFXJZ74.png?auth=ca36857c4c6f152ed7387e646023e64a6183490ff01a0da80084b7d37d145e9e",
-   "calor": 11,
+   "calor": 10.5,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Virtus - Real Madrid, en directo: Euroliga de baloncesto 2026 en vivo hoy",
+   "resumen": "",
+   "enlace": "https://as.com/baloncesto/euroliga/virtus-real-madrid-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T18:23:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -83,7 +83,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:22:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QH2BX4VJF3VJHMTU2UM2O2TQ7A.jpg?auth=21454183954ed4c994f2c37a852439bb4097fc146eadf6634fe7df2f55f6ac07",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -93,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:21:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -103,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:20:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UIXA5GMO2NNFHFUWSZHKX57Z7U.jpg?auth=2183f62121811914014b6fd9d1df46176bb6477e42fb8dac61727f933bcbc234",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -113,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:57:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCINJDDILJNOTLLMPPHYDALAQY.jpg?auth=bf6c5f46869e4b7ba3eb82bac2bb60cc3170594b598708f48c0e47f61e9d4339",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -123,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:33:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GGH2HB5B2RJDAO3SBTVLPDX7SU.JPG?auth=f8618cd01393f788bb3bbffbd932b56699a5cd3164d24a43b86c9625d6967b2f",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -133,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:32:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4BDAHNTJGVDFVJO7DAVAWJXIFU.jpeg?auth=875937de3f06eadfde4b4a532b2dc18d4185fb2a827826c2a5885c0ef162f96a",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -143,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:31:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3TNLSNV2KZL2ZKEUIEBDEBOLNM.jpg?auth=48d14f877a7f9f3efc2e0020719500125db4e28337d7ae7c6c5f57a0069e0d04",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -153,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:12:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISBWO3EAJRACDNA2JLNCD66WYQ.JPG?auth=be20d2cb16878d249d150784855004d5a5dba2d98181fa574eb6f2108933a785",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -163,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:11:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ZI6KZZ27NH2NOZQNUHVX6BI4M.jpg?auth=85b7bdcf852706cf42f6bbbfd4d0db04b32f1d8faa324e3d1078d01feac10449",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -173,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T17:08:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CW777XOEZFMKZOITMDPC73PHLA.jpg?auth=2c74b531d7327657f533d9e1e75fb280a5d154ae7726488142faa9590ba51e26",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -183,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T16:50:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FD5EBGFVB5HZJCDAQ37LSCPYDM.JPG?auth=4805f7dab3b22d71e107988259e6b5ceb2c849f033fc1dea80a75686e2de83b5",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -193,7 +193,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:36:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2DLV67Y365DUPL55Q65IUUYLEI.JPG?auth=79a90f3a823a77184276c7555e1e74f137439ef1cc8138dbccec7da92bb4309e&smart=true&width=5991&height=3370",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 3
   },
   {
@@ -204,7 +204,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T15:31:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G5XGI7TABZDBJDSNYYQXQO4VA4.JPG?auth=cf869ee06bd68d84d0eb4f9efdf67ced5cdcffebf86e29d9e99e5bc6d8923067&smart=true&width=5585&height=3142",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 3
   },
   {
@@ -215,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 11.4,
+   "calor": 11,
    "medios": 3
   },
   {
@@ -236,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -1245,7 +1245,7 @@ window.DATOS = {
     "Paliza de los Tigres del Licey: 8-2 a las Estrellas Orientales. Ronny Mauricio se fue de 5-1 con un doble y tres impulsadas. También destacaron Gustavo Nunez (4-1, un doble, dos impulsadas). Los Tigres del Licey conectaron ocho imparables por 8 de las Estrellas Orientales.",
     "Así va la tabla: Estrellas Orientales (29-20) tiene el primer lugar. Les siguen Leones del Escogido (27-22, a 2.0 juegos), Tigres del Licey (26-23, a 3.0 juegos), Águilas Cibaeñas (24-25, a 5.0 juegos), Gigantes del Cibao (22-27, a 7.0 juegos), Toros del Este (19-30, a 10.0 juegos).",
     "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .354; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14.",
-    "Próximos juegos: Estrellas Orientales en casa de Gigantes del Cibao (5:00 p. m.); Águilas Cibaeñas en casa de Toros del Este (7:15 p. m.); Leones del Escogido en casa de Tigres del Licey (7:15 p. m.)."
+    "Próximos juegos: Águilas Cibaeñas en casa de Toros del Este (7:15 p. m.); Leones del Escogido en casa de Tigres del Licey (7:15 p. m.)."
    ],
    "tabla": {
     "cabeceras": [
@@ -4739,6 +4739,17 @@ window.DATOS = {
  ],
  "partidos": [
   {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-22T21:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Estrellas Orientales",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
+  {
    "deporte": "baloncesto",
    "liga": "NBA",
    "fecha": "2026-12-22T03:30Z",
@@ -5056,16 +5067,6 @@ window.DATOS = {
    "vc": 0,
    "estado": "Final",
    "cid": "c-laliga-401882758"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-22T21:00:00Z",
-   "local": "Gigantes del Cibao",
-   "visita": "Estrellas Orientales",
-   "lc": null,
-   "vc": null,
-   "estado": "5:00 p. m."
   },
   {
    "deporte": "beisbol",

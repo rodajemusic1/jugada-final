@@ -1,16 +1,154 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T14:16:02.860Z",
+ "actualizado": "2026-12-22T15:59:13.204Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Con un show de Messi, Argentina jugó como campeón y venció 3-0 a Argelia en su debut en el Mundial",
-   "resumen": "La Pulga tuvo una descomunal actuación en Kansas City para estrenarse de la mejor manera en su sexta Copa del Mundo. Se puso el equipo al hombro hasta su salida a los 79 minutos. La Albiceleste se…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/16/argentina-vs-argelia-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "titulo": "De la mano de Kylian Mbappé, Francia expuso su potencial y venció 3-1 a Senegal en el inicio del Mundial",
+   "resumen": "Uno de los candidatos al título comenzó su participación en el torneo con un triunfo gracias al doblete del hombre del Real Madrid y al tanto de Bradley Barcola",
+   "enlace": "https://www.infobae.com/deportes/2026/06/16/francia-vs-senegal-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
    "fuente": "Infobae",
-   "fecha": "2026-12-22T14:12:48.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/GRQGUFK6PJDTTPJSX5MS6P6X5M.JPG?auth=0e259b3550f20f2dd53411d8908c40743864ba7f9d9bbb3404289e0c2cd947aa&smart=true&width=1906&height=1072",
+   "fecha": "2026-12-22T15:54:54.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/N52BULJ7QRFGBICG5H5UHED72I.JPG?auth=851ac65bdcd9e5e8c1f9cd01c34937d55bf0804bdb21a8dc686e01fa54f285d7&smart=true&width=3780&height=2526",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se sorteó el fixture de los torneos de Primera División de 2027: el Superclásico entre Boca y River será en la fecha 10",
+   "resumen": "En el predio Lionel Andrés Messi de Ezeiza, se conocieron detalles del campeonato del próximo año. Además, la Copa Argentina y los de ascenso",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/se-sortea-el-fixture-de-los-torneos-de-primera-division-de-2027-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:52:12.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/NSUO6NTC6NDZXDIWDSQCW2224U.png?auth=d173cc6a40ebdbc4de91910a2b215fffc92c62a5a7d528243359e14d162a7d21&smart=true&width=2752&height=1536",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "A puro empuje, Uruguay empató 1-1 ante Arabia Saudita en su debut en el Mundial 2026",
+   "resumen": "Por el Grupo H, la Celeste se repuso de un comienzo desfavorable con su característica garra charrúa. En la próxima fecha, el equipo de Marcelo Bielsa se enfrentará a Cabo Verde",
+   "enlace": "https://www.infobae.com/deportes/2026/06/15/arabia-saudita-vs-uruguay-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:49:56.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/CRYXZO67OJBUVEH5YXX4AELL2I.JPG?auth=bf05f9141e01d9b9f7e57da044fdc49be03b65bbf4021a7dd60002fbf7bc5eaf&smart=true&width=4513&height=2539",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En un partido vibrante, Países Bajos y Japón igualaron 2-2 por el Mundial 2026",
+   "resumen": "El Grupo F de la Copa del Mundo ofreció uno de los encuentros más atractivos de esta primera fecha",
+   "enlace": "https://www.infobae.com/deportes/2026/06/14/paises-bajos-vs-japon-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:43:33.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/CC7CZ4HC2BAJPADBJ3S4RZTRAA.JPG?auth=a51a2f7b4a6ce4a2010089f01677bca03954405504838ffb7f49c19a6854e05d&smart=true&width=5334&height=3000",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Alemania mostró todo su potencial en su debut en el Mundial 2026: goleó 7-1 a Curazao",
+   "resumen": "Tras quedar afuera en primera fase en dos Copas consecutivas, el elenco teutón inició su camino en el grupo E con un abultado triunfo sobre los caribeños",
+   "enlace": "https://www.infobae.com/deportes/2026/06/14/alemania-vs-curazao-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:40:23.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MS3ZFAQ6LJALRE4GWDMJBFJRMI.JPG?auth=13c4d919c8516d59655f94b31a9865df5981ae46e793e9668ea4b51559e24684&smart=true&width=2467&height=1388",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arthur: “Estaba en la playa jugando con Messi y Suárez, pensé que era el mejor día de mi vida”",
+   "resumen": "El medio brasileño, ex del Barça, pasó también por Juventus, Liverpool, Fiorentina, Girona… Acaba de terminar su temporada en Santos.",
+   "enlace": "https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T15:37:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FY5KYJJB5JBIFCCYTSLJNOXRQM.jpg?auth=17c3dda396adaa37d9b4125f8774640761d1d503f390df3cf3f477369f47e893",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brasil y Marruecos empataron 1-1 en un atractivo partido del Grupo C en el Mundial 2026",
+   "resumen": "El pentacampeón empezó abajo en el resultado, pero reaccionó a tiempo de la mano de Vinicius Júnior y se llevó un punto que puede ser valioso en la definición de la zona",
+   "enlace": "https://www.infobae.com/deportes/2026/06/13/brasil-vs-marruecos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:36:26.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/2DLV67Y365DUPL55Q65IUUYLEI.JPG?auth=79a90f3a823a77184276c7555e1e74f137439ef1cc8138dbccec7da92bb4309e&smart=true&width=5991&height=3370",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así fue la última ceremonia inaugural del Mundial 2026 en los Estados Unidos",
+   "resumen": "Antes del enfrentamiento entre la selección dirigida por Mauricio Pochetino y Paraguay, el SoFi Stadium de Los Ángeles acogió la última gala de presentación",
+   "enlace": "https://www.infobae.com/deportes/2026/06/12/la-tercera-ceremonia-del-mundial-2026-en-vivo-estados-unidos-cerrara-la-fiesta-de-inauguraciones/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:31:46.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/G5XGI7TABZDBJDSNYYQXQO4VA4.JPG?auth=cf869ee06bd68d84d0eb4f9efdf67ced5cdcffebf86e29d9e99e5bc6d8923067&smart=true&width=5585&height=3142",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Canadá empató 1-1 con Bosnia-Herzegovina en un atractivo primer partido del Grupo B en el Mundial 2026",
+   "resumen": "Luego de la segunda ceremonia de inauguración, el combinado local empezó abajo en el resultado, pero finalmente se quedó con un valioso punto en Toronto con vistas a sus próximos cruces contra Qatar y…",
+   "enlace": "https://www.infobae.com/deportes/2026/06/12/en-vivo-canada-debutara-contra-bosnia-y-herzegovina-en-el-mundial-2026-hora-tv-y-formaciones/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:28:22.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/64XCIQBRXBCMDDCJPI3WFEBXBQ.JPG?auth=6bc9dc1137aa2c9fa4f1f4689cbbe0b35b57cee94a6fa67a8bc7fbf470ef96d6&smart=true&width=2362&height=1328",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Le pregunta el Madrid a Cucurella por su familia y deja este momentazo único",
+   "resumen": "Se pudo ver al lateral español visiblemente emocionado en este vídeo sobre la Navidad que compartió el equipo blanco en redes.",
+   "enlace": "https://as.com/futbol/videos/cucurella-se-emociona-hablando-de-su-familia-me-estoy-aguantando-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T15:26:13.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252306_151934_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Argentina dio pelea hasta el final, pero fue superado por España que ganó 1 a 0 y se consagró campeón del mundo",
+   "resumen": "La Albiceleste cayó en Nueva Jersey con un gol de Ferrán Torres a los 105 minutos después de un trámite con muchos imponderables porque se lesionaron sus dos centrales y afrontó la prórroga con 10…",
+   "enlace": "https://www.infobae.com/deportes/2026/07/19/argentina-espana-en-vivo-por-la-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:05:54.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/GZS6GV2VS5AIZHUCA7M4QRHKAQ.JPG?auth=9a2d652ff0f53f94f3ce8105a6231de3e9b1e7e31b05025bdc2d3e31d86def05&smart=true&width=6190&height=3482",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En un infartante partido, Argentina sufrió más de la cuenta y avanzó a los octavos del Mundial tras ganarle en tiempo extra a Cabo Verde",
+   "resumen": "La Albiceleste estuvo dos veces al frente en el marcador, pero falló en momentos clave y los africanos forzaron el suplementario. Messi, Licha Martínez y Cuti Romero anotaron los goles de la victoria…",
+   "enlace": "https://www.infobae.com/deportes/2026/07/03/argentina-cabo-verde-en-vivo-por-los-16avos-de-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T15:01:36.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TV76RVWCSJHA5GUW7CJ3MCBFHQ.JPG?auth=f1acb572ce8507c3d47923ce0442135a7be746a199169cc05a2655cfee0250fc&smart=true&width=2448&height=1377",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Milagro”, “drama” y “evitó el desastre”: las portadas de los medios del mundo tras el duro triunfo de Argentina ante Cabo Verde",
+   "resumen": "El campeón defensor se impuso por 3 a 2 en la prórroga y avanzó a los octavos de final del Mundial 2026",
+   "enlace": "https://www.infobae.com/deportes/2026/07/04/milagro-drama-y-evito-el-desastre-las-portadas-de-los-medios-del-mundo-tras-el-duro-triunfo-de-argentina-ante-cabo-verde/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T14:58:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OVUMYXOQ6RHYJLPR66YABPA6VA.jpg?auth=7a38b9901d0602dd1c19d61d03eaa10774d70716d5493fefcf0d8c576fb97927&smart=true&width=1920&height=1080",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Con otro gol de Messi, Argentina brilló ante Jordania y cerró la fase de grupos del Mundial con puntaje ideal",
+   "resumen": "La Albiceleste se impuso 3-1 con los tantos de Lo Celso, Lautaro Martínez y la Pulga, quien jugó la media hora final. Mousa Altamari descontó para los asiáticos. El campeón del mundo volverá a jugar…",
+   "enlace": "https://www.infobae.com/deportes/2026/06/27/argentina-jordania-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T14:52:57.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/D6GZLKIQGNGHBOPNCW6CS3Y4MM.JPG?auth=f97d82bfbd2fe92d2d5bb0d94b6bf46a9270848b1818387b8e136644d21cef4c&smart=true&width=2306&height=1297",
+   "calor": 10.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -18,9 +156,9 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
    "fuente": "AS",
-   "fecha": "2026-12-22T14:00:16.000Z",
+   "fecha": "2026-12-22T14:50:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
-   "calor": 15.4,
+   "calor": 14.9,
    "medios": 3
   },
   {
@@ -31,68 +169,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La confesión de Bernardo Silva sobre Vinicius que no va a dejar indiferente a nadie",
-   "resumen": "El centrocampista portugués del Real Madrid se deshizo en elogios del brasileño en una entrevista en exclusiva con Panini España.",
-   "enlace": "https://as.com/futbol/videos/la-confesion-de-bernardo-silva-sobre-vinicius-que-no-va-a-dejar-indiferente-a-nadie-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T12:58:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252238_125115_still.0000001.jpg",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El debate sobre los “mil goles” de Cristiano Ronaldo que se desató por la marca de Pelé validada en los Récord Guinness",
-   "resumen": "El astro portugués está a nueve de alcanzar el millar, una cifra que ya tiene dueño según el registro del prestigioso organismo británico",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/el-debate-sobre-los-mil-goles-de-cristiano-ronaldo-que-se-desato-por-la-marca-de-pele-validada-en-los-record-guinness/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T12:39:19.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/GHCFFUH2URFC3HLZDSA532J2Q4.jpg?auth=00ccb067c6a3e636e03019374b05be79838a1ccea8385adc9f633f50325901c2&smart=true&width=1920&height=1080",
-   "calor": 10.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un muro llamado Courtois",
-   "resumen": "El belga firmó en Riazor, con siete paradas, su noche más prolífica del curso. El Madrid es el equipo menos goleado de Primera y ‘Tibu’ lucha por su cuarto Zamora.",
-   "enlace": "https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T12:31:07.000Z",
-   "imagen": null,
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Courtois se une al Kun Agüero como dueño de KRÜ Padel en las Hexagon World Series",
-   "resumen": "El portero belga del Real Madrid se une al exfutbolista de Atlético de Madrid, Manchester City y Barcelona para formar equipo en la Hexagon World Series de pádel.",
-   "enlace": "https://as.com/masdeporte/polideportivo/courtois-se-une-al-kun-aguero-como-dueno-de-kru-padel-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T12:17:49.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252231_122626_still.0000001.jpg",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Havertz: un ‘9′ de grandes citas",
-   "resumen": "Bajo críticas constantes, el delantero del Arsenal sigue marcando cuando más importa. El ‘Big Six’ es su principal cliente.",
-   "enlace": "https://as.com/futbol/internacional/havertz-un-9-de-grandes-citas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T12:03:50.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251637_184059_still.0000001.jpg",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Villarreal mueve ficha: un extremo izquierdo y la posible salida de Akhomach",
-   "resumen": "La dirección deportiva amarilla estudia el mercado de invierno con una prioridad clara en la banda izquierda, aunque cualquier operación pasa por aligerar una banda derecha.",
-   "enlace": "https://as.com/futbol/el-villarreal-mueve-ficha-un-extremo-izquierdo-y-la-posible-salida-de-akhomach-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T12:03:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKMOC7ZTEJJJHA57H45KLKQG6U.jpg?auth=61f4d0f174f5b482b2c3ff0467c66adb9a194adaa9383d265cf01c8954479c1a",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -102,80 +179,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 14.3,
+   "calor": 13.4,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Supremo confirma la condena a Rubiales por su beso a Jenni Hermoso",
-   "resumen": "El alto tribunal ha revisado la sentencia de la Audiencia Nacional y mantiene, por cuatro votos a uno, el delito de agresión sexual en un momento en el que el nombre del exdirigente suena para volver…",
-   "enlace": "https://as.com/futbol/el-supremo-confirma-la-condena-a-rubiales-por-su-beso-a-jenni-hermoso-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T11:35:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XOTHTNWEJVDDZNTLSWGWFE6UG4.jpg?auth=e2a746ebf14b8a032beaf84a7385a52245c02f5ff59b9aaa44fb77100d6fd89e",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Evra: “Que se vaya Bruno, que se marche en enero al Barcelona o al Real Madrid”",
-   "resumen": "Patrice Evra, quien partició en el podcast de Rio Ferdinand, quiere que el capitán del Manchester United se vaya del club y, además, no le considera un líder.",
-   "enlace": "https://as.com/futbol/internacional/que-se-vaya-bruno-que-se-marche-en-enero-al-barcelona-o-al-real-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T11:23:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JL2BBVXP6ZMPHNNRFJKLPU2T6Q.jpg?auth=facff01bb1546ab214b243ee81bc6999267eee3ff8cb26ce884265a6ec6b7da4",
-   "calor": 10.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Marc Scuri, el último golpe de Luis García",
-   "resumen": "El atacante catalán marca en su debut en Primera en otra demostración del peso que tiene la cantera para el técnico sevillista.",
-   "enlace": "https://as.com/futbol/primera/marc-scuri-el-ultimo-golpe-de-luis-garcia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T11:19:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SADTNBTIEBK2JDOBJUW3JGFIXQ.jpg?auth=369a11d9b25644a892cba47a7c587363edc81e8ab58c279e09990138a99ae67d",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aidivandi contradice a Beristáin",
-   "resumen": "El empresario iraní habló para Granada Hoy y aseguró que está intentado comprar el Granada a pesar de que el copresidente aseguró que solo hay una propuesta sobre la mesa, no lo mencionó, pero se…",
-   "enlace": "https://as.com/futbol/segunda/aidivandi-contradice-a-beristain-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T11:05:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGYYBMSIZBHATIJ5K5RD7MVCZ4.jpg?auth=00da30f0784fcb1371e3d90a64f3b99baf871a6aed5bc132230b8c3ac8f8cf79",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cancelo: el defensa con alma de delantero",
-   "resumen": "Su posición en el campo es la de lateral pero su mentalidad es atacante y sus números así lo demuestran.",
-   "enlace": "https://as.com/futbol/primera/cancelo-el-defensa-con-alma-de-delantero-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T10:19:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BZV7VEJ34NC7DNQHIXL2SXXRWI.webp?auth=afaf0bd71114d8f2666ac5fd56e167c3e5728934fa912ac847a41bdd11343a7d",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Julián Alvarez, solo trece goles en un 2026 horrible",
-   "resumen": "El jugador del Atlético ha marcado trece tantos y repartido once asistencias en este año. En esta Liga lleva dos goles y en la segunda parte de la 25-26 hizo uno, ante el Oviedo. Sí fue determinante…",
-   "enlace": "https://as.com/futbol/primera/julian-alvarez-solo-trece-goles-en-un-2026-horrible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T10:19:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/67F7TXXGXJL2BAO4WXRHUPMQ24.jpg?auth=62c571dd877d1ae4c145876c504ee302b2224788b8c55c120949aab69dad7f25",
-   "calor": 9.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Madrid renueva a Beltrán Capote: “Es una bestia”",
-   "resumen": "Nuevo contrato hasta 2029 para el mediapunta. Un ‘diez’ con olfato de ‘nueve’. Sin ser delantero, pichichi liguero con el Juvenil B. En año y medio, 36 goles y 30 asistencias.",
-   "enlace": "https://as.com/futbol/mas_futbol/el-madrid-renueva-a-beltran-capote-es-una-bestia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T10:13:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H5QKL7KD6NEOLCOJ4DCFEFOZKA.jpg?auth=b43b8a71df1a2ce866ebe0f5bff4783e2c3629247dcd0170df671df429977485",
-   "calor": 5.5
   },
   {
    "deporte": "boxeo",
@@ -185,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 5.1
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T08:39:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
-   "calor": 4.7
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -205,7 +210,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T07:38:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
-   "calor": 4.2
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -215,7 +220,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:37:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 3.7
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +230,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 3.6
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -235,7 +240,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 3.6
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -245,7 +250,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.141-448-0.jpeg",
-   "calor": 9,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -256,7 +261,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 6.1,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -267,7 +272,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:22:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 8.1,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -278,7 +283,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:08:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -289,7 +294,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 9.7,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -299,7 +304,7 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261221/gabriela-duquela-nieta-baloncesto-dominicano_934623.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.232-186-0.jpeg",
    "calor": 3.5
   },
   {

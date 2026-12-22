@@ -1,26 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T20:55:50.167Z",
+ "actualizado": "2026-12-22T21:50:32.927Z",
  "noticias": [
-  {
-   "deporte": "baloncesto",
-   "titulo": "Asvel - Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo del partido entre Asvel y Barça, correspondiente a la 19ª jornada de la Euroliga 2026-27; hoy, a las 20:00, en As.com.",
-   "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T20:51:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/APKAB5R4TZDAHJNX6TGSKO72SM.png?auth=48ffc204bd48a21c0511a4bee777d3150def20d2292b4f4198e987ad9cf6afd1",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "Inter - Lazio, en vivo: Supercopa de Italia, en directo hoy",
    "resumen": "Sigue en vivo online la retransmisión de la Supercopa de Italia entre Inter y Lazio que se disputa hoy, a través de As.com.",
    "enlace": "https://as.com/futbol/internacional/inter-lazio-en-vivo-supercopa-de-italia-en-directo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-22T20:49:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/U5N3375XEJICXI6SALSVE27J2Y.jpg?auth=3eaffdcebe6c60ab61e7e6c07815dc7fefed8d41db0167888b37b57b148c5452",
-   "calor": 7.4
+   "fecha": "2026-12-22T21:46:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/32MX7NDULBN4NINBU57RON2DBY.jpg?auth=f19eb7853cb89da00d53491f3d88f841e15dfe2edb8022a321365a7548d0ae3c",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Virtus - Real Madrid, en directo: Euroliga de baloncesto 2026 en vivo hoy",
+   "resumen": "",
+   "enlace": "https://as.com/baloncesto/euroliga/virtus-real-madrid-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T21:46:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
+   "calor": 11.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -28,10 +29,114 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
    "fuente": "AS",
-   "fecha": "2026-12-22T20:48:36.000Z",
+   "fecha": "2026-12-22T21:42:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
    "calor": 15.4,
    "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Asvel Basket vs. Barça de Euroliga",
+   "resumen": "Los blaugranas suman una importante victoria en territorio frances para seguir metidos de lleno por la lucha para entrar al playoff. Gran último cuarto de los culés.",
+   "enlace": "https://as.com/videos/euroliga/resumen-del-asvel-basket-vs-barca-de-euroliga-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T21:30:04.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252412_212233_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen y resultado del Asvel - Barcelona: Euroliga 2026-27",
+   "resumen": "El flamante fichaje muestra su fortaleza con un partidazo que permite a los azulgranas cortar la mala racha en la Euroliga. El Asvel llegó a ganar de 16.",
+   "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T21:12:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Bilbao Basket avanza con agonía",
+   "resumen": "Liderato de grupo asegurado para pasar a la ronda de 16 tras doblegar a un Igokea ayudado por dos árbitros turcos nefastos.",
+   "enlace": "https://as.com/baloncesto/el-bilbao-basket-avanza-con-agonia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T21:08:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVFV7FTKOJNQDJDTHFXQKTMITM.jpg?auth=f07c65710c063df41e45876230a9203e2e1db62f3630fd3a52e8d929fc2f6f16",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Dainja resucita al Barça",
+   "resumen": "El flamante fichaje muestra su fortaleza con un partidazo que permite a los azulgranas cortar la mala racha en la Euroliga. El Asvel llegó a ganar de 16.",
+   "enlace": "https://as.com/baloncesto/dainja-resucita-al-barca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T21:07:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HYTZTQG7RNEJRMYNGBXB4AFC3A.png?auth=ab766b4a801b146f32572dd9ac703829d1b7543571a557e58dd74db658891e84",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se sorteó la Primera Nacional: cómo quedaron conformadas las zonas y el fixture completo",
+   "resumen": "La Segunda División del fútbol argentino ya tiene diagrama oficial",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/se-sorteo-la-primera-nacional-como-quedaron-conformadas-las-zonas-y-el-fixture-completo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T20:59:26.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/CUFFE4UQYVFTXHVJVY2VJAKOZE.jpg?auth=d61611e9839e6469450d960c6247d87dfe6fa3e9b0f8390351e759909382ac8a&smart=true&width=1000&height=750",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El misterioso mensaje detrás de la foto de Lamine Yamal con la camiseta de Boca Juniors",
+   "resumen": "El delantero del Barcelona causó furor al publicar en sus redes sociales una foto con la casaca del Xeneize",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/el-misterioso-mensaje-detras-de-la-foto-de-lamine-yamal-con-la-camiseta-de-boca-juniors/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T20:08:18.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RMMNOIN7WZHOBLQ5OFHOAZAZYQ.jpg?auth=bb2dcbe12a56be85c0e7ddb7ec21df0647edd5c4d2814b0807fa179fc434c5e0&smart=true&width=1917&height=1078",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Otro golpe para Marcelo Bielsa: Uruguay perdió 1-0 ante España por un error de Muslera y quedó afuera del Mundial 2026 en fase de grupos",
+   "resumen": "La Celeste perdió por un blooper de su arquero que terminó en gol de Álex Baena a los 41 minutos de juego. El elenco sudamericano también había sido eliminado en primera ronda en 2022",
+   "enlace": "https://www.infobae.com/deportes/2026/06/26/uruguay-espana-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:56:23.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/F7ZJ3QJ2NVB4DD65YEIEJNFZFY.JPG?auth=ce63b9504b8a45d43f32dbdeeda943bfdc3bc33ad1a140b00119c413073f5a87&smart=true&width=4098&height=2305",
+   "calor": 10.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Países Bajos le ganó 3-1 a Túnez y terminó en el primer puesto del Grupo F del Mundial 2026",
+   "resumen": "La Naranja Mecánica se impuso ante el elenco africano y se enfrentará a Marruecos en 16avos de final",
+   "enlace": "https://www.infobae.com/deportes/2026/06/25/tunez-paises-bajos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber-clone/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:51:53.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/SK3MVUJRZRDL3IFSHKCHAORDUE.JPG?auth=8d237b90f8f55d30104e9fd1421d59c5aa774a6d540dfee314f464422a939da8&smart=true&width=2891&height=1626",
+   "calor": 10.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ecuador dio el golpe ante Alemania y avanzó a los 16avos de final del Mundial 2026",
+   "resumen": "Los sudamericanos se impusieron por 2-1 en Nueva Jersey y se consolidaron como uno de los mejores terceros en la fase de grupos y clasificaron a la próxima ronda. Los germanos hicieron lo propio en el…",
+   "enlace": "https://www.infobae.com/deportes/2026/06/25/ecuador-alemania-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:48:50.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/YYMCKSLURZHK3HRAQ4L5YMRENU.JPG?auth=b46d23485694c889b202193c277dfec682c65a3d7b45f913e7f3c82bcea87e3d&smart=true&width=3179&height=1788",
+   "calor": 10.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brasil le ganó 3-0 a Escocia y se clasificó a los 16 avos de final como primero del Grupo C del Mundial",
+   "resumen": "Vinicius anotó dos goles y Matheus Cunha sumó el tercero para que la Verdeamarela selle su pase a la próxima ronda con siete puntos, mientras Neymar regresó a la cancha después de más de 1.000 días de…",
+   "enlace": "https://www.infobae.com/deportes/2026/06/24/escocia-brasil-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:30:21.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/UO77KRHYERGKJMXW56LHJSIQV4.JPG?auth=538d9b58eba454d0d7e62d22f3c0d1d435aa66cc96ab96e311bf1179fdf71e3f&smart=true&width=1221&height=853",
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -41,7 +146,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:27:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252380_192406_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Inglaterra empató 0-0 con Ghana y definirán su clasificación en la última fecha del Grupo L en el Mundial 2026",
+   "resumen": "Los Tres Leones regalaron 45 minutos en Boston, mientras que los africanos se quedaron con un valioso punto de cara a sellar su boleto a los 16avos",
+   "enlace": "https://www.infobae.com/deportes/2026/06/23/inglaterra-ghana-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:27:10.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/26YE3YBVGNFB5N4Y74XBSCEVIU.JPG?auth=42346278d793d6fa8d64d12773514804feeef62c80f64faf432bea352e3033e4&smart=true&width=4120&height=2318",
+   "calor": 14.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Con dos goles de Cristiano Ronaldo, Portugal arrolló 5-0 a Uzbekistán y consiguió su primera victoria en el Mundial 2026",
+   "resumen": "El equipo de Roberto Martínez se recuperó tras el empate en el debut frente a Congo y quedó como líder del Grupo K",
+   "enlace": "https://www.infobae.com/deportes/2026/06/23/portugal-uzbekistan-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:22:14.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QHJJ4OCNCFE7ZDWFEP2HUX4WZI.JPG?auth=3f7c2225ea5fc7a51100cbc0c8861122459bd57e47a469fd31439e11522a680a&smart=true&width=2983&height=2166",
+   "calor": 10.3,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -51,7 +178,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:21:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252387_200406_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 6.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Argelia venció 2-1 a Jordania y confirmó la clasificación de Argentina como líder del Grupo J del Mundial 2026",
+   "resumen": "El equipo africano, que venía de caer en el debut frente a la Albiceleste, logró su primera victoria ante los asiáticos y definirá el pase en la última jornada ante Austria",
+   "enlace": "https://www.infobae.com/deportes/2026/06/22/jordania-argelia-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:19:29.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/GP54R3STJBADHEPLSRXSKNNIKI.JPG?auth=0e9fc72b9082687c19368838539fa23629600123013cad75e8f2cb493ea9f68a&smart=true&width=2353&height=1324",
+   "calor": 14.2,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Francia goleó 3-0 a Irak con dos tantos de Mbappé y otro de Dembélé y se clasificó a los 16avos de final del Mundial 2026",
+   "resumen": "El equipo galo se impuso con autoridad en un encuentro que fue detenido durante dos horas por tormentas eléctricas en Filadelfia",
+   "enlace": "https://www.infobae.com/deportes/2026/06/22/francia-irak-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T19:17:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VW5NKF7T65CABPELQALWJT3B6Q.JPG?auth=b59153eb2c7274ea0c75bf32af56935a4a0c032b5d549681535be88c6a02e2d9&smart=true&width=1753&height=986",
+   "calor": 10.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -61,29 +210,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:55:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6PTSCU3BHBCVNLTRS4UPFXJZ74.png?auth=ca36857c4c6f152ed7387e646023e64a6183490ff01a0da80084b7d37d145e9e",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Virtus - Real Madrid, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "",
-   "enlace": "https://as.com/baloncesto/euroliga/virtus-real-madrid-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T18:23:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
-   "calor": 10.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Otro hito de Vicente Moreno en Qatar",
-   "resumen": "El técnico español es el mejor entrenador de la QSL en noviembre y diciembre, con tres victorias y un empate.",
-   "enlace": "https://as.com/futbol/internacional/otro-hito-de-vicente-moreno-en-qatar-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T18:22:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QH2BX4VJF3VJHMTU2UM2O2TQ7A.jpg?auth=21454183954ed4c994f2c37a852439bb4097fc146eadf6634fe7df2f55f6ac07",
-   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -93,119 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:21:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fredi explota: “Así es imposible”",
-   "resumen": "El entrenador del Celta Fortuna, que acumula diez jornadas sin ganar, se queja de la falta de efectivos en cada entrenamiento para preparar los partidos",
-   "enlace": "https://as.com/futbol/segunda/fredi-explota-asi-es-imposible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T18:20:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UIXA5GMO2NNFHFUWSZHKX57Z7U.jpg?auth=2183f62121811914014b6fd9d1df46176bb6477e42fb8dac61727f933bcbc234",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Madrid también cierra la puerta a Militao",
-   "resumen": "Según pudo saber AS, el Manchester United sondeó la incorporación del brasileño. La baja de larga duración de Asencio bloquea la operación.",
-   "enlace": "https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T17:57:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VCINJDDILJNOTLLMPPHYDALAQY.jpg?auth=bf6c5f46869e4b7ba3eb82bac2bb60cc3170594b598708f48c0e47f61e9d4339",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Preguntas y respuestas sobre la condena del Supremo a Luis Rubiales",
-   "resumen": "El Tribunal Supremo ha ratificado la condena a Luis Rubiales por un delito de agresión sexual y se abren muchos interrogantes sobre la situación del expresidente de la RFEF.",
-   "enlace": "https://as.com/futbol/preguntas-y-respuestas-sobre-la-condena-del-supremo-a-luis-rubiales-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T17:33:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GGH2HB5B2RJDAO3SBTVLPDX7SU.JPG?auth=f8618cd01393f788bb3bbffbd932b56699a5cd3164d24a43b86c9625d6967b2f",
    "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El césped de Vallecas, protegido",
-   "resumen": "Este martes, a mediodía, se ha instalado una manta térmica que cubre todo el verde. Lugar donde termina la San Silvestre el 31-D y los franjirrojos reciben al Atlético el 2-E.",
-   "enlace": "https://as.com/futbol/el-cesped-de-vallecas-protegido-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T17:32:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4BDAHNTJGVDFVJO7DAVAWJXIFU.jpeg?auth=875937de3f06eadfde4b4a532b2dc18d4185fb2a827826c2a5885c0ef162f96a",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Peque, intervenido en Madrid de la rotura de ligamento cruzado",
-   "resumen": "El atacante del Sevilla será baja durante varios meses y el club ya analiza las opciones de reforzarse en el mercado de invierno para suplir su rol.",
-   "enlace": "https://as.com/futbol/primera/peque-intervenido-en-madrid-de-la-rotura-de-ligamento-cruzado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T17:31:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3TNLSNV2KZL2ZKEUIEBDEBOLNM.jpg?auth=48d14f877a7f9f3efc2e0020719500125db4e28337d7ae7c6c5f57a0069e0d04",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Angelito Arcos, forjado a fuego en A Madroa",
-   "resumen": "El Celta ya se puso en contacto con su familia en benjamines, pero acordaron que se quedara más tiempo en O Rosal. El año pasado hubo un momento clave",
-   "enlace": "https://as.com/futbol/angelito-arcos-forjado-a-fuego-en-a-madroa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T17:12:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISBWO3EAJRACDNA2JLNCD66WYQ.JPG?auth=be20d2cb16878d249d150784855004d5a5dba2d98181fa574eb6f2108933a785",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cerezo y Gil Marín brindaron por un rojiblanco 2027 ante mil empleados",
-   "resumen": "El Atlético ha tenido su habitual encuentro navideño con sus empleados. La Ciudad Deportiva y la final de Champions del Metropolitano, los grandes retos del club. Se impuso la insignia de oro y…",
-   "enlace": "https://as.com/futbol/cerezo-y-gil-marin-brindaron-por-un-rojiblanco-2027-ante-mil-empleados-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T17:11:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ZI6KZZ27NH2NOZQNUHVX6BI4M.jpg?auth=85b7bdcf852706cf42f6bbbfd4d0db04b32f1d8faa324e3d1078d01feac10449",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aguirre está subido en la montaña rusa del Valencia",
-   "resumen": "El efecto del Vasco solo se ha traducido en resultados lejos de Mestalla",
-   "enlace": "https://as.com/futbol/primera/aguirre-esta-subido-en-la-montana-rusa-del-valencia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T17:08:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CW777XOEZFMKZOITMDPC73PHLA.jpg?auth=2c74b531d7327657f533d9e1e75fb280a5d154ae7726488142faa9590ba51e26",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no”",
-   "resumen": "El portugués concedió una entrevista a Panini España en la que habló de su fichaje por el club blanco, Mourinho, Mbappé y Vinicius, entre otros temas.",
-   "enlace": "https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T16:50:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FD5EBGFVB5HZJCDAQ37LSCPYDM.JPG?auth=4805f7dab3b22d71e107988259e6b5ceb2c849f033fc1dea80a75686e2de83b5",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brasil y Marruecos empataron 1-1 en un atractivo partido del Grupo C en el Mundial 2026",
-   "resumen": "El pentacampeón empezó abajo en el resultado, pero reaccionó a tiempo de la mano de Vinicius Júnior y se llevó un punto que puede ser valioso en la definición de la zona",
-   "enlace": "https://www.infobae.com/deportes/2026/06/13/brasil-vs-marruecos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:36:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2DLV67Y365DUPL55Q65IUUYLEI.JPG?auth=79a90f3a823a77184276c7555e1e74f137439ef1cc8138dbccec7da92bb4309e&smart=true&width=5991&height=3370",
-   "calor": 12.8,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así fue la última ceremonia inaugural del Mundial 2026 en los Estados Unidos",
-   "resumen": "Antes del enfrentamiento entre la selección dirigida por Mauricio Pochetino y Paraguay, el SoFi Stadium de Los Ángeles acogió la última gala de presentación",
-   "enlace": "https://www.infobae.com/deportes/2026/06/12/la-tercera-ceremonia-del-mundial-2026-en-vivo-estados-unidos-cerrara-la-fiesta-de-inauguraciones/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T15:31:46.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/G5XGI7TABZDBJDSNYYQXQO4VA4.JPG?auth=cf869ee06bd68d84d0eb4f9efdf67ced5cdcffebf86e29d9e99e5bc6d8923067&smart=true&width=5585&height=3142",
-   "calor": 12.8,
-   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -215,7 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 3
   },
   {
@@ -236,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -270,22 +286,22 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Un dato demoledor de Tavares: +1.786",
-   "resumen": "El pívot visita la guarida de Aliou Diarra como el jugador con más impacto en la Euroliga desde 2017. En Bolonia batirá a Carroll.",
-   "enlace": "https://as.com/baloncesto/euroliga/un-dato-demoledor-de-tavares-1786-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:33:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
    "titulo": "Tony Parker: cuando quieres hacerlo todo",
    "resumen": "Propietario y presidente del Asvel, que hoy recibe al Barça, el que fuera base de los Spurs intenta aplicar conceptos de la NBA a la Euroliga como entrenador. Y eso, claro, no siempre resulta.",
    "enlace": "https://as.com/baloncesto/euroliga/tony-parker-cuando-quieres-hacerlo-todo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
+   "calor": 1.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Un dato demoledor de Tavares: +1.786",
+   "resumen": "El pívot visita la guarida de Aliou Diarra como el jugador con más impacto en la Euroliga desde 2017. En Bolonia batirá a Carroll.",
+   "enlace": "https://as.com/baloncesto/euroliga/un-dato-demoledor-de-tavares-1786-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T06:33:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
    "calor": 1.5
   },
   {
@@ -351,16 +367,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.232-186-0.jpeg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Lo que más trascendió en el 2026",
-   "resumen": "República Dominicana aseguró otro mundial, sus hijos fueron campeones en la NBA, NCAA, ACB y BSN, en los Juegos Centroamericanos se bañó de",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261221/mas-trascendio-2026_934622.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T01:52:22.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": 3.5
   },
   {
@@ -459,17 +465,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Nike rompe su contrato vitalicio con Kevin Durant",
-   "resumen": "La multinacional estadounidense Nike anunció este lunes que pone fin a su contrato vitalicio con el jugador de la NBA Kevin Durant , con quien mantenía una relación comercial desde hace casi 20 años…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/21/nba-nike-rompe-su-contrato-vitalicio-con-kevin-durant/3755782",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-21T21:11:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/04/26/nba-kevin-durant-no-estara-con-houston-en-cuarto-partido-31c26083-focus-0.3-0.54-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Lidom: Vladimir Guerrero Jr. recibe dos boletos en estreno con Licey",
    "resumen": "Vladimir Guerrero Jr. ya es, oficialmente, un tigre. El inicialista de los Azulejos de Toronto vistió por primera vez el uniforme del Licey la noche de este lunes, en el estadio Quisqueya Juan…",
@@ -489,27 +484,6 @@ window.DATOS = {
    "fecha": "2026-12-21T18:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol-08e5894c-focus-0-0-400-300.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Manu Ginóbili entrará al Salón de la Fama del básquet internacional: \"La grandeza merece su lugar en la historia\"",
-   "resumen": "El histórico jugador de la selección argentina, campeón olímpico y ganador de cuatro anillos de la NBA con los San Antonio Spurs, fue elegido por la FIBA",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/manu-ginobili-entrara-al-salon-de-la-fama-del-basquet-internacional-la-grandeza-merece-su-lugar-en-la-historia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T16:52:17.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "El espectacular nocaut a los 8 segundos de la pelea que se convirtió en el más rápido de la historia en una plataforma de MMA",
-   "resumen": "Bafodé Gassama se impuso a Coby Bradford en la división de peso semipesado de la compañía norteamericana PFL",
-   "enlace": "https://www.infobae.com/deportes/2026/12/20/el-espectacular-nocaut-a-los-8-segundos-de-la-pelea-que-se-convirtio-en-el-mas-rapido-de-la-historia-en-una-plataforma-de-mma/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-20T18:04:19.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RJMWM3F5EVDDRG77MOZCRKYDGA.png?auth=4a964da223554ea13d496b50fad1c29091bda9d8fa157d4609ba07abf8746c38&smart=true&width=1920&height=1080",
-   "calor": -4.5
   }
  ],
  "cronicas": [
@@ -4745,9 +4719,9 @@ window.DATOS = {
    "local": "Gigantes del Cibao",
    "visita": "Estrellas Orientales",
    "lc": 0,
-   "vc": 0,
+   "vc": 7,
    "vivo": true,
-   "estado": "Alta 1ª"
+   "estado": "Baja 2ª"
   },
   {
    "deporte": "baloncesto",
@@ -7942,28 +7916,28 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      27,
-      31.222221,
-      14.148149,
-      12.925926,
-      4.5185184,
-      0.5555556,
-      0.22222222,
-      59.599998474121094,
-      0.18518518
+      26,
+      31.576923,
+      14.346154,
+      13.076923,
+      4.576923,
+      0.53846157,
+      0.23076923,
+      59.42599868774414,
+      0.1923077
      ],
      [
       "Walker Kessler",
       "Lakers",
-      28,
-      32.07143,
-      12.714286,
-      11.428572,
-      2.0714285,
-      1,
-      2.25,
-      66.96399688720703,
-      0.035714287
+      27,
+      32,
+      12.555555,
+      11.111111,
+      2.0370371,
+      1.037037,
+      2.2222223,
+      66.51200103759766,
+      0.037037037
      ],
      [
       "Isaiah Hartenstein",
@@ -7981,15 +7955,15 @@ window.DATOS = {
      [
       "Donovan Clingan",
       "Trail Blazers",
-      29,
-      27.413794,
-      11.068966,
-      10.896552,
-      2.1034484,
-      0.55172414,
-      2,
-      56.652000427246094,
-      0.7586207
+      28,
+      27.642857,
+      11,
+      10.964286,
+      2.1785715,
+      0.53571427,
+      2.0357144,
+      56.19499969482422,
+      0.78571427
      ],
      [
       "Trae Young",
@@ -8005,43 +7979,43 @@ window.DATOS = {
       2.3793104
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      27,
-      28.777779,
-      10.555555,
-      6.6296296,
-      8.925926,
-      0.5185185,
-      0.5185185,
-      41.85200119018555,
-      1.1481482
-     ],
-     [
       "Davion Mitchell",
       "Heat",
-      28,
-      35.214287,
-      15.428572,
-      2.5714285,
-      8.892858,
-      1.1428572,
+      27,
+      35.296295,
+      15.481482,
+      2.5555556,
+      8.888889,
+      1.1851852,
+      0.5185185,
+      49.21099853515625,
+      2.0370371
+     ],
+     [
+      "Josh Giddey",
+      "Bulls",
+      26,
+      28.538462,
+      10.423077,
+      6.5,
+      8.730769,
       0.5,
-      49.84600067138672,
-      2
+      0.5,
+      41.3129997253418,
+      1.1153846
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      25,
-      32.68,
-      13.4,
-      2.56,
-      7.56,
-      0.84,
-      0.16,
-      39.930999755859375,
-      1.92
+      24,
+      32.5,
+      13.458333,
+      2.5833333,
+      7.5,
+      0.7916667,
+      0.16666667,
+      40.51100158691406,
+      1.9166666
      ],
      [
       "Dyson Daniels",
@@ -8059,28 +8033,15 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      28,
-      23.571428,
-      6.607143,
-      2.392857,
-      1.0714285,
-      2.2857144,
-      0.78571427,
-      44,
-      1.3928572
-     ],
-     [
-      "Kris Dunn",
-      "Nuggets",
       27,
-      23.25926,
-      6,
-      3.7037036,
-      3.7407408,
-      1.7777778,
-      0.44444445,
-      43.97200012207031,
-      0.5925926
+      23.555555,
+      6.740741,
+      2.4444444,
+      1,
+      2.2962964,
+      0.7777778,
+      44.520999908447266,
+      1.4074074
      ],
      [
       "Devin Vassell",
@@ -8098,15 +8059,15 @@ window.DATOS = {
      [
       "VJ Edgecombe",
       "76ers",
-      28,
-      34.357143,
-      13.25,
-      5.75,
-      4.571429,
-      1.6785715,
-      0.42857143,
-      44.582000732421875,
-      1.5714285
+      27,
+      34.296295,
+      13.407408,
+      5.703704,
+      4.5555553,
+      1.6666666,
+      0.44444445,
+      44.444000244140625,
+      1.6296296
      ],
      [
       "Aday Mara",
@@ -8163,28 +8124,28 @@ window.DATOS = {
      [
       "Klay Thompson",
       "Heat",
-      28,
-      24.892857,
-      14.25,
-      1.9642857,
-      2.1785715,
-      0.53571427,
-      0.71428573,
-      41.95600128173828,
-      3.607143
+      27,
+      24.703703,
+      14.111111,
+      2,
+      2.1851852,
+      0.37037036,
+      0.7037037,
+      41.694000244140625,
+      3.5925925
      ],
      [
       "Tristan da Silva",
       "Magic",
-      26,
-      30.076923,
-      14.115385,
-      3.6538463,
-      1.5769231,
-      0.42307693,
-      0.1923077,
-      46.290000915527344,
-      3.3846154
+      25,
+      30.04,
+      14.16,
+      3.64,
+      1.56,
+      0.4,
+      0.2,
+      46.66699981689453,
+      3.4
      ],
      [
       "Duncan Robinson",
@@ -8198,19 +8159,6 @@ window.DATOS = {
       0.1904762,
       42.24100112915039,
       3.2857144
-     ],
-     [
-      "Lauri Markkanen",
-      "Jazz",
-      14,
-      30.142857,
-      17.142857,
-      6.214286,
-      1.7857143,
-      0.64285713,
-      0.5714286,
-      39.0629997253418,
-      3.2142856
      ]
     ]
    },
@@ -8887,7 +8835,7 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      12.925926
+      13.076923
      ],
      [
       "Giannis Antetokounmpo",
@@ -8907,14 +8855,14 @@ window.DATOS = {
       8.931034
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      8.925926
-     ],
-     [
       "Davion Mitchell",
       "Heat",
-      8.892858
+      8.888889
+     ],
+     [
+      "Nikola Jokic",
+      "Nuggets",
+      8.851851
      ]
     ]
    },
@@ -8931,7 +8879,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.2857144
+      2.2962964
      ],
      [
       "Cooper Flagg",
@@ -8953,12 +8901,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.25
+      2.2222223
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2
+      2.0357144
      ]
     ]
    },

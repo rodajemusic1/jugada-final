@@ -1,47 +1,46 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T07:24:43.033Z",
+ "actualizado": "2026-12-22T09:00:37.211Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Santiago Baños queda fuera del América, fuentes",
-   "resumen": "Según fuentes consultadas por ESPN aseguran que Santiago Baños todavía estará presente este martes en el Estadio Banorte en la Final de la Liga MX Femenil, donde las Águilas se medirán a Rayadas en…",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17666443/america-santiago-banos-queda-fuera-liga-mx",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 7.8
+   "deporte": "baloncesto",
+   "titulo": "Gordon llega a un vacío",
+   "resumen": "Clippers y Nuggets protagonizan un partido desigual cinco días después de que cuadraran uno de los traspasos que se han realizado este otoño. Miller hace camino.",
+   "enlace": "https://as.com/baloncesto/nba/gordon-llega-a-un-vacio-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T08:39:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WMUHH4W4A5IQ7GRSH66XCMV23E.jpg?auth=b78244b4fe271f356eed9886c9c5299768f6987c73e0eed5aae2004b3819bc0c",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
-   "titulo": "FMF suspende a 10 jugadores por amaño de partidos",
-   "resumen": "La FMF impuso un total de 100 años de castigo a 10 futbolistas de la Liga Premier y la Liga de Expansión MX por amaño de partidos; la sanción más severa alcanzó los 18 años.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667126/fmf-suspende-10-jugadores-amano-partidos-liga-expansion-premier",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "titulo": "Gattuso tenía razón",
+   "resumen": "San Siro acoge hoy el Inter-Lazio, que pone en juego el primer trofeo de la temporada: la Supercopa de Italia. Para Gattuso es el momento de la revancha.",
+   "enlace": "https://as.com/futbol/internacional/gattuso-tenia-razon-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T08:36:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BROWN7JIF5M5HOAXM37GWJYJAU.jpg?auth=f933cc67cbca2cfa39137baac01092310a81516523ff0551e478db7dce25ec05",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Real Madrid: Mourinho ve 'mano negra' en derrotas",
-   "resumen": "El técnico del Real Madrid dijo estar convencido de que en las derrotas ante el Atlético y Betis su equipo sufrió \"mano negra\".",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17663294/real-madrid-mourinho-vinicius-banquillo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 17.8,
-   "medios": 4
+   "titulo": "El Cádiz, en situación crítica",
+   "resumen": "El equipo amarillo va camino de descender a Primera Federación si no lo remedia a corto plazo. Solo ha ganado seis partidos en 2026 y ha tenido cinco entrenadores. Juanito, tras su salida del Córdoba…",
+   "enlace": "https://as.com/futbol/segunda/el-cadiz-en-situacion-critica-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T08:34:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TV5VYUPM3ZF45EJZM3DGJI5QWI.jfif?auth=cd633c2709ed4b8fc0b59cf46ac68e3e6089c14eff6c8b815452eada983df268",
+   "calor": 7.3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Barcelona dejará otra vez el Camp Nou en 2027",
-   "resumen": "El Barcelona tiene previsto retomar las obras del Camp Nou en mayo de 2027 y volverá a mudarse al Estadi Olímpic a la espera de que su casa quede finalizada a inicios de 2028.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665086/barcelona-cierre-camp-nou-febrero-2028-obras",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T06:59:33.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "deporte": "baloncesto",
+   "titulo": "Philly está en problemas",
+   "resumen": "Crisis en los Sixers, que suman la quinta derrota de sus últimos seis partidos. LeBron huyó de la prensa al finalizar el encuentro en Charlotte.",
+   "enlace": "https://as.com/baloncesto/nba/philly-esta-en-problemas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T07:38:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BZ4LGDZWFPZBOE6PMGCLP6HR4.jpg?auth=4541a21586e1d98efa4f3c247d2a1ea723feedb4015bba849ae08d1f1022797d",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -51,7 +50,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T06:38:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/Y7W6PGOTU5BRZJPFVHUJ4BMABE.jpg?auth=acea47af0e839575a84f251f88c6f64c0e6784f3ed405e5cca7ca9dd5118bee7&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 6.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "LaRavia de los Lakers",
+   "resumen": "Jake LaRavia aseguró una victoria más de los Lakers, en este caso frente a los Pacers, en otra noche lúcida de Luka Doncic. Sólo han perdido seis partidos en dos meses.",
+   "enlace": "https://as.com/baloncesto/nba/laravia-de-los-lakers-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T06:37:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 7.1
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 7.1
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -81,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:11:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FY5KYJJB5JBIFCCYTSLJNOXRQM.jpg?auth=17c3dda396adaa37d9b4125f8774640761d1d503f390df3cf3f477369f47e893",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -91,17 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T06:05:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F6QW25TQPBN7DNY5HU5L3IYFYU.jpg?auth=a4602432586374a65cb06905950b9a85fa0b641d0ec046806e7cea56f50be10b",
-   "calor": 6.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "LaRavia de los Lakers",
-   "resumen": "Jake LaRavia aseguró una victoria más de los Lakers, en este caso frente a los Pacers, en otra noche lúcida de Luka Doncic. Sólo han perdido seis partidos en dos meses.",
-   "enlace": "https://as.com/baloncesto/nba/laravia-de-los-lakers-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:05:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -111,19 +110,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T05:35:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BAAFAXAYN5NITFQGBU5IDDV7A4.jpg?auth=75524f2b717ff42d82510a423028a13640a4896323c731c3b576ef8eba19b491",
-   "calor": 10.6,
+   "calor": 9.8,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Aston Villa da la sorpresa y vence, con diez, a Chelsea en Stamford Bridge",
-   "resumen": "Un doblete de Alysson sentenció a los Blues y los aleja de los puestos de Champions.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879202/aston-villa-chelsea",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T05:18:30.000Z",
-   "imagen": null,
-   "calor": 12.9,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -133,59 +121,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.562-1000-0.jpeg",
-   "calor": 12.4,
+   "calor": 11.6,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lo mejor de LaLiga a media temporada: Lamine, Mourinho y más",
-   "resumen": "Finaliza el 2026 y es tiempo de hacer un corte de caja en LaLiga que casi llega a la mitad y tiene momentos, personajes y partidos que vale la pena destacar.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665387/laliga-premios-mejor-media-temporada-lamine-yamal-mourinho",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T04:04:47.000Z",
-   "imagen": null,
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Adiós Apache: Tevez vivió una despedida soñada y mágica en La Bombonera",
-   "resumen": "El ídolo de Boca tuvo su homenaje, en una jornada que tuvo de todo: lágrimas, alegrías y un reencuentro con grandes figuras del mundo del fútbol.",
-   "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17663590/carlos-tevez-despedida-sonada-magica-emotiva-boca-adios-apache",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:32:49.000Z",
-   "imagen": null,
-   "calor": 8.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "NFL: ¿Qué dejó la Semana 15 después de la jornada dominical?",
-   "resumen": "¿Cuáles fueron las lecciones más importantes que aprendieron los equipos de la liga en el décimo quinto fin de semana de la temporada 2026?",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17664731/nfl-conclusiones-partidos-jornada-dominical-semana-15",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:31:53.000Z",
-   "imagen": null,
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Cuáles son los rivales de los equipos mexicanos en Champions Cup?",
-   "resumen": "La Liga MX cuenta con una representación de nueve equipos en el torneo de Concacaf, que se pone en marcha el 2 de febrero.",
-   "enlace": "https://espndeportes.espn.com/futbol/norte-centro-america/nota/_/id/17666827/concacaf-champions-cup-sorteo-equipos-mexicanos-rivales",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:30:25.000Z",
-   "imagen": null,
-   "calor": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Messi vs. Cartaginés y Chivas frente a Saprissa en Champions Cup",
-   "resumen": "Inter Miami se medirá a Cartaginés, Guadalajara enfrentará a Saprissa y Alajuelense podría cruzarse con América en octavos de final",
-   "enlace": "https://espndeportes.espn.com/futbol/costa-rica/nota/_/id/17666862/messi-chivas-sorteo-concachampions",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-22T03:30:25.000Z",
-   "imagen": null,
-   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -195,7 +132,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 9.5,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -206,7 +143,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:22:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 11.5,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -217,7 +154,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T03:22:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1280&height=720",
-   "calor": 5.5
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -227,7 +164,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T03:08:01.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 11.4,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -238,7 +175,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 9.1,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -249,7 +186,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -259,7 +196,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T01:52:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.7
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino",
+   "resumen": "El delantero de 33 años es agente libre y fue vinculado a un importante club. Ya había sonado en River Plate",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T01:07:53.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RFL6IP3L7JDQPEWKCORNXF72TQ.jpg?auth=04844f2d721790bf78e780858e277413fb146018230414a1c63d391aeb28e9fd&smart=true&width=864&height=486",
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -269,7 +216,28 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/la-data-que-empuja-a-la-mlb-a-los-18-anos-724e7856-focus-0-0-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El video inédito de Boca con la intimidad del reencuentro entre Riquelme y las leyendas del fútbol mundial en la despedida de Tevez",
+   "resumen": "Imágenes nunca antes vistas muestran al presidente xeneize abrazado con Messi, Buffon y otros excompañeros antes del partido homenaje al Apache en la Bombonera",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/el-video-inedito-de-boca-con-la-intimidad-del-reencuentro-entre-riquelme-y-las-leyendas-del-futbol-mundial-en-la-despedida-de-tevez/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T00:45:08.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KKVCWBUTKZGLTBVEYASQV7VQ2I.png?auth=199fec0d8b9669c9959228fe3795d7cdfab694757ed2b265f4ec288649870a3b&smart=true&width=2752&height=1536",
+   "calor": 3.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La fuerte canción que le dedicaron los fanáticos del Aston Villa a Dibu Martínez y el duro puntaje que recibió en la caída del Chelsea",
+   "resumen": "Dibu fue silbado e insultado durante el triunfo de los Villanos por 2 a 0 por la Premier League",
+   "enlace": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-22T00:32:27.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TOT6U5P6HBBULGFT4TCC3LQ54E.JPG?auth=59b077e3296ea575e12807592748e342084741173c980f5a5546c305c2f2f7d5&smart=true&width=2737&height=1540",
+   "calor": 7.3,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -279,8 +247,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:26:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
-   "calor": 12,
+   "calor": 11.2,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Osasuna cierra la llegada de Mauro Arambarri",
+   "resumen": "El futbolista uruguayo llega cedido hasta final de temporada con opción de compra.",
+   "enlace": "https://as.com/futbol/primera/osasuna-cierra-la-llegada-de-mauro-arambarri-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T00:11:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUS3JO7R4ZID3IO6VOMVPC7IVM.jpg?auth=0bb3acc882c3c56ad4c618aecbe497b287960d15b8653a6ada85d00d39f111f5",
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -290,7 +268,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:05:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
-   "calor": 5.8
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -300,7 +278,27 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-pena-lopez-y-lao-al-frente-por-el-novato-del-ano-de-lidom-a9d36aa6-focus-min0.01-0.24-400-300.jpg",
-   "calor": 5.8
+   "calor": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El sorprendente mensaje que Morena Beltrán le envió a Messi tras la despedida de Tevez: “A vos te hablo”",
+   "resumen": "Durante el partido en La Bombonera, la periodista invitó al capitán del Inter Miami a animarse a vivir un homenaje en continuado en el fútbol argentino",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/el-sorprendente-mensaje-que-morena-beltran-le-envio-a-messi-tras-la-despedida-de-tevez-a-vos-te-hablo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T23:56:05.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5VTYS3MEB5HQNEGXQN7AOLUQ34.jpg?auth=d851dd493ecef02b5ce8587b0e8992dfe40329a25344a0618451db480b73a826&smart=true&width=1920&height=1080",
+   "calor": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“¿Quién quiere a un jugador de 42 años?”: la filosa reflexión sobre los 1000 goles que está cerca de alcanzar Cristiano Ronaldo",
+   "resumen": "Una leyenda del Al Nassr se refirió a las 991 conquistas del portugués y generó polémica",
+   "enlace": "https://www.infobae.com/deportes/2026/12/21/quien-quiere-a-un-jugador-de-42-anos-la-filosa-reflexion-sobre-los-1000-goles-que-esta-cerca-de-alcanzar-cristiano-ronaldo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-21T23:48:57.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/J7OHR6R3CVBV3D6R76U57EWX4E.JPG?auth=346f9251d14a89da9ab9b358f8af543f27339bb8fcead955302e7d626ced7792&smart=true&width=5505&height=3286",
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -310,7 +308,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/toros-desatan-el-torolio-con-triunfo-12-2-y-sepultan-a-gigantes-422a19ad-focus-min0.09-0.86-400-300.jpg",
-   "calor": 9.6,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -321,8 +319,28 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T23:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/las-aguilas-se-clasificaron-a-pesar-de-caer-ante-el-escogido-71866632-focus-0-0-400-300.jpg",
-   "calor": 9.5,
+   "calor": 8.7,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Balde: misterio por Navidad",
+   "resumen": "El lateral canterano es el único jugador de la plantilla blaugrana que puede ser protagonista de un mercado invernal que se adivina muy tranquilo.",
+   "enlace": "https://as.com/futbol/balde-misterio-por-navidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T23:13:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R3D6CEJCTJNQVKXZPQPN2XOHLA.jpg?auth=8db43e6f60fd5c7249caa5774c34fc9b863494d37defdd27ad071bfb8cd85d7f",
+   "calor": 2.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
+   "resumen": "El ‘6’ del Athletic sufrió un percance en el 85′ en una acción en la que se lanzó a presionar a Marc Roca. Los gestos son reveladores, se marchó del campo entre lágrimas.",
+   "enlace": "https://as.com/futbol/videos/dejo-en-silencio-a-todo-san-mames-la-impactante-secuencia-de-la-lesion-de-benat-prados-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-21T23:04:29.000Z",
+   "imagen": null,
+   "calor": 1
   },
   {
    "deporte": "beisbol",
@@ -332,29 +350,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T22:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-licey-vence-a-las-estrellas-en-el-debut-de-guerrero-jr-y-uribe-8f65ddff-focus-0-0.27-400-300.jpg",
-   "calor": 9,
+   "calor": 8.2,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
-   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-21T22:18:23.000Z",
-   "imagen": null,
-   "calor": 1.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 21 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-21/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T21:59:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
-   "calor": 14.8,
-   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -364,7 +361,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:52:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/mlb-ligas-de-mexico-y-venezuela-abren-cupos-para-peloteros-636ce124-focus-min0.08-0.41-400-300.jpg",
-   "calor": 6.7,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -375,7 +372,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/01/shohei-ohtani-dodgers-le-entregan-a-ohtani-el-ultimo-chance-52203ac2-focus-min0.46-0.58-400-300.jpg",
-   "calor": 2.6
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -385,7 +382,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/04/26/nba-kevin-durant-no-estara-con-houston-en-cuarto-partido-31c26083-focus-0.3-0.54-400-300.jpg",
-   "calor": 6.4,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -396,7 +393,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T20:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-vladimir-guerrero-jr-recibe-dos-boletos-en-estreno-con-licey-c8426b0e-focus-0.09-0.15-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -473,26 +470,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "La segunda juventud de Paul George",
-   "resumen": "La otrora estrella suma 30 puntos con grandes porcentajes y da la victoria a los Celtics frente a los Pistons. Hugo González tuvo menos protagonismo.",
-   "enlace": "https://as.com/baloncesto/nba/la-segunda-juventud-de-paul-george-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T06:04:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/36HZLS24CRONJCBGLMR4YGM52E.jpg?auth=c4c95a630d735f3e00d58bf90af9fb57c7e692621c9e80dac031644b474f0f1e",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Aday Mara vuelve al redil",
-   "resumen": "Los Thunder ganan a los Hawks en Atlanta en una excelente victoria. Venían de perder y el pívot español de bajar de los 10 puntos, pero hoy no ha pasado ninguna de las dos cosas.",
-   "enlace": "https://as.com/baloncesto/nba/aday-mara-vuelve-al-redil-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T05:48:23.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1251731_070654_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "El espectacular nocaut a los 8 segundos de la pelea que se convirtió en el más rápido de la historia en una plataforma de MMA",
    "resumen": "Bafodé Gassama se impuso a Coby Bradford en la división de peso semipesado de la compañía norteamericana PFL",
@@ -512,26 +489,6 @@ window.DATOS = {
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
    "calor": -0.5,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores de Mayweather exigen claridad financiera",
-   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
-   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-18T19:06:03.000Z",
-   "imagen": null,
-   "calor": -6
   }
  ],
  "cronicas": [

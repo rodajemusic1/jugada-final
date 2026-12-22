@@ -1,27 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T21:50:32.927Z",
+ "actualizado": "2026-12-22T22:50:18.692Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Inter - Lazio, en vivo: Supercopa de Italia, en directo hoy",
-   "resumen": "Sigue en vivo online la retransmisión de la Supercopa de Italia entre Inter y Lazio que se disputa hoy, a través de As.com.",
-   "enlace": "https://as.com/futbol/internacional/inter-lazio-en-vivo-supercopa-de-italia-en-directo-hoy-f202612-d/",
+   "deporte": "baloncesto",
+   "titulo": "Es oficial: la NBA llega a Las Vegas",
+   "resumen": "La Junta de Gobernadores de la NBA ha aprobado por unanimidad la franquicia de expansión en Las Vegas por 13.000 millones de dólares.",
+   "enlace": "https://as.com/baloncesto/es-oficial-la-nba-llega-a-las-vegas-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-22T21:46:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/32MX7NDULBN4NINBU57RON2DBY.jpg?auth=f19eb7853cb89da00d53491f3d88f841e15dfe2edb8022a321365a7548d0ae3c",
-   "calor": 7.5
+   "fecha": "2026-12-22T22:42:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FFR6JYQCGFLC5DVEA56YUAPDCY.jpg?auth=278dbc723725ab02bfd9aaf3a12054615e129dd82caac8b8d39553cf2e17b14b",
+   "calor": 7.4
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Virtus - Real Madrid, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "",
+   "titulo": "Resumen y resultado del Virtus - Real Madrid: Euroliga de baloncesto 2026",
+   "resumen": "El Real Madrid encaja su séptima derrota a domicilio en la pista de la Virtus, a pesar del gran partido de Procida (23 puntos).",
    "enlace": "https://as.com/baloncesto/euroliga/virtus-real-madrid-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-22T21:46:05.000Z",
+   "fecha": "2026-12-22T22:31:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
-   "calor": 11.5,
+   "calor": 11.3,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Al Madrid le falta arsenal",
+   "resumen": "Los blancos caen sin paliativos en Bolonia ante una Virtus en la que Mumbrú ha impreso un sello genial. Siete derrotas fuera en diez partidos al final de la primera vuelta.",
+   "enlace": "https://as.com/baloncesto/euroliga/al-madrid-le-falta-arsenal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T22:22:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -29,10 +39,82 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
    "fuente": "AS",
-   "fecha": "2026-12-22T21:42:06.000Z",
+   "fecha": "2026-12-22T22:08:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
-   "calor": 15.4,
+   "calor": 15.2,
    "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen y resultado del Asvel - Barcelona: Euroliga 2026-27",
+   "resumen": "El flamante fichaje muestra su fortaleza con un partidazo que permite a los azulgranas cortar la mala racha en la Euroliga. El Asvel llegó a ganar de 16.",
+   "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T22:08:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Burgos sobrevive al Tortona",
+   "resumen": "Los burgaleses salen victoriosos de un final de infarto. Un partido que se resolvió en los últimos segundos a pesar de que llegaron a ir 14 arriba.",
+   "enlace": "https://as.com/baloncesto/el-burgos-sobrevive-al-tortona-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T22:05:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XHLBSO464NGSNDHZZYCXYXF7FI.png?auth=41d26111ecce1e3be79420955939dede5eb1391a7e920d0a06b6059f38f4db89",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Revancha de Gattuso",
+   "resumen": "La invencible e invicta Lazio de Gattuso con un doblete de Isaksen se hizo con el primer trofeo de la temporada al conquistar la Supercopa de Italia frente al Inter en San Siro.",
+   "enlace": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T22:01:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
+   "calor": 7.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Tres nominados a MVP Grandes Ligas 2026",
+   "resumen": "Junior Caminero, antesalista de los Rays de Tampa Bay, Fernando Tatis Jr, outfielder de los Padres de San Diego y Elly De La Cruz, campocor",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/tres-nominados-mvp-grandes-ligas-2026_934688.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T21:59:25.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/10/20/6ad7eb246e42f.png",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Murcia jugará la repesca",
+   "resumen": "El UCAM pierde un partido intrascendente frente al Varese y jugará la repesca ante el Antwerp belga.",
+   "enlace": "https://as.com/baloncesto/el-murcia-jugara-la-repesca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T21:58:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6HRYWPBR4ZAHFFBUM4V5S4DGJM.png?auth=3189d51ae1c8d5c7b8055e79e4b3ba2822393dbb36d00ca6d70af0916d4d3edb",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic: “Lo más importante es ganar”",
+   "resumen": "El entrenador del Barça valora la victoria de su equipo ante el Asvel, un resultado que permite a los azulgranas cortar una racha negativa histórica.",
+   "enlace": "https://as.com/baloncesto/sekulic-lo-mas-importante-es-ganar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T21:47:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Comisión de Selecciones FDF presentó logros de gestión durante 2026",
+   "resumen": "Estos han permitido elevar la reputación de la Selección Dominicana de Fútbol a nivel internacional en que muchos países se han interesado por jugar contra el país",
+   "enlace": "https://listindiario.com/el-deporte/20261222/comision-selecciones-fdf-presento-logros-gestion-2026_934683.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T21:44:41.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2aeef6981a5.jpeg",
+   "calor": 9
   },
   {
    "deporte": "baloncesto",
@@ -42,28 +124,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:30:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252412_212233_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Resumen y resultado del Asvel - Barcelona: Euroliga 2026-27",
-   "resumen": "El flamante fichaje muestra su fortaleza con un partidazo que permite a los azulgranas cortar la mala racha en la Euroliga. El Asvel llegó a ganar de 16.",
-   "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T21:12:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
-   "calor": 11.2,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Bilbao Basket avanza con agonía",
+   "titulo": "El Bilbao Basket avanza con suspense",
    "resumen": "Liderato de grupo asegurado para pasar a la ronda de 16 tras doblegar a un Igokea ayudado por dos árbitros turcos nefastos.",
    "enlace": "https://as.com/baloncesto/el-bilbao-basket-avanza-con-agonia-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-22T21:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVFV7FTKOJNQDJDTHFXQKTMITM.jpg?auth=f07c65710c063df41e45876230a9203e2e1db62f3630fd3a52e8d929fc2f6f16",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -73,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:07:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HYTZTQG7RNEJRMYNGBXB4AFC3A.png?auth=ab766b4a801b146f32572dd9ac703829d1b7543571a557e58dd74db658891e84",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -83,7 +154,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T20:59:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CUFFE4UQYVFTXHVJVY2VJAKOZE.jpg?auth=d61611e9839e6469450d960c6247d87dfe6fa3e9b0f8390351e759909382ac8a&smart=true&width=1000&height=750",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -93,7 +164,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T20:08:18.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RMMNOIN7WZHOBLQ5OFHOAZAZYQ.jpg?auth=bb2dcbe12a56be85c0e7ddb7ec21df0647edd5c4d2814b0807fa179fc434c5e0&smart=true&width=1917&height=1078",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -103,8 +174,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:56:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/F7ZJ3QJ2NVB4DD65YEIEJNFZFY.JPG?auth=ce63b9504b8a45d43f32dbdeeda943bfdc3bc33ad1a140b00119c413073f5a87&smart=true&width=4098&height=2305",
-   "calor": 10.5,
+   "calor": 10.1,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La justicia dicta que solo AFE negocie el convenio masculino con LaLiga",
+   "resumen": "La Audiencia Nacional reconoce al sindicato liderado por Aganzo como el único válido para negociar con la patronal los nuevos derechos de los futbolistas. Futbolistas ON se queda fuera.",
+   "enlace": "https://as.com/futbol/la-justicia-dicta-que-solo-afe-negocie-el-convenio-masculino-con-laliga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T19:53:16.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F75R7TDVZ5KQVNS726EPRIKIV4.jpg?auth=0b89f5dc0a653b6d367cbe2ca14d8a51c3f03af52c79eb75218c23c1559842b2",
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -114,7 +195,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:51:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SK3MVUJRZRDL3IFSHKCHAORDUE.JPG?auth=8d237b90f8f55d30104e9fd1421d59c5aa774a6d540dfee314f464422a939da8&smart=true&width=2891&height=1626",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -125,7 +206,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:48:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YYMCKSLURZHK3HRAQ4L5YMRENU.JPG?auth=b46d23485694c889b202193c277dfec682c65a3d7b45f913e7f3c82bcea87e3d&smart=true&width=3179&height=1788",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -136,7 +217,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:30:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UO77KRHYERGKJMXW56LHJSIQV4.JPG?auth=538d9b58eba454d0d7e62d22f3c0d1d435aa66cc96ab96e311bf1179fdf71e3f&smart=true&width=1221&height=853",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -146,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:27:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252380_192406_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -156,7 +237,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:27:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/26YE3YBVGNFB5N4Y74XBSCEVIU.JPG?auth=42346278d793d6fa8d64d12773514804feeef62c80f64faf432bea352e3033e4&smart=true&width=4120&height=2318",
-   "calor": 14.3,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -167,7 +248,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:22:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QHJJ4OCNCFE7ZDWFEP2HUX4WZI.JPG?auth=3f7c2225ea5fc7a51100cbc0c8861122459bd57e47a469fd31439e11522a680a&smart=true&width=2983&height=2166",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -178,7 +259,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:21:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252387_200406_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -188,30 +269,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:19:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GP54R3STJBADHEPLSRXSKNNIKI.JPG?auth=0e9fc72b9082687c19368838539fa23629600123013cad75e8f2cb493ea9f68a&smart=true&width=2353&height=1324",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Francia goleó 3-0 a Irak con dos tantos de Mbappé y otro de Dembélé y se clasificó a los 16avos de final del Mundial 2026",
-   "resumen": "El equipo galo se impuso con autoridad en un encuentro que fue detenido durante dos horas por tormentas eléctricas en Filadelfia",
-   "enlace": "https://www.infobae.com/deportes/2026/06/22/francia-irak-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:17:32.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VW5NKF7T65CABPELQALWJT3B6Q.JPG?auth=b59153eb2c7274ea0c75bf32af56935a4a0c032b5d549681535be88c6a02e2d9&smart=true&width=1753&height=986",
-   "calor": 10.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Marruecos, de la mano de FIFA hacia el Mundial 2030",
-   "resumen": "El nigeriano Amaju Pinnick, nombrado miembro del Consejo Consultivo de la Fundación Marruecos 2030.",
-   "enlace": "https://as.com/futbol/internacional/marruecos-de-la-mano-de-fifa-hacia-el-mundial-2030-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T18:55:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6PTSCU3BHBCVNLTRS4UPFXJZ74.png?auth=ca36857c4c6f152ed7387e646023e64a6183490ff01a0da80084b7d37d145e9e",
-   "calor": 10,
-   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +280,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:21:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -231,7 +290,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T13:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -241,7 +300,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T11:52:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 3
   },
   {
@@ -275,43 +334,13 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "LaRavia de los Lakers",
-   "resumen": "Jake LaRavia aseguró una victoria más de los Lakers, en este caso frente a los Pacers, en otra noche lúcida de Luka Doncic. Sólo han perdido seis partidos en dos meses.",
-   "enlace": "https://as.com/baloncesto/nba/laravia-de-los-lakers-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:37:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HSZS54J5FRNW3DL4NY2TCYB43A.jpg?auth=30631af0e5437a8b4f00bc7d2b616f4b5ed4822d128d5dc4574a6355f1783a87",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Tony Parker: cuando quieres hacerlo todo",
-   "resumen": "Propietario y presidente del Asvel, que hoy recibe al Barça, el que fuera base de los Spurs intenta aplicar conceptos de la NBA a la Euroliga como entrenador. Y eso, claro, no siempre resulta.",
-   "enlace": "https://as.com/baloncesto/euroliga/tony-parker-cuando-quieres-hacerlo-todo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:33:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUYQ4SU2HNMK3KOWAIBG5W5A6A.jpg?auth=0942022adec87ae1ee3ad7f5a203b7f7b99a014948afe14a9960a6e14d1fe61e",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Un dato demoledor de Tavares: +1.786",
-   "resumen": "El pívot visita la guarida de Aliou Diarra como el jugador con más impacto en la Euroliga desde 2017. En Bolonia batirá a Carroll.",
-   "enlace": "https://as.com/baloncesto/euroliga/un-dato-demoledor-de-tavares-1786-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T06:33:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TR7KU3QQE5GGLKQE7DVYDA4A6A.jpg?auth=83cda1616d7f3b5ad3b1d581a007730b51dd81804f8621fcd1e8ba27f66af43a",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Vladimir Guerrero Jr., un refuerzo de U$500 millones para el Licey",
    "resumen": "Su nuevo refuerzo tiene un nombre que sobresale por encima de cualquier presentación: Vladimir Guerrero Jr., dueño de un contrato de 500 millones de dólares en las Grandes Ligas",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/vladimir-guerrero-jr-refuerzo-u-500-millones-licey_934619.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T05:10:27.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.141-448-0.jpeg",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.441-856-0.jpeg",
    "calor": 7.5,
    "medios": 2
   },
@@ -347,27 +376,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Nike rompe su contrato vitalicio con Kevin Durant",
-   "resumen": "El detonante fue la inversión de Durant en la Futures Basketball League, una nueva competición masculina que aspira a reunir a los 120 mejores jugadores menores de edad del país y que arrancará en…",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261221/nike-rompe-contrato-vitalicio-kevin-durant_934611.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T02:35:29.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Gabriela Duquela, la nieta del baloncesto dominicano",
-   "resumen": "Mientras Osiris (abuelo) y Julio (padre) se destacaron con el balón en las manos, Gabriela lo hace desde el micrófono.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261221/gabriela-duquela-nieta-baloncesto-dominicano_934623.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T02:03:57.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.232-186-0.jpeg",
-   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -474,16 +482,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-vladimir-guerrero-jr-recibe-dos-boletos-en-estreno-con-licey-c8426b0e-focus-0.09-0.15-400-300.jpg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Abogado Martín Valerio favorece draft internacional de béisbol",
-   "resumen": "El abogado Martín Valerio , especialista en derecho deportivo y ejecutivo de béisbol profesional con amplia experiencia en Major League Baseball (MLB) y la Liga de Béisbol Profesional de la República…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol/3755704",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-21T18:58:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol-08e5894c-focus-0-0-400-300.jpg",
-   "calor": 1.5
   }
  ],
  "cronicas": [
@@ -4718,10 +4716,10 @@ window.DATOS = {
    "fecha": "2026-12-22T21:00:00Z",
    "local": "Gigantes del Cibao",
    "visita": "Estrellas Orientales",
-   "lc": 0,
+   "lc": 2,
    "vc": 7,
    "vivo": true,
-   "estado": "Baja 2ª"
+   "estado": "Alta 6ª"
   },
   {
    "deporte": "baloncesto",
@@ -5048,8 +5046,8 @@ window.DATOS = {
    "fecha": "2026-12-22T23:15:00Z",
    "local": "Toros del Este",
    "visita": "Águilas Cibaeñas",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {
@@ -5058,8 +5056,8 @@ window.DATOS = {
    "fecha": "2026-12-22T23:15:00Z",
    "local": "Tigres del Licey",
    "visita": "Leones del Escogido",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {
@@ -7916,28 +7914,28 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      26,
-      31.576923,
-      14.346154,
-      13.076923,
-      4.576923,
-      0.53846157,
-      0.23076923,
-      59.42599868774414,
-      0.1923077
+      27,
+      31.222221,
+      14.148149,
+      12.925926,
+      4.5185184,
+      0.5555556,
+      0.22222222,
+      59.599998474121094,
+      0.18518518
      ],
      [
       "Walker Kessler",
       "Lakers",
-      27,
-      32,
-      12.555555,
-      11.111111,
-      2.0370371,
-      1.037037,
-      2.2222223,
-      66.51200103759766,
-      0.037037037
+      28,
+      32.07143,
+      12.714286,
+      11.428572,
+      2.0714285,
+      1,
+      2.25,
+      66.96399688720703,
+      0.035714287
      ],
      [
       "Isaiah Hartenstein",
@@ -7955,15 +7953,15 @@ window.DATOS = {
      [
       "Donovan Clingan",
       "Trail Blazers",
-      28,
-      27.642857,
-      11,
-      10.964286,
-      2.1785715,
-      0.53571427,
-      2.0357144,
-      56.19499969482422,
-      0.78571427
+      29,
+      27.413794,
+      11.068966,
+      10.896552,
+      2.1034484,
+      0.55172414,
+      2,
+      56.652000427246094,
+      0.7586207
      ],
      [
       "Trae Young",
@@ -7979,43 +7977,43 @@ window.DATOS = {
       2.3793104
      ],
      [
-      "Davion Mitchell",
-      "Heat",
-      27,
-      35.296295,
-      15.481482,
-      2.5555556,
-      8.888889,
-      1.1851852,
-      0.5185185,
-      49.21099853515625,
-      2.0370371
-     ],
-     [
       "Josh Giddey",
       "Bulls",
-      26,
-      28.538462,
-      10.423077,
-      6.5,
-      8.730769,
+      27,
+      28.777779,
+      10.555555,
+      6.6296296,
+      8.925926,
+      0.5185185,
+      0.5185185,
+      41.85200119018555,
+      1.1481482
+     ],
+     [
+      "Davion Mitchell",
+      "Heat",
+      28,
+      35.214287,
+      15.428572,
+      2.5714285,
+      8.892858,
+      1.1428572,
       0.5,
-      0.5,
-      41.3129997253418,
-      1.1153846
+      49.84600067138672,
+      2
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      24,
-      32.5,
-      13.458333,
-      2.5833333,
-      7.5,
-      0.7916667,
-      0.16666667,
-      40.51100158691406,
-      1.9166666
+      25,
+      32.68,
+      13.4,
+      2.56,
+      7.56,
+      0.84,
+      0.16,
+      39.930999755859375,
+      1.92
      ],
      [
       "Dyson Daniels",
@@ -8033,15 +8031,28 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
+      28,
+      23.571428,
+      6.607143,
+      2.392857,
+      1.0714285,
+      2.2857144,
+      0.78571427,
+      44,
+      1.3928572
+     ],
+     [
+      "Kris Dunn",
+      "Nuggets",
       27,
-      23.555555,
-      6.740741,
-      2.4444444,
-      1,
-      2.2962964,
-      0.7777778,
-      44.520999908447266,
-      1.4074074
+      23.25926,
+      6,
+      3.7037036,
+      3.7407408,
+      1.7777778,
+      0.44444445,
+      43.97200012207031,
+      0.5925926
      ],
      [
       "Devin Vassell",
@@ -8059,15 +8070,15 @@ window.DATOS = {
      [
       "VJ Edgecombe",
       "76ers",
-      27,
-      34.296295,
-      13.407408,
-      5.703704,
-      4.5555553,
-      1.6666666,
-      0.44444445,
-      44.444000244140625,
-      1.6296296
+      28,
+      34.357143,
+      13.25,
+      5.75,
+      4.571429,
+      1.6785715,
+      0.42857143,
+      44.582000732421875,
+      1.5714285
      ],
      [
       "Aday Mara",
@@ -8124,28 +8135,28 @@ window.DATOS = {
      [
       "Klay Thompson",
       "Heat",
-      27,
-      24.703703,
-      14.111111,
-      2,
-      2.1851852,
-      0.37037036,
-      0.7037037,
-      41.694000244140625,
-      3.5925925
+      28,
+      24.892857,
+      14.25,
+      1.9642857,
+      2.1785715,
+      0.53571427,
+      0.71428573,
+      41.95600128173828,
+      3.607143
      ],
      [
       "Tristan da Silva",
       "Magic",
-      25,
-      30.04,
-      14.16,
-      3.64,
-      1.56,
-      0.4,
-      0.2,
-      46.66699981689453,
-      3.4
+      26,
+      30.076923,
+      14.115385,
+      3.6538463,
+      1.5769231,
+      0.42307693,
+      0.1923077,
+      46.290000915527344,
+      3.3846154
      ],
      [
       "Duncan Robinson",
@@ -8159,6 +8170,19 @@ window.DATOS = {
       0.1904762,
       42.24100112915039,
       3.2857144
+     ],
+     [
+      "Lauri Markkanen",
+      "Jazz",
+      14,
+      30.142857,
+      17.142857,
+      6.214286,
+      1.7857143,
+      0.64285713,
+      0.5714286,
+      39.0629997253418,
+      3.2142856
      ]
     ]
    },
@@ -8835,7 +8859,7 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      13.076923
+      12.925926
      ],
      [
       "Giannis Antetokounmpo",
@@ -8855,14 +8879,14 @@ window.DATOS = {
       8.931034
      ],
      [
-      "Davion Mitchell",
-      "Heat",
-      8.888889
+      "Josh Giddey",
+      "Bulls",
+      8.925926
      ],
      [
-      "Nikola Jokic",
-      "Nuggets",
-      8.851851
+      "Davion Mitchell",
+      "Heat",
+      8.892858
      ]
     ]
    },
@@ -8879,7 +8903,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.2962964
+      2.2857144
      ],
      [
       "Cooper Flagg",
@@ -8901,12 +8925,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.2222223
+      2.25
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2.0357144
+      2
      ]
     ]
    },

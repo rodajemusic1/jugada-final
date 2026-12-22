@@ -1,16 +1,131 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T03:01:42.661Z",
+ "actualizado": "2026-12-22T04:00:16.170Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Adiós Apache: Tevez vivió una despedida soñada y mágica en La Bombonera",
+   "resumen": "El ídolo de Boca tuvo su homenaje, en una jornada que tuvo de todo: lágrimas, alegrías y un reencuentro con grandes figuras del mundo del fútbol.",
+   "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17663590/carlos-tevez-despedida-sonada-magica-emotiva-boca-adios-apache",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:32:49.000Z",
+   "imagen": null,
+   "calor": 9.8,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "NFL: ¿Qué dejó la Semana 15 después de la jornada dominical?",
+   "resumen": "¿Cuáles fueron las lecciones más importantes que aprendieron los equipos de la liga en el décimo quinto fin de semana de la temporada 2026?",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17664731/nfl-conclusiones-partidos-jornada-dominical-semana-15",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:31:53.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cuáles son los rivales de los equipos mexicanos en Champions Cup?",
+   "resumen": "La Liga MX cuenta con una representación de nueve equipos en el torneo de Concacaf, que se pone en marcha el 2 de febrero.",
+   "enlace": "https://espndeportes.espn.com/futbol/norte-centro-america/nota/_/id/17666827/concacaf-champions-cup-sorteo-equipos-mexicanos-rivales",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:30:25.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi vs. Cartaginés y Chivas frente a Saprissa en Champions Cup",
+   "resumen": "Inter Miami se medirá a Cartaginés, Guadalajara enfrentará a Saprissa y Alajuelense podría cruzarse con América en octavos de final",
+   "enlace": "https://espndeportes.espn.com/futbol/costa-rica/nota/_/id/17666862/messi-chivas-sorteo-concachampions",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:30:25.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Con pitcheo de Courtney y tres jonrones, Toros eliminan a los Gigantes",
+   "resumen": "Con el triunfo, los Toros (19-30) se acercaron 4-6 en la serie particular ante los Gigantes (22-27), quienes quedaron eliminados tras la derrota.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/pitcheo-courtney-tres-jonrones-toros-eliminan-gigantes_934636.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T03:30:19.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Escogido derrota a las Águilas que clasifican al Round Robin",
+   "resumen": "Con la victoria, el Escogido (27-22) continúa solo en el segundo lugar de la tabla de posiciones de LIDOM, mientras que las Águilas (24-25), en cuarto, aseguraron su clasificación.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/escogido-derrota-aguilas-clasifican-round-robin_934632.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T03:22:42.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
+   "calor": 13.2,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Leandro Paredes logró el Olimpia de Oro: los premios para Messi, Colapinto, Faustino Oro y todos los ganadores",
    "resumen": "El capitán de Boca Juniors se consagró con el máximo galardón del deporte argentino, en una gala que también reconoció a Riquelme, Fangio, Scaloni, Tapia y Las Murciélagas",
    "enlace": "https://www.infobae.com/deportes/2026/12/22/leandro-paredes-logro-el-olimpia-de-oro-los-premios-para-messi-colapinto-faustino-oro-y-todos-los-ganadores/",
    "fuente": "Infobae",
-   "fecha": "2026-12-22T02:49:19.000Z",
+   "fecha": "2026-12-22T03:22:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IRTB2KNU4NB2PAGDZTCSTCQHQA.jpg?auth=39522f8f2208d7e10d4470ad0954ad7087a1870c57dc9524f70687f37d325d95&smart=true&width=1280&height=720",
-   "calor": 7.4
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Santiago Baños queda fuera del América, fuentes",
+   "resumen": "Según fuentes consultadas por ESPN aseguran que Santiago Baños todavía estará presente este martes en el Estadio Banorte en la Final de la Liga MX Femenil, donde las Águilas se medirán a Rayadas en…",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17666443/america-santiago-banos-queda-fuera-liga-mx",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:10:15.000Z",
+   "imagen": null,
+   "calor": 7.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FMF suspende a 10 jugadores por amaño de partidos",
+   "resumen": "La FMF impuso un total de 100 años de castigo a 10 futbolistas de la Liga Premier y la Liga de Expansión MX por amaño de partidos; la sanción más severa alcanzó los 18 años.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667126/fmf-suspende-10-jugadores-amano-partidos-liga-expansion-premier",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:10:15.000Z",
+   "imagen": null,
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid: Mourinho ve 'mano negra' en derrotas",
+   "resumen": "El técnico del Real Madrid dijo estar convencido de que en las derrotas ante el Atlético y Betis su equipo sufrió \"mano negra\".",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17663294/real-madrid-mourinho-vinicius-banquillo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:10:15.000Z",
+   "imagen": null,
+   "calor": 21.6,
+   "medios": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona dejará otra vez el Camp Nou en 2027",
+   "resumen": "El Barcelona tiene previsto retomar las obras del Camp Nou en mayo de 2027 y volverá a mudarse al Estadi Olímpic a la espera de que su casa quede finalizada a inicios de 2028.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665086/barcelona-cierre-camp-nou-febrero-2028-obras",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T03:10:15.000Z",
+   "imagen": null,
+   "calor": 5.6
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Ronny Mauricio despierta y conduce Tigres a derrotar a las Estrellas",
+   "resumen": "Los Tigres del Licey lograron un rally de siete carreras en el quinto episodio encabezados por un doble con las bases llenas de Ronny Mauric",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/ronny-mauricio-despierta-conduce-tigres-derrotar-estrellas_934627.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-22T03:08:01.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
+   "calor": 13.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +135,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:35:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2023/04/28/644c415264a03.jpeg",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -30,8 +145,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261221/gabriela-duquela-nieta-baloncesto-dominicano_934623.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T02:03:57.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29d9868705a.jpeg",
-   "calor": 9
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d9868705a.r_d.295-212-0.jpeg",
+   "calor": 8.5
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +156,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T01:52:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.9
+   "calor": 8.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aston Villa da la sorpresa y vence, con diez, a Chelsea en Stamford Bridge",
+   "resumen": "Un doblete de Alysson sentenció a los Blues y los aleja de los puestos de Champions.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879202/aston-villa-chelsea",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T01:33:29.000Z",
+   "imagen": null,
+   "calor": 12.8,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -51,7 +177,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T01:07:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RFL6IP3L7JDQPEWKCORNXF72TQ.jpg?auth=04844f2d721790bf78e780858e277413fb146018230414a1c63d391aeb28e9fd&smart=true&width=864&height=486",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -61,7 +187,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T00:45:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KKVCWBUTKZGLTBVEYASQV7VQ2I.png?auth=199fec0d8b9669c9959228fe3795d7cdfab694757ed2b265f4ec288649870a3b&smart=true&width=2752&height=1536",
-   "calor": 6.4
+   "calor": 9.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -71,8 +198,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T00:32:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TOT6U5P6HBBULGFT4TCC3LQ54E.JPG?auth=59b077e3296ea575e12807592748e342084741173c980f5a5546c305c2f2f7d5&smart=true&width=2737&height=1540",
-   "calor": 10.3,
-   "medios": 2
+   "calor": 13.8,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -82,7 +209,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:26:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -93,7 +220,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T00:05:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
-   "calor": 8
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -103,7 +230,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T23:56:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5VTYS3MEB5HQNEGXQN7AOLUQ34.jpg?auth=d851dd493ecef02b5ce8587b0e8992dfe40329a25344a0618451db480b73a826&smart=true&width=1920&height=1080",
-   "calor": 6
+   "calor": 9.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -113,47 +241,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T23:48:57.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7OHR6R3CVBV3D6R76U57EWX4E.JPG?auth=346f9251d14a89da9ab9b358f8af543f27339bb8fcead955302e7d626ced7792&smart=true&width=5505&height=3286",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
-   "deporte": "futbol",
-   "titulo": "Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados",
-   "resumen": "El ‘6’ del Athletic sufrió un percance en el 85′ en una acción en la que se lanzó a presionar a Marc Roca. Los gestos son reveladores, se marchó del campo entre lágrimas.",
-   "enlace": "https://as.com/futbol/videos/dejo-en-silencio-a-todo-san-mames-la-impactante-secuencia-de-la-lesion-de-benat-prados-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T23:04:29.000Z",
-   "imagen": null,
-   "calor": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Emery desespera a Xabi",
-   "resumen": "El Aston Villa suma su duodécima victoria consecutiva y asalta Stamford Bridge con un doblete de Alysson que aleja al equipo de Xabi de los puestos europeos.",
-   "enlace": "https://as.com/futbol/internacional/emery-frustra-a-xabi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T22:31:01.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261221/1252060_215834_still.0000001.jpg",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Prados, la más grave, Gere y Galarreta caen en combate",
-   "resumen": "Especialmente preocupante la rodilla derecha del mediocentro navarro, que salió en camilla en la heroica victoria ente el Betis.",
-   "enlace": "https://as.com/futbol/prados-la-mas-grave-gere-y-galarreta-caen-en-combate-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T22:26:06.000Z",
-   "imagen": null,
-   "calor": 3.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pellegrini: “Fue un exceso de confianza”",
-   "resumen": "El técnico del Betis lamenta la derrota de su equipo ante el Athletic: “Perdimos los puntos de forma inexplicable, es una sensación de amargura”.",
-   "enlace": "https://as.com/futbol/primera/pellegrini-fue-un-exceso-de-confianza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T22:24:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DLMQHZRMXVM75PI5IB7GURDYEE.jpg?auth=04a635c3dc8c12bbd81ef1b917e4a3e0674c97e081a3a27591774bcaaca271bd",
-   "calor": 5.2
+   "deporte": "beisbol",
+   "titulo": "Las Águilas se clasificaron a pesar de caer ante el Escogido",
+   "resumen": "Las Águilas no necesitaron de la victoria para sellar su boleto al round robin , coronando así una remontada que habrá que apuntarla entre las mayores de la Lidom . El equipo amarillo cayó la noche…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/las-aguilas-se-clasificaron-a-pesar-de-caer-ante-el-escogido/3755864",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-21T23:19:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/22/las-aguilas-se-clasificaron-a-pesar-de-caer-ante-el-escogido-71866632-focus-0-0-400-300.jpg",
+   "calor": 11.2,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -163,28 +262,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T22:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-licey-vence-a-las-estrellas-en-el-debut-de-guerrero-jr-y-uribe-8f65ddff-focus-0-0.27-400-300.jpg",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Quiénes son los 10 futbolistas argentinos más cotizados al cierre de 2026: la distancia con Lamine Yamal, el jugador más caro del mundo",
-   "resumen": "Tras su pase al Manchester City, Enzo Fernández encabeza la nómina albiceleste",
-   "enlace": "https://www.infobae.com/deportes/2026/12/21/quienes-son-los-10-futbolistas-argentinos-mas-cotizados-al-cierre-de-2026-la-distancia-con-lamine-yamal-el-jugador-mas-caro-del-mundo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T22:12:35.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/Y7D2GC43VVD3FKCDNC6NVHDCZ4.jpg?auth=43010556f8609d0b726207a7f77f698f885735170043dd8a92172c3d49fccea7&smart=true&width=1920&height=1080",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un Athletic indestructible",
-   "resumen": "Remontada ante el Betis que se recordará durante años en San Mamés. Los leones acaban con nueve y con lesión de tres medioscentros. La de Prados parece grave.",
-   "enlace": "https://as.com/futbol/el-athletic-es-indestructible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T22:08:51.000Z",
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
+   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-21T22:18:23.000Z",
    "imagen": null,
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -194,18 +283,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T21:59:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DU3BG6SLKVCRNOIDTMPQAYRL4E.jpg?auth=14ffe66efe6d5cf779a2393e1dfb0cf8e7564d0efa9005f42baf837b6f2420d0",
-   "calor": 13,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Roberto López baila bajo la lluvia",
-   "resumen": "El delantero maño lideró la remontada del Eldense con dos goles y una asistencia. Incluso le anularon otro tanto. Álvaro Marín había adelantado al Fortuna",
-   "enlace": "https://as.com/futbol/segunda/roberto-lopez-baila-bajo-la-lluvia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T21:55:09.000Z",
-   "imagen": null,
-   "calor": 3.4
+   "calor": 16.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -215,18 +294,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:52:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/mlb-ligas-de-mexico-y-venezuela-abren-cupos-para-peloteros-636ce124-focus-min0.08-0.41-400-300.jpg",
-   "calor": 8.9,
+   "calor": 8.4,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En video: Julián Quiñones anotó 17 goles en un solo partido en Colombia, esta es la historia",
-   "resumen": "El nacido en Magüí Payán y nacionalizado mexicano, se formó hasta los 13 años en escuelas colombianas de fútbol",
-   "enlace": "https://www.infobae.com/colombia/deportes/2026/06/12/en-video-julian-quinones-anoto-17-goles-en-un-solo-partido-en-colombia-esta-es-la-historia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-21T21:46:02.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
-   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -236,7 +305,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:42:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/01/shohei-ohtani-dodgers-le-entregan-a-ohtani-el-ultimo-chance-52203ac2-focus-min0.46-0.58-400-300.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -246,7 +315,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-21T21:37:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/11/18/6afdc67cd58c0.webp",
-   "calor": 16.8,
+   "calor": 16.3,
    "medios": 4
   },
   {
@@ -257,7 +326,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T21:11:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/04/26/nba-kevin-durant-no-estara-con-houston-en-cuarto-partido-31c26083-focus-0.3-0.54-400-300.jpg",
-   "calor": 8.6,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -268,7 +337,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T20:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/22/lidom-vladimir-guerrero-jr-recibe-dos-boletos-en-estreno-con-licey-c8426b0e-focus-0.09-0.15-400-300.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -278,7 +347,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T18:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/abogado-martin-valerio-favorece-draft-internacional-de-beisbol-08e5894c-focus-0-0-400-300.jpg",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -288,7 +357,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-21T16:52:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G6HFBXZ5RFC7XFHOILL3TZQRVU.jpg?auth=8d9c4510bef77b19c4e6d00af3f1e7b6c7131ac519118035a7b4a099c5641a60&smart=true&width=1920&height=1080",
-   "calor": 6.4,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -299,7 +368,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-21T16:52:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5Z5GUS5FBEFHHJYCKWGXNZCAU.png?auth=15562f5a6762d80978e1f6ac704c1dc1a5a8078883e50a6c24b4d8e924647b45",
-   "calor": 6.4,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -310,18 +379,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-21T15:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/21/fernando-tatis-sr-deja-la-dirigencia-de-tiburones-en-venezuela-0764dfd9-focus-min0.09-0.49-400-300.jpg",
-   "calor": 3.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Premier League llama a la puerta de Carlos Corberán",
-   "resumen": "El Ipswich Town se interesa por el técnico valenciano tras la destitución de Gary O’Neil.",
-   "enlace": "https://as.com/futbol/internacional/la-premier-league-llama-a-la-puerta-de-carlos-corberan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-21T14:45:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TI4GB3ARQNK37EFGW7MKOHY62E.jpg?auth=df8c9586e9c4150dee326d2b1fbc3cb4717bfdf2cfd5e6f05f2397008144af76",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -427,47 +485,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "¿Qué dijo Meyer, el jefe del sindicato?",
-   "resumen": "Lamenté mucho no poder asistir al encuentro realizado ayer por el director interino del sindicato de peloteros de MLB, señor Bruce Meyer, en",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261220/que-dijo-meyer-jefe-sindicato_934476.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-21T01:24:29.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Águilas solo necesitan un empujón y Gigantes rozan el precipicio",
-   "resumen": "El Licey evitó sustos en las últimas dos fechas y habrá solo un representante cibaeño en el round robin , con las Águilas a un empujón de asegurarse que sea en Santiago donde se enciendan las luces…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio/3754979",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-21T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/aguilas-solo-necesitan-un-empujon-y-gigantes-rozan-el-precipicio-90159ec2-focus-min0.13-0.49-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Valor, desempeño y Ronny Simón: debate que no aclara ni Arjona",
-   "resumen": "Ya sea en Boston , Chicago , San Pedro de Macorís o Caracas, el béisbol suele presentar episodios de extensas y acaloradas discusiones donde el uso gramatical que tanto el inglés como el español dan a…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/21/valor-desempeno-y-ronny-simon-debate-que-no-aclara-ni-arjona/3754964",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-21T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/21/valor-desempeno-y-ronny-simon-debate-que-no-aclara-ni-arjona-779e1756-focus-0-0-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Gigantes vencen 7-1 a los Toros y mantienen vivas sus aspiraciones de clasificación",
-   "resumen": "Los Gigantes del Cibao (22-26) se resisten a quedar fuera de la semifinal y este domingo derrotaron 7-1 a los Toros del Este (18-30), respal",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261220/gigantes-vencen-7-1-toros-mantienen-vivas-aspiraciones-clasificacion_934472.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-21T00:44:22.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2875f75b88e.r_d.286-344-0.jpeg",
-   "calor": 3.5
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El duro castigo de la NBA a los Bucks por eludir el tope salarial",
    "resumen": "Tras una investigación que duró casi seis meses, la NBA determinó el sábado que los Milwaukee Bucks eludieron el tope salarial . Como consecuencia, la liga despojará a la franquicia de dos selecciones…",
@@ -485,7 +502,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-20T21:31:39.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/20/6b284860035d0.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -500,16 +517,6 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
-   "titulo": "Continental Fight League: Rohan “El Rayo” Polanco noquea a Lugo",
-   "resumen": "El púgil dominicano Rohan “El Rayo” Polanco ofreció una contundente demostración ante su público al derrotar por nocaut en el cuarto asalto al mexicano Jorge “Jorgito” Lugo , en el combate estelar de…",
-   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo/3754499",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-20T06:29:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/20/continental-fight-league-rohan-el-rayo-polanco-noquea-a-lugo-eb9bf164-focus-min0.16-0.33-400-300.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "boxeo",
    "titulo": "Espectacular doble nocaut que da la vuelta al mundo: se golpearon al mismo tiempo, cayeron a la lona y uno no pudo continuar la pelea",
    "resumen": "La escena que protagonizaron Timmy Healey y Ashley Small en Inglaterra da la vuelta al mundo",
    "enlace": "https://www.infobae.com/deportes/2026/12/19/espectacular-doble-nocaut-que-da-la-vuelta-al-mundo-se-golpearon-al-mismo-tiempo-cayeron-a-la-lona-y-uno-no-pudo-continuar-la-pelea/",
@@ -517,9 +524,279 @@ window.DATOS = {
    "fecha": "2026-12-19T20:46:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5HSPEWH5SNHBXGLOQ4DPFER35Y.jpg?auth=e9f3a57cf3a86b384b3f57e692fcf0b4d8a2dbfea994d0a99b7eb9add0659187&smart=true&width=1920&height=1080",
    "calor": -4.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores de Mayweather exigen claridad financiera",
+   "resumen": "Los acreedores buscan claridad financiera, dado que muchas de las deudas y sentencias judiciales contra el boxeador permanecen impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17654866/acreedores-demanda-claridad-financiera-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Acreedores presentan solicitud de bancarrota por $15.7M contra Floyd Mayweather",
+   "resumen": "Tres acreedores han presentado una solicitud de bancarrota involuntaria contra el boxeador Floyd Mayweather Jr. por un monto de 15,7 millones de dólares, debido a deudas impagadas.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17647759/acreedores-bancarrota-157-millones-floyd-mayweather",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-18T19:06:03.000Z",
+   "imagen": null,
+   "calor": -6
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910164",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "titulo": "Devin Booker anota 40 y los Suns vencen a los Timberwolves",
+   "entradilla": "Los Suns derrotaron 119-113 a los Timberwolves el lunes 21 de diciembre en el Target Center.",
+   "parrafos": [
+    "Por los Suns, Devin Booker fue el máximo anotador con 40 puntos y Oso Ighodaro capturó 9 rebotes.",
+    "El primer cuarto marcó la diferencia: los Suns lo ganaron 34-26.",
+    "En los Timberwolves, LaMelo Ball fue el máximo anotador con 39 puntos y Rudy Gobert capturó 14 rebotes.",
+    "Los Suns quedan con récord de 15-14; los Timberwolves, con 20-10."
+   ],
+   "marcador": {
+    "visita": "Suns",
+    "vc": 119,
+    "local": "Timberwolves",
+    "lc": 113
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Suns",
+      34,
+      31,
+      24,
+      30,
+      119
+     ],
+     [
+      "Timberwolves",
+      26,
+      32,
+      27,
+      28,
+      113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910165",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "titulo": "Los Grizzlies se imponen 102-90 ante los Pelicans",
+   "entradilla": "Los Grizzlies derrotaron 102-90 a los Pelicans el lunes 21 de diciembre en el Smoothie King Center.",
+   "parrafos": [
+    "Por los Grizzlies, Cedric Coward fue el máximo anotador con 18 puntos y 9 rebotes y Cam Spencer repartió 7 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Grizzlies lo ganaron 22-17.",
+    "En los Pelicans, Jalen Green fue el máximo anotador con 16 puntos y Michael Porter Jr. capturó 10 rebotes.",
+    "Los Grizzlies quedan con récord de 20-11; los Pelicans, con 8-23."
+   ],
+   "marcador": {
+    "visita": "Grizzlies",
+    "vc": 102,
+    "local": "Pelicans",
+    "lc": 90
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Grizzlies",
+      30,
+      22,
+      20,
+      30,
+      102
+     ],
+     [
+      "Pelicans",
+      26,
+      17,
+      15,
+      32,
+      90
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910166",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "titulo": "Dylan Harper anota 30 y los Spurs vencen a los Bucks",
+   "entradilla": "Los Spurs derrotaron 118-103 a los Bucks el lunes 21 de diciembre en el Frost Bank Center.",
+   "parrafos": [
+    "Por los Spurs, Dylan Harper fue el máximo anotador con 30 puntos y Tarris Reed Jr. capturó 9 rebotes.",
+    "El primer cuarto marcó la diferencia: los Spurs lo ganaron 31-19.",
+    "En los Bucks, Ryan Rollins fue el máximo anotador con 20 puntos y Kel'el Ware capturó 10 rebotes.",
+    "Los Spurs quedan con récord de 25-6; los Bucks, con 5-26."
+   ],
+   "marcador": {
+    "visita": "Bucks",
+    "vc": 103,
+    "local": "Spurs",
+    "lc": 118
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Bucks",
+      19,
+      28,
+      28,
+      28,
+      103
+     ],
+     [
+      "Spurs",
+      31,
+      19,
+      28,
+      40,
+      118
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910162",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T00:30Z",
+   "titulo": "Los Nets se imponen 112-95 ante los Trail Blazers",
+   "entradilla": "Los Nets derrotaron 112-95 a los Trail Blazers el lunes 21 de diciembre en el Barclays Center.",
+   "parrafos": [
+    "Por los Nets, Tyler Bilodeau fue el máximo anotador con 19 puntos, Danny Wolf capturó 10 rebotes y Grant Nelson repartió 7 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Nets lo ganaron 31-23.",
+    "En los Trail Blazers, Jrue Holiday fue el máximo anotador con 14 puntos y Donovan Clingan capturó 8 rebotes.",
+    "Los Nets quedan con récord de 11-18; los Trail Blazers, con 17-12."
+   ],
+   "marcador": {
+    "visita": "Trail Blazers",
+    "vc": 95,
+    "local": "Nets",
+    "lc": 112
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Trail Blazers",
+      26,
+      23,
+      26,
+      20,
+      95
+     ],
+     [
+      "Nets",
+      32,
+      31,
+      33,
+      16,
+      112
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910163",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T00:30Z",
+   "titulo": "Los Heat superan 128-122 a los Bulls",
+   "entradilla": "Los Heat derrotaron 128-122 a los Bulls el lunes 21 de diciembre en el Kaseya Center.",
+   "parrafos": [
+    "Por los Heat, Giannis Antetokounmpo fue el máximo anotador con 24 puntos, Pelle Larsson capturó 10 rebotes y Davion Mitchell repartió 9 asistencias.",
+    "El primer cuarto marcó la diferencia: los Heat lo ganaron 40-28.",
+    "En los Bulls, Norman Powell fue el máximo anotador con 40 puntos y Josh Giddey capturó 10 rebotes.",
+    "Los Heat quedan con récord de 20-9; los Bulls, con 12-17."
+   ],
+   "marcador": {
+    "visita": "Bulls",
+    "vc": 122,
+    "local": "Heat",
+    "lc": 128
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Bulls",
+      28,
+      25,
+      29,
+      40,
+      122
+     ],
+     [
+      "Heat",
+      40,
+      25,
+      30,
+      33,
+      128
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910159",
    "tipo": "cronica",
@@ -743,6 +1020,78 @@ window.DATOS = {
    "datos": "MLB Stats API"
   },
   {
+   "id": "c-lidom-851535",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-21T23:15:00Z",
+   "titulo": "Jonrón de Franchy Cordero impulsa a los Leones del Escogido sobre las Águilas Cibaeñas",
+   "entradilla": "Los Leones del Escogido derrotaron 8-5 a las Águilas Cibaeñas el lunes 21 de diciembre en el Estadio Cibao.",
+   "parrafos": [
+    "Franchy Cordero se fue de 3-2 con un jonrón y cuatro impulsadas. También destacaron Erik González (5-3, una impulsada) y Sócrates Brito (5-3). Los Leones del Escogido conectaron 13 imparables por 9 de las Águilas Cibaeñas.",
+    "El racimo decisivo llegó en la segunda entrada, cuando los Leones del Escogido fabricaron cinco carreras.",
+    "Brian McKenna se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Hector Perez se apuntó el salvamento. La derrota fue para Esmil Rogers (una entrada y dos tercios, cinco carreras limpias).",
+    "Por las Águilas Cibaeñas, Leody Taveras se fue de 4-3 con un jonrón, un doble y una impulsada. Las Águilas Cibaeñas cometieron dos errores a la defensiva.",
+    "Con este resultado, los Leones del Escogido quedan con récord de 27-22, mientras que las Águilas Cibaeñas caen a 24-25."
+   ],
+   "marcador": {
+    "visita": "Leones del Escogido",
+    "vc": 8,
+    "local": "Águilas Cibaeñas",
+    "lc": 5
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Leones del Escogido",
+      0,
+      5,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      8,
+      13,
+      3
+     ],
+     [
+      "Águilas Cibaeñas",
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      5,
+      9,
+      2
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
    "id": "c-lidom-851442",
    "tipo": "cronica",
    "deporte": "beisbol",
@@ -821,14 +1170,16 @@ window.DATOS = {
    "deporte": "beisbol",
    "liga": "LIDOM",
    "fecha": "2026-12-21T23:15:00.000Z",
-   "titulo": "Resumen LIDOM: triunfos de Toros y Tigres el lunes 21",
+   "titulo": "Resumen LIDOM: triunfos de Toros, Leones y Tigres el lunes 21",
    "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
    "parrafos": [
-    "La LIDOM tuvo 2 juegos el lunes 21 de diciembre. Estos fueron los resultados: Gigantes del Cibao 2, Toros del Este 12; Estrellas Orientales 2, Tigres del Licey 8.",
+    "La LIDOM tuvo 3 juegos el lunes 21 de diciembre. Estos fueron los resultados: Gigantes del Cibao 2, Toros del Este 12; Leones del Escogido 8, Águilas Cibaeñas 5; Estrellas Orientales 2, Tigres del Licey 8.",
     "Paliza de los Toros del Este: 12-2 a los Gigantes del Cibao. Thayron Liranzo se fue de 5-3 con un jonrón, un doble y dos impulsadas. También destacaron Ismael Alcantara (3-3, dos dobles, tres impulsadas) y Rainer Nunez (3-2, un jonrón, un doble, una impulsada). Los Toros del Este conectaron 14 imparables por 7 de los Gigantes del Cibao.",
+    "Jonrón de Franchy Cordero impulsa a los Leones del Escogido sobre las Águilas Cibaeñas. Franchy Cordero se fue de 3-2 con un jonrón y cuatro impulsadas. También destacaron Erik González (5-3, una impulsada) y Sócrates Brito (5-3). Los Leones del Escogido conectaron 13 imparables por 9 de las Águilas Cibaeñas.",
     "Paliza de los Tigres del Licey: 8-2 a las Estrellas Orientales. Ronny Mauricio se fue de 5-1 con un doble y tres impulsadas. También destacaron Gustavo Nunez (4-1, un doble, dos impulsadas). Los Tigres del Licey conectaron ocho imparables por 8 de las Estrellas Orientales.",
-    "Así va la tabla: Estrellas Orientales (29-20) tiene el primer lugar. Les siguen Leones del Escogido (26-22, a 2.5 juegos), Tigres del Licey (26-23, a 3.0 juegos), Águilas Cibaeñas (24-24, a 4.5 juegos), Gigantes del Cibao (22-27, a 7.0 juegos), Toros del Este (19-30, a 10.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Marco Hernández (Leones del Escogido) en promedio de bateo con .355; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
+    "Así va la tabla: Estrellas Orientales (29-20) tiene el primer lugar. Les siguen Leones del Escogido (27-22, a 2.0 juegos), Tigres del Licey (26-23, a 3.0 juegos), Águilas Cibaeñas (24-25, a 5.0 juegos), Gigantes del Cibao (22-27, a 7.0 juegos), Toros del Este (19-30, a 10.0 juegos).",
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .354; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14.",
+    "Próximos juegos: Águilas Cibaeñas en casa de Toros del Este (7:15 p. m.); Estrellas Orientales en casa de Gigantes del Cibao (7:15 p. m.); Leones del Escogido en casa de Tigres del Licey (7:15 p. m.)."
    ],
    "tabla": {
     "cabeceras": [
@@ -845,6 +1196,12 @@ window.DATOS = {
       12
      ],
      [
+      "Leones del Escogido",
+      8,
+      "Águilas Cibaeñas",
+      5
+     ],
+     [
       "Estrellas Orientales",
       2,
       "Tigres del Licey",
@@ -854,6 +1211,7 @@ window.DATOS = {
    },
    "cids": [
     "c-lidom-851419",
+    "c-lidom-851535",
     "c-lidom-851442"
    ],
    "datos": "MLB Stats API"
@@ -4434,332 +4792,63 @@ window.DATOS = {
     ]
    },
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-nba-401910116",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-16T04:00Z",
-   "titulo": "Nikola Jokic anota 30 y los Nuggets vencen a los Trail Blazers",
-   "entradilla": "Los Nuggets derrotaron 120-111 a los Trail Blazers el miércoles 16 de diciembre en el Moda Center.",
-   "parrafos": [
-    "Por los Nuggets, Nikola Jokic fue el máximo anotador con 30 puntos y Aaron Gordon capturó 8 rebotes.",
-    "El segundo cuarto marcó la diferencia: los Nuggets lo ganaron 32-19.",
-    "En los Trail Blazers, Deni Avdija fue el máximo anotador con 25 puntos y Donovan Clingan capturó 8 rebotes.",
-    "Los Nuggets quedan con récord de 14-10; los Trail Blazers, con 15-11."
-   ],
-   "marcador": {
-    "visita": "Nuggets",
-    "vc": 120,
-    "local": "Trail Blazers",
-    "lc": 111
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Nuggets",
-      24,
-      32,
-      34,
-      30,
-      120
-     ],
-     [
-      "Trail Blazers",
-      26,
-      19,
-      28,
-      38,
-      111
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910115",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-16T01:00Z",
-   "titulo": "Victor Wembanyama anota 39 y los Spurs vencen a los Cavaliers",
-   "entradilla": "Los Spurs derrotaron 117-113 a los Cavaliers el martes 15 de diciembre en el Rocket Arena.",
-   "parrafos": [
-    "Por los Spurs, Victor Wembanyama fue el máximo anotador con 39 puntos y 12 rebotes y Stephon Castle repartió 14 asistencias.",
-    "El segundo cuarto marcó la diferencia: los Spurs lo ganaron 31-25.",
-    "En los Cavaliers, James Harden fue el máximo anotador con 24 puntos y Jarrett Allen capturó 12 rebotes.",
-    "Los Spurs quedan con récord de 22-5; los Cavaliers, con 10-16."
-   ],
-   "marcador": {
-    "visita": "Spurs",
-    "vc": 117,
-    "local": "Cavaliers",
-    "lc": 113
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Spurs",
-      34,
-      31,
-      24,
-      28,
-      117
-     ],
-     [
-      "Cavaliers",
-      34,
-      25,
-      28,
-      26,
-      113
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-lidom-851533",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-15T23:30:00Z",
-   "titulo": "Jonrón de Marco Luciano impulsa a las Estrellas Orientales sobre las Águilas Cibaeñas",
-   "entradilla": "Las Estrellas Orientales derrotaron 4-1 a las Águilas Cibaeñas el martes 15 de diciembre en el Estadio Cibao.",
-   "parrafos": [
-    "Marco Luciano se fue de 3-1 con un jonrón y dos impulsadas. También destacaron Oscar Gonzalez (4-2, una impulsada). Las Estrellas Orientales conectaron seis imparables por 5 de las Águilas Cibaeñas.",
-    "El racimo decisivo llegó en la cuarta entrada, cuando las Estrellas Orientales fabricaron dos carreras.",
-    "Oscar De La Cruz se llevó la victoria tras lanzar seis entradas, en las que permitió una carrera limpia y ponchó a cinco bateadores. Luis García se apuntó el salvamento. La derrota fue para Devin Smeltzer (tres entradas y dos tercios, dos carreras limpias).",
-    "Por las Águilas Cibaeñas, Ezequiel Duran se fue de 4-2 con un doble. Las Águilas Cibaeñas cometieron un error a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Estrellas Orientales",
-    "vc": 4,
-    "local": "Águilas Cibaeñas",
-    "lc": 1
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Estrellas Orientales",
-      0,
-      0,
-      0,
-      2,
-      0,
-      2,
-      0,
-      0,
-      0,
-      4,
-      6,
-      0
-     ],
-     [
-      "Águilas Cibaeñas",
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      1,
-      5,
-      1
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851417",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-15T23:30:00Z",
-   "titulo": "Los Tigres del Licey remontan y vencen 8-2 a los Toros del Este",
-   "entradilla": "Los Tigres del Licey derrotaron 8-2 a los Toros del Este el martes 15 de diciembre en el Estadio Francisco Micheli.",
-   "parrafos": [
-    "Estevan Florial se fue de 4-4 con tres impulsadas. También destacaron Angel Feliz (5-3, dos dobles, dos impulsadas) y Lourdes Gurriel Jr. (5-3, un doble). Los Tigres del Licey conectaron 15 imparables por 7 de los Toros del Este.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la séptima entrada, cuando los Tigres del Licey fabricaron cinco carreras.",
-    "Carlos Vargas se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a tres bateadores. La derrota fue para Julian Fernández (dos tercios, cuatro carreras limpias).",
-    "Por los Toros del Este, Jordan Beck se fue de 3-3. Los Toros del Este cometieron dos errores a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Tigres del Licey",
-    "vc": 8,
-    "local": "Toros del Este",
-    "lc": 2
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Tigres del Licey",
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      5,
-      0,
-      2,
-      8,
-      15,
-      0
-     ],
-     [
-      "Toros del Este",
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      2,
-      7,
-      2
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851472",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-15T23:15:00Z",
-   "titulo": "Los Leones del Escogido remontan y vencen 7-2 a los Gigantes del Cibao",
-   "entradilla": "Los Leones del Escogido derrotaron 7-2 a los Gigantes del Cibao el martes 15 de diciembre en el Estadio Quisqueya Juan Marichal.",
-   "parrafos": [
-    "Gregory Polanco se fue de 4-1 con un jonrón y tres impulsadas. También destacaron José Marmolejos (4-1, un jonrón, una impulsada) y Erik González (4-2, una impulsada). Los Leones del Escogido conectaron nueve imparables por 5 de los Gigantes del Cibao.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la octava entrada, cuando los Leones del Escogido fabricaron cinco carreras.",
-    "Matt Foster se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. La derrota fue para Yovanny Cruz (un tercio, tres carreras limpias).",
-    "Por los Gigantes del Cibao, Julio Carreras se fue de 2-1 con un jonrón y una impulsada. Los Gigantes del Cibao cometieron un error a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Gigantes del Cibao",
-    "vc": 2,
-    "local": "Leones del Escogido",
-    "lc": 7
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Gigantes del Cibao",
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      2,
-      5,
-      1
-     ],
-     [
-      "Leones del Escogido",
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      5,
-      "X",
-      7,
-      9,
-      1
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Leones del Escogido",
-   "lc": 5,
-   "vc": 8,
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T03:00Z",
+   "local": "Lakers",
+   "visita": "Pacers",
+   "lc": 48,
+   "vc": 46,
    "vivo": true,
-   "estado": "Baja 9ª"
+   "estado": "3:03 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T03:30Z",
+   "local": "Clippers",
+   "visita": "Nuggets",
+   "lc": 17,
+   "vc": 29,
+   "vivo": true,
+   "estado": "1:36 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "local": "Timberwolves",
+   "visita": "Suns",
+   "lc": 113,
+   "vc": 119,
+   "estado": "Final",
+   "cid": "c-nba-401910164"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "local": "Pelicans",
+   "visita": "Grizzlies",
+   "lc": 90,
+   "vc": 102,
+   "estado": "Final",
+   "cid": "c-nba-401910165"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-22T01:00Z",
+   "local": "Spurs",
+   "visita": "Bucks",
+   "lc": 118,
+   "vc": 103,
+   "estado": "Final",
+   "cid": "c-nba-401910166"
   },
   {
    "deporte": "baloncesto",
@@ -4769,8 +4858,8 @@ window.DATOS = {
    "visita": "Trail Blazers",
    "lc": 112,
    "vc": 95,
-   "vivo": true,
-   "estado": "1:43 - 4th"
+   "estado": "Final",
+   "cid": "c-nba-401910162"
   },
   {
    "deporte": "baloncesto",
@@ -4778,43 +4867,10 @@ window.DATOS = {
    "fecha": "2026-12-22T00:30Z",
    "local": "Heat",
    "visita": "Bulls",
-   "lc": 123,
-   "vc": 120,
-   "vivo": true,
-   "estado": "23.4 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "local": "Timberwolves",
-   "visita": "Suns",
-   "lc": 90,
-   "vc": 91,
-   "vivo": true,
-   "estado": "10:12 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "local": "Pelicans",
-   "visita": "Grizzlies",
-   "lc": 67,
-   "vc": 81,
-   "vivo": true,
-   "estado": "8:28 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "local": "Spurs",
-   "visita": "Bucks",
-   "lc": 92,
-   "vc": 88,
-   "vivo": true,
-   "estado": "7:45 - 4th"
+   "lc": 128,
+   "vc": 122,
+   "estado": "Final",
+   "cid": "c-nba-401910163"
   },
   {
    "deporte": "baloncesto",
@@ -4864,6 +4920,17 @@ window.DATOS = {
    "deporte": "beisbol",
    "liga": "LIDOM",
    "fecha": "2026-12-21T23:15:00Z",
+   "local": "Águilas Cibaeñas",
+   "visita": "Leones del Escogido",
+   "lc": 5,
+   "vc": 8,
+   "estado": "Final",
+   "cid": "c-lidom-851535"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-21T23:15:00Z",
    "local": "Tigres del Licey",
    "visita": "Estrellas Orientales",
    "lc": 8,
@@ -4881,83 +4948,6 @@ window.DATOS = {
    "vc": 1,
    "estado": "Final",
    "cid": "c-laliga-401882765"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T03:00Z",
-   "local": "Clippers",
-   "visita": "Pacers",
-   "lc": 124,
-   "vc": 132,
-   "estado": "Final",
-   "cid": "c-nba-401910158"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T01:00Z",
-   "local": "Celtics",
-   "visita": "Pistons",
-   "lc": 118,
-   "vc": 115,
-   "estado": "Final",
-   "cid": "c-nba-401910156"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T01:00Z",
-   "local": "Bucks",
-   "visita": "Warriors",
-   "lc": 101,
-   "vc": 116,
-   "estado": "Final",
-   "cid": "c-nba-401910157"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T00:00Z",
-   "local": "Hawks",
-   "visita": "Thunder",
-   "lc": 110,
-   "vc": 120,
-   "estado": "Final",
-   "cid": "c-nba-401910154"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T00:00Z",
-   "local": "Pelicans",
-   "visita": "Spurs",
-   "lc": 96,
-   "vc": 109,
-   "estado": "Final",
-   "cid": "c-nba-401910155"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T23:00Z",
-   "local": "Cavaliers",
-   "visita": "Jazz",
-   "lc": 119,
-   "vc": 115,
-   "estado": "Final",
-   "cid": "c-nba-401910152"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T23:00Z",
-   "local": "Heat",
-   "visita": "Kings",
-   "lc": 119,
-   "vc": 107,
-   "estado": "Final",
-   "cid": "c-nba-401910153"
   },
   {
    "deporte": "beisbol",
@@ -4993,28 +4983,6 @@ window.DATOS = {
    "cid": "c-lidom-851513"
   },
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T21:00Z",
-   "local": "Grizzlies",
-   "visita": "Suns",
-   "lc": 96,
-   "vc": 105,
-   "estado": "Final",
-   "cid": "c-nba-401910151"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T20:30Z",
-   "local": "Raptors",
-   "visita": "Rockets",
-   "lc": 108,
-   "vc": 106,
-   "estado": "Final",
-   "cid": "c-nba-401910150"
-  },
-  {
    "deporte": "futbol",
    "liga": "LaLiga",
    "fecha": "2026-12-20T20:00Z",
@@ -5024,17 +4992,6 @@ window.DATOS = {
    "vc": 3,
    "estado": "Final",
    "cid": "c-laliga-401882763"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T20:00Z",
-   "local": "Nets",
-   "visita": "Wizards",
-   "lc": 105,
-   "vc": 102,
-   "estado": "Final",
-   "cid": "c-nba-401910149"
   },
   {
    "deporte": "futbol",
@@ -5160,52 +5117,59 @@ window.DATOS = {
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
-   "fecha": "2026-12-18T23:15:00Z",
+   "fecha": "2026-12-22T23:15:00Z",
    "local": "Toros del Este",
-   "visita": "Gigantes del Cibao",
-   "lc": 9,
-   "vc": 5,
-   "estado": "Final",
-   "cid": "c-lidom-851418"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-18T23:15:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Estrellas Orientales",
-   "lc": 10,
-   "vc": 8,
-   "estado": "Final",
-   "cid": "c-lidom-851471"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-18T23:15:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Tigres del Licey",
-   "lc": 7,
-   "vc": 5,
-   "estado": "Final",
-   "cid": "c-lidom-851534"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T03:00Z",
-   "local": "Lakers",
-   "visita": "Pacers",
+   "visita": "Águilas Cibaeñas",
    "lc": null,
    "vc": null,
-   "estado": "11:00 p. m."
+   "estado": "7:15 p. m."
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-22T23:15:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Estrellas Orientales",
+   "lc": null,
+   "vc": null,
+   "estado": "7:15 p. m."
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-22T23:15:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Leones del Escogido",
+   "lc": null,
+   "vc": null,
+   "estado": "7:15 p. m."
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-22T03:30Z",
-   "local": "Clippers",
-   "visita": "Nuggets",
+   "fecha": "2026-12-23T00:00Z",
+   "local": "Wizards",
+   "visita": "Raptors",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-23T01:00Z",
+   "local": "Thunder",
+   "visita": "Pistons",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-23T03:30Z",
+   "local": "Warriors",
+   "visita": "Mavericks",
    "lc": null,
    "vc": null,
    "estado": "11:30 p. m."
@@ -5232,10 +5196,10 @@ window.DATOS = {
       ],
       [
        "Leones del Escogido",
-       26,
+       27,
        22,
-       ".542",
-       "2.5"
+       ".551",
+       "2.0"
       ],
       [
        "Tigres del Licey",
@@ -5247,9 +5211,9 @@ window.DATOS = {
       [
        "Águilas Cibaeñas",
        24,
-       24,
-       ".500",
-       "4.5"
+       25,
+       ".490",
+       "5.0"
       ],
       [
        "Gigantes del Cibao",
@@ -5487,10 +5451,10 @@ window.DATOS = {
       ],
       [
        "Miami Heat",
-       19,
+       20,
        9,
-       ".679",
-       "1.5"
+       ".690",
+       "1"
       ],
       [
        "Philadelphia 76ers",
@@ -5542,13 +5506,6 @@ window.DATOS = {
        "8.5"
       ],
       [
-       "Chicago Bulls",
-       12,
-       16,
-       ".429",
-       "8.5"
-      ],
-      [
        "Indiana Pacers",
        12,
        16,
@@ -5556,11 +5513,18 @@ window.DATOS = {
        "8.5"
       ],
       [
+       "Chicago Bulls",
+       12,
+       17,
+       ".414",
+       "9"
+      ],
+      [
        "Brooklyn Nets",
-       10,
+       11,
        18,
-       ".357",
-       "10.5"
+       ".379",
+       "10"
       ],
       [
        "Charlotte Hornets",
@@ -5579,9 +5543,9 @@ window.DATOS = {
       [
        "Milwaukee Bucks",
        5,
-       25,
-       ".167",
-       "16.5"
+       26,
+       ".161",
+       "17"
       ]
      ]
     },
@@ -5590,9 +5554,9 @@ window.DATOS = {
      "filas": [
       [
        "San Antonio Spurs",
-       24,
+       25,
        6,
-       ".800",
+       ".806",
        "-"
       ],
       [
@@ -5600,98 +5564,98 @@ window.DATOS = {
        22,
        6,
        ".786",
-       "1"
+       "1.5"
       ],
       [
        "Houston Rockets",
        21,
        8,
        ".724",
-       "2.5"
+       "3"
       ],
       [
        "Minnesota Timberwolves",
        20,
-       9,
-       ".690",
-       "3.5"
+       10,
+       ".667",
+       "4.5"
       ],
       [
        "Memphis Grizzlies",
-       19,
+       20,
        11,
-       ".633",
+       ".645",
        "5"
-      ],
-      [
-       "Portland Trail Blazers",
-       17,
-       11,
-       ".607",
-       "6"
       ],
       [
        "Dallas Mavericks",
        16,
        11,
        ".593",
-       "6.5"
+       "7"
+      ],
+      [
+       "Portland Trail Blazers",
+       17,
+       12,
+       ".586",
+       "7"
       ],
       [
        "Denver Nuggets",
        14,
        12,
        ".538",
-       "8"
+       "8.5"
       ],
       [
        "Oklahoma City Thunder",
        15,
        13,
        ".536",
-       "8"
+       "8.5"
       ],
       [
        "Golden State Warriors",
        15,
        13,
        ".536",
-       "8"
+       "8.5"
       ],
       [
        "Phoenix Suns",
+       15,
        14,
-       14,
-       ".500",
+       ".517",
        "9"
       ],
       [
        "New Orleans Pelicans",
        8,
-       22,
-       ".267",
-       "16"
+       23,
+       ".258",
+       "17"
       ],
       [
        "Utah Jazz",
        7,
        23,
        ".233",
-       "17"
+       "17.5"
       ],
       [
        "LA Clippers",
        5,
        22,
        ".185",
-       "17.5"
+       "18"
       ],
       [
        "Sacramento Kings",
        4,
        24,
        ".143",
-       "19"
+       "19.5"
       ]
      ]
     }
@@ -5754,21 +5718,6 @@ window.DATOS = {
     ],
     "filas": [
      [
-      "Marco Hernández",
-      "Leones del Escogido",
-      35,
-      124,
-      23,
-      44,
-      11,
-      2,
-      23,
-      3,
-      0.377,
-      0.917,
-      0.355
-     ],
-     [
       "Ronny Simon",
       "Toros del Este",
       43,
@@ -5784,19 +5733,34 @@ window.DATOS = {
       0.354
      ],
      [
+      "Marco Hernández",
+      "Leones del Escogido",
+      36,
+      129,
+      23,
+      45,
+      11,
+      2,
+      24,
+      3,
+      0.37,
+      0.897,
+      0.349
+     ],
+     [
       "Erik González",
       "Leones del Escogido",
-      43,
-      173,
-      21,
-      55,
+      44,
+      178,
+      22,
+      58,
       12,
       0,
-      17,
+      18,
       8,
-      0.363,
-      0.773,
-      0.318
+      0.369,
+      0.785,
+      0.326
      ],
      [
       "Luis Liberato",
@@ -5844,19 +5808,34 @@ window.DATOS = {
       0.299
      ],
      [
+      "Jonathan Guzmán",
+      "Leones del Escogido",
+      40,
+      124,
+      23,
+      37,
+      5,
+      3,
+      16,
+      7,
+      0.341,
+      0.768,
+      0.298
+     ],
+     [
       "Steward Berroa",
       "Águilas Cibaeñas",
-      40,
-      127,
+      41,
+      131,
       34,
-      38,
+      39,
       6,
       4,
-      20,
+      21,
       8,
       0.406,
-      0.878,
-      0.299
+      0.872,
+      0.298
      ],
      [
       "Noelvi Marte",
@@ -5872,21 +5851,6 @@ window.DATOS = {
       0.348,
       0.826,
       0.293
-     ],
-     [
-      "Aderlin Rodríguez",
-      "Águilas Cibaeñas",
-      36,
-      128,
-      11,
-      37,
-      4,
-      4,
-      26,
-      1,
-      0.341,
-      0.771,
-      0.289
      ],
      [
       "Deyvison De Los Santos",
@@ -5964,6 +5928,21 @@ window.DATOS = {
       0.281
      ],
      [
+      "Aderlin Rodríguez",
+      "Águilas Cibaeñas",
+      37,
+      132,
+      12,
+      37,
+      4,
+      4,
+      26,
+      1,
+      0.336,
+      0.753,
+      0.28
+     ],
+     [
       "Pablo Reyes",
       "Gigantes del Cibao",
       33,
@@ -5994,34 +5973,34 @@ window.DATOS = {
       0.276
      ],
      [
+      "Adael Amador",
+      "Águilas Cibaeñas",
+      34,
+      111,
+      22,
+      30,
+      6,
+      3,
+      14,
+      4,
+      0.394,
+      0.799,
+      0.27
+     ],
+     [
       "José Marmolejos",
       "Leones del Escogido",
-      46,
-      157,
-      17,
+      47,
+      161,
+      18,
       42,
       11,
       6,
       27,
       1,
-      0.384,
-      0.836,
-      0.268
-     ],
-     [
-      "Adael Amador",
-      "Águilas Cibaeñas",
-      33,
-      107,
-      21,
-      28,
-      5,
-      3,
-      14,
-      4,
-      0.386,
-      0.779,
-      0.262
+      0.379,
+      0.82,
+      0.261
      ],
      [
       "Marcell Ozuna",
@@ -6054,6 +6033,21 @@ window.DATOS = {
       0.225
      ],
      [
+      "J.C. Escarra",
+      "Águilas Cibaeñas",
+      39,
+      136,
+      22,
+      27,
+      5,
+      2,
+      23,
+      0,
+      0.319,
+      0.628,
+      0.199
+     ],
+     [
       "Leo Bernal",
       "Estrellas Orientales",
       39,
@@ -6069,34 +6063,19 @@ window.DATOS = {
       0.194
      ],
      [
-      "J.C. Escarra",
-      "Águilas Cibaeñas",
-      38,
-      132,
-      21,
-      25,
-      5,
-      2,
-      21,
-      0,
-      0.316,
-      0.619,
-      0.189
-     ],
-     [
       "Junior Lake",
       "Leones del Escogido",
-      42,
-      137,
+      43,
+      140,
       21,
-      25,
+      26,
       1,
       1,
       15,
       9,
-      0.238,
-      0.479,
-      0.182
+      0.24,
+      0.483,
+      0.186
      ]
     ]
    },
@@ -6176,11 +6155,20 @@ window.DATOS = {
      [
       "José Marmolejos",
       "Leones del Escogido",
-      46,
+      47,
       6,
       27,
-      0.452,
-      0.268
+      0.441,
+      0.261
+     ],
+     [
+      "Leody Taveras",
+      "Águilas Cibaeñas",
+      25,
+      5,
+      19,
+      0.609,
+      0.359
      ],
      [
       "Kevin Alcántara",
@@ -6194,11 +6182,11 @@ window.DATOS = {
      [
       "Steward Berroa",
       "Águilas Cibaeñas",
-      40,
+      41,
       4,
-      20,
-      0.472,
-      0.299
+      21,
+      0.466,
+      0.298
      ],
      [
       "Rodolfo Castro",
@@ -6239,11 +6227,11 @@ window.DATOS = {
      [
       "Gregory Polanco",
       "Leones del Escogido",
-      25,
+      26,
       4,
       20,
-      0.533,
-      0.267
+      0.506,
+      0.253
      ],
      [
       "Pablo Reyes",
@@ -6257,11 +6245,11 @@ window.DATOS = {
      [
       "Aderlin Rodríguez",
       "Águilas Cibaeñas",
-      36,
+      37,
       4,
       26,
-      0.43,
-      0.289
+      0.417,
+      0.28
      ],
      [
       "Ronny Simon",
@@ -6282,15 +6270,6 @@ window.DATOS = {
       0.284
      ],
      [
-      "Leody Taveras",
-      "Águilas Cibaeñas",
-      24,
-      4,
-      18,
-      0.557,
-      0.341
-     ],
-     [
       "Francisco Urbaez",
       "Toros del Este",
       29,
@@ -6302,11 +6281,11 @@ window.DATOS = {
      [
       "Adael Amador",
       "Águilas Cibaeñas",
-      33,
+      34,
       3,
       14,
-      0.393,
-      0.262
+      0.405,
+      0.27
      ]
     ]
    },
@@ -6541,6 +6520,17 @@ window.DATOS = {
       1.95
      ],
      [
+      "Jonathan Aro",
+      "Águilas Cibaeñas",
+      3,
+      1,
+      25,
+      25,
+      8,
+      1.12,
+      2.88
+     ],
+     [
       "Angel Sánchez",
       "Leones del Escogido",
       0,
@@ -6583,17 +6573,6 @@ window.DATOS = {
       11,
       1.19,
       2.96
-     ],
-     [
-      "Jonathan Aro",
-      "Águilas Cibaeñas",
-      3,
-      1,
-      24,
-      23,
-      8,
-      1.17,
-      3
      ],
      [
       "Leandro Lopez",
@@ -6746,9 +6725,9 @@ window.DATOS = {
       "Águilas Cibaeñas",
       8,
       9,
-      24,
-      23,
-      3
+      25,
+      25,
+      2.88
      ],
      [
       "Anderson Pilar",
@@ -6933,14 +6912,26 @@ window.DATOS = {
      [
       "Águilas Cibaeñas",
       "",
-      247,
-      412,
-      30,
+      252,
+      421,
+      31,
       53,
-      0.259,
+      0.258,
       0.724,
-      4.15,
-      400
+      4.23,
+      408
+     ],
+     [
+      "Leones del Escogido",
+      "",
+      260,
+      427,
+      31,
+      78,
+      0.257,
+      0.717,
+      4.73,
+      362
      ],
      [
       "Tigres del Licey",
@@ -6953,18 +6944,6 @@ window.DATOS = {
       0.708,
       3.85,
       401
-     ],
-     [
-      "Leones del Escogido",
-      "",
-      252,
-      414,
-      30,
-      77,
-      0.255,
-      0.715,
-      4.76,
-      350
      ]
     ]
    }
@@ -8698,19 +8677,19 @@ window.DATOS = {
     "dec": 3,
     "top": [
      [
-      "Marco Hernández",
-      "Leones del Escogido",
-      0.355
-     ],
-     [
       "Ronny Simon",
       "Toros del Este",
       0.354
      ],
      [
+      "Marco Hernández",
+      "Leones del Escogido",
+      0.349
+     ],
+     [
       "Erik González",
       "Leones del Escogido",
-      0.318
+      0.326
      ]
     ]
    },

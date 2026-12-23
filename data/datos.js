@@ -1,36 +1,66 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T10:57:47.963Z",
+ "actualizado": "2026-12-23T11:54:03.070Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Rodrigo De Paul subió nuevas fotos de su casamiento con Tini Stoessel: de su preparación para la boda a la reunión de amigos con Messi",
-   "resumen": "El mediocampista argentino compartió postales de la ceremonia celebrada el 19 de diciembre en Exaltación de la Cruz",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/rodrigo-de-paul-subio-nuevas-fotos-de-su-casamiento-con-tini-stoessel-de-su-preparacion-para-la-boda-a-la-reunion-de-amigos-con-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T10:53:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/EQZG2XJVYJFNTG4BLEM6FQVKU4.jpg?auth=f43de0bad1ae74605a3926c69fda90a9abaf76901030403b6db1c1da20781dd4&smart=true&width=1920&height=1080",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
    "fuente": "AS",
-   "fecha": "2026-12-23T10:51:08.000Z",
+   "fecha": "2026-12-23T11:47:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
    "calor": 7.4
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Un jugador del Manresa denuncia un abuso sexual en el Aeropuerto de El Prat",
+   "titulo": "Scariolo empieza a tope",
+   "resumen": "La primera prueba de Sergio Scariolo en la Euroliga a cargo del Hapoel acaba en positivo. Triunfo en Sofía frente al Partizán a pesar del partidazo de Jones.",
+   "enlace": "https://as.com/baloncesto/euroliga/scariolo-empieza-a-tope-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T11:34:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El dramático robo que sufrió una estrella de la Premier League en su mansión de 5 millones de dólares",
+   "resumen": "El episodio sucedió mientras Cole Palmer disputaba un partido contra el Aston Villa. Su pareja se encontraba en la residencia en el momento del ataque",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-dramatico-robo-que-sufrio-una-estrella-de-la-premier-league-en-su-mansion-de-5-millones-de-dolares/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T11:30:09.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/6XPCSLJQ7BBH5GPLZORGAYSLRM.JPG?auth=b56626308620caa9e07eedd78e214d5702e0d67175b2049ca4c57c6dd794c050&smart=true&width=3175&height=2198",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda",
+   "resumen": "Con vistas a la próxima temporada, hay varios clubes que se encuentran en busca de un nuevo director técnico",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-semaforo-de-los-entrenadores-en-el-futbol-argentino-los-ocho-que-ya-firmaron-quienes-se-fueron-y-la-lista-de-los-que-estan-en-duda/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T11:26:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VOSVXPXE7ZAZXCOSAZWB43CYAI.png?auth=2073975c3c02bbbb403e15754ea17759d77ab54420bcad803535bc167b82af93&smart=true&width=2752&height=1536",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rodrigo De Paul subió nuevas fotos de su casamiento con Tini Stoessel: de su preparación para la boda a la reunión de amigos con Messi",
+   "resumen": "El mediocampista argentino compartió postales de la ceremonia celebrada el 19 de diciembre en Exaltación de la Cruz",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/rodrigo-de-paul-subio-nuevas-fotos-de-su-casamiento-con-tini-stoessel-de-su-preparacion-para-la-boda-a-la-reunion-de-amigos-con-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T11:15:04.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/UQNUTRTZZJFLVJADVYOX5U7VLI.png?auth=4c06abf60534f7c469a3fe5fea66fc89e172ad44c942830c2d109aed67148fab&smart=true&width=2752&height=1536",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Un jugador del Manresa denuncia un acoso sexual en el Aeropuerto de El Prat",
    "resumen": "Diego Ocampo ha confirmado públicamente que en uno de los últimos desplazamientos un jugador fue atacado en un baño público y lo denunció ante la Policía Nacional.",
    "enlace": "https://as.com/baloncesto/acb/un-jugador-del-manresa-denuncia-un-abuso-sexual-en-el-aeropuerto-de-el-prat-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-23T10:11:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T09:29:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252518_092546_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -50,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T09:24:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252541_100158_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 14.5,
+   "calor": 14,
    "medios": 3
   },
   {
@@ -71,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -91,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:05:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPZMSTK4MVB2FK2G52BBZOC6OY.jpg?auth=a116cfca5ae332e236d54220a76447981a8aedb094bfa183eba93479e70c209e",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -101,17 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda",
-   "resumen": "Con vistas a la próxima temporada, hay varios clubes que se encuentran en busca de un nuevo director técnico",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-semaforo-de-los-entrenadores-en-el-futbol-argentino-los-ocho-que-ya-firmaron-quienes-se-fueron-y-la-lista-de-los-que-estan-en-duda/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T06:17:10.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/JKGJ5WUVERFGVBP3VUC2YJON4M.png?auth=4f916c2967560f6f65d32cf330eb4a9abfe5d9c8db146ad5ca6b12c42a607dbe&smart=true&width=2752&height=1536",
-   "calor": 5.2
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -121,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T06:11:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2C55ANBFTBJVNMWT6IUZ6POBYY.jpg?auth=dc0413ca1e1d95aeb8f0d1950965436045a8433083c7cde68fee85b50e6733e8",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T05:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -141,7 +161,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -151,7 +171,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -161,7 +181,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -172,7 +192,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:36:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 7.8,
+   "calor": 7.4,
    "medios": 2
   },
   {
@@ -183,7 +203,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -194,7 +214,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -204,7 +224,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T03:08:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -214,7 +234,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 9.5,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -225,7 +245,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -236,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:03:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b2bbb5a1c6.jpeg",
-   "calor": 11,
+   "calor": 10.6,
    "medios": 3
   },
   {
@@ -247,7 +267,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -258,7 +278,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/--toros-apalean-12-3-al-escogido-y-mantienen-un-ligero-aliento-f1c1ce51-focus-0.03-0.38-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -269,7 +289,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/borg-80d8c42d-focus-0.11-0.52-400-300.jpg",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -279,7 +299,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T00:09:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 3
   },
   {
@@ -290,7 +310,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T00:05:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
-   "calor": 6.1,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -301,7 +321,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/lidom-licey-vence-al-escogido-y-se-queda-con-el-segundo-puesto-febdd2c1-focus-0.03-0.24-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -419,16 +439,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Burgos sobrevive al Tortona",
-   "resumen": "Los burgaleses salen victoriosos de un final de infarto. Un partido que se resolvió en los últimos segundos a pesar de que llegaron a ir 14 arriba.",
-   "enlace": "https://as.com/baloncesto/el-burgos-sobrevive-al-tortona-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:05:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XHLBSO464NGSNDHZZYCXYXF7FI.png?auth=41d26111ecce1e3be79420955939dede5eb1391a7e920d0a06b6059f38f4db89",
-   "calor": 1.5
-  },
-  {
    "deporte": "futbol",
    "titulo": "Revancha de Gattuso",
    "resumen": "La invencible e invicta Lazio de Gattuso con un doblete de Isaksen se hizo con el primer trofeo de la temporada al conquistar la Supercopa de Italia frente al Inter en San Siro.",
@@ -458,16 +468,6 @@ window.DATOS = {
    "fecha": "2026-12-22T21:44:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2aeef6981a5.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se sorteó la Primera Nacional: cómo quedaron conformadas las zonas y el fixture completo",
-   "resumen": "La Segunda División del fútbol argentino ya tiene diagrama oficial",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/se-sorteo-la-primera-nacional-como-quedaron-conformadas-las-zonas-y-el-fixture-completo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T20:59:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CUFFE4UQYVFTXHVJVY2VJAKOZE.jpg?auth=d61611e9839e6469450d960c6247d87dfe6fa3e9b0f8390351e759909382ac8a&smart=true&width=1000&height=750",
-   "calor": 1.5
   },
   {
    "deporte": "boxeo",

@@ -1,26 +1,68 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T13:15:06.164Z",
+ "actualizado": "2026-12-23T14:18:44.551Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda",
+   "resumen": "Con vistas a la próxima temporada, hay varios clubes que se encuentran en busca de un nuevo director técnico",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-semaforo-de-los-entrenadores-en-el-futbol-argentino-los-ocho-que-ya-firmaron-quienes-se-fueron-y-la-lista-de-los-que-estan-en-duda/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:11:48.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VOSVXPXE7ZAZXCOSAZWB43CYAI.png?auth=2073975c3c02bbbb403e15754ea17759d77ab54420bcad803535bc167b82af93&smart=true&width=2752&height=1536",
+   "calor": 7.4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "LIDOM presenta trofeos para más destacados para temporada 2026-2027",
+   "resumen": "Las piezas fueron concebidas por Logomarca con diseños exclusivos que representan la identidad de la liga y sus equipos.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261223/lidom-presenta-trofeos-mas-destacados-temporada-2026-2027_934787.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T14:06:03.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
+   "calor": 13.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Le preguntan a Luis Enrique si entrenaría al Madrid y deja una respuesta que se va a hacer viral",
+   "resumen": "El entrenador del PSG presentó en Gavá su proyecto de construcción de un centro de 14.000 m2 para atender niños con enfermedades graves. A la respuesta sobre los blancos contestó así.",
+   "enlace": "https://as.com/futbol/videos/le-preguntan-a-luis-enrique-si-entrenaria-al-madrid-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T14:05:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDA5FDEDVB67A6GX5WES62XGM.png?auth=a9520af85e30b69cd132337149a1370502b222c59629d30471bc12826171bd8d",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
    "fuente": "AS",
-   "fecha": "2026-12-23T12:50:00.000Z",
+   "fecha": "2026-12-23T13:39:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
-   "calor": 7.3
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
-   "titulo": "Bellingham, completamente emocionado tras el homenaje en Dudley",
-   "resumen": "El jugador del Real Madrid asumía cierta timidez tras recibir el título de ciudadano de honor de su ciudad natal, Dudley, a las afueras de Birmingham.",
-   "enlace": "https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v/",
+   "titulo": "River Plate busca dar otro golpe en el mercado de pases : inició gestiones por un goleador que disputó el Mundial 2026",
+   "resumen": "El Millonario quiere dar un salto de calidad dentro de su plantel de cara a la Copa Libertadores",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T13:14:22.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
+   "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
+   "enlace": "https://as.com/masdeporte/polideportivo/invictus-million-dollar-baby-la-herencia-de-clint-eastwood-en-el-deporte-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-23T12:21:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PWILFCRL5BFMTNS4ZO6IXKVBBY.png?auth=a1615b29df429f3f19803083c89b42e944dba43e487948584a55c1f3356fc998",
-   "calor": 7.1
+   "fecha": "2026-12-23T12:58:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T11:34:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -40,17 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T11:30:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6XPCSLJQ7BBH5GPLZORGAYSLRM.JPG?auth=b56626308620caa9e07eedd78e214d5702e0d67175b2049ca4c57c6dd794c050&smart=true&width=3175&height=2198",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda",
-   "resumen": "Con vistas a la próxima temporada, hay varios clubes que se encuentran en busca de un nuevo director técnico",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-semaforo-de-los-entrenadores-en-el-futbol-argentino-los-ocho-que-ya-firmaron-quienes-se-fueron-y-la-lista-de-los-que-estan-en-duda/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T11:26:15.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VOSVXPXE7ZAZXCOSAZWB43CYAI.png?auth=2073975c3c02bbbb403e15754ea17759d77ab54420bcad803535bc167b82af93&smart=true&width=2752&height=1536",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -60,7 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T11:15:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UQNUTRTZZJFLVJADVYOX5U7VLI.png?auth=4c06abf60534f7c469a3fe5fea66fc89e172ad44c942830c2d109aed67148fab&smart=true&width=2752&height=1536",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -70,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T10:11:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 6
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -80,7 +112,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T09:24:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252541_100158_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Ronny Simón y Wily Peralta lideran el draft de reingreso de Lidom",
+   "resumen": "Los Toros del Este y los Gigantes del Cibao quedaron fuera de la lucha por el campeonato , pero varios de sus peloteros podrían terminar disputando el título de la temporada 2026-2027 con otro…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/ronny-simon-y-wily-peralta-lideran-el-draft-de-reingreso-de-lidom/3757054",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T09:15:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
+   "calor": 11,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 13.4,
+   "calor": 12.8,
    "medios": 3
   },
   {
@@ -101,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -121,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:05:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPZMSTK4MVB2FK2G52BBZOC6OY.jpg?auth=a116cfca5ae332e236d54220a76447981a8aedb094bfa183eba93479e70c209e",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -141,7 +184,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.08-0.34-400-300.jpg",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -152,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T06:11:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2C55ANBFTBJVNMWT6IUZ6POBYY.jpg?auth=dc0413ca1e1d95aeb8f0d1950965436045a8433083c7cde68fee85b50e6733e8",
-   "calor": 4
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T05:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "beisbol",
@@ -172,7 +215,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "beisbol",
@@ -182,7 +225,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -192,7 +235,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
-   "calor": 9.4,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -203,7 +246,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:36:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 6.7,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -214,7 +257,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 8.7,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -224,8 +267,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/aclaro-asi-quedo-temporada-regular-lidom_934771.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 8.5,
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
+   "calor": 8,
    "medios": 2
   },
   {
@@ -236,7 +279,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T03:08:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -246,7 +289,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -257,7 +300,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 8.1,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -268,7 +311,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:03:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b2bbb5a1c6.jpeg",
-   "calor": 9.9,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -388,16 +431,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Monte Plata se corona campeón invicto del Torneo de Béisbol Doble A",
-   "resumen": "Derrota 8-3 a Bayaguana en una final a casa llena en el estadio Isidro Santana",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/monte-plata-corona-campeon-invicto-torneo-beisbol-doble_934701.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T22:38:28.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2afbbf7f9ab.jpeg",
-   "calor": 1.5
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Resumen y resultado del Virtus - Real Madrid: Euroliga de baloncesto 2026",
    "resumen": "El Real Madrid encaja su séptima derrota a domicilio en la pista de la Virtus, a pesar del gran partido de Procida (23 puntos).",
@@ -407,17 +440,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
    "calor": 9.5,
    "medios": 3
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Toros cierran la temporada con triunfo 5-1 sobre las Águilas",
-   "resumen": "Los Toros del Este encontraron en la última semana del campeonato el rendimiento que les faltó para mantenerse en la contienda clasificatoria en la serie regular y cerraron su participación con una…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/22/toros-cierran-la-temporada-con-triunfo-5-1-sobre-las-aguilas/3756777",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-22T22:29:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/23/toros-cierran-la-temporada-con-triunfo-5-1-sobre-las-aguilas-3b1b76b4-focus-min0.23-0.35-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -459,16 +481,6 @@ window.DATOS = {
    "fecha": "2026-12-22T22:01:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
    "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Comisión de Selecciones FDF presentó logros de gestión durante 2026",
-   "resumen": "Estos han permitido elevar la reputación de la Selección Dominicana de Fútbol a nivel internacional en que muchos países se han interesado por jugar contra el país",
-   "enlace": "https://listindiario.com/el-deporte/20261222/comision-selecciones-fdf-presento-logros-gestion-2026_934683.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T21:44:41.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2aeef6981a5.jpeg",
-   "calor": 3.5
   },
   {
    "deporte": "boxeo",
@@ -8054,30 +8066,30 @@ window.DATOS = {
       1.8214285
      ],
      [
-      "VJ Edgecombe",
-      "76ers",
-      28,
-      34.357143,
-      13.25,
-      5.75,
-      4.571429,
-      1.6785715,
-      0.42857143,
-      44.582000732421875,
-      1.5714285
+      "Collin Murray-Boyles",
+      "Raptors",
+      23,
+      24.52174,
+      11.26087,
+      5.521739,
+      2.0434783,
+      1.6956521,
+      1.3913044,
+      47.395999908447266,
+      0.5217391
      ],
      [
       "Aday Mara",
       "Thunder",
-      23,
-      23.652174,
-      10.956522,
-      7.7391305,
-      1.9130435,
-      0.3478261,
-      1.6956521,
-      61.452999114990234,
-      0.04347826
+      24,
+      23.916666,
+      11.166667,
+      7.7083335,
+      2.0833333,
+      0.375,
+      1.7083334,
+      62.765998840332024,
+      0.041666668
      ],
      [
       "Daniel Gafford",

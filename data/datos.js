@@ -1,16 +1,69 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T21:51:26.900Z",
+ "actualizado": "2026-12-23T22:51:32.347Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Cristiano Ronaldo anota y se coloca ocho goles de los 1,000",
+   "resumen": "Marca en el partido que al Al-Nassr se impuso a Al-Ahli con marcador de 3-1 para ganar la Supercopa de Arabia Saudí",
+   "enlace": "https://listindiario.com/el-deporte/20261223/cristiano-ronaldo-anota-coloca-ocho-goles-1-000_934840.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T22:26:22.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c490749291.jpeg",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T22:22:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7XIXHZHIDVMEBAUTZ6OPGU5NSY.jpg?auth=9d633483fb4cdd0966a4bfc447a3bc45e0061df91c2916fe78bbdb26de7e5826",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Perry salva al Unicaja en su cumpleaños",
+   "resumen": "El Unicaja, que sesteó durante buena parte de la noche, cierra invicto la primera fase de la BCL gracias a tres tiros libres del estadounidense y un robo de Alberto Díaz.",
+   "enlace": "https://as.com/baloncesto/perry-salva-al-unicaja-en-su-cumpleanos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T22:06:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CZEEB6VSMBCFZHRGBKGXEYAMLM.jpg?auth=d9d01c17b20b2a313e6653d38224a32ef825e7f28d83d47dfe6b27f4518a5b0d",
+   "calor": 7.1
+  },
   {
    "deporte": "baloncesto",
    "titulo": "La impactante caída que sufrió Leandro Bolmaro en la Euroliga: sufrió una conmoción cerebral y fue retirado en camilla",
    "resumen": "El base cordobés se golpeó la cabeza y el cuello tras colgarse del aro en una volcada durante el partido del Olimpia Milano ante el Paris Basketball, aunque permaneció consciente en todo momento",
    "enlace": "https://www.infobae.com/deportes/2026/12/23/la-impactante-caida-que-sufrio-leandro-bolmaro-en-la-euroliga-sufrio-una-conmocion-cerebral-y-fue-retirado-en-camilla/",
    "fuente": "Infobae",
-   "fecha": "2026-12-23T21:47:23.000Z",
+   "fecha": "2026-12-23T22:05:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 7.5
+   "calor": 7.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Ronny Simon fue el primer seleccionado en el Draft de Reingreso de nLidom del tornbeo 2026-27",
+   "resumen": "El brillante jugador de los Toros fue escogido por las Estrellas, El Licey se quedó con Noelvi Marte en la primera ronda, mientras que el Escogido tomó a Roansy Contreras y las Aguilas a Wily Peralta",
+   "enlace": "https://listindiario.com/el-deporte/20261223/ronny-simon-primer-seleccionado-draft-reingreso-nlidom-tornbeo-2026-27_934828.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T21:58:09.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
+   "calor": 17.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Estalló la crisis entre Franco Mastantuono y Fiorentina por la falta de minutos: \"Su futuro es incierto\"",
+   "resumen": "El futbolista argentino de 19 años manifestó su descontento a la dirigencia del club italiano, que ya se comunicó con el Real Madrid, dueño de su pase",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/estallo-la-crisis-entre-franco-mastantuono-y-fiorentina-por-la-falta-de-minutos-su-futuro-es-incierto/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T21:50:52.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/YLQUZ4J4RNDHDNUC2XLU3TVNMA.JPG?auth=e9ed1c1be9e7b96cab4395aeb741551348a14a3c21e30635a7d68669ec217351&smart=true&width=2702&height=1520",
+   "calor": 11,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -20,7 +73,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:35:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IGGBUKDXF5EATF4OG546A7UPZA.jpg?auth=b65d6aaa782e41d89c346e556d7be71727cb306c7696abfa7537dda3d13e721a&smart=true&width=1920&height=1080",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +83,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:19:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GWOH3LJ57FGEXJSACDJYO7OEA4.png?auth=86b927338d660c234ad503266aa3111d0b36d5c741082dc812260716342afaff&smart=true&width=1366&height=768",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T21:16:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z6AXYCTXOROUHLTYXXKZWVSGYI.jpg?auth=cd0e3e2f81809124f10d10da2614c128f59ab578ad85ee970094dd4d073451af",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -50,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T21:16:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDHT4UI7VPL3AHWO2C4GYTLDE.jpg?auth=d911ff8ba393246fc93c31dc52b79107eaf8b05666b6bf81562816967e32e4e1",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -60,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:55:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FODNPWX7H5AKJDFJURAATEFI64.png?auth=ac15416d3c02d1e0f283477267b048fc66b2fd9ac6473d07456890949fd59a17",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -70,18 +123,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T20:52:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ULVMPWVCUVFHNE3H4AGHDKKLL4.png?auth=d972d2f87dc6baa0d41da5b44c3af0cd23de92adbf1f27335d4d4fc44c7b4445&smart=true&width=2752&height=1536",
-   "calor": 15,
+   "calor": 14.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Estrella Roja - Baskonia, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "",
-   "enlace": "https://as.com/baloncesto/euroliga/estrella-roja-baskonia-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T20:47:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/67OXHNT3MBOS7GYPJTTBSPTDDA.jpg?auth=33583aabc23909f59c4c0c602c59710a3f4224a99925c78999f00c46dd51a1ba",
-   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -91,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T20:34:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7CVR64SJ6NCULDB4AGF2ULPCOI.png?auth=5733160fb21c9b60d0f83670fe9bdd5edfb7bef2b4e0eedbbc4194cab598b4b0&smart=true&width=2752&height=1536",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -102,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:32:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6BND5PFJ2RCTLBSVYOVY6NQC34.JPG?auth=9b5929c05a958442711c5de92b5e7b31bdb20cac1e50cac329e56801ab0e4a15",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:04:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -123,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:53:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5XKSLR6JCFCDTMLMGRAKQSKO3U.jpg?auth=c39bff8c082ed84538b6154e45652cda581f496c27be6b45dbef9d086a43ec24",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -133,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:50:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DE667JOC3RKBHPOSR4VPTJFQTY.jpg?auth=36996d79c64bfa1c7a7371fff55bc39cfb70f9126eb498958ccbc4b75d8a3acb",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -143,17 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:47:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MP3V5QUKIJM27L3TW3WHSEMWSM.jpg?auth=7c08c337ad8afbf13d7cc81b4e92ad134b1bc12a82f45ae5eb97740ffb0fdcdc",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T19:44:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7XIXHZHIDVMEBAUTZ6OPGU5NSY.jpg?auth=9d633483fb4cdd0966a4bfc447a3bc45e0061df91c2916fe78bbdb26de7e5826",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -163,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:35:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VJPNZDULWVJHNOFOCJHFAT3PTA.jpg?auth=62193b0810056e16683047c71535f3dc84543e4974242ddf34ace01ce8f8d70f",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -173,8 +206,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T19:22:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UROY2VM3YFDAHEOF2I7Z53GJVU.JPG?auth=b64ebdc3e2cc9982143ba8acc36403bfcf0d2416b31ea6f8deb58a0d3290ae09&smart=true&width=3310&height=1862",
-   "calor": 10.3,
-   "medios": 2
+   "calor": 13.8,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -184,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:01:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7CVSYACDPBBTNMDBPAA35447Z4.jpg?auth=f7bba5054886f3f3ad8432233b01906856e8e4fe16056b7a7d5889202d017db7",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -194,7 +227,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T19:01:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c19ab0d614.jpeg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -204,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:00:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CRLNZF6F6FBUBGZM6FPTX56H6A.jpg?auth=4d8d580987f2725a087c81ed34866775e0768106a891349a74a6af6fe025d306",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -214,7 +247,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T18:58:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DVBDLLA4OJF3HBIXJJ77I3RAYE.JPG?auth=513f352d35418d0a9ef0009a9e922ec3d3e5ac4fe88a6655210b708f89eb0bdb&smart=true&width=2193&height=1234",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +257,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T18:54:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -234,7 +267,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T18:33:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
-   "calor": 5.9
+   "calor": 9.4,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -244,7 +278,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T18:05:43.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/45AJFDV72NGQPNILPAQI7RC7X4.png?auth=87ffd36c7aa521583de9893191c19930167bd11e3637db918155cc713d805895&smart=true&width=2752&height=1536",
-   "calor": 5.6
+   "calor": 9.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -254,7 +289,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T17:59:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IB7ZWGS5CZMKHJVP3RHJV7XSHU.jpg?auth=febed6c920517aaa0e6a76789975dfa8daa82eb766fb37f827ff30d88f29a63a",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -264,17 +299,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T17:55:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGTAR4LTKFN5LGFA35VTO33FPY.jpg?auth=ccee7d5b7f629338907c95748f2cdd4fe0f0ff050a7cb36b71346a4b61061222",
-   "calor": 5.5
+   "calor": 5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Aspas extrae el lado positivo de la crisis: “Esto nos viene bien para el futuro”",
-   "resumen": "El capitán del Celta pide tranquilidad y asegura que los malos resultados sirven de aprendizaje para los jóvenes. Su balance de 2026: “Ha sido un año maravilloso para el club”.",
-   "enlace": "https://as.com/futbol/primera/aspas-hace-una-lectura-positiva-de-la-crisis-esto-nos-viene-bien-para-el-futuro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T17:27:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I3AIZFRBNFEMBMIDC3GJYVBMPY.png?auth=60caf602d7b9e6e25f048c79e8b67d78311d26183c5924e6e27ede8f80a0a9da",
-   "calor": 5.3
+   "deporte": "beisbol",
+   "titulo": "Grandes Ligas dice al Congreso que pierde dinero desde el COVID-19",
+   "resumen": "La Major League Baseball ( MLB ) comunicó el miércoles al Congreso que el circuito ha perdido dinero en siete temporadas consecutivas desde el inicio de la pandemia de coronavirus, al tiempo que…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/grandes-ligas-dice-al-congreso-que-pierde-dinero-desde-el-covid-19/3757498",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T17:44:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/23/grandes-ligas-dice-al-congreso-que-pierde-dinero-desde-el-covid-19-ed2fd9ad-focus-0-0-400-300.jpg",
+   "calor": 8.9,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -284,18 +320,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T16:48:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2024/11/22/lidom-con-bateo-oportuno-y-relevo-efectivo-los-toros-ganan-focus-0.15-0.65-400-300.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las Navidades de Paco López",
-   "resumen": "Tras un estreno a toda prisa en Vallecas, el valenciano prepara dobles sesiones a la vuelta del parón y trabaja con Corona para agilizar los movimientos en la plantilla.",
-   "enlace": "https://as.com/futbol/primera/las-navidades-de-paco-lopez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T16:25:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JBWA47AZLRLSPHNC2K4PIKJPZI.jpg?auth=503e9b2848ed9ad6939186792bf8514fc1437b6078385c7ba66d04b61586a3f2",
-   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -305,7 +331,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 9.6,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -316,7 +342,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -326,7 +352,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T11:34:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -336,7 +362,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T10:11:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -454,27 +480,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Ronny Simón se perfila como 1ra selección en draft de reingreso",
-   "resumen": "Con una temporada que lo coloca como favorito para conquistar el premio al Jugador Más Valioso , Ronny Simón (Toros del Este) se perfila como la primera selección del draft de reingreso de la Liga de…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/lidom-ronny-simon-se-perfila-como-1ra-seleccion-en-draft-de-reingreso/3756815",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T00:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/14/--toros-apalean-12-3-al-escogido-y-mantienen-un-ligero-aliento-f1c1ce51-focus-0.03-0.38-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Héctor Borg, se postula a mejorar la medalla de RD en béisbol JJOO",
-   "resumen": "En su primera experiencia como manager en Lidom, Héctor Borg logró llevar a la Estrellas (30-20) a ganar la serie regular de 2026-27 . Es el mismo Borg que en Tokio 2020 llevó al país al bronce…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/hector-borg-se-postula-a-mejorar-la-medalla-de-rd-en-beisbol-jjoo/3756737",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T00:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/23/borg-80d8c42d-focus-0.11-0.52-400-300.jpg",
    "calor": 3.5
   },
   {

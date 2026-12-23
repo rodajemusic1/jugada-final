@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T04:02:13.217Z",
+ "actualizado": "2026-12-23T05:03:24.079Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:36:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -21,7 +21,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 2
   },
   {
@@ -32,7 +32,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 9.1
+   "calor": 8.6
   },
   {
    "deporte": "futbol",
@@ -42,7 +42,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T03:08:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -52,7 +52,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 13,
+   "calor": 12.5,
    "medios": 2
   },
   {
@@ -63,7 +63,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 8.8
+   "calor": 12.2,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -73,8 +74,29 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:03:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b2bbb5a1c6.jpeg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Ronny Simón se perfila como 1ra selección en draft de reingreso",
+   "resumen": "Con una temporada que lo coloca como favorito para conquistar el premio al Jugador Más Valioso , Ronny Simón (Toros del Este) se perfila como la primera selección del draft de reingreso de la Liga de…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/lidom-ronny-simon-se-perfila-como-1ra-seleccion-en-draft-de-reingreso/3756815",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T00:30:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/14/--toros-apalean-12-3-al-escogido-y-mantienen-un-ligero-aliento-f1c1ce51-focus-0.03-0.38-400-300.jpg",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Héctor Borg, se postula a mejorar la medalla de RD en béisbol JJOO",
+   "resumen": "En su primera experiencia como manager en Lidom, Héctor Borg logró llevar a la Estrellas (30-20) a ganar la serie regular de 2026-27 . Es el mismo Borg que en Tokio 2020 llevó al país al bronce…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/hector-borg-se-postula-a-mejorar-la-medalla-de-rd-en-beisbol-jjoo/3756737",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T00:15:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/23/borg-80d8c42d-focus-0.11-0.52-400-300.jpg",
+   "calor": 7.1
   },
   {
    "deporte": "baloncesto",
@@ -84,7 +106,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T00:09:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
-   "calor": 13.6,
+   "calor": 13.1,
    "medios": 3
   },
   {
@@ -95,8 +117,19 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T00:05:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
-   "calor": 9.5,
+   "calor": 9,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Licey vence al Escogido y se queda con el segundo puesto",
+   "resumen": "Los Tigres del Licey remontaron una desventaja de cuatro carreras y vencieron a los Leones del Escogido con marcador 10-7 este martes, en un partido escenificado en el Estadio Quisqueya Juan Marichal…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/22/lidom-licey-vence-al-escogido-y-se-queda-con-el-segundo-puesto/3756821",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-22T23:51:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/23/lidom-licey-vence-al-escogido-y-se-queda-con-el-segundo-puesto-febdd2c1-focus-0.03-0.24-400-300.jpg",
+   "calor": 14.9,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -106,7 +139,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-estrellas-ganan-la-serie-regular-con-30-victorias-5014cee8-focus-0-0.2-400-300.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -117,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:57:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 5
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -127,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:54:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X667XB2XUNOLFAW2ZLNW7JKBKI.jpg?auth=8a6e833c5e8c89565fece9a7f2c0267b1557b9bd04d5c2e9690a1961414089ea",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -137,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:42:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VEL7IW2YEVEXXGUN4IDJNN4MZM.jpg?auth=b37872df8953a7be5fd5000071836b40a62ce768df33f4a4c913d14a43b1b3df",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -147,7 +180,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T22:38:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2afbbf7f9ab.jpeg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -157,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:31:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
-   "calor": 12.7,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -168,7 +201,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T22:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/toros-cierran-la-temporada-con-triunfo-5-1-sobre-las-aguilas-3b1b76b4-focus-min0.23-0.35-400-300.jpg",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -179,7 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:22:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -189,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:08:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
-   "calor": 8.6,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -200,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -211,7 +244,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:05:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XHLBSO464NGSNDHZZYCXYXF7FI.png?auth=41d26111ecce1e3be79420955939dede5eb1391a7e920d0a06b6059f38f4db89",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -221,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:01:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -231,7 +264,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T21:59:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/10/20/6ad7eb246e42f.png",
-   "calor": 12.5,
+   "calor": 12,
    "medios": 3
   },
   {
@@ -242,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:58:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6HRYWPBR4ZAHFFBUM4V5S4DGJM.png?auth=3189d51ae1c8d5c7b8055e79e4b3ba2822393dbb36d00ca6d70af0916d4d3edb",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +285,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:47:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -262,7 +295,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T21:44:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2aeef6981a5.jpeg",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:30:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252412_212233_still.0000001.jpg",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -282,7 +315,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T21:20:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/16/euroliga-andres-feliz-cierra-a-lo-grande-su-semana-de-consagracion-7f1d6860-focus-min0.08-0.79-400-300.jpg",
-   "calor": 12.1,
+   "calor": 11.6,
    "medios": 3
   },
   {
@@ -293,7 +326,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVFV7FTKOJNQDJDTHFXQKTMITM.jpg?auth=f07c65710c063df41e45876230a9203e2e1db62f3630fd3a52e8d929fc2f6f16",
-   "calor": 4.1
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -303,7 +336,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:07:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HYTZTQG7RNEJRMYNGBXB4AFC3A.png?auth=ab766b4a801b146f32572dd9ac703829d1b7543571a557e58dd74db658891e84",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -313,7 +346,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T20:59:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CUFFE4UQYVFTXHVJVY2VJAKOZE.jpg?auth=d61611e9839e6469450d960c6247d87dfe6fa3e9b0f8390351e759909382ac8a&smart=true&width=1000&height=750",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -323,7 +356,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T20:08:18.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RMMNOIN7WZHOBLQ5OFHOAZAZYQ.jpg?auth=bb2dcbe12a56be85c0e7ddb7ec21df0647edd5c4d2814b0807fa179fc434c5e0&smart=true&width=1917&height=1078",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -333,7 +366,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:56:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/F7ZJ3QJ2NVB4DD65YEIEJNFZFY.JPG?auth=ce63b9504b8a45d43f32dbdeeda943bfdc3bc33ad1a140b00119c413073f5a87&smart=true&width=4098&height=2305",
-   "calor": 7.5,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -344,7 +377,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:53:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F75R7TDVZ5KQVNS726EPRIKIV4.jpg?auth=0b89f5dc0a653b6d367cbe2ca14d8a51c3f03af52c79eb75218c23c1559842b2",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -354,7 +387,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:51:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SK3MVUJRZRDL3IFSHKCHAORDUE.JPG?auth=8d237b90f8f55d30104e9fd1421d59c5aa774a6d540dfee314f464422a939da8&smart=true&width=2891&height=1626",
-   "calor": 7.4,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -365,7 +398,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:48:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YYMCKSLURZHK3HRAQ4L5YMRENU.JPG?auth=b46d23485694c889b202193c277dfec682c65a3d7b45f913e7f3c82bcea87e3d&smart=true&width=3179&height=1788",
-   "calor": 7.4,
+   "calor": 6.9,
    "medios": 2
   },
   {
@@ -376,7 +409,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:30:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UO77KRHYERGKJMXW56LHJSIQV4.JPG?auth=538d9b58eba454d0d7e62d22f3c0d1d435aa66cc96ab96e311bf1179fdf71e3f&smart=true&width=1221&height=853",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "futbol",
@@ -386,7 +419,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:27:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252380_192406_still.0000001.jpg",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "futbol",
@@ -396,7 +429,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:27:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/26YE3YBVGNFB5N4Y74XBSCEVIU.JPG?auth=42346278d793d6fa8d64d12773514804feeef62c80f64faf432bea352e3033e4&smart=true&width=4120&height=2318",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 3
   },
   {
@@ -452,37 +485,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "La data que empuja a la MLB a los 18 años",
-   "resumen": "En Grandes Ligas las decisiones se toman por lo que dictan los números grandes, por tendencias y gráficos que ilustran hacia donde apuntan las agujas; no solo en el terreno. Igual en las oficinas, los…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/22/la-data-que-empuja-a-la-mlb-a-los-18-anos/3755788",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-22T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/22/la-data-que-empuja-a-la-mlb-a-los-18-anos-724e7856-focus-0-0-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Venezuela y los Cerveceros con más brillantes méritos en un año de paro en Grandes Ligas",
-   "resumen": "Los venezolanos conquistaron su primer Clásico Mundial y Milwaukee obtuvo su primera corona en sus 59 años en las Mayores; Clase y Ortiz pusieron las notas más discordantes",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/venezuela-cerveceros-mas-brillantes-meritos-ano-paro-grandes-ligas_934602.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T00:26:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29c2642d55f.jpeg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Fedosa apuesta al Baseball5 y proyecta su masificación",
-   "resumen": "La Federación Dominicana de Softbol Aficionado (Fedosa) presentó ante las máximas autoridades de la Confederación Mundial de Béisbol y Softb",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/fedosa-apuesta-baseball5-proyecta-masificacion_934600.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T00:05:49.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29be4371b0f.jpeg",
-   "calor": 3.5
   }
  ],
  "cronicas": [
@@ -4738,10 +4740,10 @@ window.DATOS = {
    "fecha": "2026-12-23T03:30Z",
    "local": "Warriors",
    "visita": "Mavericks",
-   "lc": 22,
-   "vc": 22,
+   "lc": 63,
+   "vc": 75,
    "vivo": true,
-   "estado": "4:41 - 1st"
+   "estado": "9:43 - 3rd"
   },
   {
    "deporte": "baloncesto",

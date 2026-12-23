@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T15:59:03.555Z",
+ "actualizado": "2026-12-23T17:00:13.985Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -9,8 +9,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/al-ahli-al-nassr-en-directo-supercopa-de-arabia-saudi-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
    "fecha": "2026-12-23T15:46:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UIEJJC6IPBMNXBQGUVTUH76KHA.jpg?auth=61758f5396d483e8cbeeb87850427c6c9355df25f31f9df9d94b84a3de82eebf",
-   "calor": 7.4
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y4PDJADLPNJXFEQWLWCQXMMQZU.jpg?auth=ffe00a6c22939b5776230cc0234533c6415f0278c7f86c095f5f29d6d8442c4e",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T15:33:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JWCUNGGNDFFSPKMJP2N7DEUO7Y.jpg?auth=6649639c30e797f3c8362caa1515e0f65dd050f353a9d0b18cd39a5e97cf15a2&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:55:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YBEQHRDBERAEHBSNAUBO4WMG7M.jpg?auth=11304577b22ee4328d00029b15081f3e795aa732216f34551dbc2eec5f5c86b5&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:52:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TDGS3PXHFNCD7LWM7BKAZCTVTA.png?auth=4687710c47407266548ecafd4a4d97b5073a4fef32b6a5d49a824ef0b0113cb4&smart=true&width=1536&height=1024",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:44:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/H7KIRMWNBBDLJEVNK6KDQA5TZI.JPG?auth=41e1251f4f8153f0ffb0afced36a8e0cbcfb8991e940e5b9a10a24aa3faed95a&smart=true&width=3806&height=2573",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -61,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:39:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BBEROLHWN5BYXMOAWDVTKSUOKA.JPG?auth=499422347769f644e0f3fc6945e8aa3a0f12f1f932efe3715354a1ed3d5c2522&smart=true&width=3533&height=2533",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -71,7 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:36:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TT3LUPC4K5ERXD6REQAQQWFKEM.JPG?auth=32d998c5cc2612953ddca81be0fff3976f4888ee1daff29bd001e0d68a38e38f&smart=true&width=4498&height=2530",
-   "calor": 14.8,
+   "calor": 14.3,
    "medios": 3
   },
   {
@@ -82,7 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:35:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G35XG74APRH3RNPJMYL3Z4QHHM.JPG?auth=f9c32969855fe6d64fb5366e641eaab580e4c1f5783f04759e63d304f90d014f&smart=true&width=640&height=360",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -92,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T14:34:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3TKWISUSMRBGZIH6FTZJQBJDOE.jpg?auth=f532d6466b01e410c852ed01d33f79db776ce0073095fd5bf1cd9a9d9a1f79cd",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -102,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T14:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -112,7 +112,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:21:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QVTUJBPD6VHKJKIBV67JAJ33NY.JPG?auth=4d56e7b8fc561d15b696f5b69f7fe7aeee2d92a0efdf2ba4b66270676ce7c863&smart=true&width=5296&height=2979",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -122,7 +122,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:11:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOSVXPXE7ZAZXCOSAZWB43CYAI.png?auth=2073975c3c02bbbb403e15754ea17759d77ab54420bcad803535bc167b82af93&smart=true&width=2752&height=1536",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "beisbol",
@@ -132,7 +132,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 12.6,
+   "calor": 12,
    "medios": 2
   },
   {
@@ -143,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T14:05:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDA5FDEDVB67A6GX5WES62XGM.png?auth=a9520af85e30b69cd132337149a1370502b222c59629d30471bc12826171bd8d",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -153,7 +153,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T13:14:22.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -164,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -174,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T12:55:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DELRIFVC4VGHBPSX7LI7NAGG4A.jpg?auth=b003fc83f09477a8de1df04472c9fc4e1eaaba93bd60f387a75322d8245cfb64",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -184,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T11:34:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -194,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T10:11:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -204,7 +204,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T09:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -215,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 12,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -226,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -236,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -256,7 +256,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.08-0.34-400-300.jpg",
-   "calor": 9.4,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -267,7 +267,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T05:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -277,7 +277,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -287,7 +287,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -297,7 +297,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
-   "calor": 8,
+   "calor": 7.5,
    "medios": 2
   },
   {

@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T11:54:03.070Z",
+ "actualizado": "2026-12-23T13:15:06.164Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,19 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
    "fuente": "AS",
-   "fecha": "2026-12-23T11:47:17.000Z",
+   "fecha": "2026-12-23T12:50:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
-   "calor": 7.4
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bellingham, completamente emocionado tras el homenaje en Dudley",
+   "resumen": "El jugador del Real Madrid asumía cierta timidez tras recibir el título de ciudadano de honor de su ciudad natal, Dudley, a las afueras de Birmingham.",
+   "enlace": "https://as.com/futbol/videos/bellingham-completamente-emocionado-tras-el-homenaje-en-dudley-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T12:21:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PWILFCRL5BFMTNS4ZO6IXKVBBY.png?auth=a1615b29df429f3f19803083c89b42e944dba43e487948584a55c1f3356fc998",
+   "calor": 7.1
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T11:34:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
-   "calor": 7.3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -30,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T11:30:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6XPCSLJQ7BBH5GPLZORGAYSLRM.JPG?auth=b56626308620caa9e07eedd78e214d5702e0d67175b2049ca4c57c6dd794c050&smart=true&width=3175&height=2198",
-   "calor": 7.3
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T11:26:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOSVXPXE7ZAZXCOSAZWB43CYAI.png?auth=2073975c3c02bbbb403e15754ea17759d77ab54420bcad803535bc167b82af93&smart=true&width=2752&height=1536",
-   "calor": 7.3
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -50,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T11:15:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UQNUTRTZZJFLVJADVYOX5U7VLI.png?auth=4c06abf60534f7c469a3fe5fea66fc89e172ad44c942830c2d109aed67148fab&smart=true&width=2752&height=1536",
-   "calor": 7.2
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -60,17 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T10:11:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¡Muy emotivo! Luis de la Fuente pone voz a la felicitación navideña de la UME",
-   "resumen": "El seleccionador nacional español, presente en el vídeo de la Unidad Militar de Emergencias para felicitar la Navidad.",
-   "enlace": "https://as.com/futbol/videos/muy-emotivo-de-la-fuente-pone-voz-a-la-felicitacion-navidena-de-la-ume-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T09:29:30.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252518_092546_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T09:24:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252541_100158_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 14,
+   "calor": 13.4,
    "medios": 3
   },
   {
@@ -101,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 5.9
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 5.8
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -121,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:05:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPZMSTK4MVB2FK2G52BBZOC6OY.jpg?auth=a116cfca5ae332e236d54220a76447981a8aedb094bfa183eba93479e70c209e",
-   "calor": 5.6
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +131,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 5.5
+   "calor": 4.9
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "¿Por qué el Licey quedó segundo y el Escogido tercero en Lidom?",
+   "resumen": "Los Tigres del Licey finalizaron en el segundo lugar de la serie regular del campeonato de béisbol otoño-invernal 2026-2027, por encima de los Leones del Escogido , pese a que ambos conjuntos…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/por-que-el-licey-quedo-segundo-y-el-escogido-tercero-en-lidom/3756982",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T07:44:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.08-0.34-400-300.jpg",
+   "calor": 10.7,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -141,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T06:11:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2C55ANBFTBJVNMWT6IUZ6POBYY.jpg?auth=dc0413ca1e1d95aeb8f0d1950965436045a8433083c7cde68fee85b50e6733e8",
-   "calor": 4.6
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -151,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T05:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
-   "calor": 4.5
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -161,7 +172,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
-   "calor": 6.3
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -171,7 +182,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
-   "calor": 6
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -181,7 +192,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
-   "calor": 10,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -192,7 +203,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:36:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 7.4,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -203,7 +214,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 9.3,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -214,7 +225,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 5.2
+   "calor": 8.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -224,7 +236,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T03:08:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 3.1
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -234,18 +246,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 9.1,
+   "calor": 8.4,
    "medios": 2
   },
   {
    "deporte": "beisbol",
    "titulo": "Noelvi Marte, Wily Peralta y Deyvison De Los Santos encabezan jugadores de Gigantes Draft Reingreso",
-   "resumen": "Los Gigantes del Cibao dieron a conocer el listado de jugadores disponibles para el Draft de reingreso de cara a la próxima etapa del torneo",
+   "resumen": "Los Gigantes del Cibao dieron a conocer el listado de jugadores disponibles para el Draft de reingreso de cara a la próxima etapa del",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/noelvi-marte-wily-peralta-deyvison-santos-encabezan-jugadores-gigantes-draft-reingreso_934764.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 8.8,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -256,7 +268,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:03:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b2bbb5a1c6.jpeg",
-   "calor": 10.6,
+   "calor": 9.9,
    "medios": 3
   },
   {
@@ -267,7 +279,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -278,7 +290,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/--toros-apalean-12-3-al-escogido-y-mantienen-un-ligero-aliento-f1c1ce51-focus-0.03-0.38-400-300.jpg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -289,7 +301,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/borg-80d8c42d-focus-0.11-0.52-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -299,7 +311,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T00:09:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
-   "calor": 9.6,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -310,7 +322,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T00:05:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -447,17 +459,6 @@ window.DATOS = {
    "fecha": "2026-12-22T22:01:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
    "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Tres nominados a MVP Grandes Ligas 2026",
-   "resumen": "Junior Caminero, antesalista de los Rays de Tampa Bay, Fernando Tatis Jr, outfielder de los Padres de San Diego y Elly De La Cruz, campocor",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/tres-nominados-mvp-grandes-ligas-2026_934688.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T21:59:25.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/10/20/6ad7eb246e42f.png",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -7405,28 +7406,15 @@ window.DATOS = {
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      27,
-      34.333332,
-      30.851852,
-      4.2222223,
-      5.185185,
-      0.9259259,
-      0.8518519,
-      46.22600173950195,
-      2.1851852
-     ],
-     [
-      "Scottie Barnes",
-      "Raptors",
-      20,
-      34.95,
-      28.05,
-      6.8,
-      5.55,
-      1.55,
-      1.15,
-      50.67900085449219,
-      0.9
+      28,
+      34.392857,
+      30.857143,
+      4.142857,
+      5.142857,
+      1,
+      0.89285713,
+      45.85200119018555,
+      2.142857
      ],
      [
       "Jayson Tatum",
@@ -7457,15 +7445,15 @@ window.DATOS = {
      [
       "Cooper Flagg",
       "Mavericks",
-      26,
-      35,
-      26.615385,
-      6.8461537,
-      7.6923075,
-      2.1923077,
-      1,
-      48.744998931884766,
-      1.5
+      27,
+      35.074074,
+      26.703703,
+      6.888889,
+      7.6666665,
+      2.148148,
+      1.037037,
+      48.888999938964844,
+      1.5555556
      ],
      [
       "Devin Booker",
@@ -7546,19 +7534,6 @@ window.DATOS = {
       1.0869565
      ],
      [
-      "Anthony Davis",
-      "Wizards",
-      25,
-      34.64,
-      24.68,
-      11.12,
-      2.56,
-      1.24,
-      1.52,
-      52.11600112915039,
-      0.6
-     ],
-     [
       "Darius Acuff Jr.",
       "Kings",
       28,
@@ -7570,6 +7545,19 @@ window.DATOS = {
       0.2857143,
       40,
       2.8214285
+     ],
+     [
+      "Anthony Davis",
+      "Wizards",
+      26,
+      34.576923,
+      24.307692,
+      11.307693,
+      2.5,
+      1.1923077,
+      1.5769231,
+      52.51599884033203,
+      0.61538464
      ],
      [
       "Tyrese Maxey",
@@ -7897,6 +7885,19 @@ window.DATOS = {
       3.1304348
      ],
      [
+      "Coby White",
+      "Hornets",
+      20,
+      26.15,
+      18.65,
+      2.55,
+      4.3,
+      0.75,
+      0.3,
+      41.83700180053711,
+      2.55
+     ],
+     [
       "Domantas Sabonis",
       "Kings",
       27,
@@ -7925,15 +7926,15 @@ window.DATOS = {
      [
       "Isaiah Hartenstein",
       "Thunder",
-      26,
-      26.76923,
-      8,
-      11.076923,
-      3.5384614,
-      0.96153843,
-      0.5,
-      54.437999725341804,
-      0.03846154
+      27,
+      27.074074,
+      8.407408,
+      11.111111,
+      3.4814816,
+      0.9259259,
+      0.4814815,
+      55.86600112915039,
+      0.11111111
      ],
      [
       "Donovan Clingan",
@@ -7951,15 +7952,15 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      29,
-      34.13793,
-      17.448277,
-      2.586207,
-      8.931034,
-      1.1034483,
-      0.1724138,
-      39.334999084472656,
-      2.3793104
+      30,
+      34.133335,
+      17.266666,
+      2.6333334,
+      9,
+      1.1,
+      0.16666667,
+      39.45899963378906,
+      2.3333333
      ],
      [
       "Josh Giddey",
@@ -8081,15 +8082,15 @@ window.DATOS = {
      [
       "Daniel Gafford",
       "Mavericks",
-      27,
-      23.851852,
-      10.37037,
-      6.111111,
-      1.925926,
+      28,
+      24.178572,
+      10.464286,
+      6.357143,
+      2.0714285,
       1,
-      1.4814814,
-      68.48500061035156,
-      0.33333334
+      1.4642857,
+      69.00599670410156,
+      0.35714287
      ],
      [
       "Joan Beringer",
@@ -8146,15 +8147,15 @@ window.DATOS = {
      [
       "Duncan Robinson",
       "Pistons",
-      21,
-      30.047619,
-      15.380953,
-      1.9523809,
-      2.3333333,
-      1.0952381,
-      0.1904762,
-      42.24100112915039,
-      3.2857144
+      22,
+      30.181818,
+      15.681818,
+      2.090909,
+      2.3181818,
+      1.0909091,
+      0.18181819,
+      43.62099838256836,
+      3.3636363
      ],
      [
       "Lauri Markkanen",
@@ -8325,7 +8326,19 @@ window.DATOS = {
       5,
       46.5880012512207,
       36.81135177612305,
-      15.225806
+      15.258064
+     ],
+     [
+      "Dallas Mavericks",
+      "",
+      114.25,
+      43.464287,
+      26.964285,
+      9.75,
+      5.714286,
+      47.255001068115234,
+      33.925050497055054,
+      14.321428
      ],
      [
       "Indiana Pacers",
@@ -8352,18 +8365,6 @@ window.DATOS = {
       14.068966
      ],
      [
-      "Dallas Mavericks",
-      "",
-      113.74074,
-      43.296295,
-      26.74074,
-      9.888889,
-      5.5555553,
-      47.00699996948242,
-      33.5046261548996,
-      14.259259
-     ],
-     [
       "Atlanta Hawks",
       "",
       113.71429,
@@ -8378,26 +8379,26 @@ window.DATOS = {
      [
       "Oklahoma City Thunder",
       "",
-      113.28571,
-      44.82143,
-      23.214285,
-      7.892857,
-      4.821429,
-      46.50400161743164,
-      35.61190664768219,
-      11.464286
+      113.413795,
+      44.58621,
+      23.241379,
+      7.827586,
+      4.827586,
+      46.76300048828125,
+      35.95263659954071,
+      11.724138
      ],
      [
       "Golden State Warriors",
       "",
-      113.21429,
-      43.714287,
-      28.25,
-      8.035714,
-      5.142857,
-      45.79600143432617,
-      36.347976326942444,
-      16.142857
+      113.37931,
+      43.551723,
+      28.48276,
+      8.172414,
+      5.1034484,
+      45.763999938964844,
+      36.41666769981384,
+      15.931034
      ],
      [
       "Portland Trail Blazers",
@@ -8436,28 +8437,28 @@ window.DATOS = {
       14.5161295
      ],
      [
-      "Toronto Raptors",
-      "",
-      111.89286,
-      40.964287,
-      28,
-      9.214286,
-      4.464286,
-      45.86000061035156,
-      33.62068831920624,
-      12.607142
-     ],
-     [
       "Detroit Pistons",
       "",
-      111.03571,
-      40.964287,
-      27.714285,
-      9.5,
-      5.321429,
-      46.36199951171875,
-      37.044334411621094,
-      13.571428
+      111.586205,
+      40.689655,
+      28,
+      9.413794,
+      5.3448277,
+      46.62699890136719,
+      37.46452331542969,
+      13.551724
+     ],
+     [
+      "Toronto Raptors",
+      "",
+      111.55173,
+      41.03448,
+      27.689655,
+      9.24138,
+      4.448276,
+      45.542999267578125,
+      33.61082077026367,
+      12.5172415
      ],
      [
       "Utah Jazz",
@@ -8534,14 +8535,14 @@ window.DATOS = {
      [
       "Washington Wizards",
       "",
-      108.793106,
-      42.655174,
-      24.448277,
-      7.3103447,
-      5.9310346,
-      45.391998291015625,
-      34.54734683036804,
-      13.5172415
+      108.8,
+      42.766666,
+      24.4,
+      7.1666665,
+      6,
+      45.62799835205078,
+      34.65045690536499,
+      13.666667
      ],
      [
       "LA Clippers",
@@ -8565,7 +8566,7 @@ window.DATOS = {
       3.7857144,
       44.694000244140625,
       33.99374485015869,
-      15.428572
+      15.464286
      ],
      [
       "Charlotte Hornets",
@@ -8827,7 +8828,7 @@ window.DATOS = {
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      30.851852
+      30.857143
      ]
     ]
    },
@@ -8861,7 +8862,7 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      8.931034
+      9
      ],
      [
       "Josh Giddey",
@@ -8893,7 +8894,7 @@ window.DATOS = {
      [
       "Cooper Flagg",
       "Mavericks",
-      2.1923077
+      2.148148
      ]
     ]
    },

@@ -1,7 +1,48 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T09:00:30.208Z",
+ "actualizado": "2026-12-23T09:59:58.135Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T09:56:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¡Muy emotivo! Luis de la Fuente pone voz a la felicitación navideña de la UME",
+   "resumen": "El seleccionador nacional español, presente en el vídeo de la Unidad Militar de Emergencias para felicitar la Navidad.",
+   "enlace": "https://as.com/futbol/videos/muy-emotivo-de-la-fuente-pone-voz-a-la-felicitacion-navidena-de-la-ume-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T09:29:30.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252518_092546_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sorpresas en el vestuario culé",
+   "resumen": "La plantilla del primer equipo del Barcelona está desperdigada por el mundo, pero antes de irse de vacaciones tuvo un detalle con los empleados.",
+   "enlace": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T09:24:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OIQVW225GNFTJKMUW5PDQVBSQ4.JPG?auth=4c7278d4180e9c5386e7c4ce7bc0adce15562303d155d9c48ac2dcb86e9d4bb5",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Los Bucks despiden a Horst, el GM responsable del fraude con Trent",
+   "resumen": "Jon Horst deja Milwaukee Bucks por la puerta de atrás tras casi veinte años de servicio. La decisión llega tras el veredicto de la NBA sobre el caso de Gary Trent.",
+   "enlace": "https://as.com/baloncesto/nba/los-bucks-despiden-a-horst-el-gm-responsable-del-fraude-con-trent-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T08:59:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
+   "calor": 15,
+   "medios": 3
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Otra oportunidad para reivindicarse",
@@ -10,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +61,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 7.3
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cristiano encuentra una amenaza",
+   "resumen": "El inglés Ivan Toney se ha convertido en el némesis del futbolista portugués. Desde su llegada al Al Ahli ha sido el claro goleador del fútbol en Arabia Saudí.",
+   "enlace": "https://as.com/futbol/internacional/cristiano-encuentra-una-amenaza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T08:05:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPZMSTK4MVB2FK2G52BBZOC6OY.jpg?auth=a116cfca5ae332e236d54220a76447981a8aedb094bfa183eba93479e70c209e",
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -30,17 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El triple remate del Inter que es increíble que no haya acabado dentro: al 99% era gol",
-   "resumen": "El Inter de Milán peleó hasta el final el título de la Supercoppa de Italia a la Lazio, pero no pudo ante el muro de los de Gattuso (1-2). En la primera parte, tuvieron esta ocasión clarísima.",
-   "enlace": "https://as.com/futbol/videos/el-triple-remate-del-inter-que-es-increible-que-no-haya-acabado-dentro-al-99-era-gol-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T07:24:30.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252477_072134_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -50,7 +91,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T06:17:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JKGJ5WUVERFGVBP3VUC2YJON4M.png?auth=4f916c2967560f6f65d32cf330eb4a9abfe5d9c8db146ad5ca6b12c42a607dbe&smart=true&width=2752&height=1536",
-   "calor": 6.1
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Simeone, un superviviente de otros tiempos",
+   "resumen": "El técnico argentino cumple 15 años desde su llegada al Atlético de Madrid. Es el séptimo que más años lleva en el mismo club.",
+   "enlace": "https://as.com/futbol/primera/simeone-un-superviviente-de-otros-tiempos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T06:11:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2C55ANBFTBJVNMWT6IUZ6POBYY.jpg?auth=dc0413ca1e1d95aeb8f0d1950965436045a8433083c7cde68fee85b50e6733e8",
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +111,38 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T05:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
-   "calor": 6
+   "calor": 5.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Las Águilas de Cervelli viajaron del sótano a la serie semifinal",
+   "resumen": "Seis partidos separaban a las Águilas Cibaeñas de los Gigantes del Cibao, ubicados en la cuarta posición , cuando Francisco Cervelli sufrió su tercera derrota consecutiva como dirigente del conjunto…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal/3756882",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T05:30:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "62 aniversario del duelo Juan Marichal Milcíades Olivo",
+   "resumen": "Entre los memorables duelos de pitcheos del béisbol dominicano está registrado en letras doradas el de Milcíades Olivo , Tigres de Licey , y Juan Marichal , Leones del Escogido, el miércoles 23 de…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/23/62-aniversario-del-duelo-juan-marichal-milciades-olivo/3756810",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T05:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Round robin abre el domingo 27 de diciembre y cierra el 18 de enero",
+   "resumen": "Las Estrellas Orientales recibirán a las Águilas Cibaeñas, en el Estadio Tetelo Vargas, y los Tigres del Licey a los Leones del Escogido en el Estadio Quisqueya Juan Marichal el próximo domingo 27 de…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero/3756868",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T05:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
+   "calor": 11,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -70,7 +152,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:36:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -81,7 +163,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -92,7 +174,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -102,7 +184,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T03:08:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -112,7 +194,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -123,7 +205,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -134,8 +216,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:03:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b2bbb5a1c6.jpeg",
-   "calor": 8,
-   "medios": 2
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -145,7 +227,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -156,7 +238,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/--toros-apalean-12-3-al-escogido-y-mantienen-un-ligero-aliento-f1c1ce51-focus-0.03-0.38-400-300.jpg",
-   "calor": 9.2,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -167,7 +249,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/borg-80d8c42d-focus-0.11-0.52-400-300.jpg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -177,7 +259,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T00:09:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 3
   },
   {
@@ -188,7 +270,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T00:05:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
-   "calor": 7,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -199,7 +281,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/lidom-licey-vence-al-escogido-y-se-queda-con-el-segundo-puesto-febdd2c1-focus-0.03-0.24-400-300.jpg",
-   "calor": 8.9,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -210,18 +292,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-estrellas-ganan-la-serie-regular-con-30-victorias-5014cee8-focus-0-0.2-400-300.jpg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
    "deporte": "baloncesto",
-   "titulo": "“No quiero usar la expulsión de Campazzo como excusa”",
+   "titulo": "Martínez: “No quiero usar la expulsión de Campazzo como excusa”",
    "resumen": "Pedro Martínez analiza la derrota de su equipo en Bolonia y destaca a Procida: “Está creciendo con nosotros”.",
    "enlace": "https://as.com/baloncesto/euroliga/no-quiero-usar-la-expulsion-de-campazzo-como-excusa-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-22T22:57:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 2.5
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252465_061644_still.0000001.jpg",
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -231,7 +313,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:54:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X667XB2XUNOLFAW2ZLNW7JKBKI.jpg?auth=8a6e833c5e8c89565fece9a7f2c0267b1557b9bd04d5c2e9690a1961414089ea",
-   "calor": 2.4
+   "calor": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un año movido en el Atleti: las Copas, la Liga a tirones, las despedidas, Julián...",
+   "resumen": "El equipo hace balance de 2026. La ilusión vino con la Copa y la Champions, que permitieron rotar en Liga; en diciembre se torció el buen inicio de la 26-27. Récord en la era Simeone de goles a favor…",
+   "enlace": "https://as.com/futbol/primera/un-ano-movido-en-el-atleti-las-copas-la-liga-a-tirones-las-despedidas-julian-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T22:53:33.000Z",
+   "imagen": null,
+   "calor": 0.4
   },
   {
    "deporte": "beisbol",
@@ -241,7 +333,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T22:38:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2afbbf7f9ab.jpeg",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -251,7 +343,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:31:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 3
   },
   {
@@ -262,7 +354,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T22:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/toros-cierran-la-temporada-con-triunfo-5-1-sobre-las-aguilas-3b1b76b4-focus-min0.23-0.35-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -273,18 +365,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:22:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
+   "titulo": "Turquía saca músculo",
+   "resumen": "Con la llegada de Richarlison y otras importantes durante el pasado verano el campeonato luce músculo financiero para atraer talento.",
+   "enlace": "https://as.com/futbol/internacional/turquia-saca-musculo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-22T22:08:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
-   "calor": 6.1,
-   "medios": 2
+   "fecha": "2026-12-22T22:17:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GAFD6X2PBBPTZEKHJZ2YIO2D2I.jpg?auth=dcc370086e2a6548624dd25426f9d072681a618e95fa965abc65a2b586116f5c",
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -294,7 +385,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
-   "calor": 6.1,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -305,7 +396,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:05:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XHLBSO464NGSNDHZZYCXYXF7FI.png?auth=41d26111ecce1e3be79420955939dede5eb1391a7e920d0a06b6059f38f4db89",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -315,7 +406,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:01:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -325,7 +416,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T21:59:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/10/20/6ad7eb246e42f.png",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -336,7 +427,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:58:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6HRYWPBR4ZAHFFBUM4V5S4DGJM.png?auth=3189d51ae1c8d5c7b8055e79e4b3ba2822393dbb36d00ca6d70af0916d4d3edb",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -346,7 +437,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:47:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -356,17 +447,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T21:44:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2aeef6981a5.jpeg",
-   "calor": 3.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Asvel Basket vs. Barça de Euroliga",
-   "resumen": "Los blaugranas suman una importante victoria en territorio frances para seguir metidos de lleno por la lucha para entrar al playoff. Gran último cuarto de los culés.",
-   "enlace": "https://as.com/videos/euroliga/resumen-del-asvel-basket-vs-barca-de-euroliga-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T21:30:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252412_212233_still.0000001.jpg",
-   "calor": 1.7
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -389,59 +470,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Otro golpe para Marcelo Bielsa: Uruguay perdió 1-0 ante España por un error de Muslera y quedó afuera del Mundial 2026 en fase de grupos",
-   "resumen": "La Celeste perdió por un blooper de su arquero que terminó en gol de Álex Baena a los 41 minutos de juego. El elenco sudamericano también había sido eliminado en primera ronda en 2022",
-   "enlace": "https://www.infobae.com/deportes/2026/06/26/uruguay-espana-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:56:23.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/F7ZJ3QJ2NVB4DD65YEIEJNFZFY.JPG?auth=ce63b9504b8a45d43f32dbdeeda943bfdc3bc33ad1a140b00119c413073f5a87&smart=true&width=4098&height=2305",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La justicia dicta que solo AFE negocie el convenio masculino con LaLiga",
-   "resumen": "La Audiencia Nacional reconoce al sindicato liderado por Aganzo como el único válido para negociar con la patronal los nuevos derechos de los futbolistas. Futbolistas ON se queda fuera.",
-   "enlace": "https://as.com/futbol/la-justicia-dicta-que-solo-afe-negocie-el-convenio-masculino-con-laliga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T19:53:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F75R7TDVZ5KQVNS726EPRIKIV4.jpg?auth=0b89f5dc0a653b6d367cbe2ca14d8a51c3f03af52c79eb75218c23c1559842b2",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Países Bajos le ganó 3-1 a Túnez y terminó en el primer puesto del Grupo F del Mundial 2026",
-   "resumen": "La Naranja Mecánica se impuso ante el elenco africano y se enfrentará a Marruecos en 16avos de final",
-   "enlace": "https://www.infobae.com/deportes/2026/06/25/tunez-paises-bajos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber-clone/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:51:53.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/SK3MVUJRZRDL3IFSHKCHAORDUE.JPG?auth=8d237b90f8f55d30104e9fd1421d59c5aa774a6d540dfee314f464422a939da8&smart=true&width=2891&height=1626",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ecuador dio el golpe ante Alemania y avanzó a los 16avos de final del Mundial 2026",
-   "resumen": "Los sudamericanos se impusieron por 2-1 en Nueva Jersey y se consolidaron como uno de los mejores terceros en la fase de grupos y clasificaron a la próxima ronda. Los germanos hicieron lo propio en el…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/25/ecuador-alemania-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:48:50.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YYMCKSLURZHK3HRAQ4L5YMRENU.JPG?auth=b46d23485694c889b202193c277dfec682c65a3d7b45f913e7f3c82bcea87e3d&smart=true&width=3179&height=1788",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brasil le ganó 3-0 a Escocia y se clasificó a los 16 avos de final como primero del Grupo C del Mundial",
-   "resumen": "Vinicius anotó dos goles y Matheus Cunha sumó el tercero para que la Verdeamarela selle su pase a la próxima ronda con siete puntos, mientras Neymar regresó a la cancha después de más de 1.000 días de…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/24/escocia-brasil-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:30:21.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/UO77KRHYERGKJMXW56LHJSIQV4.JPG?auth=538d9b58eba454d0d7e62d22f3c0d1d435aa66cc96ab96e311bf1179fdf71e3f&smart=true&width=1221&height=853",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "José Quiles: “Queremos a Cristóbal Lorente y a Picasso”",
    "resumen": "El alicantino se proclamó campeón CMB Internacional Silver del peso pluma al ganar por decisión unánime a Ayrton Ezequiel Segovia. “Va a ser el primero de muchos”, avanza.",
@@ -450,39 +478,6 @@ window.DATOS = {
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
    "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Vladimir Guerrero Jr., un refuerzo de U$500 millones para el Licey",
-   "resumen": "Su nuevo refuerzo tiene un nombre que sobresale por encima de cualquier presentación: Vladimir Guerrero Jr., dueño de un contrato de 500 millones de dólares en las Grandes Ligas",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/vladimir-guerrero-jr-refuerzo-u-500-millones-licey_934619.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T05:10:27.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a0621c7599.r_d.441-856-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Con pitcheo de Courtney y tres jonrones, Toros eliminan a los Gigantes",
-   "resumen": "Con el triunfo, los Toros (19-30) se acercaron 4-6 en la serie particular ante los Gigantes (22-27), quienes quedaron eliminados tras la derrota.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/pitcheo-courtney-tres-jonrones-toros-eliminan-gigantes_934636.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T03:30:19.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Escogido derrota a las Águilas que clasifican al Round Robin",
-   "resumen": "Con la victoria, el Escogido (27-22) continúa solo en el segundo lugar de la tabla de posiciones de LIDOM, mientras que las Águilas (24-25), en cuarto, aseguraron su clasificación.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/escogido-derrota-aguilas-clasifican-round-robin_934632.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T03:22:42.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 7.5,
-   "medios": 2
   }
  ],
  "cronicas": [
@@ -7036,7 +7031,7 @@ window.DATOS = {
       5
      ],
      [
-      "Javier Guerra",
+      "Javi Guerra",
       "Valencia",
       17,
       5

@@ -1,7 +1,100 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T05:03:24.079Z",
+ "actualizado": "2026-12-23T05:58:39.893Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Aday cumple; Oklahoma, no",
+   "resumen": "Nueva caída de los Thunder, esta vez en su hogar, frente a unos Pistons que desplegaron una ofensiva casi imparable. Aday Mara, bien pero actuando como suplente.",
+   "enlace": "https://as.com/baloncesto/nba/aday-cumple-oklahoma-no-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T05:51:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "América consigue su primer bicampeonato en la Liga Femenil",
+   "resumen": "Las Águilas conquistaron el bicampeonato de la mano de Ángel Villacampa, el tercer equipo en lograrlo en la Liga Femenil.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17670240/america-rayadas-bicampeonato-liga-femenil-resultado",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T05:02:17.000Z",
+   "imagen": null,
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "América, tercer bicampeón en la historia de la Liga Femenil",
+   "resumen": "Las Águilas se unen al selecto club de equipos que han logrado levantar trofeos de Liga de manera consectutiva.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17669862/america-bicampeon-liga-femenil-historia",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T05:02:17.000Z",
+   "imagen": null,
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Dueños aprueban equipo en Las Vegas",
+   "resumen": "La Junta de Gobernadores de la NBA votó por unanimidad otorgar un equipo de expansión en Las Vegas a Nancy Walton Laurie, heredera de Walmart,",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17669603/aprueban-por-unanimidad-equipo-de-expansion-las-vegas",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T04:35:00.000Z",
+   "imagen": null,
+   "calor": 5.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Liga MX Femenil: Calendario del Clausura 2027",
+   "resumen": "El certamen comenzará la segunda semana de enero, conoce las fechas y partidos que no te debes perder del Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17669789/liga-femenil-calendario-clausura-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T04:35:00.000Z",
+   "imagen": null,
+   "calor": 5.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bucks despiden al gerente general Jon Horst",
+   "resumen": "Los Bucks despidieron a su gerente general, Jon Horst, a raíz de la suspensión que le impuso la NBA debido a un acuerdo con Gary Trent Jr.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17669702/bucks-despiden-al-gerente-general-jon-horst",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T04:35:00.000Z",
+   "imagen": null,
+   "calor": 13.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "México: AMFpro pide investigar clubes por amaño",
+   "resumen": "La petición de la AMFpro se produce después de que la FMF anunciara sanción para 10 futbolistas por participar en amaño de partidos.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17668878/amfpro-pide-investigar-clubes-amano-partidos-mexico",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T04:35:00.000Z",
+   "imagen": null,
+   "calor": 5.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Confirman condena a Rubiales por beso a Hermoso",
+   "resumen": "Además, el expresidente de la RFEF tampoco se podrá acercar a menos de 200 metros de la futbolista.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17667612/rubiales-jenni-hermoso-multa-beso-no-consentido",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T04:35:00.000Z",
+   "imagen": null,
+   "calor": 9.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FMF suspende a 10 jugadores por amaño",
+   "resumen": "La FMF impuso un total de 100 años de castigo a 10 futbolistas de la Liga Premier y la Liga de Expansión MX por amaño de partidos; la sanción más severa alcanzó los 18 años.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667126/fmf-suspende-10-jugadores-amano-partidos-liga-expansion-premier",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T04:35:00.000Z",
+   "imagen": null,
+   "calor": 5.3
+  },
   {
    "deporte": "futbol",
    "titulo": "Luis lidera victoria de Estrellas y barren serie ante los Gigantes",
@@ -10,7 +103,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:36:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -21,7 +114,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 12.8,
+   "calor": 12.3,
    "medios": 2
   },
   {
@@ -32,7 +125,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 8.6
+   "calor": 8.1
   },
   {
    "deporte": "futbol",
@@ -42,7 +135,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T03:08:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "beisbol",
@@ -52,7 +145,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 12.5,
+   "calor": 12,
    "medios": 2
   },
   {
@@ -63,7 +156,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 12.2,
+   "calor": 11.8,
    "medios": 2
   },
   {
@@ -74,7 +167,29 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:03:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b2bbb5a1c6.jpeg",
-   "calor": 10,
+   "calor": 13.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aprobados, reprobados y las notas del Barcelona en 2026",
+   "resumen": "El conjunto de Flick levantó LaLiga y la Supercopa de España y en media temporada ya trazó el camino hacia el tercer cetro nacional consecutivo.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17668534/barcelona-aprobados-suspensos-mas-destacado-2026-laliga",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T01:29:21.000Z",
+   "imagen": null,
+   "calor": 7.8,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Gigantes, líderes en la ofensiva, se quedaron sin gasolina",
+   "resumen": "La ofensiva de los Gigantes del Cibao cumplió con su parte para jugar en enero, pero su poder no alcanzó para tapar las profundas grietas de un pitcheo que terminó arrastrando al equipo fuera de la…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/lidom-gigantes-lideres-en-la-ofensiva-se-quedaron-sin-gasolina/3756847",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T00:31:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -85,8 +200,28 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/--toros-apalean-12-3-al-escogido-y-mantienen-un-ligero-aliento-f1c1ce51-focus-0.03-0.38-400-300.jpg",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cuáles son los rivales de los equipos mexicanos en Champions Cup?",
+   "resumen": "La Liga MX cuenta con una representación de nueve equipos en el torneo de Concacaf, que se pone en marcha el 2 de febrero.",
+   "enlace": "https://espndeportes.espn.com/futbol/norte-centro-america/nota/_/id/17666827/concacaf-champions-cup-sorteo-equipos-mexicanos-rivales",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T00:18:53.000Z",
+   "imagen": null,
+   "calor": 3.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi vs. Cartaginés y Chivas frente a Saprissa en Champions Cup",
+   "resumen": "Inter Miami se medirá a Cartaginés, Guadalajara enfrentará a Saprissa y Alajuelense podría cruzarse con América en octavos de final",
+   "enlace": "https://espndeportes.espn.com/futbol/costa-rica/nota/_/id/17666862/messi-chivas-sorteo-concachampions",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T00:18:53.000Z",
+   "imagen": null,
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -96,7 +231,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/borg-80d8c42d-focus-0.11-0.52-400-300.jpg",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -106,7 +241,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T00:09:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 3
   },
   {
@@ -117,8 +252,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T00:05:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
-   "calor": 9,
-   "medios": 2
+   "calor": 12.6,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -128,8 +263,38 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/lidom-licey-vence-al-escogido-y-se-queda-con-el-segundo-puesto-febdd2c1-focus-0.03-0.24-400-300.jpg",
-   "calor": 14.9,
+   "calor": 14.4,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Liga MX: calificaciones a los fichajes del Clausura 2027",
+   "resumen": "Atlas, Chivas, Toluca y Tigres destacan por sus movimientos de invierno. Estas son las calificaciones a las incorporaciones, salidas y cambios de técnico.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17664210/liga-mx-calificaciones-fichajes-bajas-clausura-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T23:28:25.000Z",
+   "imagen": null,
+   "calor": 2.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lo mejor de LaLiga a media temporada: Lamine, Mourinho y más",
+   "resumen": "Finaliza el 2026 y es tiempo de hacer un corte de caja en LaLiga que casi llega a la mitad y tiene momentos, personajes y partidos que vale la pena destacar.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17665387/laliga-premios-mejor-media-temporada-lamine-yamal-mourinho",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T23:28:18.000Z",
+   "imagen": null,
+   "calor": 2.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cómo pasó Bellingham de discutido a uno de los mejores jugadores del mundo?",
+   "resumen": "Bellingham trasladó su gran nivel del Mundial al Real Madrid y vive uno de los mejores momentos de su carrera, en gran parte gracias al trabajo y convencimiento de Mourinho.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17664930/real-madrid-jude-bellingham-mourinho-gran-momento",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T23:28:02.000Z",
+   "imagen": null,
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -139,7 +304,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-estrellas-ganan-la-serie-regular-con-30-victorias-5014cee8-focus-0-0.2-400-300.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -150,7 +315,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:57:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -160,7 +325,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:54:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X667XB2XUNOLFAW2ZLNW7JKBKI.jpg?auth=8a6e833c5e8c89565fece9a7f2c0267b1557b9bd04d5c2e9690a1961414089ea",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +335,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:42:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VEL7IW2YEVEXXGUN4IDJNN4MZM.jpg?auth=b37872df8953a7be5fd5000071836b40a62ce768df33f4a4c913d14a43b1b3df",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -180,7 +345,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T22:38:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2afbbf7f9ab.jpeg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -190,8 +355,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:31:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
-   "calor": 12.2,
-   "medios": 3
+   "calor": 15.8,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -201,8 +366,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T22:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/toros-cierran-la-temporada-con-triunfo-5-1-sobre-las-aguilas-3b1b76b4-focus-min0.23-0.35-400-300.jpg",
-   "calor": 10.2,
+   "calor": 9.8,
    "medios": 2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
+   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T22:27:17.000Z",
+   "imagen": null,
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -212,18 +387,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:22:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 22 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:08:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
-   "calor": 8,
-   "medios": 2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -233,8 +397,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
-   "calor": 8,
-   "medios": 2
+   "calor": 11.6,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -244,17 +408,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:05:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XHLBSO464NGSNDHZZYCXYXF7FI.png?auth=41d26111ecce1e3be79420955939dede5eb1391a7e920d0a06b6059f38f4db89",
-   "calor": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Revancha de Gattuso",
-   "resumen": "La invencible e invicta Lazio de Gattuso con un doblete de Isaksen se hizo con el primer trofeo de la temporada al conquistar la Supercopa de Italia frente al Inter en San Siro.",
-   "enlace": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:01:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -264,7 +418,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T21:59:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/10/20/6ad7eb246e42f.png",
-   "calor": 12,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -275,7 +429,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:58:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6HRYWPBR4ZAHFFBUM4V5S4DGJM.png?auth=3189d51ae1c8d5c7b8055e79e4b3ba2822393dbb36d00ca6d70af0916d4d3edb",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -285,17 +439,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:47:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 3.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Comisión de Selecciones FDF presentó logros de gestión durante 2026",
-   "resumen": "Estos han permitido elevar la reputación de la Selección Dominicana de Fútbol a nivel internacional en que muchos países se han interesado por jugar contra el país",
-   "enlace": "https://listindiario.com/el-deporte/20261222/comision-selecciones-fdf-presento-logros-gestion-2026_934683.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T21:44:41.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2aeef6981a5.jpeg",
-   "calor": 5.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -305,7 +449,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:30:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252412_212233_still.0000001.jpg",
-   "calor": 3.7
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -315,122 +459,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T21:20:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/16/euroliga-andres-feliz-cierra-a-lo-grande-su-semana-de-consagracion-7f1d6860-focus-min0.08-0.79-400-300.jpg",
-   "calor": 11.6,
-   "medios": 3
+   "calor": 15.2,
+   "medios": 4
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Bilbao Basket avanza con suspense",
-   "resumen": "Liderato de grupo asegurado para pasar a la ronda de 16 tras doblegar a un Igokea ayudado por dos árbitros turcos nefastos.",
-   "enlace": "https://as.com/baloncesto/el-bilbao-basket-avanza-con-agonia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T21:08:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVFV7FTKOJNQDJDTHFXQKTMITM.jpg?auth=f07c65710c063df41e45876230a9203e2e1db62f3630fd3a52e8d929fc2f6f16",
-   "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Dainja resucita al Barça",
-   "resumen": "El flamante fichaje muestra su fortaleza con un partidazo que permite a los azulgranas cortar la mala racha en la Euroliga. El Asvel llegó a ganar de 16.",
-   "enlace": "https://as.com/baloncesto/dainja-resucita-al-barca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T21:07:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HYTZTQG7RNEJRMYNGBXB4AFC3A.png?auth=ab766b4a801b146f32572dd9ac703829d1b7543571a557e58dd74db658891e84",
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se sorteó la Primera Nacional: cómo quedaron conformadas las zonas y el fixture completo",
-   "resumen": "La Segunda División del fútbol argentino ya tiene diagrama oficial",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/se-sorteo-la-primera-nacional-como-quedaron-conformadas-las-zonas-y-el-fixture-completo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T20:59:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CUFFE4UQYVFTXHVJVY2VJAKOZE.jpg?auth=d61611e9839e6469450d960c6247d87dfe6fa3e9b0f8390351e759909382ac8a&smart=true&width=1000&height=750",
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El misterioso mensaje detrás de la foto de Lamine Yamal con la camiseta de Boca Juniors",
-   "resumen": "El delantero del Barcelona causó furor al publicar en sus redes sociales una foto con la casaca del Xeneize",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/el-misterioso-mensaje-detras-de-la-foto-de-lamine-yamal-con-la-camiseta-de-boca-juniors/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T20:08:18.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RMMNOIN7WZHOBLQ5OFHOAZAZYQ.jpg?auth=bb2dcbe12a56be85c0e7ddb7ec21df0647edd5c4d2814b0807fa179fc434c5e0&smart=true&width=1917&height=1078",
-   "calor": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Otro golpe para Marcelo Bielsa: Uruguay perdió 1-0 ante España por un error de Muslera y quedó afuera del Mundial 2026 en fase de grupos",
-   "resumen": "La Celeste perdió por un blooper de su arquero que terminó en gol de Álex Baena a los 41 minutos de juego. El elenco sudamericano también había sido eliminado en primera ronda en 2022",
-   "enlace": "https://www.infobae.com/deportes/2026/06/26/uruguay-espana-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:56:23.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/F7ZJ3QJ2NVB4DD65YEIEJNFZFY.JPG?auth=ce63b9504b8a45d43f32dbdeeda943bfdc3bc33ad1a140b00119c413073f5a87&smart=true&width=4098&height=2305",
-   "calor": 6.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La justicia dicta que solo AFE negocie el convenio masculino con LaLiga",
-   "resumen": "La Audiencia Nacional reconoce al sindicato liderado por Aganzo como el único válido para negociar con la patronal los nuevos derechos de los futbolistas. Futbolistas ON se queda fuera.",
-   "enlace": "https://as.com/futbol/la-justicia-dicta-que-solo-afe-negocie-el-convenio-masculino-con-laliga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T19:53:16.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F75R7TDVZ5KQVNS726EPRIKIV4.jpg?auth=0b89f5dc0a653b6d367cbe2ca14d8a51c3f03af52c79eb75218c23c1559842b2",
-   "calor": 2.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Países Bajos le ganó 3-1 a Túnez y terminó en el primer puesto del Grupo F del Mundial 2026",
-   "resumen": "La Naranja Mecánica se impuso ante el elenco africano y se enfrentará a Marruecos en 16avos de final",
-   "enlace": "https://www.infobae.com/deportes/2026/06/25/tunez-paises-bajos-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber-clone/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:51:53.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/SK3MVUJRZRDL3IFSHKCHAORDUE.JPG?auth=8d237b90f8f55d30104e9fd1421d59c5aa774a6d540dfee314f464422a939da8&smart=true&width=2891&height=1626",
-   "calor": 6.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ecuador dio el golpe ante Alemania y avanzó a los 16avos de final del Mundial 2026",
-   "resumen": "Los sudamericanos se impusieron por 2-1 en Nueva Jersey y se consolidaron como uno de los mejores terceros en la fase de grupos y clasificaron a la próxima ronda. Los germanos hicieron lo propio en el…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/25/ecuador-alemania-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:48:50.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YYMCKSLURZHK3HRAQ4L5YMRENU.JPG?auth=b46d23485694c889b202193c277dfec682c65a3d7b45f913e7f3c82bcea87e3d&smart=true&width=3179&height=1788",
-   "calor": 6.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brasil le ganó 3-0 a Escocia y se clasificó a los 16 avos de final como primero del Grupo C del Mundial",
-   "resumen": "Vinicius anotó dos goles y Matheus Cunha sumó el tercero para que la Verdeamarela selle su pase a la próxima ronda con siete puntos, mientras Neymar regresó a la cancha después de más de 1.000 días de…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/24/escocia-brasil-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:30:21.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/UO77KRHYERGKJMXW56LHJSIQV4.JPG?auth=538d9b58eba454d0d7e62d22f3c0d1d435aa66cc96ab96e311bf1179fdf71e3f&smart=true&width=1221&height=853",
-   "calor": 2.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sale a la luz cómo vivió Márquez los pitos en el Camp Nou",
-   "resumen": "El diez veces campeón del mundo fue pitado en el feudo blaugrana. La RefCam del árbitro permite con claridad ver toda la escena.",
-   "enlace": "https://as.com/futbol/videos/sale-a-la-luz-como-vivio-marquez-los-pitos-en-el-camp-nou-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T19:27:29.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252380_192406_still.0000001.jpg",
-   "calor": 2.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Inglaterra empató 0-0 con Ghana y definirán su clasificación en la última fecha del Grupo L en el Mundial 2026",
-   "resumen": "Los Tres Leones regalaron 45 minutos en Boston, mientras que los africanos se quedaron con un valioso punto de cara a sellar su boleto a los 16avos",
-   "enlace": "https://www.infobae.com/deportes/2026/06/23/inglaterra-ghana-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:27:10.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/26YE3YBVGNFB5N4Y74XBSCEVIU.JPG?auth=42346278d793d6fa8d64d12773514804feeef62c80f64faf432bea352e3033e4&smart=true&width=4120&height=2318",
-   "calor": 10.7,
-   "medios": 3
+   "deporte": "beisbol",
+   "titulo": "MLB 2026: ¿Qué aficiones fueron las más frustradas del año?",
+   "resumen": "Todos los aficionados están descontentos con el paro patronal y el riesgo que corre la temporada 2027, pero revisemos qué paso en 2026.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17668555/mlb-aficiones-mas-frustradas-2026-yankees-mets-phillies",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-22T17:24:27.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -462,28 +502,6 @@ window.DATOS = {
    "fecha": "2026-12-22T03:30:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29eebc3b2a2.jpeg",
    "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Escogido derrota a las Águilas que clasifican al Round Robin",
-   "resumen": "Con la victoria, el Escogido (27-22) continúa solo en el segundo lugar de la tabla de posiciones de LIDOM, mientras que las Águilas (24-25), en cuarto, aseguraron su clasificación.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/escogido-derrota-aguilas-clasifican-round-robin_934632.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T03:22:42.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29ecc460b8d.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Ronny Mauricio despierta y conduce Tigres a derrotar a las Estrellas",
-   "resumen": "Los Tigres del Licey lograron un rally de siete carreras en el quinto episodio encabezados por un doble con las bases llenas de Ronny Mauric",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261221/ronny-mauricio-despierta-conduce-tigres-derrotar-estrellas_934627.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-22T03:08:01.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 7.5,
    "medios": 2
   }
  ],
@@ -4740,10 +4758,10 @@ window.DATOS = {
    "fecha": "2026-12-23T03:30Z",
    "local": "Warriors",
    "visita": "Mavericks",
-   "lc": 63,
-   "vc": 75,
+   "lc": 116,
+   "vc": 126,
    "vivo": true,
-   "estado": "9:43 - 3rd"
+   "estado": "1:02 - 4th"
   },
   {
    "deporte": "baloncesto",

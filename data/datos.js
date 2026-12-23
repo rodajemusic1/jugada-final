@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T22:51:32.347Z",
+ "actualizado": "2026-12-23T23:49:34.793Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "En medio del interés del PSG y el Bayern Múnich, Gianluca Prestianni renovó con Benfica: la impresionante cláusula de salida",
+   "resumen": "El extremo argentino aseguró su permanencia en Lisboa por varios años, tras sumar 15 goles y ocho asistencias en 27 partidos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/en-medio-del-interes-del-psg-y-el-bayern-munich-gianluca-prestianni-renovo-con-benfica-la-impresionante-clausula-de-salida/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T23:27:03.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MBP2IPZ4ABF3LDQMEKAEXOMKLU.JPG?auth=66369038c794ffc4f71fa3e608699cb06886578a3b31d1efe51b8fd27758c680&smart=true&width=2240&height=1260",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La impactante caída del argentino Leandro Bolmaro en la Euroliga: sufrió una conmoción cerebral y fue retirado en camilla",
+   "resumen": "El base cordobés se golpeó la cabeza y el cuello tras colgarse del aro en una volcada durante el partido del Olimpia Milano ante el Paris Basketball, aunque permaneció consciente en todo momento",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/la-impactante-caida-que-sufrio-leandro-bolmaro-en-la-euroliga-sufrio-una-conmocion-cerebral-y-fue-retirado-en-camilla/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T23:02:56.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "Cristiano Ronaldo anota y se coloca ocho goles de los 1,000",
@@ -10,8 +30,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T22:26:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c490749291.jpeg",
-   "calor": 11.3,
-   "medios": 2
+   "calor": 14.8,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -21,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T22:22:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7XIXHZHIDVMEBAUTZ6OPGU5NSY.jpg?auth=9d633483fb4cdd0966a4bfc447a3bc45e0061df91c2916fe78bbdb26de7e5826",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -31,17 +51,69 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T22:06:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CZEEB6VSMBCFZHRGBKGXEYAMLM.jpg?auth=d9d01c17b20b2a313e6653d38224a32ef825e7f28d83d47dfe6b27f4518a5b0d",
-   "calor": 7.1
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Qué es el Boxing Day y cómo será en 2026?",
+   "resumen": "Una vez más, la Premier League se juega en el clásico Boxing Day del fútbol inglés este 26 de diciembre, con 7 partidos imperdibles.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/9706489/boxing-day-premier-league-futbol-ingles-historia-tradicion-partidos-calendario-fixture",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T22:02:31.000Z",
+   "imagen": null,
+   "calor": 5.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Marc Bernal acuerda con Barcelona hasta 2031",
+   "resumen": "El nuevo contrato incluye una cláusula de rescisión de 500 millones de euros, según informó una fuente a ESPN.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17670715/marc-bernal-renueva-barcelona-hasta-2031-oficial",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T22:02:31.000Z",
+   "imagen": null,
+   "calor": 9.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
-   "titulo": "La impactante caída que sufrió Leandro Bolmaro en la Euroliga: sufrió una conmoción cerebral y fue retirado en camilla",
-   "resumen": "El base cordobés se golpeó la cabeza y el cuello tras colgarse del aro en una volcada durante el partido del Olimpia Milano ante el Paris Basketball, aunque permaneció consciente en todo momento",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/la-impactante-caida-que-sufrio-leandro-bolmaro-en-la-euroliga-sufrio-una-conmocion-cerebral-y-fue-retirado-en-camilla/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T22:05:35.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 7.1
+   "titulo": "Diana Taurasi y Derrick Rose, candidatos al HOF",
+   "resumen": "Diana Taurasi y Derrick Rose -selecciones N.º 1 del draft y ex MVP de sus ligas- encabezan los candidatos debutantes al Salón de la Fama Naismith del Baloncesto.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17672218/salon-fama-naismith-diana-taurasi-derrick-rose-candidatos",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T22:02:31.000Z",
+   "imagen": null,
+   "calor": 5.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Manfred, en carta al Congreso, afirma que MLB pierde dinero",
+   "resumen": "Rob Manfred envió al Congreso una carta de 25 páginas y sostiene que la MLB ha operado con pérdidas las siete campañas más recientes.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17672283/mlb-manfred-carta-congreso-perdidas-dinero-siete-anos",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T22:02:31.000Z",
+   "imagen": null,
+   "calor": 13.1,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Dueños aprueban equipo en Las Vegas",
+   "resumen": "La Junta de Gobernadores de la NBA votó por unanimidad otorgar un equipo de expansión en Las Vegas a Nancy Walton Laurie, heredera de Walmart,",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17669603/aprueban-por-unanimidad-equipo-de-expansion-las-vegas",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T22:02:31.000Z",
+   "imagen": null,
+   "calor": 5.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FMF suspende a 10 jugadores por amaño",
+   "resumen": "La FMF impuso un total de 100 años de castigo a 10 futbolistas de la Liga Premier y la Liga de Expansión MX por amaño de partidos; la sanción más severa alcanzó los 18 años.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667126/fmf-suspende-10-jugadores-amano-partidos-liga-expansion-premier",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T22:02:31.000Z",
+   "imagen": null,
+   "calor": 5.1
   },
   {
    "deporte": "beisbol",
@@ -51,7 +123,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T21:58:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
-   "calor": 17.1,
+   "calor": 16.6,
    "medios": 3
   },
   {
@@ -62,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:50:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YLQUZ4J4RNDHDNUC2XLU3TVNMA.JPG?auth=e9ed1c1be9e7b96cab4395aeb741551348a14a3c21e30635a7d68669ec217351&smart=true&width=2702&height=1520",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -73,7 +145,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:35:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IGGBUKDXF5EATF4OG546A7UPZA.jpg?auth=b65d6aaa782e41d89c346e556d7be71727cb306c7696abfa7537dda3d13e721a&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -83,7 +155,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:19:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GWOH3LJ57FGEXJSACDJYO7OEA4.png?auth=86b927338d660c234ad503266aa3111d0b36d5c741082dc812260716342afaff&smart=true&width=1366&height=768",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -93,7 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T21:16:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z6AXYCTXOROUHLTYXXKZWVSGYI.jpg?auth=cd0e3e2f81809124f10d10da2614c128f59ab578ad85ee970094dd4d073451af",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -103,7 +175,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T21:16:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDHT4UI7VPL3AHWO2C4GYTLDE.jpg?auth=d911ff8ba393246fc93c31dc52b79107eaf8b05666b6bf81562816967e32e4e1",
-   "calor": 6.7
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Simeone cumple 15 años como entrenador de Atlético de Madrid",
+   "resumen": "El argentino es el DT que más partidos dirigió al Colchonero y el que más títulos ganó en la historia del club.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/12847507/los-numeros-del-cholo-simeone-como-dt-de-atletico-madrid",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T21:02:18.000Z",
+   "imagen": null,
+   "calor": 12.6,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -113,7 +196,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:55:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FODNPWX7H5AKJDFJURAATEFI64.png?auth=ac15416d3c02d1e0f283477267b048fc66b2fd9ac6473d07456890949fd59a17",
-   "calor": 6.5
+   "calor": 10,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -123,8 +207,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T20:52:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ULVMPWVCUVFHNE3H4AGHDKKLL4.png?auth=d972d2f87dc6baa0d41da5b44c3af0cd23de92adbf1f27335d4d4fc44c7b4445&smart=true&width=2752&height=1536",
-   "calor": 14.5,
-   "medios": 3
+   "calor": 18,
+   "medios": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "¿El dúo más temible de la NBA? Podrían ser Wemby y el tablero",
+   "resumen": "La superestrella de San Antonio, 2.24 metros (7 pies, 4 pulgadas) de estatura, ha encontrado una nueva forma de atormentar a las defensas de la NBA.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17667745/nba-wembanyama-spurs-alley-oop-tablero",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T20:43:39.000Z",
+   "imagen": null,
+   "calor": 4.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA Power Rankings: La lista de deseos navideños de cada equipo",
+   "resumen": "¿Qué tiene tu equipo favorito en su lista de deseos para esta temporada navideña? Nuestros expertos de la NBA lo analizan en la clasificación de esta semana.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17671543/nba-power-rankings-lista-deseos-navideno-cada-equipo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T20:39:27.000Z",
+   "imagen": null,
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -134,7 +238,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T20:34:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7CVR64SJ6NCULDB4AGF2ULPCOI.png?auth=5733160fb21c9b60d0f83670fe9bdd5edfb7bef2b4e0eedbbc4194cab598b4b0&smart=true&width=2752&height=1536",
-   "calor": 10.4,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -145,7 +249,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:32:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6BND5PFJ2RCTLBSVYOVY6NQC34.JPG?auth=9b5929c05a958442711c5de92b5e7b31bdb20cac1e50cac329e56801ab0e4a15",
-   "calor": 6.3
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jenni Hermoso reacciona a la confirmación de la condena de Rubiales: \"Se acabó\"",
+   "resumen": "La futbolista de Atlético de Madrid festejó la decisión de la Justicia española en sus redes sociales.",
+   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17670408/jenni-hermoso-rubiales-reacciona-confirmacion-condena",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T20:08:36.000Z",
+   "imagen": null,
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -155,7 +269,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:04:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -166,7 +280,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:53:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5XKSLR6JCFCDTMLMGRAKQSKO3U.jpg?auth=c39bff8c082ed84538b6154e45652cda581f496c27be6b45dbef9d086a43ec24",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -176,7 +290,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:50:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DE667JOC3RKBHPOSR4VPTJFQTY.jpg?auth=36996d79c64bfa1c7a7371fff55bc39cfb70f9126eb498958ccbc4b75d8a3acb",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -186,17 +300,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:47:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MP3V5QUKIJM27L3TW3WHSEMWSM.jpg?auth=7c08c337ad8afbf13d7cc81b4e92ad134b1bc12a82f45ae5eb97740ffb0fdcdc",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Prestianni ‘elige’ destino",
-   "resumen": "El extremo argentino se ha convertido en una de las grandes figuras del campeonato luso y ahora ha renovado su contrato con el Benfica hasta 2031.",
-   "enlace": "https://as.com/futbol/internacional/prestianni-elige-destino-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T19:35:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VJPNZDULWVJHNOFOCJHFAT3PTA.jpg?auth=62193b0810056e16683047c71535f3dc84543e4974242ddf34ace01ce8f8d70f",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -206,8 +310,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T19:22:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UROY2VM3YFDAHEOF2I7Z53GJVU.JPG?auth=b64ebdc3e2cc9982143ba8acc36403bfcf0d2416b31ea6f8deb58a0d3290ae09&smart=true&width=3310&height=1862",
-   "calor": 13.8,
-   "medios": 3
+   "calor": 17.3,
+   "medios": 4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
+   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T19:22:01.000Z",
+   "imagen": null,
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +331,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:01:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7CVSYACDPBBTNMDBPAA35447Z4.jpg?auth=f7bba5054886f3f3ad8432233b01906856e8e4fe16056b7a7d5889202d017db7",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +341,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T19:01:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c19ab0d614.jpeg",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -237,27 +351,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:00:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CRLNZF6F6FBUBGZM6FPTX56H6A.jpg?auth=4d8d580987f2725a087c81ed34866775e0768106a891349a74a6af6fe025d306",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“El partido estuvo arreglado”: las duras acusaciones del técnico de Egipto contra Argentina y la FIFA tras la eliminación del Mundial",
-   "resumen": "Hossam Hassan acusó al árbitro francés François Letexier de haber sido presionado por el elenco argentino antes del partido, cuestionó al VAR y sugirió que la FIFA tiene interés comercial en mantener…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/07/el-partido-estuvo-arreglado-las-duras-acusaciones-del-tecnico-de-egipto-contra-argentina-y-la-fifa-tras-la-eliminacion-del-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T18:58:27.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DVBDLLA4OJF3HBIXJJ77I3RAYE.JPG?auth=513f352d35418d0a9ef0009a9e922ec3d3e5ac4fe88a6655210b708f89eb0bdb&smart=true&width=2193&height=1234",
-   "calor": 5.6
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Otra oportunidad para reivindicarse",
-   "resumen": "El Baskonia visita al Estrella Roja. El morbo lo ponen Chris Duarte e Ibon Navarro, que no conectaron el año pasado en el Unicaja.",
-   "enlace": "https://as.com/baloncesto/euroliga/otra-oportunidad-para-reivindicarse-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T18:54:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "beisbol",
@@ -267,39 +361,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T18:33:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
-   "calor": 9.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“El partido era de 4-0″: la filosa opinión del periodista amigo de Cristiano Ronaldo tras la final del Mundial entre Argentina y España",
-   "resumen": "Edu Aguirre dio su punto de vista en el programa El Chiringuito minutos después de la consagración de la selección española en Nueva Jersey",
-   "enlace": "https://www.infobae.com/deportes/2026/07/19/el-partido-era-de-4-0-la-filosa-opinion-del-periodista-amigo-de-cristiano-ronaldo-tras-la-final-del-mundial-entre-argentina-y-espana/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T18:05:43.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/45AJFDV72NGQPNILPAQI7RC7X4.png?auth=87ffd36c7aa521583de9893191c19930167bd11e3637db918155cc713d805895&smart=true&width=2752&height=1536",
-   "calor": 9.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lluvia de ofertas por Arnau Ortiz",
-   "resumen": "El extremo del Atlético tiene un gran número de pretendientes de Primera División, Celta y Valencia entre ellos. Sueña con triunfar de rojiblanco.",
-   "enlace": "https://as.com/futbol/primera/lluvia-de-ofertas-por-arnau-ortiz-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T17:59:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IB7ZWGS5CZMKHJVP3RHJV7XSHU.jpg?auth=febed6c920517aaa0e6a76789975dfa8daa82eb766fb37f827ff30d88f29a63a",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gloria para Cristiano",
-   "resumen": "El delantero marcó el gol clave para conquistar la Supercopa. En el lado negativo, se marchó a los 76 minutos con unas pequeñas molestias musculares.",
-   "enlace": "https://as.com/futbol/internacional/gloria-para-cristiano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T17:55:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGTAR4LTKFN5LGFA35VTO33FPY.jpg?auth=ccee7d5b7f629338907c95748f2cdd4fe0f0ff050a7cb36b71346a4b61061222",
-   "calor": 5
+   "calor": 12.9,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -309,8 +372,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T17:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/grandes-ligas-dice-al-congreso-que-pierde-dinero-desde-el-covid-19-ed2fd9ad-focus-0-0-400-300.jpg",
-   "calor": 8.9,
-   "medios": 2
+   "calor": 12.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -320,7 +383,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T16:48:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2024/11/22/lidom-con-bateo-oportuno-y-relevo-efectivo-los-toros-ganan-focus-0.15-0.65-400-300.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -331,8 +394,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 9.1,
-   "medios": 2
+   "calor": 12.6,
+   "medios": 3
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
+   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T14:03:58.000Z",
+   "imagen": null,
+   "calor": 1.1
   },
   {
    "deporte": "boxeo",
@@ -342,27 +415,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
-   "calor": 2.6
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Scariolo empieza a tope",
-   "resumen": "La primera prueba de Sergio Scariolo en la Euroliga a cargo del Hapoel acaba en positivo. Triunfo en Sofía frente al Partizán a pesar del partidazo de Jones.",
-   "enlace": "https://as.com/baloncesto/euroliga/scariolo-empieza-a-tope-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T11:34:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
-   "calor": 1.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Un jugador del Manresa denuncia un acoso sexual en el Aeropuerto de El Prat",
-   "resumen": "Diego Ocampo ha confirmado públicamente que en uno de los últimos desplazamientos un jugador fue atacado en un baño público y lo denunció ante la Policía Nacional.",
-   "enlace": "https://as.com/baloncesto/acb/un-jugador-del-manresa-denuncia-un-abuso-sexual-en-el-aeropuerto-de-el-prat-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T10:11:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 1.5
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -374,17 +427,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Los Bucks despiden a Horst, el GM responsable del fraude con Trent",
-   "resumen": "Jon Horst deja Milwaukee Bucks por la puerta de atrás tras casi veinte años de servicio. La decisión llega tras el veredicto de la NBA sobre el caso de Gary Trent.",
-   "enlace": "https://as.com/baloncesto/nba/los-bucks-despiden-a-horst-el-gm-responsable-del-fraude-con-trent-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T08:59:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -469,18 +511,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Gigantes, líderes en la ofensiva, se quedaron sin gasolina",
-   "resumen": "La ofensiva de los Gigantes del Cibao cumplió con su parte para jugar en enero, pero su poder no alcanzó para tapar las profundas grietas de un pitcheo que terminó arrastrando al equipo fuera de la…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/lidom-gigantes-lideres-en-la-ofensiva-se-quedaron-sin-gasolina/3756847",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T00:31:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
-   "calor": 3.5
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "boxeo",

@@ -1,7 +1,119 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T14:18:44.551Z",
+ "actualizado": "2026-12-23T15:59:03.555Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/al-ahli-al-nassr-en-directo-supercopa-de-arabia-saudi-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T15:46:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UIEJJC6IPBMNXBQGUVTUH76KHA.jpg?auth=61758f5396d483e8cbeeb87850427c6c9355df25f31f9df9d94b84a3de82eebf",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rio Ferdinand filmó la intimidad de la despedida de Tevez: su charla con Riquelme, el impacto que generó Messi en el vestuario y la “locura” por la Bombonera",
+   "resumen": "La leyenda del fútbol inglés aprovechó su estadía en Buenos Aires para mostrar el detrás de escena de una tarde que nunca olvidará",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/rio-ferdinand-filmo-la-intimidad-de-la-despedida-de-tevez-su-charla-con-riquelme-el-impacto-que-genero-messi-en-el-vestuario-y-la-locura-por-la-bombonera/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T15:33:29.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/JWCUNGGNDFFSPKMJP2N7DEUO7Y.jpg?auth=6649639c30e797f3c8362caa1515e0f65dd050f353a9d0b18cd39a5e97cf15a2&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Estamos destrozados”: la autocrítica de Harry Kane tras la caída ante Argentina y la frase sobre Messi que retumbó en Inglaterra",
+   "resumen": "El capitán inglés analizó la eliminación en Atlanta, remarcó el impacto del astro argentino y asumió errores propios. Además, habló sobre su futuro en los Tres Leones",
+   "enlace": "https://www.infobae.com/deportes/2026/07/16/estamos-destrozados-la-autocritica-de-harry-kane-tras-la-caida-ante-argentina-y-la-frase-sobre-messi-que-retumbo-en-inglaterra/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:55:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/YBEQHRDBERAEHBSNAUBO4WMG7M.jpg?auth=11304577b22ee4328d00029b15081f3e795aa732216f34551dbc2eec5f5c86b5&smart=true&width=1920&height=1080",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los detalles de las negociaciones que abrió Boca Juniors para sumar a dos refuerzos y el jugador que está a un paso de irse",
+   "resumen": "El Xeneize cocina a fuego lento dos futbolistas y apunta a que arranquen la pretemporada el 2 de enero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/los-detalles-de-las-negociaciones-que-abrio-boca-juniors-para-sumar-a-dos-refuerzos-y-el-jugador-que-esta-a-un-paso-de-irse/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:52:23.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TDGS3PXHFNCD7LWM7BKAZCTVTA.png?auth=4687710c47407266548ecafd4a4d97b5073a4fef32b6a5d49a824ef0b0113cb4&smart=true&width=1536&height=1024",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Qué significa el gesto que le hizo el técnico de Egipto al árbitro durante la derrota ante Argentina en el Mundial 2026",
+   "resumen": "El movimiento que Hossam Hassan le realizó al árbitro Francois Letexier tras el tercer gol incluyó los brazos cruzados en forma de aspa a la altura de las muñecas",
+   "enlace": "https://www.infobae.com/deportes/2026/07/07/que-significa-el-gesto-que-le-hizo-el-tecnico-de-egipto-al-arbitro-durante-la-derrota-ante-argentina-en-el-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:44:04.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/H7KIRMWNBBDLJEVNK6KDQA5TZI.JPG?auth=41e1251f4f8153f0ffb0afced36a8e0cbcfb8991e940e5b9a10a24aa3faed95a&smart=true&width=3806&height=2573",
+   "calor": 10.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La inesperada declaración de Julián Álvarez sobre su futuro tras el triunfo de Argentina: “Quiero cumplir mi sueño”",
+   "resumen": "El delantero del Atlético de Madrid admitió en zona mixta, tras la victoria de Argentina ante Austria en el Mundial 2026, que habló con honestidad con la gente del club y sostuvo que lo mejor para…",
+   "enlace": "https://www.infobae.com/deportes/2026/06/22/la-inesperada-declaracion-de-julian-alvarez-sobre-su-futuro-tras-el-triunfo-de-argentina-quiero-cumplir-mi-sueno/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:39:51.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/BBEROLHWN5BYXMOAWDVTKSUOKA.JPG?auth=499422347769f644e0f3fc6945e8aa3a0f12f1f932efe3715354a1ed3d5c2522&smart=true&width=3533&height=2533",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Todo lo que pasó en la final del Mundial: la verdad sobre la arenga de Messi y el emotivo discurso tras la derrota",
+   "resumen": "El detrás de escena de la caída ante España en New Jersey y las imágenes que siguen dando de qué hablar",
+   "enlace": "https://www.infobae.com/deportes/2026/07/22/todo-lo-que-paso-en-la-final-del-mundial-de-la-verdad-sobre-la-arenga-de-messi-al-emotivo-discurso-tras-la-derrota/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:36:51.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TT3LUPC4K5ERXD6REQAQQWFKEM.JPG?auth=32d998c5cc2612953ddca81be0fff3976f4888ee1daff29bd001e0d68a38e38f&smart=true&width=4498&height=2530",
+   "calor": 14.8,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi explicó por qué lloró en el primer gol y reveló quién es el histórico deportista que lo inspira",
+   "resumen": "El delantero de 38 años analizó lo que dejó su brillante actuación con tres tantos anotados en el 3-0 ante Argelia por la primera fecha del Grupo J",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/messi-explico-sobre-por-que-lloro-en-el-primer-gol-y-revelo-quien-es-el-historico-deportista-que-lo-inspira/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:35:37.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/G35XG74APRH3RNPJMYL3Z4QHHM.JPG?auth=f9c32969855fe6d64fb5366e641eaab580e4c1f5783f04759e63d304f90d014f&smart=true&width=640&height=360",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Laporta se lo pide todo",
+   "resumen": "El presidente del Barcelona quiere la Champions y la Liga, que el equipo siga jugando bien y resolver, por fin, la situación económica del club.",
+   "enlace": "https://as.com/futbol/primera/laporta-se-lo-pide-todo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T14:34:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3TKWISUSMRBGZIH6FTZJQBJDOE.jpg?auth=f532d6466b01e410c852ed01d33f79db776ce0073095fd5bf1cd9a9d9a1f79cd",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T14:28:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Con gol de Mbappé, Francia eliminó a Paraguay y se enfrentará a Marruecos en los cuartos del Mundial",
+   "resumen": "La gran estrella de Les Bleus selló el 1-0 con una buena definición de penal ante Orlando Gill y los europeos se medirán a los africanos en la siguiente instancia",
+   "enlace": "https://www.infobae.com/deportes/2026/07/04/francia-paraguay-en-vivo-por-los-16avos-de-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T14:21:17.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QVTUJBPD6VHKJKIBV67JAJ33NY.JPG?auth=4d56e7b8fc561d15b696f5b69f7fe7aeee2d92a0efdf2ba4b66270676ce7c863&smart=true&width=5296&height=2979",
+   "calor": 6.7
+  },
   {
    "deporte": "futbol",
    "titulo": "El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda",
@@ -10,7 +122,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:11:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VOSVXPXE7ZAZXCOSAZWB43CYAI.png?auth=2073975c3c02bbbb403e15754ea17759d77ab54420bcad803535bc167b82af93&smart=true&width=2752&height=1536",
-   "calor": 7.4
+   "calor": 6.6
   },
   {
    "deporte": "beisbol",
@@ -20,7 +132,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 13.4,
+   "calor": 12.6,
    "medios": 2
   },
   {
@@ -31,17 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T14:05:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDA5FDEDVB67A6GX5WES62XGM.png?auth=a9520af85e30b69cd132337149a1370502b222c59629d30471bc12826171bd8d",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T13:39:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -51,7 +153,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T13:14:22.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 11,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -62,7 +164,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
-   "calor": 6.8
+   "calor": 6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "No basta con mirar al frente",
+   "resumen": "Las Palmas llega a este parón de invierno con siete puntos menos que hace un año. Marca más pero pasa y defiende infinitamente peor que el curso pasado.",
+   "enlace": "https://as.com/futbol/segunda/no-basta-con-mirar-al-frente-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T12:55:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DELRIFVC4VGHBPSX7LI7NAGG4A.jpg?auth=b003fc83f09477a8de1df04472c9fc4e1eaaba93bd60f387a75322d8245cfb64",
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -72,27 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T11:34:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El dramático robo que sufrió una estrella de la Premier League en su mansión de 5 millones de dólares",
-   "resumen": "El episodio sucedió mientras Cole Palmer disputaba un partido contra el Aston Villa. Su pareja se encontraba en la residencia en el momento del ataque",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-dramatico-robo-que-sufrio-una-estrella-de-la-premier-league-en-su-mansion-de-5-millones-de-dolares/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T11:30:09.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6XPCSLJQ7BBH5GPLZORGAYSLRM.JPG?auth=b56626308620caa9e07eedd78e214d5702e0d67175b2049ca4c57c6dd794c050&smart=true&width=3175&height=2198",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rodrigo De Paul subió nuevas fotos de su casamiento con Tini Stoessel: de su preparación para la boda a la reunión de amigos con Messi",
-   "resumen": "El mediocampista argentino compartió postales de la ceremonia celebrada el 19 de diciembre en Exaltación de la Cruz",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/rodrigo-de-paul-subio-nuevas-fotos-de-su-casamiento-con-tini-stoessel-de-su-preparacion-para-la-boda-a-la-reunion-de-amigos-con-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T11:15:04.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/UQNUTRTZZJFLVJADVYOX5U7VLI.png?auth=4c06abf60534f7c469a3fe5fea66fc89e172ad44c942830c2d109aed67148fab&smart=true&width=2752&height=1536",
-   "calor": 6
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -102,17 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T10:11:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sorpresas en el vestuario culé",
-   "resumen": "La plantilla del primer equipo del Barcelona está desperdigada por el mundo, pero antes de irse de vacaciones tuvo un detalle con los empleados.",
-   "enlace": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T09:24:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252541_100158_still.0000001.jpg",
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -122,7 +204,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T09:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
-   "calor": 11,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -133,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 12.8,
+   "calor": 12,
    "medios": 3
   },
   {
@@ -144,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 4.7
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -154,17 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cristiano encuentra una amenaza",
-   "resumen": "El inglés Ivan Toney se ha convertido en el némesis del futbolista portugués. Desde su llegada al Al Ahli ha sido el claro goleador del fútbol en Arabia Saudí.",
-   "enlace": "https://as.com/futbol/internacional/cristiano-encuentra-una-amenaza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T08:05:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPZMSTK4MVB2FK2G52BBZOC6OY.jpg?auth=a116cfca5ae332e236d54220a76447981a8aedb094bfa183eba93479e70c209e",
-   "calor": 4.4
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 4.3
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -184,18 +256,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.08-0.34-400-300.jpg",
-   "calor": 10.2,
+   "calor": 9.4,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Simeone, un superviviente de otros tiempos",
-   "resumen": "El técnico argentino cumple 15 años desde su llegada al Atlético de Madrid. Es el séptimo que más años lleva en el mismo club.",
-   "enlace": "https://as.com/futbol/primera/simeone-un-superviviente-de-otros-tiempos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T06:11:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2C55ANBFTBJVNMWT6IUZ6POBYY.jpg?auth=dc0413ca1e1d95aeb8f0d1950965436045a8433083c7cde68fee85b50e6733e8",
-   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -205,7 +267,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T05:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
-   "calor": 3.3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -215,7 +277,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
-   "calor": 5.1
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -225,7 +287,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
-   "calor": 4.8
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -235,18 +297,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
-   "calor": 8.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Luis lidera victoria de Estrellas y barren serie ante los Gigantes",
-   "resumen": "Las Estrellas ganaron la serie particular ante los Gigantes 10-0.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261222/luis-lidera-victoria-estrellas-barren-serie-gigantes_934776.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-23T03:36:11.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 6.1,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -257,7 +308,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 8.1,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -268,18 +319,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/21/6b29e98310149.jpeg",
-   "calor": 8,
+   "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Vinícius habló sin filtros del racismo, la presión y cómo esconde su tristeza: “A veces me canso de ser Vini”",
-   "resumen": "El delantero del Real Madrid recordó cual fue el insulto que más lo dañó y reclamó igualdad de oportunidades para las personas negras en la sociedad actual",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/vinicius-hablo-sin-filtros-del-racismo-la-presion-y-como-esconde-su-tristeza-a-veces-me-canso-de-ser-vini/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T03:08:08.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -289,7 +330,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -300,7 +341,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -322,8 +363,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -356,17 +396,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
    "calor": 9.5,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Surgió de Boca, descendió con un equipo brasileño, lo buscó River y está a un paso de jugar con Messi en el Inter Miami",
-   "resumen": "El jugador de 24 años fue formado por el Xeneize y el Millonario lo sondeó para la próxima temporada; sin embargo el elenco de Florida puede quedárselo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/surgio-de-boca-descendio-con-un-equipo-brasileno-lo-busco-river-y-esta-a-un-paso-de-jugar-con-messi-en-el-inter-miami/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T00:05:01.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -411,16 +440,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Un año movido en el Atleti: las Copas, la Liga a tirones, las despedidas, Julián...",
-   "resumen": "El equipo hace balance de 2026. La ilusión vino con la Copa y la Champions, que permitieron rotar en Liga; en diciembre se torció el buen inicio de la 26-27. Récord en la era Simeone de goles a favor…",
-   "enlace": "https://as.com/futbol/primera/un-ano-movido-en-el-atleti-las-copas-la-liga-a-tirones-las-despedidas-julian-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:53:33.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Es oficial: la NBA llega a Las Vegas",
    "resumen": "La Junta de Gobernadores de la NBA ha aprobado por unanimidad la franquicia de expansión en Las Vegas por 13.000 millones de dólares.",
@@ -452,16 +471,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Turquía saca músculo",
-   "resumen": "Con la llegada de Richarlison y otras importantes durante el pasado verano el campeonato luce músculo financiero para atraer talento.",
-   "enlace": "https://as.com/futbol/internacional/turquia-saca-musculo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:17:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GAFD6X2PBBPTZEKHJZ2YIO2D2I.jpg?auth=dcc370086e2a6548624dd25426f9d072681a618e95fa965abc65a2b586116f5c",
-   "calor": 1.5
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Resumen y resultado del Asvel - Barcelona: Euroliga 2026-27",
    "resumen": "El flamante fichaje muestra su fortaleza con un partidazo que permite a los azulgranas cortar la mala racha en la Euroliga. El Asvel llegó a ganar de 16.",
@@ -473,16 +482,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Revancha de Gattuso",
-   "resumen": "La invencible e invicta Lazio de Gattuso con un doblete de Isaksen se hizo con el primer trofeo de la temporada al conquistar la Supercopa de Italia frente al Inter en San Siro.",
-   "enlace": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:01:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "José Quiles: “Queremos a Cristóbal Lorente y a Picasso”",
    "resumen": "El alicantino se proclamó campeón CMB Internacional Silver del peso pluma al ganar por decisión unánime a Ayrton Ezequiel Segovia. “Va a ser el primero de muchos”, avanza.",
@@ -490,7 +489,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T09:30:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": 1.5
+   "calor": -4.5
   }
  ],
  "cronicas": [

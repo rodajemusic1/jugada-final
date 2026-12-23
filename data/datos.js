@@ -1,7 +1,29 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-22T23:48:40.121Z",
+ "actualizado": "2026-12-23T01:21:30.390Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "La NBA aprueba la creación de su franquicia número 31 en Las Vegas para 2029",
+   "resumen": "El nuevo equipo, todavía sin nombre, jugará en la Conferencia Oeste y fue concedido a Nancy y Bill Laurie, herederos de Walmart",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261222/nba-aprueba-creacion-franquicia-numero-31-vegas-2029_934724.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T00:09:38.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
+   "calor": 14.9,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Surgió de Boca, descendió con un equipo brasileño, lo buscó River y está a un paso de jugar con Messi en el Inter Miami",
+   "resumen": "El jugador de 24 años fue formado por el Xeneize y el Millonario lo sondeó para la próxima temporada; sin embargo el elenco de Florida puede quedárselo",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/surgio-de-boca-descendio-con-un-equipo-brasileno-lo-busco-river-y-esta-a-un-paso-de-jugar-con-messi-en-el-inter-miami/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T00:05:01.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
+   "calor": 10.9,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "“No quiero usar la expulsión de Campazzo como excusa”",
@@ -10,7 +32,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:57:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DTF72BFE2JNYBJJUKDYYG6QVKU.jpg?auth=44c48dc4d7343057b67923c44edd663cd9a735b96ba17415ecc0fb96013ff12b",
-   "calor": 7.1
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:54:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X667XB2XUNOLFAW2ZLNW7JKBKI.jpg?auth=8a6e833c5e8c89565fece9a7f2c0267b1557b9bd04d5c2e9690a1961414089ea",
-   "calor": 7
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:42:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VEL7IW2YEVEXXGUN4IDJNN4MZM.jpg?auth=b37872df8953a7be5fd5000071836b40a62ce768df33f4a4c913d14a43b1b3df",
-   "calor": 6.9
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -40,7 +62,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T22:38:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2afbbf7f9ab.jpeg",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:31:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
-   "calor": 10.9,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -61,7 +83,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:22:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
-   "calor": 6.8
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -71,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:08:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHVUKQ6HBZNC5D3RGS2VBJKFBQ.jpg?auth=5fd2e3fb0ea68a384f80da862baa1ee8931fab7018bd701b804a47f40d04eae7",
-   "calor": 10.7,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -82,7 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
-   "calor": 10.7,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -93,7 +115,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:05:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XHLBSO464NGSNDHZZYCXYXF7FI.png?auth=41d26111ecce1e3be79420955939dede5eb1391a7e920d0a06b6059f38f4db89",
-   "calor": 6.6
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -103,7 +125,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:01:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJXRPAHFTNMZXAFKVKVOPB5XRU.jpg?auth=37eb9e44ab0f5d36fa83703e6e6c469e0190783724fa0d0805948ce61668929a",
-   "calor": 6.6
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -113,7 +135,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T21:59:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/10/20/6ad7eb246e42f.png",
-   "calor": 14.6,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -124,7 +146,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:58:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6HRYWPBR4ZAHFFBUM4V5S4DGJM.png?auth=3189d51ae1c8d5c7b8055e79e4b3ba2822393dbb36d00ca6d70af0916d4d3edb",
-   "calor": 6.6
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -134,7 +156,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:47:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 6.5
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -144,7 +166,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T21:44:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2aeef6981a5.jpeg",
-   "calor": 8.5
+   "calor": 7.7
   },
   {
    "deporte": "baloncesto",
@@ -154,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:30:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252412_212233_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -164,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:08:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVFV7FTKOJNQDJDTHFXQKTMITM.jpg?auth=f07c65710c063df41e45876230a9203e2e1db62f3630fd3a52e8d929fc2f6f16",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T21:07:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HYTZTQG7RNEJRMYNGBXB4AFC3A.png?auth=ab766b4a801b146f32572dd9ac703829d1b7543571a557e58dd74db658891e84",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -184,7 +206,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T20:59:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CUFFE4UQYVFTXHVJVY2VJAKOZE.jpg?auth=d61611e9839e6469450d960c6247d87dfe6fa3e9b0f8390351e759909382ac8a&smart=true&width=1000&height=750",
-   "calor": 6.1
+   "calor": 5.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las Vegas tendrá una franquicia de la NBA en 2029",
+   "resumen": "La NBA dio este martes luz verde a la creación de una franquicia de expansión en Las Vegas , que se incorporará a la liga de básquet norteamericana en la temporada 2029-30 . La junta de propietarios…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/22/las-vegas-tendra-una-franquicia-de-la-nba-en-2029/3756678",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-22T20:42:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/binrepository/91621ede366e4b84b240ad967f8cda96-615f2bd191_17382262_20211007132330-focus-0.04-0.44-400-300.jpg",
+   "calor": 13.2,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -194,7 +227,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T20:08:18.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RMMNOIN7WZHOBLQ5OFHOAZAZYQ.jpg?auth=bb2dcbe12a56be85c0e7ddb7ec21df0647edd5c4d2814b0807fa179fc434c5e0&smart=true&width=1917&height=1078",
-   "calor": 5.7
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -204,7 +237,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:56:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/F7ZJ3QJ2NVB4DD65YEIEJNFZFY.JPG?auth=ce63b9504b8a45d43f32dbdeeda943bfdc3bc33ad1a140b00119c413073f5a87&smart=true&width=4098&height=2305",
-   "calor": 9.6,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -215,7 +248,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:53:16.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F75R7TDVZ5KQVNS726EPRIKIV4.jpg?auth=0b89f5dc0a653b6d367cbe2ca14d8a51c3f03af52c79eb75218c23c1559842b2",
-   "calor": 5.5
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -225,7 +258,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:51:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SK3MVUJRZRDL3IFSHKCHAORDUE.JPG?auth=8d237b90f8f55d30104e9fd1421d59c5aa774a6d540dfee314f464422a939da8&smart=true&width=2891&height=1626",
-   "calor": 9.5,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -236,7 +269,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:48:50.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YYMCKSLURZHK3HRAQ4L5YMRENU.JPG?auth=b46d23485694c889b202193c277dfec682c65a3d7b45f913e7f3c82bcea87e3d&smart=true&width=3179&height=1788",
-   "calor": 9.5,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -247,7 +280,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:30:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UO77KRHYERGKJMXW56LHJSIQV4.JPG?auth=538d9b58eba454d0d7e62d22f3c0d1d435aa66cc96ab96e311bf1179fdf71e3f&smart=true&width=1221&height=853",
-   "calor": 5.3
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -257,7 +290,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:27:29.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252380_192406_still.0000001.jpg",
-   "calor": 5.3
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -267,7 +300,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:27:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/26YE3YBVGNFB5N4Y74XBSCEVIU.JPG?auth=42346278d793d6fa8d64d12773514804feeef62c80f64faf432bea352e3033e4&smart=true&width=4120&height=2318",
-   "calor": 13.3,
+   "calor": 12.5,
    "medios": 3
   },
   {
@@ -278,7 +311,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T19:22:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QHJJ4OCNCFE7ZDWFEP2HUX4WZI.JPG?auth=3f7c2225ea5fc7a51100cbc0c8861122459bd57e47a469fd31439e11522a680a&smart=true&width=2983&height=2166",
-   "calor": 9.3,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -289,18 +322,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T19:21:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252387_200406_still.0000001.jpg",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Argelia venció 2-1 a Jordania y confirmó la clasificación de Argentina como líder del Grupo J del Mundial 2026",
-   "resumen": "El equipo africano, que venía de caer en el debut frente a la Albiceleste, logró su primera victoria ante los asiáticos y definirá el pase en la última jornada ante Austria",
-   "enlace": "https://www.infobae.com/deportes/2026/06/22/jordania-argelia-en-vivo-por-el-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T19:19:29.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/GP54R3STJBADHEPLSRXSKNNIKI.JPG?auth=0e9fc72b9082687c19368838539fa23629600123013cad75e8f2cb493ea9f68a&smart=true&width=2353&height=1324",
-   "calor": 13.3,
-   "medios": 3
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -310,28 +332,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T18:21:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 4.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El peor Barça de la historia",
-   "resumen": "Los culés, con Sekulic en el alambre (cuarto técnico en tres años), viven el momento más duro de una crisis casi pantagruélica. Un desastre que viene de lejos y parece no tener fin.",
-   "enlace": "https://as.com/baloncesto/acb/el-peor-barca-de-la-historia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T13:05:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YOKREBZX3ZGQZJGIVR3N5ULSFI.jpg?auth=e44f545f992570cfa49e55972330aa7b32ccbe12d117f79c8065a44478a176f9",
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Nike despide a Durant y repiensa la situación de LeBron",
-   "resumen": "La marca deportiva líder en Estados Unidos vive un drástico giro de guion: acaba relaciones con Kevin Durant por entrometerse en su ecosistema de cantera.",
-   "enlace": "https://as.com/baloncesto/nba/nike-despide-a-durant-y-repiensa-la-situacion-de-lebron-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T11:52:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJHTK3TXOFP5BPHERYHBPDHLKA.jpg?auth=11b31550bedf0e1e250932eb2d0fa936b50246651c3c877e3fd48c20042f5b5a",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 4
   },
   {
    "deporte": "boxeo",
@@ -484,6 +485,114 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-lidom-851485",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-22T21:00:00Z",
+   "titulo": "Jonrón de Jansel Luis impulsa a las Estrellas Orientales sobre los Gigantes del Cibao",
+   "entradilla": "Las Estrellas Orientales derrotaron 7-4 a los Gigantes del Cibao el martes 22 de diciembre en el Estadio Julian Javier.",
+   "parrafos": [
+    "Jansel Luis se fue de 4-2 con un jonrón, un triple y tres impulsadas. También destacaron Junior Perez (5-2, dos dobles, dos impulsadas) y Juan Santana (5-2). Las Estrellas Orientales conectaron once imparables por 9 de los Gigantes del Cibao.",
+    "El racimo decisivo llegó en la segunda entrada, cuando las Estrellas Orientales fabricaron cinco carreras.",
+    "Edwin Núñez se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Junior Santos se apuntó el salvamento. La derrota fue para Dinelson Lamet (una entrada y un tercio, cinco carreras limpias).",
+    "Por los Gigantes del Cibao, Yordany De Los Santos se fue de 5-2 con un jonrón y una impulsada. Los Gigantes del Cibao cometieron un error a la defensiva.",
+    "Con este resultado, las Estrellas Orientales quedan con récord de 30-20, mientras que los Gigantes del Cibao caen a 22-28."
+   ],
+   "marcador": {
+    "visita": "Estrellas Orientales",
+    "vc": 7,
+    "local": "Gigantes del Cibao",
+    "lc": 4
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Estrellas Orientales",
+      2,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      11,
+      0
+     ],
+     [
+      "Gigantes del Cibao",
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0,
+      4,
+      9,
+      1
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "r-lidom-2026-12-22",
+   "tipo": "cronica",
+   "resumen": true,
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-22T21:00:00.000Z",
+   "titulo": "Resumen LIDOM: triunfo de Estrellas el martes 22",
+   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
+   "parrafos": [
+    "La LIDOM tuvo un juego el martes 22 de diciembre. Estos fueron los resultados: Estrellas Orientales 7, Gigantes del Cibao 4.",
+    "Jonrón de Jansel Luis impulsa a las Estrellas Orientales sobre los Gigantes del Cibao. Jansel Luis se fue de 4-2 con un jonrón, un triple y tres impulsadas. También destacaron Junior Perez (5-2, dos dobles, dos impulsadas) y Juan Santana (5-2). Las Estrellas Orientales conectaron once imparables por 9 de los Gigantes del Cibao.",
+    "Así va la tabla: Estrellas Orientales (30-20) tiene el primer lugar. Les siguen Leones del Escogido (27-22, a 2.5 juegos), Tigres del Licey (26-23, a 3.5 juegos), Águilas Cibaeñas (24-25, a 5.5 juegos), Gigantes del Cibao (22-28, a 8.0 juegos), Toros del Este (19-30, a 10.5 juegos).",
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .354; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
+   ],
+   "tabla": {
+    "cabeceras": [
+     "Visitante",
+     "C",
+     "Local",
+     "C"
+    ],
+    "filas": [
+     [
+      "Estrellas Orientales",
+      7,
+      "Gigantes del Cibao",
+      4
+     ]
+    ]
+   },
+   "cids": [
+    "c-lidom-851485"
+   ],
+   "datos": "MLB Stats API"
+  },
   {
    "id": "c-nba-401910168",
    "tipo": "cronica",
@@ -996,8 +1105,7 @@ window.DATOS = {
     "Thayron Liranzo se fue de 5-3 con un jonrón, un doble y dos impulsadas. También destacaron Ismael Alcantara (3-3, dos dobles, tres impulsadas) y Rainer Nunez (3-2, un jonrón, un doble, una impulsada). Los Toros del Este conectaron 14 imparables por 7 de los Gigantes del Cibao.",
     "El racimo decisivo llegó en la quinta entrada, cuando los Toros del Este fabricaron ocho carreras.",
     "Justin Courtney se llevó la victoria tras lanzar cinco entradas, en las que permitió cero carreras limpias y ponchó a cuatro bateadores. La derrota fue para Cristopher Molina (dos entradas, cuatro carreras limpias).",
-    "Por los Gigantes del Cibao, Hendry Mendez se fue de 3-1 con un doble y una impulsada. Los Gigantes del Cibao cometieron un error a la defensiva.",
-    "Con este resultado, los Toros del Este quedan con récord de 19-30, mientras que los Gigantes del Cibao caen a 22-27."
+    "Por los Gigantes del Cibao, Hendry Mendez se fue de 3-1 con un doble y una impulsada. Los Gigantes del Cibao cometieron un error a la defensiva."
    ],
    "marcador": {
     "visita": "Gigantes del Cibao",
@@ -1068,8 +1176,7 @@ window.DATOS = {
     "Franchy Cordero se fue de 3-2 con un jonrón y cuatro impulsadas. También destacaron Erik González (5-3, una impulsada) y Sócrates Brito (5-3). Los Leones del Escogido conectaron 13 imparables por 9 de las Águilas Cibaeñas.",
     "El racimo decisivo llegó en la segunda entrada, cuando los Leones del Escogido fabricaron cinco carreras.",
     "Brian McKenna se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Hector Perez se apuntó el salvamento. La derrota fue para Esmil Rogers (una entrada y dos tercios, cinco carreras limpias).",
-    "Por las Águilas Cibaeñas, Leody Taveras se fue de 4-3 con un jonrón, un doble y una impulsada. Las Águilas Cibaeñas cometieron dos errores a la defensiva.",
-    "Con este resultado, los Leones del Escogido quedan con récord de 27-22, mientras que las Águilas Cibaeñas caen a 24-25."
+    "Por las Águilas Cibaeñas, Leody Taveras se fue de 4-3 con un jonrón, un doble y una impulsada. Las Águilas Cibaeñas cometieron dos errores a la defensiva."
    ],
    "marcador": {
     "visita": "Leones del Escogido",
@@ -1140,8 +1247,7 @@ window.DATOS = {
     "Ronny Mauricio se fue de 5-1 con un doble y tres impulsadas. También destacaron Gustavo Nunez (4-1, un doble, dos impulsadas). Los Tigres del Licey conectaron ocho imparables por 8 de las Estrellas Orientales.",
     "El racimo decisivo llegó en la quinta entrada, cuando los Tigres del Licey fabricaron siete carreras.",
     "Vladimir Gutierrez se llevó la victoria tras lanzar cinco entradas, en las que permitió cero carreras limpias y ponchó a cuatro bateadores. La derrota fue para Enny Romero (cuatro entradas y un tercio, cinco carreras limpias).",
-    "Por las Estrellas Orientales, Euribiel Angeles se fue de 3-2 con una impulsada.",
-    "Con este resultado, los Tigres del Licey quedan con récord de 26-23, mientras que las Estrellas Orientales caen a 29-20."
+    "Por las Estrellas Orientales, Euribiel Angeles se fue de 3-2 con una impulsada."
    ],
    "marcador": {
     "visita": "Estrellas Orientales",
@@ -4563,162 +4669,9 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-lidom-851511",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:30:00Z",
-   "titulo": "Las Estrellas Orientales derrotan 4-2 a las Águilas Cibaeñas",
-   "entradilla": "Las Estrellas Orientales derrotaron 4-2 a las Águilas Cibaeñas el miércoles 16 de diciembre en el Estadio Tetelo Vargas.",
-   "parrafos": [
-    "Robinson Canó se fue de 4-2 con una impulsada. Las Estrellas Orientales conectaron cinco imparables por 5 de las Águilas Cibaeñas.",
-    "El racimo decisivo llegó en la octava entrada, cuando las Estrellas Orientales fabricaron tres carreras.",
-    "Luis Mey se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Gregory Santos se apuntó el salvamento. La derrota fue para Junior Fernández (un tercio, dos carreras limpias).",
-    "Por las Águilas Cibaeñas, Leody Taveras se fue de 4-2 con un jonrón y dos impulsadas. Las Águilas Cibaeñas cometieron tres errores a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Águilas Cibaeñas",
-    "vc": 2,
-    "local": "Estrellas Orientales",
-    "lc": 4
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Águilas Cibaeñas",
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      1,
-      2,
-      5,
-      3
-     ],
-     [
-      "Estrellas Orientales",
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      3,
-      "X",
-      4,
-      5,
-      3
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851443",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-16T23:30:00Z",
-   "titulo": "Los Tigres del Licey remontan y vencen 9-5 a los Toros del Este",
-   "entradilla": "Los Tigres del Licey derrotaron 9-5 a los Toros del Este el miércoles 16 de diciembre en el Estadio Quisqueya Juan Marichal.",
-   "parrafos": [
-    "Elier Hernandez se fue de 4-3 con dos impulsadas. También destacaron Bryan Lavastida (5-3, dos impulsadas) y Gustavo Nunez (5-3, una impulsada). Los Tigres del Licey conectaron 14 imparables por 11 de los Toros del Este.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la sexta entrada, cuando los Tigres del Licey fabricaron tres carreras.",
-    "Carlos Duran se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. La derrota fue para Justin Courtney (dos entradas y un tercio, tres carreras limpias).",
-    "Por los Toros del Este, Jordan Beck se fue de 4-3 con tres dobles y dos impulsadas. Los Toros del Este cometieron un error a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Toros del Este",
-    "vc": 5,
-    "local": "Tigres del Licey",
-    "lc": 9
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Toros del Este",
-      2,
-      0,
-      0,
-      0,
-      1,
-      0,
-      1,
-      0,
-      1,
-      5,
-      11,
-      1
-     ],
-     [
-      "Tigres del Licey",
-      1,
-      1,
-      2,
-      1,
-      0,
-      3,
-      0,
-      1,
-      "X",
-      9,
-      14,
-      1
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-22T21:00:00Z",
-   "local": "Gigantes del Cibao",
-   "visita": "Estrellas Orientales",
-   "lc": 4,
-   "vc": 7,
-   "vivo": true,
-   "estado": "Alta 9ª"
-  },
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
@@ -4728,7 +4681,7 @@ window.DATOS = {
    "lc": 4,
    "vc": 0,
    "vivo": true,
-   "estado": "Baja 2ª"
+   "estado": "Mitad 7ª"
   },
   {
    "deporte": "beisbol",
@@ -4736,10 +4689,43 @@ window.DATOS = {
    "fecha": "2026-12-22T23:15:00Z",
    "local": "Tigres del Licey",
    "visita": "Leones del Escogido",
-   "lc": 2,
-   "vc": 1,
+   "lc": 8,
+   "vc": 6,
    "vivo": true,
-   "estado": "Alta 2ª"
+   "estado": "Baja 5ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-23T00:00Z",
+   "local": "Wizards",
+   "visita": "Raptors",
+   "lc": 54,
+   "vc": 56,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-23T01:00Z",
+   "local": "Thunder",
+   "visita": "Pistons",
+   "lc": 13,
+   "vc": 15,
+   "vivo": true,
+   "estado": "7:24 - 1st"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-22T21:00:00Z",
+   "local": "Gigantes del Cibao",
+   "visita": "Estrellas Orientales",
+   "lc": 4,
+   "vc": 7,
+   "estado": "Final",
+   "cid": "c-lidom-851485"
   },
   {
    "deporte": "baloncesto",
@@ -5063,26 +5049,6 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-23T00:00Z",
-   "local": "Wizards",
-   "visita": "Raptors",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-23T01:00Z",
-   "local": "Thunder",
-   "visita": "Pistons",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
    "fecha": "2026-12-23T03:30Z",
    "local": "Warriors",
    "visita": "Mavericks",
@@ -5105,9 +5071,9 @@ window.DATOS = {
      "filas": [
       [
        "Estrellas Orientales",
-       29,
+       30,
        20,
-       ".592",
+       ".600",
        "-"
       ],
       [
@@ -5115,35 +5081,35 @@ window.DATOS = {
        27,
        22,
        ".551",
-       "2.0"
+       "2.5"
       ],
       [
        "Tigres del Licey",
        26,
        23,
        ".531",
-       "3.0"
+       "3.5"
       ],
       [
        "Águilas Cibaeñas",
        24,
        25,
        ".490",
-       "5.0"
+       "5.5"
       ],
       [
        "Gigantes del Cibao",
        22,
-       27,
-       ".449",
-       "7.0"
+       28,
+       ".440",
+       "8.0"
       ],
       [
        "Toros del Este",
        19,
        30,
        ".388",
-       "10.0"
+       "10.5"
       ]
      ]
     }
@@ -5724,21 +5690,6 @@ window.DATOS = {
       0.299
      ],
      [
-      "Jonathan Guzmán",
-      "Leones del Escogido",
-      40,
-      124,
-      23,
-      37,
-      5,
-      3,
-      16,
-      7,
-      0.341,
-      0.768,
-      0.298
-     ],
-     [
       "Steward Berroa",
       "Águilas Cibaeñas",
       41,
@@ -5756,17 +5707,17 @@ window.DATOS = {
      [
       "Noelvi Marte",
       "Gigantes del Cibao",
-      45,
-      184,
+      46,
+      186,
       35,
       54,
       10,
       8,
       27,
       19,
-      0.348,
-      0.826,
-      0.293
+      0.345,
+      0.818,
+      0.29
      ],
      [
       "Deyvison De Los Santos",
@@ -5797,21 +5748,6 @@ window.DATOS = {
       0.368,
       0.763,
       0.286
-     ],
-     [
-      "Vidal Bruján",
-      "Leones del Escogido",
-      31,
-      109,
-      25,
-      31,
-      4,
-      3,
-      13,
-      16,
-      0.397,
-      0.856,
-      0.284
      ],
      [
       "Raimel Tapia",
@@ -6035,11 +5971,11 @@ window.DATOS = {
      [
       "Noelvi Marte",
       "Gigantes del Cibao",
-      45,
+      46,
       8,
       27,
-      0.478,
-      0.293
+      0.473,
+      0.29
      ],
      [
       "Leo Bernal",
@@ -6792,26 +6728,26 @@ window.DATOS = {
      [
       "Estrellas Orientales",
       "",
-      280,
-      456,
-      35,
-      40,
-      0.265,
-      0.742,
-      4.19,
-      367
+      287,
+      467,
+      36,
+      41,
+      0.266,
+      0.747,
+      4.18,
+      380
      ],
      [
       "Gigantes del Cibao",
       "",
-      263,
-      432,
-      57,
+      267,
+      441,
+      58,
       58,
       0.263,
       0.776,
-      5.51,
-      400
+      5.54,
+      412
      ],
      [
       "Toros del Este",

@@ -1,16 +1,127 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T17:55:48.617Z",
+ "actualizado": "2026-12-23T19:05:45.990Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/al-ahli-al-nassr-en-directo-supercopa-de-arabia-saudi-en-vivo-hoy-f202612-d/",
+   "deporte": "baloncesto",
+   "titulo": "Una primera vuelta para pensar y mucho",
+   "resumen": "El Real Madrid firma una primera vuelta en la Euroliga con sólo 10-9 de balance, sin el fuelle necesario como visitante y meditando más cambios en la plantilla.",
+   "enlace": "https://as.com/baloncesto/euroliga/una-primera-vuelta-para-pensar-y-mucho-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-23T17:48:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H5LB3SEADVODPD2L4H7LJVWIOU.jpg?auth=d0848101a5b5831f511f8f624dee8377edd4cc0229048252e37ac68efce3867a",
+   "fecha": "2026-12-23T19:01:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7CVSYACDPBBTNMDBPAA35447Z4.jpg?auth=f7bba5054886f3f3ad8432233b01906856e8e4fe16056b7a7d5889202d017db7",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Estrellas y aspirantes al título llenan la cartelera navideña de la NBA este año",
+   "resumen": "la jornada tendrá cinco partidos, todos de gran interés para el deleite de los amantes del baloncesto",
+   "enlace": "https://listindiario.com/el-deporte/20261223/estrellas-aspirantes-titulo-llenan-cartelera-navidena-nba-ano_934808.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T19:01:26.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c19ab0d614.jpeg",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Joventut cae en un partido intrascendente",
+   "resumen": "La Penya pierde frente al Bnei Herzliya israelí (106-98) sin nada en juego al tener el pase directo al Top-16 ya garantizado.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/el-joventut-cae-en-un-partido-intrascendente-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T19:00:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CRLNZF6F6FBUBGZM6FPTX56H6A.jpg?auth=4d8d580987f2725a087c81ed34866775e0768106a891349a74a6af6fe025d306",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Otra oportunidad para reivindicarse",
+   "resumen": "El Baskonia visita al Estrella Roja. El morbo lo ponen Chris Duarte e Ibon Navarro, que no conectaron el año pasado en el Unicaja.",
+   "enlace": "https://as.com/baloncesto/euroliga/otra-oportunidad-para-reivindicarse-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T18:54:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
    "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Zalgiris Kaunas - Valencia, en directo: Euroliga de baloncesto 2026 en vivo hoy",
+   "resumen": "",
+   "enlace": "https://as.com/baloncesto/euroliga/zalgiris-kaunas-valencia-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T18:51:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DE667JOC3RKBHPOSR4VPTJFQTY.jpg?auth=36996d79c64bfa1c7a7371fff55bc39cfb70f9126eb498958ccbc4b75d8a3acb",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Tavares: “Nunca vi a nadie meter tantas canastas seguidas como a Carroll”",
+   "resumen": "El pívot caboverdiano habla tras superar a Jaycee Carroll como el extranjero con más partidos en la historia del Real Madrid.",
+   "enlace": "https://as.com/baloncesto/euroliga/tavares-nunca-vi-a-nadie-meter-tantas-canastas-seguidas-como-a-carroll-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T18:50:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5XKSLR6JCFCDTMLMGRAKQSKO3U.jpg?auth=c39bff8c082ed84538b6154e45652cda581f496c27be6b45dbef9d086a43ec24",
+   "calor": 7.4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "MLB dice que perdió dinero 7 campañas seguidas en carta al Congreso sobre tope salarial",
+   "resumen": "Rob Manfred sostuvo que la participación de los jugadores en los ingresos de la liga ha disminuido durante los últimos cuatro convenios laborales",
+   "enlace": "https://listindiario.com/el-deporte/20261223/mlb-dice-perdio-dinero-7-campanas-seguidas-carta-congreso-sobre-tope-salarial_934807.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T18:33:40.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T18:27:18.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resultados Euroliga, jornada 19: horarios, TV, partidos y clasificación",
+   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 18. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
+   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-19-horarios-tv-partidos-y-clasificacion-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T18:15:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“El partido era de 4-0″: la filosa opinión del periodista amigo de Cristiano Ronaldo tras la final del Mundial entre Argentina y España",
+   "resumen": "Edu Aguirre dio su punto de vista en el programa El Chiringuito minutos después de la consagración de la selección española en Nueva Jersey",
+   "enlace": "https://www.infobae.com/deportes/2026/07/19/el-partido-era-de-4-0-la-filosa-opinion-del-periodista-amigo-de-cristiano-ronaldo-tras-la-final-del-mundial-entre-argentina-y-espana/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T18:05:43.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/45AJFDV72NGQPNILPAQI7RC7X4.png?auth=87ffd36c7aa521583de9893191c19930167bd11e3637db918155cc713d805895&smart=true&width=2752&height=1536",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gloria para Cristiano",
+   "resumen": "El delantero marcó el gol clave para conquistar la Supercopa. En el lado negativo, se marchó a los 76 minutos con unas pequeñas molestias musculares.",
+   "enlace": "https://as.com/futbol/internacional/gloria-para-cristiano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T17:55:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OGTAR4LTKFN5LGFA35VTO33FPY.jpg?auth=ccee7d5b7f629338907c95748f2cdd4fe0f0ff050a7cb36b71346a4b61061222",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aspas extrae el lado positivo de la crisis: “Esto nos viene bien para el futuro”",
+   "resumen": "El capitán del Celta pide tranquilidad y asegura que los malos resultados sirven de aprendizaje para los jóvenes. Su balance de 2026: “Ha sido un año maravilloso para el club”.",
+   "enlace": "https://as.com/futbol/primera/aspas-hace-una-lectura-positiva-de-la-crisis-esto-nos-viene-bien-para-el-futuro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T17:27:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I3AIZFRBNFEMBMIDC3GJYVBMPY.png?auth=60caf602d7b9e6e25f048c79e8b67d78311d26183c5924e6e27ede8f80a0a9da",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,8 +131,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T16:56:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/REBKGBSOZJDPPAFMUHF2TG2YOE.png?auth=0ffdd542fb5f254efacadae932447d4fc1e44dfdcbc8f3473f8daf09158a9ad2",
-   "calor": 15,
+   "calor": 14.4,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las Navidades de Paco López",
+   "resumen": "Tras un estreno a toda prisa en Vallecas, el valenciano prepara dobles sesiones a la vuelta del parón y trabaja con Corona para agilizar los movimientos en la plantilla.",
+   "enlace": "https://as.com/futbol/primera/las-navidades-de-paco-lopez-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T16:25:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JBWA47AZLRLSPHNC2K4PIKJPZI.jpg?auth=503e9b2848ed9ad6939186792bf8514fc1437b6078385c7ba66d04b61586a3f2",
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi felicita las Navidades con la camiseta del Eldense",
+   "resumen": "El astro argentino, propietario del club, lanzó un mensaje enigmático que muchos interpretan como una posible visita a Elda: “¡Nos vemos pronto!”.",
+   "enlace": "https://as.com/futbol/messi-felicita-las-navidades-vestido-del-eldense-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T16:04:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MM3E5VB5KRAGXJZVLIH76XDBIY.jpeg?auth=866103e467e4083a0d31530f07aaf266889e05dfe8db2946d5e69b6bed05b2d7",
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -31,7 +162,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T15:33:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JWCUNGGNDFFSPKMJP2N7DEUO7Y.jpg?auth=6649639c30e797f3c8362caa1515e0f65dd050f353a9d0b18cd39a5e97cf15a2&smart=true&width=1920&height=1080",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -41,7 +172,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:55:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YBEQHRDBERAEHBSNAUBO4WMG7M.jpg?auth=11304577b22ee4328d00029b15081f3e795aa732216f34551dbc2eec5f5c86b5&smart=true&width=1920&height=1080",
-   "calor": 6
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -51,7 +182,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:52:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TDGS3PXHFNCD7LWM7BKAZCTVTA.png?auth=4687710c47407266548ecafd4a4d97b5073a4fef32b6a5d49a824ef0b0113cb4&smart=true&width=1536&height=1024",
-   "calor": 6
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -61,8 +192,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:44:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/H7KIRMWNBBDLJEVNK6KDQA5TZI.JPG?auth=41e1251f4f8153f0ffb0afced36a8e0cbcfb8991e940e5b9a10a24aa3faed95a&smart=true&width=3806&height=2573",
-   "calor": 9.9,
-   "medios": 2
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -72,7 +202,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:39:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BBEROLHWN5BYXMOAWDVTKSUOKA.JPG?auth=499422347769f644e0f3fc6945e8aa3a0f12f1f932efe3715354a1ed3d5c2522&smart=true&width=3533&height=2533",
-   "calor": 5.9
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -82,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:36:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TT3LUPC4K5ERXD6REQAQQWFKEM.JPG?auth=32d998c5cc2612953ddca81be0fff3976f4888ee1daff29bd001e0d68a38e38f&smart=true&width=4498&height=2530",
-   "calor": 13.8,
+   "calor": 13.3,
    "medios": 3
   },
   {
@@ -93,7 +223,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T14:35:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G35XG74APRH3RNPJMYL3Z4QHHM.JPG?auth=f9c32969855fe6d64fb5366e641eaab580e4c1f5783f04759e63d304f90d014f&smart=true&width=640&height=360",
-   "calor": 5.8
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -103,37 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T14:34:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3TKWISUSMRBGZIH6FTZJQBJDOE.jpg?auth=f532d6466b01e410c852ed01d33f79db776ce0073095fd5bf1cd9a9d9a1f79cd",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T14:28:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Con gol de Mbappé, Francia eliminó a Paraguay y se enfrentará a Marruecos en los cuartos del Mundial",
-   "resumen": "La gran estrella de Les Bleus selló el 1-0 con una buena definición de penal ante Orlando Gill y los europeos se medirán a los africanos en la siguiente instancia",
-   "enlace": "https://www.infobae.com/deportes/2026/07/04/francia-paraguay-en-vivo-por-los-16avos-de-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T14:21:17.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QVTUJBPD6VHKJKIBV67JAJ33NY.JPG?auth=4d56e7b8fc561d15b696f5b69f7fe7aeee2d92a0efdf2ba4b66270676ce7c863&smart=true&width=5296&height=2979",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El semáforo de los entrenadores en el fútbol argentino: los ocho que ya firmaron, quiénes se fueron y la lista de los que están en duda",
-   "resumen": "Con vistas a la próxima temporada, hay varios clubes que se encuentran en busca de un nuevo director técnico",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-semaforo-de-los-entrenadores-en-el-futbol-argentino-los-ocho-que-ya-firmaron-quienes-se-fueron-y-la-lista-de-los-que-estan-en-duda/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T14:11:48.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VOSVXPXE7ZAZXCOSAZWB43CYAI.png?auth=2073975c3c02bbbb403e15754ea17759d77ab54420bcad803535bc167b82af93&smart=true&width=2752&height=1536",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -143,18 +243,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 11.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "River Plate busca dar otro golpe en el mercado de pases : inició gestiones por un goleador que disputó el Mundial 2026",
-   "resumen": "El Millonario quiere dar un salto de calidad dentro de su plantel de cara a la Copa Libertadores",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T13:14:22.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 9.2,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -165,17 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "No basta con mirar al frente",
-   "resumen": "Las Palmas llega a este parón de invierno con siete puntos menos que hace un año. Marca más pero pasa y defiende infinitamente peor que el curso pasado.",
-   "enlace": "https://as.com/futbol/segunda/no-basta-con-mirar-al-frente-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T12:55:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DELRIFVC4VGHBPSX7LI7NAGG4A.jpg?auth=b003fc83f09477a8de1df04472c9fc4e1eaaba93bd60f387a75322d8245cfb64",
-   "calor": 5
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -185,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T11:34:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TXGCAE45LJCQNGVPUBVVJBOS5I.jpg?auth=7dc4c718ac5c0c325103ab7d2e36d284d604f6a3086b7efa5e7d97cd9a56677f",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T10:11:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -205,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T09:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
-   "calor": 9.2,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -216,18 +295,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 11,
+   "calor": 10.4,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Otra oportunidad para reivindicarse",
-   "resumen": "El Baskonia visita al Estrella Roja. El morbo lo ponen Chris Duarte e Ibon Navarro, que no conectaron el año pasado en el Unicaja.",
-   "enlace": "https://as.com/baloncesto/euroliga/otra-oportunidad-para-reivindicarse-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T08:39:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +306,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 2.8
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -247,7 +316,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 2.5
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -257,7 +326,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T07:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.08-0.34-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -407,79 +476,6 @@ window.DATOS = {
    "fecha": "2026-12-22T23:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/lidom-licey-vence-al-escogido-y-se-queda-con-el-segundo-puesto-febdd2c1-focus-0.03-0.24-400-300.jpg",
    "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Las Estrellas ganan la serie regular con 30 victorias",
-   "resumen": "Las Estrellas Orientales derrotaron 7-4 a los Gigantes del Cibao en el Estadio Julián Javier y completaron un dominio absoluto de 10-0 sobre sus rivales en los enfrentamientos particulares. El triunfo…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/22/las-estrellas-ganan-la-serie-regular-con-30-victorias/3756785",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-22T23:01:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-estrellas-ganan-la-serie-regular-con-30-victorias-5014cee8-focus-0-0.2-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Martínez: “No quiero usar la expulsión de Campazzo como excusa”",
-   "resumen": "Pedro Martínez analiza la derrota de su equipo en Bolonia y destaca a Procida: “Está creciendo con nosotros”.",
-   "enlace": "https://as.com/baloncesto/euroliga/no-quiero-usar-la-expulsion-de-campazzo-como-excusa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:57:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252465_061644_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Manresa se hunde en Roma",
-   "resumen": "El Kids&Us Manresa cae en Roma, pero salva el basket average, por lo que la derrota fue algo menos dolorosa.",
-   "enlace": "https://as.com/baloncesto/el-manresa-se-hunde-en-roma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:54:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X667XB2XUNOLFAW2ZLNW7JKBKI.jpg?auth=8a6e833c5e8c89565fece9a7f2c0267b1557b9bd04d5c2e9690a1961414089ea",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Es oficial: la NBA llega a Las Vegas",
-   "resumen": "La Junta de Gobernadores de la NBA ha aprobado por unanimidad la franquicia de expansión en Las Vegas por 13.000 millones de dólares.",
-   "enlace": "https://as.com/baloncesto/es-oficial-la-nba-llega-a-las-vegas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:42:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VEL7IW2YEVEXXGUN4IDJNN4MZM.jpg?auth=b37872df8953a7be5fd5000071836b40a62ce768df33f4a4c913d14a43b1b3df",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen y resultado del Virtus - Real Madrid: Euroliga de baloncesto 2026",
-   "resumen": "El Real Madrid encaja su séptima derrota a domicilio en la pista de la Virtus, a pesar del gran partido de Procida (23 puntos).",
-   "enlace": "https://as.com/baloncesto/euroliga/virtus-real-madrid-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:31:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Al Madrid le falta arsenal",
-   "resumen": "Los blancos caen sin paliativos en Bolonia ante una Virtus en la que Mumbrú ha impreso un sello genial. Siete derrotas fuera en diez partidos al final de la primera vuelta.",
-   "enlace": "https://as.com/baloncesto/euroliga/al-madrid-le-falta-arsenal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:22:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen y resultado del Asvel - Barcelona: Euroliga 2026-27",
-   "resumen": "El flamante fichaje muestra su fortaleza con un partidazo que permite a los azulgranas cortar la mala racha en la Euroliga. El Asvel llegó a ganar de 16.",
-   "enlace": "https://as.com/baloncesto/asvel-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T22:08:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
-   "calor": 5.5,
    "medios": 2
   },
   {

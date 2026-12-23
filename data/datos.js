@@ -1,16 +1,36 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-23T09:59:58.135Z",
+ "actualizado": "2026-12-23T10:57:47.963Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Rodrigo De Paul subió nuevas fotos de su casamiento con Tini Stoessel: de su preparación para la boda a la reunión de amigos con Messi",
+   "resumen": "El mediocampista argentino compartió postales de la ceremonia celebrada el 19 de diciembre en Exaltación de la Cruz",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/rodrigo-de-paul-subio-nuevas-fotos-de-su-casamiento-con-tini-stoessel-de-su-preparacion-para-la-boda-a-la-reunion-de-amigos-con-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T10:53:38.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/EQZG2XJVYJFNTG4BLEM6FQVKU4.jpg?auth=f43de0bad1ae74605a3926c69fda90a9abaf76901030403b6db1c1da20781dd4&smart=true&width=1920&height=1080",
+   "calor": 7.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
    "fuente": "AS",
-   "fecha": "2026-12-23T09:56:13.000Z",
+   "fecha": "2026-12-23T10:51:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A3XNTD27AJESTMXZVSQ2G4OBOA.jpg?auth=5b6949969dbcb13916a2841fa2b283389a379ee1df5b3557ae6527a3d42c9eed",
-   "calor": 7.5
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Un jugador del Manresa denuncia un abuso sexual en el Aeropuerto de El Prat",
+   "resumen": "Diego Ocampo ha confirmado públicamente que en uno de los últimos desplazamientos un jugador fue atacado en un baño público y lo denunció ante la Policía Nacional.",
+   "enlace": "https://as.com/baloncesto/acb/un-jugador-del-manresa-denuncia-un-abuso-sexual-en-el-aeropuerto-de-el-prat-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T10:11:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHL2K7OM3FKOREX5DW6RDC4XM4.jpg?auth=98ea0d3d26251ef2d411a73acfcdbf745f494dfd3167f8dabe2fbb20da62a716",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T09:29:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252518_092546_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -29,8 +49,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/sorpresas-en-el-vestuario-cule-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-23T09:24:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OIQVW225GNFTJKMUW5PDQVBSQ4.JPG?auth=4c7278d4180e9c5386e7c4ce7bc0adce15562303d155d9c48ac2dcb86e9d4bb5",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252541_100158_still.0000001.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L2QOI2FNQRKR7PRL2JR7VQSVSA.jpg?auth=fe2ed5ee3d9d7bbb17b5366d1d4d85a19d3fa0aee9332f0fd7d03cd71fc9e735",
-   "calor": 15,
+   "calor": 14.5,
    "medios": 3
   },
   {
@@ -51,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJWNPMKQD5FEBCFSO2MTI4UMQQ.jpg?auth=c82177c47bf1b43ad130f572235cb65f57c0dfe70697ea421ccde47bc20fb355",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -71,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T08:05:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IPZMSTK4MVB2FK2G52BBZOC6OY.jpg?auth=a116cfca5ae332e236d54220a76447981a8aedb094bfa183eba93479e70c209e",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T07:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WPZGWHIKGVPUTHZL3MJ42GF22Q.jpg?auth=a867b19df5434731a7e38236e495f4a973f8804a4e104173ff942bd2b5904eda",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -91,7 +111,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T06:17:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JKGJ5WUVERFGVBP3VUC2YJON4M.png?auth=4f916c2967560f6f65d32cf330eb4a9abfe5d9c8db146ad5ca6b12c42a607dbe&smart=true&width=2752&height=1536",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -101,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T06:11:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2C55ANBFTBJVNMWT6IUZ6POBYY.jpg?auth=dc0413ca1e1d95aeb8f0d1950965436045a8433083c7cde68fee85b50e6733e8",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T05:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3EEZHES35VMWBPUTMX56H2CNIQ.jpg?auth=06d84e84739754309a62065364d8962493a0c7ab9ff37f80147a04fb06a230f2",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -121,7 +141,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "beisbol",
@@ -131,7 +151,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -141,7 +161,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -152,7 +172,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:36:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b4197dbf4d.jpeg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -163,7 +183,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:35:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -174,7 +194,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:16:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -184,7 +204,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T03:08:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZA36GA6ZMRAYXOUIKG5JASKNY4.JPG?auth=3aa27ecbbba566b0ffb00b3b99f20bd2e08bee3892a44c407e4fb1f2bea5ebaf&smart=true&width=2990&height=1682",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -194,7 +214,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T03:00:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b393bea14f.jpeg",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -205,7 +225,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:32:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6af11fa63344b.r_d.57-308-0.jpeg",
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -216,7 +236,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T02:03:23.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2b2bbb5a1c6.jpeg",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 3
   },
   {
@@ -227,7 +247,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:31:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/17/marcell-ozuna-la-saca-dos-veces-empatan-en-cuarto-con-las-aguilas-0e868a79-focus-0.03-0.42-400-300.jpg",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -238,7 +258,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/--toros-apalean-12-3-al-escogido-y-mantienen-un-ligero-aliento-f1c1ce51-focus-0.03-0.38-400-300.jpg",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -249,7 +269,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/borg-80d8c42d-focus-0.11-0.52-400-300.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -259,7 +279,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T00:09:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2021/10/07/6431fa990c55a.jpeg",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 3
   },
   {
@@ -270,7 +290,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T00:05:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6VJYDQNRPJHU5HMCATL3JMESVM.jpg?auth=68bbb81a22e5fcda43c46d96d3ec1e8c02f7b619d4aac8df85fcfcd3c248c8f7&smart=true&width=653&height=421",
-   "calor": 6.5,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -281,7 +301,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/lidom-licey-vence-al-escogido-y-se-queda-con-el-segundo-puesto-febdd2c1-focus-0.03-0.24-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -292,7 +312,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T23:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-estrellas-ganan-la-serie-regular-con-30-victorias-5014cee8-focus-0-0.2-400-300.jpg",
-   "calor": 8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -303,7 +323,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:57:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252465_061644_still.0000001.jpg",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +333,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:54:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X667XB2XUNOLFAW2ZLNW7JKBKI.jpg?auth=8a6e833c5e8c89565fece9a7f2c0267b1557b9bd04d5c2e9690a1961414089ea",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -323,7 +343,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:53:33.000Z",
    "imagen": null,
-   "calor": 0.4
+   "calor": 0
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Es oficial: la NBA llega a Las Vegas",
+   "resumen": "La Junta de Gobernadores de la NBA ha aprobado por unanimidad la franquicia de expansión en Las Vegas por 13.000 millones de dólares.",
+   "enlace": "https://as.com/baloncesto/es-oficial-la-nba-llega-a-las-vegas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-22T22:42:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VEL7IW2YEVEXXGUN4IDJNN4MZM.jpg?auth=b37872df8953a7be5fd5000071836b40a62ce768df33f4a4c913d14a43b1b3df",
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -333,7 +363,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-22T22:38:28.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/22/6b2afbbf7f9ab.jpeg",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -343,7 +373,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:31:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MR333Y4GBVD6XHKNSC2Z4C2QLQ.jpg?auth=286515546183d1b260d3a66deae9b59443bf41278a8c3f66697a7b62a910f99d",
-   "calor": 9.8,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -354,7 +384,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-22T22:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/toros-cierran-la-temporada-con-triunfo-5-1-sobre-las-aguilas-3b1b76b4-focus-min0.23-0.35-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -365,7 +395,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:22:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -375,7 +405,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:17:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GAFD6X2PBBPTZEKHJZ2YIO2D2I.jpg?auth=dcc370086e2a6548624dd25426f9d072681a618e95fa965abc65a2b586116f5c",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -385,7 +415,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-22T22:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPQYWTBHHVEU7IRSZGO2QS2UX4.png?auth=a5c382b1057e114100bcc0c25c4e70f9e7de81f5111330ab4f8cd9a1088a60e0",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -420,26 +450,6 @@ window.DATOS = {
    "medios": 3
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Murcia jugará la repesca",
-   "resumen": "El UCAM pierde un partido intrascendente frente al Varese y jugará la repesca ante el Antwerp belga.",
-   "enlace": "https://as.com/baloncesto/el-murcia-jugara-la-repesca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T21:58:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6HRYWPBR4ZAHFFBUM4V5S4DGJM.png?auth=3189d51ae1c8d5c7b8055e79e4b3ba2822393dbb36d00ca6d70af0916d4d3edb",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sekulic: “Lo más importante es ganar”",
-   "resumen": "El entrenador del Barça valora la victoria de su equipo ante el Asvel, un resultado que permite a los azulgranas cortar una racha negativa histórica.",
-   "enlace": "https://as.com/baloncesto/sekulic-lo-mas-importante-es-ganar-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T21:47:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BFRNXCFNARMZDO3WIS5JJENSY4.jpg?auth=98f7c980c7bfe4ff5de9a8fb0e9c6d199aa934bbe7888cc780b2774f88066a74",
-   "calor": 1.5
-  },
-  {
    "deporte": "futbol",
    "titulo": "Comisión de Selecciones FDF presentó logros de gestión durante 2026",
    "resumen": "Estos han permitido elevar la reputación de la Selección Dominicana de Fútbol a nivel internacional en que muchos países se han interesado por jugar contra el país",
@@ -457,16 +467,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-22T20:59:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CUFFE4UQYVFTXHVJVY2VJAKOZE.jpg?auth=d61611e9839e6469450d960c6247d87dfe6fa3e9b0f8390351e759909382ac8a&smart=true&width=1000&height=750",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El misterioso mensaje detrás de la foto de Lamine Yamal con la camiseta de Boca Juniors",
-   "resumen": "El delantero del Barcelona causó furor al publicar en sus redes sociales una foto con la casaca del Xeneize",
-   "enlace": "https://www.infobae.com/deportes/2026/12/22/el-misterioso-mensaje-detras-de-la-foto-de-lamine-yamal-con-la-camiseta-de-boca-juniors/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-22T20:08:18.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RMMNOIN7WZHOBLQ5OFHOAZAZYQ.jpg?auth=bb2dcbe12a56be85c0e7ddb7ec21df0647edd5c4d2814b0807fa179fc434c5e0&smart=true&width=1917&height=1078",
    "calor": 1.5
   },
   {

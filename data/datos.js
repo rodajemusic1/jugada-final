@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T15:05:26.102Z",
+ "actualizado": "2026-12-24T15:58:32.705Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,49 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
    "fuente": "AS",
-   "fecha": "2026-12-24T15:00:00.000Z",
+   "fecha": "2026-12-24T15:49:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251552_102153_still.0000001.jpg",
-   "calor": 7.5
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mbappé va a por Cristiano",
+   "resumen": "El francés promedia acabar el curso por encima del gol por partido, algo que no ha logrado nunca. El portugués hizo 450 goles en 438 duelos de blanco.",
+   "enlace": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T15:39:37.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261209/1247860_221715_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pau Torres se reivindica",
+   "resumen": "El internacional español firmó una actuación impecable ante el Chelsea. Sin hacer demasiado ruido, vuelve a ser una pieza fundamental en los planes de Unai Emery y uno de los pilares del Aston Villa…",
+   "enlace": "https://as.com/futbol/internacional/pau-torres-se-reivindica-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T15:39:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJSLS2BRDNBHLCXX3MMTCI32WI.jpg?auth=12f2d7d8dd243305b9dba366c1fcef16ad798ee3348d0c47de38637bda2186d9",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Asobal contesta al CSD: “Su actuación es preocupante”",
+   "resumen": "La liga profesional de balonmano ha emitido un comunicado sobre la carta firmada por el presidente Rodríguez Uribes el pasado lunes y que reveló AS.",
+   "enlace": "https://as.com/masdeporte/la-asobal-contesta-al-csd-su-actuacion-es-preocupante-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T15:09:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DO7EKIFUIHN63Q652D73SVKB4.jpg?auth=42aa6415d9b8b29876117a7cafa870354278bd6a78307fcf697e7349e49f1a03",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Maternidad y fútbol de élite: “No puede ser una barrera”",
+   "resumen": "La adopción de técnicas de preservación de la fertilidad, el apoyo económico y las nuevas normas de protección buscan ampliar las posibilidades.",
+   "enlace": "https://as.com/futbol/internacional/maternidad-y-futbol-de-elite-no-puede-ser-una-barrera-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T15:07:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/APWTKNVP7NPINI4WIDHNCDPGJQ.jpg?auth=eec88e8863cdfed4a7791d8d6359b3f7adeb6236317e4a08c9660b4b95d9e023",
+   "calor": 7.1
   },
   {
    "deporte": "boxeo",
@@ -20,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T14:43:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K75OZZNI6JGPVDGUUH7PGXUCZQ.png?auth=d8c4f1d8688aa3961870cd1c43c6329dc7de5f29916ff93f2fc0a7e54615f5da&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:17:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1253040_140641_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -40,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:10:05.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 11,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -51,7 +91,47 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T14:07:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2F54WWMKHJGC7EDO5SG3JKDHWE.jpg?auth=6beca9d595df5ddda0564e107054982a9f6edc9ccee525362c8dd8ece0c02d1b&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así fue la muerte de Maradona: homicidio simple",
+   "resumen": "La agencia EFE ha tenido acceso al fallo de 256 páginas que relata lo sucedido los días previos al fallecimiento.",
+   "enlace": "https://as.com/futbol/internacional/asi-fue-la-muerte-de-maradona-homicidio-simole-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T14:04:16.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252337_163030_still.0000001.jpg",
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Nosotros tampoco le echamos una gran mano a Luis Enrique”",
+   "resumen": "Francesco Totti habló sobre la experiencia del entrenador español el banquillo de la Roma y sobre lo que no funcionó al frente del equipo giallorosso.",
+   "enlace": "https://as.com/futbol/internacional/nosotros-tampoco-le-echamos-una-gran-mano-a-luis-enrique-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T14:04:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWEJH7GI45LCLKTAUZLCZCTGC4.jpg?auth=5cd56f4b17dd7dd71911a3944f4193778c3a1511e7f3d81a84c19007d3c6f7c6",
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las Palmas, entre la represalia y la billetera",
+   "resumen": "Ramírez afirma que las personas abonadas que retiraron su entrada para el derbi tendrán preferencia en Maspalomas. “Lo que necesito es facturar”, dice.",
+   "enlace": "https://as.com/futbol/segunda/las-palmas-entre-la-represalia-y-la-billetera-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T13:30:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z6Y3QPJASNGDBGWN2KDZLMCMLM.jpg?auth=e3b870de6f07a1af1432fdd28fa1dcd95a5a64ea0bcbf0e79800bb2c060c5f6b",
+   "calor": 6.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Muchos nombres, poco fútbol: el drama del Cádiz en cifras",
+   "resumen": "El equipo amarillo es el que más jugadores diferentes ha utilizado en lo que va de temporada (32) y es el que menos reparte sus minutos entre los suplentes.",
+   "enlace": "https://as.com/futbol/segunda/muchos-nombres-poco-futbol-el-drama-del-cadiz-en-cifras-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T13:16:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXHK3PJV7VA4FF4RFWEW34BLEQ.JPG?auth=a077b896de166959d80bd53cf487378bb61cb802ad8a06967c0e99d7b9f7e574",
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:04:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -71,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:02:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250521_065546_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -81,7 +161,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:59:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/LICZ7M6D6FELHPVUUZTY32PCM4.jpg?auth=5753619dad3de804076f264ed82fdcfc95c93131b129c937a2893b250484a246&smart=true&width=1080&height=608",
-   "calor": 10.4,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -92,7 +172,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:32:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +182,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:31:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZS7YEMFZRRG57KD2LLGYSJVWZQ.png?auth=baba3a51d22f1e3cb41dd73de682a5f979145e7411d80ddfb74ce72a49b91e09&smart=true&width=2752&height=1536",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -112,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T12:15:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -122,27 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T12:04:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XRBCZCEWR5POTKIFJ4LD6MADFA.jpg?auth=bb856d308c5485b0d8d4044b7917a86b1f2ad793d3741eb7cb1eab6bc6bf42f7",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El fútbol tiene trabajo en Estados Unidos",
-   "resumen": "Un informe de Yahoo Sports Biz revela que en el país norteamericano la Super Bowl tuvo el doble de audiencia que la final del Mundial entre España y Argentina.",
-   "enlace": "https://as.com/futbol/internacional/el-futbol-tiene-trabajo-en-estados-unidos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T11:55:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DS7YTOW3AZNHVOQ3JFBBKYHUGA.jpg?auth=69fac7c2ca268127ec411fd1d9db06c5fc35185d5d02dbf65ca64db657f976b2",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Flamengo ultima una generación de oro",
-   "resumen": "El equipo carioca celebra el nivel de su categoría Sub-16, de la que esperan sacar partido muy pronto a nivel profesional.",
-   "enlace": "https://as.com/futbol/internacional/flamengo-ultima-una-generacion-de-oro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T11:50:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UKL6Q4MK3JFAXP3LUV2AY7XHZA.jpg?auth=8a8c0073febebf590fda56556bb56c13353e82ee43feb78d5443b15c2949d310",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -152,67 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T11:44:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A7XDPK33H5HC7OR6D4LVYFVFEI.jpg?auth=259b36153496f37da95de3bd60ff6fd28090574d2742d4d35ca64628bbfec233&smart=true&width=1920&height=1080",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las remontadas y arrasar con 10 no sólo es por Juanito y suerte",
-   "resumen": "El estrés ya se entrena con un método que modula la carga cognitiva, emocional y hasta afectivo-social.",
-   "enlace": "https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T11:43:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UDXBWNJLWBHQLBKHQUJBKGEA4U.jpg?auth=d835eb4257db8b655e6cf09f3c470ef2ab853157d80223a7ff4a20c473aadc81",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Atlético felicita la Navidad",
-   "resumen": "Enrique Cerezo encabeza el tradicional brindis festivo junto a los capitanes y capitanas del equipo rojiblanco y los técnicos Simeone y David González.",
-   "enlace": "https://as.com/futbol/primera/el-atletico-felicita-la-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T11:42:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FMRHSAGY6JA3ZPBTDOYHMTSCNA.jpg?auth=d731f4b43c89564d832f56691e7c3aebbe52085a2ece4523690170c300c2960e",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Garnacho, juguete roto",
-   "resumen": "El futbolista hispano-argentino no encuentra un punto estable en su carrera. Su paso por el Aston Villa, en entredicho, parece tener el fin cada vez más cerca.",
-   "enlace": "https://as.com/futbol/internacional/garnacho-juguete-roto-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T11:17:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260805/1201912_075652_still.0000001.jpg",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cuatro meses de rodaje para los refuerzos de agosto",
-   "resumen": "Mamadou Sarr y Héctor Fort alcanzan el parón navideño con una adaptación a ritmo desigual desde que ficharon por la Real Sociedad a finales de agosto.",
-   "enlace": "https://as.com/futbol/primera/cuatro-meses-de-rodaje-para-los-refuerzos-de-agosto-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:43:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZQPMVUPMMFM7TGVLMEKTS5GXWM.jpg?auth=95a60eb6d5372cb8197f9bc54a9a59ace477462608e26fc5c696ce91022ddbc9",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Debate abierto en la portería del Málaga",
-   "resumen": "Alfonso Herrero, entre los errores que le condenan y las paradas que le reivindican. Carlos López espera su oportunidad.",
-   "enlace": "https://as.com/futbol/debate-abierto-en-la-porteria-del-malaga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:36:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S7JQ2T3JJZEZLNUP2TMOI5CMQ4.jpg?auth=6e0761e8358dcd7b717934cf187fc82e0071910f4257f8f5693c201b57da9639",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Getafe necesita recuperar sus bandas",
-   "resumen": "El equipo que más jugaba por fuera en LaLiga cuando eliminó al Ajax en 2020 sigue colgando centros, pero ha perdido a los hombres que daban sentido a sus costados.",
-   "enlace": "https://as.com/futbol/el-getafe-necesita-recuperar-sus-bandas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:33:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NU3PGLQBCZLIVFZWTO3Y32UQ6M.jpg?auth=fddd731df8e05a2b0c4f971064d0b17ce9ec65d6664485e248eb8bcf55a41373",
-   "calor": 5.2
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:03:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:19:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:47:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:54:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 3.4
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:14:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T05:27:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -282,7 +282,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -293,7 +293,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": null,
-   "calor": 1
+   "calor": 0.5
   },
   {
    "deporte": "baloncesto",
@@ -303,7 +303,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:43:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FHHYXA2YJNBO7JKVAR2TF4HLLI.png?auth=7b1732181883c0d4a71bea4dccd0faed92c679f78ac4d7b4556bb304633926dc&smart=true&width=2752&height=1536",
-   "calor": 2.3
+   "calor": 1.9
   },
   {
    "deporte": "boxeo",
@@ -313,7 +313,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 2.3
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -323,7 +323,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -333,7 +333,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -523,7 +523,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T09:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -7782,171 +7782,171 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      27,
-      31.222221,
-      14.148149,
-      12.925926,
-      4.5185184,
-      0.5555556,
-      0.22222222,
-      59.599998474121094,
-      0.18518518
+      28,
+      31.392857,
+      14.142858,
+      12.714286,
+      4.428571,
+      0.5714286,
+      0.21428572,
+      59.846000671386726,
+      0.17857143
      ],
      [
       "Walker Kessler",
       "Lakers",
-      28,
-      32.07143,
-      12.714286,
-      11.428572,
-      2.0714285,
-      1,
-      2.25,
-      66.96399688720703,
-      0.035714287
+      29,
+      31.827587,
+      12.448276,
+      11.172414,
+      2,
+      0.9655172,
+      2.2413793,
+      67.25700378417969,
+      0.03448276
      ],
      [
       "Isaiah Hartenstein",
       "Thunder",
-      27,
-      27.074074,
-      8.407408,
-      11.111111,
-      3.4814816,
-      0.9259259,
-      0.4814815,
-      55.86600112915039,
-      0.11111111
+      28,
+      27.25,
+      8.571428,
+      11.107142,
+      3.5714285,
+      0.89285713,
+      0.53571427,
+      56.382999420166016,
+      0.14285715
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      29,
-      27.413794,
-      11.068966,
-      10.896552,
-      2.1034484,
-      0.55172414,
-      2,
-      56.652000427246094,
-      0.7586207
+      30,
+      27.533333,
+      11,
+      10.733334,
+      2.0666666,
+      0.6,
+      2.0333333,
+      56.66699981689454,
+      0.76666665
      ],
      [
       "Trae Young",
       "Wizards",
-      30,
-      34.133335,
-      17.266666,
-      2.6333334,
-      9,
-      1.1,
-      0.16666667,
-      39.45899963378906,
-      2.3333333
-     ],
-     [
-      "Josh Giddey",
-      "Bulls",
-      27,
-      28.777779,
-      10.555555,
-      6.6296296,
-      8.925926,
-      0.5185185,
-      0.5185185,
-      41.85200119018555,
-      1.1481482
+      31,
+      34.096775,
+      17.32258,
+      2.6451614,
+      8.903226,
+      1.0967742,
+      0.16129032,
+      39.11899948120117,
+      2.3225806
      ],
      [
       "Davion Mitchell",
       "Heat",
+      29,
+      35.103447,
+      15.310345,
+      2.5517242,
+      8.896552,
+      1.137931,
+      0.4827586,
+      49.551998138427734,
+      1.9655173
+     ],
+     [
+      "Josh Giddey",
+      "Bulls",
       28,
-      35.214287,
-      15.428572,
-      2.5714285,
-      8.892858,
-      1.1428572,
+      28.571428,
+      10.357142,
+      6.642857,
+      8.857142,
       0.5,
-      49.84600067138672,
-      2
+      0.5,
+      41.367000579833984,
+      1.1428572
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      25,
-      32.68,
-      13.4,
-      2.56,
-      7.56,
-      0.84,
-      0.16,
-      39.930999755859375,
-      1.92
+      26,
+      32.46154,
+      13.038462,
+      2.6538463,
+      7.6153846,
+      0.88461536,
+      0.15384616,
+      39.527000427246094,
+      1.8461539
      ],
      [
       "Dyson Daniels",
       "Hawks",
-      28,
-      32.464287,
-      9.285714,
-      8.285714,
-      5.892857,
-      2.9285715,
-      0.35714287,
-      48.707000732421875,
-      0.32142857
+      29,
+      32.41379,
+      9.034483,
+      8.206897,
+      5.8965516,
+      2.9310346,
+      0.3448276,
+      48.51100158691406,
+      0.31034482
      ],
      [
       "Matisse Thybulle",
       "Lakers",
-      28,
-      23.571428,
-      6.607143,
-      2.392857,
-      1.0714285,
-      2.2857144,
-      0.78571427,
-      44,
-      1.3928572
+      29,
+      23.275862,
+      6.37931,
+      2.4482758,
+      1.0344827,
+      2.2413793,
+      0.79310346,
+      43.70899963378906,
+      1.3448275
      ],
      [
       "Kris Dunn",
       "Nuggets",
-      27,
-      23.25926,
-      6,
-      3.7037036,
-      3.7407408,
-      1.7777778,
-      0.44444445,
-      43.97200012207031,
-      0.5925926
-     ],
-     [
-      "Devin Vassell",
-      "Spurs",
       28,
-      31.392857,
-      12.25,
-      3.75,
-      2.9642856,
-      1.7142857,
-      0.53571427,
-      42.25400161743164,
-      1.8214285
+      23.142857,
+      6.178571,
+      3.642857,
+      3.7857144,
+      1.8928572,
+      0.42857143,
+      44.89799880981445,
+      0.6785714
      ],
      [
       "Collin Murray-Boyles",
       "Raptors",
-      23,
-      24.52174,
-      11.26087,
-      5.521739,
-      2.0434783,
-      1.6956521,
-      1.3913044,
-      47.395999908447266,
-      0.5217391
+      24,
+      24.5,
+      11.375,
+      5.5416665,
+      2.125,
+      1.75,
+      1.3333334,
+      48.25899887084961,
+      0.5416667
+     ],
+     [
+      "VJ Edgecombe",
+      "76ers",
+      29,
+      34.206898,
+      13.034483,
+      5.586207,
+      4.5172415,
+      1.6896552,
+      0.41379312,
+      43.619998931884766,
+      1.5517242
      ],
      [
       "Aday Mara",
@@ -8003,67 +8003,67 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      16,
-      28,
-      28.875,
-      3.5625,
-      4.125,
-      0.75,
-      0.1875,
-      52.090999603271484,
-      4.8125
+      17,
+      28.17647,
+      29.058823,
+      3.9411764,
+      4.0588236,
+      0.8235294,
+      0.23529412,
+      50.87699890136719,
+      4.8235292
      ],
      [
       "Klay Thompson",
       "Heat",
-      28,
-      24.892857,
-      14.25,
-      1.9642857,
-      2.1785715,
-      0.53571427,
-      0.71428573,
-      41.95600128173828,
-      3.607143
-     ],
-     [
-      "Tristan da Silva",
-      "Magic",
-      26,
-      30.076923,
-      14.115385,
-      3.6538463,
-      1.5769231,
-      0.42307693,
-      0.1923077,
-      46.290000915527344,
-      3.3846154
-     ],
-     [
-      "Duncan Robinson",
-      "Pistons",
-      22,
-      30.181818,
-      15.681818,
-      2.090909,
-      2.3181818,
-      1.0909091,
-      0.18181819,
-      43.62099838256836,
-      3.3636363
+      29,
+      24.827587,
+      14.24138,
+      2,
+      2.137931,
+      0.51724136,
+      0.79310346,
+      41.69200134277344,
+      3.586207
      ],
      [
       "Lauri Markkanen",
       "Jazz",
-      14,
-      30.142857,
-      17.142857,
-      6.214286,
-      1.7857143,
-      0.64285713,
-      0.5714286,
-      39.0629997253418,
-      3.2142856
+      15,
+      30.8,
+      18,
+      6.133333,
+      1.7333333,
+      0.6666667,
+      0.6,
+      40.58000183105469,
+      3.4666667
+     ],
+     [
+      "Tristan da Silva",
+      "Magic",
+      27,
+      30.407408,
+      13.962963,
+      3.7407408,
+      1.6296296,
+      0.5555556,
+      0.18518518,
+      46.233001708984375,
+      3.3333333
+     ],
+     [
+      "Duncan Robinson",
+      "Pistons",
+      23,
+      29.826086,
+      15.347826,
+      2.0434783,
+      2.4347825,
+      1.0434783,
+      0.17391305,
+      43.599998474121094,
+      3.3043478
      ]
     ]
    },
@@ -8740,7 +8740,7 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      12.925926
+      12.714286
      ],
      [
       "Victor Wembanyama",
@@ -8757,12 +8757,12 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      9
+      8.903226
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      8.925926
+      "Davion Mitchell",
+      "Heat",
+      8.896552
      ],
      [
       "Nikola Jokic",
@@ -8779,12 +8779,12 @@ window.DATOS = {
      [
       "Dyson Daniels",
       "Hawks",
-      2.9285715
+      2.9310346
      ],
      [
       "Matisse Thybulle",
       "Lakers",
-      2.2857144
+      2.2413793
      ],
      [
       "Cooper Flagg",
@@ -8806,12 +8806,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.25
+      2.2413793
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2
+      2.0333333
      ]
     ]
    },
@@ -8823,7 +8823,7 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      4.8125
+      4.8235292
      ],
      [
       "Luka Doncic",

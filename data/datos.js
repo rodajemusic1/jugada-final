@@ -1,7 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T17:52:35.391Z",
+ "actualizado": "2026-12-24T18:59:53.142Z",
  "noticias": [
+  {
+   "deporte": "boxeo",
+   "titulo": "El impensado cruce entre Momo Benavides y Maurito Stendel tras la pelea en Párense de Manos IV: “Jamás te ninguneé”",
+   "resumen": "Tras el nocaut técnico en 45 segundos, ambos protagonistas dejaron de lado la rivalidad de la previa y se expresaron públicamente mensajes de aliento, respeto y reconocimiento mutuo en redes sociales",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/el-impensado-cruce-entre-momo-benavides-y-maurito-stendel-tras-la-pelea-en-parense-de-manos-iv-jamas-te-ningunee/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T18:29:56.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/GR3KHXGP25CEPDIBNAZOFM5OSY.png?auth=5323d6b32c75de4160a6befa8f634b4f6fdba7f29e04d370a6cbe644998d67a9&smart=true&width=1170&height=658",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Polémica por el ranking de los 100 mejores futbolistas de 2026: qué puesto ocupa Messi y los diez argentinos del listado",
+   "resumen": "The Guardian elaboró un listado con los jugadores más destacados de la temporada. Harry Kane quedó en el primer puesto",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/polemica-por-el-ranking-de-los-100-mejores-futbolistas-de-2026-que-puesto-ocupa-messi-y-los-diez-argentinos-del-listado/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T18:06:13.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KPZNLV2XO5GUVCQV2PI2VGAQNQ.png?auth=2cef0c4daaf2258fd32d099d2ee908dc47fd3a7df1419cb16c9d66d5571aec2d&smart=true&width=2752&height=1536",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Endrick no tira la toalla",
+   "resumen": "El brasileño se hace a la idea de que tiene casi imposible fichar por el Milan pero sigue queriendo salir y no pierde la esperanza hasta el último día de mercado.",
+   "enlace": "https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T17:58:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A4NJUWTPEZLLJMD6BWH4QZUSKQ.jpg?auth=bcd4d66c0d1b96276942368ba3d166813be041575d2b79a7365287c5f0cb0f2c",
+   "calor": 7
+  },
   {
    "deporte": "boxeo",
    "titulo": "Quién es el boxeador argentino que atropelló y mató a un vendedor ambulante mientras conducía alcoholizado en Brasil",
@@ -10,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T17:37:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WYV6YU62IBBH5CHRPFFWTO3FHI.jpg?auth=b9c0b5df1ebeb6b9e4c3bbe7df1e739f7d697bf19c4d168056783f9c2cafb733&smart=true&width=852&height=479",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,8 +50,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T16:39:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U7V2CL4G25FIRPPPZ7P5KFZXVY.jpg?auth=05732b19cf412ad45919cdcdf9a4e113928f8e02219299074cdce431f5d4eefe&smart=true&width=1920&height=1080",
-   "calor": 14.9,
+   "calor": 14.3,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Baja la afluencia del Heliodoro",
+   "resumen": "A lo largo del 2026 se contabilizaron 298.444 espectadores en el estadio, el registro más pobre de los últimos cuatro años. La media ha sido de 14.211 blanquiazules.",
+   "enlace": "https://as.com/futbol/segunda/baja-la-afluencia-del-heliodoro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T16:05:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6N3OJFE4WFAVPLTUZ5VX5MOVVQ.jpg?auth=b1394b2a2107b4b558efa58e468dff174a429bcacf3660278dc3a8cf39bcd6e7",
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -31,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T16:00:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251552_102153_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -41,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:39:37.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261209/1247860_221715_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -51,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:39:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJSLS2BRDNBHLCXX3MMTCI32WI.jpg?auth=12f2d7d8dd243305b9dba366c1fcef16ad798ee3348d0c47de38637bda2186d9",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -61,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:09:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DO7EKIFUIHN63Q652D73SVKB4.jpg?auth=42aa6415d9b8b29876117a7cafa870354278bd6a78307fcf697e7349e49f1a03",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -71,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:07:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/APWTKNVP7NPINI4WIDHNCDPGJQ.jpg?auth=eec88e8863cdfed4a7791d8d6359b3f7adeb6236317e4a08c9660b4b95d9e023",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "boxeo",
@@ -81,7 +121,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T14:43:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K75OZZNI6JGPVDGUUH7PGXUCZQ.png?auth=d8c4f1d8688aa3961870cd1c43c6329dc7de5f29916ff93f2fc0a7e54615f5da&smart=true&width=1920&height=1080",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -91,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:17:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1253040_140641_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -101,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:10:05.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 9.6,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -112,7 +152,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T14:07:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2F54WWMKHJGC7EDO5SG3JKDHWE.jpg?auth=6beca9d595df5ddda0564e107054982a9f6edc9ccee525362c8dd8ece0c02d1b&smart=true&width=1920&height=1080",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -122,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:04:16.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261222/1252337_163030_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -132,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:04:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWEJH7GI45LCLKTAUZLCZCTGC4.jpg?auth=5cd56f4b17dd7dd71911a3944f4193778c3a1511e7f3d81a84c19007d3c6f7c6",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -142,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:30:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z6Y3QPJASNGDBGWN2KDZLMCMLM.jpg?auth=e3b870de6f07a1af1432fdd28fa1dcd95a5a64ea0bcbf0e79800bb2c060c5f6b",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -152,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:16:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXHK3PJV7VA4FF4RFWEW34BLEQ.JPG?auth=a077b896de166959d80bd53cf487378bb61cb802ad8a06967c0e99d7b9f7e574",
-   "calor": 5.2
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -162,28 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:04:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Mundial preocupa en Génova",
-   "resumen": "“La desorganización del anterior Gobierno nos ha llevado a que, a día de hoy, la final se encamine hacia Marruecos”, afirman fuentes del PP consultadas por AS.",
-   "enlace": "https://as.com/futbol/mundial/el-mundial-preocupa-en-genova-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T13:02:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250521_065546_still.0000001.jpg",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Incertidumbre por el futuro de Franco Mastantuono en la Fiorentina: por qué Real Madrid podría decidir que cambie de club",
-   "resumen": "El atacante de la selección argentina no estaría contento con su presente y ambas instituciones hablarían para encontrar un solución",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/incertidumbre-por-el-futuro-de-franco-mastantuono-en-la-fiorentina-por-que-real-madrid-podria-decidir-que-cambie-de-club/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T12:59:07.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/LICZ7M6D6FELHPVUUZTY32PCM4.jpg?auth=5753619dad3de804076f264ed82fdcfc95c93131b129c937a2893b250484a246&smart=true&width=1080&height=608",
-   "calor": 9.1,
-   "medios": 2
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -193,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:32:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -203,17 +222,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:31:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZS7YEMFZRRG57KD2LLGYSJVWZQ.png?auth=baba3a51d22f1e3cb41dd73de682a5f979145e7411d80ddfb74ce72a49b91e09&smart=true&width=2752&height=1536",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Grandes nombres que se marcharon del Madrid en el mercado de invierno",
-   "resumen": "El mercado de invierno no suele ser época de grandes movimientos en las oficinas de Chamartín, pero la historia blanca guarda excepciones. Repasamos los nombres de los futbolistas que buscaron nuevos…",
-   "enlace": "https://as.com/futbol/fotorrelato/grandes-nombres-que-se-marcharon-del-madrid-en-el-mercado-de-invierno-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T12:15:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +232,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T11:44:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A7XDPK33H5HC7OR6D4LVYFVFEI.jpg?auth=259b36153496f37da95de3bd60ff6fd28090574d2742d4d35ca64628bbfec233&smart=true&width=1920&height=1080",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:03:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:19:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:47:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 2.5
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:54:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +282,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:14:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -436,8 +445,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T21:58:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -502,8 +511,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -513,7 +522,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",

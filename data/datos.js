@@ -1,16 +1,97 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T11:55:52.839Z",
+ "actualizado": "2026-12-24T13:13:11.798Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Facundo Campazzo se pierde el Clásico",
+   "resumen": "El Real Madrid ha comunicado que el base sufre una fractura en una costilla y queda “pendiente de evolución”. El partido ante el Barça, este domingo (21:00).",
+   "enlace": "https://as.com/baloncesto/facundo-campazzo-se-pierde-el-clasico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T13:04:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
    "fuente": "AS",
-   "fecha": "2026-12-24T11:50:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSYLNPP64ZK2TE4AITAE7JHJTE.jpg?auth=6ac298da4cbfa71075c4fc8cd618a20b93b9a07994a6f8016655f5cee80a5d0e",
-   "calor": 7.5
+   "fecha": "2026-12-24T13:00:01.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251552_102153_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Incertidumbre por el futuro de Franco Mastantuono en la Fiorentina: por qué Real Madrid podría decidir que cambie de club",
+   "resumen": "El atacante de la selección argentina no estaría contento con su presente y ambas instituciones hablarían para encontrar un solución",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/incertidumbre-por-el-futuro-de-franco-mastantuono-en-la-fiorentina-por-que-real-madrid-podria-decidir-que-cambie-de-club/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T12:59:07.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/LICZ7M6D6FELHPVUUZTY32PCM4.jpg?auth=5753619dad3de804076f264ed82fdcfc95c93131b129c937a2893b250484a246&smart=true&width=1080&height=608",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La impactante caída del argentino Leandro Bolmaro en la Euroliga: sufrió una conmoción cerebral y fue retirado en camilla",
+   "resumen": "El base cordobés se golpeó la cabeza y el cuello tras colgarse del aro en una volcada durante el partido del Olimpia Milano ante el Paris Basketball, aunque permaneció consciente en todo momento",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/la-impactante-caida-que-sufrio-leandro-bolmaro-en-la-euroliga-sufrio-una-conmocion-cerebral-y-fue-retirado-en-camilla/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T12:32:38.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Preocupación por la brutal caída del argentino Leandro Bolmaro: nuevo parte médico tras la conmoción que sufrió y las disculpas de un rival",
+   "resumen": "Olimpia Milano dio precisiones sobre la salud del jugador cordobés, quien impactó su cara y cuello contra el suelo tras una volcada en el duelo de Euroliga ante París Basketball",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/preocupacion-por-la-brutal-caida-del-argentino-leandro-bolmaro-nuevo-parte-medico-tras-la-conmocion-que-sufrio-y-las-disculpas-de-un-rival/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T12:31:54.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ZS7YEMFZRRG57KD2LLGYSJVWZQ.png?auth=baba3a51d22f1e3cb41dd73de682a5f979145e7411d80ddfb74ce72a49b91e09&smart=true&width=2752&height=1536",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Grandes nombres que se marcharon del Madrid en el mercado de invierno",
+   "resumen": "El mercado de invierno no suele ser época de grandes movimientos en las oficinas de Chamartín, pero la historia blanca guarda excepciones. Repasamos los nombres de los futbolistas que buscaron nuevos…",
+   "enlace": "https://as.com/futbol/fotorrelato/grandes-nombres-que-se-marcharon-del-madrid-en-el-mercado-de-invierno-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T12:15:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "DAZN podría cambiar de dueño",
+   "resumen": "La plataforma, liderada por Len Blavatnik, está explorando un cambio de estrategia que podría suponer la venta del negocio según Reuters.",
+   "enlace": "https://as.com/futbol/mas_futbol/dazn-podria-cambiar-de-dueno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T12:04:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XRBCZCEWR5POTKIFJ4LD6MADFA.jpg?auth=bb856d308c5485b0d8d4044b7917a86b1f2ad793d3741eb7cb1eab6bc6bf42f7",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El fútbol tiene trabajo en Estados Unidos",
+   "resumen": "Un informe de Yahoo Sports Biz revela que en el país norteamericano la Super Bowl tuvo el doble de audiencia que la final del Mundial entre España y Argentina.",
+   "enlace": "https://as.com/futbol/internacional/el-futbol-tiene-trabajo-en-estados-unidos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T11:55:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DS7YTOW3AZNHVOQ3JFBBKYHUGA.jpg?auth=69fac7c2ca268127ec411fd1d9db06c5fc35185d5d02dbf65ca64db657f976b2",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flamengo ultima una generación de oro",
+   "resumen": "El equipo carioca celebra el nivel de su categoría Sub-16, de la que esperan sacar partido muy pronto a nivel profesional.",
+   "enlace": "https://as.com/futbol/internacional/flamengo-ultima-una-generacion-de-oro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T11:50:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UKL6Q4MK3JFAXP3LUV2AY7XHZA.jpg?auth=8a8c0073febebf590fda56556bb56c13353e82ee43feb78d5443b15c2949d310",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +101,27 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T11:44:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A7XDPK33H5HC7OR6D4LVYFVFEI.jpg?auth=259b36153496f37da95de3bd60ff6fd28090574d2742d4d35ca64628bbfec233&smart=true&width=1920&height=1080",
-   "calor": 7.4
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las remontadas y arrasar con 10 no sólo es por Juanito y suerte",
+   "resumen": "El estrés ya se entrena con un método que modula la carga cognitiva, emocional y hasta afectivo-social.",
+   "enlace": "https://as.com/futbol/las-remontadas-y-arrasar-con-10-no-solo-es-por-juanito-y-suerte-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T11:43:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UDXBWNJLWBHQLBKHQUJBKGEA4U.jpg?auth=d835eb4257db8b655e6cf09f3c470ef2ab853157d80223a7ff4a20c473aadc81",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Atlético felicita la Navidad",
+   "resumen": "Enrique Cerezo encabeza el tradicional brindis festivo junto a los capitanes y capitanas del equipo rojiblanco y los técnicos Simeone y David González.",
+   "enlace": "https://as.com/futbol/primera/el-atletico-felicita-la-navidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T11:42:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FMRHSAGY6JA3ZPBTDOYHMTSCNA.jpg?auth=d731f4b43c89564d832f56691e7c3aebbe52085a2ece4523690170c300c2960e",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -29,8 +130,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/garnacho-juguete-roto-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-24T11:17:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYA5CMJJXNH73M473RPQAMTEXM.jpg?auth=d7a3b5843d3d400340d991f5e135d427509b907b11b1d282d7ad8b53471aa30a",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260805/1201912_075652_still.0000001.jpg",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -40,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:43:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZQPMVUPMMFM7TGVLMEKTS5GXWM.jpg?auth=95a60eb6d5372cb8197f9bc54a9a59ace477462608e26fc5c696ce91022ddbc9",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -50,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:36:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/S7JQ2T3JJZEZLNUP2TMOI5CMQ4.jpg?auth=6e0761e8358dcd7b717934cf187fc82e0071910f4257f8f5693c201b57da9639",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -60,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:33:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NU3PGLQBCZLIVFZWTO3Y32UQ6M.jpg?auth=fddd731df8e05a2b0c4f971064d0b17ce9ec65d6664485e248eb8bcf55a41373",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -70,18 +171,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:33:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QTEQKJ4INZBW5AS2TIRTPAM6BQ.jpeg?auth=2834dfd59870e5bc9867eda56268639c10beb5ac814980f0f854a9658e45cfd2",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
-   "titulo": "El jugador clave del Real Madrid para ganar la ’16′: lo que dice la CBS lo debe escuchar todo el madridismo",
+   "titulo": "Lo saben en el mundo entero: el jugador crucial para que el Madrid gane la 16, que todo madridista debe escuchar",
    "resumen": "Los periodistas de la CBS ensalzaron la figura de este jugador del Real Madrid y afirmaron que las posibilidades de que el club blanco gane la próxima Champions pasan por sus botas.",
    "enlace": "https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-24T10:32:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/K57F7AUH6ZC4RCLKI76OPJCT5Y.png?auth=551c6de311c61388a2de5d2eecd51ba5ee03f152c60b01dc9483d80ad2e2a1c2",
-   "calor": 18.8,
-   "medios": 4
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AUJHYHUBDNEQRCPHAO6TSAYPCE.jpg?auth=5f5d4acfc043c1ba8d45af7a385bf0e611cb3c7968dfdccbbf1eb8f0ec1309d3",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -91,27 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:26:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SRSL2VDW5LXZBXBOJL5X7LF4A.jpg?auth=5e6053c822a7c77bd3fa5d162282781950322250476f620a18f16e19e66c9049",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arteta no suelta a Mosquera",
-   "resumen": "Desde que cambió Valencia por Londres, los minutos del defensor alicantino van de más a menos. Arteta mantiene que le necesita.",
-   "enlace": "https://as.com/futbol/internacional/arteta-no-suelta-a-mosquera-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:13:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZWCHOX5KFOTVDTFPMRDHK37LU.jpg?auth=efb60018f9f5a94e0dd54f4d2f85b5b2173edbe905250795b1c6d1260e33a1a7",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Liverpool quiere a Fajardo",
-   "resumen": "El club inglés tendría al actual director deportivo del Betis como objetivo para reforzar su dirección técnica tras el mes de enero. Tiene contrato hasta el 2030.",
-   "enlace": "https://as.com/futbol/primera/el-liverpool-quiere-a-fajardo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:06:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RSCCBFGCFZOCBNI7XP37PPXDGQ.jpg?auth=9e783b27ff6986f4baef7f4b942a03f0a15cc8973d6830f6b1cf6c24e39e47ee",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -121,59 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:03:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "UEFA, FIFA y los 50.000 folios del Real Madrid sobre el Caso Negreira",
-   "resumen": "El organismo rector del fútbol europeo estudia las implicaciones del caso y una posible sanción deportiva.",
-   "enlace": "https://as.com/futbol/uefa-fifa-y-los-50000-folios-del-real-madrid-sobre-el-caso-negreira-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:00:16.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261001/1220763_155617_still.0000001.jpg",
-   "calor": 14.5,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Caso Negreira, fase clave",
-   "resumen": "El mayor escándalo de la historia reciente del fútbol español se encuentra en un momento importante. La jueza debe determinar si continúa el procedimiento o si el polémico caso acaba archivado.",
-   "enlace": "https://as.com/futbol/caso-negreira-fase-clave-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T09:58:34.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261002/1221069_103355_still.0000001.jpg",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Futuro incierto para Hamza Abdelkarim",
-   "resumen": "El delantero egipcio, con contrato hasta 2030, apenas ha tenido minutos. Una cesión podría ser una buena salida.",
-   "enlace": "https://as.com/futbol/primera/futuro-incierto-para-hamza-abdelkarim-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T09:30:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260514/1171547_134235_still.0000001.jpg",
-   "calor": 10.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
-   "resumen": "El Real Madrid felicitó a Cristiano y Al Nassr por la Supercopa y el equipo arabé les contestó.",
-   "enlace": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T09:10:34.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252862_220029_still.0000001.jpg",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El mejor Flick por Navidad",
-   "resumen": "El Barcelona ha mejorado sus registros respecto a las dos últimas temporadas justo antes del parón por las fiestas.",
-   "enlace": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T08:32:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249788_121440_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:19:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 5.7
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -193,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:47:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:54:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 5
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:14:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T05:27:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 4.3
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -233,7 +261,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": 10,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -244,17 +272,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": null,
-   "calor": 2.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Las Vegas completa el póker con la llegada de la NBA",
-   "resumen": "El dueño de ambos equipos forma parte del grupo que llevará el basquetbol de la NBA a Las Vegas en la temporada 2029-30.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17673114/las-vegas-nba-mark-davis-raiders-aces-expansion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T04:44:22.000Z",
-   "imagen": null,
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -264,8 +282,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:43:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FHHYXA2YJNBO7JKVAR2TF4HLLI.png?auth=7b1732181883c0d4a71bea4dccd0faed92c679f78ac4d7b4556bb304633926dc&smart=true&width=2752&height=1536",
-   "calor": 7.9,
-   "medios": 2
+   "calor": 3.2
   },
   {
    "deporte": "boxeo",
@@ -275,19 +292,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 7.9,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Manfred, en carta al Congreso, afirma que MLB pierde dinero",
-   "resumen": "Rob Manfred envió al Congreso una carta de 25 páginas y sostiene que la MLB ha operado con pérdidas las siete campañas más recientes.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17672283/mlb-manfred-carta-congreso-perdidas-dinero-siete-anos",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T04:33:43.000Z",
-   "imagen": null,
-   "calor": 10.3,
-   "medios": 3
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -297,8 +302,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": 9.5,
-   "medios": 2
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -308,7 +312,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -318,7 +322,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:44:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 8.4,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -329,7 +333,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 2.3
+   "calor": 1.7
   },
   {
    "deporte": "beisbol",
@@ -339,7 +343,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:26:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.3
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -349,7 +353,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T00:55:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L4KANO7IBNH67LEL56DG2SOTSE.JPG?auth=5f66beb1b59cbeec305660879d9180ba1ccdd247bec4a8b3acdc70efcefdf8fd",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -359,18 +363,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/wily-peralta-va-por-el-carril-de-adentro-para-el-pitcher-del-ano-50951bc3-focus-0.15-0.45-400-300.jpg",
-   "calor": 5.7,
+   "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "¿El dúo más temible de la NBA? Podrían ser Wemby y el tablero",
-   "resumen": "La superestrella de San Antonio, 2.24 metros (7 pies, 4 pulgadas) de estatura, ha encontrado una nueva forma de atormentar a las defensas de la NBA.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17667745/nba-wembanyama-spurs-alley-oop-tablero",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T00:11:24.000Z",
-   "imagen": null,
-   "calor": 0.1
   },
   {
    "deporte": "beisbol",
@@ -391,16 +385,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T23:56:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/09/karl-anthony-towns-decidimos-hacer-algo-diferente-y-no-nos-funciono-b9dde1c4-focus-min0.15-0.64-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La impactante caída del argentino Leandro Bolmaro en la Euroliga: sufrió una conmoción cerebral y fue retirado en camilla",
-   "resumen": "El base cordobés se golpeó la cabeza y el cuello tras colgarse del aro en una volcada durante el partido del Olimpia Milano ante el Paris Basketball, aunque permaneció consciente en todo momento",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/la-impactante-caida-que-sufrio-leandro-bolmaro-en-la-euroliga-sufrio-una-conmocion-cerebral-y-fue-retirado-en-camilla/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T23:02:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
    "calor": 1.5
   },
   {
@@ -432,8 +416,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T21:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/afp20261223e3bp98gv1midresfblkuwksasupercupahlinassrpodium-837a9e2a-focus-0.05-0.61-400-300.jpg",
-   "calor": 17.5,
-   "medios": 5
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -454,18 +438,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T19:22:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UROY2VM3YFDAHEOF2I7Z53GJVU.JPG?auth=b64ebdc3e2cc9982143ba8acc36403bfcf0d2416b31ea6f8deb58a0d3290ae09&smart=true&width=3310&height=1862",
-   "calor": 17.5,
-   "medios": 5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
-   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T19:22:01.000Z",
-   "imagen": null,
-   "calor": 0
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -475,8 +449,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T18:33:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -486,8 +460,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T17:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/grandes-ligas-dice-al-congreso-que-pierde-dinero-desde-el-covid-19-ed2fd9ad-focus-0-0-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -513,17 +487,6 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
-   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
-   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T14:03:58.000Z",
-   "imagen": null,
-   "calor": 4,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
    "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
    "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
    "enlace": "https://as.com/masdeporte/polideportivo/invictus-million-dollar-baby-la-herencia-de-clint-eastwood-en-el-deporte-f202612-n/",
@@ -531,6 +494,17 @@ window.DATOS = {
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
    "calor": 1.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Ronny Simón y Wily Peralta lideran el draft de reingreso de Lidom",
+   "resumen": "Los Toros del Este y los Gigantes del Cibao quedaron fuera de la lucha por el campeonato , pero varios de sus peloteros podrían terminar disputando el título de la temporada 2026-2027 con otro…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/ronny-simon-y-wily-peralta-lideran-el-draft-de-reingreso-de-lidom/3757054",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T09:15:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -7320,15 +7294,15 @@ window.DATOS = {
      [
       "Giannis Antetokounmpo",
       "Heat",
-      27,
-      32.185184,
-      27.407408,
-      12.740741,
-      5.3333335,
-      1,
-      1.3703704,
-      59.874000549316406,
-      0.5185185
+      28,
+      31.964285,
+      27.428572,
+      12.607142,
+      5.25,
+      1.0357143,
+      1.3571428,
+      60.12099838256836,
+      0.5714286
      ],
      [
       "Cooper Flagg",
@@ -7346,15 +7320,15 @@ window.DATOS = {
      [
       "Devin Booker",
       "Suns",
-      29,
-      35.275864,
-      26.51724,
-      3.0689654,
-      5.1034484,
-      1.0344827,
-      0.20689656,
-      45.32400131225586,
-      2.1724138
+      30,
+      35.033333,
+      26.5,
+      3.0333333,
+      4.9666667,
+      1.0333333,
+      0.2,
+      44.96500015258789,
+      2.1666667
      ],
      [
       "Jamal Murray",
@@ -7398,15 +7372,15 @@ window.DATOS = {
      [
       "Donovan Mitchell",
       "Cavaliers",
-      29,
-      34.068966,
-      25.103449,
-      4.3103447,
-      5.206897,
-      1.5517242,
-      0.37931034,
-      48.42900085449219,
-      2.6206896
+      30,
+      34.1,
+      24.966667,
+      4.233333,
+      5.233333,
+      1.6333333,
+      0.36666667,
+      48.74100112915039,
+      2.6
      ],
      [
       "Franz Wagner",
@@ -7463,15 +7437,15 @@ window.DATOS = {
      [
       "Nikola Jokic",
       "Nuggets",
-      27,
-      36.11111,
-      23.62963,
-      10.111111,
-      8.851851,
-      1.5185186,
-      0.7407407,
-      52.92800140380859,
-      1.2962962
+      28,
+      35.92857,
+      23.285715,
+      9.964286,
+      8.892858,
+      1.5,
+      0.75,
+      52.86600112915038,
+      1.3214285
      ],
      [
       "Deni Avdija",
@@ -7515,54 +7489,54 @@ window.DATOS = {
      [
       "Julius Randle",
       "Nets",
-      29,
-      33.793102,
-      22.206896,
-      6.3448277,
-      4.3103447,
-      0.9655172,
-      0.10344828,
-      48.35200119018555,
-      1.7586207
+      30,
+      33.966667,
+      22.1,
+      6.6,
+      4.3333335,
+      0.96666664,
+      0.1,
+      48.19499969482422,
+      1.7
      ],
      [
       "Pascal Siakam",
       "Pacers",
-      28,
-      31.642857,
-      22,
-      5.285714,
-      3.392857,
-      0.78571427,
-      0.32142857,
-      50,
-      1.8571428
+      29,
+      31.413794,
+      21.931034,
+      5.37931,
+      3.310345,
+      0.79310346,
+      0.3448276,
+      50.10499954223633,
+      1.8275862
      ],
      [
       "Kevin Durant",
       "Rockets",
-      29,
-      33.206898,
-      21.448277,
-      4.7586207,
-      3.8275862,
-      0.5862069,
-      0.7241379,
-      51.37200164794922,
-      1.5862069
+      30,
+      33.1,
+      21.6,
+      4.8,
+      3.8,
+      0.6,
+      0.7,
+      51.319000244140625,
+      1.6333333
      ],
      [
       "Karl-Anthony Towns",
       "Knicks",
-      27,
-      32.851852,
-      21.333334,
-      13.407408,
-      4.111111,
-      0.7777778,
-      0.8148148,
-      55.37599945068359,
-      1.8148148
+      28,
+      33.07143,
+      21.357143,
+      13.464286,
+      4.071429,
+      0.8214286,
+      0.85714287,
+      55.58399963378906,
+      1.75
      ],
      [
       "Tyler Herro",
@@ -7630,6 +7604,19 @@ window.DATOS = {
       1.0344827
      ],
      [
+      "Zach LaVine",
+      "Kings",
+      22,
+      31.818182,
+      19.727272,
+      3.6363637,
+      2.5,
+      1.0454545,
+      0.54545456,
+      49.66699981689453,
+      2.7727273
+     ],
+     [
       "Jalen Johnson",
       "Hawks",
       21,
@@ -7667,19 +7654,6 @@ window.DATOS = {
       0.18518518,
       46.81399917602539,
       2.3333333
-     ],
-     [
-      "Zach LaVine",
-      "Kings",
-      21,
-      31.809525,
-      19.47619,
-      3.7142856,
-      2.4761906,
-      1,
-      0.5714286,
-      49.821998596191406,
-      2.7619047
      ],
      [
       "LaMelo Ball",
@@ -7721,6 +7695,19 @@ window.DATOS = {
       1.0833334
      ],
      [
+      "James Harden",
+      "Cavaliers",
+      29,
+      33.896553,
+      19.241379,
+      4.4827585,
+      6.724138,
+      0.8965517,
+      0.4827586,
+      42.0629997253418,
+      2.9310346
+     ],
+     [
       "Desmond Bane",
       "Magic",
       27,
@@ -7734,17 +7721,17 @@ window.DATOS = {
       4.296296
      ],
      [
-      "James Harden",
-      "Cavaliers",
-      28,
-      33.82143,
+      "Paul George",
+      "Celtics",
+      24,
+      30.5,
       19,
-      4.571429,
-      6.571429,
-      0.89285713,
-      0.4642857,
-      41.597999572753906,
-      2.857143
+      4.8333335,
+      3.6666667,
+      1.9166666,
+      0.25,
+      44.35499954223633,
+      3.125
      ],
      [
       "Brandon Miller",
@@ -7758,19 +7745,6 @@ window.DATOS = {
       0.65384614,
       36.72999954223633,
       2.5769231
-     ],
-     [
-      "Paul George",
-      "Celtics",
-      23,
-      29.956522,
-      18.913044,
-      4.9130435,
-      3.7826087,
-      1.9130435,
-      0.26086956,
-      44.856998443603516,
-      3.1304348
      ],
      [
       "Coby White",
@@ -8728,7 +8702,7 @@ window.DATOS = {
      [
       "Karl-Anthony Towns",
       "Knicks",
-      13.407408
+      13.464286
      ],
      [
       "Domantas Sabonis",
@@ -8738,7 +8712,7 @@ window.DATOS = {
      [
       "Giannis Antetokounmpo",
       "Heat",
-      12.740741
+      12.607142
      ]
     ]
    },
@@ -8758,8 +8732,8 @@ window.DATOS = {
       8.925926
      ],
      [
-      "Davion Mitchell",
-      "Heat",
+      "Nikola Jokic",
+      "Nuggets",
       8.892858
      ]
     ]

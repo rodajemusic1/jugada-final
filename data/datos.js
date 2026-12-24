@@ -1,7 +1,107 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T07:23:25.869Z",
+ "actualizado": "2026-12-24T09:02:22.931Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T09:00:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SRSL2VDW5LXZBXBOJL5X7LF4A.jpg?auth=5e6053c822a7c77bd3fa5d162282781950322250476f620a18f16e19e66c9049",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El mejor Flick por Navidad",
+   "resumen": "El Barcelona ha mejorado sus registros respecto a las dos últimas temporadas justo antes del parón por las fiestas.",
+   "enlace": "https://as.com/futbol/primera/el-mejor-flick-por-navidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T08:32:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249788_121440_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina: apunta a ser una superestrella",
+   "resumen": "El jugador español completó su mejor partido en la NBA con 25 puntos, 7 rebotes, 7 asistencias y 3 tapones.",
+   "enlace": "https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T08:19:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ejuke sigue esperando la llamada del Sevilla",
+   "resumen": "El agente del nigeriano afirma que el jugador es feliz en Nervión pero que aún no ha habido contactos para renovar un contrato que acaba el 30 de junio",
+   "enlace": "https://as.com/futbol/ejuke-sigue-esperando-la-llamada-del-sevilla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T08:03:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VR5YMBZLTBGEXKPCLYZJYRWJTQ.jpeg?auth=4abbc81a0e223a8e68801ea3b0049dbacee5b02a79f0601038fb9a2bfbd0aac5",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baba Miller ve el cielo abierto",
+   "resumen": "El español es titular en los Clippers por segunda vez en los últimos tres partidos. Los angelinos derrotan a los Warriors.",
+   "enlace": "https://as.com/baloncesto/nba/baba-miller-ve-el-cielo-abierto-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T07:47:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WJAQCL2KN5MHFD2DDVALCXNLOQ.jpg?auth=a85423f359d3488c29b0421c7b71f1c4903d77570530b2a94e8000fb64bc0125",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gustavo Varela, batalla total... y veloz",
+   "resumen": "El delantero suma 15 goles y el Monza quiere que, si lo vende ahora, se quede cedido hasta final de temporada. El Atlético pelea por ser el más rápido entre los múltiples pretendientes.",
+   "enlace": "https://as.com/futbol/primera/gustavo-varela-batalla-total-y-veloz-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T07:45:23.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249908_162548_still.0000001.jpg",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ceballos y Fornals, cuestión de necesidad",
+   "resumen": "El Betis añora a sus principales creadores de juego mientras Isco muestra síntomas de cansancio. Los plazos de sus lesiones, en el aire.",
+   "enlace": "https://as.com/futbol/primera/ceballos-y-fornals-cuestion-de-necesidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T07:35:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SRN5YFF6JBP53EAFUIF7GNNFOU.jpg?auth=b0ae6c43bdd8cd8e648cd0fad64988491ed38fb2ccee1ddcda8697a735634a57",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Hay caso Mastantuono",
+   "resumen": "Según aseguran desde Italia, el jugador se quejó a la Fiorentina por su situación en el equipo.",
+   "enlace": "https://as.com/futbol/internacional/hay-caso-mastantuono-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T07:30:03.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261109/1235593_102524_still.0000001.jpg",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ansu, sí pero no",
+   "resumen": "A pesar de la gran temporada que hizo, el delantero español sigue sufriendo por las lesiones. Está previsto que regrese en enero a la disciplina del Mónaco-",
+   "enlace": "https://as.com/futbol/internacional/ansu-si-pero-no-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T07:22:04.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260518/1172751_083820_still.0000001.jpg",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El fútbol invisible: la fiebre por el dato que todos quieren",
+   "resumen": "Cuantificar el juego sin balón, medir la creación de espacios o detectar futbolistas infravalorados. La revolución del ‘tracking’ y la inteligencia artificial está cambiando la forma de analizar…",
+   "enlace": "https://as.com/futbol/primera/el-futbol-invisible-la-fiebre-por-el-dato-que-todos-quieren-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T07:18:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LF47ZAKUM5KDDK3UEJTVJJ5H6M.jpg?auth=2c8ecc735e582cf8cf07f47a68723436e480e6882b02ab9d8f8e4b3479314450",
+   "calor": 6.6
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Los Sixers se despeñan",
@@ -10,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:54:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 7.3
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -19,8 +119,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/pesadilla-antes-de-navidad-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-24T06:14:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R3ATS4QFPZJMLFKN5K5IHJDXJQ.jpg?auth=a8757d5e631c55b5b4f4aa2d928bb6d9becac6dda14c19cdd3a9699d2b93f3b8",
-   "calor": 6.9
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -29,8 +129,18 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/aday-mara-firma-su-mejor-noche-en-la-nba-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-24T05:27:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W3OOLA362RO5HATY24WF7EAQAE.jpg?auth=a22177eab4c6631a374235633cb96e9770bfa4f382fd32742d3fa46da595d135",
-   "calor": 6.5
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
+   "calor": 5.7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las Vegas completa el póker con la llegada de la NBA",
+   "resumen": "El dueño de ambos equipos forma parte del grupo que llevará el basquetbol de la NBA a Las Vegas en la temporada 2029-30.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17673114/las-vegas-nba-mark-davis-raiders-aces-expansion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T04:44:22.000Z",
+   "imagen": null,
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +150,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:43:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FHHYXA2YJNBO7JKVAR2TF4HLLI.png?auth=7b1732181883c0d4a71bea4dccd0faed92c679f78ac4d7b4556bb304633926dc&smart=true&width=2752&height=1536",
-   "calor": 6.2
+   "calor": 9.3,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -50,7 +161,40 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 6.2
+   "calor": 9.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Qué es el Boxing Day y cómo será en 2026?",
+   "resumen": "Una vez más, la Premier League se juega en el clásico Boxing Day del fútbol inglés este 26 de diciembre, con 7 partidos imperdibles.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/9706489/boxing-day-premier-league-futbol-ingles-historia-tradicion-partidos-calendario-fixture",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T04:33:43.000Z",
+   "imagen": null,
+   "calor": 3.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Marc Bernal acuerda con Barcelona hasta 2031",
+   "resumen": "El nuevo contrato incluye una cláusula de rescisión de 500 millones de euros, según informó una fuente a ESPN.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17670715/marc-bernal-renueva-barcelona-hasta-2031-oficial",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T04:33:43.000Z",
+   "imagen": null,
+   "calor": 7.8,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Manfred, en carta al Congreso, afirma que MLB pierde dinero",
+   "resumen": "Rob Manfred envió al Congreso una carta de 25 páginas y sostiene que la MLB ha operado con pérdidas las siete campañas más recientes.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17672283/mlb-manfred-carta-congreso-perdidas-dinero-siete-anos",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T04:33:43.000Z",
+   "imagen": null,
+   "calor": 11.8,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -60,7 +204,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": 11.8,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -71,7 +215,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": 7.8
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -81,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T02:37:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K73WWRHT7FDY5GWVQNOISN3NRI.JPG?auth=f4fe5701983db6780e26b91d3fd603e33325c9735a69e1dc13e7b41a07734d31&smart=true&width=1920&height=1080",
-   "calor": 5.1
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -91,7 +235,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:44:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 10.7,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -102,7 +246,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T01:37:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4MEKJDKK5BFZHK2EMXXHACXMH4.png?auth=7e7629e1febea4b1d9577c71d044ff12d1701fc1afea1d8b523b6ed50000a448&smart=true&width=1178&height=663",
-   "calor": 4.6
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -112,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.6
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -122,7 +266,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:26:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.5
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "FBS adeuda 148 mdd a exentrenadores esta temporada",
+   "resumen": "Las universidades de la FBS adeudan a sus exentrenadores de fútbol americano más de 148 millones de dólares en \"dinero muerto\" para la temporada 2026.",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17672659/fbs-escuelas-adeudan-148mdd-exentrenadores-futbol-americano",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T01:15:52.000Z",
+   "imagen": null,
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -132,18 +286,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T00:55:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L4KANO7IBNH67LEL56DG2SOTSE.JPG?auth=5f66beb1b59cbeec305660879d9180ba1ccdd247bec4a8b3acdc70efcefdf8fd",
-   "calor": 4.3
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Ronny Simon conquista la triple corona moderna",
-   "resumen": "Simon bateó .358, OBP de .470 y slugging .566. Es apenas el sexto jugador en la historia de la liga en ganar la triple corona moderna.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261223/ronny-simon-conquista-triple-corona-moderna-perfila-favorito-mvp_934867.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T00:15:29.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fcc7903df.jpeg",
-   "calor": 7.9,
-   "medios": 2
+   "titulo": "Los millones de la televisión y un modelo “diabólico”",
+   "resumen": "LaLiga plantea retocar el actual modelo de reparto de los ingresos por los derechos audiovisuales. Algo que puede generar tensiones con algunos clubes.",
+   "enlace": "https://as.com/futbol/primera/los-millones-de-la-television-y-un-modelo-diabolico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T00:28:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWIZXKHDWZA57KWLEF57XYEJXY.jpg?auth=cad7cfdd0edba6c8f0e61dff56977332576b40d51bb1686e0a90f61004b2d470",
+   "calor": 3.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Algeciras, un proyecto para ilusionar",
+   "resumen": "Rodrigo Serratos preside desde hace un mes el club andaluz, el más importante de P30 Sports Partners.",
+   "enlace": "https://as.com/futbol/primera-rfef/el-algeciras-un-proyecto-para-ilusionar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T00:23:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZODM4GA3OJAGZHU5ILR4I62JVQ.jpg?auth=557bcf2026bdaba539eb0e46e19e75d9feb414bb68243049ecbcba412a426c14",
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -153,8 +316,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/wily-peralta-va-por-el-carril-de-adentro-para-el-pitcher-del-ano-50951bc3-focus-0.15-0.45-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.1,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "¿El dúo más temible de la NBA? Podrían ser Wemby y el tablero",
+   "resumen": "La superestrella de San Antonio, 2.24 metros (7 pies, 4 pulgadas) de estatura, ha encontrado una nueva forma de atormentar a las defensas de la NBA.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17667745/nba-wembanyama-spurs-alley-oop-tablero",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T00:11:24.000Z",
+   "imagen": null,
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -164,7 +337,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ronny-simon-el-1er-bate-que-estrellas-no-podian-dejar-pasar-8a17ac14-focus-min0.16-0.58-400-300.jpg",
-   "calor": 9.8,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -175,17 +348,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T23:56:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/09/karl-anthony-towns-decidimos-hacer-algo-diferente-y-no-nos-funciono-b9dde1c4-focus-min0.15-0.64-400-300.jpg",
-   "calor": 3.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En medio del interés del PSG y el Bayern Múnich, Gianluca Prestianni renovó con Benfica: la impresionante cláusula de salida",
-   "resumen": "El extremo argentino aseguró su permanencia en Lisboa por varios años, tras sumar 15 goles y ocho asistencias en 27 partidos",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/en-medio-del-interes-del-psg-y-el-bayern-munich-gianluca-prestianni-renovo-con-benfica-la-impresionante-clausula-de-salida/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T23:27:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MBP2IPZ4ABF3LDQMEKAEXOMKLU.JPG?auth=66369038c794ffc4f71fa3e608699cb06886578a3b31d1efe51b8fd27758c680&smart=true&width=2240&height=1260",
-   "calor": 3.5
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +358,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T23:02:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 3.3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -205,18 +368,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T22:26:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c490749291.r_d.447-152-0.jpeg",
-   "calor": 11,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 23 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-23/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T22:22:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7XIXHZHIDVMEBAUTZ6OPGU5NSY.jpg?auth=9d633483fb4cdd0966a4bfc447a3bc45e0061df91c2916fe78bbdb26de7e5826",
-   "calor": 3
+   "calor": 14.2,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +379,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T22:06:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CZEEB6VSMBCFZHRGBKGXEYAMLM.jpg?auth=d9d01c17b20b2a313e6653d38224a32ef825e7f28d83d47dfe6b27f4518a5b0d",
-   "calor": 2.9
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -236,29 +389,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T21:58:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
-   "calor": 12.8,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Estalló la crisis entre Franco Mastantuono y Fiorentina por la falta de minutos: \"Su futuro es incierto\"",
-   "resumen": "El futbolista argentino de 19 años manifestó su descontento a la dirigencia del club italiano, que ya se comunicó con el Real Madrid, dueño de su pase",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/estallo-la-crisis-entre-franco-mastantuono-y-fiorentina-por-la-falta-de-minutos-su-futuro-es-incierto/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T21:50:52.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YLQUZ4J4RNDHDNUC2XLU3TVNMA.JPG?auth=e9ed1c1be9e7b96cab4395aeb741551348a14a3c21e30635a7d68669ec217351&smart=true&width=2702&height=1520",
-   "calor": 6.7,
+   "calor": 8,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“El nuevo 10 argentino que enamora”: la promesa de la Selección por la que pelean varios clubes de Europa",
-   "resumen": "Giovanni Baroni, jugador de Talleres de Córdoba, brilló en el Mundial Sub 17 con tres goles en seis partidos y es uno de los talentos argentinos más buscados del momento",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-nuevo-10-argentino-que-enamora-la-promesa-de-la-seleccion-por-la-que-pelean-varios-clubes-de-europa/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T21:35:16.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/IGGBUKDXF5EATF4OG546A7UPZA.jpg?auth=b65d6aaa782e41d89c346e556d7be71727cb306c7696abfa7537dda3d13e721a&smart=true&width=1920&height=1080",
-   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -268,18 +400,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T21:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/afp20261223e3bp98gv1midresfblkuwksasupercupahlinassrpodium-837a9e2a-focus-0.05-0.61-400-300.jpg",
-   "calor": 14.6,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Paredes reveló detalles del casamiento de De Paul y Tini Stoessel: el gesto de capitán de Messi en la mesa dulce",
-   "resumen": "El mediocampista contó en diálogo con Marcos Giles durante la despedida de Tevez que la fiesta se extendió hasta la madrugada y que fue el propio Messi quien arrastró al grupo hacia el postre",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/paredes-revelo-detalles-del-casamiento-de-de-paul-y-tini-stoessel-el-gesto-de-capitan-de-messi-en-la-mesa-dulce/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T21:19:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/GWOH3LJ57FGEXJSACDJYO7OEA4.png?auth=86b927338d660c234ad503266aa3111d0b36d5c741082dc812260716342afaff&smart=true&width=1366&height=768",
-   "calor": 2.5
+   "calor": 17.7,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -289,7 +411,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T21:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/11/laliga-chris-duarte-y-rodions-kurucs-se-destacan-en-el-triunfo-da032f9e-focus-min0.09-0.52-400-300.jpg",
-   "calor": 6.4,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -300,109 +422,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T21:16:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z6AXYCTXOROUHLTYXXKZWVSGYI.jpg?auth=cd0e3e2f81809124f10d10da2614c128f59ab578ad85ee970094dd4d073451af",
-   "calor": 2.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“¡Vamos a luchar por todo!\"",
-   "resumen": "Mourinho lanza un mensaje optimista tras dos años sin títulos para el equipo en el mensaje de felicitación de Navidad de la entidad.",
-   "enlace": "https://as.com/futbol/vamos-a-luchar-por-todo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T21:16:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDHT4UI7VPL3AHWO2C4GYTLDE.jpg?auth=d911ff8ba393246fc93c31dc52b79107eaf8b05666b6bf81562816967e32e4e1",
-   "calor": 2.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un rayo deja seis muertos y 11 heridos en Sudáfrica",
-   "resumen": "Un rayo mató a seis personas e hirió a 11 que se encontraban en un partido de fútbol en una aldea del norte de Sudáfrica , informaron las autoridades locales. El incidente ocurrió en un campo…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/23/un-rayo-deja-seis-muertos-y-11-heridos-en-sudafrica/3757626",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T20:57:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/afp20240629dpa-pa240629-99-579073dpaiv1highreseuro2024germanydenmark-a03db45e-focus-min0.3-0.72-400-300.jpg",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bellingham no duda ni un segundo en elegir a los dos mejores jugadores con los que ha jugado",
-   "resumen": "El jugador inglés del Real Madrid fue preguntado por un fan y no tardó en contestar.",
-   "enlace": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T20:55:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FODNPWX7H5AKJDFJURAATEFI64.png?auth=ac15416d3c02d1e0f283477267b048fc66b2fd9ac6473d07456890949fd59a17",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Newell’s y Real Madrid disputarán un partido de leyendas en Rosario: los detalles",
-   "resumen": "Se jugará el sábado 16 de enero en el estadio Coloso Marcelo Bielsa",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/newells-y-real-madrid-disputaran-un-partido-de-leyendas-en-rosario-los-detalles/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T20:52:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ULVMPWVCUVFHNE3H4AGHDKKLL4.png?auth=d972d2f87dc6baa0d41da5b44c3af0cd23de92adbf1f27335d4d4fc44c7b4445&smart=true&width=2752&height=1536",
-   "calor": 10.2,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El entrenador de Colón habló tras la polémica alrededor del jugador expulsado en la final con Deportivo Madryn: qué pasó en el vestuario",
-   "resumen": "Iván Delfino se refirió al episodio que involucró a Mauro Peinipil en el partido que definió el ascenso a la Liga Profesional",
-   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-entrenador-de-colon-hablo-tras-la-polemica-alrededor-del-jugador-expulsado-en-la-final-con-deportivo-madryn-que-paso-en-el-vestuario/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-23T20:34:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7CVR64SJ6NCULDB4AGF2ULPCOI.png?auth=5733160fb21c9b60d0f83670fe9bdd5edfb7bef2b4e0eedbbc4194cab598b4b0&smart=true&width=2752&height=1536",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Taylor también es una superestrella",
-   "resumen": "El norteamericano (20 puntos y 24 de valoración) lideró otra victoria taronja para llegar a Navidad entre los cuatro mejores de la Euroliga.",
-   "enlace": "https://as.com/baloncesto/euroliga/taylor-tambien-es-una-superestrella-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T20:32:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6BND5PFJ2RCTLBSVYOVY6NQC34.JPG?auth=9b5929c05a958442711c5de92b5e7b31bdb20cac1e50cac329e56801ab0e4a15",
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resultados Euroliga, jornada 19: horarios, TV, partidos y clasificación",
-   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 18. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
-   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-19-horarios-tv-partidos-y-clasificacion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T20:04:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 5.8,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Tavares: “Nunca vi a nadie meter tantas canastas seguidas como a Carroll”",
-   "resumen": "El pívot caboverdiano habla tras superar a Jaycee Carroll como el extranjero con más partidos en la historia del Real Madrid.",
-   "enlace": "https://as.com/baloncesto/euroliga/tavares-nunca-vi-a-nadie-meter-tantas-canastas-seguidas-como-a-carroll-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T19:53:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5XKSLR6JCFCDTMLMGRAKQSKO3U.jpg?auth=c39bff8c082ed84538b6154e45652cda581f496c27be6b45dbef9d086a43ec24",
-   "calor": 1.7
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Zalgiris Kaunas - Valencia, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "",
-   "enlace": "https://as.com/baloncesto/euroliga/zalgiris-kaunas-valencia-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T19:50:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DE667JOC3RKBHPOSR4VPTJFQTY.jpg?auth=36996d79c64bfa1c7a7371fff55bc39cfb70f9126eb498958ccbc4b75d8a3acb",
-   "calor": 1.7
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Malo para el Madrid",
-   "resumen": "El equipo de Pedro Martínez arroja un balance de 10 victorias y 9 derrotas en la Euroliga, que le sitúa fuera de los puestos directos de playoff. Pesa mucho su rendimiento fuera de casa: 3-7.",
-   "enlace": "https://as.com/opinion/malo-para-el-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T19:47:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MP3V5QUKIJM27L3TW3WHSEMWSM.jpg?auth=7c08c337ad8afbf13d7cc81b4e92ad134b1bc12a82f45ae5eb97740ffb0fdcdc",
-   "calor": 1.7
+   "titulo": "NBA Power Rankings: La lista de deseos navideños de cada equipo",
+   "resumen": "¿Qué tiene tu equipo favorito en su lista de deseos para esta temporada navideña? Nuestros expertos de la NBA lo analizan en la clasificación de esta semana.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17671543/nba-power-rankings-lista-deseos-navideno-cada-equipo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T20:39:27.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "futbol",
@@ -412,8 +442,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T19:22:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UROY2VM3YFDAHEOF2I7Z53GJVU.JPG?auth=b64ebdc3e2cc9982143ba8acc36403bfcf0d2416b31ea6f8deb58a0d3290ae09&smart=true&width=3310&height=1862",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
+   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T19:22:01.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -423,8 +463,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T18:33:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -434,8 +474,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T17:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/grandes-ligas-dice-al-congreso-que-pierde-dinero-desde-el-covid-19-ed2fd9ad-focus-0-0-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -457,6 +497,17 @@ window.DATOS = {
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
    "calor": 7.5,
+   "medios": 2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
+   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T14:03:58.000Z",
+   "imagen": null,
+   "calor": 4,
    "medios": 2
   },
   {
@@ -490,16 +541,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/16/vladimir-guerrero-jr-un-bate-de-us500-millones-en-roster-del-licey-5cc7b3d7-focus-min0.08-0.34-400-300.jpg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Las Águilas de Cervelli viajaron del sótano a la serie semifinal",
-   "resumen": "Seis partidos separaban a las Águilas Cibaeñas de los Gigantes del Cibao, ubicados en la cuarta posición , cuando Francisco Cervelli sufrió su tercera derrota consecutiva como dirigente del conjunto…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal/3756882",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T05:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/23/las-aguilas-de-cervelli-viajaron-del-sotano-a-la-serie-semifinal-b3021e5c-focus-0-0-400-300.png",
-   "calor": 3.5
   },
   {
    "deporte": "boxeo",

@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T11:02:07.189Z",
+ "actualizado": "2026-12-24T11:55:52.839Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,69 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
    "fuente": "AS",
-   "fecha": "2026-12-24T10:50:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XBO32OA2FZN2HMZS5LQ3MVGSIM.jpg?auth=7bc1e5141ce8fce867db63badcfcfdfe0826fa5afe3df812aa4c5cfd8dad80d6",
+   "fecha": "2026-12-24T11:50:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSYLNPP64ZK2TE4AITAE7JHJTE.jpg?auth=6ac298da4cbfa71075c4fc8cd618a20b93b9a07994a6f8016655f5cee80a5d0e",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Dramático momento en la NBA: una bailarina colapsó durante su actuación en medio de un partido",
+   "resumen": "La joven integrante de las Heat Dancers se desplomó mientras ejecutaba la performance en mitad del partido enter los Heat y los Chicago Bulls",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/dramatico-momento-en-la-nba-una-bailarina-colapso-durante-su-actuacion-en-medio-de-un-partido/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T11:44:52.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/A7XDPK33H5HC7OR6D4LVYFVFEI.jpg?auth=259b36153496f37da95de3bd60ff6fd28090574d2742d4d35ca64628bbfec233&smart=true&width=1920&height=1080",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Garnacho, juguete roto",
+   "resumen": "El futbolista hispano-argentino no encuentra un punto estable en su carrera. Su paso por el Aston Villa, en entredicho, parece tener el fin cada vez más cerca.",
+   "enlace": "https://as.com/futbol/internacional/garnacho-juguete-roto-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T11:17:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYA5CMJJXNH73M473RPQAMTEXM.jpg?auth=d7a3b5843d3d400340d991f5e135d427509b907b11b1d282d7ad8b53471aa30a",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cuatro meses de rodaje para los refuerzos de agosto",
+   "resumen": "Mamadou Sarr y Héctor Fort alcanzan el parón navideño con una adaptación a ritmo desigual desde que ficharon por la Real Sociedad a finales de agosto.",
+   "enlace": "https://as.com/futbol/primera/cuatro-meses-de-rodaje-para-los-refuerzos-de-agosto-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:43:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZQPMVUPMMFM7TGVLMEKTS5GXWM.jpg?auth=95a60eb6d5372cb8197f9bc54a9a59ace477462608e26fc5c696ce91022ddbc9",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Debate abierto en la portería del Málaga",
+   "resumen": "Alfonso Herrero, entre los errores que le condenan y las paradas que le reivindican. Carlos López espera su oportunidad.",
+   "enlace": "https://as.com/futbol/debate-abierto-en-la-porteria-del-malaga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:36:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S7JQ2T3JJZEZLNUP2TMOI5CMQ4.jpg?auth=6e0761e8358dcd7b717934cf187fc82e0071910f4257f8f5693c201b57da9639",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Getafe necesita recuperar sus bandas",
+   "resumen": "El equipo que más jugaba por fuera en LaLiga cuando eliminó al Ajax en 2020 sigue colgando centros, pero ha perdido a los hombres que daban sentido a sus costados.",
+   "enlace": "https://as.com/futbol/el-getafe-necesita-recuperar-sus-bandas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:33:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NU3PGLQBCZLIVFZWTO3Y32UQ6M.jpg?auth=fddd731df8e05a2b0c4f971064d0b17ce9ec65d6664485e248eb8bcf55a41373",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fofana no para ni en vacaciones",
+   "resumen": "El centrocampista del Sevilla acude a un centro de alto rendimiento en Dubai para tratarse unas molestias de rodilla que arrastra desde hace tiempo",
+   "enlace": "https://as.com/futbol/fofana-no-para-ni-en-vacaciones-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:33:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QTEQKJ4INZBW5AS2TIRTPAM6BQ.jpeg?auth=2834dfd59870e5bc9867eda56268639c10beb5ac814980f0f854a9658e45cfd2",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,8 +80,38 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:32:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/K57F7AUH6ZC4RCLKI76OPJCT5Y.png?auth=551c6de311c61388a2de5d2eecd51ba5ee03f152c60b01dc9483d80ad2e2a1c2",
-   "calor": 15.3,
-   "medios": 3
+   "calor": 18.8,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Olise fichará por el Madrid”",
+   "resumen": "Florian Plettenberg asegura que solo queda saber si este movimiento se producirá en 2027 o 2028.",
+   "enlace": "https://as.com/futbol/primera/olise-fichara-por-el-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:26:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SRSL2VDW5LXZBXBOJL5X7LF4A.jpg?auth=5e6053c822a7c77bd3fa5d162282781950322250476f620a18f16e19e66c9049",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arteta no suelta a Mosquera",
+   "resumen": "Desde que cambió Valencia por Londres, los minutos del defensor alicantino van de más a menos. Arteta mantiene que le necesita.",
+   "enlace": "https://as.com/futbol/internacional/arteta-no-suelta-a-mosquera-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:13:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZWCHOX5KFOTVDTFPMRDHK37LU.jpg?auth=efb60018f9f5a94e0dd54f4d2f85b5b2173edbe905250795b1c6d1260e33a1a7",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Liverpool quiere a Fajardo",
+   "resumen": "El club inglés tendría al actual director deportivo del Betis como objetivo para reforzar su dirección técnica tras el mes de enero. Tiene contrato hasta el 2030.",
+   "enlace": "https://as.com/futbol/primera/el-liverpool-quiere-a-fajardo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:06:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RSCCBFGCFZOCBNI7XP37PPXDGQ.jpg?auth=9e783b27ff6986f4baef7f4b942a03f0a15cc8973d6830f6b1cf6c24e39e47ee",
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -31,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:03:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -41,8 +131,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:00:16.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261001/1220763_155617_still.0000001.jpg",
-   "calor": 11,
-   "medios": 2
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -52,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T09:58:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261002/1221069_103355_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -62,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T09:30:32.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260514/1171547_134235_still.0000001.jpg",
-   "calor": 10.7,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -73,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T09:10:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252862_220029_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -83,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:32:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249788_121440_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -93,17 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:19:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ejuke sigue esperando la llamada del Sevilla",
-   "resumen": "El agente del nigeriano afirma que el jugador es feliz en Nervión pero que aún no ha habido contactos para renovar un contrato que acaba el 30 de junio",
-   "enlace": "https://as.com/futbol/ejuke-sigue-esperando-la-llamada-del-sevilla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T08:03:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VR5YMBZLTBGEXKPCLYZJYRWJTQ.jpeg?auth=4abbc81a0e223a8e68801ea3b0049dbacee5b02a79f0601038fb9a2bfbd0aac5",
-   "calor": 6
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -113,57 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:47:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gustavo Varela, batalla total... y veloz",
-   "resumen": "El delantero suma 15 goles y el Monza preferiría que, si lo vendiera ahora, se quedara cedido hasta final de temporada. El Atlético pelea por ser el más rápido entre los múltiples pretendientes que lo…",
-   "enlace": "https://as.com/futbol/primera/gustavo-varela-batalla-total-y-veloz-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T07:45:23.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249908_162548_still.0000001.jpg",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ceballos y Fornals, cuestión de necesidad",
-   "resumen": "El Betis añora a sus principales creadores de juego mientras Isco muestra síntomas de cansancio. Los plazos de sus lesiones, en el aire.",
-   "enlace": "https://as.com/futbol/primera/ceballos-y-fornals-cuestion-de-necesidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T07:35:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SRN5YFF6JBP53EAFUIF7GNNFOU.jpg?auth=b0ae6c43bdd8cd8e648cd0fad64988491ed38fb2ccee1ddcda8697a735634a57",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Hay caso Mastantuono",
-   "resumen": "Según aseguran desde Italia, el jugador se quejó a la Fiorentina por su situación en el equipo.",
-   "enlace": "https://as.com/futbol/internacional/hay-caso-mastantuono-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T07:30:03.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261109/1235593_102524_still.0000001.jpg",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ansu, sí pero no",
-   "resumen": "A pesar de la gran temporada que hizo, el delantero español sigue sufriendo por las lesiones. Está previsto que regrese en enero a la disciplina del Mónaco-",
-   "enlace": "https://as.com/futbol/internacional/ansu-si-pero-no-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T07:22:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260518/1172751_083820_still.0000001.jpg",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El fútbol invisible: la fiebre por el dato que todos quieren",
-   "resumen": "Cuantificar el juego sin balón, medir la creación de espacios o detectar futbolistas infravalorados. La revolución del ‘tracking’ y la inteligencia artificial está cambiando la forma de analizar…",
-   "enlace": "https://as.com/futbol/primera/el-futbol-invisible-la-fiebre-por-el-dato-que-todos-quieren-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T07:18:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LF47ZAKUM5KDDK3UEJTVJJ5H6M.jpg?auth=2c8ecc735e582cf8cf07f47a68723436e480e6882b02ab9d8f8e4b3479314450",
-   "calor": 5.6
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -173,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:54:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:14:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -193,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T05:27:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -203,7 +233,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -214,7 +244,17 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": null,
-   "calor": 3
+   "calor": 2.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las Vegas completa el póker con la llegada de la NBA",
+   "resumen": "El dueño de ambos equipos forma parte del grupo que llevará el basquetbol de la NBA a Las Vegas en la temporada 2029-30.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17673114/las-vegas-nba-mark-davis-raiders-aces-expansion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T04:44:22.000Z",
+   "imagen": null,
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +264,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:43:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FHHYXA2YJNBO7JKVAR2TF4HLLI.png?auth=7b1732181883c0d4a71bea4dccd0faed92c679f78ac4d7b4556bb304633926dc&smart=true&width=2752&height=1536",
-   "calor": 4.3
+   "calor": 7.9,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -234,7 +275,19 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 4.3
+   "calor": 7.9,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Manfred, en carta al Congreso, afirma que MLB pierde dinero",
+   "resumen": "Rob Manfred envió al Congreso una carta de 25 páginas y sostiene que la MLB ha operado con pérdidas las siete campañas más recientes.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17672283/mlb-manfred-carta-congreso-perdidas-dinero-siete-anos",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T04:33:43.000Z",
+   "imagen": null,
+   "calor": 10.3,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -244,7 +297,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -255,17 +308,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El video inédito de la despedida de Tevez: el sorteo con Messi, el “penal” de Palermo y las charlas íntimas en pleno partido",
-   "resumen": "ESPN difundió el audio captado por el micrófono que llevó Carlos Tevez durante el homenaje en la Bombonera, con diálogos con árbitros, compañeros y rivales que no se habían escuchado hasta ahora",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/el-video-inedito-de-la-despedida-de-tevez-el-sorteo-con-messi-el-penal-de-palermo-y-las-charlas-intimas-en-pleno-partido/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T02:37:13.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/K73WWRHT7FDY5GWVQNOISN3NRI.JPG?auth=f4fe5701983db6780e26b91d3fd603e33325c9735a69e1dc13e7b41a07734d31&smart=true&width=1920&height=1080",
-   "calor": 3.3
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -275,18 +318,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:44:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 8.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Preocupación en el fútbol europeo: un entrenador de 33 años sufrió un paro cardíaco en pleno entrenamiento",
-   "resumen": "Afonso Figueiredo, exjugador del Rennes y integrante del cuerpo técnico del FC Foz, fue trasladado de urgencia e inducido al coma",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/preocupacion-en-el-futbol-europeo-un-entrenador-de-33-anos-sufrio-un-paro-cardiaco-en-pleno-entrenamiento/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T01:37:30.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/4MEKJDKK5BFZHK2EMXXHACXMH4.png?auth=7e7629e1febea4b1d9577c71d044ff12d1701fc1afea1d8b523b6ed50000a448&smart=true&width=1178&height=663",
-   "calor": 6.8,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -297,7 +329,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -307,7 +339,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:26:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -317,7 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T00:55:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L4KANO7IBNH67LEL56DG2SOTSE.JPG?auth=5f66beb1b59cbeec305660879d9180ba1ccdd247bec4a8b3acdc70efcefdf8fd",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -327,8 +359,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/wily-peralta-va-por-el-carril-de-adentro-para-el-pitcher-del-ano-50951bc3-focus-0.15-0.45-400-300.jpg",
-   "calor": 6.1,
+   "calor": 5.7,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "¿El dúo más temible de la NBA? Podrían ser Wemby y el tablero",
+   "resumen": "La superestrella de San Antonio, 2.24 metros (7 pies, 4 pulgadas) de estatura, ha encontrado una nueva forma de atormentar a las defensas de la NBA.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17667745/nba-wembanyama-spurs-alley-oop-tablero",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T00:11:24.000Z",
+   "imagen": null,
+   "calor": 0.1
   },
   {
    "deporte": "beisbol",
@@ -338,7 +380,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ronny-simon-el-1er-bate-que-estrellas-no-podian-dejar-pasar-8a17ac14-focus-min0.16-0.58-400-300.jpg",
-   "calor": 8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -349,7 +391,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T23:56:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/09/karl-anthony-towns-decidimos-hacer-algo-diferente-y-no-nos-funciono-b9dde1c4-focus-min0.15-0.64-400-300.jpg",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -390,8 +432,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T21:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/afp20261223e3bp98gv1midresfblkuwksasupercupahlinassrpodium-837a9e2a-focus-0.05-0.61-400-300.jpg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -405,37 +447,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Fin a la racha triunfal de nueve partidos consecutivos",
-   "resumen": "Derrota en Belgrado ante un gran Moneke y un inspirado Jones. El domingo llega el Río Breogán al Buesa Arena.",
-   "enlace": "https://as.com/baloncesto/euroliga/fin-a-la-racha-triunfal-de-nueve-partidos-consecutivos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T21:16:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z6AXYCTXOROUHLTYXXKZWVSGYI.jpg?auth=cd0e3e2f81809124f10d10da2614c128f59ab578ad85ee970094dd4d073451af",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Taylor también es una superestrella",
-   "resumen": "El norteamericano (20 puntos y 24 de valoración) lideró otra victoria taronja para llegar a Navidad entre los cuatro mejores de la Euroliga.",
-   "enlace": "https://as.com/baloncesto/euroliga/taylor-tambien-es-una-superestrella-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T20:32:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6BND5PFJ2RCTLBSVYOVY6NQC34.JPG?auth=9b5929c05a958442711c5de92b5e7b31bdb20cac1e50cac329e56801ab0e4a15",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resultados Euroliga, jornada 19: horarios, TV, partidos y clasificación",
-   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 18. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
-   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-19-horarios-tv-partidos-y-clasificacion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T20:04:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "futbol",
    "titulo": "Cristiano Ronaldo llegó al gol 992 y fue clave para la consagración del Al Nassr en la Supercopa de Arabia Saudita: cuántos títulos suma",
    "resumen": "El astro portugués está cada vez más cerca de los 1000 gritos y alzó un nuevo trofeo",
@@ -443,8 +454,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T19:22:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UROY2VM3YFDAHEOF2I7Z53GJVU.JPG?auth=b64ebdc3e2cc9982143ba8acc36403bfcf0d2416b31ea6f8deb58a0d3290ae09&smart=true&width=3310&height=1862",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
+   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T19:22:01.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -454,8 +475,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T18:33:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -465,8 +486,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T17:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/grandes-ligas-dice-al-congreso-que-pierde-dinero-desde-el-covid-19-ed2fd9ad-focus-0-0-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -492,6 +513,17 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
+   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
+   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T14:03:58.000Z",
+   "imagen": null,
+   "calor": 4,
+   "medios": 2
+  },
+  {
+   "deporte": "boxeo",
    "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
    "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
    "enlace": "https://as.com/masdeporte/polideportivo/invictus-million-dollar-baby-la-herencia-de-clint-eastwood-en-el-deporte-f202612-n/",
@@ -499,17 +531,6 @@ window.DATOS = {
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
    "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Ronny Simón y Wily Peralta lideran el draft de reingreso de Lidom",
-   "resumen": "Los Toros del Este y los Gigantes del Cibao quedaron fuera de la lucha por el campeonato , pero varios de sus peloteros podrían terminar disputando el título de la temporada 2026-2027 con otro…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/ronny-simon-y-wily-peralta-lideran-el-draft-de-reingreso-de-lidom/3757054",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T09:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/11/los-gigantes-se-aferran-a-jonrones-en-defensa-del-4to-2ae897ae-focus-0-0-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -8090,362 +8111,362 @@ window.DATOS = {
      [
       "Miami Heat",
       "",
-      118.793106,
-      43.310345,
-      29.068966,
-      8.068966,
-      5.206897,
-      47.35599899291992,
-      35.38461625576019,
-      14.137931
+      118.5,
+      43.066666,
+      29.1,
+      8.033334,
+      5.3333335,
+      47.27299880981445,
+      35.47854721546173,
+      14.2
      ],
      [
       "Houston Rockets",
       "",
-      118.034485,
-      44.896553,
-      28.758621,
-      7.724138,
-      5.4827585,
-      49.1870002746582,
-      36.949846148490906,
-      13.586206
+      118.23333,
+      45.033333,
+      28.666666,
+      7.6666665,
+      5.4,
+      49.27000045776367,
+      37.42574155330658,
+      13.7
      ],
      [
       "Los Angeles Lakers",
       "",
-      117.37931,
-      41.724136,
-      24.586206,
-      10.310345,
-      5.793103,
-      48.12699890136719,
-      35.96412539482117,
-      15.206897
-     ],
-     [
-      "San Antonio Spurs",
-      "",
-      116.258064,
-      47.096775,
-      27.806452,
-      8.67742,
-      6.451613,
-      46.32500076293945,
-      33.96388590335846,
-      12.258064
-     ],
-     [
-      "Minnesota Timberwolves",
-      "",
-      115.933334,
-      45.966667,
-      25.766666,
-      8.233334,
-      5.1,
-      48.020999908447266,
-      38.754647970199585,
-      14.866667
+      117.13333,
+      41.8,
+      24.466667,
+      10.166667,
+      5.733333,
+      47.85900115966797,
+      36.22183799743652,
+      15.233334
      ],
      [
       "Denver Nuggets",
       "",
-      115.51852,
-      41.296295,
-      27.962963,
-      9.074074,
-      4.4074073,
-      48.45100021362305,
-      34.83796417713165,
-      13.185185
-     ],
-     [
-      "Cleveland Cavaliers",
-      "",
-      115,
-      43.3,
-      26.2,
-      7.5666666,
-      4.9666667,
-      46.733001708984375,
-      36.43279671669006,
-      13.766666
+      116.10714,
+      41.5,
+      28.214285,
+      9.107142,
+      4.392857,
+      48.573001861572266,
+      35.45554280281067,
+      13.107142
      ],
      [
       "Chicago Bulls",
       "",
-      114.93104,
-      42.551723,
-      28.068966,
-      8.034483,
-      5.413793,
-      46.1510009765625,
-      35.162949562072754,
-      15.310345
+      115.86667,
+      42.666668,
+      28.433332,
+      8.1,
+      5.3333335,
+      46.38399887084961,
+      35.70836782455444,
+      15.133333
+     ],
+     [
+      "San Antonio Spurs",
+      "",
+      115.5625,
+      47.03125,
+      27.625,
+      8.65625,
+      6.3125,
+      46.20800018310547,
+      33.921074867248535,
+      12.28125
      ],
      [
       "Memphis Grizzlies",
       "",
-      114.67742,
-      45.677418,
-      26.290323,
-      7.483871,
+      115.5,
+      45.375,
+      26.5,
+      7.59375,
       5,
-      46.5880012512207,
-      36.81135177612305,
-      15.258064
+      47.053001403808594,
+      37.39902973175049,
+      15.25
+     ],
+     [
+      "Cleveland Cavaliers",
+      "",
+      115.32258,
+      43.29032,
+      26.387096,
+      7.612903,
+      4.935484,
+      46.96099853515625,
+      36.55737638473511,
+      13.645162
+     ],
+     [
+      "Minnesota Timberwolves",
+      "",
+      115.19355,
+      46.096775,
+      25.774193,
+      8.16129,
+      5.032258,
+      48.025001525878906,
+      38.21138143539429,
+      14.806452
      ],
      [
       "Dallas Mavericks",
       "",
-      114.25,
-      43.464287,
-      26.964285,
-      9.75,
-      5.714286,
-      47.255001068115234,
-      33.925050497055054,
-      14.321428
-     ],
-     [
-      "Indiana Pacers",
-      "",
-      113.86207,
-      42.41379,
-      28.137932,
-      7.6896553,
-      4.3448277,
-      47.44499969482422,
-      35.29411852359772,
-      13.068966
-     ],
-     [
-      "Boston Celtics",
-      "",
-      113.82758,
-      44.58621,
-      27.413794,
-      8.379311,
-      4.5172415,
-      45.7599983215332,
-      37.903860211372375,
-      14.068966
+      114.344826,
+      43.41379,
+      26.965517,
+      9.586206,
+      5.6551723,
+      47.41600036621094,
+      33.87715816497803,
+      14.5172415
      ],
      [
       "Atlanta Hawks",
       "",
-      113.71429,
-      45.07143,
-      29.214285,
-      9.607142,
-      3.7857144,
-      44.62300109863281,
-      33.10980796813965,
-      14.392858
+      114.24138,
+      45.172413,
+      29.206896,
+      9.551724,
+      3.7931035,
+      45.03200149536133,
+      33.46972167491913,
+      14.275862
      ],
      [
-      "Oklahoma City Thunder",
+      "Indiana Pacers",
       "",
-      113.413795,
-      44.58621,
-      23.241379,
-      7.827586,
-      4.827586,
-      46.76300048828125,
-      35.95263659954071,
-      11.724138
+      113.76667,
+      42.633335,
+      28.1,
+      7.7,
+      4.3333335,
+      47.54499816894531,
+      35.502392053604126,
+      13.166667
+     ],
+     [
+      "Boston Celtics",
+      "",
+      113.6,
+      45.133335,
+      27.166666,
+      8.533334,
+      4.4666667,
+      45.31100082397461,
+      37.452614307403564,
+      14.2
      ],
      [
       "Golden State Warriors",
       "",
-      113.37931,
-      43.551723,
-      28.48276,
-      8.172414,
-      5.1034484,
-      45.763999938964844,
-      36.41666769981384,
-      15.931034
+      113.23333,
+      43.666668,
+      28.433332,
+      8.1,
+      5.1,
+      45.49599838256836,
+      36.0223650932312,
+      15.833333
+     ],
+     [
+      "Oklahoma City Thunder",
+      "",
+      113.23333,
+      44.666668,
+      23.533333,
+      7.6666665,
+      4.9333334,
+      46.9370002746582,
+      36.0041618347168,
+      11.666667
      ],
      [
       "Portland Trail Blazers",
       "",
-      113.17242,
-      46.482758,
-      24.965517,
-      7.137931,
-      5.275862,
-      44.36199951171875,
-      34.355345368385315,
-      15.620689
-     ],
-     [
-      "Phoenix Suns",
-      "",
-      113.06896,
-      41.37931,
-      25.586206,
-      7.793103,
-      3.724138,
-      47.2140007019043,
-      36.32734417915344,
-      13.206897
+      112.86667,
+      46.433334,
+      24.933332,
+      7.1666665,
+      5.4,
+      44.20100021362305,
+      34.13715064525604,
+      15.666667
      ],
      [
       "New Orleans Pelicans",
       "",
-      112.80645,
-      42.967743,
-      23,
-      9.645162,
-      5.16129,
-      44.624000549316406,
-      33.648791909217834,
-      14.5161295
+      112.34375,
+      42.90625,
+      22.9375,
+      9.59375,
+      5.125,
+      44.597999572753906,
+      33.537206053733826,
+      14.375
      ],
      [
-      "Detroit Pistons",
+      "Phoenix Suns",
       "",
-      111.586205,
-      40.689655,
-      28,
-      9.413794,
-      5.3448277,
-      46.62699890136719,
-      37.46452331542969,
-      13.551724
-     ],
-     [
-      "Toronto Raptors",
-      "",
-      111.55173,
-      41.03448,
-      27.689655,
-      9.24138,
-      4.448276,
-      45.542999267578125,
-      33.61082077026367,
-      12.5172415
+      112.03333,
+      41.166668,
+      25.2,
+      7.8333335,
+      3.7,
+      46.915000915527344,
+      36.089494824409485,
+      13.333333
      ],
      [
       "Utah Jazz",
       "",
-      110.833336,
-      43.633335,
-      26.6,
-      7.633333,
-      5.0666666,
-      46.189998626708984,
-      35.399821400642395,
-      16.7
+      111.354836,
+      43.419353,
+      26.774193,
+      7.774194,
+      4.967742,
+      46.34199905395508,
+      35.461604595184326,
+      16.67742
+     ],
+     [
+      "Toronto Raptors",
+      "",
+      111.3,
+      40.766666,
+      27.6,
+      9.2,
+      4.3333335,
+      45.45100021362305,
+      33.79860520362854,
+      12.666667
+     ],
+     [
+      "Detroit Pistons",
+      "",
+      111.26667,
+      40.533333,
+      27.933332,
+      9.266666,
+      5.366667,
+      46.4370002746582,
+      36.86594069004059,
+      13.433333
      ],
      [
       "Philadelphia 76ers",
       "",
-      110.72414,
-      40.58621,
-      25.586206,
-      8.24138,
-      4.62069,
-      45.926998138427734,
-      33.91933739185333,
-      11.344828
+      110.26667,
+      40.333332,
+      25.4,
+      8.366667,
+      4.633333,
+      45.78799819946289,
+      34.00200605392456,
+      11.4
      ],
      [
       "Brooklyn Nets",
       "",
-      110.51724,
-      41.655174,
-      25.034483,
-      8.068966,
-      4.5172415,
-      45.07600021362305,
-      37.36355900764465,
-      16.448277
-     ],
-     [
-      "Milwaukee Bucks",
-      "",
-      109.6129,
-      43.83871,
-      25.516129,
-      7.225806,
-      4.387097,
-      44.21900177001953,
-      35.49618422985077,
-      15.129032
+      109.833336,
+      41.833332,
+      24.866667,
+      8.066667,
+      4.4333334,
+      44.766998291015625,
+      36.8463397026062,
+      16.4
      ],
      [
       "Orlando Magic",
       "",
-      109.42857,
-      44.464287,
-      26.464285,
-      7.428571,
-      4.285714,
-      45.7140007019043,
-      36.62100434303284,
-      15
+      109.586205,
+      44.275864,
+      26.51724,
+      7.448276,
+      4.275862,
+      45.731998443603516,
+      36.70774698257446,
+      14.931034
      ],
      [
       "New York Knicks",
       "",
-      109.034485,
-      44.517242,
-      26.862068,
-      6.965517,
-      4.37931,
-      44.707000732421875,
-      36.37916445732117,
-      12.689655
+      109.2,
+      44.2,
+      26.933332,
+      6.9333334,
+      4.3333335,
+      44.85499954223633,
+      36.21399104595184,
+      12.766666
      ],
      [
       "Washington Wizards",
       "",
-      108.8,
-      42.766666,
-      24.4,
-      7.1666665,
+      108.90323,
+      42.387096,
+      24.451612,
+      7.193548,
       6,
-      45.62799835205078,
-      34.65045690536499,
-      13.666667
+      45.729000091552734,
+      34.99511182308197,
+      13.612904
+     ],
+     [
+      "Milwaukee Bucks",
+      "",
+      108.75,
+      43.78125,
+      25.3125,
+      7.3125,
+      4.34375,
+      43.97999954223633,
+      35.014837980270386,
+      15.0625
      ],
      [
       "LA Clippers",
       "",
-      108.14286,
-      40.607143,
-      25.571428,
-      8.464286,
-      4.392857,
-      44.917999267578125,
-      36.9140625,
-      15.821428
+      108.344826,
+      40.724136,
+      25.793104,
+      8.4827585,
+      4.37931,
+      44.915000915527344,
+      37.11340129375458,
+      15.724138
      ],
      [
       "Sacramento Kings",
       "",
-      106.64286,
-      42.285713,
-      24.392857,
-      7.5,
-      3.7857144,
-      44.694000244140625,
-      33.99374485015869,
-      15.464286
+      106.793106,
+      41.724136,
+      24.413794,
+      7.586207,
+      3.724138,
+      44.869998931884766,
+      34.106963872909546,
+      15.4827585
      ],
      [
       "Charlotte Hornets",
       "",
-      103.92857,
-      46.035713,
-      22.607143,
-      6.928571,
-      4.607143,
-      42.26599884033203,
-      33.83084535598755,
-      16.25
+      104.793106,
+      45.724136,
+      22.931034,
+      6.965517,
+      4.6551723,
+      42.63999938964844,
+      34.299516677856445,
+      15.965517
      ]
     ]
    }

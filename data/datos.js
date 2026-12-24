@@ -1,7 +1,48 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T14:13:45.689Z",
+ "actualizado": "2026-12-24T15:05:26.102Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T15:00:00.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251552_102153_still.0000001.jpg",
+   "calor": 7.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil: dio positivo en el test de alcoholemia y quedó detenido",
+   "resumen": "Mariano Rico, de 29 años, embistió con su auto a Ednaldo Paulo da Silva, de 48 años, en la localidad de Guarujá, San Pablo. IMÁGENES SENSIBLES",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/un-boxeador-argentino-atropello-y-mato-a-un-vendedor-ambulante-en-brasil-dio-positivo-en-el-test-de-alcoholemia-y-quedo-detenido/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T14:43:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/K75OZZNI6JGPVDGUUH7PGXUCZQ.png?auth=d8c4f1d8688aa3961870cd1c43c6329dc7de5f29916ff93f2fc0a7e54615f5da&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El regalo navideño que recibió cada jugador del Madrid: lo de Mbappé es tremendo",
+   "resumen": "El CM del Madrid tuvo un detallito con cada uno de los jugadores para grabar un vídeo. La reacción de Mbappé es la de un niño pequeño.",
+   "enlace": "https://as.com/futbol/videos/el-regalo-navideno-que-recibio-cada-jugador-del-madrid-lo-de-mbappe-es-tremendo-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T14:17:08.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1253040_140641_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cuáles fueron los fichajes de invierno más destacados del Real Madrid?",
+   "resumen": "Cada temporada cobra más interés el mercado de invierno para los equipos que buscan reforzar sus plantillas con vistas a la recta final de la temporada. El Real Madrid no ha sido menos.",
+   "enlace": "https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T14:10:05.000Z",
+   "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
+   "calor": 11,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "El compromiso de la hija de Michael Jordan con su nueva pareja tras su separación de un ex jugador de la NBA",
@@ -10,27 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T14:07:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2F54WWMKHJGC7EDO5SG3JKDHWE.jpg?auth=6beca9d595df5ddda0564e107054982a9f6edc9ccee525362c8dd8ece0c02d1b&smart=true&width=1920&height=1080",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T14:00:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251552_102153_still.0000001.jpg",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cero vergüenza: la ‘pillada’ a Lamine que publicó su novia en redes y que tiene las redes revolucionadas",
-   "resumen": "La influencer, Inés García, publicó este momentazo de Lamine durante sus vacaciones de navidad. Se ha hecho muy viral en redes.",
-   "enlace": "https://as.com/tikitakas/videos/cero-verguenza-la-pillada-a-lamine-que-publico-su-novia-en-redes-y-que-tiene-las-redes-revolucionadas-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T13:52:21.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252991_110915_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:04:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -50,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:02:43.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261217/1250521_065546_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -60,7 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:59:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/LICZ7M6D6FELHPVUUZTY32PCM4.jpg?auth=5753619dad3de804076f264ed82fdcfc95c93131b129c937a2893b250484a246&smart=true&width=1080&height=608",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -71,7 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:32:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:31:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZS7YEMFZRRG57KD2LLGYSJVWZQ.png?auth=baba3a51d22f1e3cb41dd73de682a5f979145e7411d80ddfb74ce72a49b91e09&smart=true&width=2752&height=1536",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -91,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T12:15:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -101,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T12:04:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XRBCZCEWR5POTKIFJ4LD6MADFA.jpg?auth=bb856d308c5485b0d8d4044b7917a86b1f2ad793d3741eb7cb1eab6bc6bf42f7",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -111,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T11:55:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DS7YTOW3AZNHVOQ3JFBBKYHUGA.jpg?auth=69fac7c2ca268127ec411fd1d9db06c5fc35185d5d02dbf65ca64db657f976b2",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -121,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T11:50:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UKL6Q4MK3JFAXP3LUV2AY7XHZA.jpg?auth=8a8c0073febebf590fda56556bb56c13353e82ee43feb78d5443b15c2949d310",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +152,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T11:44:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A7XDPK33H5HC7OR6D4LVYFVFEI.jpg?auth=259b36153496f37da95de3bd60ff6fd28090574d2742d4d35ca64628bbfec233&smart=true&width=1920&height=1080",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -141,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T11:43:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UDXBWNJLWBHQLBKHQUJBKGEA4U.jpg?auth=d835eb4257db8b655e6cf09f3c470ef2ab853157d80223a7ff4a20c473aadc81",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -151,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T11:42:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FMRHSAGY6JA3ZPBTDOYHMTSCNA.jpg?auth=d731f4b43c89564d832f56691e7c3aebbe52085a2ece4523690170c300c2960e",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -161,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T11:17:32.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260805/1201912_075652_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -171,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:43:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZQPMVUPMMFM7TGVLMEKTS5GXWM.jpg?auth=95a60eb6d5372cb8197f9bc54a9a59ace477462608e26fc5c696ce91022ddbc9",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -181,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:36:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/S7JQ2T3JJZEZLNUP2TMOI5CMQ4.jpg?auth=6e0761e8358dcd7b717934cf187fc82e0071910f4257f8f5693c201b57da9639",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -191,17 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:33:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NU3PGLQBCZLIVFZWTO3Y32UQ6M.jpg?auth=fddd731df8e05a2b0c4f971064d0b17ce9ec65d6664485e248eb8bcf55a41373",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fofana no para ni en vacaciones",
-   "resumen": "El centrocampista del Sevilla acude a un centro de alto rendimiento en Dubai para tratarse unas molestias de rodilla que arrastra desde hace tiempo",
-   "enlace": "https://as.com/futbol/fofana-no-para-ni-en-vacaciones-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:33:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QTEQKJ4INZBW5AS2TIRTPAM6BQ.jpeg?auth=2834dfd59870e5bc9867eda56268639c10beb5ac814980f0f854a9658e45cfd2",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:03:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:19:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -231,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:47:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -241,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:54:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -251,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:14:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 3.5
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -261,7 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T05:27:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 3.1
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -271,7 +282,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": 8.9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -282,7 +293,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": null,
-   "calor": 1.4
+   "calor": 1
   },
   {
    "deporte": "baloncesto",
@@ -292,7 +303,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:43:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FHHYXA2YJNBO7JKVAR2TF4HLLI.png?auth=7b1732181883c0d4a71bea4dccd0faed92c679f78ac4d7b4556bb304633926dc&smart=true&width=2752&height=1536",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "boxeo",
@@ -302,7 +313,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -312,7 +323,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -322,7 +333,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -373,8 +384,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/wily-peralta-va-por-el-carril-de-adentro-para-el-pitcher-del-ano-50951bc3-focus-0.15-0.45-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -7772,41 +7782,41 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      28,
-      31.392857,
-      14.142858,
-      12.714286,
-      4.428571,
-      0.5714286,
-      0.21428572,
-      59.846000671386726,
-      0.17857143
+      27,
+      31.222221,
+      14.148149,
+      12.925926,
+      4.5185184,
+      0.5555556,
+      0.22222222,
+      59.599998474121094,
+      0.18518518
      ],
      [
       "Walker Kessler",
       "Lakers",
-      29,
-      31.827587,
-      12.448276,
-      11.172414,
-      2,
-      0.9655172,
-      2.2413793,
-      67.25700378417969,
-      0.03448276
+      28,
+      32.07143,
+      12.714286,
+      11.428572,
+      2.0714285,
+      1,
+      2.25,
+      66.96399688720703,
+      0.035714287
      ],
      [
       "Isaiah Hartenstein",
       "Thunder",
-      28,
-      27.25,
-      8.571428,
-      11.107142,
-      3.5714285,
-      0.89285713,
-      0.53571427,
-      56.382999420166016,
-      0.14285715
+      27,
+      27.074074,
+      8.407408,
+      11.111111,
+      3.4814816,
+      0.9259259,
+      0.4814815,
+      55.86600112915039,
+      0.11111111
      ],
      [
       "Donovan Clingan",
@@ -7822,6 +7832,19 @@ window.DATOS = {
       0.7586207
      ],
      [
+      "Trae Young",
+      "Wizards",
+      30,
+      34.133335,
+      17.266666,
+      2.6333334,
+      9,
+      1.1,
+      0.16666667,
+      39.45899963378906,
+      2.3333333
+     ],
+     [
       "Josh Giddey",
       "Bulls",
       27,
@@ -7835,43 +7858,30 @@ window.DATOS = {
       1.1481482
      ],
      [
-      "Trae Young",
-      "Wizards",
-      31,
-      34.096775,
-      17.32258,
-      2.6451614,
-      8.903226,
-      1.0967742,
-      0.16129032,
-      39.11899948120117,
-      2.3225806
-     ],
-     [
       "Davion Mitchell",
       "Heat",
-      29,
-      35.103447,
-      15.310345,
-      2.5517242,
-      8.896552,
-      1.137931,
-      0.4827586,
-      49.551998138427734,
-      1.9655173
+      28,
+      35.214287,
+      15.428572,
+      2.5714285,
+      8.892858,
+      1.1428572,
+      0.5,
+      49.84600067138672,
+      2
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      26,
-      32.46154,
-      13.038462,
-      2.6538463,
-      7.6153846,
-      0.88461536,
-      0.15384616,
-      39.527000427246094,
-      1.8461539
+      25,
+      32.68,
+      13.4,
+      2.56,
+      7.56,
+      0.84,
+      0.16,
+      39.930999755859375,
+      1.92
      ],
      [
       "Dyson Daniels",
@@ -7889,28 +7899,41 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      29,
-      23.275862,
-      6.37931,
-      2.4482758,
-      1.0344827,
-      2.2413793,
-      0.79310346,
-      43.70899963378906,
-      1.3448275
+      28,
+      23.571428,
+      6.607143,
+      2.392857,
+      1.0714285,
+      2.2857144,
+      0.78571427,
+      44,
+      1.3928572
      ],
      [
       "Kris Dunn",
       "Nuggets",
+      27,
+      23.25926,
+      6,
+      3.7037036,
+      3.7407408,
+      1.7777778,
+      0.44444445,
+      43.97200012207031,
+      0.5925926
+     ],
+     [
+      "Devin Vassell",
+      "Spurs",
       28,
-      23.142857,
-      6.178571,
-      3.642857,
-      3.7857144,
-      1.8928572,
-      0.42857143,
-      44.89799880981445,
-      0.6785714
+      31.392857,
+      12.25,
+      3.75,
+      2.9642856,
+      1.7142857,
+      0.53571427,
+      42.25400161743164,
+      1.8214285
      ],
      [
       "Collin Murray-Boyles",
@@ -7926,30 +7949,17 @@ window.DATOS = {
       0.5217391
      ],
      [
-      "VJ Edgecombe",
-      "76ers",
-      28,
-      34.357143,
-      13.25,
-      5.75,
-      4.571429,
-      1.6785715,
-      0.42857143,
-      44.582000732421875,
-      1.5714285
-     ],
-     [
       "Aday Mara",
       "Thunder",
-      24,
-      23.916666,
-      11.166667,
-      7.7083335,
-      2.0833333,
-      0.375,
-      1.7083334,
-      62.765998840332024,
-      0.041666668
+      25,
+      24.2,
+      11.72,
+      7.68,
+      2.28,
+      0.4,
+      1.76,
+      63.547000885009766,
+      0.04
      ],
      [
       "Joan Beringer",
@@ -7963,6 +7973,19 @@ window.DATOS = {
       1.44,
       63.15800094604492,
       0
+     ],
+     [
+      "Alex Sarr",
+      "Wizards",
+      30,
+      26.433332,
+      10.433333,
+      6.0666666,
+      1.6333333,
+      0.6666667,
+      1.4333333,
+      49.382999420166016,
+      1.3
      ],
      [
       "Daniel Gafford",
@@ -7980,67 +8003,67 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      17,
-      28.17647,
-      29.058823,
-      3.9411764,
-      4.0588236,
-      0.8235294,
-      0.23529412,
-      50.87699890136719,
-      4.8235292
+      16,
+      28,
+      28.875,
+      3.5625,
+      4.125,
+      0.75,
+      0.1875,
+      52.090999603271484,
+      4.8125
      ],
      [
       "Klay Thompson",
       "Heat",
-      29,
-      24.827587,
-      14.24138,
-      2,
-      2.137931,
-      0.51724136,
-      0.79310346,
-      41.69200134277344,
-      3.586207
-     ],
-     [
-      "Lauri Markkanen",
-      "Jazz",
-      15,
-      30.8,
-      18,
-      6.133333,
-      1.7333333,
-      0.6666667,
-      0.6,
-      40.58000183105469,
-      3.4666667
+      28,
+      24.892857,
+      14.25,
+      1.9642857,
+      2.1785715,
+      0.53571427,
+      0.71428573,
+      41.95600128173828,
+      3.607143
      ],
      [
       "Tristan da Silva",
       "Magic",
-      27,
-      30.407408,
-      13.962963,
-      3.7407408,
-      1.6296296,
-      0.5555556,
-      0.18518518,
-      46.233001708984375,
-      3.3333333
+      26,
+      30.076923,
+      14.115385,
+      3.6538463,
+      1.5769231,
+      0.42307693,
+      0.1923077,
+      46.290000915527344,
+      3.3846154
      ],
      [
       "Duncan Robinson",
       "Pistons",
-      23,
-      29.826086,
-      15.347826,
-      2.0434783,
-      2.4347825,
-      1.0434783,
-      0.17391305,
-      43.599998474121094,
-      3.3043478
+      22,
+      30.181818,
+      15.681818,
+      2.090909,
+      2.3181818,
+      1.0909091,
+      0.18181819,
+      43.62099838256836,
+      3.3636363
+     ],
+     [
+      "Lauri Markkanen",
+      "Jazz",
+      14,
+      30.142857,
+      17.142857,
+      6.214286,
+      1.7857143,
+      0.64285713,
+      0.5714286,
+      39.0629997253418,
+      3.2142856
      ]
     ]
    },
@@ -8717,7 +8740,7 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      12.714286
+      12.925926
      ],
      [
       "Victor Wembanyama",
@@ -8732,19 +8755,19 @@ window.DATOS = {
     "dec": 1,
     "top": [
      [
+      "Trae Young",
+      "Wizards",
+      9
+     ],
+     [
       "Josh Giddey",
       "Bulls",
       8.925926
      ],
      [
-      "Trae Young",
-      "Wizards",
-      8.903226
-     ],
-     [
-      "Davion Mitchell",
-      "Heat",
-      8.896552
+      "Nikola Jokic",
+      "Nuggets",
+      8.892858
      ]
     ]
    },
@@ -8761,7 +8784,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.2413793
+      2.2857144
      ],
      [
       "Cooper Flagg",
@@ -8783,7 +8806,7 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.2413793
+      2.25
      ],
      [
       "Donovan Clingan",
@@ -8800,7 +8823,7 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      4.8235292
+      4.8125
      ],
      [
       "Luka Doncic",

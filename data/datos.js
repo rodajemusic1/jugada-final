@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T19:53:18.970Z",
+ "actualizado": "2026-12-24T20:53:48.532Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "Indios de Mayaguez triunfan y completan el cuadro semifinalista en béisbol de Puerto Rico",
+   "resumen": "blanquearon 9-0 a los Senadores de San Juan para asegurar el último pasaje a la postemporada",
+   "enlace": "https://listindiario.com/el-deporte/20261224/indios-mayaguez-triunfan-completan-cuadro-semifinalista-beisbol-puerto-rico_934953.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T19:39:08.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d7461c232c.jpeg",
+   "calor": 6.9
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Spurs versus Knicks en partido de revancha de las Finales NBA en jornada de Navidad",
@@ -10,7 +20,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:14:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d6ea564164.jpeg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "boxeo",
@@ -20,7 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T18:29:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GR3KHXGP25CEPDIBNAZOFM5OSY.png?auth=5323d6b32c75de4160a6befa8f634b4f6fdba7f29e04d370a6cbe644998d67a9&smart=true&width=1170&height=658",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -30,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:16:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MJUWV44TWRKQRN7IYLZTN3PPTE.jpg?auth=c6e933ddfd95baf066ffc8fc6d129e35d38beb0492b9ee76467af05631b2d67b",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -40,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:15:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKBU3MI4LRAJTFKC5M4IQZIW7Q.jpeg?auth=d0cbc938b70eb5a95436342a19e3cf54d6b351783f597a71c72d268ee08279c9",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -50,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:12:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYUEGSRJ65AMXM44YEMSPOZRKI.jpg?auth=b066d4eaab31d3ad60e35922d3c7705bc930ba06e777db486948ec1d5b2260af",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -60,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:11:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MM3E5VB5KRAGXJZVLIH76XDBIY.jpeg?auth=866103e467e4083a0d31530f07aaf266889e05dfe8db2946d5e69b6bed05b2d7",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -70,7 +80,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T18:06:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KPZNLV2XO5GUVCQV2PI2VGAQNQ.png?auth=2cef0c4daaf2258fd32d099d2ee908dc47fd3a7df1419cb16c9d66d5571aec2d&smart=true&width=2752&height=1536",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -80,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T17:58:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A4NJUWTPEZLLJMD6BWH4QZUSKQ.jpg?auth=bcd4d66c0d1b96276942368ba3d166813be041575d2b79a7365287c5f0cb0f2c",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "boxeo",
@@ -90,7 +100,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T17:37:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WYV6YU62IBBH5CHRPFFWTO3FHI.jpg?auth=b9c0b5df1ebeb6b9e4c3bbe7df1e739f7d697bf19c4d168056783f9c2cafb733&smart=true&width=852&height=479",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -100,7 +110,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T16:39:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U7V2CL4G25FIRPPPZ7P5KFZXVY.jpg?auth=05732b19cf412ad45919cdcdf9a4e113928f8e02219299074cdce431f5d4eefe&smart=true&width=1920&height=1080",
-   "calor": 13.9,
+   "calor": 13.4,
    "medios": 3
   },
   {
@@ -111,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T16:05:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6N3OJFE4WFAVPLTUZ5VX5MOVVQ.jpg?auth=b1394b2a2107b4b558efa58e468dff174a429bcacf3660278dc3a8cf39bcd6e7",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -121,7 +131,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T16:00:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251552_102153_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Licey seleccionó a Noelvi Marte con la intención de fortalecer",
+   "resumen": "Los Tigres del Licey seleccionaron a Noelvi Marte como su primera escogencia en el Draft de Reingreso , de cara a la semifinal del Round Robin de Lidom . Marte, uno de los candidatos al premio de…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-licey-selecciono-a-noelvi-marte-con-la-intencion-de-fortalecer/3758166",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-24T15:41:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-licey-selecciono-a-noelvi-marte-con-la-intencion-de-fortalecer-fa4ca695-focus-0.07-0.39-400-300.jpg",
+   "calor": 10.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -131,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:39:37.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261209/1247860_221715_still.0000001.jpg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -141,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:39:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJSLS2BRDNBHLCXX3MMTCI32WI.jpg?auth=12f2d7d8dd243305b9dba366c1fcef16ad798ee3348d0c47de38637bda2186d9",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -151,7 +172,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-aguilas-cibaenas-centran-en-el-relevo-sus-selecciones-del-draft-8026ae81-focus-min0.06-0.36-400-300.jpg",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -162,7 +183,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-apuesta-a-pitcheo-con-roansy-contreras-y-vallimont-b1c34599-focus-min0.01-0.42-400-300.jpg",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -173,7 +194,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:10:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom--licey-venden-sus-abonos-entre-nueve-y-27000-mil-pesos-35a2fbe8-focus-0.11-0.34-400-300.jpg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -184,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:09:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DO7EKIFUIHN63Q652D73SVKB4.jpg?auth=42aa6415d9b8b29876117a7cafa870354278bd6a78307fcf697e7349e49f1a03",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -194,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T15:07:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/APWTKNVP7NPINI4WIDHNCDPGJQ.jpg?auth=eec88e8863cdfed4a7791d8d6359b3f7adeb6236317e4a08c9660b4b95d9e023",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -204,7 +225,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-pone-a-la-venta-abonos-para-round-robin-semifinal-12b7af98-focus-0-0-400-300.jpg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -215,7 +236,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T14:43:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K75OZZNI6JGPVDGUUH7PGXUCZQ.png?auth=d8c4f1d8688aa3961870cd1c43c6329dc7de5f29916ff93f2fc0a7e54615f5da&smart=true&width=1920&height=1080",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -225,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:17:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1253040_140641_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -235,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T14:10:05.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 8.6,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -246,7 +267,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T14:07:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2F54WWMKHJGC7EDO5SG3JKDHWE.jpg?auth=6beca9d595df5ddda0564e107054982a9f6edc9ccee525362c8dd8ece0c02d1b&smart=true&width=1920&height=1080",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -256,7 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:04:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -266,7 +287,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:32:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -276,7 +297,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:31:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZS7YEMFZRRG57KD2LLGYSJVWZQ.png?auth=baba3a51d22f1e3cb41dd73de682a5f979145e7411d80ddfb74ce72a49b91e09&smart=true&width=2752&height=1536",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -286,7 +307,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T11:44:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A7XDPK33H5HC7OR6D4LVYFVFEI.jpg?auth=259b36153496f37da95de3bd60ff6fd28090574d2742d4d35ca64628bbfec233&smart=true&width=1920&height=1080",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -296,7 +317,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T10:03:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -306,7 +327,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:19:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -482,17 +503,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Ronny Simon fue el primer seleccionado en el Draft de Reingreso de Lidom del torneo 2026-27",
-   "resumen": "El brillante jugador de los Toros fue escogido por las Estrellas, El Licey se quedó con Noelvi Marte en la primera ronda, mientras que el Escogido tomó a Roansy Contreras y las Aguilas a Wily Peralta",
-   "enlace": "https://listindiario.com/el-deporte/20261223/ronny-simon-primer-seleccionado-draft-reingreso-nlidom-tornbeo-2026-27_934828.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-23T21:58:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
-   "calor": 11.5,
-   "medios": 3
-  },
-  {
    "deporte": "futbol",
    "titulo": "Cristiano Ronaldo conquista la Supercopa de Arabia y queda a 8 goles",
    "resumen": "El portugués Cristiano Ronaldo marcó de penalti el segundo tanto de Al Nassr en la final de la Supercopa de Arabia Saudí ( 1-3 ), disputada en Kuwait, contra el Al Ahli , encarrilando el título para…",
@@ -515,15 +525,15 @@ window.DATOS = {
    "medios": 4
   },
   {
-   "deporte": "beisbol",
-   "titulo": "MLB dice que perdió dinero 7 campañas seguidas en carta al Congreso sobre tope salarial",
-   "resumen": "Rob Manfred sostuvo que la participación de los jugadores en los ingresos de la liga ha disminuido durante los últimos cuatro convenios laborales",
-   "enlace": "https://listindiario.com/el-deporte/20261223/mlb-dice-perdio-dinero-7-campanas-seguidas-carta-congreso-sobre-tope-salarial_934807.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-23T18:33:40.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
-   "calor": 5.5,
-   "medios": 2
+   "deporte": "futbol",
+   "titulo": "“El partido era de 4-0″: la filosa opinión del periodista amigo de Cristiano Ronaldo tras la final del Mundial entre Argentina y España",
+   "resumen": "Edu Aguirre dio su punto de vista en el programa El Chiringuito minutos después de la consagración de la selección española en Nueva Jersey",
+   "enlace": "https://www.infobae.com/deportes/2026/07/19/el-partido-era-de-4-0-la-filosa-opinion-del-periodista-amigo-de-cristiano-ronaldo-tras-la-final-del-mundial-entre-argentina-y-espana/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T18:05:43.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/45AJFDV72NGQPNILPAQI7RC7X4.png?auth=87ffd36c7aa521583de9893191c19930167bd11e3637db918155cc713d805895&smart=true&width=2752&height=1536",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "boxeo",

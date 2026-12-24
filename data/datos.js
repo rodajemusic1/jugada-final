@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T10:00:14.552Z",
+ "actualizado": "2026-12-24T11:02:07.189Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,19 +8,72 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
    "fuente": "AS",
-   "fecha": "2026-12-24T09:50:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SRSL2VDW5LXZBXBOJL5X7LF4A.jpg?auth=5e6053c822a7c77bd3fa5d162282781950322250476f620a18f16e19e66c9049",
+   "fecha": "2026-12-24T10:50:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XBO32OA2FZN2HMZS5LQ3MVGSIM.jpg?auth=7bc1e5141ce8fce867db63badcfcfdfe0826fa5afe3df812aa4c5cfd8dad80d6",
    "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Diomande se lo pasa en grande bailando durante sus vacaciones de Navidad: ojo a la camiseta que lleva",
-   "resumen": "El futbolista del Real Madrid compartió este momento con un artista de su país durante sus vacaciones navideñas. Atentos a la camiseta que lleva puesta durante el vídeo.",
-   "enlace": "https://as.com/futbol/videos/asi-se-disfruta-de-la-navidad-el-baile-viral-de-diomande-en-sus-vacaciones-f202612-v/",
+   "titulo": "El jugador clave del Real Madrid para ganar la ’16′: lo que dice la CBS lo debe escuchar todo el madridismo",
+   "resumen": "Los periodistas de la CBS ensalzaron la figura de este jugador del Real Madrid y afirmaron que las posibilidades de que el club blanco gane la próxima Champions pasan por sus botas.",
+   "enlace": "https://as.com/futbol/videos/la-cbs-dicta-sentencia-sobre-lo-que-necesita-el-madrid-para-ganar-la-16-de-escucha-obligada-para-el-madridista-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-24T09:34:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNGMWWMCB5GBLMJED5JASWUOMU.png?auth=33d3098b9ae30002e23e81543181122cdbe8a03fb31ce08ba11e8b38ecd0407a",
-   "calor": 7.3
+   "fecha": "2026-12-24T10:32:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/K57F7AUH6ZC4RCLKI76OPJCT5Y.png?auth=551c6de311c61388a2de5d2eecd51ba5ee03f152c60b01dc9483d80ad2e2a1c2",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La Euroliga rompe la banca: 230 millones por sus derechos televisivos",
+   "resumen": "SKAI/SportFM TV se hace con los derechos de la competición para Grecia en un acuerdo con cifras históricas en el baloncesto europeo.",
+   "enlace": "https://as.com/baloncesto/euroliga/la-euroliga-rompe-la-banca-230-millones-por-sus-derechos-televisivos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:03:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "UEFA, FIFA y los 50.000 folios del Real Madrid sobre el Caso Negreira",
+   "resumen": "El organismo rector del fútbol europeo estudia las implicaciones del caso y una posible sanción deportiva.",
+   "enlace": "https://as.com/futbol/uefa-fifa-y-los-50000-folios-del-real-madrid-sobre-el-caso-negreira-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T10:00:16.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261001/1220763_155617_still.0000001.jpg",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Caso Negreira, fase clave",
+   "resumen": "El mayor escándalo de la historia reciente del fútbol español se encuentra en un momento importante. La jueza debe determinar si continúa el procedimiento o si el polémico caso acaba archivado.",
+   "enlace": "https://as.com/futbol/caso-negreira-fase-clave-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T09:58:34.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261002/1221069_103355_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Futuro incierto para Hamza Abdelkarim",
+   "resumen": "El delantero egipcio, con contrato hasta 2030, apenas ha tenido minutos. Una cesión podría ser una buena salida.",
+   "enlace": "https://as.com/futbol/primera/futuro-incierto-para-hamza-abdelkarim-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T09:30:32.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260514/1171547_134235_still.0000001.jpg",
+   "calor": 10.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al Nassr se rinde al Madrid: “La grandeza no conoce colores”",
+   "resumen": "El Real Madrid felicitó a Cristiano y Al Nassr por la Supercopa y el equipo arabé les contestó.",
+   "enlace": "https://as.com/futbol/internacional/al-nassr-se-rinde-al-madrid-la-grandeza-no-conoce-colores-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T09:10:34.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252862_220029_still.0000001.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,17 +83,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:32:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249788_121440_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
-   "titulo": "La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina: apunta a ser una superestrella",
+   "titulo": "La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina",
    "resumen": "El jugador español completó su mejor partido en la NBA con 25 puntos, 7 rebotes, 7 asistencias y 3 tapones.",
    "enlace": "https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-24T08:19:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -50,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T08:03:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VR5YMBZLTBGEXKPCLYZJYRWJTQ.jpeg?auth=4abbc81a0e223a8e68801ea3b0049dbacee5b02a79f0601038fb9a2bfbd0aac5",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:47:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -70,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:45:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1249908_162548_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -80,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SRN5YFF6JBP53EAFUIF7GNNFOU.jpg?auth=b0ae6c43bdd8cd8e648cd0fad64988491ed38fb2ccee1ddcda8697a735634a57",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -90,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:30:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261109/1235593_102524_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -100,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:22:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260518/1172751_083820_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -110,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:18:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LF47ZAKUM5KDDK3UEJTVJJ5H6M.jpg?auth=2c8ecc735e582cf8cf07f47a68723436e480e6882b02ab9d8f8e4b3479314450",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:54:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -130,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T06:14:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -140,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T05:27:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -150,7 +203,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -161,7 +214,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -171,7 +224,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:43:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FHHYXA2YJNBO7JKVAR2TF4HLLI.png?auth=7b1732181883c0d4a71bea4dccd0faed92c679f78ac4d7b4556bb304633926dc&smart=true&width=2752&height=1536",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "boxeo",
@@ -181,7 +234,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -191,7 +244,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -202,7 +255,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -212,7 +265,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T02:37:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K73WWRHT7FDY5GWVQNOISN3NRI.JPG?auth=f4fe5701983db6780e26b91d3fd603e33325c9735a69e1dc13e7b41a07734d31&smart=true&width=1920&height=1080",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "beisbol",
@@ -222,7 +275,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:44:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 9.4,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -233,7 +286,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T01:37:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4MEKJDKK5BFZHK2EMXXHACXMH4.png?auth=7e7629e1febea4b1d9577c71d044ff12d1701fc1afea1d8b523b6ed50000a448&smart=true&width=1178&height=663",
-   "calor": 3.3
+   "calor": 6.8,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -243,7 +297,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -253,7 +307,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:26:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -263,38 +317,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T00:55:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L4KANO7IBNH67LEL56DG2SOTSE.JPG?auth=5f66beb1b59cbeec305660879d9180ba1ccdd247bec4a8b3acdc70efcefdf8fd",
-   "calor": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los millones de la televisión y un modelo “diabólico”",
-   "resumen": "LaLiga plantea retocar el actual modelo de reparto de los ingresos por los derechos audiovisuales. Algo que puede generar tensiones con algunos clubes.",
-   "enlace": "https://as.com/futbol/primera/los-millones-de-la-television-y-un-modelo-diabolico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T00:28:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZWIZXKHDWZA57KWLEF57XYEJXY.jpg?auth=cad7cfdd0edba6c8f0e61dff56977332576b40d51bb1686e0a90f61004b2d470",
-   "calor": 2.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Algeciras, un proyecto para ilusionar",
-   "resumen": "Rodrigo Serratos preside desde hace un mes el club andaluz, el más importante de P30 Sports Partners.",
-   "enlace": "https://as.com/futbol/primera-rfef/el-algeciras-un-proyecto-para-ilusionar-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T00:23:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZODM4GA3OJAGZHU5ILR4I62JVQ.jpg?auth=557bcf2026bdaba539eb0e46e19e75d9feb414bb68243049ecbcba412a426c14",
-   "calor": 2.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ronny Simon conquista la triple corona moderna",
-   "resumen": "Simon bateó .358, OBP de .470 y slugging .566. Es apenas el sexto jugador en la historia de la liga en ganar la triple corona moderna.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261223/ronny-simon-conquista-triple-corona-moderna-perfila-favorito-mvp_934867.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T00:15:29.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fcc7903df.jpeg",
-   "calor": 6.6,
-   "medios": 2
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -304,7 +327,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/wily-peralta-va-por-el-carril-de-adentro-para-el-pitcher-del-ano-50951bc3-focus-0.15-0.45-400-300.jpg",
-   "calor": 6.6,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -315,7 +338,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ronny-simon-el-1er-bate-que-estrellas-no-podian-dejar-pasar-8a17ac14-focus-min0.16-0.58-400-300.jpg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -326,17 +349,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T23:56:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/09/karl-anthony-towns-decidimos-hacer-algo-diferente-y-no-nos-funciono-b9dde1c4-focus-min0.15-0.64-400-300.jpg",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Grandes nombres que se marcharon del Madrid en el mercado de invierno",
-   "resumen": "El mercado de invierno no suele ser época de grandes movimientos en las oficinas de Chamartín, pero la historia blanca guarda excepciones. Repasamos los nombres de los futbolistas que buscaron nuevos…",
-   "enlace": "https://as.com/futbol/fotorrelato/grandes-nombres-que-se-marcharon-del-madrid-en-el-mercado-de-invierno-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T23:28:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
-   "calor": 2.2
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -346,7 +359,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T23:02:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -356,7 +369,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T22:06:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CZEEB6VSMBCFZHRGBKGXEYAMLM.jpg?auth=d9d01c17b20b2a313e6653d38224a32ef825e7f28d83d47dfe6b27f4518a5b0d",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -421,16 +434,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Tavares: “Nunca vi a nadie meter tantas canastas seguidas como a Carroll”",
-   "resumen": "El pívot caboverdiano habla tras superar a Jaycee Carroll como el extranjero con más partidos en la historia del Real Madrid.",
-   "enlace": "https://as.com/baloncesto/euroliga/tavares-nunca-vi-a-nadie-meter-tantas-canastas-seguidas-como-a-carroll-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T19:53:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5XKSLR6JCFCDTMLMGRAKQSKO3U.jpg?auth=c39bff8c082ed84538b6154e45652cda581f496c27be6b45dbef9d086a43ec24",
-   "calor": 1.5
   },
   {
    "deporte": "futbol",

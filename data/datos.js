@@ -1,38 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-24T04:02:22.433Z",
+ "actualizado": "2026-12-24T05:04:51.474Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "¿Qué es el Boxing Day y cómo será en 2026?",
-   "resumen": "Una vez más, la Premier League se juega en el clásico Boxing Day del fútbol inglés este 26 de diciembre, con 7 partidos imperdibles.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/9706489/boxing-day-premier-league-futbol-ingles-historia-tradicion-partidos-calendario-fixture",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T03:46:38.000Z",
-   "imagen": null,
-   "calor": 5.9
+   "deporte": "baloncesto",
+   "titulo": "El calendario deportivo de fin de año con el Boxing Day de la Premier League, la NBA, el tenis y la pelea de Jake Paul en el foco",
+   "resumen": "La agenda no da respiro y habrá eventos para disfrutar en Noche Buena, Navidad y Año Nuevo",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/el-calendario-deportivo-de-fin-de-ano-con-el-boxing-day-de-la-premier-league-la-nba-el-tenis-y-la-pelea-de-jake-paul-en-el-foco/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T04:43:10.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/FHHYXA2YJNBO7JKVAR2TF4HLLI.png?auth=7b1732181883c0d4a71bea4dccd0faed92c679f78ac4d7b4556bb304633926dc&smart=true&width=2752&height=1536",
+   "calor": 7.3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Marc Bernal acuerda con Barcelona hasta 2031",
-   "resumen": "El nuevo contrato incluye una cláusula de rescisión de 500 millones de euros, según informó una fuente a ESPN.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17670715/marc-bernal-renueva-barcelona-hasta-2031-oficial",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T03:46:38.000Z",
-   "imagen": null,
-   "calor": 9.9,
+   "deporte": "boxeo",
+   "titulo": "Jake Paul volverá al ring tras su doble fractura de mandíbula para enfrentar a Cédric Doumbé: hora, TV y todo lo que hay que saber",
+   "resumen": "El estadounidense regresa al cuadrilátero en Dubái para medir fuerzas con el especialista francés en un combate de ocho asaltos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/24/jake-paul-volvera-al-ring-tras-su-doble-fractura-de-mandibula-para-enfrentar-a-cedric-doumbe-hora-tv-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-24T04:42:48.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Los principales líderes de la LIDOM",
+   "resumen": "Ronny Simon fue el pelotero más productivo esta temporada del béisbol invernal.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/principales-lideres-lidom_934853.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T04:00:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
+   "calor": 13,
    "medios": 2
   },
   {
    "deporte": "beisbol",
-   "titulo": "Manfred, en carta al Congreso, afirma que MLB pierde dinero",
-   "resumen": "Rob Manfred envió al Congreso una carta de 25 páginas y sostiene que la MLB ha operado con pérdidas las siete campañas más recientes.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17672283/mlb-manfred-carta-congreso-perdidas-dinero-siete-anos",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T03:46:38.000Z",
-   "imagen": null,
-   "calor": 13.9,
-   "medios": 3
+   "titulo": "Wellington Cepeda no dirigió al Licey por lealtad a Gilbert Gómez",
+   "resumen": "Wellington Cepeda, coach de banca de los Tigres, rechazó la oferta de ser manager del Licey por lealtad a Gilbert Gómez.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/wellington-cepeda-dirigio-licey-lealtad-gilbert_934851.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T04:00:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
+   "calor": 9
   },
   {
    "deporte": "futbol",
@@ -42,7 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T02:37:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K73WWRHT7FDY5GWVQNOISN3NRI.JPG?auth=f4fe5701983db6780e26b91d3fd603e33325c9735a69e1dc13e7b41a07734d31&smart=true&width=1920&height=1080",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -52,7 +61,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:44:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 12.4,
+   "calor": 11.8,
    "medios": 2
   },
   {
@@ -63,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T01:37:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4MEKJDKK5BFZHK2EMXXHACXMH4.png?auth=7e7629e1febea4b1d9577c71d044ff12d1701fc1afea1d8b523b6ed50000a448&smart=true&width=1178&height=663",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -73,7 +82,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "beisbol",
@@ -83,17 +92,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:26:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "FBS adeuda 148 mdd a exentrenadores esta temporada",
-   "resumen": "Las universidades de la FBS adeudan a sus exentrenadores de fútbol americano más de 148 millones de dólares en \"dinero muerto\" para la temporada 2026.",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17672659/fbs-escuelas-adeudan-148mdd-exentrenadores-futbol-americano",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T01:15:52.000Z",
-   "imagen": null,
-   "calor": 4.6
+   "calor": 7.7
   },
   {
    "deporte": "futbol",
@@ -103,18 +102,40 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T00:15:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/18/6b25fcc7903df.jpeg",
-   "calor": 9.6,
+   "calor": 9.1,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Wily Peralta va por el carril de adentro para el Pitcher del Año",
+   "resumen": "En una liga en la que se bateó .260, el promedio más alto en los últimos doce años, cinco lanzadores sobrevivieron y mostraron sus credenciales al máximo galardón. Wily Peralta , de los Gigantes del…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/wily-peralta-va-por-el-carril-de-adentro-para-el-pitcher-del-ano/3757659",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-24T00:15:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/24/wily-peralta-va-por-el-carril-de-adentro-para-el-pitcher-del-ano-50951bc3-focus-0.15-0.45-400-300.jpg",
+   "calor": 9.1,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Ronny Simón, el 1er bate que Estrellas no podían dejar pasar",
+   "resumen": "Para Ángel Ovalles , gerente general de las Estrellas , escoger a Ronny Simón con el primer turno del draft de reingreso era un pitcheo al que no se le podía fallar. Selección de jugadores clave “Es…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/lidom-ronny-simon-el-1er-bate-que-estrellas-no-podian-dejar-pasar/3757580",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T23:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ronny-simon-el-1er-bate-que-estrellas-no-podian-dejar-pasar-8a17ac14-focus-min0.16-0.58-400-300.jpg",
+   "calor": 11,
    "medios": 2
   },
   {
    "deporte": "baloncesto",
-   "titulo": "¿El dúo más temible de la NBA? Podrían ser Wemby y el tablero",
-   "resumen": "La superestrella de San Antonio, 2.24 metros (7 pies, 4 pulgadas) de estatura, ha encontrado una nueva forma de atormentar a las defensas de la NBA.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17667745/nba-wembanyama-spurs-alley-oop-tablero",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T00:11:24.000Z",
-   "imagen": null,
-   "calor": 4.1
+   "titulo": "Towns consigue su doble-doble número 142 con Nueva York",
+   "resumen": "Karl-Anthony Towns volvió a responder con una sólida actuación individual, al registrar 22 puntos y 15 rebotes , pero su esfuerzo no fue suficiente para evitar que los New York Knicks cayeran 127-114…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/23/towns-consigue-su-doble-doble-numero-142-con-nueva-york/3757725",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T23:56:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/06/09/karl-anthony-towns-decidimos-hacer-algo-diferente-y-no-nos-funciono-b9dde1c4-focus-min0.15-0.64-400-300.jpg",
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -124,7 +145,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T23:27:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MBP2IPZ4ABF3LDQMEKAEXOMKLU.JPG?auth=66369038c794ffc4f71fa3e608699cb06886578a3b31d1efe51b8fd27758c680&smart=true&width=2240&height=1260",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -134,7 +155,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T23:02:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -144,8 +165,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T22:26:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c490749291.r_d.447-152-0.jpeg",
-   "calor": 16.7,
-   "medios": 4
+   "calor": 12.2,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -155,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T22:22:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7XIXHZHIDVMEBAUTZ6OPGU5NSY.jpg?auth=9d633483fb4cdd0966a4bfc447a3bc45e0061df91c2916fe78bbdb26de7e5826",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -165,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T22:06:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CZEEB6VSMBCFZHRGBKGXEYAMLM.jpg?auth=d9d01c17b20b2a313e6653d38224a32ef825e7f28d83d47dfe6b27f4518a5b0d",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -175,7 +196,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T21:58:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
-   "calor": 14.5,
+   "calor": 13.9,
    "medios": 3
   },
   {
@@ -186,7 +207,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:50:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YLQUZ4J4RNDHDNUC2XLU3TVNMA.JPG?auth=e9ed1c1be9e7b96cab4395aeb741551348a14a3c21e30635a7d68669ec217351&smart=true&width=2702&height=1520",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -197,7 +218,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:35:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IGGBUKDXF5EATF4OG546A7UPZA.jpg?auth=b65d6aaa782e41d89c346e556d7be71727cb306c7696abfa7537dda3d13e721a&smart=true&width=1920&height=1080",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -207,8 +228,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T21:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/afp20261223e3bp98gv1midresfblkuwksasupercupahlinassrpodium-837a9e2a-focus-0.05-0.61-400-300.jpg",
-   "calor": 20.2,
-   "medios": 5
+   "calor": 15.7,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -218,7 +239,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T21:19:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GWOH3LJ57FGEXJSACDJYO7OEA4.png?auth=86b927338d660c234ad503266aa3111d0b36d5c741082dc812260716342afaff&smart=true&width=1366&height=768",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -228,7 +249,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T21:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/11/laliga-chris-duarte-y-rodions-kurucs-se-destacan-en-el-triunfo-da032f9e-focus-min0.09-0.52-400-300.jpg",
-   "calor": 8.1,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -239,7 +260,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T21:16:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z6AXYCTXOROUHLTYXXKZWVSGYI.jpg?auth=cd0e3e2f81809124f10d10da2614c128f59ab578ad85ee970094dd4d073451af",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -249,28 +270,48 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T21:16:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBDHT4UI7VPL3AHWO2C4GYTLDE.jpg?auth=d911ff8ba393246fc93c31dc52b79107eaf8b05666b6bf81562816967e32e4e1",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
-   "titulo": "Simeone cumple 15 años como entrenador de Atlético de Madrid",
-   "resumen": "El argentino es el DT que más partidos dirigió al Colchonero y el que más títulos ganó en la historia del club.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/12847507/los-numeros-del-cholo-simeone-como-dt-de-atletico-madrid",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T21:02:18.000Z",
-   "imagen": null,
-   "calor": 6.5,
-   "medios": 2
+   "titulo": "Un rayo deja seis muertos y 11 heridos en Sudáfrica",
+   "resumen": "Un rayo mató a seis personas e hirió a 11 que se encontraban en un partido de fútbol en una aldea del norte de Sudáfrica , informaron las autoridades locales. El incidente ocurrió en un campo…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/23/un-rayo-deja-seis-muertos-y-11-heridos-en-sudafrica/3757626",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-23T20:57:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/24/afp20240629dpa-pa240629-99-579073dpaiv1highreseuro2024germanydenmark-a03db45e-focus-min0.3-0.72-400-300.jpg",
+   "calor": 3.4
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "NBA Power Rankings: La lista de deseos navideños de cada equipo",
-   "resumen": "¿Qué tiene tu equipo favorito en su lista de deseos para esta temporada navideña? Nuestros expertos de la NBA lo analizan en la clasificación de esta semana.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17671543/nba-power-rankings-lista-deseos-navideno-cada-equipo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T20:39:27.000Z",
-   "imagen": null,
-   "calor": 2.3
+   "deporte": "futbol",
+   "titulo": "Bellingham no duda ni un segundo en elegir a los dos mejores jugadores con los que ha jugado",
+   "resumen": "El jugador inglés del Real Madrid fue preguntado por un fan y no tardó en contestar.",
+   "enlace": "https://as.com/futbol/videos/bellingham-no-duda-ni-un-segundo-al-elegir-al-mejor-jugador-con-el-que-ha-jugado-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-23T20:55:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FODNPWX7H5AKJDFJURAATEFI64.png?auth=ac15416d3c02d1e0f283477267b048fc66b2fd9ac6473d07456890949fd59a17",
+   "calor": 3.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Newell’s y Real Madrid disputarán un partido de leyendas en Rosario: los detalles",
+   "resumen": "Se jugará el sábado 16 de enero en el estadio Coloso Marcelo Bielsa",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/newells-y-real-madrid-disputaran-un-partido-de-leyendas-en-rosario-los-detalles/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T20:52:00.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ULVMPWVCUVFHNE3H4AGHDKKLL4.png?auth=d972d2f87dc6baa0d41da5b44c3af0cd23de92adbf1f27335d4d4fc44c7b4445&smart=true&width=2752&height=1536",
+   "calor": 11.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El entrenador de Colón habló tras la polémica alrededor del jugador expulsado en la final con Deportivo Madryn: qué pasó en el vestuario",
+   "resumen": "Iván Delfino se refirió al episodio que involucró a Mauro Peinipil en el partido que definió el ascenso a la Liga Profesional",
+   "enlace": "https://www.infobae.com/deportes/2026/12/23/el-entrenador-de-colon-hablo-tras-la-polemica-alrededor-del-jugador-expulsado-en-la-final-con-deportivo-madryn-que-paso-en-el-vestuario/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-23T20:34:38.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7CVR64SJ6NCULDB4AGF2ULPCOI.png?auth=5733160fb21c9b60d0f83670fe9bdd5edfb7bef2b4e0eedbbc4194cab598b4b0&smart=true&width=2752&height=1536",
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -280,7 +321,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:32:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6BND5PFJ2RCTLBSVYOVY6NQC34.JPG?auth=9b5929c05a958442711c5de92b5e7b31bdb20cac1e50cac329e56801ab0e4a15",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -290,7 +331,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T20:04:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BPZQKRZR3ZFXBIG5S3GA4PTALM.png?auth=835bc9573bf32e4c7ef2b1e16c53567f6463f08e6b970e8e16f5815a49a295dc",
-   "calor": 7.5,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -301,7 +342,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:53:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5XKSLR6JCFCDTMLMGRAKQSKO3U.jpg?auth=c39bff8c082ed84538b6154e45652cda581f496c27be6b45dbef9d086a43ec24",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -311,7 +352,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:50:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DE667JOC3RKBHPOSR4VPTJFQTY.jpg?auth=36996d79c64bfa1c7a7371fff55bc39cfb70f9126eb498958ccbc4b75d8a3acb",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -321,7 +362,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:47:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MP3V5QUKIJM27L3TW3WHSEMWSM.jpg?auth=7c08c337ad8afbf13d7cc81b4e92ad134b1bc12a82f45ae5eb97740ffb0fdcdc",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -331,18 +372,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-23T19:22:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UROY2VM3YFDAHEOF2I7Z53GJVU.JPG?auth=b64ebdc3e2cc9982143ba8acc36403bfcf0d2416b31ea6f8deb58a0d3290ae09&smart=true&width=3310&height=1862",
-   "calor": 19.2,
-   "medios": 5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
-   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T19:22:01.000Z",
-   "imagen": null,
-   "calor": 1.7
+   "calor": 14.7,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -352,7 +383,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:01:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7CVSYACDPBBTNMDBPAA35447Z4.jpg?auth=f7bba5054886f3f3ad8432233b01906856e8e4fe16056b7a7d5889202d017db7",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -362,7 +393,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T19:01:26.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c19ab0d614.jpeg",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -372,7 +403,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T19:00:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CRLNZF6F6FBUBGZM6FPTX56H6A.jpg?auth=4d8d580987f2725a087c81ed34866775e0768106a891349a74a6af6fe025d306",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -382,7 +413,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-23T18:54:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P77C7MPK2FEOHEDO2VCXJSNGFQ.jpg?auth=888d3c876d353f54892386f85fa9a84a72ab0c4999136714a58e3ea03ed38980",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -392,8 +423,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T18:33:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c12a1916ed.jpeg",
-   "calor": 10.8,
-   "medios": 3
+   "calor": 6.2,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -403,8 +434,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T17:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/23/grandes-ligas-dice-al-congreso-que-pierde-dinero-desde-el-covid-19-ed2fd9ad-focus-0-0-400-300.jpg",
-   "calor": 10.3,
-   "medios": 3
+   "calor": 5.8,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -414,7 +445,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-23T16:48:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2024/11/22/lidom-con-bateo-oportuno-y-relevo-efectivo-los-toros-ganan-focus-0.15-0.65-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -425,18 +456,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-23T14:06:03.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b3bf842ec8.r_d.656-349-0.jpeg",
-   "calor": 11.5,
-   "medios": 3
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Contragolpe: Jake Paul se juega su carrera y la quijada ante Doumbé",
-   "resumen": "Jake Paul arriesga más de la cuenta al regresar al ring, Haney recupera la confianza y Bam comete un grave error. Sigue el pulso del boxeo en Contragolpe de ESPN",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17662336/jake-paul-vs-cedric-doumbe-carrera-quijada-contragolpe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T14:03:58.000Z",
-   "imagen": null,
-   "calor": 0
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -481,38 +502,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "62 aniversario del duelo Juan Marichal Milcíades Olivo",
-   "resumen": "Entre los memorables duelos de pitcheos del béisbol dominicano está registrado en letras doradas el de Milcíades Olivo , Tigres de Licey , y Juan Marichal , Leones del Escogido, el miércoles 23 de…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/23/62-aniversario-del-duelo-juan-marichal-milciades-olivo/3756810",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T05:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/02/02/imagen-300126--dl-con-juan-marichal-055-fb6bab46-focus-0.45-0.2-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Round robin abre el domingo 27 de diciembre y cierra el 18 de enero",
-   "resumen": "Las Estrellas Orientales recibirán a las Águilas Cibaeñas, en el Estadio Tetelo Vargas, y los Tigres del Licey a los Leones del Escogido en el Estadio Quisqueya Juan Marichal el próximo domingo 27 de…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero/3756868",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-23T05:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/23/round-robin-abre-el-domingo-27-de-diciembre-y-cierra-el-18-de-enero-343a74da-focus-0-0-400-300.jpg",
-   "calor": 11.5,
-   "medios": 3
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "El Licey remonta, vence al Escogido y culmina en la segunda posición en la serie regular",
-   "resumen": "Con un ataque de 10 imparables encabezado por Ronny Mauricio y Sergio Alcántara los Tigres superaron 10 vueltas por 7 a los Leones",
-   "enlace": "https://listindiario.com/el-deporte/20261222/licey-remonta-vence-escogido-culmina-segunda-posicion-serie-regular_934775.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-23T03:35:30.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2b411ceddd1.r_d.463-147-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "José Quiles: “Queremos a Cristóbal Lorente y a Picasso”",
    "resumen": "El alicantino se proclamó campeón CMB Internacional Silver del peso pluma al ganar por decisión unánime a Ayrton Ezequiel Segovia. “Va a ser el primero de muchos”, avanza.",
@@ -524,6 +513,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910183",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-24T02:00Z",
+   "titulo": "Los Pacers arrollan 111-82 a los Suns",
+   "entradilla": "Los Pacers derrotaron 111-82 a los Suns el miércoles 23 de diciembre en el Mortgage Matchup Center.",
+   "parrafos": [
+    "Por los Pacers, Obi Toppin fue el máximo anotador con 25 puntos, Pascal Siakam capturó 8 rebotes y Andrew Nembhard repartió 9 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Pacers lo ganaron 38-18.",
+    "En los Suns, Devin Booker fue el máximo anotador con 26 puntos, Rasheer Fleming capturó 5 rebotes y Oso Ighodaro repartió 3 asistencias.",
+    "Los Pacers quedan con récord de 13-17; los Suns, con 15-15."
+   ],
+   "marcador": {
+    "visita": "Pacers",
+    "vc": 111,
+    "local": "Suns",
+    "lc": 82
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Pacers",
+      20,
+      32,
+      38,
+      21,
+      111
+     ],
+     [
+      "Suns",
+      35,
+      14,
+      18,
+      15,
+      82
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910180",
    "tipo": "cronica",
@@ -4718,82 +4757,19 @@ window.DATOS = {
     ]
    },
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "r-lidom-2026-12-18",
-   "tipo": "cronica",
-   "resumen": true,
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-18T23:15:00.000Z",
-   "titulo": "Resumen LIDOM: triunfos de Toros, Leones y Águilas el viernes 18",
-   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
-   "parrafos": [
-    "La LIDOM tuvo 3 juegos el viernes 18 de diciembre. Estos fueron los resultados: Gigantes del Cibao 5, Toros del Este 9; Estrellas Orientales 8, Leones del Escogido 10; Tigres del Licey 5, Águilas Cibaeñas 7.",
-    "Los Toros del Este dejan en el terreno a los Gigantes del Cibao en entradas extra. Thayron Liranzo se fue de 3-2 con un jonrón y cinco impulsadas. También destacaron Ronny Simon (4-3, un doble) y Enmanuel Valdez (1-1, un doble, dos impulsadas). Los Toros del Este conectaron doce imparables por 8 de los Gigantes del Cibao.",
-    "Jonrón de Jonathan Guzmán impulsa a los Leones del Escogido sobre las Estrellas Orientales. Jonathan Guzmán se fue de 4-1 con un jonrón y dos impulsadas. También destacaron Victor Robles (2-2, un triple, dos impulsadas) y Marco Hernández (5-1, un doble, una impulsada). Los Leones del Escogido conectaron once imparables por 12 de las Estrellas Orientales.",
-    "Jonrón de Ezequiel Duran impulsa a las Águilas Cibaeñas sobre los Tigres del Licey. Ezequiel Duran se fue de 4-3 con un jonrón, un doble y dos impulsadas. También destacaron Leody Taveras (4-2, dos impulsadas) y Santiago Espinal (5-2, una impulsada). Las Águilas Cibaeñas conectaron doce imparables por 9 de los Tigres del Licey.",
-    "Así va la tabla: Estrellas Orientales (29-16) tiene el primer lugar. Les siguen Leones del Escogido (24-21, a 5.0 juegos), Tigres del Licey (24-21, a 5.0 juegos), Gigantes del Cibao (21-24, a 8.0 juegos), Águilas Cibaeñas (21-24, a 8.0 juegos), Toros del Este (16-29, a 13.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .357; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
-   ],
-   "tabla": {
-    "cabeceras": [
-     "Visitante",
-     "C",
-     "Local",
-     "C"
-    ],
-    "filas": [
-     [
-      "Gigantes del Cibao",
-      5,
-      "Toros del Este",
-      9
-     ],
-     [
-      "Estrellas Orientales",
-      8,
-      "Leones del Escogido",
-      10
-     ],
-     [
-      "Tigres del Licey",
-      5,
-      "Águilas Cibaeñas",
-      7
-     ]
-    ]
-   },
-   "cids": [
-    "c-lidom-851418",
-    "c-lidom-851471",
-    "c-lidom-851534"
-   ],
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-24T02:00Z",
-   "local": "Suns",
-   "visita": "Pacers",
-   "lc": 69,
-   "vc": 95,
-   "vivo": true,
-   "estado": "9:14 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
    "fecha": "2026-12-24T03:00Z",
    "local": "Lakers",
    "visita": "Nuggets",
-   "lc": 50,
-   "vc": 62,
+   "lc": 82,
+   "vc": 107,
    "vivo": true,
-   "estado": "3:36 - 2nd"
+   "estado": "End of 3rd"
   },
   {
    "deporte": "baloncesto",
@@ -4801,10 +4777,10 @@ window.DATOS = {
    "fecha": "2026-12-24T03:00Z",
    "local": "Kings",
    "visita": "Mavericks",
-   "lc": 37,
-   "vc": 41,
+   "lc": 87,
+   "vc": 90,
    "vivo": true,
-   "estado": "5:31 - 2nd"
+   "estado": "1.6 - 3rd"
   },
   {
    "deporte": "baloncesto",
@@ -4812,10 +4788,21 @@ window.DATOS = {
    "fecha": "2026-12-24T03:30Z",
    "local": "Clippers",
    "visita": "Warriors",
-   "lc": 23,
-   "vc": 18,
+   "lc": 66,
+   "vc": 57,
    "vivo": true,
-   "estado": "2:04 - 1st"
+   "estado": "6:20 - 3rd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-24T02:00Z",
+   "local": "Suns",
+   "visita": "Pacers",
+   "lc": 82,
+   "vc": 111,
+   "estado": "Final",
+   "cid": "c-nba-401910183"
   },
   {
    "deporte": "baloncesto",
@@ -5348,10 +5335,10 @@ window.DATOS = {
       ],
       [
        "Indiana Pacers",
-       12,
+       13,
        17,
-       ".414",
-       "9.5"
+       ".433",
+       "9"
       ],
       [
        "Toronto Raptors",
@@ -5466,9 +5453,9 @@ window.DATOS = {
       [
        "Phoenix Suns",
        15,
-       14,
-       ".517",
-       "9.5"
+       15,
+       ".500",
+       "10"
       ],
       [
        "Utah Jazz",

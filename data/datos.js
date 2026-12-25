@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T04:03:50.942Z",
+ "actualizado": "2026-12-25T05:07:56.126Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T00:08:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SCYREXHVVNDJPC4H4J6RMAA2RY.jpg?auth=cd4490ac998bbf44e8cb6d0e71d375a003f4dcdbcd07fd916957b181eb6814f0&smart=true&width=1920&height=1080",
-   "calor": 5.5
+   "calor": 5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: LeBron vuelve a casa por Navidad, con Doncic en duda",
+   "resumen": "LeBron James regresará este viernes a Los Ángeles por primera vez como rival después de salir de los Lakers , con la camiseta de los Philadelphia 76ers y varios récords a su alcance, en el partido…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/24/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda/3758317",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-24T23:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-min0.07-0.51-400-300.jpg",
+   "calor": 12.9,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -20,8 +31,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T22:41:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d9f13dc304.r_d.371-173-0.jpeg",
-   "calor": 12.8,
-   "medios": 3
+   "calor": 16.3,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -31,7 +42,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T22:40:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ICWPVZFLVZE5FIMZ2VTRSGLRQY.png?auth=23ee0dfc4fb6ddd53c0a6d6456df47a9b6bb61cf6925b8fbc1726956082a1b46&smart=true&width=3881&height=2183",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +52,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T21:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.54-400-300.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -51,7 +62,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T20:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/congresistas-critican-la-respuesta-de-mlb-y-exigen-transparencia-bb18d744-focus-0-0-400-300.jpg",
-   "calor": 3.5
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -61,7 +72,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:39:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d7461c232c.jpeg",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +82,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:14:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d6ea564164.jpeg",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -81,7 +92,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T18:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo-80e0151f-focus-0-0-400-300.jpg",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "boxeo",
@@ -91,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T18:29:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GR3KHXGP25CEPDIBNAZOFM5OSY.png?auth=5323d6b32c75de4160a6befa8f634b4f6fdba7f29e04d370a6cbe644998d67a9&smart=true&width=1170&height=658",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "futbol",
@@ -101,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:16:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MJUWV44TWRKQRN7IYLZTN3PPTE.jpg?auth=c6e933ddfd95baf066ffc8fc6d129e35d38beb0492b9ee76467af05631b2d67b",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -111,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:15:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKBU3MI4LRAJTFKC5M4IQZIW7Q.jpeg?auth=d0cbc938b70eb5a95436342a19e3cf54d6b351783f597a71c72d268ee08279c9",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -121,7 +132,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T18:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-min0.05-0.62-400-300.jpg",
-   "calor": 6.6,
+   "calor": 6,
    "medios": 2
   },
   {
@@ -132,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:12:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYUEGSRJ65AMXM44YEMSPOZRKI.jpg?auth=b066d4eaab31d3ad60e35922d3c7705bc930ba06e777db486948ec1d5b2260af",
-   "calor": 2.6
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -142,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:11:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MM3E5VB5KRAGXJZVLIH76XDBIY.jpeg?auth=866103e467e4083a0d31530f07aaf266889e05dfe8db2946d5e69b6bed05b2d7",
-   "calor": 2.6
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -152,7 +163,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T18:07:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/ferran-torres-el-ano-en-que-conquisto-el-mundo-en-dos-ocasiones-ec94918b-focus-0-0-400-300.jpg",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -162,7 +173,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T18:06:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KPZNLV2XO5GUVCQV2PI2VGAQNQ.png?auth=2cef0c4daaf2258fd32d099d2ee908dc47fd3a7df1419cb16c9d66d5571aec2d&smart=true&width=2752&height=1536",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -172,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T17:58:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/A4NJUWTPEZLLJMD6BWH4QZUSKQ.jpg?auth=bcd4d66c0d1b96276942368ba3d166813be041575d2b79a7365287c5f0cb0f2c",
-   "calor": 2.5
+   "calor": 1.9
   },
   {
    "deporte": "boxeo",
@@ -182,7 +193,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T17:37:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WYV6YU62IBBH5CHRPFFWTO3FHI.jpg?auth=b9c0b5df1ebeb6b9e4c3bbe7df1e739f7d697bf19c4d168056783f9c2cafb733&smart=true&width=852&height=479",
-   "calor": 2.3
+   "calor": 1.7
   },
   {
    "deporte": "beisbol",
@@ -192,7 +203,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T17:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ovalles-con-ronny-simon-el-lineup-de-las-estrellas-esta-bien-07eb508e-focus-0.04-0.33-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -203,7 +214,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T16:50:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/futbol-el-psg-tiene-una-cita-con-la-historia-en-2027-4f520dc4-focus-min0.01-0.43-400-300.jpg",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -214,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T16:39:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U7V2CL4G25FIRPPPZ7P5KFZXVY.jpg?auth=05732b19cf412ad45919cdcdf9a4e113928f8e02219299074cdce431f5d4eefe&smart=true&width=1920&height=1080",
-   "calor": 9.8,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -424,16 +435,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Aday Mara firma su mejor noche en la NBA",
-   "resumen": "El español consigue 25 puntos y es clave en el triunfo de los Thunder en Nueva Orleans. Su crecimiento, imparable.",
-   "enlace": "https://as.com/baloncesto/nba/aday-mara-firma-su-mejor-noche-en-la-nba-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T05:27:30.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Estrellas y Leones tienen mejoras significativas en raft de reingreso",
    "resumen": "Las Estrellas y los Leones , los dos equipos de mejor desempeño en los enfrentamientos entre los semifinalistas del béisbol invernal dominicano, escogieron caminos distintos para fortalecer sus…",
@@ -504,17 +505,6 @@ window.DATOS = {
    "fecha": "2026-12-24T01:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cristiano Ronaldo anota y se coloca ocho goles de los 1,000",
-   "resumen": "Marca en el partido que al Al-Nassr se impuso a Al-Ahli con marcador de 3-1 para ganar la Supercopa de Arabia Saudí",
-   "enlace": "https://listindiario.com/el-deporte/20261223/cristiano-ronaldo-anota-coloca-ocho-goles-1-000_934840.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-23T22:26:22.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c490749291.r_d.447-152-0.jpeg",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "boxeo",

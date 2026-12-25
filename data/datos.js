@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T13:03:49.619Z",
+ "actualizado": "2026-12-25T14:00:46.041Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,156 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
    "fuente": "AS",
-   "fecha": "2026-12-25T12:46:01.000Z",
+   "fecha": "2026-12-25T13:46:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 7.4
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los cambios en Selecciones Nacionales desde el Mundial 2026",
+   "resumen": "Recapitulamos los cambios que ha sufrido el organigrama de la Selección Mexicana una vez que concluyó la Copa Mundial de la FIFA 2026.",
+   "enlace": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17674466/mexico-los-cambios-desde-el-mundial-2026-rafa-marquez",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:37:46.000Z",
+   "imagen": null,
+   "calor": 9.8,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Colombia clasificó al Mundial femenino 2027",
+   "resumen": "Invicta y con una remontada inolvidable en Asunción, la Selección dirigida por Ángelo Marsiglia ganó la primera edición de la Liga de Naciones Femenina.",
+   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17670640/colombia-clasifico-al-mundial-femenino-2027-con-titulo-continental-incluido",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:37:02.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Subastan playera del Piojo Alvarado de final Liga MX",
+   "resumen": "La puja por la camiseta número 25 de Chivas comenzó en un euro y ya supera los dos mil, cerca de 40 mil pesos mexicanos.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17674674/piojo-alvarado-subasta-playera-chivas-cruz-azul-penal",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:37:02.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul es víctima de los memes tras nocaut",
+   "resumen": "Los memes inundaron las redes sociales tras la segunda derrota consecutiva por nocaut de Jake Paul, esta vez ante Doumbé",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674785/jake-paul-memes-nocaut-cedric-doumbe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:37:01.000Z",
+   "imagen": null,
+   "calor": 13.8,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid felicita a CR7 por ganar Supercopa",
+   "resumen": "El Real Madrid le dio el \"enhorabuena\" a su leyenda tras la conquista de un nuevo título con el Al Nassr en Arabia Saudita.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17674144/real-madrid-felicitacion-cristiano-ronaldo-al-nassr-supercopa-arabia-saudita",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:37:01.000Z",
+   "imagen": null,
+   "calor": 13.8,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA en Navidad: temas clave, predicciones y fantasy",
+   "resumen": "Nuestros reporteros y analistas de la NBA han desglosado cada enfrentamiento en Navidad.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17674225/nba-navidad-predicciones-estadisticas-faantasy",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:24:09.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los jugadores de la selección argentina recibieron la Navidad en familia: las fotos y el festejo de Alexis Mac Allister por su cumpleaños",
+   "resumen": "Algunos de los futbolistas de la Scaloneta compartieron imágenes de la Noche Buena en las redes sociales",
+   "enlace": "https://www.infobae.com/deportes/2026/12/25/los-jugadores-de-la-seleccion-argentina-recibieron-la-navidad-en-familia-las-fotos-y-el-festejo-de-alexis-mac-allister-por-su-cumpleanos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-25T13:22:58.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ODR7HZTDGZD4RGYLWYSNJUSJJQ.png?auth=468e0cbd3f618272adb2b1556926e39b5774618d6653081c880338350d3720f9&smart=true&width=2752&height=1536",
+   "calor": 7.2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul cae inconsciente tras brutal nocaut de Cédric Doumbé",
+   "resumen": "El francés conectó un zurdazo limpio a la mandíbula de Jake Paul a un segundo de que terminara el sexto asalto en Dubái",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674776/jake-paul-nocaut-cedric-doumbe-dubai",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:22:02.000Z",
+   "imagen": null,
+   "calor": 13.7,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Está por estallar la burbuja de fichajes de la Premier League?",
+   "resumen": "Los clubes acumulan 7 temporadas de pérdidas y dependen cada vez más de la compraventa de jugadores para maquillar sus cuentas",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17674405/premier-league-burbuja-fichajes-perdidas-financieras",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:21:00.000Z",
+   "imagen": null,
+   "calor": 13.7,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La afición está con Mou",
+   "resumen": "El 65% de los votantes en la encuesta de AS.com también ve una “mano negra” en los arbitrajes. Y casi seis de cada diez no ve posible la remontada en Liga.",
+   "enlace": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T13:14:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2PRP2NC5XRMBPPUZVPE5KMSHXM.jpg?auth=0f673ee70ce9d8c35adce14020b044acdd1285d928cb886ee2a5132695aabcc6",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Qué es el Boxing Day y cómo será en 2026?",
+   "resumen": "Una vez más, la Premier League se juega en el clásico Boxing Day del fútbol inglés este 26 de diciembre, con 7 partidos imperdibles.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/9706489/boxing-day-premier-league-futbol-ingles-historia-tradicion-partidos-calendario-fixture",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:10:15.000Z",
+   "imagen": null,
+   "calor": 5.6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Los Knicks y Towns intercambian regalos",
+   "resumen": "Llega la paz en uno de los asuntos más peliagudos de la temporada en la NBA: los Knicks, en plena crisis, amplían a un Towns que no se lleva el máximo posible.",
+   "enlace": "https://as.com/baloncesto/nba/los-knicks-y-towns-intercambian-regalos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T13:05:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pelotazo de Samu",
+   "resumen": "El español ha vuelto como un tiro de la lesión: promedia un gol cada 86 minutos. Se encamina hacia su segunda liga consecutiva con el Oporto, que ya se frota las manos.",
+   "enlace": "https://as.com/futbol/internacional/pelotazo-de-samu-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T12:44:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2AHC7KZG5KBNOBKWNGMNOSICM.jpg?auth=da374362103b2298715e3bbb843cde5ce384636890fa1290e43d86d02f8dc53d",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Revés para los Al-Thani: Rakan seguirá en prisión",
+   "resumen": "La Audiencia Provincial de Málaga desestima el recurso de la defensa del hijo del jeque, que lleva dos meses y medio en la cárcel de Soto del Real.",
+   "enlace": "https://as.com/futbol/primera/reves-para-los-al-thani-rakan-seguira-en-prision-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T12:42:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHXIVSBEVNCBJEAEPVNSG56COM.GIF?auth=999edaf2fdb0be98d66a23242cb7daad5ad462416ccfe4898033f488ffa22602",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +167,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +177,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -40,8 +187,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:49:43.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 10.9,
-   "medios": 2
+   "calor": 14.4,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -51,8 +198,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Agoumé, en su ‘prime’",
+   "resumen": "El centrocampista, que dijo no a Arabia el pasado verano, tiene ya un valor de mercado de 22 millones. Luis García logra su mejor versión.",
+   "enlace": "https://as.com/futbol/primera/agoume-en-su-prime-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T11:19:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXPUV4GRTNOIDAQ4YYOATZ4ZRE.jpg?auth=556bcc0c83ab170b13721ebb0e757b1a0a6d056e0b1a43e0b6a5ef3b755036a1",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -62,27 +219,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:12:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261225/1253168_122228_still.0000001.jpg",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Donnarumma: sigue el lío",
-   "resumen": "Las actuaciones del portero italiano del Manchester City vuelven a estar en la diana de periodistas, analistas y aficionados.",
-   "enlace": "https://as.com/futbol/donnarumma-sigue-el-lio-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T09:03:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EO7L7EIBANIAZJFFOQU6GIHA7A.jpg?auth=25376c3d64fe83a7e23adc4925b6c26ff26e8528660fcf06547268cf398bbe29",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un estudio identificó las tres zonas del área que concentran más peligro en los córners",
-   "resumen": "El análisis de 3.238 lanzamientos en Inglaterra y Bulgaria halló que esos sectores reunieron el 30,2% de los remates o goles registrados, pese a representar apenas el 18,2% de los envíos analizados en…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/25/un-estudio-identifico-las-tres-zonas-del-area-que-concentran-mas-peligro-en-los-corners/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-25T09:00:01.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/FKM74CVEBJHX7GC4MZFJIGRRDI.png?auth=9bfae1baa48e55985962c58ae88ecb78889fdb8ec0e74c06e1fbadb0f228e7ae&smart=true&width=2752&height=1536",
-   "calor": 5.5
+   "calor": 6.1
   },
   {
    "deporte": "boxeo",
@@ -92,39 +229,19 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 9.4,
+   "calor": 12.9,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Karl-Anthony Towns renueva con los Knicks por US$220 millones",
+   "resumen": "Los New York Knicks y su pívot Karl-Anthony Towns , campeón de la NBA con el equipo el pasado junio, llegaron por fin a un acuerdo para renovar cuatro años su contrato, hasta 2031, por 220 millones de…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/karl-anthony-towns-renueva-con-los-knicks-por-us220-millones/3758439",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-25T08:30:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/06/03/knicks-vuelven-a-la-final-y-towns-quiere-completar-la-mision-98f1520a-focus-0-0-400-300.jpg",
+   "calor": 8.7,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El renacer de Yeray Lancha: “El Madrid me pagó un año de psicólogos y el año de contrato que me quedaba, eso me liberó”",
-   "resumen": "Tras ser una joya de La Fábrica, Yeray Lancha tocó fondo. Pero como un águila, se levantó. Una charla honesta, sin ambages, donde no oculta unos problemas de salud mental que le han hecho más fuerte.",
-   "enlace": "https://as.com/futbol/primera/el-renacer-de-yeray-lancha-el-madrid-me-pago-un-ano-de-psicologos-y-el-ano-de-contrato-que-me-quedaba-eso-me-libero-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T08:02:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHCDZ64T5AFBEXEY7GBJOIFRA.jpeg?auth=6b7d810cbdf5c4689e1ad331405bd02678afc70ad22d936da4ac1d06b74de18a",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Madrid no contempla el regreso de Mastantuono",
-   "resumen": "La Fiorentina necesita aligerar masa salarial para reforzarse en invierno y el argentino no termina de adaptarse.",
-   "enlace": "https://as.com/futbol/el-madrid-no-contempla-el-regreso-de-mastantuono-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T08:01:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BXDA6TLYO5DRXATYLC6QK2OPYE.jpg?auth=13dab0abee001bdb48591102733386e688401ec00a91d9972a130cf1a28f34c3",
-   "calor": 9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad",
-   "resumen": "Mario Alberto Nadalich, líder de la tribuna Roja desde 2018, fue arrestado junto a otras cinco personas en una causa ajena al fútbol",
-   "enlace": "https://www.infobae.com/deportes/2026/12/25/golpe-a-la-barra-de-independiente-detuvieron-a-su-jefe-por-robo-y-privacion-ilegitima-de-la-libertad/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-25T00:08:29.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/SCYREXHVVNDJPC4H4J6RMAA2RY.jpg?auth=cd4490ac998bbf44e8cb6d0e71d375a003f4dcdbcd07fd916957b181eb6814f0&smart=true&width=1920&height=1080",
-   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -145,8 +262,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -160,16 +277,6 @@ window.DATOS = {
    "medios": 4
   },
   {
-   "deporte": "futbol",
-   "titulo": "Valentín Barco y Yaz Jáureguy anunciaron que esperan su segundo hijo: “Nuestro mejor regalo”",
-   "resumen": "El futbolista y la influencer compartieron la noticia en sus redes sociales junto a imágenes navideñas con su hija Gemma y la ecografía del nuevo integrante de la familia",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/valentin-barco-y-yaz-jaureguy-anunciaron-que-esperan-su-segundo-hijo-nuestro-mejor-regalo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T22:40:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ICWPVZFLVZE5FIMZ2VTRSGLRQY.png?auth=23ee0dfc4fb6ddd53c0a6d6456df47a9b6bb61cf6925b8fbc1726956082a1b46&smart=true&width=3881&height=2183",
-   "calor": 1.5
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "NBA: Karl-Anthony Towns y los Knicks llegan a acuerdo de extensión",
    "resumen": "Los New York Knicks han llegado a un acuerdo para una extensión de contrato por cuatro años y 220 millones de dólares con el seis veces All-Star Karl-Anthony Towns , según le informó su agente a Shams…",
@@ -177,7 +284,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T21:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.54-400-300.jpg",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -197,16 +305,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:39:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d7461c232c.jpeg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Carreira acecha a Míchel Salgado",
-   "resumen": "El carrilero accede al club de centenarios del Celta y está a 12 partidos de superar el número de encuentros que el mítico lateral jugó de celeste.",
-   "enlace": "https://as.com/futbol/primera/carreira-acecha-a-michel-salgado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T19:35:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y7OLLFBTCRIPFKP557F3SR5Y3M.jpg?auth=1118622284c4c624f9f4090a97f352d85cc87a00ba1f91deb82828e1623acead",
    "calor": 1.5
   },
   {
@@ -240,26 +338,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "“Ahora estoy cómodo, donde me quieren y me valoran; luego...”",
-   "resumen": "‘Pichichi’ del Espanyol, internacional con España, en el radar de la Premier, celebra Roberto con AS una Feliz Navidad, antes de afrontar el derbi y un 2027 en que todo está por escribir.",
-   "enlace": "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T18:16:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MJUWV44TWRKQRN7IYLZTN3PPTE.jpg?auth=c6e933ddfd95baf066ffc8fc6d129e35d38beb0492b9ee76467af05631b2d67b",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Zabiri y Aubameyang, los arquitectos del gol",
-   "resumen": "Entre los dos suman 21 tantos, de 15,8 esperados. Grimaldo, fichaje rentable y un filón en ataque. Diomande, incuestionable. Se espera más de Parrot.",
-   "enlace": "https://as.com/futbol/primera/zabiri-y-aubameyang-los-arquitectos-del-gol-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T18:15:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKBU3MI4LRAJTFKC5M4IQZIW7Q.jpeg?auth=d0cbc938b70eb5a95436342a19e3cf54d6b351783f597a71c72d268ee08279c9",
-   "calor": 1.5
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Euroliga firma el mayor contrato comercial de la historia en Grecia",
    "resumen": "La Euroliga anunció este jueves que adjudicó a SKAI los derechos audiovisuales de sus competiciones en Grecia de 2028 a 2033 , el \"mayor contrato comercial de la historia de Euroleague Basketball\"…",
@@ -271,24 +349,14 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Víctor Jr., un acierto del verano",
-   "resumen": "El jugador del Valladolid es el máximo asistente de Segunda. Arnau Tenas, mejor coeficiente de goles recibidos. Carlos Domínguez, el defensa más goleador.",
-   "enlace": "https://as.com/futbol/segunda/victor-jr-un-acierto-del-verano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T18:12:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYUEGSRJ65AMXM44YEMSPOZRKI.jpg?auth=b066d4eaab31d3ad60e35922d3c7705bc930ba06e777db486948ec1d5b2260af",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los pilares de Messi",
-   "resumen": "El plan para el crecimiento del Eldense se basa en el éxito deportivo, dotación de infraestructuras, potenciación de la base, aumento de la masa social y mantener el arraigo del club.",
-   "enlace": "https://as.com/futbol/segunda/los-pilares-de-messi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T18:11:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MM3E5VB5KRAGXJZVLIH76XDBIY.jpeg?auth=866103e467e4083a0d31530f07aaf266889e05dfe8db2946d5e69b6bed05b2d7",
-   "calor": 1.5
+   "deporte": "beisbol",
+   "titulo": "Lo bueno, lo malo y lo feo de MLB y el béisbol en 2026",
+   "resumen": "Con el cierre del año, hacemos un repaso por los hechos más relevantes que marcaron la temporada de Grandes Ligas y el béisbol en general.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17674263/mlb-beisbol-lo-bueno-lo-malo-y-lo-feo-del-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T17:43:30.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "boxeo",
@@ -319,8 +387,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:41:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-licey-selecciono-a-noelvi-marte-con-la-intencion-de-fortalecer-fa4ca695-focus-0.07-0.39-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -330,8 +397,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-aguilas-cibaenas-centran-en-el-relevo-sus-selecciones-del-draft-8026ae81-focus-min0.06-0.36-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -341,8 +407,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-apuesta-a-pitcheo-con-roansy-contreras-y-vallimont-b1c34599-focus-min0.01-0.42-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -352,8 +417,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:10:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom--licey-venden-sus-abonos-entre-nueve-y-27000-mil-pesos-35a2fbe8-focus-0.11-0.34-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -363,8 +427,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-pone-a-la-venta-abonos-para-round-robin-semifinal-12b7af98-focus-0-0-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "boxeo",
@@ -385,6 +448,16 @@ window.DATOS = {
    "fecha": "2026-12-24T14:07:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2F54WWMKHJGC7EDO5SG3JKDHWE.jpg?auth=6beca9d595df5ddda0564e107054982a9f6edc9ccee525362c8dd8ece0c02d1b&smart=true&width=1920&height=1080",
    "calor": 1.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las Vegas completa el póker con la llegada de la NBA",
+   "resumen": "El dueño de ambos equipos forma parte del grupo que llevará el basquetbol de la NBA a Las Vegas en la temporada 2029-30.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17673114/las-vegas-nba-mark-davis-raiders-aces-expansion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T14:06:24.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "baloncesto",
@@ -417,47 +490,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Dramático momento en la NBA: una bailarina colapsó durante su actuación en medio de un partido",
-   "resumen": "La joven integrante de las Heat Dancers se desplomó mientras ejecutaba la performance en mitad del partido enter los Heat y los Chicago Bulls",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/dramatico-momento-en-la-nba-una-bailarina-colapso-durante-su-actuacion-en-medio-de-un-partido/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T11:44:52.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/A7XDPK33H5HC7OR6D4LVYFVFEI.jpg?auth=259b36153496f37da95de3bd60ff6fd28090574d2742d4d35ca64628bbfec233&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La Euroliga rompe la banca: 230 millones por sus derechos televisivos",
-   "resumen": "SKAI/SportFM TV se hace con los derechos de la competición para Grecia en un acuerdo con cifras históricas en el baloncesto europeo.",
-   "enlace": "https://as.com/baloncesto/euroliga/la-euroliga-rompe-la-banca-230-millones-por-sus-derechos-televisivos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T10:03:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VSCTKOCVGZPINDFSVW5REMXJCE.jpg?auth=8af0246d8fa9aedc042060286f4ebe91156de5063f826409d575f7ceea8f8b69",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina",
-   "resumen": "El jugador español completó su mejor partido en la NBA con 25 puntos, 7 rebotes, 7 asistencias y 3 tapones.",
-   "enlace": "https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T08:19:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AVWAG2WZI5G4DLUADEVGSTH55A.png?auth=4bed3d6bd6a5020895ba21e38227ef150f13bc79483bb665ba0e1def59774396",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Baba Miller ve el cielo abierto",
-   "resumen": "El español es titular en los Clippers por segunda vez en los últimos tres partidos. Los angelinos derrotan a los Warriors.",
-   "enlace": "https://as.com/baloncesto/nba/baba-miller-ve-el-cielo-abierto-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T07:47:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Estrellas y Leones tienen mejoras significativas en raft de reingreso",
    "resumen": "Las Estrellas y los Leones , los dos equipos de mejor desempeño en los enfrentamientos entre los semifinalistas del béisbol invernal dominicano, escogieron caminos distintos para fortalecer sus…",
@@ -485,8 +517,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": -0.5,
-   "medios": 2
+   "calor": 3.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -520,14 +552,14 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Una docena de grand slam en este torneo",
-   "resumen": "En la serie regular del actual torneo concluida el pasado martes 22, fueron conectada la friolera de 216 jonrones , de estos 12 fue",
-   "enlace": "https://listindiario.com/el-deporte/20261223/docena-grand-slam-torneo_934895.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:32:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -4.5
+   "deporte": "boxeo",
+   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
+   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T19:22:01.000Z",
+   "imagen": null,
+   "calor": -6
   },
   {
    "deporte": "boxeo",

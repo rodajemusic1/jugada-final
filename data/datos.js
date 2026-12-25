@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T09:57:47.188Z",
+ "actualizado": "2026-12-25T10:56:20.226Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,7 +8,7 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
    "fuente": "AS",
-   "fecha": "2026-12-25T09:51:32.000Z",
+   "fecha": "2026-12-25T10:46:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
    "calor": 7.4
   },
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T09:03:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EO7L7EIBANIAZJFFOQU6GIHA7A.jpg?auth=25376c3d64fe83a7e23adc4925b6c26ff26e8528660fcf06547268cf398bbe29",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T09:00:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKM74CVEBJHX7GC4MZFJIGRRDI.png?auth=9bfae1baa48e55985962c58ae88ecb78889fdb8ec0e74c06e1fbadb0f228e7ae&smart=true&width=2752&height=1536",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "boxeo",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -51,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:02:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHCDZ64T5AFBEXEY7GBJOIFRA.jpeg?auth=6b7d810cbdf5c4689e1ad331405bd02678afc70ad22d936da4ac1d06b74de18a",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -61,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BXDA6TLYO5DRXATYLC6QK2OPYE.jpg?auth=13dab0abee001bdb48591102733386e688401ec00a91d9972a130cf1a28f34c3",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -72,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T00:08:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SCYREXHVVNDJPC4H4J6RMAA2RY.jpg?auth=cd4490ac998bbf44e8cb6d0e71d375a003f4dcdbcd07fd916957b181eb6814f0&smart=true&width=1920&height=1080",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +82,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-min0.07-0.51-400-300.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 3
   },
   {
@@ -93,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -104,7 +104,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T22:41:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d9f13dc304.r_d.371-173-0.jpeg",
-   "calor": 13.9,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -115,7 +115,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T22:40:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ICWPVZFLVZE5FIMZ2VTRSGLRQY.png?auth=23ee0dfc4fb6ddd53c0a6d6456df47a9b6bb61cf6925b8fbc1726956082a1b46&smart=true&width=3881&height=2183",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -463,8 +463,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -484,7 +483,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 5.5,
+   "calor": -0.5,
    "medios": 2
   },
   {
@@ -495,7 +494,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -505,7 +504,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",

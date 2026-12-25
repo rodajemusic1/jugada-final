@@ -1,7 +1,28 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T07:23:16.552Z",
+ "actualizado": "2026-12-25T08:59:28.434Z",
  "noticias": [
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul bromea tras su dura derrota con Doumbé: “He ganado, ¿no?”",
+   "resumen": "El boxeador estadounidense ironizó en redes sociales tras su dura derrota ante Doumbé, que le derrotó por KO tras mandarle a la lona en el sexto asalto.",
+   "enlace": "https://as.com/masdeporte/polideportivo/jake-paul-bromea-tras-su-dura-derrota-con-doumbe-he-ganado-no-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T08:53:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Subastan playera del Piojo Alvarado de final Liga MX",
+   "resumen": "La puja por la camiseta número 25 de Chivas comenzó en un euro y ya supera los dos mil, cerca de 40 mil pesos mexicanos.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17674674/piojo-alvarado-subasta-playera-chivas-cruz-azul-penal",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T01:52:57.000Z",
+   "imagen": null,
+   "calor": 2.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad",
@@ -10,7 +31,29 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T00:08:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SCYREXHVVNDJPC4H4J6RMAA2RY.jpg?auth=cd4490ac998bbf44e8cb6d0e71d375a003f4dcdbcd07fd916957b181eb6814f0&smart=true&width=1920&height=1080",
-   "calor": 3.9
+   "calor": 3.1
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul cae inconsciente tras brutal nocaut de Cédric Doumbé",
+   "resumen": "El francés conectó un zurdazo limpio a la mandíbula de Jake Paul a un segundo de que terminara el sexto asalto en Dubái",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674776/jake-paul-nocaut-cedric-doumbe-dubai",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T00:05:56.000Z",
+   "imagen": null,
+   "calor": 9.6,
+   "medios": 3
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul es víctima de los memes tras el nocaut de Doumbé",
+   "resumen": "Los memes inundaron las redes sociales tras la segunda derrota consecutiva por nocaut de Jake Paul, esta vez ante Doumbé",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674785/jake-paul-memes-nocaut-cedric-doumbe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T00:05:56.000Z",
+   "imagen": null,
+   "calor": 9.6,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +63,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-min0.07-0.51-400-300.jpg",
-   "calor": 11.8,
+   "calor": 11,
+   "medios": 3
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Cédric Doumbé noquea a Jake Paul en el sexto asalto y sacude su carrera en el boxeo",
+   "resumen": "El peleador de deportes de contacto venció a Paul, quien prometió retirarse si perdía esta noche en Dubai.",
+   "enlace": "https://as.com/us/masdeporte/cedric-doumbe-noquea-a-jake-paul-en-el-sexto-asalto-y-sacude-su-carrera-en-el-boxeo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-24T22:56:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
+   "calor": 10.5,
    "medios": 3
   },
   {
@@ -31,7 +85,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T22:41:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d9f13dc304.r_d.371-173-0.jpeg",
-   "calor": 15.1,
+   "calor": 14.3,
    "medios": 4
   },
   {
@@ -42,7 +96,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T22:40:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ICWPVZFLVZE5FIMZ2VTRSGLRQY.png?auth=23ee0dfc4fb6ddd53c0a6d6456df47a9b6bb61cf6925b8fbc1726956082a1b46&smart=true&width=3881&height=2183",
-   "calor": 3.1
+   "calor": 2.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Está por estallar la burbuja de fichajes de la Premier League?",
+   "resumen": "Los clubes acumulan 7 temporadas de pérdidas y dependen cada vez más de la compraventa de jugadores para maquillar sus cuentas",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17674405/premier-league-burbuja-fichajes-perdidas-financieras",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T21:46:05.000Z",
+   "imagen": null,
+   "calor": 8.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La carta de Flick a Santa Claus: 3 fichajes que convertirían al Barça en el equipo perfecto",
+   "resumen": "En época de deseos y peticiones, elaboramos una lista de tres posibles refuerzos que harían del Barcelona de Hansi Flick un equipo todavía más poderoso.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17673830/barcelona-hansi-flick-carta-navidad-posibles-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T21:45:53.000Z",
+   "imagen": null,
+   "calor": 0.4
   },
   {
    "deporte": "baloncesto",
@@ -52,7 +127,27 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T21:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.54-400-300.jpg",
-   "calor": 2.3
+   "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Qué es el Boxing Day y cómo será en 2026?",
+   "resumen": "Una vez más, la Premier League se juega en el clásico Boxing Day del fútbol inglés este 26 de diciembre, con 7 partidos imperdibles.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/9706489/boxing-day-premier-league-futbol-ingles-historia-tradicion-partidos-calendario-fixture",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T20:54:04.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA en Navidad: temas clave, predicciones y fantasy",
+   "resumen": "Nuestros reporteros y analistas de la NBA han desglosado cada enfrentamiento en Navidad.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17674225/nba-navidad-predicciones-estadisticas-faantasy",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T20:53:56.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -62,7 +157,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T20:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/congresistas-critican-la-respuesta-de-mlb-y-exigen-transparencia-bb18d744-focus-0-0-400-300.jpg",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -72,7 +167,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:39:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d7461c232c.jpeg",
-   "calor": 1.6
+   "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Hormiga, delantero con más goles en Olympiacos: ¿por qué no es titular?",
+   "resumen": "Armando González cerró la primera parte de la temporada con nueve anotaciones, tantos que hizo en las tres competencias que disputó con Olympiacos.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17673769/hormiga-gonzalez-por-que-no-es-titular-delantero-mas-goles",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T19:16:26.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "baloncesto",
@@ -186,6 +291,16 @@ window.DATOS = {
    "calor": 1.5
   },
   {
+   "deporte": "beisbol",
+   "titulo": "Lo bueno, lo malo y lo feo de MLB y el béisbol en 2026",
+   "resumen": "Con el cierre del año, hacemos un repaso por los hechos más relevantes que marcaron la temporada de Grandes Ligas y el béisbol en general.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17674263/mlb-beisbol-lo-bueno-lo-malo-y-lo-feo-del-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T17:43:30.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Quién es el boxeador argentino que atropelló y mató a un vendedor ambulante mientras conducía alcoholizado en Brasil",
    "resumen": "Mariano Agustín Rico, de 29 años, protagonizó un accidente en el que perdió la vida Ednaldo Paulo da Silva",
@@ -218,37 +333,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Seis dormitorios, siete baños, sala de cine y una bodega: la lujosa mansión que puso en venta una figura de la Premier League",
-   "resumen": "El arquero brasileño Alisson Becker, referente de Liverpool, ofreció su residencia en Cheshire en medio de las especulaciones sobre su continuidad en el club inglés",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/seis-dormitorios-siete-banos-sala-de-cine-y-una-bodega-la-lujosa-mansion-que-puso-en-venta-una-figura-de-la-premier-league/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T16:39:01.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/U7V2CL4G25FIRPPPZ7P5KFZXVY.jpg?auth=05732b19cf412ad45919cdcdf9a4e113928f8e02219299074cdce431f5d4eefe&smart=true&width=1920&height=1080",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Baja la afluencia del Heliodoro",
-   "resumen": "A lo largo del 2026 se contabilizaron 298.444 espectadores en el estadio, el registro más pobre de los últimos cuatro años. La media ha sido de 14.211 blanquiazules.",
-   "enlace": "https://as.com/futbol/segunda/baja-la-afluencia-del-heliodoro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T16:05:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6N3OJFE4WFAVPLTUZ5VX5MOVVQ.jpg?auth=b1394b2a2107b4b558efa58e468dff174a429bcacf3660278dc3a8cf39bcd6e7",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 24 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-24/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T16:00:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251552_102153_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Lidom: Licey seleccionó a Noelvi Marte con la intención de fortalecer",
    "resumen": "Los Tigres del Licey seleccionaron a Noelvi Marte como su primera escogencia en el Draft de Reingreso , de cara a la semifinal del Round Robin de Lidom . Marte, uno de los candidatos al premio de…",
@@ -258,26 +342,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-licey-selecciono-a-noelvi-marte-con-la-intencion-de-fortalecer-fa4ca695-focus-0.07-0.39-400-300.jpg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mbappé va a por Cristiano",
-   "resumen": "El francés promedia acabar el curso por encima del gol por partido, algo que no ha logrado nunca. El portugués hizo 450 goles en 438 duelos de blanco.",
-   "enlace": "https://as.com/futbol/primera/mbappe-va-a-por-cristiano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T15:39:37.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261209/1247860_221715_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pau Torres se reivindica",
-   "resumen": "El internacional español firmó una actuación impecable ante el Chelsea. Sin hacer demasiado ruido, vuelve a ser una pieza fundamental en los planes de Unai Emery y uno de los pilares del Aston Villa…",
-   "enlace": "https://as.com/futbol/internacional/pau-torres-se-reivindica-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T15:39:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJSLS2BRDNBHLCXX3MMTCI32WI.jpg?auth=12f2d7d8dd243305b9dba366c1fcef16ad798ee3348d0c47de38637bda2186d9",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -342,6 +406,16 @@ window.DATOS = {
    "fecha": "2026-12-24T14:07:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2F54WWMKHJGC7EDO5SG3JKDHWE.jpg?auth=6beca9d595df5ddda0564e107054982a9f6edc9ccee525362c8dd8ece0c02d1b&smart=true&width=1920&height=1080",
    "calor": 1.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las Vegas completa el póker con la llegada de la NBA",
+   "resumen": "El dueño de ambos equipos forma parte del grupo que llevará el basquetbol de la NBA a Las Vegas en la temporada 2029-30.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17673114/las-vegas-nba-mark-davis-raiders-aces-expansion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T14:06:24.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "baloncesto",
@@ -415,26 +489,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Los Sixers se despeñan",
-   "resumen": "Los Rockets de un espléndido Sengun pasan por encima de un equipo que ha perdido seis de sus últimos siete partidos.",
-   "enlace": "https://as.com/baloncesto/nba/los-sixers-se-despenan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T06:54:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Pesadilla antes de Navidad",
-   "resumen": "Los Nuggets arrasan a los Lakers en Los Ángeles, pero lo peor es que Doncic se marcha lesionado a menos de 48 horas del duelo navideño con LeBron.",
-   "enlace": "https://as.com/baloncesto/nba/pesadilla-antes-de-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T06:14:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Estrellas y Leones tienen mejoras significativas en raft de reingreso",
    "resumen": "Las Estrellas y los Leones , los dos equipos de mejor desempeño en los enfrentamientos entre los semifinalistas del béisbol invernal dominicano, escogieron caminos distintos para fortalecer sus…",
@@ -463,7 +517,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 1.5
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -493,18 +548,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:44:52.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Una docena de grand slam en este torneo",
-   "resumen": "En la serie regular del actual torneo concluida el pasado martes 22, fueron conectada la friolera de 216 jonrones , de estos 12 fue",
-   "enlace": "https://listindiario.com/el-deporte/20261223/docena-grand-slam-torneo_934895.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:32:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 1.5
+   "deporte": "boxeo",
+   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
+   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T19:22:01.000Z",
+   "imagen": null,
+   "calor": -6
   },
   {
    "deporte": "boxeo",

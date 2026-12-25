@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T06:02:02.945Z",
+ "actualizado": "2026-12-25T07:23:16.552Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T00:08:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SCYREXHVVNDJPC4H4J6RMAA2RY.jpg?auth=cd4490ac998bbf44e8cb6d0e71d375a003f4dcdbcd07fd916957b181eb6814f0&smart=true&width=1920&height=1080",
-   "calor": 4.6
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-min0.07-0.51-400-300.jpg",
-   "calor": 12.5,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -31,7 +31,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T22:41:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d9f13dc304.r_d.371-173-0.jpeg",
-   "calor": 15.8,
+   "calor": 15.1,
    "medios": 4
   },
   {
@@ -42,7 +42,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T22:40:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ICWPVZFLVZE5FIMZ2VTRSGLRQY.png?auth=23ee0dfc4fb6ddd53c0a6d6456df47a9b6bb61cf6925b8fbc1726956082a1b46&smart=true&width=3881&height=2183",
-   "calor": 3.8
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -52,7 +52,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T21:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.54-400-300.jpg",
-   "calor": 3
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -62,7 +62,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T20:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/congresistas-critican-la-respuesta-de-mlb-y-exigen-transparencia-bb18d744-focus-0-0-400-300.jpg",
-   "calor": 2.5
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -72,7 +72,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:39:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d7461c232c.jpeg",
-   "calor": 2.3
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +82,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:14:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d6ea564164.jpeg",
-   "calor": 2.1
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -92,7 +92,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T18:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo-80e0151f-focus-0-0-400-300.jpg",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -102,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T18:29:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GR3KHXGP25CEPDIBNAZOFM5OSY.png?auth=5323d6b32c75de4160a6befa8f634b4f6fdba7f29e04d370a6cbe644998d67a9&smart=true&width=1170&height=658",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -112,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:16:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MJUWV44TWRKQRN7IYLZTN3PPTE.jpg?auth=c6e933ddfd95baf066ffc8fc6d129e35d38beb0492b9ee76467af05631b2d67b",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -122,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:15:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKBU3MI4LRAJTFKC5M4IQZIW7Q.jpeg?auth=d0cbc938b70eb5a95436342a19e3cf54d6b351783f597a71c72d268ee08279c9",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -132,7 +132,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T18:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-min0.05-0.62-400-300.jpg",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -143,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:12:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KYUEGSRJ65AMXM44YEMSPOZRKI.jpg?auth=b066d4eaab31d3ad60e35922d3c7705bc930ba06e777db486948ec1d5b2260af",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -153,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:11:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MM3E5VB5KRAGXJZVLIH76XDBIY.jpeg?auth=866103e467e4083a0d31530f07aaf266889e05dfe8db2946d5e69b6bed05b2d7",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "futbol",

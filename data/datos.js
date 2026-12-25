@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T20:50:47.051Z",
+ "actualizado": "2026-12-25T21:48:19.766Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Marruecos 2030: reunión clave",
+   "resumen": "El Consejo Ejecutivo de la Fundación Marruecos celebró una reunión clave en la víspera de Navidad de cara a la próxima Copa del Mundo. Reafirman sus exigencias.",
+   "enlace": "https://as.com/futbol/internacional/marruecos-2030-reunion-clave-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T21:28:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así celebran la Navidad los deportistas y famosos",
+   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
+   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T20:55:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "River Plate busca dar otro golpe en el mercado de pases: inició gestiones por un goleador que disputó el Mundial 2026",
@@ -10,8 +30,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T20:45:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -21,17 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T20:20:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "beisbol",
@@ -41,7 +61,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 8.8
+   "calor": 8.3
   },
   {
    "deporte": "futbol",
@@ -51,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T19:17:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -61,7 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T18:05:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -71,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:54:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -81,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:39:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -91,17 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T16:54:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UOLYISJKTJJIXCUI275BBERK54.jpg?auth=b09633aaccfa5e63d64a5de6167667ebf59ef5633a5c7e28d8c6e6bfbbdd4c90",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así celebran la Navidad los deportistas y famosos",
-   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
-   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T16:34:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/56CNGDJUZ5HB3ABUYU5BFYBSR4.jpg?auth=32c467b3d31620976fade221abc1471549f6b07b2221bba68c511b774590c5ab",
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -111,18 +121,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T16:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york-d1476b0c-focus-0-0-400-300.jpg",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Marruecos 2030: reunión clave",
-   "resumen": "El Consejo Ejecutivo de la Fundación Marruecos celebró una reunión clave en la víspera de Navidad de cara a la próxima Copa del Mundo. Reafirman sus exigencias.",
-   "enlace": "https://as.com/futbol/internacional/marruecos-2030-reunion-clave-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T15:59:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -132,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T15:02:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5SEFNHQ2QNAMBHLP7RHOOQFDXA.png?auth=c377b38e5190ac0575ba1a8ba99888cbd049c2332f712af6af681520a0c2ede2",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -142,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T14:20:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -152,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:33:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YSXEHBPKQBGGZP6NF6QZ6ES32A.jpg?auth=b7eb634711d1c4d737e787da00e010b8fb0cb1d94f5481772c7526b5c269c82d",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -162,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:14:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2PRP2NC5XRMBPPUZVPE5KMSHXM.jpg?auth=0f673ee70ce9d8c35adce14020b044acdd1285d928cb886ee2a5132695aabcc6",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:05:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 7.6,
+   "calor": 7.1,
    "medios": 2
   },
   {
@@ -183,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:44:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2AHC7KZG5KBNOBKWNGMNOSICM.jpg?auth=da374362103b2298715e3bbb843cde5ce384636890fa1290e43d86d02f8dc53d",
-   "calor": 3.4
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -193,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHXIVSBEVNCBJEAEPVNSG56COM.GIF?auth=999edaf2fdb0be98d66a23242cb7daad5ad462416ccfe4898033f488ffa22602",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -203,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCV5NJKFVNG7ZJ3DXTAHAU5MTQ.png?auth=edc1e2da0b242a34a7a4cfbd6098753f56f56ddb05f26a47d3dd3081609f2240",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -223,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:49:43.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 7,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -234,7 +234,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 6.9,
+   "calor": 6.4,
    "medios": 2
   },
   {
@@ -391,7 +391,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:41:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-licey-selecciono-a-noelvi-marte-con-la-intencion-de-fortalecer-fa4ca695-focus-0.07-0.39-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -401,7 +401,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-aguilas-cibaenas-centran-en-el-relevo-sus-selecciones-del-draft-8026ae81-focus-min0.06-0.36-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -411,7 +411,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-apuesta-a-pitcheo-con-roansy-contreras-y-vallimont-b1c34599-focus-min0.01-0.42-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -421,7 +421,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:10:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom--licey-venden-sus-abonos-entre-nueve-y-27000-mil-pesos-35a2fbe8-focus-0.11-0.34-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -431,7 +431,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-pone-a-la-venta-abonos-para-round-robin-semifinal-12b7af98-focus-0-0-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -4731,10 +4731,10 @@ window.DATOS = {
    "fecha": "2026-12-25T19:30Z",
    "local": "Celtics",
    "visita": "Heat",
-   "lc": 60,
-   "vc": 41,
+   "lc": 113,
+   "vc": 74,
    "vivo": true,
-   "estado": "Halftime"
+   "estado": "6:37 - 4th"
   },
   {
    "deporte": "baloncesto",

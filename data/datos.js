@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T18:58:03.016Z",
+ "actualizado": "2026-12-25T19:52:09.181Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,29 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
    "fuente": "AS",
-   "fecha": "2026-12-25T18:55:01.000Z",
+   "fecha": "2026-12-25T19:35:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 7.5
+   "calor": 7.4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "El peso de la historia vuelve a ponerse a prueba",
+   "resumen": "Los Tigres del Licey vuelve a clasificar al Todos contra Todos con el equipo que pareciera más débil, en el papel.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261225/peso-historia-vuelve-ponerse-prueba_935010.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-25T19:23:36.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
+   "calor": 9.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vinicius, entre los elegidos de Mourinho",
+   "resumen": "El brasileño es el décimo jugador con más minutos de la plantilla en lo que va de temporada.",
+   "enlace": "https://as.com/futbol/primera/vinicius-entre-los-elegidos-de-mourinho-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T19:17:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T18:05:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:54:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:39:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -50,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T16:54:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UOLYISJKTJJIXCUI275BBERK54.jpg?auth=b09633aaccfa5e63d64a5de6167667ebf59ef5633a5c7e28d8c6e6bfbbdd4c90",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -60,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T16:34:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5JWWNSGB3FCXZFPJLAJTQYD5EU.png?auth=42f67d717a274ac77e441dd2e9df8febe5b82a7662433145195bc563cc439128",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -70,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T15:59:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T15:02:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5SEFNHQ2QNAMBHLP7RHOOQFDXA.png?auth=c377b38e5190ac0575ba1a8ba99888cbd049c2332f712af6af681520a0c2ede2",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T14:20:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -100,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:33:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YSXEHBPKQBGGZP6NF6QZ6ES32A.jpg?auth=b7eb634711d1c4d737e787da00e010b8fb0cb1d94f5481772c7526b5c269c82d",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -110,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:14:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2PRP2NC5XRMBPPUZVPE5KMSHXM.jpg?auth=0f673ee70ce9d8c35adce14020b044acdd1285d928cb886ee2a5132695aabcc6",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:05:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 8.6,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -131,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:44:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2AHC7KZG5KBNOBKWNGMNOSICM.jpg?auth=da374362103b2298715e3bbb843cde5ce384636890fa1290e43d86d02f8dc53d",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -141,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHXIVSBEVNCBJEAEPVNSG56COM.GIF?auth=999edaf2fdb0be98d66a23242cb7daad5ad462416ccfe4898033f488ffa22602",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -151,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCV5NJKFVNG7ZJ3DXTAHAU5MTQ.png?auth=edc1e2da0b242a34a7a4cfbd6098753f56f56ddb05f26a47d3dd3081609f2240",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -161,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -171,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:49:43.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -182,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 7.8,
+   "calor": 7.4,
    "medios": 2
   },
   {
@@ -193,17 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:19:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXPUV4GRTNOIDAQ4YYOATZ4ZRE.jpg?auth=556bcc0c83ab170b13721ebb0e757b1a0a6d056e0b1a43e0b6a5ef3b755036a1",
-   "calor": 3.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Todo le sale al revés al Ceuta",
-   "resumen": "La crisis migratoria alteró la vida en Ceuta y trastocó la planificación del equipo, que está a 12 puntos de la salvación. La entidad busca refuerzos invernales.",
-   "enlace": "https://as.com/futbol/todo-le-sale-al-reves-al-ceuta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T11:07:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GB5CTCDSBBDZ7FWRT2Q37CGSNM.jpeg?auth=27f57c1885bb63cb78a837c41eb8e06387061e90007f3f32c3fa2e154487e70c",
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "boxeo",
@@ -213,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +233,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T08:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/03/knicks-vuelven-a-la-final-y-towns-quiere-completar-la-mision-98f1520a-focus-0-0-400-300.jpg",
-   "calor": 6.3,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -428,7 +438,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T13:04:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "baloncesto",
@@ -513,16 +523,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Una docena de grand slam en este torneo",
-   "resumen": "En la serie regular del actual torneo concluida el pasado martes 22, fueron conectada la friolera de 216 jonrones , de estos 12 fue",
-   "enlace": "https://listindiario.com/el-deporte/20261223/docena-grand-slam-torneo_934895.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:32:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -4.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
    "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
@@ -544,6 +544,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401909097",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-25T17:00Z",
+   "titulo": "Victor Wembanyama anota 41 y los Spurs vencen a los Knicks",
+   "entradilla": "Los Spurs derrotaron 93-91 a los Knicks el viernes 25 de diciembre en el Madison Square Garden.",
+   "parrafos": [
+    "Por los Spurs, Victor Wembanyama fue el máximo anotador con 41 puntos y 13 rebotes y Dylan Harper repartió 9 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Spurs lo ganaron 33-24.",
+    "En los Knicks, Jalen Brunson fue el máximo anotador con 32 puntos y Karl-Anthony Towns capturó 11 rebotes.",
+    "Los Spurs quedan con récord de 27-6; los Knicks, con 15-16."
+   ],
+   "marcador": {
+    "visita": "Spurs",
+    "vc": 93,
+    "local": "Knicks",
+    "lc": 91
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Spurs",
+      21,
+      33,
+      14,
+      25,
+      93
+     ],
+     [
+      "Knicks",
+      18,
+      24,
+      19,
+      30,
+      91
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910186",
    "tipo": "cronica",
@@ -4669,69 +4719,30 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910139",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T00:00Z",
-   "titulo": "Immanuel Quickley anota 30 y los Raptors vencen a los Warriors",
-   "entradilla": "Los Raptors derrotaron 115-112 a los Warriors el viernes 18 de diciembre en el Scotiabank Arena.",
-   "parrafos": [
-    "Por los Raptors, Immanuel Quickley fue el máximo anotador con 30 puntos, Allen Graves capturó 9 rebotes y Jamal Shead repartió 8 asistencias.",
-    "El primer cuarto marcó la diferencia: los Raptors lo ganaron 33-20.",
-    "En los Warriors, Stephen Curry fue el máximo anotador con 19 puntos y 7 rebotes.",
-    "Los Raptors quedan con récord de 11-16; los Warriors, con 14-13."
-   ],
-   "marcador": {
-    "visita": "Warriors",
-    "vc": 112,
-    "local": "Raptors",
-    "lc": 115
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Warriors",
-      20,
-      29,
-      35,
-      28,
-      112
-     ],
-     [
-      "Raptors",
-      33,
-      21,
-      32,
-      29,
-      115
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-25T19:30Z",
+   "local": "Celtics",
+   "visita": "Heat",
+   "lc": 6,
+   "vc": 5,
+   "vivo": true,
+   "estado": "9:46 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-25T17:00Z",
    "local": "Knicks",
    "visita": "Spurs",
-   "lc": 61,
-   "vc": 68,
-   "vivo": true,
-   "estado": "1:03 - 3rd"
+   "lc": 91,
+   "vc": 93,
+   "estado": "Final",
+   "cid": "c-nba-401909097"
   },
   {
    "deporte": "beisbol",
@@ -4765,16 +4776,6 @@ window.DATOS = {
    "vc": 7,
    "estado": "Final",
    "cid": "c-lidom-851485"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-25T19:30Z",
-   "local": "Celtics",
-   "visita": "Heat",
-   "lc": null,
-   "vc": null,
-   "estado": "3:30 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -5119,9 +5120,9 @@ window.DATOS = {
       [
        "New York Knicks",
        15,
-       15,
-       ".500",
-       "7"
+       16,
+       ".484",
+       "7.5"
       ],
       [
        "Cleveland Cavaliers",
@@ -5186,9 +5187,9 @@ window.DATOS = {
      "filas": [
       [
        "San Antonio Spurs",
-       26,
+       27,
        6,
-       ".813",
+       ".818",
        "-"
       ],
       [
@@ -5196,98 +5197,98 @@ window.DATOS = {
        23,
        7,
        ".767",
-       "2"
+       "2.5"
       ],
       [
        "Houston Rockets",
        22,
        8,
        ".733",
-       "3"
+       "3.5"
       ],
       [
        "Minnesota Timberwolves",
        21,
        10,
        ".677",
-       "4.5"
+       "5"
       ],
       [
        "Memphis Grizzlies",
        21,
        11,
        ".656",
-       "5"
+       "5.5"
       ],
       [
        "Dallas Mavericks",
        18,
        11,
        ".621",
-       "6.5"
+       "7"
       ],
       [
        "Denver Nuggets",
        16,
        12,
        ".571",
-       "8"
+       "8.5"
       ],
       [
        "Portland Trail Blazers",
        17,
        13,
        ".567",
-       "8"
+       "8.5"
       ],
       [
        "Oklahoma City Thunder",
        16,
        14,
        ".533",
-       "9"
+       "9.5"
       ],
       [
        "Golden State Warriors",
        15,
        15,
        ".500",
-       "10"
+       "10.5"
       ],
       [
        "Phoenix Suns",
        15,
        15,
        ".500",
-       "10"
+       "10.5"
       ],
       [
        "Utah Jazz",
        8,
        23,
        ".258",
-       "17.5"
+       "18"
       ],
       [
        "New Orleans Pelicans",
        8,
        24,
        ".250",
-       "18"
+       "18.5"
       ],
       [
        "LA Clippers",
        6,
        23,
        ".207",
-       "18.5"
+       "19"
       ],
       [
        "Sacramento Kings",
        4,
        25,
        ".138",
-       "20.5"
+       "21"
       ]
      ]
     }

@@ -1,16 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T10:56:20.226Z",
+ "actualizado": "2026-12-25T11:51:57.039Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Una Navidad sin Luka Doncic",
+   "resumen": "Finalmente, aunque la lesión que sufrió el esloveno contra los Nuggets parece menor, también ha sido inoportuna: no estará contra los Sixers de LeBron.",
+   "enlace": "https://as.com/baloncesto/nba/una-navidad-sin-luka-doncic-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T11:35:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
+   "calor": 11.4,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
    "fuente": "AS",
-   "fecha": "2026-12-25T10:46:01.000Z",
+   "fecha": "2026-12-25T11:16:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 7.4
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine y Fermín, a penaltis contra Bono: trae loco a ‘X’ y en Marruecos celebran",
+   "resumen": "Las estrellas del FC Barcelona, de vacaciones navideñas en Dubai, se ejercitaron en un campo de fútbol con el guardameta marroquí Yassine Bounou de Al Hilal, un especialista en parar penaltis.",
+   "enlace": "https://as.com/futbol/videos/lamine-y-fermin-a-penaltis-contra-bono-trae-loco-a-x-y-en-marruecos-celebran-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T11:12:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261225/1253159_111148_still.0000001.jpg",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -20,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T09:03:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EO7L7EIBANIAZJFFOQU6GIHA7A.jpg?auth=25376c3d64fe83a7e23adc4925b6c26ff26e8528660fcf06547268cf398bbe29",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -30,7 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T09:00:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKM74CVEBJHX7GC4MZFJIGRRDI.png?auth=9bfae1baa48e55985962c58ae88ecb78889fdb8ec0e74c06e1fbadb0f228e7ae&smart=true&width=2752&height=1536",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "boxeo",
@@ -40,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -51,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:02:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHCDZ64T5AFBEXEY7GBJOIFRA.jpeg?auth=6b7d810cbdf5c4689e1ad331405bd02678afc70ad22d936da4ac1d06b74de18a",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -61,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BXDA6TLYO5DRXATYLC6QK2OPYE.jpg?auth=13dab0abee001bdb48591102733386e688401ec00a91d9972a130cf1a28f34c3",
-   "calor": 10,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -72,7 +93,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T00:08:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SCYREXHVVNDJPC4H4J6RMAA2RY.jpg?auth=cd4490ac998bbf44e8cb6d0e71d375a003f4dcdbcd07fd916957b181eb6814f0&smart=true&width=1920&height=1080",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +103,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-min0.07-0.51-400-300.jpg",
-   "calor": 10,
+   "calor": 9.6,
    "medios": 3
   },
   {
@@ -256,16 +277,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T18:06:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KPZNLV2XO5GUVCQV2PI2VGAQNQ.png?auth=2cef0c4daaf2258fd32d099d2ee908dc47fd3a7df1419cb16c9d66d5571aec2d&smart=true&width=2752&height=1536",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Endrick no tira la toalla",
-   "resumen": "El brasileño se hace a la idea de que tiene casi imposible fichar por el Milan pero sigue queriendo salir y no pierde la esperanza hasta el último día de mercado.",
-   "enlace": "https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T17:58:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/A4NJUWTPEZLLJMD6BWH4QZUSKQ.jpg?auth=bcd4d66c0d1b96276942368ba3d166813be041575d2b79a7365287c5f0cb0f2c",
    "calor": 1.5
   },
   {
@@ -446,16 +457,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Pesadilla antes de Navidad",
-   "resumen": "Los Nuggets arrasan a los Lakers en Los Ángeles, pero lo peor es que Doncic se marcha lesionado a menos de 48 horas del duelo navideño con LeBron.",
-   "enlace": "https://as.com/baloncesto/nba/pesadilla-antes-de-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T06:14:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252918_071948_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Estrellas y Leones tienen mejoras significativas en raft de reingreso",
    "resumen": "Las Estrellas y los Leones , los dos equipos de mejor desempeño en los enfrentamientos entre los semifinalistas del béisbol invernal dominicano, escogieron caminos distintos para fortalecer sus…",
@@ -463,7 +464,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -473,7 +474,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T05:00:00.000Z",
    "imagen": null,
-   "calor": 0
+   "calor": -6
   },
   {
    "deporte": "boxeo",

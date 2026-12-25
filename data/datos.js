@@ -1,17 +1,122 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T14:00:46.041Z",
+ "actualizado": "2026-12-25T14:55:30.648Z",
  "noticias": [
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul descubrió sus límites en el boxeo y apunta a volver a YouTube",
+   "resumen": "Tras los nocauts que sufrió ante Anthony Joshua y Cédric Doumbé, Jake Paul podría volver al ring contra el youtuber KSI.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17675470/jake-paul-limites-boxeo-regreso-youtube",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:48:26.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul cae inconsciente tras brutal nocaut de Cédric Doumbé",
+   "resumen": "El francés conectó un zurdazo limpio a la mandíbula de Jake Paul a un segundo de que terminara el sexto asalto en Dubái",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674776/jake-paul-nocaut-cedric-doumbe-dubai",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:48:26.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Colombia clasificó al Mundial femenino 2027",
+   "resumen": "Invicta y con una remontada inolvidable en Asunción, la Selección dirigida por Ángelo Marsiglia ganó la primera edición de la Liga de Naciones Femenina.",
+   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17670640/colombia-clasifico-al-mundial-femenino-2027-con-titulo-continental-incluido",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:46:52.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul es víctima de los memes tras nocaut",
+   "resumen": "Los memes inundaron las redes sociales tras la segunda derrota consecutiva por nocaut de Jake Paul, esta vez ante Doumbé",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674785/jake-paul-memes-nocaut-cedric-doumbe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:46:52.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Qué es el Boxing Day y cómo será en 2026?",
+   "resumen": "Una vez más, la Premier League se juega en el clásico Boxing Day del fútbol inglés este 26 de diciembre, con 7 partidos imperdibles.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/9706489/boxing-day-premier-league-futbol-ingles-historia-tradicion-partidos-calendario-fixture",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:46:52.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid felicita a CR7 por ganar Supercopa",
+   "resumen": "El Real Madrid le dio el \"enhorabuena\" a su leyenda tras la conquista de un nuevo título con el Al Nassr en Arabia Saudita.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17674144/real-madrid-felicitacion-cristiano-ronaldo-al-nassr-supercopa-arabia-saudita",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:46:52.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
    "fuente": "AS",
-   "fecha": "2026-12-25T13:46:00.000Z",
+   "fecha": "2026-12-25T14:46:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
    "calor": 11.4,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La carta de Flick a Santa Claus: 3 fichajes que convertirían al Barça en el equipo perfecto",
+   "resumen": "En época de deseos y peticiones, elaboramos una lista de tres posibles refuerzos que harían del Barcelona de Hansi Flick un equipo todavía más poderoso.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17673830/barcelona-hansi-flick-carta-navidad-posibles-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:44:52.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Llull: “A pesar del ruido, recuerdo la canasta ganadora de 2023 en silencio”",
+   "resumen": "El balear repasa su carrera en una entrevista con la Euroliga. “El día en el que volví a jugar tras el cruzado es de los más felices de mi vida”.",
+   "enlace": "https://as.com/baloncesto/euroliga/llull-a-pesar-del-ruido-recuerdo-la-canasta-ganadora-de-2023-en-silencio-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T14:20:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "NFL: Los mejores jugadores en 107 habilidades diferentes",
+   "resumen": "Elegimos a los mejores jugadores de la liga en 107 áreas específicas de todas las posiciones: desde quarterbacks hasta pateadores.",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17672991/nfl-mejores-jugadores-107-habilidades-donde-se-ubican",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T14:01:43.000Z",
+   "imagen": null,
+   "calor": 9.6,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA en Navidad: temas clave, predicciones y fantasy",
+   "resumen": "Nuestros reporteros y analistas de la NBA han desglosado cada enfrentamiento en Navidad.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17674225/nba-navidad-predicciones-estadisticas-faantasy",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T13:59:52.000Z",
+   "imagen": null,
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -21,60 +126,8 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-25T13:37:46.000Z",
    "imagen": null,
-   "calor": 9.8,
+   "calor": 9.4,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Colombia clasificó al Mundial femenino 2027",
-   "resumen": "Invicta y con una remontada inolvidable en Asunción, la Selección dirigida por Ángelo Marsiglia ganó la primera edición de la Liga de Naciones Femenina.",
-   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17670640/colombia-clasifico-al-mundial-femenino-2027-con-titulo-continental-incluido",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T13:37:02.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Subastan playera del Piojo Alvarado de final Liga MX",
-   "resumen": "La puja por la camiseta número 25 de Chivas comenzó en un euro y ya supera los dos mil, cerca de 40 mil pesos mexicanos.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17674674/piojo-alvarado-subasta-playera-chivas-cruz-azul-penal",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T13:37:02.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul es víctima de los memes tras nocaut",
-   "resumen": "Los memes inundaron las redes sociales tras la segunda derrota consecutiva por nocaut de Jake Paul, esta vez ante Doumbé",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674785/jake-paul-memes-nocaut-cedric-doumbe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T13:37:01.000Z",
-   "imagen": null,
-   "calor": 13.8,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid felicita a CR7 por ganar Supercopa",
-   "resumen": "El Real Madrid le dio el \"enhorabuena\" a su leyenda tras la conquista de un nuevo título con el Al Nassr en Arabia Saudita.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17674144/real-madrid-felicitacion-cristiano-ronaldo-al-nassr-supercopa-arabia-saudita",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T13:37:01.000Z",
-   "imagen": null,
-   "calor": 13.8,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA en Navidad: temas clave, predicciones y fantasy",
-   "resumen": "Nuestros reporteros y analistas de la NBA han desglosado cada enfrentamiento en Navidad.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17674225/nba-navidad-predicciones-estadisticas-faantasy",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T13:24:09.000Z",
-   "imagen": null,
-   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -84,18 +137,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T13:22:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ODR7HZTDGZD4RGYLWYSNJUSJJQ.png?auth=468e0cbd3f618272adb2b1556926e39b5774618d6653081c880338350d3720f9&smart=true&width=2752&height=1536",
-   "calor": 7.2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul cae inconsciente tras brutal nocaut de Cédric Doumbé",
-   "resumen": "El francés conectó un zurdazo limpio a la mandíbula de Jake Paul a un segundo de que terminara el sexto asalto en Dubái",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674776/jake-paul-nocaut-cedric-doumbe-dubai",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T13:22:02.000Z",
-   "imagen": null,
-   "calor": 13.7,
-   "medios": 3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -105,7 +147,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-25T13:21:00.000Z",
    "imagen": null,
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
@@ -116,17 +158,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:14:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2PRP2NC5XRMBPPUZVPE5KMSHXM.jpg?auth=0f673ee70ce9d8c35adce14020b044acdd1285d928cb886ee2a5132695aabcc6",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Qué es el Boxing Day y cómo será en 2026?",
-   "resumen": "Una vez más, la Premier League se juega en el clásico Boxing Day del fútbol inglés este 26 de diciembre, con 7 partidos imperdibles.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/9706489/boxing-day-premier-league-futbol-ingles-historia-tradicion-partidos-calendario-fixture",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T13:10:15.000Z",
-   "imagen": null,
-   "calor": 5.6
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -136,7 +168,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:05:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 11,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -147,7 +179,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:44:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2AHC7KZG5KBNOBKWNGMNOSICM.jpg?auth=da374362103b2298715e3bbb843cde5ce384636890fa1290e43d86d02f8dc53d",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -157,7 +189,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHXIVSBEVNCBJEAEPVNSG56COM.GIF?auth=999edaf2fdb0be98d66a23242cb7daad5ad462416ccfe4898033f488ffa22602",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -167,7 +199,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -177,7 +209,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -187,7 +219,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:49:43.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 14.4,
+   "calor": 14,
    "medios": 3
   },
   {
@@ -198,7 +230,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -209,17 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:19:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXPUV4GRTNOIDAQ4YYOATZ4ZRE.jpg?auth=556bcc0c83ab170b13721ebb0e757b1a0a6d056e0b1a43e0b6a5ef3b755036a1",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine y Fermín, a penaltis contra Bono: trae loco a ‘X’ y en Marruecos celebran",
-   "resumen": "Las estrellas del FC Barcelona, de vacaciones navideñas en Dubai, se ejercitaron en un campo de fútbol con el guardameta marroquí Yassine Bounou de Al Hilal, un especialista en parar penaltis.",
-   "enlace": "https://as.com/futbol/videos/lamine-y-fermin-a-penaltis-contra-bono-trae-loco-a-x-y-en-marruecos-celebran-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T11:12:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261225/1253168_122228_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "boxeo",
@@ -229,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 12.9,
+   "calor": 12.5,
    "medios": 3
   },
   {
@@ -240,7 +262,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T08:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/03/knicks-vuelven-a-la-final-y-towns-quiere-completar-la-mision-98f1520a-focus-0-0-400-300.jpg",
-   "calor": 8.7,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -477,16 +499,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T12:32:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DGHZKNYISJFQ3FQI7QHYL44LJY.png?auth=63e1dcc594eb8a8bf346c65985f22022c0a86474144206cae71c92989d441bfd&smart=true&width=2752&height=1536",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Preocupación por la brutal caída del argentino Leandro Bolmaro: nuevo parte médico tras la conmoción que sufrió y las disculpas de un rival",
-   "resumen": "Olimpia Milano dio precisiones sobre la salud del jugador cordobés, quien impactó su cara y cuello contra el suelo tras una volcada en el duelo de Euroliga ante París Basketball",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/preocupacion-por-la-brutal-caida-del-argentino-leandro-bolmaro-nuevo-parte-medico-tras-la-conmocion-que-sufrio-y-las-disculpas-de-un-rival/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T12:31:54.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ZS7YEMFZRRG57KD2LLGYSJVWZQ.png?auth=baba3a51d22f1e3cb41dd73de682a5f979145e7411d80ddfb74ce72a49b91e09&smart=true&width=2752&height=1536",
    "calor": 1.5
   },
   {

@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T15:54:17.185Z",
+ "actualizado": "2026-12-25T16:54:42.973Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,19 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
    "fuente": "AS",
-   "fecha": "2026-12-25T15:46:01.000Z",
+   "fecha": "2026-12-25T16:50:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 7.4
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así celebran la Navidad los deportistas y famosos",
+   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
+   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T16:34:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5JWWNSGB3FCXZFPJLAJTQYD5EU.png?auth=42f67d717a274ac77e441dd2e9df8febe5b82a7662433145195bc563cc439128",
+   "calor": 7.3
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T15:02:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5SEFNHQ2QNAMBHLP7RHOOQFDXA.png?auth=c377b38e5190ac0575ba1a8ba99888cbd049c2332f712af6af681520a0c2ede2",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -30,16 +40,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T14:20:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los jugadores de la selección argentina recibieron la Navidad en familia: las fotos y el festejo de Alexis Mac Allister por su cumpleaños",
-   "resumen": "Algunos de los futbolistas de la Scaloneta compartieron imágenes de la Noche Buena en las redes sociales",
-   "enlace": "https://www.infobae.com/deportes/2026/12/25/los-jugadores-de-la-seleccion-argentina-recibieron-la-navidad-en-familia-las-fotos-y-el-festejo-de-alexis-mac-allister-por-su-cumpleanos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-25T13:22:58.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ODR7HZTDGZD4RGYLWYSNJUSJJQ.png?auth=468e0cbd3f618272adb2b1556926e39b5774618d6653081c880338350d3720f9&smart=true&width=2752&height=1536",
    "calor": 6.2
   },
   {
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:14:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2PRP2NC5XRMBPPUZVPE5KMSHXM.jpg?auth=0f673ee70ce9d8c35adce14020b044acdd1285d928cb886ee2a5132695aabcc6",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -60,18 +60,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:05:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así celebran la Navidad los deportistas y famosos",
-   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
-   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T12:55:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5JWWNSGB3FCXZFPJLAJTQYD5EU.png?auth=42f67d717a274ac77e441dd2e9df8febe5b82a7662433145195bc563cc439128",
-   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -81,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:44:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2AHC7KZG5KBNOBKWNGMNOSICM.jpg?auth=da374362103b2298715e3bbb843cde5ce384636890fa1290e43d86d02f8dc53d",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -91,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHXIVSBEVNCBJEAEPVNSG56COM.GIF?auth=999edaf2fdb0be98d66a23242cb7daad5ad462416ccfe4898033f488ffa22602",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -101,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCV5NJKFVNG7ZJ3DXTAHAU5MTQ.png?auth=edc1e2da0b242a34a7a4cfbd6098753f56f56ddb05f26a47d3dd3081609f2240",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -111,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -121,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -131,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:49:43.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 9.5,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -142,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -153,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:19:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LXPUV4GRTNOIDAQ4YYOATZ4ZRE.jpg?auth=556bcc0c83ab170b13721ebb0e757b1a0a6d056e0b1a43e0b6a5ef3b755036a1",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -163,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:12:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261225/1253168_122228_still.0000001.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -173,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:07:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GB5CTCDSBBDZ7FWRT2Q37CGSNM.jpeg?auth=27f57c1885bb63cb78a837c41eb8e06387061e90007f3f32c3fa2e154487e70c",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -183,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T10:59:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LAFP3NSO2ZPYPPHQ5VO4YVSZPQ.jpg?auth=a7051589f9338f73e99b0ab9bf0863493e7f4ea7cad54a89157531b7a68f4e11",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -193,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T10:58:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ABEESDXIRJII3H7UJN4QXT4I74.jpg?auth=f7dff491f776a206d520691f3a071ff1492a010db34cdc7cc0778a0d301f9029",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -203,7 +193,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T10:55:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P4LWPGCPSJMHJOS3CEYKQLYULA.jpg?auth=85d4da7a9b3f38c03b07450c25a81d80fc405cba13073591f4a01cb01bb28e39",
-   "calor": 5
+   "calor": 4.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El otro negocio de los deportistas: las inversiones en la que las estrellas ponen su dinero",
+   "resumen": "Marc Menchén, CEO y fundador de 2Playbook, atiende a AS para analizar el auge de la inversión en entidades deportivas, las diferencias entre Estados Unidos y Europa y el reto de compatibilizar…",
+   "enlace": "https://as.com/masdeporte/polideportivo/no-sacar-el-otro-negocio-de-los-deportistas-las-inversiones-en-la-que-las-estrellas-ponen-su-dinero-f202610-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T09:59:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GTWNEJQVGVIQLLRQAZLTIC3MKI.jpg?auth=e1ae186851e8d1333d955a6f4ca436ce6ad7110c83f793424434b77fb3897174",
+   "calor": 4
   },
   {
    "deporte": "boxeo",
@@ -213,8 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 8,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +223,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T08:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/03/knicks-vuelven-a-la-final-y-towns-quiere-completar-la-mision-98f1520a-focus-0-0-400-300.jpg",
-   "calor": 7.8,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -246,8 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -257,8 +255,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T22:41:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d9f13dc304.r_d.371-173-0.jpeg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -350,8 +348,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T17:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ovalles-con-ronny-simon-el-lineup-de-las-estrellas-esta-bien-07eb508e-focus-0.04-0.33-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",

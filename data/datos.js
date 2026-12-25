@@ -1,7 +1,71 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T22:49:58.282Z",
+ "actualizado": "2026-12-25T23:44:27.250Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Así celebran la Navidad los deportistas y famosos",
+   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
+   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T23:30:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Navidad 2026: así la estejaron los jugadores",
+   "resumen": "Los futbolistas argentinos comparten sus mensajes para las Fiestas.",
+   "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17674609/navidad-2026-los-festejos-messi-jugadores-seleccion-argentina-futbol-argentino",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T22:39:45.000Z",
+   "imagen": null,
+   "calor": 9.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Colombia clasificó al Mundial femenino 2027",
+   "resumen": "Invicta y con una remontada inolvidable en Asunción, la Selección dirigida por Ángelo Marsiglia ganó la primera edición de la Liga de Naciones Femenina.",
+   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17670640/colombia-clasifico-al-mundial-femenino-2027-con-titulo-continental-incluido",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T22:39:45.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul es víctima de los memes tras nocaut",
+   "resumen": "Los memes inundaron las redes sociales tras la segunda derrota consecutiva por nocaut de Jake Paul, esta vez ante Doumbé",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674785/jake-paul-memes-nocaut-cedric-doumbe",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T22:39:45.000Z",
+   "imagen": null,
+   "calor": 9.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid felicita a CR7 por ganar Supercopa",
+   "resumen": "El Real Madrid le dio el \"enhorabuena\" a su leyenda tras la conquista de un nuevo título con el Al Nassr en Arabia Saudita.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17674144/real-madrid-felicitacion-cristiano-ronaldo-al-nassr-supercopa-arabia-saudita",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T22:39:45.000Z",
+   "imagen": null,
+   "calor": 17.5,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un Barça de récord amenaza al Real Madrid con otro año en blanco",
+   "resumen": "El club azulgrana ha llegado a la pausa navideña como líder destacado de LaLiga, con 16 victorias y una sola derrota en el campeonato, precisamente ante el Real Madrid, en la misma semana de octubre…",
+   "enlace": "https://listindiario.com/el-deporte/20261225/barca-record-amenaza-real-madrid-ano-blanco_935032.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-25T22:37:57.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
+   "calor": 18.9,
+   "medios": 4
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Una paliza nunca vista en 66 años",
@@ -10,7 +74,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMJZWAOMUVOXPBVIS32QH2F3OE.jpg?auth=f8cb1e173b949cd6c8c76c44fe32da591666c7abbca21af13eec8a37ce3daa69",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +84,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 15.1,
+   "calor": 14.7,
    "medios": 3
   },
   {
@@ -31,7 +95,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNWWAEYKYFDKDNKEQIY5YT2SSA.jpg?auth=d7cf357d434cc7fd17e01635590a38ad776e8c15637963043be5e09a1f0fca08",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -41,17 +105,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Así celebran la Navidad los deportistas y famosos",
-   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
-   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T20:55:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 6.5
+   "titulo": "'La Maga' Ovalle, a una firma de ser jugadora del América",
+   "resumen": "Por ahora el equipo se encuentra gozando de unos días de vacaciones luego de haber conseguido el bicampeonato de la Liga MX Femenil.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17675575/jacqueline-ovalle-a-una-firma-ser-nueva-jugadora-america",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T21:10:02.000Z",
+   "imagen": null,
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -61,8 +125,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 10.5,
-   "medios": 2
+   "calor": 14,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -72,7 +136,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 6.5
+   "calor": 10,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +147,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 6.3
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Premier League recupera Boxing Day: ¿Cómo llegan los equipos?",
+   "resumen": "El futbol inglés no descansa y tendrá partidos casi diario hasta Año Nuevo, iniciando con el tradicional Boxing Day.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17675525/premier-league-boxing-day-regresa-manchester-united-arsenal",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T20:09:21.000Z",
+   "imagen": null,
+   "calor": 8.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los 10 récords que puede romper el Barcelona de Flick, Raphinha y Lamine en 2027",
+   "resumen": "El ritmo de puntaje y goleador del equipo azulgrana hace que algunos registros históricos se vean amenazados.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17675428/barcelona-hansi-flick-lamine-yamal-raphinha-records-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T20:08:58.000Z",
+   "imagen": null,
+   "calor": 8.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -92,7 +179,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:06:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKTKDF7J7REC5LAPYL7OSD7KUU.jpg?auth=352ddbcb0d54d71600b8ec699fdc29cb1d60ded62c7f2e8593670db91e23d323",
-   "calor": 6.1
+   "calor": 5.7
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul descubrió sus límites en el boxeo y apunta a volver a YouTube",
+   "resumen": "Tras los nocauts que sufrió ante Anthony Joshua y Cédric Doumbé, Jake Paul podría volver al ring contra el youtuber KSI.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17675470/jake-paul-limites-boxeo-regreso-youtube",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T19:58:43.000Z",
+   "imagen": null,
+   "calor": 8.1,
+   "medios": 2
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul cae inconsciente tras brutal nocaut de Cédric Doumbé",
+   "resumen": "El francés conectó un zurdazo limpio a la mandíbula de Jake Paul a un segundo de que terminara el sexto asalto en Dubái",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674776/jake-paul-nocaut-cedric-doumbe-dubai",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T19:58:43.000Z",
+   "imagen": null,
+   "calor": 8.1,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -102,7 +211,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 7.8
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -112,17 +221,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T19:17:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
-   "titulo": "Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración",
-   "resumen": "El futbolista rosarino celebró en su ciudad natal como todos los años",
-   "enlace": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-25T18:05:06.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
-   "calor": 5.1
+   "titulo": "NFL: Los mejores jugadores en 107 habilidades diferentes",
+   "resumen": "Elegimos a los mejores jugadores de la liga en 107 áreas específicas de todas las posiciones: desde quarterbacks hasta pateadores.",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17672991/nfl-mejores-jugadores-107-habilidades-donde-se-ubican",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-25T19:01:23.000Z",
+   "imagen": null,
+   "calor": 7.6,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -132,37 +242,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las imágenes de Lamine Yamal en el combate de Dubái",
-   "resumen": "El delantero del FC Barcelona disfrutó con su pareja Inés García del combate de boxeo entre Jake Paul y Cédric Doumbé en el Coca-Cola Arena de Dubái, Emiratos Árabes Unidos.",
-   "enlace": "https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T17:54:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El cambio de look de Vincius Junior que ya es viral en redes",
-   "resumen": "El brasileño, que está aprovechando sus días de vacaciones, ha decidido cambiarse de nuevo el look. Vuelve a un peinado del pasado.",
-   "enlace": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T17:39:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Manchester United: retrato de una crisis anunciada",
-   "resumen": "El Manchester United pasará la Navidad como colista de la Premier por primera vez en 90 años. La crisis deportiva, institucional y financiera amenaza al gigante inglés.",
-   "enlace": "https://as.com/futbol/internacional/manchester-united-retrato-de-una-crisis-anunciada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T16:54:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UOLYISJKTJJIXCUI275BBERK54.jpg?auth=b09633aaccfa5e63d64a5de6167667ebf59ef5633a5c7e28d8c6e6bfbbdd4c90",
-   "calor": 4.5
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +252,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T16:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york-d1476b0c-focus-0-0-400-300.jpg",
-   "calor": 12.3,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -183,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T15:02:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5SEFNHQ2QNAMBHLP7RHOOQFDXA.png?auth=c377b38e5190ac0575ba1a8ba99888cbd049c2332f712af6af681520a0c2ede2",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -193,27 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T14:20:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
-   "calor": 3.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Garcés, aniversario en el ojo del huracán",
-   "resumen": "Mañana se cumplen tres años de la llegada al Celta como director de fútbol del ejecutivo mexicano, el principal señalado por la actual crisis de resultados.",
-   "enlace": "https://as.com/futbol/primera/garces-aniversario-en-el-ojo-del-huracan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T13:33:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YSXEHBPKQBGGZP6NF6QZ6ES32A.jpg?auth=b7eb634711d1c4d737e787da00e010b8fb0cb1d94f5481772c7526b5c269c82d",
-   "calor": 2.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La afición está con Mou",
-   "resumen": "El 65% de los votantes en la encuesta de AS.com también ve una “mano negra” en los arbitrajes. Y casi seis de cada diez no ve posible la remontada en Liga.",
-   "enlace": "https://as.com/futbol/primera/la-aficion-esta-con-mou-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T13:14:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2PRP2NC5XRMBPPUZVPE5KMSHXM.jpg?auth=0f673ee70ce9d8c35adce14020b044acdd1285d928cb886ee2a5132695aabcc6",
-   "calor": 2.7
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -223,28 +283,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:05:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 6.6,
+   "calor": 6.2,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pelotazo de Samu",
-   "resumen": "El español ha vuelto como un tiro de la lesión: promedia un gol cada 86 minutos. Se encamina hacia su segunda liga consecutiva con el Oporto, que ya se frota las manos.",
-   "enlace": "https://as.com/futbol/internacional/pelotazo-de-samu-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T12:44:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2AHC7KZG5KBNOBKWNGMNOSICM.jpg?auth=da374362103b2298715e3bbb843cde5ce384636890fa1290e43d86d02f8dc53d",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Revés para los Al-Thani: Rakan seguirá en prisión",
-   "resumen": "La Audiencia Provincial de Málaga desestima el recurso de la defensa del hijo del jeque, que lleva dos meses y medio en la cárcel de Soto del Real.",
-   "enlace": "https://as.com/futbol/primera/reves-para-los-al-thani-rakan-seguira-en-prision-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T12:42:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHXIVSBEVNCBJEAEPVNSG56COM.GIF?auth=999edaf2fdb0be98d66a23242cb7daad5ad462416ccfe4898033f488ffa22602",
-   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -254,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -264,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -275,7 +315,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -307,7 +348,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -393,6 +435,16 @@ window.DATOS = {
    "calor": 1.5
   },
   {
+   "deporte": "beisbol",
+   "titulo": "Lo bueno, lo malo y lo feo de MLB y el béisbol en 2026",
+   "resumen": "Con el cierre del año, hacemos un repaso por los hechos más relevantes que marcaron la temporada de Grandes Ligas y el béisbol en general.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17674263/mlb-beisbol-lo-bueno-lo-malo-y-lo-feo-del-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T17:43:30.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Quién es el boxeador argentino que atropelló y mató a un vendedor ambulante mientras conducía alcoholizado en Brasil",
    "resumen": "Mariano Agustín Rico, de 29 años, protagonizó un accidente en el que perdió la vida Ednaldo Paulo da Silva",
@@ -400,7 +452,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T17:37:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WYV6YU62IBBH5CHRPFFWTO3FHI.jpg?auth=b9c0b5df1ebeb6b9e4c3bbe7df1e739f7d697bf19c4d168056783f9c2cafb733&smart=true&width=852&height=479",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -410,7 +462,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T17:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ovalles-con-ronny-simon-el-lineup-de-las-estrellas-esta-bien-07eb508e-focus-0.04-0.33-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -500,8 +552,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": -0.5,
-   "medios": 2
+   "calor": 3.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -514,14 +566,14 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Wellington Cepeda no dirigió al Licey por lealtad a Gilbert Gómez",
-   "resumen": "Wellington Cepeda, coach de banca de los Tigres, rechazó la oferta de ser manager del Licey por lealtad a Gilbert Gómez.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/wellington-cepeda-dirigio-licey-lealtad-gilbert_934851.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T04:00:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
-   "calor": -2.5
+   "deporte": "boxeo",
+   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
+   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-23T19:22:01.000Z",
+   "imagen": null,
+   "calor": -6
   },
   {
    "deporte": "boxeo",
@@ -4729,10 +4781,10 @@ window.DATOS = {
    "fecha": "2026-12-25T22:00Z",
    "local": "Lakers",
    "visita": "76ers",
-   "lc": 39,
-   "vc": 26,
+   "lc": 70,
+   "vc": 68,
    "vivo": true,
-   "estado": "11:57 - 2nd"
+   "estado": "8:49 - 3rd"
   },
   {
    "deporte": "baloncesto",

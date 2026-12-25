@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T21:48:19.766Z",
+ "actualizado": "2026-12-25T22:49:58.282Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Una paliza nunca vista en 66 años",
+   "resumen": "Los Heat llevaban nueve victorias seguidas en 25-D... pero fueron barridos de forma inmisericorde por los Celtics. Sin duda, los verdes mandan en el Este.",
+   "enlace": "https://as.com/baloncesto/nba/una-paliza-nunca-vista-en-66-anos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T22:29:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMJZWAOMUVOXPBVIS32QH2F3OE.jpg?auth=f8cb1e173b949cd6c8c76c44fe32da591666c7abbca21af13eec8a37ce3daa69",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Wemby se desborda con 41 puntos y los Spurs asaltan el Madison Square Garden",
+   "resumen": "El mítico pabellón de Nueva York albergó el día de Navidad una revancha de las últimas Finales de la NBA, en la que los Knicks pusieron fin a una sequía de 53 años sin títulos al vencer a los Spurs en…",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/wemby-desborda-41-puntos-spurs-asaltan-madison-square-garden_935025.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-25T22:03:38.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El laberinto de Rachad",
+   "resumen": "Las lesiones han torturado al ariete desde su aterrizaje y no le han dejado volar. Caída, recaída y un problema que mina la confianza del ‘killer’.",
+   "enlace": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T21:48:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNWWAEYKYFDKDNKEQIY5YT2SSA.jpg?auth=d7cf357d434cc7fd17e01635590a38ad776e8c15637963043be5e09a1f0fca08",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Marruecos 2030: reunión clave",
@@ -10,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:55:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 7.1
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -30,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -41,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +82,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 6.8
+   "calor": 6.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las Palmas cierra el 2026 con un boquete defensivo",
+   "resumen": "El conjunto grancanario recibió 64 goles en contra en el año natural, una cifra que no sufría desde el año 2018.",
+   "enlace": "https://as.com/futbol/segunda/las-palmas-cierra-el-2026-con-un-boquete-defensivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T20:06:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKTKDF7J7REC5LAPYL7OSD7KUU.jpg?auth=352ddbcb0d54d71600b8ec699fdc29cb1d60ded62c7f2e8593670db91e23d323",
+   "calor": 6.1
   },
   {
    "deporte": "beisbol",
@@ -61,7 +102,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 8.3
+   "calor": 7.8
   },
   {
    "deporte": "futbol",
@@ -71,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T19:17:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -81,7 +122,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T18:05:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
-   "calor": 5.6
+   "calor": 5.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Estrellas definen su rotación y Oscar de la Cruz abrirá ante Águilas",
+   "resumen": "El derecho Oscar de la Cruz será el lanzador abridor de las Estrellas el domingo (5:00 p.m.), en el primer juego del Round Robin , frente a las Águilas Cibaeñas , en el Estadio Tetelo Vargas. Las…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas/3758703",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-25T17:58:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -91,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:54:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -101,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:39:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -111,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T16:54:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UOLYISJKTJJIXCUI275BBERK54.jpg?auth=b09633aaccfa5e63d64a5de6167667ebf59ef5633a5c7e28d8c6e6bfbbdd4c90",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -121,8 +172,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T16:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york-d1476b0c-focus-0-0-400-300.jpg",
-   "calor": 8.8,
-   "medios": 2
+   "calor": 12.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -132,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T15:02:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5SEFNHQ2QNAMBHLP7RHOOQFDXA.png?auth=c377b38e5190ac0575ba1a8ba99888cbd049c2332f712af6af681520a0c2ede2",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -142,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T14:20:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "futbol",
@@ -152,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:33:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YSXEHBPKQBGGZP6NF6QZ6ES32A.jpg?auth=b7eb634711d1c4d737e787da00e010b8fb0cb1d94f5481772c7526b5c269c82d",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -162,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:14:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2PRP2NC5XRMBPPUZVPE5KMSHXM.jpg?auth=0f673ee70ce9d8c35adce14020b044acdd1285d928cb886ee2a5132695aabcc6",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:05:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 7.1,
+   "calor": 6.6,
    "medios": 2
   },
   {
@@ -183,7 +234,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:44:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X2AHC7KZG5KBNOBKWNGMNOSICM.jpg?auth=da374362103b2298715e3bbb843cde5ce384636890fa1290e43d86d02f8dc53d",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -193,17 +244,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T12:42:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NHXIVSBEVNCBJEAEPVNSG56COM.GIF?auth=999edaf2fdb0be98d66a23242cb7daad5ad462416ccfe4898033f488ffa22602",
-   "calor": 2.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las imágenes más divertidas de la felicitación navideña del Betis",
-   "resumen": "Los futbolistas verdiblancos sacan su lado más divertido para felicitar las fiestas con una original sesión de fotos que el club ha compartido en sus redes sociales.",
-   "enlace": "https://as.com/futbol/fotorrelato/las-imagenes-mas-divertidas-de-la-felicitacion-navidena-del-betis-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T12:42:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCV5NJKFVNG7ZJ3DXTAHAU5MTQ.png?auth=edc1e2da0b242a34a7a4cfbd6098753f56f56ddb05f26a47d3dd3081609f2240",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -213,18 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Cuáles fueron los fichajes de invierno más destacados del Real Madrid?",
-   "resumen": "Cada temporada cobra más interés el mercado de invierno para los equipos que buscan reforzar sus plantillas con vistas a la recta final de la temporada. El Real Madrid no ha sido menos.",
-   "enlace": "https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T11:49:43.000Z",
-   "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
-   "calor": 6.5,
-   "medios": 2
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 6.4,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -360,8 +390,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T18:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-min0.05-0.62-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -444,26 +473,6 @@ window.DATOS = {
    "calor": -4.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El compromiso de la hija de Michael Jordan con su nueva pareja tras su separación de un ex jugador de la NBA",
-   "resumen": "Jasmine, la hija mayor del seis veces campeón con los Chicago Bulls, mostró detalles de la ceremonia en una cabaña costera",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/el-compromiso-de-la-hija-de-michael-jordan-con-su-nueva-pareja-tras-su-separacion-con-un-ex-jugador/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T14:07:23.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2F54WWMKHJGC7EDO5SG3JKDHWE.jpg?auth=6beca9d595df5ddda0564e107054982a9f6edc9ccee525362c8dd8ece0c02d1b&smart=true&width=1920&height=1080",
-   "calor": -4.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Facundo Campazzo se pierde el Clásico",
-   "resumen": "El Real Madrid ha comunicado que el base sufre una fractura en una costilla y queda “pendiente de evolución”. El partido ante el Barça, este domingo (21:00).",
-   "enlace": "https://as.com/baloncesto/facundo-campazzo-se-pierde-el-clasico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T13:04:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
-   "calor": -4.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Estrellas y Leones tienen mejoras significativas en raft de reingreso",
    "resumen": "Las Estrellas y los Leones , los dos equipos de mejor desempeño en los enfrentamientos entre los semifinalistas del béisbol invernal dominicano, escogieron caminos distintos para fortalecer sus…",
@@ -515,17 +524,6 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Estrellas reciben a las Aguilas y el Licey será dueño de casa ante el Escogido en inicio Round Robin",
-   "resumen": "Lidom da a conocer el calendario que regirá en el Todos contra Todos que arranca el 27 de diciembre",
-   "enlace": "https://listindiario.com/el-deporte/20261223/estrellas-reciben-aguilas-licey-sera-dueno-casa-escogido-inicio-round-robin_934899.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:44:52.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
    "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
@@ -547,6 +545,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401909098",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-25T19:30Z",
+   "titulo": "Jayson Tatum anota 30 y los Celtics vencen a los Heat",
+   "entradilla": "Los Celtics derrotaron 131-85 a los Heat el viernes 25 de diciembre en el TD Garden.",
+   "parrafos": [
+    "Por los Celtics, Jayson Tatum fue el máximo anotador con 30 puntos y Neemias Queta capturó 9 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Celtics lo ganaron 33-18.",
+    "En los Heat, Giannis Antetokounmpo fue el máximo anotador con 21 puntos y 7 rebotes y Dru Smith repartió 4 asistencias.",
+    "Los Celtics quedan con récord de 23-8; los Heat, con 20-11."
+   ],
+   "marcador": {
+    "visita": "Heat",
+    "vc": 85,
+    "local": "Celtics",
+    "lc": 131
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Heat",
+      24,
+      17,
+      18,
+      26,
+      85
+     ],
+     [
+      "Celtics",
+      33,
+      27,
+      33,
+      38,
+      131
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401909097",
    "tipo": "cronica",
@@ -4672,69 +4720,30 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910135",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T00:00Z",
-   "titulo": "Los Wizards sobreviven 108-105 ante los Knicks en un final apretado",
-   "entradilla": "Los Wizards derrotaron 108-105 a los Knicks el viernes 18 de diciembre en el Capital One Arena.",
-   "parrafos": [
-    "Por los Wizards, Kyshawn George fue el máximo anotador con 18 puntos, Deandre Ayton capturó 11 rebotes y Trae Young repartió 10 asistencias.",
-    "El primer cuarto marcó la diferencia: los Wizards lo ganaron 35-26.",
-    "En los Knicks, Jalen Brunson fue el máximo anotador con 28 puntos, Karl-Anthony Towns capturó 15 rebotes y Josh Hart repartió 8 asistencias.",
-    "Los Wizards quedan con récord de 10-18; los Knicks, con 15-13."
-   ],
-   "marcador": {
-    "visita": "Knicks",
-    "vc": 105,
-    "local": "Wizards",
-    "lc": 108
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Knicks",
-      26,
-      26,
-      23,
-      30,
-      105
-     ],
-     [
-      "Wizards",
-      35,
-      21,
-      29,
-      23,
-      108
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-25T22:00Z",
+   "local": "Lakers",
+   "visita": "76ers",
+   "lc": 39,
+   "vc": 26,
+   "vivo": true,
+   "estado": "11:57 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-25T19:30Z",
    "local": "Celtics",
    "visita": "Heat",
-   "lc": 113,
-   "vc": 74,
-   "vivo": true,
-   "estado": "6:37 - 4th"
+   "lc": 131,
+   "vc": 85,
+   "estado": "Final",
+   "cid": "c-nba-401909098"
   },
   {
    "deporte": "baloncesto",
@@ -4779,16 +4788,6 @@ window.DATOS = {
    "vc": 7,
    "estado": "Final",
    "cid": "c-lidom-851485"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-25T22:00Z",
-   "local": "Lakers",
-   "visita": "76ers",
-   "lc": null,
-   "vc": null,
-   "estado": "6:00 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -5080,108 +5079,108 @@ window.DATOS = {
      "filas": [
       [
        "Boston Celtics",
-       22,
+       23,
        8,
-       ".733",
+       ".742",
        "-"
       ],
       [
        "Miami Heat",
        20,
-       10,
-       ".667",
-       "2"
+       11,
+       ".645",
+       "3"
       ],
       [
        "Philadelphia 76ers",
        19,
        11,
        ".633",
-       "3"
+       "3.5"
       ],
       [
        "Atlanta Hawks",
        18,
        11,
        ".621",
-       "3.5"
+       "4"
       ],
       [
        "Detroit Pistons",
        17,
        13,
        ".567",
-       "5"
+       "5.5"
       ],
       [
        "Orlando Magic",
        15,
        14,
        ".517",
-       "6.5"
+       "7"
       ],
       [
        "New York Knicks",
        15,
        16,
        ".484",
-       "7.5"
+       "8"
       ],
       [
        "Cleveland Cavaliers",
        14,
        17,
        ".452",
-       "8.5"
+       "9"
       ],
       [
        "Chicago Bulls",
        13,
        17,
        ".433",
-       "9"
+       "9.5"
       ],
       [
        "Indiana Pacers",
        13,
        17,
        ".433",
-       "9"
+       "9.5"
       ],
       [
        "Toronto Raptors",
        12,
        18,
        ".400",
-       "10"
+       "10.5"
       ],
       [
        "Charlotte Hornets",
        11,
        18,
        ".379",
-       "10.5"
+       "11"
       ],
       [
        "Brooklyn Nets",
        11,
        19,
        ".367",
-       "11"
+       "11.5"
       ],
       [
        "Washington Wizards",
        11,
        20,
        ".355",
-       "11.5"
+       "12"
       ],
       [
        "Milwaukee Bucks",
        5,
        27,
        ".156",
-       "18"
+       "18.5"
       ]
      ]
     },

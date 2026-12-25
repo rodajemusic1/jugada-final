@@ -1,7 +1,48 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T11:51:57.039Z",
+ "actualizado": "2026-12-25T13:03:49.619Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T12:46:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Grandes nombres que se marcharon del Madrid en el mercado de invierno",
+   "resumen": "El mercado de invierno no suele ser época de grandes movimientos en las oficinas de Chamartín, pero la historia blanca guarda excepciones. Repasamos los nombres de los futbolistas que buscaron nuevos…",
+   "enlace": "https://as.com/futbol/fotorrelato/grandes-nombres-que-se-marcharon-del-madrid-en-el-mercado-de-invierno-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T11:50:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Q335C7ES2BC7LBZQJ4GQXS65J4.jpg?auth=9de0e85222c1dc305babf802831e9d3d12b630a07f9a6c6719a68ed787f3d429",
+   "calor": 6.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La maldición del heredero de Carroll",
+   "resumen": "‘El caso Nick Smith’ muestra la dificultad que está teniendo el Real Madrid para encontrar a su nuevo tirador cinco años después de la retirada del escolta.",
+   "enlace": "https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T11:50:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cuáles fueron los fichajes de invierno más destacados del Real Madrid?",
+   "resumen": "Cada temporada cobra más interés el mercado de invierno para los equipos que buscan reforzar sus plantillas con vistas a la recta final de la temporada. El Real Madrid no ha sido menos.",
+   "enlace": "https://as.com/futbol/fotorrelato/cuales-fueron-los-fichajes-de-invierno-mas-destacados-del-real-madrid-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T11:49:43.000Z",
+   "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/BVE2CMRLDNBOLLUNTMV4CLR6HM.jpg",
+   "calor": 10.9,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Una Navidad sin Luka Doncic",
@@ -10,18 +51,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T11:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 11.4,
+   "calor": 10.8,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 25 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-25/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T11:16:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -30,8 +61,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/videos/lamine-y-fermin-a-penaltis-contra-bono-trae-loco-a-x-y-en-marruecos-celebran-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-25T11:12:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261225/1253159_111148_still.0000001.jpg",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261225/1253168_122228_still.0000001.jpg",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -41,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T09:03:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EO7L7EIBANIAZJFFOQU6GIHA7A.jpg?auth=25376c3d64fe83a7e23adc4925b6c26ff26e8528660fcf06547268cf398bbe29",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -51,7 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T09:00:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKM74CVEBJHX7GC4MZFJIGRRDI.png?auth=9bfae1baa48e55985962c58ae88ecb78889fdb8ec0e74c06e1fbadb0f228e7ae&smart=true&width=2752&height=1536",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "boxeo",
@@ -61,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 10,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -72,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:02:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FHHCDZ64T5AFBEXEY7GBJOIFRA.jpeg?auth=6b7d810cbdf5c4689e1ad331405bd02678afc70ad22d936da4ac1d06b74de18a",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -82,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BXDA6TLYO5DRXATYLC6QK2OPYE.jpg?auth=13dab0abee001bdb48591102733386e688401ec00a91d9972a130cf1a28f34c3",
-   "calor": 9.6,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -93,7 +124,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T00:08:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SCYREXHVVNDJPC4H4J6RMAA2RY.jpg?auth=cd4490ac998bbf44e8cb6d0e71d375a003f4dcdbcd07fd916957b181eb6814f0&smart=true&width=1920&height=1080",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -103,7 +134,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-min0.07-0.51-400-300.jpg",
-   "calor": 9.6,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -257,26 +288,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T18:11:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MM3E5VB5KRAGXJZVLIH76XDBIY.jpeg?auth=866103e467e4083a0d31530f07aaf266889e05dfe8db2946d5e69b6bed05b2d7",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ferran Torres, el año en que conquistó el mundo en dos ocasiones",
-   "resumen": "El atacante valenciano (Foios, 2000) ha encontrado en los últimos doce meses el escenario para dar un salto definitivo en su carrera, con protagonismo en dos de los títulos más importantes del fútbol…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/24/ferran-torres-el-ano-en-que-conquisto-el-mundo-en-dos-ocasiones/3758251",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T18:07:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/ferran-torres-el-ano-en-que-conquisto-el-mundo-en-dos-ocasiones-ec94918b-focus-0-0-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Polémica por el ranking de los 100 mejores futbolistas de 2026: qué puesto ocupa Messi y los diez argentinos del listado",
-   "resumen": "The Guardian elaboró un listado con los jugadores más destacados de la temporada. Harry Kane quedó en el primer puesto",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/polemica-por-el-ranking-de-los-100-mejores-futbolistas-de-2026-que-puesto-ocupa-messi-y-los-diez-argentinos-del-listado/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T18:06:13.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/KPZNLV2XO5GUVCQV2PI2VGAQNQ.png?auth=2cef0c4daaf2258fd32d099d2ee908dc47fd3a7df1419cb16c9d66d5571aec2d&smart=true&width=2752&height=1536",
    "calor": 1.5
   },
   {
@@ -444,16 +455,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T07:47:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252961_094526_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Los Sixers se despeñan",
-   "resumen": "Los Rockets de un espléndido Sengun pasan por encima de un equipo que ha perdido seis de sus últimos siete partidos.",
-   "enlace": "https://as.com/baloncesto/nba/los-sixers-se-despenan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T06:54:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/52YZYIBKH5I2TN3TY7KWD6BUGQ.jpg?auth=adf88a48eca89728d485896aba1324dc8dbf098586561a9921a31c5fd896e424",
    "calor": 1.5
   },
   {

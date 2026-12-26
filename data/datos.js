@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T20:48:08.158Z",
+ "actualizado": "2026-12-26T21:45:38.209Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,21 +8,30 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/internacional/newcastle-manchester-city-en-directo-premier-league-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-26T20:38:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJGFFZ5CDRKYPKJMOGO2745TZA.jpg?auth=de7ec58d2ac3d869378226c36a122f81375bf488d53464d4b32471cc84e54fef",
-   "calor": 15.4,
+   "fecha": "2026-12-26T21:40:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MMUIJMZOGBN4ZKDDQCDL45FNVY.jpg?auth=28095f01db77b6673c2bac76bae81d56d096b25ec3f91c4e52da01dbfa42e68e",
+   "calor": 15.5,
    "medios": 3
   },
   {
    "deporte": "futbol",
-   "titulo": "Resumen y goles del Hull City vs Liverpool, jornada 17 de Premier League",
-   "resumen": "El Hull logra igualar el tanto inicial del Liverpool y le saca un punto al conjunto de Iraola. El español acabó muy enfadado por la polémica del gol local.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-hull-city-vs-liverpool-jornada-17-de-premier-league-f202612-v/",
+   "titulo": "¿Qué le está pasando a Donnarumma? La vuelve a liar con un error inexplicable",
+   "resumen": "El portero italiano del Manchester City volvió a cometer otro error grave que le costó un tanto en contra.",
+   "enlace": "https://as.com/futbol/videos/donnarumma-la-vuelve-a-liar-el-inexplicable-error-que-puso-el-gol-en-bandeja-al-newcastle-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-26T20:25:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PVXFGEV5ERLQJKVRTLLXHXOCDU.jpg?auth=84b1067201a5fbdb9c9b4c56e43261cffa5c5ac49e3ce592de6deaca880ae10a",
-   "calor": 15.3,
-   "medios": 3
+   "fecha": "2026-12-26T21:06:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AGUFN6IIHVGTNAHGWN5TEV4JNY.png?auth=610991f9f385da85dd4a7ee4431a8d66900a639f6078080a35cb5ffd7f3086da",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Iraola: “Encontrarán la manera de justificarlo”",
+   "resumen": "El técnico mostró su enfado con el colegiado después de que el Hull City empatase un partido que el Liverpool ganaba al descanso.",
+   "enlace": "https://as.com/futbol/internacional/iraola-encontraran-la-manera-de-justificarlo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T20:24:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SP26XKVZ3NI75MMV2HITSPOWQI.jpg?auth=2facea4f2f99e66acba2dc4102c4e401f6659b92e59dd4478b723fdd2914e252",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -32,7 +41,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:22:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Louzán: “Canarias se merece ser sede del Mundial 2030″",
+   "resumen": "El presidente de la RFEF ha estado presente en la ceremonia de inauguración del XXX Torneo Internacional LaLiga FC Futures, celebrada en la Plaza de Santa Ana.",
+   "enlace": "https://as.com/futbol/primera/louzan-canarias-se-merece-ser-sede-del-mundial-2030-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T20:14:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WQUWFUCZPVLUBH4NBIIYICAD2I.jpg?auth=9891e06d381eb0be4479c13a4099cb791913b154e89aae7ceb87ca006632439a",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -42,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:11:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -52,7 +71,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:59:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FVJZPKCDDZDCDBJSIRBGQM23IE.png?auth=43f1804ff947541626b51b7bc4565429e7f6b077c3643b690743e696f668691b&smart=true&width=691&height=389",
-   "calor": 7.1
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Asencio copa los focos en la inauguración de LaLiga Futures",
+   "resumen": "El defensa canario del Real Madrid, con sus muletas, ha estado presente este sábado en la Plaza de Santa Ana, donde saludó a la expedición blanca.",
+   "enlace": "https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T19:52:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YYQIZKUCJVLXNCNGTHCHFV62JI.jpg?auth=8bd29a9e6e359474860a1199f3ca1b5d8d811ec13ff96c10e2b2318ffdf386d9",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -62,7 +91,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:51:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -72,8 +101,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:37:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
-   "calor": 10.9,
-   "medios": 2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -83,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T19:31:56.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253354_202219_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -93,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:20:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RX6QPIQKEVDLDBJO4TOBQSUDDA.jpg?auth=cd4e04544c11ec84b7d7d0d0858211789ac014a69f5d1ca7c3baab0cb1bbc36d",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -103,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:18:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KFFOHQJCB5JGFFYACE2OAPNOTM.jpg?auth=4d7400896038081ebc7b3de8b481cfce107e32e56ea5af5ceddc23ccbdbb0c88",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -113,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:14:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -123,17 +151,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:12:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7WA3RXPCD5DNBBDDH6G3F4XWEA.jpg?auth=14072366032e9a12080171eb678d8e70902c751fb3caa8eaa45bb14dc9677833",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
    "titulo": "Arbeloa: “No reconozco a este equipo...”",
-   "resumen": "El entrenador español está en una situación delicada en el Fulham. Aunque admite que “ha sido un día duro” y que “este no es mi equipo”.",
+   "resumen": "El técnico español, que no gana desde octubre, atraviesa una situación límite en el Fulham. “Ha sido nuestro peor partido de la temporada”, admitió en rueda de prensa.",
    "enlace": "https://as.com/futbol/internacional/arbeloa-no-teme-por-su-puesto-siento-esa-confianza-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-26T18:05:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -143,37 +171,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:40:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ML6TH77FBNHZFNVUZGLDT2GJLE.jpg?auth=cc0037ae76393922c8671cc7b094331e09e97d00512fdfc1335b931a067a1eb9",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Larrubia quiere resetear",
-   "resumen": "“Desconectar y resetear para volver con la mente limpia”, el propósito navideño del extremo de La Luz, todavía sin gol y lejos de marcar las diferencias que acostumbraba en Segunda.",
-   "enlace": "https://as.com/futbol/primera/larrubia-quiere-resetear-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T17:06:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QYI6GHTAONGZLJDJWCSD6T3E2U.jpeg?auth=108179216cbf2b8d8f14f3c70fff9e729242d8781a0cb62039b898a979e3c874",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Maddison, objetivo Europa",
-   "resumen": "El solitario gol del ‘10′ inglés, su 6º este curso, rompe una racha de 4 jornadas sin triunfos ‘spurs’ y deja al Tottenham a 5 puntos de los puestos europeos. Porro, titular.",
-   "enlace": "https://as.com/futbol/internacional/maddison-objetivo-europa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T17:02:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZM3D6KK5TVOSRNGVNR4QFGXXQ4.jpg?auth=21366a5527dfa2553d3fdd63d2d4560582f4102d4f6d8aa7706e1aa1d8927d68",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arbeloa, al borde del abismo",
-   "resumen": "Sin orgullo, garra ni capacidad de reacción, el Fulham fue vapuleado por el Brighton en el Boxing Day y se queda 17º.",
-   "enlace": "https://as.com/futbol/internacional/arbeloa-al-borde-del-abismo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T17:01:59.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253328_171853_still.0000001.jpg",
-   "calor": 5.6
+   "titulo": "Premier League: Pochettino pasa una Navidad \"aburrida\"",
+   "resumen": "En plena crisis del Manchester United , sorprendente colista de la Premier League , su entrenador argentino Mauricio Pochettino dijo este sábado que pasó una Navidad \"aburrida\", lejos de la familia y…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/premier-league-pochettino-pasa-una-navidad-aburrida/3759099",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T17:21:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/03/el-newcastle-agrava-la-crisis-del-manchester-united-abb664d9-focus-min0.11-0.38-400-300.jpg",
+   "calor": 13.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +192,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T15:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -193,7 +202,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T14:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados-9ee01cf7-focus-0.03-0.29-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -204,7 +213,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +243,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T12:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 3
   },
   {
@@ -245,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -255,7 +264,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 10.2,
+   "calor": 9.8,
    "medios": 3
   },
   {
@@ -266,7 +275,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T10:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 6.1,
+   "calor": 5.7,
    "medios": 2
   },
   {
@@ -277,7 +286,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -442,36 +451,6 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Águilas Cibaeñas centran en el relevo sus selecciones del Draft",
-   "resumen": "Las Águilas Cibaeñas apostaron por fortalecer su cuerpo monticular de cara a la postemporada al seleccionar cinco lanzadores —encabezados por el abridor Wily Peralta y cuatro relevistas—, junto al…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-aguilas-cibaenas-centran-en-el-relevo-sus-selecciones-del-draft/3758159",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T15:32:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-aguilas-cibaenas-centran-en-el-relevo-sus-selecciones-del-draft-8026ae81-focus-min0.06-0.36-400-300.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Escogido apuesta a pitcheo con Roansy Contreras y Vallimont",
-   "resumen": "Carlos Peña , gerente general de los bicampeones nacionales Leones del Escogido , resaltó las fortalezas adquiridas por el equipo escarlata este miércoles en el Draft de Reingreso con las selecciones…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-escogido-apuesta-a-pitcheo-con-roansy-contreras-y-vallimont/3758156",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T15:23:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-apuesta-a-pitcheo-con-roansy-contreras-y-vallimont-b1c34599-focus-min0.01-0.42-400-300.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Licey venden sus abonos entre nueve y 27,000 mil pesos",
-   "resumen": "Los Tigres del Licey pusieron a la venta las boletas individuales y los abonos para la etapa del Round Robin correspondiente a la temporada 2026-2027 del torneo de béisbol invernal que arranca este…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-licey-venden-sus-abonos-entre-nueve-y-27000-mil-pesos/3758149",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T15:10:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom--licey-venden-sus-abonos-entre-nueve-y-27000-mil-pesos-35a2fbe8-focus-0.11-0.34-400-300.jpg",
-   "calor": -2.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil: dio positivo en el test de alcoholemia y quedó detenido",
    "resumen": "Mariano Rico, de 29 años, embistió con su auto a Ednaldo Paulo da Silva, de 48 años, en la localidad de Guarujá, San Pablo. IMÁGENES SENSIBLES",
@@ -522,6 +501,36 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
    "calor": 1.5,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Una docena de grand slam en este torneo",
+   "resumen": "En la serie regular del actual torneo concluida el pasado martes 22, fueron conectada la friolera de 216 jonrones , de estos 12 fue",
+   "enlace": "https://listindiario.com/el-deporte/20261223/docena-grand-slam-torneo_934895.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T01:32:15.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "La pelota y la nochebuena",
+   "resumen": "La llegada de la Nochebuena es motivo combinado de alegría y tristeza para la afición dominicana que sigue el béisbol. El formato actual, qu",
+   "enlace": "https://listindiario.com/el-deporte/20261223/pelota-nochebuena_934889.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T01:26:51.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Ronny Simon fue el primer seleccionado en el Draft de Reingreso de Lidom del torneo 2026-27",
+   "resumen": "El brillante jugador de los Toros fue escogido por las Estrellas, El Licey se quedó con Noelvi Marte en la primera ronda, mientras que el Escogido tomó a Roansy Contreras y las Aguilas a Wily Peralta",
+   "enlace": "https://listindiario.com/el-deporte/20261223/ronny-simon-primer-seleccionado-draft-reingreso-nlidom-tornbeo-2026-27_934828.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T21:58:09.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -4246,10 +4255,10 @@ window.DATOS = {
    "fecha": "2026-12-26T20:30Z",
    "local": "Hawks",
    "visita": "Hornets",
-   "lc": 14,
-   "vc": 9,
+   "lc": 66,
+   "vc": 62,
    "vivo": true,
-   "estado": "8:12 - 1st"
+   "estado": "Halftime"
   },
   {
    "deporte": "baloncesto",

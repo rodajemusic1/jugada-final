@@ -1,26 +1,86 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T16:49:24.415Z",
+ "actualizado": "2026-12-26T17:43:44.393Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, el Hull City contra el Liverpool, correspondiente a la jornada 17 de la Premier League, en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/hull-city-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T17:39:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UIKS4ON5VFMBROEDDFN56VBJXY.jpg?auth=602e7d4750371142fa334900b109b3d3c1115fe55fcd44c40d05a61ba8dfef3d",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Ipswich vs. Brendfort de la jornada 17 de la Premier League",
+   "resumen": "Empate que no deja demasiado contentos a los locales que aún ocupan las plazas de descenso.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-ipswich-vs-brendfort-de-la-jornada-17-de-la-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T17:38:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CQYMPNZO5JGARP3XBOIGLAQI7M.webp?auth=cae8866bab184caf56abb0670cc209ffe6ca9c28b542079c176684fe4fb1907a",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El vídeo del jugador más alto de la NBA con un famoso actor que arrasa en redes: alucinen con la secuencia",
+   "resumen": "Tacko Fall, el jugador más alto de la NBA, compartió este momento con el actor Kevin Hart. El vídeo se ha hecho viral por razones evidentes.",
+   "enlace": "https://as.com/baloncesto/videos/el-video-del-jugador-mas-alto-de-la-nba-con-un-famoso-actor-que-arrasa-en-redes-alucinen-con-la-secuencia-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T17:29:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GLUDO52XFZESHBLOG44GGZK75M.png?auth=a3b2c354b87228138e8c99982117ff997aca894105004dbe962985bd9f05a226",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
    "fuente": "AS",
-   "fecha": "2026-12-26T16:45:01.000Z",
+   "fecha": "2026-12-26T17:10:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.5
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
-   "titulo": "La cara de Arbeloa tras el 0-3 que le deja en una situación límite en el Fulham",
-   "resumen": "El técnico español es viral tras esta secuencia en la que el cámara le enfocó tras recibir el tercer tanto del Brigthon.",
-   "enlace": "https://as.com/futbol/videos/la-cara-de-arbeloa-tras-el-0-3-que-le-deja-en-una-situacion-limite-en-el-fulham-f202612-v/",
+   "titulo": "Emery destapa el deseo de Garnacho",
+   "resumen": "El técnico español confirma que el argentino quiere abandonar el Aston Villa. A sus 22 años, el extremo podría vestir su cuarta camiseta en apenas año y medio.",
+   "enlace": "https://as.com/futbol/internacional/emery-destapa-el-deseo-de-garnacho-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-26T16:38:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFHPCRWLC5BH3BS7EYR5I2R5IQ.png?auth=bae7f80c0902c01d6591c74a1effb1b28494802f784e64814fa753b1f0e246c2",
-   "calor": 7.4
+   "fecha": "2026-12-26T17:03:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7YFN4ZOEVJHWPAOYJCLHS7QJMI.jpg?auth=b994ca9cc9b365c57af95dcc281cab786994eaa4ccaba61c85b0c8f857ab82f1",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Maddison, objetivo Europa",
+   "resumen": "El solitario gol del ‘10′ inglés, su 6º este curso, rompe una racha de 4 jornadas sin triunfos ‘spurs’ y deja al Tottenham a 5 puntos de los puestos europeos. Porro, titular.",
+   "enlace": "https://as.com/futbol/internacional/maddison-objetivo-europa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T17:02:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZM3D6KK5TVOSRNGVNR4QFGXXQ4.jpg?auth=21366a5527dfa2553d3fdd63d2d4560582f4102d4f6d8aa7706e1aa1d8927d68",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arbeloa, al borde del abismo",
+   "resumen": "Sin orgullo, garra ni capacidad de reacción, el Fulham fue vapuleado por el Brighton en el Boxing Day y se queda 17º.",
+   "enlace": "https://as.com/futbol/internacional/arbeloa-al-borde-del-abismo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T17:01:59.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253328_171853_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tottenham - Bournemouth, en directo: Premier League, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/tottenham-bournemouth-en-directo-premier-league-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T16:53:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ROX2TUWV5JWBANCS6UJFN6A5Y.jpg?auth=f1b007b58d4fe52dd563592fdaa95369d6c5037941c0b3bd6432b7d4f5ec0dd0",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -30,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T16:08:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKMOC7ZTEJJJHA57H45KLKQG6U.jpg?auth=61f4d0f174f5b482b2c3ff0467c66adb9a194adaa9383d265cf01c8954479c1a",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -40,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T15:39:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ISTHU2QXBP27BBVPUJM6GDXTE.jpg?auth=05558dd0b0e9dacd8300ba0224b03ce25f9d55d66f97b021406ac4edd2e1f19c",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -50,27 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T15:06:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4JSRRZU4OFDZ3FYGAWYQ5LUP6I.jpeg?auth=780928b70e7fcf977c588a5491a00c35a23d7d39f21c6ae7716733c564bb901e",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fulham - Brighton, en directo: Premier League, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/fulham-brighton-en-directo-premier-league-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T14:41:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MJEGRNYYJ5NDNFJW23BZ44EMBA.jpg?auth=3183522e41cf25c11d174950f6811b6055c12c728f52ca5bd1ad6678503b5677",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tottenham - Bournemouth, en directo: Premier League, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/tottenham-bournemouth-en-directo-premier-league-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T14:38:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ROX2TUWV5JWBANCS6UJFN6A5Y.jpg?auth=f1b007b58d4fe52dd563592fdaa95369d6c5037941c0b3bd6432b7d4f5ec0dd0",
-   "calor": 6.4
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -80,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:33:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CN2XBH7E7JAULPR33USOYMSYZM.jpeg?auth=72a68604bebd29c236f9d5c8e10bce2ea29fa68be0caff79a23819917f9d774f",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -90,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:26:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWBPJQRSKRK6NIPME7F4BR5X6Q.jpg?auth=4187b797f6a037df6ee372678f425edc5afe73d4bace78ff044b78f2993f8066",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -100,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:19:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EU7GU6OCGNC67F4EZBV2F5CBQE.jpg?auth=1227978f5c9d608505132ea330e795bf07bb1deb17292f46ea22d8a992337c27",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -110,7 +150,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 8.2
+   "calor": 7.7
   },
   {
    "deporte": "futbol",
@@ -120,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:53:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2T5NPRYXNJR7ECYFELLUKTQ4A.jpg?auth=9a7756bd928c3a19b330093034e06abfabc201f98c045da66b606329e5f15a07",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -130,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:45:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SOFRIR2BDBDVLGP7UONRGPG5UA.png?auth=32e3350e6d549327c56df90afdff0f53fc42821140b1d153b7f9f438209345f4",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -140,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -150,27 +190,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
-   "deporte": "futbol",
-   "titulo": "El primer escaparate: los cracks que descubrimos en los torneos de fútbol 7",
-   "resumen": "Mucho antes de levantar Copas del Mundo o balones de oro, las grandes estrellas del mañana ya dictaban sentencia en los torneos de fútbol 7. Nombres como el de Andrés Iniesta o Fernando Torres nos…",
-   "enlace": "https://as.com/futbol/fotorrelato/el-primer-escaparate-los-cracks-que-descubrimos-en-los-torneos-de-futbol-7-f202603-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T13:07:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EVUB3GN4JEIPDB4YQ6RSGWZWE.jpg?auth=de92df666e3e1239589d131e5da3138ea9801a97966286b87d247fe8ee9de0c1",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los seis mandamientos de Mou",
-   "resumen": "El Madrid es el equipo menos goleado de Liga (14 en contra, en 18 jornadas) y el tercero de las grandes ligas. El portugués asienta su entramado defensivo en varios principios inmutables. AS lo…",
-   "enlace": "https://as.com/futbol/primera/los-seis-mandamientos-de-mou-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T12:09:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3WQSOBUVBFBGJDMPRIXVCN4S4M.JPG?auth=4cd1735b4b6d7f68d80719d26923aba1aa321da528387100fe3b187fceecd374",
-   "calor": 5.2
+   "deporte": "baloncesto",
+   "titulo": "NBA: LeBron y Bronny James se enfrentan por primera vez",
+   "resumen": "LeBron James y Bronny James hicieron historia durante el enfrentamiento del viernes entre los Philadelphia 76ers y Los Angeles Lakers , al convertirse en el primer dúo de padre e hijo en enfrentarse…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez/3758902",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T12:51:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
+   "calor": 13.1,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -180,17 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dumfries: “Juego menos de lo que me gustaría”",
-   "resumen": "El lateral del Real Madrid se sincera sobre su situación después de perder su puesto en el once de Mourinho.",
-   "enlace": "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T11:30:06.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260823/1206925_083900_still.0000001.jpg",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +221,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 12.2,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -211,7 +232,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T10:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 8.1,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -222,7 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 3.3
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 2.2
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -305,27 +326,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T22:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Una paliza nunca vista en 66 años",
-   "resumen": "Los Heat llevaban nueve victorias seguidas en 25-D, pero fueron barridos de forma inmisericorde por los Celtics. Sin duda, los verdes mandan en el Este.",
-   "enlace": "https://as.com/baloncesto/nba/una-paliza-nunca-vista-en-66-anos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T22:29:23.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253257_071605_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Wemby se desborda con 41 puntos y los Spurs asaltan el Madison Square Garden",
-   "resumen": "El mítico pabellón de Nueva York albergó el día de Navidad una revancha de las últimas Finales de la NBA, en la que los Knicks pusieron fin a una sequía de 53 años sin títulos al vencer a los Spurs en…",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/wemby-desborda-41-puntos-spurs-asaltan-madison-square-garden_935025.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-25T22:03:38.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
    "calor": 9.5,
    "medios": 3
   },
@@ -502,16 +502,6 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Curt Flood, el héroe olvidado de la agencia libre",
-   "resumen": "\"No puedes preocuparte por lo que la gente diga de ti. Simplemente tienes que salir y hacer tu trabajo.\" Manny Machado Jugador de Grandes Ligas “ Curt Flood vive en el olvido de los jugadores de…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/24/curt-flood-el-heroe-olvidado-de-la-agencia-libre/3757396",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T05:00:00.000Z",
-   "imagen": null,
-   "calor": -6
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Jake Paul volverá al ring tras su doble fractura de mandíbula para enfrentar a Cédric Doumbé: hora, TV y todo lo que hay que saber",
    "resumen": "El estadounidense regresa al cuadrilátero en Dubái para medir fuerzas con el especialista francés en un combate de ocho asaltos",
@@ -521,6 +511,16 @@ window.DATOS = {
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
    "calor": -0.5,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Los principales líderes de la LIDOM",
+   "resumen": "Ronny Simon fue el pelotero más productivo esta temporada del béisbol invernal.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/principales-lideres-lidom_934853.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T04:00:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -4223,55 +4223,6 @@ window.DATOS = {
      "min": "51'",
      "jugador": "João Cancelo",
      "equipo": "Barcelona",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882760",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T17:30Z",
-   "titulo": "Doblete de Georges Mikautadze en la victoria del Villarreal ante el Osasuna",
-   "entradilla": "El Villarreal derrotó 3-1 al Osasuna el sábado 19 de diciembre en El Sadar, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 5, un gol de Aimar Oroz abrió el marcador para el Osasuna (1-0). Al minuto 8, un gol de Carlos Romero puso el empate para el Villarreal (1-1). Al minuto 31, un gol de Georges Mikautadze adelantó al Villarreal (1-2).",
-    "Al minuto 35, un gol de Georges Mikautadze amplió la ventaja del Villarreal (1-3).",
-    "Enzo Boyomo vio la tarjeta roja al minuto 45+5 y dejó al Osasuna con uno menos.",
-    "El Villarreal tuvo el 65% de la posesión y remató 15 veces (6 a puerta), frente a 15 remates (6 a puerta) del Osasuna.",
-    "Asistieron 18,359 espectadores."
-   ],
-   "marcador": {
-    "visita": "Villarreal",
-    "vc": 3,
-    "local": "Osasuna",
-    "lc": 1
-   },
-   "goles": [
-    {
-     "min": "5'",
-     "jugador": "Aimar Oroz",
-     "equipo": "Osasuna",
-     "tipo": ""
-    },
-    {
-     "min": "8'",
-     "jugador": "Carlos Romero",
-     "equipo": "Villarreal",
-     "tipo": ""
-    },
-    {
-     "min": "31'",
-     "jugador": "Georges Mikautadze",
-     "equipo": "Villarreal",
-     "tipo": ""
-    },
-    {
-     "min": "35'",
-     "jugador": "Georges Mikautadze",
-     "equipo": "Villarreal",
      "tipo": ""
     }
    ],

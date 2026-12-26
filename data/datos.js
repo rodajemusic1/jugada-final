@@ -1,16 +1,58 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T18:55:55.714Z",
+ "actualizado": "2026-12-26T19:46:24.744Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T19:39:48.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
    "resumen": "Sigue el directo, en vivo y online, el Hull City contra el Liverpool, correspondiente a la jornada 17 de la Premier League, en AS.com.",
    "enlace": "https://as.com/futbol/internacional/hull-city-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-26T18:51:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCMSFJFRX5OSZJDBS2SZ34F2LY.jpg?auth=49a96445d475f6fba21aeb82ba6d15253999a14677f09b746170cb23ebaae4ef",
-   "calor": 7.5
+   "fecha": "2026-12-26T19:38:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYNCJSEHSJLX5AFBDDHFT63UNQ.jpg?auth=fc042f84a2fe5ee8a6443236e690a62ddd1d147753aa43b004b52204ad919681",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
+   "resumen": "El volante marcó de cabeza en el 1-1 contra el Hull City por la Premier League, con un movimiento similar al de su tanto contra Suiza en la Copa del Mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-26T19:37:27.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Newcastle - Manchester City, en directo: Premier League, en vivo hoy",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/newcastle-manchester-city-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T19:30:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TAUFA3TNLJP6TDI2PKLHJUCZYM.jpg?auth=c9ff8c05246c6eee0e214587dce23da6badf2f474f1731ccbaacc1a458921acb",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Le costó 150M€ al Liverpool y hoy protagoniza el fallo del año: es incomprensible el error",
+   "resumen": "Venía para ser el goleador del Liverpool y aún no ha conseguido demostrar lo que vale. Isak falla a puerta vacía ante el Hull City.",
+   "enlace": "https://as.com/futbol/videos/le-costo-150m-al-liverpool-y-hoy-protagoniza-el-fallo-del-ano-es-incomprensible-el-error-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T19:11:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6WTJQDRV7RB37HGX5CXCPD43KA.png?auth=cb80c1d0b1a13045f80118ea8ff76d7a6f33d710ddca44fc62e66ad5cd34ff7d",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -20,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:20:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RX6QPIQKEVDLDBJO4TOBQSUDDA.jpg?auth=cd4e04544c11ec84b7d7d0d0858211789ac014a69f5d1ca7c3baab0cb1bbc36d",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -30,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:18:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KFFOHQJCB5JGFFYACE2OAPNOTM.jpg?auth=4d7400896038081ebc7b3de8b481cfce107e32e56ea5af5ceddc23ccbdbb0c88",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:14:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -50,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:12:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7WA3RXPCD5DNBBDDH6G3F4XWEA.jpg?auth=14072366032e9a12080171eb678d8e70902c751fb3caa8eaa45bb14dc9677833",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -59,28 +101,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/arbeloa-no-teme-por-su-puesto-siento-esa-confianza-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-26T18:05:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFMWZR76JVKGTJ7GSM5HECI36Q.jpg?auth=30bb38c08b2a1eae552eecc6a2af63ae06611a9f8788f95b7ac6740cda1627e0",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T18:03:11.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Tottenham vs. Bournemouth de la jornada 17 de la Premier League",
-   "resumen": "El solitario gol del ‘10′ inglés, su 6º este curso, rompe una racha de 4 jornadas sin triunfos ‘spurs’ y deja al Tottenham a 5 puntos de los puestos europeos. Porro, titular.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-tottenham-vs-bournemouth-de-la-jornada-17-de-la-premier-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T17:40:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ROX2TUWV5JWBANCS6UJFN6A5Y.jpg?auth=f1b007b58d4fe52dd563592fdaa95369d6c5037941c0b3bd6432b7d4f5ec0dd0",
-   "calor": 6.9
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -90,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:40:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ML6TH77FBNHZFNVUZGLDT2GJLE.jpg?auth=cc0037ae76393922c8671cc7b094331e09e97d00512fdfc1335b931a067a1eb9",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -100,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:06:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QYI6GHTAONGZLJDJWCSD6T3E2U.jpeg?auth=108179216cbf2b8d8f14f3c70fff9e729242d8781a0cb62039b898a979e3c874",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -110,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:02:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZM3D6KK5TVOSRNGVNR4QFGXXQ4.jpg?auth=21366a5527dfa2553d3fdd63d2d4560582f4102d4f6d8aa7706e1aa1d8927d68",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -120,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:01:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253328_171853_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -130,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T16:08:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKMOC7ZTEJJJHA57H45KLKQG6U.jpg?auth=61f4d0f174f5b482b2c3ff0467c66adb9a194adaa9383d265cf01c8954479c1a",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -140,26 +162,16 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T15:39:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ISTHU2QXBP27BBVPUJM6GDXTE.jpg?auth=05558dd0b0e9dacd8300ba0224b03ce25f9d55d66f97b021406ac4edd2e1f19c",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
-   "deporte": "futbol",
-   "titulo": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
-   "resumen": "El central del Real Madrid aseguró que “Vini va a volver” y admitió que la nueva fractura en la tibia ha sido “un golpe anímico muy fuerte”.",
-   "enlace": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T15:06:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4JSRRZU4OFDZ3FYGAWYQ5LUP6I.jpeg?auth=780928b70e7fcf977c588a5491a00c35a23d7d39f21c6ae7716733c564bb901e",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rolfö: “Pasé de sufrir un aborto a jugar una final de la Champions y ganarla”",
-   "resumen": "La futbolista sueca confiesa que sufrió dos abortos durante su etapa en el Barça y que incluso llegó a fingir lesiones para poder recuperarse emocionalmente de lo sucedido.",
-   "enlace": "https://as.com/futbol/femenino/rolfo-pase-de-sufrir-un-aborto-espontaneo-a-jugar-una-final-de-la-champions-y-ganarla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T14:33:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CN2XBH7E7JAULPR33USOYMSYZM.jpeg?auth=72a68604bebd29c236f9d5c8e10bce2ea29fa68be0caff79a23819917f9d774f",
+   "deporte": "baloncesto",
+   "titulo": "NBA: “Soy un hombre de palabra”: Towns sacrifica millones en NY",
+   "resumen": "Karl-Anthony Towns afirmó este viernes que se sintió sorprendido al conseguir una extensión de contrato en Nochebuena con los New York Knicks . El pívot All-Star y el equipo acordaron el jueves una…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny/3758915",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T15:27:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
    "calor": 5.3
   },
   {
@@ -170,7 +182,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T14:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados-9ee01cf7-focus-0.03-0.29-400-300.jpg",
-   "calor": 9.2,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -181,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -201,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +223,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T12:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
-   "calor": 12.5,
+   "calor": 12,
    "medios": 3
   },
   {
@@ -222,7 +234,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +244,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 3
   },
   {
@@ -243,7 +255,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T10:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 7.1,
+   "calor": 6.6,
    "medios": 2
   },
   {
@@ -254,7 +266,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -264,7 +276,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 2.3
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -305,17 +317,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "LeBron le roba la Navidad a los Lakers",
-   "resumen": "Los Lakers, sin Doncic, juegan tres cuartos pésimos y encajan la segunda paliza seguida en su pista. Los Sixers salen relanzados tras unas semanas muy malas.",
-   "enlace": "https://as.com/baloncesto/nba/lebron-le-roba-la-navidad-a-los-lakers-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T01:18:07.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253258_071714_still.0000001.jpg",
    "calor": 9.5,
    "medios": 3
   },
@@ -471,17 +472,6 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Escogido pone a la venta abonos para round robin semifinal",
-   "resumen": "Los bicampeones nacionales, Leones del Escogido , dieron apertura a su venta de abonos para el Round Robin 2026-27 de la Liga de Béisbol Profesional de la República Dominicana, que comenzará este…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-escogido-pone-a-la-venta-abonos-para-round-robin-semifinal/3758139",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T15:02:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-pone-a-la-venta-abonos-para-round-robin-semifinal-12b7af98-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil: dio positivo en el test de alcoholemia y quedó detenido",
    "resumen": "Mariano Rico, de 29 años, embistió con su auto a Ednaldo Paulo da Silva, de 48 años, en la localidad de Guarujá, San Pablo. IMÁGENES SENSIBLES",
@@ -521,6 +511,17 @@ window.DATOS = {
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
    "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Estrellas reciben a las Aguilas y el Licey será dueño de casa ante el Escogido en inicio Round Robin",
+   "resumen": "Lidom da a conocer el calendario que regirá en el Todos contra Todos que arranca el 27 de diciembre",
+   "enlace": "https://listindiario.com/el-deporte/20261223/estrellas-reciben-aguilas-licey-sera-dueno-casa-escogido-inicio-round-robin_934899.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T01:44:52.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -4236,10 +4237,10 @@ window.DATOS = {
    "fecha": "2026-12-26T18:00Z",
    "local": "Wizards",
    "visita": "Trail Blazers",
-   "lc": 43,
-   "vc": 38,
+   "lc": 78,
+   "vc": 73,
    "vivo": true,
-   "estado": "7:05 - 2nd"
+   "estado": "5:00 - 3rd"
   },
   {
    "deporte": "baloncesto",

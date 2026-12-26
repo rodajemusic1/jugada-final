@@ -1,27 +1,68 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T19:46:24.744Z",
+ "actualizado": "2026-12-26T20:48:08.158Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Newcastle - Manchester City, en directo: Premier League, en vivo hoy",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/newcastle-manchester-city-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T20:38:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SJGFFZ5CDRKYPKJMOGO2745TZA.jpg?auth=de7ec58d2ac3d869378226c36a122f81375bf488d53464d4b32471cc84e54fef",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Hull City vs Liverpool, jornada 17 de Premier League",
+   "resumen": "El Hull logra igualar el tanto inicial del Liverpool y le saca un punto al conjunto de Iraola. El español acabó muy enfadado por la polémica del gol local.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-hull-city-vs-liverpool-jornada-17-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T20:25:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PVXFGEV5ERLQJKVRTLLXHXOCDU.jpg?auth=84b1067201a5fbdb9c9b4c56e43261cffa5c5ac49e3ce592de6deaca880ae10a",
+   "calor": 15.3,
+   "medios": 3
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
    "fuente": "AS",
-   "fecha": "2026-12-26T19:39:48.000Z",
+   "fecha": "2026-12-26T20:22:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Clásico del desempate",
+   "resumen": "El Real Madrid y el Barcelona vuelven a citarse 24 días después de la última vez con 174-174 en el balance histórico.",
+   "enlace": "https://as.com/opinion/el-clasico-del-desempate-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T20:11:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
-   "titulo": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, el Hull City contra el Liverpool, correspondiente a la jornada 17 de la Premier League, en AS.com.",
-   "enlace": "https://as.com/futbol/internacional/hull-city-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T19:38:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYNCJSEHSJLX5AFBDDHFT63UNQ.jpg?auth=fc042f84a2fe5ee8a6443236e690a62ddd1d147753aa43b004b52204ad919681",
-   "calor": 15.4,
-   "medios": 3
+   "titulo": "“Un dolor que resulta inexplicable”: conmoción en Italia por la muerte de un futbolista de 19 años",
+   "resumen": "Samuele Esposito falleció, mientras dormía, por razones que son investigadas en la noche previa a Navidad",
+   "enlace": "https://www.infobae.com/deportes/2026/12/26/un-dolor-que-resulta-inexplicable-conmocion-en-italia-por-la-muerte-de-un-futbolista-de-19-anos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-26T19:59:29.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/FVJZPKCDDZDCDBJSIRBGQM23IE.png?auth=43f1804ff947541626b51b7bc4565429e7f6b077c3643b690743e696f668691b&smart=true&width=691&height=389",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La polémica en Inglaterra que da la vuelta al mundo: el arquero sacó, pegó en la espalda de un rival y terminó en un insólito gol en contra",
+   "resumen": "La particular acción ocurrió en la Tercera División del país europeo. Qué dice el reglamento y la opinión de los entrenadores",
+   "enlace": "https://www.infobae.com/deportes/2026/12/26/la-polemica-en-inglaterra-que-da-la-vuelta-al-mundo-el-arquero-saco-pego-en-la-espalda-de-un-rival-y-termino-en-un-insolito-gol-en-contra/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-26T19:51:11.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1920&height=1080",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -31,28 +72,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:37:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
-   "calor": 7.4
+   "calor": 10.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Newcastle - Manchester City, en directo: Premier League, en vivo hoy",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/newcastle-manchester-city-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "titulo": "El Hull y el árbitro frustran a Iraola",
+   "resumen": "Los tigres empataron mientras el Liverpool estaba con un hombre menos, ya que Gomez tuvo que esperar en la banda para poder ingresar nuevamente al partido. Se enfadó Iraola, que vio cómo su equipo…",
+   "enlace": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-26T19:30:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TAUFA3TNLJP6TDI2PKLHJUCZYM.jpg?auth=c9ff8c05246c6eee0e214587dce23da6badf2f474f1731ccbaacc1a458921acb",
-   "calor": 15.4,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Le costó 150M€ al Liverpool y hoy protagoniza el fallo del año: es incomprensible el error",
-   "resumen": "Venía para ser el goleador del Liverpool y aún no ha conseguido demostrar lo que vale. Isak falla a puerta vacía ante el Hull City.",
-   "enlace": "https://as.com/futbol/videos/le-costo-150m-al-liverpool-y-hoy-protagoniza-el-fallo-del-ano-es-incomprensible-el-error-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T19:11:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6WTJQDRV7RB37HGX5CXCPD43KA.png?auth=cb80c1d0b1a13045f80118ea8ff76d7a6f33d710ddca44fc62e66ad5cd34ff7d",
-   "calor": 7.2
+   "fecha": "2026-12-26T19:31:56.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253354_202219_still.0000001.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -62,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:20:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RX6QPIQKEVDLDBJO4TOBQSUDDA.jpg?auth=cd4e04544c11ec84b7d7d0d0858211789ac014a69f5d1ca7c3baab0cb1bbc36d",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -72,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:18:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KFFOHQJCB5JGFFYACE2OAPNOTM.jpg?auth=4d7400896038081ebc7b3de8b481cfce107e32e56ea5af5ceddc23ccbdbb0c88",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:14:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -92,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:12:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7WA3RXPCD5DNBBDDH6G3F4XWEA.jpg?auth=14072366032e9a12080171eb678d8e70902c751fb3caa8eaa45bb14dc9677833",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -102,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:05:52.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -112,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:40:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ML6TH77FBNHZFNVUZGLDT2GJLE.jpg?auth=cc0037ae76393922c8671cc7b094331e09e97d00512fdfc1335b931a067a1eb9",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -122,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:06:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QYI6GHTAONGZLJDJWCSD6T3E2U.jpeg?auth=108179216cbf2b8d8f14f3c70fff9e729242d8781a0cb62039b898a979e3c874",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -132,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:02:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZM3D6KK5TVOSRNGVNR4QFGXXQ4.jpg?auth=21366a5527dfa2553d3fdd63d2d4560582f4102d4f6d8aa7706e1aa1d8927d68",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -142,27 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:01:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253328_171853_still.0000001.jpg",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Braulio estrecha el cerco del extremo",
-   "resumen": "El director deportivo sondea los nombres de Ilias Akhomach y Dodi Lukébakio para reforzar el extremo.",
-   "enlace": "https://as.com/futbol/primera/braulio-estrecha-el-cerco-del-extremo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T16:08:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKMOC7ZTEJJJHA57H45KLKQG6U.jpg?auth=61f4d0f174f5b482b2c3ff0467c66adb9a194adaa9383d265cf01c8954479c1a",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Borja Iglesias, operación derbi",
-   "resumen": "El santiagués continúa tratándose de las molestias que padece en el sóleo izquierdo con la firme intención de jugar el próximo domingo contra el Deportivo",
-   "enlace": "https://as.com/futbol/primera/borja-iglesias-operacion-derbi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T15:39:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ISTHU2QXBP27BBVPUJM6GDXTE.jpg?auth=05558dd0b0e9dacd8300ba0224b03ce25f9d55d66f97b021406ac4edd2e1f19c",
-   "calor": 5.4
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +183,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T15:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -182,7 +193,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T14:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados-9ee01cf7-focus-0.03-0.29-400-300.jpg",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -193,7 +204,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +234,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T12:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
-   "calor": 12,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -234,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -244,7 +255,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 10.8,
+   "calor": 10.2,
    "medios": 3
   },
   {
@@ -255,7 +266,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T10:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 6.6,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -266,7 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -276,7 +287,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -308,17 +319,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
    "calor": 13.5,
    "medios": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "LeBron y Bronny James protagonizan el primer duelo padre-hijo en la historia de la NBA",
-   "resumen": "Bronny saltó a la pista con el partido ya decidido, y aunque Nick Nurse había sentado a Lebron para que descansara, volvió a sacarlo al campo por unos instantes, lo que despertó el entusiasmo de la…",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-bronny-james-protagonizan-primer-duelo-padre-hijo-historia-nba_935052.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-26T03:11:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -535,6 +535,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910187",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-26T18:00Z",
+   "titulo": "Los Wizards superan 123-113 a los Trail Blazers",
+   "entradilla": "Los Wizards derrotaron 123-113 a los Trail Blazers el sábado 26 de diciembre en el Capital One Arena.",
+   "parrafos": [
+    "Por los Wizards, AJ Dybantsa fue el máximo anotador con 25 puntos, Alex Sarr capturó 10 rebotes y Trae Young repartió 10 asistencias.",
+    "El primer cuarto marcó la diferencia: los Wizards lo ganaron 36-22.",
+    "En los Trail Blazers, Ja Morant fue el máximo anotador con 35 puntos y Donovan Clingan capturó 14 rebotes.",
+    "Los Wizards quedan con récord de 12-20; los Trail Blazers, con 17-14."
+   ],
+   "marcador": {
+    "visita": "Trail Blazers",
+    "vc": 113,
+    "local": "Wizards",
+    "lc": 123
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Trail Blazers",
+      22,
+      34,
+      28,
+      29,
+      113
+     ],
+     [
+      "Wizards",
+      36,
+      28,
+      31,
+      28,
+      123
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401909101",
    "tipo": "cronica",
@@ -4187,60 +4237,30 @@ window.DATOS = {
     "c-lidom-851470"
    ],
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-laliga-401882762",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T20:00Z",
-   "titulo": "Doblete de Raphinha en la victoria del Barcelona ante la Real Sociedad",
-   "entradilla": "El Barcelona derrotó 3-0 a la Real Sociedad el sábado 19 de diciembre en Spotify Camp Nou, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 1, un gol de Raphinha abrió el marcador para el Barcelona (1-0). Al minuto 5, un tiro libre de Raphinha amplió la ventaja del Barcelona (2-0). Al minuto 51, un gol de João Cancelo aumentó la cuenta (3-0).",
-    "Gerard Martín vio la tarjeta roja al minuto 38 y dejó al Barcelona con uno menos.",
-    "El Barcelona tuvo el 61% de la posesión y remató 20 veces (7 a puerta), frente a 11 remates (4 a puerta) de la Real Sociedad."
-   ],
-   "marcador": {
-    "visita": "Real Sociedad",
-    "vc": 0,
-    "local": "Barcelona",
-    "lc": 3
-   },
-   "goles": [
-    {
-     "min": "1'",
-     "jugador": "Raphinha",
-     "equipo": "Barcelona",
-     "tipo": ""
-    },
-    {
-     "min": "5'",
-     "jugador": "Raphinha",
-     "equipo": "Barcelona",
-     "tipo": ""
-    },
-    {
-     "min": "51'",
-     "jugador": "João Cancelo",
-     "equipo": "Barcelona",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-26T20:30Z",
+   "local": "Hawks",
+   "visita": "Hornets",
+   "lc": 14,
+   "vc": 9,
+   "vivo": true,
+   "estado": "8:12 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-26T18:00Z",
    "local": "Wizards",
    "visita": "Trail Blazers",
-   "lc": 78,
-   "vc": 73,
-   "vivo": true,
-   "estado": "5:00 - 3rd"
+   "lc": 123,
+   "vc": 113,
+   "estado": "Final",
+   "cid": "c-nba-401910187"
   },
   {
    "deporte": "baloncesto",
@@ -4296,16 +4316,6 @@ window.DATOS = {
    "vc": 93,
    "estado": "Final",
    "cid": "c-nba-401909097"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-26T20:30Z",
-   "local": "Hawks",
-   "visita": "Hornets",
-   "lc": null,
-   "vc": null,
-   "estado": "4:30 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -4720,18 +4730,18 @@ window.DATOS = {
        "11"
       ],
       [
+       "Washington Wizards",
+       12,
+       20,
+       ".375",
+       "11.5"
+      ],
+      [
        "Brooklyn Nets",
        11,
        19,
        ".367",
        "11.5"
-      ],
-      [
-       "Washington Wizards",
-       11,
-       20,
-       ".355",
-       "12"
       ],
       [
        "Milwaukee Bucks",
@@ -4797,9 +4807,9 @@ window.DATOS = {
       [
        "Portland Trail Blazers",
        17,
-       13,
-       ".567",
-       "8.5"
+       14,
+       ".548",
+       "9"
       ],
       [
        "Oklahoma City Thunder",

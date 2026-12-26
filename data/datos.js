@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T17:43:44.393Z",
+ "actualizado": "2026-12-26T18:55:55.714Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,29 +8,59 @@ window.DATOS = {
    "resumen": "Sigue el directo, en vivo y online, el Hull City contra el Liverpool, correspondiente a la jornada 17 de la Premier League, en AS.com.",
    "enlace": "https://as.com/futbol/internacional/hull-city-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-26T17:39:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UIKS4ON5VFMBROEDDFN56VBJXY.jpg?auth=602e7d4750371142fa334900b109b3d3c1115fe55fcd44c40d05a61ba8dfef3d",
+   "fecha": "2026-12-26T18:51:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCMSFJFRX5OSZJDBS2SZ34F2LY.jpg?auth=49a96445d475f6fba21aeb82ba6d15253999a14677f09b746170cb23ebaae4ef",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Resumen y goles del Ipswich vs. Brendfort de la jornada 17 de la Premier League",
-   "resumen": "Empate que no deja demasiado contentos a los locales que aún ocupan las plazas de descenso.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-ipswich-vs-brendfort-de-la-jornada-17-de-la-premier-league-f202612-v/",
+   "titulo": "Camavinga agita con Olise",
+   "resumen": "Su post en redes, juntos en el Madison Square Garden, ha removido el culebrón de su fichaje. Olise tiene contrato hasta 2029. El Bayern sólo se abriría a venderlo si se negase a renovar.",
+   "enlace": "https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-26T17:38:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CQYMPNZO5JGARP3XBOIGLAQI7M.webp?auth=cae8866bab184caf56abb0670cc209ffe6ca9c28b542079c176684fe4fb1907a",
-   "calor": 7.5
+   "fecha": "2026-12-26T18:20:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RX6QPIQKEVDLDBJO4TOBQSUDDA.jpg?auth=cd4e04544c11ec84b7d7d0d0858211789ac014a69f5d1ca7c3baab0cb1bbc36d",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Louzán: “Me encantaría que Gran Canaria sea sede del Mundial, pero hay que ser cautos”",
+   "resumen": "El presidente de la RFEF no quiso dar por hecho nada y apeló a esperar al dictamen de FIFA.",
+   "enlace": "https://as.com/futbol/mundial/louzan-me-encantaria-que-gran-canaria-sea-sede-del-mundial-pero-hay-que-ser-cautos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T18:18:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KFFOHQJCB5JGFFYACE2OAPNOTM.jpg?auth=4d7400896038081ebc7b3de8b481cfce107e32e56ea5af5ceddc23ccbdbb0c88",
+   "calor": 7.2
   },
   {
    "deporte": "baloncesto",
-   "titulo": "El vídeo del jugador más alto de la NBA con un famoso actor que arrasa en redes: alucinen con la secuencia",
+   "titulo": "Tacko Fall, de 2,30 metros, se acerca a un famoso actor: la secuencia arrasa en Estados Unidos",
    "resumen": "Tacko Fall, el jugador más alto de la NBA, compartió este momento con el actor Kevin Hart. El vídeo se ha hecho viral por razones evidentes.",
-   "enlace": "https://as.com/baloncesto/videos/el-video-del-jugador-mas-alto-de-la-nba-con-un-famoso-actor-que-arrasa-en-redes-alucinen-con-la-secuencia-f202612-v/",
+   "enlace": "https://as.com/baloncesto/videos/tacko-fall-de-230-metros-se-acerca-a-un-famoso-actor-la-secuencia-arrasa-en-estados-unidos-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-26T17:29:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GLUDO52XFZESHBLOG44GGZK75M.png?auth=a3b2c354b87228138e8c99982117ff997aca894105004dbe962985bd9f05a226",
-   "calor": 7.4
+   "fecha": "2026-12-26T18:14:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ramírez insiste: “La prioridad en Maspalomas, para los abonados que sacaron la entrada del derbi”",
+   "resumen": "El presidente de Las Palmás asegura que al duelo canario asistirán “1.500 personas del Tenerife”. Y proclamó: “Lo que menos queremos es no llenar el EGC”.",
+   "enlace": "https://as.com/futbol/ramirez-insiste-no-le-puedo-dar-derecho-a-elegir-butaca-a-quien-dice-que-no-va-al-futbol-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T18:12:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7WA3RXPCD5DNBBDDH6G3F4XWEA.jpg?auth=14072366032e9a12080171eb678d8e70902c751fb3caa8eaa45bb14dc9677833",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arbeloa: “No reconozco a este equipo...”",
+   "resumen": "El entrenador español está en una situación delicada en el Fulham. Aunque admite que “ha sido un día duro” y que “este no es mi equipo”.",
+   "enlace": "https://as.com/futbol/internacional/arbeloa-no-teme-por-su-puesto-siento-esa-confianza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T18:05:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EFMWZR76JVKGTJ7GSM5HECI36Q.jpg?auth=30bb38c08b2a1eae552eecc6a2af63ae06611a9f8788f95b7ac6740cda1627e0",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -38,19 +68,39 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
    "fuente": "AS",
-   "fecha": "2026-12-26T17:10:01.000Z",
+   "fecha": "2026-12-26T18:03:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
-   "titulo": "Emery destapa el deseo de Garnacho",
-   "resumen": "El técnico español confirma que el argentino quiere abandonar el Aston Villa. A sus 22 años, el extremo podría vestir su cuarta camiseta en apenas año y medio.",
-   "enlace": "https://as.com/futbol/internacional/emery-destapa-el-deseo-de-garnacho-f202612-n/",
+   "titulo": "Resumen y goles del Tottenham vs. Bournemouth de la jornada 17 de la Premier League",
+   "resumen": "El solitario gol del ‘10′ inglés, su 6º este curso, rompe una racha de 4 jornadas sin triunfos ‘spurs’ y deja al Tottenham a 5 puntos de los puestos europeos. Porro, titular.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-tottenham-vs-bournemouth-de-la-jornada-17-de-la-premier-league-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-26T17:03:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7YFN4ZOEVJHWPAOYJCLHS7QJMI.jpg?auth=b994ca9cc9b365c57af95dcc281cab786994eaa4ccaba61c85b0c8f857ab82f1",
-   "calor": 7.2
+   "fecha": "2026-12-26T17:40:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ROX2TUWV5JWBANCS6UJFN6A5Y.jpg?auth=f1b007b58d4fe52dd563592fdaa95369d6c5037941c0b3bd6432b7d4f5ec0dd0",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Baena vuelve a su pico",
+   "resumen": "El andaluz recupera los 55 millones de valor en Transfermarkt que tenía en su llegada. Bajó hasta los 40, pero el Mundial y su inicio de curso le aúpan como clave.",
+   "enlace": "https://as.com/futbol/primera/baena-vuelve-a-su-pico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T17:40:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ML6TH77FBNHZFNVUZGLDT2GJLE.jpg?auth=cc0037ae76393922c8671cc7b094331e09e97d00512fdfc1335b931a067a1eb9",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Larrubia quiere resetear",
+   "resumen": "“Desconectar y resetear para volver con la mente limpia”, el propósito navideño del extremo de La Luz, todavía sin gol y lejos de marcar las diferencias que acostumbraba en Segunda.",
+   "enlace": "https://as.com/futbol/primera/larrubia-quiere-resetear-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T17:06:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QYI6GHTAONGZLJDJWCSD6T3E2U.jpeg?auth=108179216cbf2b8d8f14f3c70fff9e729242d8781a0cb62039b898a979e3c874",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -60,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:02:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZM3D6KK5TVOSRNGVNR4QFGXXQ4.jpg?auth=21366a5527dfa2553d3fdd63d2d4560582f4102d4f6d8aa7706e1aa1d8927d68",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -70,17 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T17:01:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253328_171853_still.0000001.jpg",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tottenham - Bournemouth, en directo: Premier League, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/tottenham-bournemouth-en-directo-premier-league-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T16:53:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ROX2TUWV5JWBANCS6UJFN6A5Y.jpg?auth=f1b007b58d4fe52dd563592fdaa95369d6c5037941c0b3bd6432b7d4f5ec0dd0",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -90,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T16:08:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKMOC7ZTEJJJHA57H45KLKQG6U.jpg?auth=61f4d0f174f5b482b2c3ff0467c66adb9a194adaa9383d265cf01c8954479c1a",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -100,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T15:39:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ISTHU2QXBP27BBVPUJM6GDXTE.jpg?auth=05558dd0b0e9dacd8300ba0224b03ce25f9d55d66f97b021406ac4edd2e1f19c",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -110,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T15:06:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4JSRRZU4OFDZ3FYGAWYQ5LUP6I.jpeg?auth=780928b70e7fcf977c588a5491a00c35a23d7d39f21c6ae7716733c564bb901e",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -120,27 +160,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:33:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CN2XBH7E7JAULPR33USOYMSYZM.jpeg?auth=72a68604bebd29c236f9d5c8e10bce2ea29fa68be0caff79a23819917f9d774f",
-   "calor": 5.9
+   "calor": 5.3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Manzambi es Papá Noel",
-   "resumen": "El Aston Villa inaugura el ‘Boxing Day’ con otro gol de Jackson, otra asistencia (y exhibición) del suizo y un triunfo que reengancha a los de Emery a la pelea por la Champions.",
-   "enlace": "https://as.com/futbol/internacional/manzambi-es-papa-noel-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T14:26:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWBPJQRSKRK6NIPME7F4BR5X6Q.jpg?auth=4187b797f6a037df6ee372678f425edc5afe73d4bace78ff044b78f2993f8066",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Una carrera de leyenda y una vitrina vacía",
-   "resumen": "De Julen Guerrero a Di Natale. Futbolistas que dejaron huella en sus equipos y en sus respectivas ligas, pero nunca consiguieron levantar un título.",
-   "enlace": "https://as.com/futbol/una-carrera-de-leyenda-y-una-vitrina-vacia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T14:19:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EU7GU6OCGNC67F4EZBV2F5CBQE.jpg?auth=1227978f5c9d608505132ea330e795bf07bb1deb17292f46ea22d8a992337c27",
-   "calor": 5.8
+   "deporte": "baloncesto",
+   "titulo": "NBA: Luka Doncic le hizo un regalo a cada uno de los empleados",
+   "resumen": "Luka Doncic se hizo sentir en el Crypto.com Arena , a pesar de no haber podido jugar con Los Angeles Lakers este viernes contra los Philadelphia 76ers. Gesto con empleados La estrella de los Lakers le…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados/3758911",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T14:16:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados-9ee01cf7-focus-0.03-0.29-400-300.jpg",
+   "calor": 9.2,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -150,27 +181,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 7.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Adrián Niño, bajo la lupa",
-   "resumen": "El delantero suma nueve de los 15 goles del Málaga. El Atlético tiene el 50% de una futura venta y la opción de recomprarle en verano por dos millones.",
-   "enlace": "https://as.com/futbol/primera/adrian-nino-bajo-la-lupa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T13:53:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2T5NPRYXNJR7ECYFELLUKTQ4A.jpg?auth=9a7756bd928c3a19b330093034e06abfabc201f98c045da66b606329e5f15a07",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Eldense traspasa fronteras",
-   "resumen": "El ex del Atlético de Madrid Lucas Torreira compartió unas curiosas imágenes en redes sociales durante las celebraciones navideñas, en las que aparece con la camiseta del Eldense. Un nuevo guiño al…",
-   "enlace": "https://as.com/futbol/segunda/el-eldense-traspasa-fronteras-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T13:45:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SOFRIR2BDBDVLGP7UONRGPG5UA.png?auth=32e3350e6d549327c56df90afdff0f53fc42821140b1d153b7f9f438209345f4",
-   "calor": 5.5
+   "calor": 7.1
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 5.3
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +211,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T12:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
-   "calor": 13.1,
+   "calor": 12.5,
    "medios": 3
   },
   {
@@ -211,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 4.4
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +232,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 11.8,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -232,7 +243,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T10:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.1,
    "medios": 2
   },
   {
@@ -243,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 3.3
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 2.9
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +284,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -317,17 +328,6 @@ window.DATOS = {
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "\"Uno ni siquiera sueña con algo así\": LeBron sobre enfrentar a hijo",
-   "resumen": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA , cuando ambos coincidieron brevemente en la pista en el último…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo/3758779",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-25T22:35:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -492,16 +492,6 @@ window.DATOS = {
    "calor": -4.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Estrellas y Leones tienen mejoras significativas en raft de reingreso",
-   "resumen": "Las Estrellas y los Leones , los dos equipos de mejor desempeño en los enfrentamientos entre los semifinalistas del béisbol invernal dominicano, escogieron caminos distintos para fortalecer sus…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso/3757691",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T05:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-   "calor": -2.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Jake Paul volverá al ring tras su doble fractura de mandíbula para enfrentar a Cédric Doumbé: hora, TV y todo lo que hay que saber",
    "resumen": "El estadounidense regresa al cuadrilátero en Dubái para medir fuerzas con el especialista francés en un combate de ocho asaltos",
@@ -520,6 +510,16 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
+   "calor": -2.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Wellington Cepeda no dirigió al Licey por lealtad a Gilbert Gómez",
+   "resumen": "Wellington Cepeda, coach de banca de los Tigres, rechazó la oferta de ser manager del Licey por lealtad a Gilbert Gómez.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/wellington-cepeda-dirigio-licey-lealtad-gilbert_934851.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T04:00:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
    "calor": -2.5
   },
   {
@@ -4233,6 +4233,17 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-26T18:00Z",
+   "local": "Wizards",
+   "visita": "Trail Blazers",
+   "lc": 43,
+   "vc": 38,
+   "vivo": true,
+   "estado": "7:05 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-26T03:30Z",
    "local": "Warriors",
    "visita": "Nuggets",
@@ -4284,16 +4295,6 @@ window.DATOS = {
    "vc": 93,
    "estado": "Final",
    "cid": "c-nba-401909097"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-26T18:00Z",
-   "local": "Wizards",
-   "visita": "Trail Blazers",
-   "lc": null,
-   "vc": null,
-   "estado": "2:00 p. m."
   },
   {
    "deporte": "baloncesto",

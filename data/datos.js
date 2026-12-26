@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T10:45:54.345Z",
+ "actualizado": "2026-12-26T11:45:03.049Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,10 +8,39 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
    "fuente": "AS",
-   "fecha": "2026-12-26T10:40:01.000Z",
+   "fecha": "2026-12-26T11:40:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.5,
-   "medios": 2
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "‘Overbooking’ en Dubái",
+   "resumen": "Dubái rompe el mercado de fichajes con varias estrategias cruzadas: amplia plantilla, jugadores cedidos y hasta poniendo en marcha su plantilla de la temporada 2027/28.",
+   "enlace": "https://as.com/baloncesto/euroliga/overbooking-en-dubai-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T11:32:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así celebran la Navidad los deportistas y famosos",
+   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
+   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T11:14:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ver para creer: el enganchón entre dos compañeros en pleno partido con un final surrealista",
+   "resumen": "Ocurrió en la liga de Nigeria. Un jugador le recriminó a su capitán no protestar una jugada al colegiado y acabó de esta manera.",
+   "enlace": "https://as.com/futbol/videos/supera-lo-surrealista-lo-que-ocurrio-entre-estos-dos-companeros-es-lo-mas-viral-en-redes-desde-hace-mucho-tiempo-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T11:07:43.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253277_104728_still.0000001.jpg",
+   "calor": 7.2
   },
   {
    "deporte": "baloncesto",
@@ -21,8 +50,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 19.3,
-   "medios": 4
+   "calor": 14.8,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -32,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:05:48.000Z",
    "imagen": "https://vdmedia.as.com/diarioas/imagenes/20243/14/20240314182239705_1710437041_video_1710436996.jpg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -42,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -52,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:21:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZTTOMXDNPZLHRKJCUN7WOLZJZQ.jpg?auth=c94b87bc52fdbd9f10b9d635fd053a017360946b16703eee12bbf1a23a6951e0",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -62,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:52:22.000Z",
    "imagen": "https://www.youtube.com/watch?v=pXAJXNd80FU",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -72,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -82,17 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:16:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253268_084848_still.0000001.jpg",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Agente Camavinga: vean con quién apareció en un partido de la NBA",
-   "resumen": "El jugador del Real Madrid apareció en el Madison Square Garden junto a Michael Olise.",
-   "enlace": "https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T08:12:33.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253267_080736_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -102,8 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:08:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7L7DYJTNARGHZCHONT52P34ZI4.webp?auth=604bed7b2e20fed87d1a7eafd60c63b43741be74896dfcf4d7a34a16a2c69cd2",
-   "calor": 10.2,
-   "medios": 2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -113,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:07:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261125/1242406_220705_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -123,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T07:08:25.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253261_074110_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -133,18 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 5.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Jokic hace historia con triple-doble en Navidad",
-   "resumen": "Nikola Jokic se acercó a par de récords y condujo la victoria de Nuggets sobre Warriors en el cierre de la jornada navideña de la NBA.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401909101",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-26T06:30:32.000Z",
-   "imagen": null,
-   "calor": 7.9,
-   "medios": 2
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -154,60 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 5.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Histórico: LeBron James enfrentó a Bronny, su hijo, en el triunfo de los 76ers contra los Lakers",
-   "resumen": "Nunca antes en la historia de la NBA padre e hijo se habían enfrentado en un partido.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17676630/nba-los-angeles-lakers-vs-philadelphia-76ers-lebron-james-bronny-navidad",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-26T04:28:30.000Z",
-   "imagen": null,
-   "calor": 18.9,
-   "medios": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Navidad 2026: así la estejaron los jugadores",
-   "resumen": "Los futbolistas argentinos comparten sus mensajes para las Fiestas.",
-   "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17674609/navidad-2026-los-festejos-messi-jugadores-seleccion-argentina-futbol-argentino",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-26T03:38:01.000Z",
-   "imagen": null,
-   "calor": 2.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Colombia clasificó al Mundial femenino 2027",
-   "resumen": "Invicta y con una remontada inolvidable en Asunción, la Selección dirigida por Ángelo Marsiglia ganó la primera edición de la Liga de Naciones Femenina.",
-   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17670640/colombia-clasifico-al-mundial-femenino-2027-con-titulo-continental-incluido",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-26T03:38:01.000Z",
-   "imagen": null,
-   "calor": 2.4
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul es víctima de los memes tras nocaut",
-   "resumen": "Los memes inundaron las redes sociales tras la segunda derrota consecutiva por nocaut de Jake Paul, esta vez ante Doumbé",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674785/jake-paul-memes-nocaut-cedric-doumbe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-26T03:38:01.000Z",
-   "imagen": null,
-   "calor": 6.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid felicita a CR7 por ganar Supercopa",
-   "resumen": "El Real Madrid le dio el \"enhorabuena\" a su leyenda tras la conquista de un nuevo título con el Al Nassr en Arabia Saudita.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17674144/real-madrid-felicitacion-cristiano-ronaldo-al-nassr-supercopa-arabia-saudita",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-26T03:38:01.000Z",
-   "imagen": null,
-   "calor": 14.4,
-   "medios": 4
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -217,8 +171,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 19.8,
-   "medios": 5
+   "calor": 15.3,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -228,8 +182,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 15.7,
-   "medios": 4
+   "calor": 11.2,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -239,8 +193,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T02:26:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4IT4TL5XMVH5DKOADL7VZVXQFM.jpg?auth=c1f75356952ceb40505d6d3ad11c936eb9bdbb81085e532944e1876ff064c9e9&smart=true&width=1920&height=1080",
-   "calor": 7.3,
-   "medios": 2
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -250,8 +203,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253258_071714_still.0000001.jpg",
-   "calor": 18.8,
-   "medios": 5
+   "calor": 14.3,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -261,7 +214,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -271,17 +224,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:51:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KK3JTJPOBBALZJVKO3UE7Z3TOE.jpg?auth=8b7201f3ef48361dcfbb14aa9fa7b65d92c2481125fc134a97cfd7ae8920bfcf",
-   "calor": 2
+   "calor": 1.6
   },
   {
    "deporte": "futbol",
-   "titulo": "Así celebran la Navidad los deportistas y famosos",
-   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
-   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T23:30:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 1.9
+   "titulo": "Un Barça de récord amenaza al Real Madrid con otro año en blanco",
+   "resumen": "El club azulgrana ha llegado a la pausa navideña como líder destacado de LaLiga, con 16 victorias y una sola derrota en el campeonato, precisamente ante el Real Madrid, en la misma semana de octubre…",
+   "enlace": "https://listindiario.com/el-deporte/20261225/barca-record-amenaza-real-madrid-ano-blanco_935032.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-25T22:37:57.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -291,8 +245,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T22:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -316,6 +270,26 @@ window.DATOS = {
    "medios": 3
   },
   {
+   "deporte": "futbol",
+   "titulo": "El laberinto de Rachad",
+   "resumen": "Las lesiones han torturado al ariete desde su aterrizaje y no le han dejado volar. Caída, recaída y un problema que mina la confianza del ‘killer’.",
+   "enlace": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T21:48:17.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260122/1129627_195721_still.0000001.jpg",
+   "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Marruecos 2030: reunión clave",
+   "resumen": "El Consejo Ejecutivo de la Fundación Marruecos celebró una reunión clave en la víspera de Navidad de cara a la próxima Copa del Mundo. Reafirman sus exigencias.",
+   "enlace": "https://as.com/futbol/internacional/marruecos-2030-reunion-clave-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T21:28:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
+   "calor": 1.5
+  },
+  {
    "deporte": "baloncesto",
    "titulo": "LeBron James y su hijo Bronny James en la NBA",
    "resumen": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA , cuando ambos coincidieron brevemente en la pista en el último…",
@@ -323,8 +297,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T21:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -335,28 +309,6 @@ window.DATOS = {
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
    "calor": 1.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul descubrió sus límites en el boxeo y apunta a volver a YouTube",
-   "resumen": "Tras los nocauts que sufrió ante Anthony Joshua y Cédric Doumbé, Jake Paul podría volver al ring contra el youtuber KSI.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17675470/jake-paul-limites-boxeo-regreso-youtube",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T19:58:43.000Z",
-   "imagen": null,
-   "calor": 4,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul cae inconsciente tras brutal nocaut de Cédric Doumbé",
-   "resumen": "El francés conectó un zurdazo limpio a la mandíbula de Jake Paul a un segundo de que terminara el sexto asalto en Dubái",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674776/jake-paul-nocaut-cedric-doumbe-dubai",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T19:58:43.000Z",
-   "imagen": null,
-   "calor": 4,
-   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -379,6 +331,17 @@ window.DATOS = {
    "calor": 3.5
   },
   {
+   "deporte": "baloncesto",
+   "titulo": "Wembanyama mete 41 en el triunfo navideño de los Spurs en Nueva York",
+   "resumen": "El francés Victor Wembanyama firmó 41 puntos y 13 rebotes y los San Antonio Spurs se impusieron este viernes por 93-91 a los New York Knicks en el Madison Square Garden , en la reedición de las…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york/3758661",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-25T16:25:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york-d1476b0c-focus-0-0-400-300.jpg",
+   "calor": 9.5,
+   "medios": 3
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Jake Paul bromea tras su dura derrota con Doumbé: “He ganado, ¿no?”",
    "resumen": "El boxeador estadounidense ironizó en redes sociales tras su dura derrota ante Doumbé, que le derrotó por KO tras mandarle a la lona en el sexto asalto.",
@@ -386,8 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -397,8 +359,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
-   "calor": -0.5,
-   "medios": 2
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -439,16 +400,6 @@ window.DATOS = {
    "fecha": "2026-12-24T18:29:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GR3KHXGP25CEPDIBNAZOFM5OSY.png?auth=5323d6b32c75de4160a6befa8f634b4f6fdba7f29e04d370a6cbe644998d67a9&smart=true&width=1170&height=658",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lo bueno, lo malo y lo feo de MLB y el béisbol en 2026",
-   "resumen": "Con el cierre del año, hacemos un repaso por los hechos más relevantes que marcaron la temporada de Grandes Ligas y el béisbol en general.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17674263/mlb-beisbol-lo-bueno-lo-malo-y-lo-feo-del-2026",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T17:43:30.000Z",
-   "imagen": null,
-   "calor": -6
   },
   {
    "deporte": "boxeo",
@@ -558,18 +509,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 3.5,
-   "medios": 3
+   "calor": -0.5,
+   "medios": 2
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
-   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T19:22:01.000Z",
-   "imagen": null,
-   "calor": -6
+   "deporte": "beisbol",
+   "titulo": "Los principales líderes de la LIDOM",
+   "resumen": "Ronny Simon fue el pelotero más productivo esta temporada del béisbol invernal.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/principales-lideres-lidom_934853.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-24T04:00:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -7704,18 +7655,6 @@ window.DATOS = {
     ],
     "filas": [
      [
-      "Miami Heat",
-      "",
-      118.5,
-      43.066666,
-      29.1,
-      8.033334,
-      5.3333335,
-      47.27299880981445,
-      35.47854721546173,
-      14.2
-     ],
-     [
       "Houston Rockets",
       "",
       118.23333,
@@ -7728,28 +7667,40 @@ window.DATOS = {
       13.7
      ],
      [
+      "Miami Heat",
+      "",
+      117.41936,
+      42.774193,
+      28.774193,
+      8.032258,
+      5.2580647,
+      46.87699890136719,
+      35.270699858665466,
+      14.354838
+     ],
+     [
       "Los Angeles Lakers",
       "",
-      117.13333,
-      41.8,
-      24.466667,
-      10.166667,
-      5.733333,
-      47.85900115966797,
-      36.22183799743652,
-      15.233334
+      116.70968,
+      41.967743,
+      24.32258,
+      10.064516,
+      5.774194,
+      47.64400100708008,
+      36.10411286354065,
+      15.32258
      ],
      [
       "Denver Nuggets",
       "",
-      116.10714,
-      41.5,
-      28.214285,
-      9.107142,
-      4.392857,
-      48.573001861572266,
-      35.45554280281067,
-      13.107142
+      116.10345,
+      41.62069,
+      28.241379,
+      9.344828,
+      4.448276,
+      48.58399963378906,
+      35.20084619522095,
+      13.137931
      ],
      [
       "Chicago Bulls",
@@ -7762,18 +7713,6 @@ window.DATOS = {
       46.38399887084961,
       35.70836782455444,
       15.133333
-     ],
-     [
-      "San Antonio Spurs",
-      "",
-      115.5625,
-      47.03125,
-      27.625,
-      8.65625,
-      6.3125,
-      46.20800018310547,
-      33.921074867248535,
-      12.28125
      ],
      [
       "Memphis Grizzlies",
@@ -7802,14 +7741,26 @@ window.DATOS = {
      [
       "Minnesota Timberwolves",
       "",
-      115.19355,
-      46.096775,
-      25.774193,
-      8.16129,
-      5.032258,
-      48.025001525878906,
-      38.21138143539429,
-      14.806452
+      114.9375,
+      46.03125,
+      25.8125,
+      8.0625,
+      5.0625,
+      47.909000396728516,
+      38.38737905025482,
+      14.90625
+     ],
+     [
+      "San Antonio Spurs",
+      "",
+      114.878784,
+      47,
+      27.39394,
+      8.636364,
+      6.3030305,
+      45.85599899291992,
+      33.71242880821228,
+      12.333333
      ],
      [
       "Dallas Mavericks",
@@ -7836,6 +7787,18 @@ window.DATOS = {
       14.275862
      ],
      [
+      "Boston Celtics",
+      "",
+      114.16129,
+      45.419353,
+      27.225807,
+      8.548388,
+      4.580645,
+      45.542999267578125,
+      37.70131766796112,
+      14.129032
+     ],
+     [
       "Indiana Pacers",
       "",
       113.76667,
@@ -7848,40 +7811,28 @@ window.DATOS = {
       13.166667
      ],
      [
-      "Boston Celtics",
+      "Oklahoma City Thunder",
       "",
-      113.6,
-      45.133335,
-      27.166666,
-      8.533334,
-      4.4666667,
-      45.31100082397461,
-      37.452614307403564,
-      14.2
+      113.258064,
+      44.580647,
+      23.612904,
+      7.806452,
+      4.935484,
+      46.94499969482422,
+      35.87939739227295,
+      11.741936
      ],
      [
       "Golden State Warriors",
       "",
-      113.23333,
-      43.666668,
-      28.433332,
-      8.1,
-      5.1,
-      45.49599838256836,
-      36.0223650932312,
-      15.833333
-     ],
-     [
-      "Oklahoma City Thunder",
-      "",
-      113.23333,
-      44.666668,
-      23.533333,
-      7.6666665,
-      4.9333334,
-      46.9370002746582,
-      36.0041618347168,
-      11.666667
+      113.064514,
+      43.64516,
+      28.419355,
+      8.096774,
+      5.032258,
+      45.474998474121094,
+      35.808196663856506,
+      15.903226
      ],
      [
       "Portland Trail Blazers",
@@ -7958,14 +7909,14 @@ window.DATOS = {
      [
       "Philadelphia 76ers",
       "",
-      110.26667,
-      40.333332,
-      25.4,
-      8.366667,
-      4.633333,
-      45.78799819946289,
-      34.00200605392456,
-      11.4
+      110.77419,
+      40.51613,
+      25.451612,
+      8.419354,
+      4.645161,
+      45.95000076293945,
+      34.04669165611267,
+      11.419354
      ],
      [
       "Brooklyn Nets",
@@ -7992,18 +7943,6 @@ window.DATOS = {
       14.931034
      ],
      [
-      "New York Knicks",
-      "",
-      109.2,
-      44.2,
-      26.933332,
-      6.9333334,
-      4.3333335,
-      44.85499954223633,
-      36.21399104595184,
-      12.766666
-     ],
-     [
       "Washington Wizards",
       "",
       108.90323,
@@ -8026,6 +7965,18 @@ window.DATOS = {
       43.97999954223633,
       35.014837980270386,
       15.0625
+     ],
+     [
+      "New York Knicks",
+      "",
+      108.6129,
+      44.35484,
+      26.709677,
+      6.967742,
+      4.290323,
+      44.777000427246094,
+      35.852089524269104,
+      12.806452
      ],
      [
       "LA Clippers",

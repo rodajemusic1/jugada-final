@@ -1,16 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T08:05:16.083Z",
+ "actualizado": "2026-12-26T08:54:33.126Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
-   "resumen": "El brasileño se sigue preparando para la vuelta a la normalidad con este entreno que ha publicado en sus redes sociales.",
-   "enlace": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v/",
+   "deporte": "baloncesto",
+   "titulo": "Jokic se resiste a ser mundano",
+   "resumen": "Otro triple-doble para Nikola Jokic. Y en Navidad. Y contra los Warriors. El serbio navega las aguas turbulentas de los Nuggets con la grandeza que le caracteriza.",
+   "enlace": "https://as.com/baloncesto/nba/jokic-se-resiste-a-ser-mundano-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-26T07:45:37.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253261_074110_still.0000001.jpg",
+   "fecha": "2026-12-26T08:29:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
    "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Agente Camavinga: vean con quién apareció en un partido de la NBA",
+   "resumen": "El jugador del Real Madrid apareció en el Madison Square Garden junto a Michael Olise.",
+   "enlace": "https://as.com/futbol/videos/agente-camavinga-vean-con-quien-aparecio-en-un-partido-de-la-nba-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T08:12:33.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253267_080736_still.0000001.jpg",
+   "calor": 7.2
   },
   {
    "deporte": "baloncesto",
@@ -19,8 +29,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/mara-y-oklahoma-agrandan-la-herida-de-gobert-y-minnesota-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BW3NODKHMFIAPMDP6HCM6I6PM4.jpg?auth=d77341ff0e7ab0bd7e345b5dbeb663c1737c8016937f11640cf251b81b8226d5",
-   "calor": 6.8
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 13.1,
+   "calor": 12.7,
    "medios": 3
   },
   {
@@ -51,7 +61,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 9.1,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -62,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T02:26:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4IT4TL5XMVH5DKOADL7VZVXQFM.jpg?auth=c1f75356952ceb40505d6d3ad11c936eb9bdbb81085e532944e1876ff064c9e9&smart=true&width=1920&height=1080",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -72,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253258_071714_still.0000001.jpg",
-   "calor": 12.1,
+   "calor": 11.7,
    "medios": 3
   },
   {
@@ -83,7 +93,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -93,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:30:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -103,7 +113,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:37:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
-   "calor": 10.8,
+   "calor": 10.4,
    "medios": 3
   },
   {
@@ -114,7 +124,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T22:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 6.7,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -125,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253257_071605_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -135,7 +145,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 10.5,
+   "calor": 10.1,
    "medios": 3
   },
   {
@@ -146,7 +156,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260122/1129627_195721_still.0000001.jpg",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "futbol",
@@ -156,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 2.2
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -166,7 +176,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T21:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -177,7 +187,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -188,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -198,7 +208,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -335,16 +345,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La maldición del heredero de Carroll",
-   "resumen": "El ‘caso Smith’ muestra la dificultad que está teniendo el Real Madrid para encontrar a su nuevo tirador cinco años después de la retirada de un escolta como Jaycee Carroll.",
-   "enlace": "https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T11:50:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
-   "calor": 1.5
   },
   {
    "deporte": "boxeo",

@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T05:52:29.727Z",
+ "actualizado": "2026-12-26T07:12:15.176Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Mara y Oklahoma agrandan la herida de Gobert y Minnesota",
+   "resumen": "Los Thunder no especularon en su visita a Minnesota para medir la mala racha de los Timberwolves, que se hace un poco más grande. Mara, bien. Shai, genial.",
+   "enlace": "https://as.com/baloncesto/nba/mara-y-oklahoma-agrandan-la-herida-de-gobert-y-minnesota-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T06:47:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BW3NODKHMFIAPMDP6HCM6I6PM4.jpg?auth=d77341ff0e7ab0bd7e345b5dbeb663c1737c8016937f11640cf251b81b8226d5",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Álex Mumbrú siembra el caos en Europa",
+   "resumen": "La Virtus del entrenador español lidera la Liga italiana y se consolida como uno de los equipos más en forma de la Euroliga.",
+   "enlace": "https://as.com/baloncesto/euroliga/alex-mumbru-siembra-el-caos-en-europa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T06:17:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
+   "calor": 7
+  },
   {
    "deporte": "baloncesto",
    "titulo": "LeBron James guía a 76ers a victoria ante los Lakers en su regreso a Los Ángeles",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 14.2,
+   "calor": 13.6,
    "medios": 3
   },
   {
@@ -21,7 +41,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 10.2,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -32,7 +52,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T02:26:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4IT4TL5XMVH5DKOADL7VZVXQFM.jpg?auth=c1f75356952ceb40505d6d3ad11c936eb9bdbb81085e532944e1876ff064c9e9&smart=true&width=1920&height=1080",
-   "calor": 5.8
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -42,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUUBRX5UVNMIVHM7Y3KKUR4YNE.jpg?auth=51d79d100fc57c1fabb5b9f75aa009a01654e5bf1fc20c270465e65787c0616f",
-   "calor": 13.2,
+   "calor": 12.5,
    "medios": 3
   },
   {
@@ -53,7 +73,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": 4.9
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -63,7 +83,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:30:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -73,7 +93,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:37:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
-   "calor": 11.9,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -84,7 +104,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T22:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.2,
    "medios": 2
   },
   {
@@ -95,7 +115,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMJZWAOMUVOXPBVIS32QH2F3OE.jpg?auth=f8cb1e173b949cd6c8c76c44fe32da591666c7abbca21af13eec8a37ce3daa69",
-   "calor": 3.8
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -105,7 +125,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 11.6,
+   "calor": 10.9,
    "medios": 3
   },
   {
@@ -116,7 +136,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNWWAEYKYFDKDNKEQIY5YT2SSA.jpg?auth=d7cf357d434cc7fd17e01635590a38ad776e8c15637963043be5e09a1f0fca08",
-   "calor": 3.5
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -126,7 +146,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 3.3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -136,7 +156,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T21:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
-   "calor": 7.1,
+   "calor": 6.4,
    "medios": 2
   },
   {
@@ -147,7 +167,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 7,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -158,7 +178,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 2.9
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -168,7 +188,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 2.8
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -178,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:06:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKTKDF7J7REC5LAPYL7OSD7KUU.jpg?auth=352ddbcb0d54d71600b8ec699fdc29cb1d60ded62c7f2e8593670db91e23d323",
-   "calor": 2.6
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -188,7 +208,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/a9ae7528d760d97f8283f592bd4c89b20417d25ew-f755b4c1-focus-0-0-400-300.jpg",
-   "calor": 6.5,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -199,7 +219,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona-26d9a4ff-focus-0-0-400-300.jpg",
-   "calor": 10.4,
+   "calor": 9.7,
    "medios": 3
   },
   {
@@ -210,7 +230,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 4.3
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -220,7 +240,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T19:17:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
-   "calor": 2.2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -230,7 +250,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T18:22:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUM4MXLM45DJTIXK2M6NYZSKZE.JPG?auth=e5a1306ac021b58eaeb6b07d5b73c346fe0a5d9122aec85c23ae562dbf23f9e0",
-   "calor": 5.8,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -241,7 +261,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T18:05:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -319,23 +339,12 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "titulo": "La maldición del heredero de Carroll",
-   "resumen": "‘El caso Nick Smith’ muestra la dificultad que está teniendo el Real Madrid para encontrar a su nuevo tirador cinco años después de la retirada del escolta.",
+   "resumen": "El ‘caso Smith’ muestra la dificultad que está teniendo el Real Madrid para encontrar a su nuevo tirador cinco años después de la retirada de un escolta como Jaycee Carroll.",
    "enlace": "https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-25T11:50:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4AXAQR26IJEOZIETSGP7YFMWHM.png?auth=d843a98e438f79f12b69f27fd97cc6d2af550d8060cd1d455fc08490a0741f2d",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Una Navidad sin Luka Doncic",
-   "resumen": "Finalmente, aunque la lesión que sufrió el esloveno contra los Nuggets parece menor, también ha sido inoportuna: no estará contra los Sixers de LeBron.",
-   "enlace": "https://as.com/baloncesto/nba/una-navidad-sin-luka-doncic-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T11:35:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HCFSVJGDTVMVRJDK3ERDD64RDI.jpg?auth=cd694e5dc6d8469776e7e6cc2f8e9f0dab97642017f132f239c416b8dc94e3c3",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -346,17 +355,6 @@ window.DATOS = {
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Karl-Anthony Towns renueva con los Knicks por US$220 millones",
-   "resumen": "Los New York Knicks y su pívot Karl-Anthony Towns , campeón de la NBA con el equipo el pasado junio, llegaron por fin a un acuerdo para renovar cuatro años su contrato, hasta 2031, por 220 millones de…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/karl-anthony-towns-renueva-con-los-knicks-por-us220-millones/3758439",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-25T08:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/06/03/knicks-vuelven-a-la-final-y-towns-quiere-completar-la-mision-98f1520a-focus-0-0-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -538,19 +536,59 @@ window.DATOS = {
    "fecha": "2026-12-23T12:58:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
    "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "José Quiles: “Queremos a Cristóbal Lorente y a Picasso”",
-   "resumen": "El alicantino se proclamó campeón CMB Internacional Silver del peso pluma al ganar por decisión unánime a Ayrton Ezequiel Segovia. “Va a ser el primero de muchos”, avanza.",
-   "enlace": "https://as.com/masdeporte/polideportivo/jose-quiles-queremos-a-cristobal-lorente-y-a-picasso-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-22T09:30:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZZSZHYVZDVEJNC4A5LK5TIEOPU.jpg?auth=b026336af91ab236b6ed2c546465b23d37f966e6ef2528a49392f47267e55297",
-   "calor": -4.5
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401909101",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-26T03:30Z",
+   "titulo": "Los Nuggets superan 116-108 a los Warriors",
+   "entradilla": "Los Nuggets derrotaron 116-108 a los Warriors el viernes 25 de diciembre en el Chase Center.",
+   "parrafos": [
+    "Por los Nuggets, Jamal Murray fue el máximo anotador con 27 puntos y Nikola Jokic capturó 14 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Nuggets lo ganaron 37-25.",
+    "En los Warriors, Stephen Curry fue el máximo anotador con 23 puntos y Yaxel Lendeborg capturó 7 rebotes.",
+    "Los Nuggets quedan con récord de 17-12; los Warriors, con 15-16."
+   ],
+   "marcador": {
+    "visita": "Nuggets",
+    "vc": 116,
+    "local": "Warriors",
+    "lc": 108
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Nuggets",
+      24,
+      31,
+      37,
+      24,
+      116
+     ],
+     [
+      "Warriors",
+      30,
+      29,
+      25,
+      24,
+      108
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401909100",
    "tipo": "cronica",
@@ -4335,10 +4373,10 @@ window.DATOS = {
    "fecha": "2026-12-26T03:30Z",
    "local": "Warriors",
    "visita": "Nuggets",
-   "lc": 92,
-   "vc": 105,
-   "vivo": true,
-   "estado": "6:14 - 4th"
+   "lc": 108,
+   "vc": 116,
+   "estado": "Final",
+   "cid": "c-nba-401909101"
   },
   {
    "deporte": "baloncesto",
@@ -4886,10 +4924,10 @@ window.DATOS = {
       ],
       [
        "Denver Nuggets",
-       16,
+       17,
        12,
-       ".571",
-       "8.5"
+       ".586",
+       "8"
       ],
       [
        "Portland Trail Blazers",
@@ -4906,18 +4944,18 @@ window.DATOS = {
        "9"
       ],
       [
-       "Golden State Warriors",
+       "Phoenix Suns",
        15,
        15,
        ".500",
        "10.5"
       ],
       [
-       "Phoenix Suns",
+       "Golden State Warriors",
        15,
-       15,
-       ".500",
-       "10.5"
+       16,
+       ".484",
+       "11"
       ],
       [
        "Utah Jazz",

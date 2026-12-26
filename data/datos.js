@@ -1,16 +1,16 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T04:57:16.567Z",
+ "actualizado": "2026-12-26T05:52:29.727Z",
  "noticias": [
   {
    "deporte": "baloncesto",
    "titulo": "LeBron James guía a 76ers a victoria ante los Lakers en su regreso a Los Ángeles",
-   "resumen": "LeBron anotó 24 puntos y capturó 12 rebotes en su regreso a Los Ángeles, además de establecer un récord al disputar su 21er partido navideño, en el que condujo el viernes a los 76ers de Filadelfia a…",
+   "resumen": "LeBron anotó 24 puntos y capturó 12 rebotes en su regreso a Los Ángeles, además de establecer un récord al disputar su 21er partido navideño.",
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-james-guia-76ers-victoria-lakers-regreso-angeles_935053.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 3
   },
   {
@@ -21,7 +21,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -32,7 +32,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T02:26:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4IT4TL5XMVH5DKOADL7VZVXQFM.jpg?auth=c1f75356952ceb40505d6d3ad11c936eb9bdbb81085e532944e1876ff064c9e9&smart=true&width=1920&height=1080",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -42,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUUBRX5UVNMIVHM7Y3KKUR4YNE.jpg?auth=51d79d100fc57c1fabb5b9f75aa009a01654e5bf1fc20c270465e65787c0616f",
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
@@ -53,7 +53,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -63,7 +63,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:30:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -73,7 +73,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:37:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
-   "calor": 12.3,
+   "calor": 11.9,
    "medios": 3
   },
   {
@@ -84,7 +84,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T22:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -95,7 +95,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMJZWAOMUVOXPBVIS32QH2F3OE.jpg?auth=f8cb1e173b949cd6c8c76c44fe32da591666c7abbca21af13eec8a37ce3daa69",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -105,7 +105,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 12.1,
+   "calor": 11.6,
    "medios": 3
   },
   {
@@ -116,7 +116,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNWWAEYKYFDKDNKEQIY5YT2SSA.jpg?auth=d7cf357d434cc7fd17e01635590a38ad776e8c15637963043be5e09a1f0fca08",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -126,7 +126,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -136,7 +136,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T21:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
-   "calor": 7.5,
+   "calor": 7.1,
    "medios": 2
   },
   {
@@ -147,7 +147,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 7.4,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -158,7 +158,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -168,7 +168,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -178,7 +178,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:06:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKTKDF7J7REC5LAPYL7OSD7KUU.jpg?auth=352ddbcb0d54d71600b8ec699fdc29cb1d60ded62c7f2e8593670db91e23d323",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -188,7 +188,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/a9ae7528d760d97f8283f592bd4c89b20417d25ew-f755b4c1-focus-0-0-400-300.jpg",
-   "calor": 6.9,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -199,7 +199,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona-26d9a4ff-focus-0-0-400-300.jpg",
-   "calor": 10.8,
+   "calor": 10.4,
    "medios": 3
   },
   {
@@ -210,7 +210,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -220,7 +220,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T19:17:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "futbol",
@@ -230,7 +230,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T18:22:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUM4MXLM45DJTIXK2M6NYZSKZE.JPG?auth=e5a1306ac021b58eaeb6b07d5b73c346fe0a5d9122aec85c23ae562dbf23f9e0",
-   "calor": 6.2,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -241,7 +241,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T18:05:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -251,7 +251,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -261,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:54:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -272,7 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:39:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -4335,10 +4335,10 @@ window.DATOS = {
    "fecha": "2026-12-26T03:30Z",
    "local": "Warriors",
    "visita": "Nuggets",
-   "lc": 59,
-   "vc": 55,
+   "lc": 92,
+   "vc": 105,
    "vivo": true,
-   "estado": "Halftime"
+   "estado": "6:14 - 4th"
   },
   {
    "deporte": "baloncesto",

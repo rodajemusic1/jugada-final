@@ -1,7 +1,48 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T12:59:51.793Z",
+ "actualizado": "2026-12-26T13:52:45.232Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic avisa al Madrid: “Todos empiezan a creer más”",
+   "resumen": "El entrenador del Barça ve un cambio de dinámica positiva en sus jugadores y manda un mensaje de confianza de cara al Clásico de mañana.",
+   "enlace": "https://as.com/baloncesto/acb/sekulic-avisa-al-madrid-todos-empiezan-a-creer-mas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T13:39:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Llull, ante su Clásico 126: “Es como jugar el primero”",
+   "resumen": "El madridista explica su manera de vivir los Clásicos después de 125 enfrentamientos antes de jugar mañana en el Palau Blaugrana.",
+   "enlace": "https://as.com/baloncesto/acb/llull-ante-su-clasico-126-es-como-jugar-el-primero-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T13:22:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Qué ha pasado? El gol en propia del Boxing Day con el que en Inglaterra no dan crédito",
+   "resumen": "El segundo tanto del Aston Villa ante el Leeds llegó tras este error de Gruev, que no se percató de dónde estaba situado su portero y acabó introduciendo el balón en su propia portería.",
+   "enlace": "https://as.com/futbol/videos/que-ha-pasado-el-gol-en-propia-del-boxing-day-con-el-que-en-inglaterra-no-dan-credito-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T13:13:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PQIUODEBKJGCDKGB3HXKG55YFQ.png?auth=ba65da38d10b398ebfb3f3fc0c2fcf74cc72cdf8c6c46902232c8558d2922391",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El primer escaparate: los cracks que descubrimos en los torneos de fútbol 7",
+   "resumen": "Mucho antes de levantar Copas del Mundo o balones de oro, las grandes estrellas del mañana ya dictaban sentencia en los torneos de fútbol 7. Nombres como el de Andrés Iniesta o Fernando Torres nos…",
+   "enlace": "https://as.com/futbol/fotorrelato/el-primer-escaparate-los-cracks-que-descubrimos-en-los-torneos-de-futbol-7-f202603-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T13:07:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EVUB3GN4JEIPDB4YQ6RSGWZWE.jpg?auth=de92df666e3e1239589d131e5da3138ea9801a97966286b87d247fe8ee9de0c1",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
@@ -10,17 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T12:40:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La foto navideña de Salah que ha vuelto a desatar la polémica",
-   "resumen": "El jugador egipcio ha vuelto a hacerse su tradicional foto navideña y no han vuelto a tardar las críticas de muchos de sus seguidores.",
-   "enlace": "https://as.com/futbol/videos/la-foto-navidena-de-salah-que-ha-vuelto-a-desatar-la-polemica-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T12:38:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQAXSIM5RZGYHJTHGPJLQKAVFI.png?auth=165ea45453721e03e40142368eb4c98b5c8e56a30ab36d99977b00c0d1f50243",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T12:09:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3WQSOBUVBFBGJDMPRIXVCN4S4M.JPG?auth=4cd1735b4b6d7f68d80719d26923aba1aa321da528387100fe3b187fceecd374",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -50,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:30:06.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260823/1206925_083900_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -60,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:16:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6CSJQJVXXVKXJMPYWHSUOWBXRY.jpg?auth=7000cc998580b3c1083d15cf4f61e57715d7f25a38bfd21a866f349b337b3880",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -70,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:14:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -80,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:06:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260831/1209596_212524_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -90,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:57:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VB7V3DZMVPEZOELFJ6ZSYCA7A.jpg?auth=002c2c3e28c98469f5605739c9d5dd552001ed123fe6a5c3d556397bd86bee4d",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -100,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5E47PS7HMRIZROCMQZYZENACKI.jpg?auth=6af39d44d36682ee0a4fe14208676b1b378e7ecd6c298db98f2fcb597c8544e4",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -110,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:38:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSPMI4LHQNDVPBE2WZPJ77QMVE.jpeg?auth=631e6ca19c89ad66d05912ebc98a47069388f77eeb70841ef83b8674780e991c",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -120,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:21:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3O72TDXMDFKP5GVVSPOD3WWYSE.jpg?auth=d793c3997a55403112db332b59f77cc10c2cf272b52d305a205939dd5075525c",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -130,7 +161,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 14.1,
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -141,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:05:48.000Z",
    "imagen": "https://vdmedia.as.com/diarioas/imagenes/20243/14/20240314182239705_1710437041_video_1710436996.jpg",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -151,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -161,17 +192,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:21:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZTTOMXDNPZLHRKJCUN7WOLZJZQ.jpg?auth=c94b87bc52fdbd9f10b9d635fd053a017360946b16703eee12bbf1a23a6951e0",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
-   "titulo": "De tunear bambas con típex a diseñarlas para Lamine, Vicky López y más estrellas",
-   "resumen": "De tener unas zapatillas al año a diseñar para Lamine Yamal, Vicky López y otras estrellas del fútbol. Ismael Kandeh cuenta en AS cómo nació ByAEL, su colaboración con Adidas y su sueño de llegar a…",
-   "enlace": "https://as.com/futbol/los-pies-mas-caros-del-mundo-calzan-byael-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T08:52:22.000Z",
-   "imagen": "https://www.youtube.com/watch?v=pXAJXNd80FU",
-   "calor": 5.4
+   "titulo": "Boxing Day, la tradición navideña que convierte a Inglaterra en fiesta",
+   "resumen": "El fútbol también tiene su espacio entre las tradiciones navideñas de Inglaterra. Cada 26 de diciembre , mientras buena parte del mundo continúa celebrando la Navidad, los estadios ingleses abren sus…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/boxing-day-la-tradicion-navidena-que-convierte-a-inglaterra-en-fiesta/3758892",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T09:14:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/10/17/premier-league-haaland-firma-ante-el-ipswich-otro-doblete-76e94acb-focus-0.1-0.48-400-300.jpg",
+   "calor": 9.2,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -181,17 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Huntelaar empieza a salir del pozo",
-   "resumen": "El exjugador holandés asegura que su recuperación va lenta, pero por buen camino.",
-   "enlace": "https://as.com/futbol/huntelaar-empieza-a-salir-del-pozo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T08:16:59.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253268_084848_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -201,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +243,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 4
   },
   {
@@ -232,7 +254,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 3
   },
   {
@@ -243,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253258_071714_still.0000001.jpg",
-   "calor": 9.7,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -300,16 +322,6 @@ window.DATOS = {
    "medios": 3
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Wembanyama se venga en el Madison",
-   "resumen": "El pívot francés fue, de largo, el mejor jugador de la reedición de las últimas Finales de la NBA. Los Spurs, sin hacer gran cosa, ganaron a unos Knicks en depresión.",
-   "enlace": "https://as.com/baloncesto/nba/wembanyama-se-venga-en-el-madison-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T20:29:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "El peso de la historia vuelve a ponerse a prueba",
    "resumen": "Los Tigres del Licey vuelve a clasificar al Todos contra Todos con el equipo que pareciera más débil, en el papel.",
@@ -328,17 +340,6 @@ window.DATOS = {
    "fecha": "2026-12-25T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Wembanyama mete 41 en el triunfo navideño de los Spurs en Nueva York",
-   "resumen": "El francés Victor Wembanyama firmó 41 puntos y 13 rebotes y los San Antonio Spurs se impusieron este viernes por 93-91 a los New York Knicks en el Madison Square Garden , en la reedición de las…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york/3758661",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-25T16:25:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york-d1476b0c-focus-0-0-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -4310,54 +4311,6 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882758",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T13:00Z",
-   "titulo": "Goleada del Sevilla: 4-0 al Racing",
-   "entradilla": "El Sevilla derrotó 4-0 al Racing el sábado 19 de diciembre en Ramón Sánchez Pizjuán Stadium, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 14, un gol de Robbie Ure abrió el marcador para el Sevilla (1-0). Al minuto 34, un gol de Rubén Vargas amplió la ventaja del Sevilla (2-0). Al minuto 83, un gol de Giorgi Kochorashvili aumentó la cuenta (3-0).",
-    "Al minuto 90, un gol de Marc Scuri hizo crecer la diferencia (4-0).",
-    "El Racing tuvo el 60% de la posesión y remató 11 veces (3 a puerta), frente a 23 remates (10 a puerta) del Sevilla.",
-    "Asistieron 34,592 espectadores."
-   ],
-   "marcador": {
-    "visita": "Racing",
-    "vc": 0,
-    "local": "Sevilla",
-    "lc": 4
-   },
-   "goles": [
-    {
-     "min": "14'",
-     "jugador": "Robbie Ure",
-     "equipo": "Sevilla",
-     "tipo": ""
-    },
-    {
-     "min": "34'",
-     "jugador": "Rubén Vargas",
-     "equipo": "Sevilla",
-     "tipo": ""
-    },
-    {
-     "min": "83'",
-     "jugador": "Giorgi Kochorashvili",
-     "equipo": "Sevilla",
-     "tipo": ""
-    },
-    {
-     "min": "90'",
-     "jugador": "Marc Scuri",
-     "equipo": "Sevilla",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -7136,6 +7089,19 @@ window.DATOS = {
       2.2666667
      ],
      [
+      "Joel Embiid",
+      "76ers",
+      21,
+      31.857143,
+      20.095238,
+      8.809524,
+      4.3333335,
+      1.0952381,
+      1.0476191,
+      41.138999938964844,
+      0.47619048
+     ],
+     [
       "Zach LaVine",
       "Kings",
       22,
@@ -7305,19 +7271,6 @@ window.DATOS = {
       1.6774193
      ],
      [
-      "Coby White",
-      "Hornets",
-      21,
-      25.52381,
-      18.095238,
-      2.5238094,
-      4.2380953,
-      0.7619048,
-      0.2857143,
-      41.33300018310547,
-      2.4285715
-     ],
-     [
       "Domantas Sabonis",
       "Kings",
       28,
@@ -7333,28 +7286,28 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      30,
-      31.7,
-      12.266666,
-      11.3,
-      1.9666667,
-      0.93333334,
-      2.3,
-      66.80999755859375,
-      0.033333335
+      29,
+      31.827587,
+      12.448276,
+      11.172414,
+      2,
+      0.9655172,
+      2.2413793,
+      67.25700378417969,
+      0.03448276
      ],
      [
       "Isaiah Hartenstein",
       "Thunder",
-      29,
-      27.413794,
-      8.551724,
-      11.034483,
-      3.5172415,
-      0.9655172,
-      0.55172414,
-      55.61199951171874,
-      0.20689656
+      28,
+      27.25,
+      8.571428,
+      11.107142,
+      3.5714285,
+      0.89285713,
+      0.53571427,
+      56.382999420166016,
+      0.14285715
      ],
      [
       "Donovan Clingan",
@@ -7383,6 +7336,19 @@ window.DATOS = {
       2.3225806
      ],
      [
+      "Davion Mitchell",
+      "Heat",
+      29,
+      35.103447,
+      15.310345,
+      2.5517242,
+      8.896552,
+      1.137931,
+      0.4827586,
+      49.551998138427734,
+      1.9655173
+     ],
+     [
       "Josh Giddey",
       "Bulls",
       28,
@@ -7394,19 +7360,6 @@ window.DATOS = {
       0.5,
       41.367000579833984,
       1.1428572
-     ],
-     [
-      "Davion Mitchell",
-      "Heat",
-      30,
-      34.6,
-      14.933333,
-      2.5666666,
-      8.666667,
-      1.1,
-      0.46666667,
-      49.11800003051758,
-      1.9333333
      ],
      [
       "Andrew Nembhard",
@@ -7437,28 +7390,28 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      30,
-      23.4,
-      6.6,
-      2.4333334,
-      1,
-      2.2333333,
-      0.8,
-      44.65399932861328,
-      1.4
+      29,
+      23.275862,
+      6.37931,
+      2.4482758,
+      1.0344827,
+      2.2413793,
+      0.79310346,
+      43.70899963378906,
+      1.3448275
      ],
      [
       "Kris Dunn",
       "Nuggets",
-      29,
-      23.241379,
-      5.965517,
-      3.5517242,
-      3.7586207,
-      1.9655173,
-      0.41379312,
-      44.29499816894531,
-      0.6551724
+      28,
+      23.142857,
+      6.178571,
+      3.642857,
+      3.7857144,
+      1.8928572,
+      0.42857143,
+      44.89799880981445,
+      0.6785714
      ],
      [
       "Collin Murray-Boyles",
@@ -7476,28 +7429,28 @@ window.DATOS = {
      [
       "VJ Edgecombe",
       "76ers",
-      30,
-      34.1,
-      13.3,
-      5.6,
-      4.5,
-      1.7,
-      0.43333334,
-      44.41299819946289,
-      1.5333333
+      29,
+      34.206898,
+      13.034483,
+      5.586207,
+      4.5172415,
+      1.6896552,
+      0.41379312,
+      43.619998931884766,
+      1.5517242
      ],
      [
       "Aday Mara",
       "Thunder",
-      26,
-      24.23077,
-      11.769231,
-      7.769231,
-      2.1923077,
-      0.42307693,
-      1.7307693,
-      63.50699996948242,
-      0.03846154
+      25,
+      24.2,
+      11.72,
+      7.68,
+      2.28,
+      0.4,
+      1.76,
+      63.547000885009766,
+      0.04
      ],
      [
       "Joan Beringer",
@@ -7541,28 +7494,28 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      18,
-      28.277779,
-      28.722221,
-      3.8888888,
-      3.9444444,
-      0.7777778,
-      0.2777778,
-      50.67100143432617,
-      4.7777777
+      17,
+      28.17647,
+      29.058823,
+      3.9411764,
+      4.0588236,
+      0.8235294,
+      0.23529412,
+      50.87699890136719,
+      4.8235292
      ],
      [
       "Klay Thompson",
       "Heat",
-      30,
-      24.6,
-      13.833333,
+      29,
+      24.827587,
+      14.24138,
       2,
-      2.1333334,
-      0.53333336,
-      0.76666665,
-      41.124000549316406,
-      3.4666667
+      2.137931,
+      0.51724136,
+      0.79310346,
+      41.69200134277344,
+      3.586207
      ],
      [
       "Lauri Markkanen",
@@ -8303,9 +8256,9 @@ window.DATOS = {
       8.903226
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      8.857142
+      "Davion Mitchell",
+      "Heat",
+      8.896552
      ]
     ]
    },
@@ -8322,7 +8275,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.2333333
+      2.2413793
      ],
      [
       "Cooper Flagg",
@@ -8344,7 +8297,7 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.3
+      2.2413793
      ],
      [
       "Donovan Clingan",
@@ -8361,7 +8314,7 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      4.7777777
+      4.8235292
      ],
      [
       "Luka Doncic",

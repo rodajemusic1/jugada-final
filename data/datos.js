@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T15:45:12.736Z",
+ "actualizado": "2026-12-26T16:49:24.415Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T16:45:01.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La cara de Arbeloa tras el 0-3 que le deja en una situación límite en el Fulham",
+   "resumen": "El técnico español es viral tras esta secuencia en la que el cámara le enfocó tras recibir el tercer tanto del Brigthon.",
+   "enlace": "https://as.com/futbol/videos/la-cara-de-arbeloa-tras-el-0-3-que-le-deja-en-una-situacion-limite-en-el-fulham-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T16:38:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFHPCRWLC5BH3BS7EYR5I2R5IQ.png?auth=bae7f80c0902c01d6591c74a1effb1b28494802f784e64814fa753b1f0e246c2",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Braulio estrecha el cerco del extremo",
+   "resumen": "El director deportivo sondea los nombres de Ilias Akhomach y Dodi Lukébakio para reforzar el extremo.",
+   "enlace": "https://as.com/futbol/primera/braulio-estrecha-el-cerco-del-extremo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T16:08:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKMOC7ZTEJJJHA57H45KLKQG6U.jpg?auth=61f4d0f174f5b482b2c3ff0467c66adb9a194adaa9383d265cf01c8954479c1a",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Borja Iglesias, operación derbi",
+   "resumen": "El santiagués continúa tratándose de las molestias que padece en el sóleo izquierdo con la firme intención de jugar el próximo domingo contra el Deportivo",
+   "enlace": "https://as.com/futbol/primera/borja-iglesias-operacion-derbi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T15:39:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ISTHU2QXBP27BBVPUJM6GDXTE.jpg?auth=05558dd0b0e9dacd8300ba0224b03ce25f9d55d66f97b021406ac4edd2e1f19c",
+   "calor": 6.9
+  },
   {
    "deporte": "futbol",
    "titulo": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T15:06:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4JSRRZU4OFDZ3FYGAWYQ5LUP6I.jpeg?auth=780928b70e7fcf977c588a5491a00c35a23d7d39f21c6ae7716733c564bb901e",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -19,18 +59,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/fulham-brighton-en-directo-premier-league-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-26T14:41:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WNZUQHFPAZPDXJIZFX6ZZV2AQI.jpg?auth=c261c28c0f11a1713995209e42711104c2ef29bb3a87e6f25c71a8cab1c21e43",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Aston Villa vs Leeds, jornada 17 de Premier League",
-   "resumen": "Dos tantos en la primera mitad decantan el partido para los locales. Jackson y un sorprendente gol en propia.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-aston-villa-vs-leeds-jornada-17-de-premier-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T14:41:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2LIBNVQJK5L7ZLOXB37M7XUZAU.jpg?auth=293504fa820aff0161a911083bc6b17741cccc21efdcb49fc0301990f34640ed",
-   "calor": 7
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MJEGRNYYJ5NDNFJW23BZ44EMBA.jpg?auth=3183522e41cf25c11d174950f6811b6055c12c728f52ca5bd1ad6678503b5677",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -39,8 +69,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/tottenham-bournemouth-en-directo-premier-league-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-26T14:38:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M7KOAY5HBNPW3DYYGLTT2DT6GI.jpg?auth=ef0953878d433d125605c8e0e1a2bcd8bb71a1a7d2bb203927dd8f59bd127396",
-   "calor": 6.9
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6ROX2TUWV5JWBANCS6UJFN6A5Y.jpg?auth=f1b007b58d4fe52dd563592fdaa95369d6c5037941c0b3bd6432b7d4f5ec0dd0",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -50,17 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:33:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CN2XBH7E7JAULPR33USOYMSYZM.jpeg?auth=72a68604bebd29c236f9d5c8e10bce2ea29fa68be0caff79a23819917f9d774f",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T14:30:30.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -70,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:26:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWBPJQRSKRK6NIPME7F4BR5X6Q.jpg?auth=4187b797f6a037df6ee372678f425edc5afe73d4bace78ff044b78f2993f8066",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -80,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:19:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EU7GU6OCGNC67F4EZBV2F5CBQE.jpg?auth=1227978f5c9d608505132ea330e795bf07bb1deb17292f46ea22d8a992337c27",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -90,7 +110,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 8.7
+   "calor": 8.2
   },
   {
    "deporte": "futbol",
@@ -100,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:53:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2T5NPRYXNJR7ECYFELLUKTQ4A.jpg?auth=9a7756bd928c3a19b330093034e06abfabc201f98c045da66b606329e5f15a07",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -110,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:45:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SOFRIR2BDBDVLGP7UONRGPG5UA.png?auth=32e3350e6d549327c56df90afdff0f53fc42821140b1d153b7f9f438209345f4",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -130,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -140,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:07:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EVUB3GN4JEIPDB4YQ6RSGWZWE.jpg?auth=de92df666e3e1239589d131e5da3138ea9801a97966286b87d247fe8ee9de0c1",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -150,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T12:09:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3WQSOBUVBFBGJDMPRIXVCN4S4M.JPG?auth=4cd1735b4b6d7f68d80719d26923aba1aa321da528387100fe3b187fceecd374",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -160,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -170,27 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:30:06.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260823/1206925_083900_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Chile quiere pescar a Pellegrini en el río revuelto del Betis",
-   "resumen": "La Federación Chilena intensifica los contactos con el entorno del entrenador verdiblanco y consideran que la salida de Manu Fajardo puede facilitar la marcha de Pellegrini",
-   "enlace": "https://as.com/futbol/chile-quiere-pescar-a-pellegrini-en-el-rio-revuelto-del-betis-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T11:16:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6CSJQJVXXVKXJMPYWHSUOWBXRY.jpg?auth=7000cc998580b3c1083d15cf4f61e57715d7f25a38bfd21a866f349b337b3880",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así celebran la Navidad los deportistas y famosos",
-   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
-   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T11:14:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +200,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 12.8,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -211,7 +211,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T10:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 8.7,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -222,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 3.9
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 2.8
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",

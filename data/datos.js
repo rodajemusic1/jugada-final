@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T08:54:33.126Z",
+ "actualizado": "2026-12-26T09:49:40.689Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Valdemoro: “Iba al psicólogo a escondidas y llegaron a dudar en renovarme”",
+   "resumen": "Amaya Valdemoro habla, tras el estreno de su ‘Informe Plus’, sobre el lado menos amable del deporte, las inseguridades y los miedos: “Cuanto más arriba estás, más sola te sientes”.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/valdemoro-iba-al-psicologo-a-escondidas-y-llegaron-a-dudar-en-renovarme-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T09:24:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
+   "calor": 7.3
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Jokic se resiste a ser mundano",
@@ -10,7 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:12:33.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253267_080736_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +60,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 12.7,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -61,7 +71,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 8.6,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -72,7 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T02:26:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4IT4TL5XMVH5DKOADL7VZVXQFM.jpg?auth=c1f75356952ceb40505d6d3ad11c936eb9bdbb81085e532944e1876ff064c9e9&smart=true&width=1920&height=1080",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253258_071714_still.0000001.jpg",
-   "calor": 11.7,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -93,7 +103,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -103,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:30:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "futbol",
@@ -113,7 +123,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:37:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
-   "calor": 10.4,
+   "calor": 9.9,
    "medios": 3
   },
   {
@@ -124,7 +134,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T22:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 6.3,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -135,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253257_071605_still.0000001.jpg",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -145,7 +155,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 3
   },
   {
@@ -156,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260122/1129627_195721_still.0000001.jpg",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -166,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -334,17 +344,6 @@ window.DATOS = {
    "fecha": "2026-12-25T14:20:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Los Knicks y Towns intercambian regalos",
-   "resumen": "Llega la paz en uno de los asuntos más peliagudos de la temporada en la NBA: los Knicks, en plena crisis, amplían a un Towns que no se lleva el máximo posible.",
-   "enlace": "https://as.com/baloncesto/nba/los-knicks-y-towns-intercambian-regalos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T13:05:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",

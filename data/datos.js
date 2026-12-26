@@ -1,7 +1,29 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T02:57:15.967Z",
+ "actualizado": "2026-12-26T03:57:25.941Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "LeBron James guía a 76ers a victoria ante los Lakers en su regreso a Los Ángeles",
+   "resumen": "LeBron anotó 24 puntos y capturó 12 rebotes en su regreso a Los Ángeles, además de establecer un récord al disputar su 21er partido navideño, en el que condujo el viernes a los 76ers de Filadelfia a…",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-james-guia-76ers-victoria-lakers-regreso-angeles_935053.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-26T03:19:21.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
+   "calor": 15.2,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "LeBron y Bronny James protagonizan el primer duelo padre-hijo en la historia de la NBA",
+   "resumen": "Bronny saltó a la pista con el partido ya decidido, y aunque Nick Nurse había sentado a Lebron para que descansara, volvió a sacarlo al campo por unos instantes, lo que despertó el entusiasmo de la…",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-bronny-james-protagonizan-primer-duelo-padre-hijo-historia-nba_935052.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-26T03:11:46.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
+   "calor": 11.1,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Fue el máximo goleador del fútbol argentino en 2026 y sería vendido a uno de los equipos de Lionel Messi",
@@ -10,7 +32,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T02:26:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4IT4TL5XMVH5DKOADL7VZVXQFM.jpg?auth=c1f75356952ceb40505d6d3ad11c936eb9bdbb81085e532944e1876ff064c9e9&smart=true&width=1920&height=1080",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -21,7 +43,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUUBRX5UVNMIVHM7Y3KKUR4YNE.jpg?auth=51d79d100fc57c1fabb5b9f75aa009a01654e5bf1fc20c270465e65787c0616f",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 3
   },
   {
@@ -32,7 +54,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -42,7 +64,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:30:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -52,8 +74,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:37:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "\"Uno ni siquiera sueña con algo así\": LeBron sobre enfrentar a hijo",
+   "resumen": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA , cuando ambos coincidieron brevemente en la pista en el último…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo/3758779",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-25T22:35:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
+   "calor": 8.8,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -63,7 +96,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMJZWAOMUVOXPBVIS32QH2F3OE.jpg?auth=f8cb1e173b949cd6c8c76c44fe32da591666c7abbca21af13eec8a37ce3daa69",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -73,7 +106,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 3
   },
   {
@@ -84,7 +117,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNWWAEYKYFDKDNKEQIY5YT2SSA.jpg?auth=d7cf357d434cc7fd17e01635590a38ad776e8c15637963043be5e09a1f0fca08",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -94,7 +127,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -104,7 +137,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T21:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -115,7 +148,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -126,7 +159,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -136,7 +169,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -146,7 +179,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:06:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKTKDF7J7REC5LAPYL7OSD7KUU.jpg?auth=352ddbcb0d54d71600b8ec699fdc29cb1d60ded62c7f2e8593670db91e23d323",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -156,7 +189,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/a9ae7528d760d97f8283f592bd4c89b20417d25ew-f755b4c1-focus-0-0-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.4,
    "medios": 2
   },
   {
@@ -167,7 +200,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona-26d9a4ff-focus-0-0-400-300.jpg",
-   "calor": 11.8,
+   "calor": 11.3,
    "medios": 3
   },
   {
@@ -178,7 +211,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -188,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T19:17:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -198,7 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T18:22:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUM4MXLM45DJTIXK2M6NYZSKZE.JPG?auth=e5a1306ac021b58eaeb6b07d5b73c346fe0a5d9122aec85c23ae562dbf23f9e0",
-   "calor": 7.2,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -209,7 +242,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T18:05:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -219,7 +252,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -229,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:54:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
-   "calor": 7,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -240,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T17:39:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -250,7 +283,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T16:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york-d1476b0c-focus-0-0-400-300.jpg",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 3
   },
   {
@@ -327,17 +360,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "NBA: LeBron vuelve a casa por Navidad, con Doncic en duda",
-   "resumen": "LeBron James regresará este viernes a Los Ángeles por primera vez como rival después de salir de los Lakers , con la camiseta de los Philadelphia 76ers y varios récords a su alcance, en el partido…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/24/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda/3758317",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T23:59:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-min0.07-0.51-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Cédric Doumbé noquea a Jake Paul en el sexto asalto y sacude su carrera en el boxeo",
    "resumen": "El peleador de deportes de contacto venció a Paul, quien prometió retirarse si perdía esta noche en Dubai.",
@@ -346,28 +368,6 @@ window.DATOS = {
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "LeBron regresa a Los Ángeles para enfrentar a su hijo Bronny en el partido de navidad",
-   "resumen": "Sixers versus Lakers ocuparan el tercer choque de la jornada de 5 que tendrá la NBA en los afamados duelos del Día de Navidad",
-   "enlace": "https://listindiario.com/el-deporte/20261224/lebron-regresa-angeles-enfrentar-hijo-bronny-partido-navidad_934960.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T22:41:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d9f13dc304.r_d.371-173-0.jpeg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Karl-Anthony Towns y los Knicks llegan a acuerdo de extensión",
-   "resumen": "Los New York Knicks han llegado a un acuerdo para una extensión de contrato por cuatro años y 220 millones de dólares con el seis veces All-Star Karl-Anthony Towns , según le informó su agente a Shams…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/24/nba-karl-anthony-towns-y-los-knicks-llegan-a-acuerdo-de-extension/3758319",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T21:02:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.54-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -552,6 +552,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401909100",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-26T01:00Z",
+   "titulo": "Shai Gilgeous-Alexander anota 38 y los Thunder vencen a los Timberwolves",
+   "entradilla": "Los Thunder derrotaron 114-107 a los Timberwolves el viernes 25 de diciembre en el Target Center.",
+   "parrafos": [
+    "Por los Thunder, Shai Gilgeous-Alexander fue el máximo anotador con 38 puntos y Aday Mara capturó 10 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Thunder lo ganaron 28-22.",
+    "En los Timberwolves, Jaden McDaniels fue el máximo anotador con 22 puntos y Rudy Gobert capturó 13 rebotes.",
+    "Los Thunder quedan con récord de 17-14; los Timberwolves, con 21-11."
+   ],
+   "marcador": {
+    "visita": "Thunder",
+    "vc": 114,
+    "local": "Timberwolves",
+    "lc": 107
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Thunder",
+      26,
+      26,
+      28,
+      34,
+      114
+     ],
+     [
+      "Timberwolves",
+      35,
+      21,
+      22,
+      29,
+      107
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401909099",
    "tipo": "cronica",
@@ -4283,13 +4333,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-26T03:30Z",
+   "local": "Warriors",
+   "visita": "Nuggets",
+   "lc": 11,
+   "vc": 8,
+   "vivo": true,
+   "estado": "5:54 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-26T01:00Z",
    "local": "Timberwolves",
    "visita": "Thunder",
-   "lc": 78,
-   "vc": 80,
-   "vivo": true,
-   "estado": "11:58 - 4th"
+   "lc": 107,
+   "vc": 114,
+   "estado": "Final",
+   "cid": "c-nba-401909100"
   },
   {
    "deporte": "baloncesto",
@@ -4356,16 +4417,6 @@ window.DATOS = {
    "vc": 7,
    "estado": "Final",
    "cid": "c-lidom-851485"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-26T03:30Z",
-   "local": "Warriors",
-   "visita": "Nuggets",
-   "lc": null,
-   "vc": null,
-   "estado": "11:30 p. m."
   }
  ],
  "posiciones": {
@@ -4769,9 +4820,9 @@ window.DATOS = {
       [
        "Minnesota Timberwolves",
        21,
-       10,
-       ".677",
-       "5"
+       11,
+       ".656",
+       "5.5"
       ],
       [
        "Memphis Grizzlies",
@@ -4803,10 +4854,10 @@ window.DATOS = {
       ],
       [
        "Oklahoma City Thunder",
-       16,
+       17,
        14,
-       ".533",
-       "9.5"
+       ".548",
+       "9"
       ],
       [
        "Golden State Warriors",

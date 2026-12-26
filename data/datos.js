@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-25T23:44:27.250Z",
+ "actualizado": "2026-12-26T01:16:57.107Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "Cuba despide a Pedro Chávez, una de las grandes figuras de su béisbol",
+   "resumen": "Chávez, nacido el 7 de junio de 1936 en La Salud, un pueblo del municipio Quivicán, de la provincia Mayabeque (oeste), debutó en 1962 en la primera Serie Nacional de Béisbol.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261225/cuba-despide-pedro-chavez-grandes-figuras-beisbol_935042.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-26T00:39:42.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "Así celebran la Navidad los deportistas y famosos",
@@ -10,50 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:30:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Navidad 2026: así la estejaron los jugadores",
-   "resumen": "Los futbolistas argentinos comparten sus mensajes para las Fiestas.",
-   "enlace": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17674609/navidad-2026-los-festejos-messi-jugadores-seleccion-argentina-futbol-argentino",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T22:39:45.000Z",
-   "imagen": null,
-   "calor": 9.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Colombia clasificó al Mundial femenino 2027",
-   "resumen": "Invicta y con una remontada inolvidable en Asunción, la Selección dirigida por Ángelo Marsiglia ganó la primera edición de la Liga de Naciones Femenina.",
-   "enlace": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17670640/colombia-clasifico-al-mundial-femenino-2027-con-titulo-continental-incluido",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T22:39:45.000Z",
-   "imagen": null,
-   "calor": 5.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul es víctima de los memes tras nocaut",
-   "resumen": "Los memes inundaron las redes sociales tras la segunda derrota consecutiva por nocaut de Jake Paul, esta vez ante Doumbé",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674785/jake-paul-memes-nocaut-cedric-doumbe",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T22:39:45.000Z",
-   "imagen": null,
-   "calor": 9.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid felicita a CR7 por ganar Supercopa",
-   "resumen": "El Real Madrid le dio el \"enhorabuena\" a su leyenda tras la conquista de un nuevo título con el Al Nassr en Arabia Saudita.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17674144/real-madrid-felicitacion-cristiano-ronaldo-al-nassr-supercopa-arabia-saudita",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T22:39:45.000Z",
-   "imagen": null,
-   "calor": 17.5,
-   "medios": 4
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -63,8 +30,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:37:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
-   "calor": 18.9,
-   "medios": 4
+   "calor": 14.2,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -74,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMJZWAOMUVOXPBVIS32QH2F3OE.jpg?auth=f8cb1e173b949cd6c8c76c44fe32da591666c7abbca21af13eec8a37ce3daa69",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -84,7 +51,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 14.7,
+   "calor": 13.9,
    "medios": 3
   },
   {
@@ -95,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNWWAEYKYFDKDNKEQIY5YT2SSA.jpg?auth=d7cf357d434cc7fd17e01635590a38ad776e8c15637963043be5e09a1f0fca08",
-   "calor": 6.5
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -105,17 +72,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 6.4
+   "calor": 5.6
   },
   {
-   "deporte": "futbol",
-   "titulo": "'La Maga' Ovalle, a una firma de ser jugadora del América",
-   "resumen": "Por ahora el equipo se encuentra gozando de unos días de vacaciones luego de haber conseguido el bicampeonato de la Liga MX Femenil.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17675575/jacqueline-ovalle-a-una-firma-ser-nueva-jugadora-america",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T21:10:02.000Z",
-   "imagen": null,
-   "calor": 4.7
+   "deporte": "baloncesto",
+   "titulo": "LeBron James y su hijo Bronny James en la NBA",
+   "resumen": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA , cuando ambos coincidieron brevemente en la pista en el último…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/lebron-james-y-su-hijo-bronny-james-en-la-nba/3758751",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-25T21:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.4-400-300.png",
+   "calor": 9.4,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -125,8 +93,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 14,
-   "medios": 3
+   "calor": 9.3,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -136,8 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 10,
-   "medios": 2
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -147,29 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Premier League recupera Boxing Day: ¿Cómo llegan los equipos?",
-   "resumen": "El futbol inglés no descansa y tendrá partidos casi diario hasta Año Nuevo, iniciando con el tradicional Boxing Day.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17675525/premier-league-boxing-day-regresa-manchester-united-arsenal",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T20:09:21.000Z",
-   "imagen": null,
-   "calor": 8.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los 10 récords que puede romper el Barcelona de Flick, Raphinha y Lamine en 2027",
-   "resumen": "El ritmo de puntaje y goleador del equipo azulgrana hace que algunos registros históricos se vean amenazados.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17675428/barcelona-hansi-flick-lamine-yamal-raphinha-records-2027",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T20:08:58.000Z",
-   "imagen": null,
-   "calor": 8.2,
-   "medios": 2
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -179,29 +124,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:06:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKTKDF7J7REC5LAPYL7OSD7KUU.jpg?auth=352ddbcb0d54d71600b8ec699fdc29cb1d60ded62c7f2e8593670db91e23d323",
-   "calor": 5.7
+   "calor": 4.9
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul descubrió sus límites en el boxeo y apunta a volver a YouTube",
-   "resumen": "Tras los nocauts que sufrió ante Anthony Joshua y Cédric Doumbé, Jake Paul podría volver al ring contra el youtuber KSI.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17675470/jake-paul-limites-boxeo-regreso-youtube",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T19:58:43.000Z",
-   "imagen": null,
-   "calor": 8.1,
+   "deporte": "futbol",
+   "titulo": "LEGO lanzará un set propio inspirado en Lamine Yamal",
+   "resumen": "El grupo danés LEGO anunció el lanzamiento de un nuevo set inspirado en el delantero español del Barcelona Lamine Yamal dentro de su edición \" Fenómenos del Fútbol \", en la que ya figuran destacados…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/25/lego-lanzara-un-set-propio-inspirado-en-lamine-yamal/3758737",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-25T19:49:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/25/a9ae7528d760d97f8283f592bd4c89b20417d25ew-f755b4c1-focus-0-0-400-300.jpg",
+   "calor": 8.8,
    "medios": 2
   },
   {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul cae inconsciente tras brutal nocaut de Cédric Doumbé",
-   "resumen": "El francés conectó un zurdazo limpio a la mandíbula de Jake Paul a un segundo de que terminara el sexto asalto en Dubái",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17674776/jake-paul-nocaut-cedric-doumbe-dubai",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T19:58:43.000Z",
-   "imagen": null,
-   "calor": 8.1,
-   "medios": 2
+   "deporte": "futbol",
+   "titulo": "Un Barça de récord amenaza al Real Madrid con otro año sin corona",
+   "resumen": "La marcha imparable del Barcelona ( 23 triunfos en 25 partidos esta temporada) está resucitando todos los fantasmas del Real Madrid , principalmente el de una supuesta persecución arbitral , que…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona/3758734",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-25T19:39:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona-26d9a4ff-focus-0-0-400-300.jpg",
+   "calor": 12.7,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -211,7 +156,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 7.3
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -221,18 +166,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T19:17:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDD5HVKXXJEL7KCJKLREE34GWY.JPG?auth=7c231410a61cdc80b7ba9974acd634dbc2f2990e74b162984cd885759466a5d1",
-   "calor": 5.3
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
-   "titulo": "NFL: Los mejores jugadores en 107 habilidades diferentes",
-   "resumen": "Elegimos a los mejores jugadores de la liga en 107 áreas específicas de todas las posiciones: desde quarterbacks hasta pateadores.",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17672991/nfl-mejores-jugadores-107-habilidades-donde-se-ubican",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-25T19:01:23.000Z",
-   "imagen": null,
-   "calor": 7.6,
+   "titulo": "Las imágenes más divertidas de la Copa Nadal 2026",
+   "resumen": "Más de 400 nadadores participaron en la 117ª Edición de la Copa Nadal, tradicional prueba de 200 metros en aguas abiertas que desde 1907 tiene lugar en el puerto de Barcelona el día de Navidad.",
+   "enlace": "https://as.com/masdeporte/fotorrelato/las-imagenes-mas-divertidas-de-la-copa-nadal-2026-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T18:22:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MUM4MXLM45DJTIXK2M6NYZSKZE.JPG?auth=e5a1306ac021b58eaeb6b07d5b73c346fe0a5d9122aec85c23ae562dbf23f9e0",
+   "calor": 8,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las fotos del festejo navideño de Lionel Messi, Antonella Roccuzzo y sus tres hijos: el detalle en la decoración",
+   "resumen": "El futbolista rosarino celebró en su ciudad natal como todos los años",
+   "enlace": "https://www.infobae.com/deportes/2026/12/25/las-fotos-del-festejo-navideno-de-lionel-messi-antonella-roccuzzo-y-sus-tres-hijos-el-detalle-en-la-decoracion/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-25T18:05:06.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/BP3AS5PQRJEQPKDF3OXEBKBOVQ.jpg?auth=401c394ea356b2765dfaa84bdb2c375cfbd908e9d1e58c4ec2cecf86c6d75033&smart=true&width=1920&height=1080",
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -242,7 +197,38 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
-   "calor": 6.6
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las imágenes de Lamine Yamal en el combate de Dubái",
+   "resumen": "El delantero del FC Barcelona disfrutó con su pareja Inés García del combate de boxeo entre Jake Paul y Cédric Doumbé en el Coca-Cola Arena de Dubái, Emiratos Árabes Unidos.",
+   "enlace": "https://as.com/futbol/fotorrelato/las-imagenes-de-lamine-yamal-en-el-combate-de-dubai-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T17:54:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
+   "calor": 7.8,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El cambio de look de Vincius Junior que ya es viral en redes",
+   "resumen": "El brasileño, que está aprovechando sus días de vacaciones, ha decidido cambiarse de nuevo el look. Vuelve a un peinado del pasado.",
+   "enlace": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T17:39:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
+   "calor": 3.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Manchester United: retrato de una crisis anunciada",
+   "resumen": "El Manchester United pasará la Navidad como colista de la Premier por primera vez en 90 años. La crisis deportiva, institucional y financiera amenaza al gigante inglés.",
+   "enlace": "https://as.com/futbol/internacional/manchester-united-retrato-de-una-crisis-anunciada-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-25T16:54:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UOLYISJKTJJIXCUI275BBERK54.jpg?auth=b09633aaccfa5e63d64a5de6167667ebf59ef5633a5c7e28d8c6e6bfbbdd4c90",
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +238,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T16:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york-d1476b0c-focus-0-0-400-300.jpg",
-   "calor": 11.8,
+   "calor": 11.1,
    "medios": 3
   },
   {
@@ -263,7 +249,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T15:02:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5SEFNHQ2QNAMBHLP7RHOOQFDXA.png?auth=c377b38e5190ac0575ba1a8ba99888cbd049c2332f712af6af681520a0c2ede2",
-   "calor": 3.1
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +259,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T14:20:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DOVTN7QLSVCB5ISTM64ZGG2PS4.jpg?auth=e7793a8b85dc79afe85f990941567a0ed7cb154d513289a2085c490da160e10f",
-   "calor": 2.8
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -283,7 +269,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T13:05:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/57WRX25DV5J2JFW3PCWASQ2BXQ.jpg?auth=17f344caf85de07a96e0fcf550236413348c0b33825966bdb2f6384c83ff6b6f",
-   "calor": 6.2,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -315,8 +301,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -348,8 +333,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -401,7 +385,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:14:53.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d6ea564164.jpeg",
-   "calor": 5.5,
+   "calor": -0.5,
    "medios": 2
   },
   {
@@ -412,7 +396,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T18:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo-80e0151f-focus-0-0-400-300.jpg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -422,27 +406,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T18:29:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GR3KHXGP25CEPDIBNAZOFM5OSY.png?auth=5323d6b32c75de4160a6befa8f634b4f6fdba7f29e04d370a6cbe644998d67a9&smart=true&width=1170&height=658",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Euroliga firma el mayor contrato comercial de la historia en Grecia",
-   "resumen": "La Euroliga anunció este jueves que adjudicó a SKAI los derechos audiovisuales de sus competiciones en Grecia de 2028 a 2033 , el \"mayor contrato comercial de la historia de Euroleague Basketball\"…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/24/euroliga-firma-el-mayor-contrato-comercial-de-la-historia-en-grecia/3758219",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T18:13:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-min0.05-0.62-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lo bueno, lo malo y lo feo de MLB y el béisbol en 2026",
-   "resumen": "Con el cierre del año, hacemos un repaso por los hechos más relevantes que marcaron la temporada de Grandes Ligas y el béisbol en general.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17674263/mlb-beisbol-lo-bueno-lo-malo-y-lo-feo-del-2026",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-24T17:43:30.000Z",
-   "imagen": null,
-   "calor": -6
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -552,8 +516,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": 3.5,
-   "medios": 3
+   "calor": -0.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -564,16 +528,6 @@ window.DATOS = {
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
    "calor": -2.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Libra por libra: Haney da un golpe de autoridad y Foster desplaza a Canelo",
-   "resumen": "David Benavidez y Devin Haney refuerzan sus argumentos, mientras que O'Shaquie Foster se gana un lugar. Aquí están las clasificaciones más recientes de ESPN de los mejores boxeadores libra por libra.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/2540528/boxeo-ranking-libra-por-libra-canelo-alvarez",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-23T19:22:01.000Z",
-   "imagen": null,
-   "calor": -6
   },
   {
    "deporte": "boxeo",
@@ -597,6 +551,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401909099",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-25T22:00Z",
+   "titulo": "Los 76ers arrollan 126-104 a los Lakers",
+   "entradilla": "Los 76ers derrotaron 126-104 a los Lakers el viernes 25 de diciembre en el crypto.com Arena.",
+   "parrafos": [
+    "Por los 76ers, Tyrese Maxey fue el máximo anotador con 29 puntos y LeBron James capturó 12 rebotes.",
+    "El segundo cuarto marcó la diferencia: los 76ers lo ganaron 37-22.",
+    "En los Lakers, Austin Reaves fue el máximo anotador con 25 puntos y Walker Kessler capturó 15 rebotes.",
+    "Los 76ers quedan con récord de 20-11; los Lakers, con 23-8."
+   ],
+   "marcador": {
+    "visita": "76ers",
+    "vc": 126,
+    "local": "Lakers",
+    "lc": 104
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "76ers",
+      26,
+      37,
+      32,
+      31,
+      126
+     ],
+     [
+      "Lakers",
+      39,
+      22,
+      27,
+      16,
+      104
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401909098",
    "tipo": "cronica",
@@ -4272,519 +4276,30 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910134",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T01:00Z",
-   "titulo": "Giannis Antetokounmpo anota 30 y los Heat vencen a los Clippers",
-   "entradilla": "Los Heat derrotaron 117-106 a los Clippers el viernes 18 de diciembre en el Kaseya Center.",
-   "parrafos": [
-    "Por los Heat, Giannis Antetokounmpo fue el máximo anotador con 30 puntos y 14 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Heat lo ganaron 36-23.",
-    "En los Clippers, Keaton Wagler fue el máximo anotador con 20 puntos, Yanic Konan Niederhauser capturó 7 rebotes y Darius Garland repartió 7 asistencias.",
-    "Los Heat quedan con récord de 18-9; los Clippers, con 5-21."
-   ],
-   "marcador": {
-    "visita": "Clippers",
-    "vc": 106,
-    "local": "Heat",
-    "lc": 117
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Clippers",
-      33,
-      20,
-      23,
-      30,
-      106
-     ],
-     [
-      "Heat",
-      30,
-      28,
-      36,
-      23,
-      117
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910140",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T01:00Z",
-   "titulo": "Los Rockets arrollan 131-104 a los Grizzlies",
-   "entradilla": "Los Rockets derrotaron 131-104 a los Grizzlies el viernes 18 de diciembre en el FedExForum.",
-   "parrafos": [
-    "Por los Rockets, Alperen Sengun fue el máximo anotador con 25 puntos y Tari Eason capturó 7 rebotes.",
-    "El primer cuarto marcó la diferencia: los Rockets lo ganaron 35-19.",
-    "En los Grizzlies, Cam Spencer fue el máximo anotador con 25 puntos, Zach Edey capturó 6 rebotes y Javon Small repartió 5 asistencias.",
-    "Los Rockets quedan con récord de 21-7; los Grizzlies, con 19-10."
-   ],
-   "marcador": {
-    "visita": "Rockets",
-    "vc": 131,
-    "local": "Grizzlies",
-    "lc": 104
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Rockets",
-      35,
-      32,
-      36,
-      28,
-      131
-     ],
-     [
-      "Grizzlies",
-      19,
-      30,
-      27,
-      28,
-      104
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910141",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T01:00Z",
-   "titulo": "Devin Booker anota 34 y los Suns vencen a los Bucks",
-   "entradilla": "Los Suns derrotaron 119-113 a los Bucks el viernes 18 de diciembre en el Fiserv Forum.",
-   "parrafos": [
-    "Por los Suns, Devin Booker fue el máximo anotador con 34 puntos y Khaman Maluach capturó 12 rebotes.",
-    "El segundo cuarto marcó la diferencia: los Suns lo ganaron 36-21.",
-    "En los Bucks, Kel'el Ware fue el máximo anotador con 27 puntos y 8 rebotes y Ryan Rollins repartió 7 asistencias.",
-    "Los Suns quedan con récord de 13-14; los Bucks, con 5-24."
-   ],
-   "marcador": {
-    "visita": "Suns",
-    "vc": 119,
-    "local": "Bucks",
-    "lc": 113
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Suns",
-      24,
-      36,
-      29,
-      30,
-      119
-     ],
-     [
-      "Bucks",
-      24,
-      21,
-      32,
-      36,
-      113
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910142",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T01:00Z",
-   "titulo": "Luka Doncic anota 42 y los Lakers vencen a los Timberwolves",
-   "entradilla": "Los Lakers derrotaron 131-116 a los Timberwolves el viernes 18 de diciembre en el Target Center.",
-   "parrafos": [
-    "Por los Lakers, Luka Doncic fue el máximo anotador con 42 puntos y 8 rebotes.",
-    "El segundo cuarto marcó la diferencia: los Lakers lo ganaron 36-26.",
-    "En los Timberwolves, LaMelo Ball fue el máximo anotador con 28 puntos y Rudy Gobert capturó 10 rebotes.",
-    "Los Lakers quedan con récord de 21-6; los Timberwolves, con 20-9."
-   ],
-   "marcador": {
-    "visita": "Lakers",
-    "vc": 131,
-    "local": "Timberwolves",
-    "lc": 116
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Lakers",
-      30,
-      36,
-      33,
-      32,
-      131
-     ],
-     [
-      "Timberwolves",
-      34,
-      26,
-      34,
-      22,
-      116
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910143",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T01:00Z",
-   "titulo": "Los Kings vencen 123-112 a los Pelicans",
-   "entradilla": "Los Kings derrotaron 123-112 a los Pelicans el viernes 18 de diciembre en el Smoothie King Center.",
-   "parrafos": [
-    "Por los Kings, Zach LaVine fue el máximo anotador con 24 puntos, Domantas Sabonis capturó 19 rebotes y Darius Acuff Jr. repartió 11 asistencias.",
-    "El primer cuarto marcó la diferencia: los Kings lo ganaron 31-24.",
-    "En los Pelicans, Michael Porter Jr. fue el máximo anotador con 24 puntos y Jeremiah Fears capturó 7 rebotes.",
-    "Los Kings quedan con récord de 4-22; los Pelicans, con 8-21."
-   ],
-   "marcador": {
-    "visita": "Kings",
-    "vc": 123,
-    "local": "Pelicans",
-    "lc": 112
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Kings",
-      31,
-      28,
-      30,
-      34,
-      123
-     ],
-     [
-      "Pelicans",
-      24,
-      33,
-      26,
-      29,
-      112
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910144",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T01:00Z",
-   "titulo": "Los Bulls remontan en el último cuarto y superan 111-107 a los Spurs",
-   "entradilla": "Los Bulls derrotaron 111-107 a los Spurs el viernes 18 de diciembre en el Frost Bank Center.",
-   "parrafos": [
-    "Por los Bulls, Norman Powell fue el máximo anotador con 24 puntos y Josh Giddey capturó 10 rebotes.",
-    "El último cuarto marcó la diferencia: los Bulls lo ganaron 36-26. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
-    "En los Spurs, Victor Wembanyama fue el máximo anotador con 28 puntos y 13 rebotes y Stephon Castle repartió 10 asistencias.",
-    "Los Bulls quedan con récord de 12-15; los Spurs, con 23-6."
-   ],
-   "marcador": {
-    "visita": "Bulls",
-    "vc": 111,
-    "local": "Spurs",
-    "lc": 107
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Bulls",
-      22,
-      24,
-      29,
-      36,
-      111
-     ],
-     [
-      "Spurs",
-      20,
-      30,
-      31,
-      26,
-      107
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910136",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T00:30Z",
-   "titulo": "Jayson Tatum anota 35 y los Celtics vencen a los Jazz",
-   "entradilla": "Los Celtics derrotaron 144-129 a los Jazz el viernes 18 de diciembre en el TD Garden.",
-   "parrafos": [
-    "Por los Celtics, Jayson Tatum fue el máximo anotador con 35 puntos y Mitchell Robinson capturó 7 rebotes.",
-    "El segundo cuarto marcó la diferencia: los Celtics lo ganaron 42-28.",
-    "En los Jazz, Brice Sensabaugh fue el máximo anotador con 20 puntos y Jusuf Nurkic capturó 12 rebotes.",
-    "Los Celtics quedan con récord de 20-8; los Jazz, con 7-22."
-   ],
-   "marcador": {
-    "visita": "Jazz",
-    "vc": 129,
-    "local": "Celtics",
-    "lc": 144
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Jazz",
-      23,
-      28,
-      34,
-      44,
-      129
-     ],
-     [
-      "Celtics",
-      29,
-      42,
-      44,
-      29,
-      144
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910137",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T00:30Z",
-   "titulo": "Jalen Suggs anota 45 y los Magic vencen a los Nets",
-   "entradilla": "Los Magic derrotaron 101-97 a los Nets el viernes 18 de diciembre en el Barclays Center.",
-   "parrafos": [
-    "Por los Magic, Jalen Suggs fue el máximo anotador con 45 puntos y Goga Bitadze capturó 12 rebotes.",
-    "El segundo cuarto marcó la diferencia: los Magic lo ganaron 35-29.",
-    "En los Nets, Julius Randle fue el máximo anotador con 24 puntos, Day'Ron Sharpe capturó 13 rebotes y Mikel Brown Jr. repartió 4 asistencias.",
-    "Los Magic quedan con récord de 14-12; los Nets, con 9-18."
-   ],
-   "marcador": {
-    "visita": "Magic",
-    "vc": 101,
-    "local": "Nets",
-    "lc": 97
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Magic",
-      18,
-      35,
-      22,
-      26,
-      101
-     ],
-     [
-      "Nets",
-      27,
-      29,
-      17,
-      24,
-      97
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910138",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T00:30Z",
-   "titulo": "Los Pistons se imponen 118-109 ante los Cavaliers",
-   "entradilla": "Los Pistons derrotaron 118-109 a los Cavaliers el viernes 18 de diciembre en el Little Caesars Arena.",
-   "parrafos": [
-    "Por los Pistons, Ausar Thompson fue el máximo anotador con 18 puntos y 13 rebotes y Kevin Huerter repartió 6 asistencias.",
-    "El primer cuarto marcó la diferencia: los Pistons lo ganaron 33-26.",
-    "En los Cavaliers, Donovan Mitchell fue el máximo anotador con 26 puntos y James Harden capturó 7 rebotes.",
-    "Los Pistons quedan con récord de 16-11; los Cavaliers, con 11-17."
-   ],
-   "marcador": {
-    "visita": "Cavaliers",
-    "vc": 109,
-    "local": "Pistons",
-    "lc": 118
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Cavaliers",
-      26,
-      27,
-      27,
-      29,
-      109
-     ],
-     [
-      "Pistons",
-      33,
-      27,
-      30,
-      28,
-      118
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910133",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-19T00:00Z",
-   "titulo": "Los Hornets superan 121-109 a los Thunder",
-   "entradilla": "Los Hornets derrotaron 121-109 a los Thunder el viernes 18 de diciembre en el Spectrum Center.",
-   "parrafos": [
-    "Por los Hornets, Grayson Allen fue el máximo anotador con 28 puntos, Ryan Kalkbrenner capturó 13 rebotes y Naz Reid repartió 6 asistencias.",
-    "El tercer cuarto marcó la diferencia: los Hornets lo ganaron 38-29.",
-    "En los Thunder, Jared McCain fue el máximo anotador con 23 puntos y Isaiah Hartenstein capturó 5 rebotes.",
-    "Los Hornets quedan con récord de 9-17; los Thunder, con 14-13."
-   ],
-   "marcador": {
-    "visita": "Thunder",
-    "vc": 109,
-    "local": "Hornets",
-    "lc": 121
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Thunder",
-      31,
-      26,
-      29,
-      23,
-      109
-     ],
-     [
-      "Hornets",
-      25,
-      33,
-      38,
-      25,
-      121
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-26T01:00Z",
+   "local": "Timberwolves",
+   "visita": "Thunder",
+   "lc": 10,
+   "vc": 9,
+   "vivo": true,
+   "estado": "8:31 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-25T22:00Z",
    "local": "Lakers",
    "visita": "76ers",
-   "lc": 70,
-   "vc": 68,
-   "vivo": true,
-   "estado": "8:49 - 3rd"
+   "lc": 104,
+   "vc": 126,
+   "estado": "Final",
+   "cid": "c-nba-401909099"
   },
   {
    "deporte": "baloncesto",
@@ -4840,16 +4355,6 @@ window.DATOS = {
    "vc": 7,
    "estado": "Final",
    "cid": "c-lidom-851485"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-26T01:00Z",
-   "local": "Timberwolves",
-   "visita": "Thunder",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -5137,18 +4642,18 @@ window.DATOS = {
        "-"
       ],
       [
-       "Miami Heat",
+       "Philadelphia 76ers",
        20,
        11,
        ".645",
        "3"
       ],
       [
-       "Philadelphia 76ers",
-       19,
+       "Miami Heat",
+       20,
        11,
-       ".633",
-       "3.5"
+       ".645",
+       "3"
       ],
       [
        "Atlanta Hawks",
@@ -5249,9 +4754,9 @@ window.DATOS = {
       [
        "Los Angeles Lakers",
        23,
-       7,
-       ".767",
-       "2.5"
+       8,
+       ".742",
+       "3"
       ],
       [
        "Houston Rockets",

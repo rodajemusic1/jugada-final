@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T14:47:50.862Z",
+ "actualizado": "2026-12-26T15:45:12.736Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Asencio: “¿Endrick? Si Mourinho te pide que te quedes, no puedes hacer oídos sordos”",
+   "resumen": "El central del Real Madrid aseguró que “Vini va a volver” y admitió que la nueva fractura en la tibia ha sido “un golpe anímico muy fuerte”.",
+   "enlace": "https://as.com/futbol/primera/asencio-endrick-si-mourinho-te-pide-que-te-quedes-no-puedes-hacer-oidos-sordos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T15:06:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4JSRRZU4OFDZ3FYGAWYQ5LUP6I.jpeg?auth=780928b70e7fcf977c588a5491a00c35a23d7d39f21c6ae7716733c564bb901e",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fulham - Brighton, en directo: Premier League, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/fulham-brighton-en-directo-premier-league-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T14:41:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WNZUQHFPAZPDXJIZFX6ZZV2AQI.jpg?auth=c261c28c0f11a1713995209e42711104c2ef29bb3a87e6f25c71a8cab1c21e43",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Resumen y goles del Aston Villa vs Leeds, jornada 17 de Premier League",
@@ -10,7 +30,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:41:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2LIBNVQJK5L7ZLOXB37M7XUZAU.jpg?auth=293504fa820aff0161a911083bc6b17741cccc21efdcb49fc0301990f34640ed",
-   "calor": 7.4
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tottenham - Bournemouth, en directo: Premier League, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/tottenham-bournemouth-en-directo-premier-league-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T14:38:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M7KOAY5HBNPW3DYYGLTT2DT6GI.jpg?auth=ef0953878d433d125605c8e0e1a2bcd8bb71a1a7d2bb203927dd8f59bd127396",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rolfö: “Pasé de sufrir un aborto a jugar una final de la Champions y ganarla”",
+   "resumen": "La futbolista sueca confiesa que sufrió dos abortos durante su etapa en el Barça y que incluso llegó a fingir lesiones para poder recuperarse emocionalmente de lo sucedido.",
+   "enlace": "https://as.com/futbol/femenino/rolfo-pase-de-sufrir-un-aborto-espontaneo-a-jugar-una-final-de-la-champions-y-ganarla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T14:33:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CN2XBH7E7JAULPR33USOYMSYZM.jpeg?auth=72a68604bebd29c236f9d5c8e10bce2ea29fa68be0caff79a23819917f9d774f",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:30:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:26:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWBPJQRSKRK6NIPME7F4BR5X6Q.jpg?auth=4187b797f6a037df6ee372678f425edc5afe73d4bace78ff044b78f2993f8066",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T14:19:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EU7GU6OCGNC67F4EZBV2F5CBQE.jpg?auth=1227978f5c9d608505132ea330e795bf07bb1deb17292f46ea22d8a992337c27",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "beisbol",
@@ -50,7 +90,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 9.2
+   "calor": 8.7
   },
   {
    "deporte": "futbol",
@@ -60,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:53:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2T5NPRYXNJR7ECYFELLUKTQ4A.jpg?auth=9a7756bd928c3a19b330093034e06abfabc201f98c045da66b606329e5f15a07",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -70,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:45:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SOFRIR2BDBDVLGP7UONRGPG5UA.png?auth=32e3350e6d549327c56df90afdff0f53fc42821140b1d153b7f9f438209345f4",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -100,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:07:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EVUB3GN4JEIPDB4YQ6RSGWZWE.jpg?auth=de92df666e3e1239589d131e5da3138ea9801a97966286b87d247fe8ee9de0c1",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -110,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T12:09:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3WQSOBUVBFBGJDMPRIXVCN4S4M.JPG?auth=4cd1735b4b6d7f68d80719d26923aba1aa321da528387100fe3b187fceecd374",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -130,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:30:06.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260823/1206925_083900_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -140,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:16:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6CSJQJVXXVKXJMPYWHSUOWBXRY.jpg?auth=7000cc998580b3c1083d15cf4f61e57715d7f25a38bfd21a866f349b337b3880",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -150,47 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:14:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Antológico Salah",
-   "resumen": "Salah suma 14 goles y ocho asistencias en 22 partidos con el Trabzonspor a sus 34 años y mantiene al club turco en la pelea por la Superliga y la Conference League.",
-   "enlace": "https://as.com/futbol/internacional/salah-no-se-esconde-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T11:06:58.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260831/1209596_212524_still.0000001.jpg",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "A falta de francotiradores, un pelotón de fusilamiento",
-   "resumen": "Con el rendimiento de sus delanteros en entredicho, el Sevilla es el equipo de Europa con más goleadores distintos y con el banquillo que más aporta",
-   "enlace": "https://as.com/futbol/a-falta-de-francotiradores-un-peloton-de-fusilamiento-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T10:57:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VB7V3DZMVPEZOELFJ6ZSYCA7A.jpg?auth=002c2c3e28c98469f5605739c9d5dd552001ed123fe6a5c3d556397bd86bee4d",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Zubieta sigue marcando la pauta en el primer año de Matarazzo",
-   "resumen": "El entrenador estadounidense ha dado la alternativa en el primer equipo a cuatro jugadores del Sanse en su primer año en la Real Sociedad.",
-   "enlace": "https://as.com/futbol/primera/zubieta-sigue-marcando-la-pauta-en-el-primer-ano-de-matarazzo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T10:40:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5E47PS7HMRIZROCMQZYZENACKI.jpg?auth=6af39d44d36682ee0a4fe14208676b1b378e7ecd6c298db98f2fcb597c8544e4",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Ceuta tiene que jugar a ascender para no descender",
-   "resumen": "El equipo de Sergio Lobera necesitaría sumar 43 de los 69 puntos que quedan en juego para alcanzar los 50, un ritmo superior al que llevó al Deportivo a Primera la pasada temporada.",
-   "enlace": "https://as.com/futbol/segunda/el-ceuta-tiene-que-jugar-a-ascender-para-no-descender-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T10:38:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSPMI4LHQNDVPBE2WZPJ77QMVE.jpeg?auth=631e6ca19c89ad66d05912ebc98a47069388f77eeb70841ef83b8674780e991c",
-   "calor": 5.4
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +200,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 13.2,
+   "calor": 12.8,
    "medios": 3
   },
   {
@@ -211,7 +211,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T10:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 9.1,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -222,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +262,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 13.8,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -273,7 +273,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 9.7,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -311,7 +311,7 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "titulo": "Una paliza nunca vista en 66 años",
-   "resumen": "Los Heat llevaban nueve victorias seguidas en 25-D... pero fueron barridos de forma inmisericorde por los Celtics. Sin duda, los verdes mandan en el Este.",
+   "resumen": "Los Heat llevaban nueve victorias seguidas en 25-D, pero fueron barridos de forma inmisericorde por los Celtics. Sin duda, los verdes mandan en el Este.",
    "enlace": "https://as.com/baloncesto/nba/una-paliza-nunca-vista-en-66-anos-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
@@ -357,7 +357,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -4276,41 +4276,6 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882757",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-19T15:15Z",
-   "titulo": "El Espanyol vence 2-0 al Valencia",
-   "entradilla": "El Espanyol derrotó 2-0 al Valencia el sábado 19 de diciembre en Mestalla Stadium, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 9, un gol de Roberto Fernández abrió el marcador para el Espanyol (0-1). Al minuto 45+1, un autogol de Copete amplió la ventaja del Espanyol (0-2).",
-    "El Valencia tuvo el 51% de la posesión y remató 14 veces (4 a puerta), frente a 13 remates (6 a puerta) del Espanyol.",
-    "Asistieron 43,723 espectadores."
-   ],
-   "marcador": {
-    "visita": "Espanyol",
-    "vc": 2,
-    "local": "Valencia",
-    "lc": 0
-   },
-   "goles": [
-    {
-     "min": "9'",
-     "jugador": "Roberto Fernández",
-     "equipo": "Espanyol",
-     "tipo": ""
-    },
-    {
-     "min": "45'+1'",
-     "jugador": "Copete",
-     "equipo": "Espanyol",
-     "tipo": "p.p."
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -7089,19 +7054,6 @@ window.DATOS = {
       2.2666667
      ],
      [
-      "Joel Embiid",
-      "76ers",
-      21,
-      31.857143,
-      20.095238,
-      8.809524,
-      4.3333335,
-      1.0952381,
-      1.0476191,
-      41.138999938964844,
-      0.47619048
-     ],
-     [
       "Zach LaVine",
       "Kings",
       22,
@@ -7269,6 +7221,19 @@ window.DATOS = {
       0.7419355,
       45.5359992980957,
       1.6774193
+     ],
+     [
+      "Coby White",
+      "Hornets",
+      21,
+      25.52381,
+      18.095238,
+      2.5238094,
+      4.2380953,
+      0.7619048,
+      0.2857143,
+      41.33300018310547,
+      2.4285715
      ],
      [
       "Domantas Sabonis",

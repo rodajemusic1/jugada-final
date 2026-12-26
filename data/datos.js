@@ -1,7 +1,77 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T13:52:45.232Z",
+ "actualizado": "2026-12-26T14:47:50.862Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Aston Villa vs Leeds, jornada 17 de Premier League",
+   "resumen": "Dos tantos en la primera mitad decantan el partido para los locales. Jackson y un sorprendente gol en propia.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-aston-villa-vs-leeds-jornada-17-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T14:41:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2LIBNVQJK5L7ZLOXB37M7XUZAU.jpg?auth=293504fa820aff0161a911083bc6b17741cccc21efdcb49fc0301990f34640ed",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T14:30:30.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Manzambi es Papá Noel",
+   "resumen": "El Aston Villa inaugura el ‘Boxing Day’ con otro gol de Jackson, otra asistencia (y exhibición) del suizo y un triunfo que reengancha a los de Emery a la pelea por la Champions.",
+   "enlace": "https://as.com/futbol/internacional/manzambi-es-papa-noel-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T14:26:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWBPJQRSKRK6NIPME7F4BR5X6Q.jpg?auth=4187b797f6a037df6ee372678f425edc5afe73d4bace78ff044b78f2993f8066",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Una carrera de leyenda y una vitrina vacía",
+   "resumen": "De Julen Guerrero a Di Natale. Futbolistas que dejaron huella en sus equipos y en sus respectivas ligas, pero nunca consiguieron levantar un título.",
+   "enlace": "https://as.com/futbol/una-carrera-de-leyenda-y-una-vitrina-vacia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T14:19:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EU7GU6OCGNC67F4EZBV2F5CBQE.jpg?auth=1227978f5c9d608505132ea330e795bf07bb1deb17292f46ea22d8a992337c27",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Las Estrellas con una aterradora ofensiva para el Round Robin",
+   "resumen": "Los ganadores de la serie regular salen entre uno de los dos favoritos para avanzar a la final del torneo de Lidom",
+   "enlace": "https://listindiario.com/el-deporte/20261226/estrellas-aterradora-ofensiva-round-robin_935064.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-26T14:09:29.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
+   "calor": 9.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Adrián Niño, bajo la lupa",
+   "resumen": "El delantero suma nueve de los 15 goles del Málaga. El Atlético tiene el 50% de una futura venta y la opción de recomprarle en verano por dos millones.",
+   "enlace": "https://as.com/futbol/primera/adrian-nino-bajo-la-lupa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T13:53:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2T5NPRYXNJR7ECYFELLUKTQ4A.jpg?auth=9a7756bd928c3a19b330093034e06abfabc201f98c045da66b606329e5f15a07",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Eldense traspasa fronteras",
+   "resumen": "El ex del Atlético de Madrid Lucas Torreira compartió unas curiosas imágenes en redes sociales durante las celebraciones navideñas, en las que aparece con la camiseta del Eldense. Un nuevo guiño al…",
+   "enlace": "https://as.com/futbol/segunda/el-eldense-traspasa-fronteras-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T13:45:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SOFRIR2BDBDVLGP7UONRGPG5UA.png?auth=32e3350e6d549327c56df90afdff0f53fc42821140b1d153b7f9f438209345f4",
+   "calor": 7
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Sekulic avisa al Madrid: “Todos empiezan a creer más”",
@@ -10,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -20,18 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¿Qué ha pasado? El gol en propia del Boxing Day con el que en Inglaterra no dan crédito",
-   "resumen": "El segundo tanto del Aston Villa ante el Leeds llegó tras este error de Gruev, que no se percató de dónde estaba situado su portero y acabó introduciendo el balón en su propia portería.",
-   "enlace": "https://as.com/futbol/videos/que-ha-pasado-el-gol-en-propia-del-boxing-day-con-el-que-en-inglaterra-no-dan-credito-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T13:13:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PQIUODEBKJGCDKGB3HXKG55YFQ.png?auth=ba65da38d10b398ebfb3f3fc0c2fcf74cc72cdf8c6c46902232c8558d2922391",
-   "calor": 11.2,
-   "medios": 2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -41,17 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:07:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5EVUB3GN4JEIPDB4YQ6RSGWZWE.jpg?auth=de92df666e3e1239589d131e5da3138ea9801a97966286b87d247fe8ee9de0c1",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T12:40:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -61,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T12:09:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3WQSOBUVBFBGJDMPRIXVCN4S4M.JPG?auth=4cd1735b4b6d7f68d80719d26923aba1aa321da528387100fe3b187fceecd374",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -81,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:30:06.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260823/1206925_083900_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -91,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:16:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6CSJQJVXXVKXJMPYWHSUOWBXRY.jpg?auth=7000cc998580b3c1083d15cf4f61e57715d7f25a38bfd21a866f349b337b3880",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -101,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:14:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -111,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T11:06:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260831/1209596_212524_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -121,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:57:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VB7V3DZMVPEZOELFJ6ZSYCA7A.jpg?auth=002c2c3e28c98469f5605739c9d5dd552001ed123fe6a5c3d556397bd86bee4d",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -131,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:40:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5E47PS7HMRIZROCMQZYZENACKI.jpg?auth=6af39d44d36682ee0a4fe14208676b1b378e7ecd6c298db98f2fcb597c8544e4",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -141,17 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T10:38:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSPMI4LHQNDVPBE2WZPJ77QMVE.jpeg?auth=631e6ca19c89ad66d05912ebc98a47069388f77eeb70841ef83b8674780e991c",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Corona y lo que se le atragantó a Loren",
-   "resumen": "El Málaga, con las 25 fichas cubiertas, necesita dar salida a tres o cuatro futbolistas para reforzarse en enero, una tarea que en los últimos años le ha costado bastante dinero al club.",
-   "enlace": "https://as.com/futbol/primera/corona-y-lo-que-se-le-atraganto-a-loren-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T10:21:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3O72TDXMDFKP5GVVSPOD3WWYSE.jpg?auth=d793c3997a55403112db332b59f77cc10c2cf272b52d305a205939dd5075525c",
-   "calor": 5.7
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -161,18 +200,19 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
-   "deporte": "futbol",
-   "titulo": "El precio de un sueño",
-   "resumen": "Llegar al fútbol profesional es el objetivo de miles de niños y niñas. Detrás de esa ilusión hay familias enteras que lo dan todo, renunciando a parte de su tiempo para acompañarles en un camino…",
-   "enlace": "https://as.com/futbol/el-precio-de-un-sueno-f202612-r/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T10:05:48.000Z",
-   "imagen": "https://vdmedia.as.com/diarioas/imagenes/20243/14/20240314182239705_1710437041_video_1710436996.jpg",
-   "calor": 5.6
+   "deporte": "baloncesto",
+   "titulo": "NBA: Jokic firma su triple-doble 205 y Nuggets se toman revancha",
+   "resumen": "Nikola Jokic registró el triple-doble número 205 de su carrera en temporada regular con 22 puntos, 14 rebotes y 14 asistencias, Jamal Murray sumó 27 puntos y los Denver Nuggets vencieron 116-108 a los…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha/3758907",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T10:04:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
+   "calor": 9.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -182,28 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T09:24:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pavlidis: el único que iguala a Raphinha",
-   "resumen": "Con su último doblete, el delantero del Benfica hace historia de su club. Promedia más de un gol por partido y ya suma 29, los mismos que el brasileño.",
-   "enlace": "https://as.com/futbol/internacional/pavlidis-el-unico-que-iguala-a-raphinha-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T09:21:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZTTOMXDNPZLHRKJCUN7WOLZJZQ.jpg?auth=c94b87bc52fdbd9f10b9d635fd053a017360946b16703eee12bbf1a23a6951e0",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Boxing Day, la tradición navideña que convierte a Inglaterra en fiesta",
-   "resumen": "El fútbol también tiene su espacio entre las tradiciones navideñas de Inglaterra. Cada 26 de diciembre , mientras buena parte del mundo continúa celebrando la Navidad, los estadios ingleses abren sus…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/boxing-day-la-tradicion-navidena-que-convierte-a-inglaterra-en-fiesta/3758892",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T09:14:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/10/17/premier-league-haaland-firma-ante-el-ipswich-otro-doblete-76e94acb-focus-0.1-0.48-400-300.jpg",
-   "calor": 9.2,
-   "medios": 2
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +262,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 14.2,
+   "calor": 13.8,
    "medios": 4
   },
   {
@@ -254,7 +273,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 3
   },
   {
@@ -307,17 +326,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "LeBron James y su hijo Bronny James en la NBA",
-   "resumen": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA , cuando ambos coincidieron brevemente en la pista en el último…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/lebron-james-y-su-hijo-bronny-james-en-la-nba/3758751",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-25T21:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
    "calor": 9.5,
    "medios": 3
   },
@@ -419,7 +427,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T17:22:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ovalles-con-ronny-simon-el-lineup-de-las-estrellas-esta-bien-07eb508e-focus-0.04-0.33-400-300.jpg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -469,7 +478,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-24T15:02:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-escogido-pone-a-la-venta-abonos-para-round-robin-semifinal-12b7af98-focus-0-0-400-300.jpg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -511,16 +521,6 @@ window.DATOS = {
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
    "calor": -0.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Los principales líderes de la LIDOM",
-   "resumen": "Ronny Simon fue el pelotero más productivo esta temporada del béisbol invernal.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/principales-lideres-lidom_934853.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T04:00:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -7286,28 +7286,28 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      29,
-      31.827587,
-      12.448276,
-      11.172414,
-      2,
-      0.9655172,
-      2.2413793,
-      67.25700378417969,
-      0.03448276
+      30,
+      31.7,
+      12.266666,
+      11.3,
+      1.9666667,
+      0.93333334,
+      2.3,
+      66.80999755859375,
+      0.033333335
      ],
      [
       "Isaiah Hartenstein",
       "Thunder",
-      28,
-      27.25,
-      8.571428,
-      11.107142,
-      3.5714285,
-      0.89285713,
-      0.53571427,
-      56.382999420166016,
-      0.14285715
+      29,
+      27.413794,
+      8.551724,
+      11.034483,
+      3.5172415,
+      0.9655172,
+      0.55172414,
+      55.61199951171874,
+      0.20689656
      ],
      [
       "Donovan Clingan",
@@ -7336,19 +7336,6 @@ window.DATOS = {
       2.3225806
      ],
      [
-      "Davion Mitchell",
-      "Heat",
-      29,
-      35.103447,
-      15.310345,
-      2.5517242,
-      8.896552,
-      1.137931,
-      0.4827586,
-      49.551998138427734,
-      1.9655173
-     ],
-     [
       "Josh Giddey",
       "Bulls",
       28,
@@ -7360,6 +7347,19 @@ window.DATOS = {
       0.5,
       41.367000579833984,
       1.1428572
+     ],
+     [
+      "Davion Mitchell",
+      "Heat",
+      30,
+      34.6,
+      14.933333,
+      2.5666666,
+      8.666667,
+      1.1,
+      0.46666667,
+      49.11800003051758,
+      1.9333333
      ],
      [
       "Andrew Nembhard",
@@ -7390,28 +7390,28 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      29,
-      23.275862,
-      6.37931,
-      2.4482758,
-      1.0344827,
-      2.2413793,
-      0.79310346,
-      43.70899963378906,
-      1.3448275
+      30,
+      23.4,
+      6.6,
+      2.4333334,
+      1,
+      2.2333333,
+      0.8,
+      44.65399932861328,
+      1.4
      ],
      [
       "Kris Dunn",
       "Nuggets",
-      28,
-      23.142857,
-      6.178571,
-      3.642857,
-      3.7857144,
-      1.8928572,
-      0.42857143,
-      44.89799880981445,
-      0.6785714
+      29,
+      23.241379,
+      5.965517,
+      3.5517242,
+      3.7586207,
+      1.9655173,
+      0.41379312,
+      44.29499816894531,
+      0.6551724
      ],
      [
       "Collin Murray-Boyles",
@@ -7429,28 +7429,28 @@ window.DATOS = {
      [
       "VJ Edgecombe",
       "76ers",
-      29,
-      34.206898,
-      13.034483,
-      5.586207,
-      4.5172415,
-      1.6896552,
-      0.41379312,
-      43.619998931884766,
-      1.5517242
+      30,
+      34.1,
+      13.3,
+      5.6,
+      4.5,
+      1.7,
+      0.43333334,
+      44.41299819946289,
+      1.5333333
      ],
      [
       "Aday Mara",
       "Thunder",
-      25,
-      24.2,
-      11.72,
-      7.68,
-      2.28,
-      0.4,
-      1.76,
-      63.547000885009766,
-      0.04
+      26,
+      24.23077,
+      11.769231,
+      7.769231,
+      2.1923077,
+      0.42307693,
+      1.7307693,
+      63.50699996948242,
+      0.03846154
      ],
      [
       "Joan Beringer",
@@ -7494,28 +7494,28 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      17,
-      28.17647,
-      29.058823,
-      3.9411764,
-      4.0588236,
-      0.8235294,
-      0.23529412,
-      50.87699890136719,
-      4.8235292
+      18,
+      28.277779,
+      28.722221,
+      3.8888888,
+      3.9444444,
+      0.7777778,
+      0.2777778,
+      50.67100143432617,
+      4.7777777
      ],
      [
       "Klay Thompson",
       "Heat",
-      29,
-      24.827587,
-      14.24138,
+      30,
+      24.6,
+      13.833333,
       2,
-      2.137931,
-      0.51724136,
-      0.79310346,
-      41.69200134277344,
-      3.586207
+      2.1333334,
+      0.53333336,
+      0.76666665,
+      41.124000549316406,
+      3.4666667
      ],
      [
       "Lauri Markkanen",
@@ -8256,9 +8256,9 @@ window.DATOS = {
       8.903226
      ],
      [
-      "Davion Mitchell",
-      "Heat",
-      8.896552
+      "Josh Giddey",
+      "Bulls",
+      8.857142
      ]
     ]
    },
@@ -8275,7 +8275,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.2413793
+      2.2333333
      ],
      [
       "Cooper Flagg",
@@ -8297,7 +8297,7 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.2413793
+      2.3
      ],
      [
       "Donovan Clingan",
@@ -8314,7 +8314,7 @@ window.DATOS = {
      [
       "Stephen Curry",
       "Warriors",
-      4.8235292
+      4.7777777
      ],
      [
       "Luka Doncic",

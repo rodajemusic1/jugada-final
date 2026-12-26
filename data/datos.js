@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T07:12:15.176Z",
+ "actualizado": "2026-12-26T08:05:16.083Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "El vídeo que ha subido Vinicius en pleno día de Navidad: es una declaración de intenciones",
+   "resumen": "El brasileño se sigue preparando para la vuelta a la normalidad con este entreno que ha publicado en sus redes sociales.",
+   "enlace": "https://as.com/futbol/videos/el-video-que-ha-subido-vinicius-en-pleno-dia-de-navidad-es-una-declaracion-de-intenciones-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T07:45:37.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253261_074110_still.0000001.jpg",
+   "calor": 7.3
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Mara y Oklahoma agrandan la herida de Gobert y Minnesota",
@@ -10,7 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:47:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BW3NODKHMFIAPMDP6HCM6I6PM4.jpg?auth=d77341ff0e7ab0bd7e345b5dbeb663c1737c8016937f11640cf251b81b8226d5",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T06:17:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +40,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 13.6,
+   "calor": 13.1,
    "medios": 3
   },
   {
@@ -41,7 +51,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:11:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2f304572aac.r_d.2128-913-0.jpeg",
-   "calor": 9.5,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -52,7 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T02:26:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/4IT4TL5XMVH5DKOADL7VZVXQFM.jpg?auth=c1f75356952ceb40505d6d3ad11c936eb9bdbb81085e532944e1876ff064c9e9&smart=true&width=1920&height=1080",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -61,8 +71,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/lebron-le-roba-la-navidad-a-los-lakers-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-26T01:18:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUUBRX5UVNMIVHM7Y3KKUR4YNE.jpg?auth=51d79d100fc57c1fabb5b9f75aa009a01654e5bf1fc20c270465e65787c0616f",
-   "calor": 12.5,
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253258_071714_still.0000001.jpg",
+   "calor": 12.1,
    "medios": 3
   },
   {
@@ -73,7 +83,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T00:39:42.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": 4.2
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -83,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T23:30:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LP4VLBXVRJEMNBEDT7DW7L57DI.jpg?auth=956dc82b58f8ab046cac08b2c416815025dd1aefddfec0baf1471cc84855cade",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -93,7 +103,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:37:57.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/19/6b26a5a4ea426.webp",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 3
   },
   {
@@ -104,7 +114,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T22:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
-   "calor": 7.2,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -114,8 +124,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/una-paliza-nunca-vista-en-66-anos-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-25T22:29:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMJZWAOMUVOXPBVIS32QH2F3OE.jpg?auth=f8cb1e173b949cd6c8c76c44fe32da591666c7abbca21af13eec8a37ce3daa69",
-   "calor": 3.1
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253257_071605_still.0000001.jpg",
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -125,7 +135,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T22:03:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2ee82bc8298.jpeg",
-   "calor": 10.9,
+   "calor": 10.5,
    "medios": 3
   },
   {
@@ -135,8 +145,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/mas_futbol/el-laberinto-de-rachad-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-25T21:48:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FNWWAEYKYFDKDNKEQIY5YT2SSA.jpg?auth=d7cf357d434cc7fd17e01635590a38ad776e8c15637963043be5e09a1f0fca08",
-   "calor": 2.8
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20260122/1129627_195721_still.0000001.jpg",
+   "calor": 2.4
   },
   {
    "deporte": "futbol",
@@ -146,7 +156,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T21:28:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MOSRBWFWQNFYTFQIKDVMB6BXHE.jpeg?auth=63464fc2a9265a9eb371c0822a57d24c5d6adf58051f39bdbb2fffa9102d2d1e",
-   "calor": 2.6
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -156,7 +166,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T21:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
-   "calor": 6.4,
+   "calor": 6,
    "medios": 2
   },
   {
@@ -167,7 +177,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-25T20:47:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OEIM6BZJ4RESDFJ4HJJPVW7TK4.JPG?auth=c533f459ae3135d14c9cbcd44dace75bc51d85ccf29aba779e223d5d3f83c372&smart=true&width=4680&height=3332",
-   "calor": 6.3,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -178,7 +188,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:45:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NVSSANF7BHCNJ3KWDY6R3CUU4.jpg?auth=5051b718661a0dd3d7a39f6a2575e58a7b1099f7a1aa583f9ee85620d5498e17",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -188,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:29:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DP7R5GML25KARPLXH2W2WWWUGM.jpg?auth=21c39384c6fd2aacffa53aefe14e4c9b02d1cde4430da81f1bb6e20ae1d8106a",
-   "calor": 2.1
+   "calor": 1.7
   },
   {
    "deporte": "futbol",
@@ -198,7 +208,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T20:06:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WKTKDF7J7REC5LAPYL7OSD7KUU.jpg?auth=352ddbcb0d54d71600b8ec699fdc29cb1d60ded62c7f2e8593670db91e23d323",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -208,7 +218,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:49:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/a9ae7528d760d97f8283f592bd4c89b20417d25ew-f755b4c1-focus-0-0-400-300.jpg",
-   "calor": 5.8,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -219,7 +229,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T19:39:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona-26d9a4ff-focus-0-0-400-300.jpg",
-   "calor": 9.7,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -230,7 +240,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -283,16 +293,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SEOC4E6YZVGPDEZX5GJGHY7I4E.jpg?auth=4dac554680abdfd2a46eae5dafded2ce00a62e0d25a377d2579f52ee945c9a29",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El cambio de look de Vincius Junior que ya es viral en redes",
-   "resumen": "El brasileño, que está aprovechando sus días de vacaciones, ha decidido cambiarse de nuevo el look. Vuelve a un peinado del pasado.",
-   "enlace": "https://as.com/futbol/videos/el-cambio-de-look-de-vincius-junior-que-ya-es-viral-en-redes-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T17:39:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QMFKAUNGBBJPK567HSD7YIJEM.png?auth=5478061a2bcd7366f12856db3373533c030cd17426c1e6862424dfe8723760a7",
-   "calor": 1.5
   },
   {
    "deporte": "baloncesto",

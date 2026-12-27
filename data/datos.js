@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T16:48:59.513Z",
+ "actualizado": "2026-12-27T17:43:21.948Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,10 +8,41 @@ window.DATOS = {
    "resumen": "Sigue el Manchester United - Nottingham Forest, en vivo y en directo online hoy, partido correspondiente a la jornada 17 de la Premier League.",
    "enlace": "https://as.com/futbol/internacional/manchester-united-nottingham-forest-en-directo-premier-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T16:46:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OQQQPK2MK5JN7EGULTPO7RWVPQ.jpg?auth=ec1cc28d458f262188db80c30b0ade95e24d80b2345c95b16626ca79c913c4fd",
+   "fecha": "2026-12-27T17:41:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EWNOW3TZLRJXREGLRU36XZGWO4.jpg?auth=e83fd42f807e3247e0e81002f0f8c82f2d08b9a68e80b50f65e23b62932075e8",
    "calor": 15.5,
    "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Kendrick Perry hace soñar al Unicaja con la Copa",
+   "resumen": "Dominó de principio a fin a un Leyma Coruña que nunca tiró la toalla y al que le faltó acierto para amenazar a su rival. Crisis de los gallegos, que encadenan cinco derrotas seguidas.",
+   "enlace": "https://as.com/baloncesto/acb/kendrick-perry-hace-sonar-al-unicaja-con-la-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T17:35:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2I7E5BNARIJZJDOJO6LK6ZUXA.jpg?auth=959c5a01618cda5ecbcdbd8bd28d048d8e72c1e2842f721bfcd558878dfa19ca",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T17:30:00.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La confesión de Lewandowski cuando vio a Lamine por primera vez: un secreto que vale oro",
+   "resumen": "Lewandowski ha contado cómo fue la primera vez que vio a Lamine Yamal entrenando con el primer equipo del FC Barcelona. El delantero polaco se quedó impresionado al descubrir que aquel talento tenía…",
+   "enlace": "https://as.com/futbol/videos/la-confesion-de-lewandowski-cuando-vio-a-lamine-por-primera-vez-un-secreto-que-vale-oro-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T16:51:37.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253401_111206_still.0000001.jpg",
+   "calor": 11.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -21,17 +52,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:32:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5JBWZYGKAZEYHKBLOJ5L2SYBGY.jpg?auth=036b9dead36823da79faebd8187eb4b7e545dc1f02017f1b3652c19a841de1a2&smart=true&width=1440&height=810",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T16:28:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -41,7 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:27:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7Y3SV5CQQJFPFMR5GX4L6U6C4I.png?auth=a7ca69255bbc97f957185a15d009416db9c62c0a1aeeeaeedd75c7e1f4431709&smart=true&width=2752&height=1536",
-   "calor": 15.3,
+   "calor": 14.9,
    "medios": 3
   },
   {
@@ -51,8 +72,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/arbeloa-al-borde-de-la-destitucion-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-27T16:22:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C7VYMDU6OBPJJDZW7G3JTYIMSM.jpg?auth=7d6e329f6938f24f465609fa5675fc95ac926fb521e6501de0b4cb9fcc46426a",
-   "calor": 7.3
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -62,7 +83,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:22:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IX5OTX76X5BF7AD7XGSPOKAIPA.JPG?auth=b6bdb777f60332b438eca0a2ba051226a77c6772570d6d0d01c984e50a6c914e&smart=true&width=2527&height=1422",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -72,7 +93,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:04:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EMUCHBMQKZEKFD7DXJJMPAVDWM.jpg?auth=bbe723a61690094954cff722630cf5527d99c39e1c099360fdd8dfe4541551e4&smart=true&width=1920&height=1080",
-   "calor": 15.1,
+   "calor": 14.7,
    "medios": 3
   },
   {
@@ -83,17 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:00:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253443_160929_still.0000001.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los dos galácticos que quiere el madridismo para 2027",
-   "resumen": "La afición del Real Madrid ya tiene sus preferencias para reforzar al equipo en 2027. Vean sus fichajes soñados.",
-   "enlace": "https://as.com/futbol/videos/los-dos-galacticos-que-quiere-el-madridismo-para-2027-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T15:54:21.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253426_143720_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -103,7 +114,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T15:13:05.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6cad3e9c392.r_d.865-148-0.webp",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -113,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:58:33.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253431_152637_still.0000001.jpg",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -124,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:36:54.000Z",
    "imagen": "https://vdmedia.as.com/diarioas/imagenes/20269/02/1788385401_still.jpg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -134,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:33:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TLRO6CVLYFM5FBWY2EUYHYSYGA.jpg?auth=6f2b4c4b30863fff4ca716e867605e9e1c4761fa9b9607c4def1805593ad5ccd",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -144,27 +155,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCJLCQBFV5IH5AEF442XRC5YEE.jpg?auth=3b0138e468f399509aca4e5c3cbc3a626a8e2c00d521661928d0146c86f4424d",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
    "titulo": "López-Arostegui liquida al Bilbao Basket",
-   "resumen": "El Tenerife da un nuevo paso hacia la Copa y el equipo de Ponsarnau deberá tratar de olvidar una matinal de pesadilla.",
+   "resumen": "El Tenerife da un nuevo paso hacia la Copa y el equipo de Ponsarnau pone fin a una racha de siete partidos sin caer.",
    "enlace": "https://as.com/baloncesto/lopez-arostegui-liquida-al-bilbao-basket-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
    "titulo": "Una gran segunda parte catapulta al Baskonia hacia un nuevo triunfo",
-   "resumen": "El Breogán llegó al descanso con un 45-50 pero el parcial de la segunda parte fue de 57-34 y se confirmó la remontada",
+   "resumen": "El Breogán llegó al descanso con un 45-50 pero el parcial de la segunda parte fue de 57-34 y se confirmó la remontada.",
    "enlace": "https://as.com/baloncesto/acb/una-gran-segunda-parte-catapulta-al-baskonia-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-27T13:44:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -184,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -194,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:53:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WEGWSS7JFZHARBP3DOHHG6LUIE.png?auth=5e097c50f3d0dc94cf6775e30c9aca1638d87f53e7ff26bc81bff57c776958f7",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -204,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:40:40.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253416_130419_still.0000001.jpg",
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +225,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T11:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-0-0.6-400-300.jpg",
-   "calor": 12.7,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -225,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -235,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -245,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -255,7 +266,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -265,7 +276,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -275,7 +286,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -285,7 +296,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -349,16 +360,6 @@ window.DATOS = {
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "“A los que no me draftearon les doy las gracias... estoy donde quiero”",
-   "resumen": "Aday Mara charla con AS después de un 2026 inolvidable y ya con la vista puesta en la que debería ser su primera gran cita con la Selección: el Mundial de Qatar.",
-   "enlace": "https://as.com/baloncesto/nba/a-los-que-no-me-draftearon-les-doy-las-gracias-estoy-donde-quiero-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T22:05:11.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -3954,71 +3955,6 @@ window.DATOS = {
      ]
     ]
    },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882766",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T17:30Z",
-   "titulo": "El Alavés vence 2-0 al Elche",
-   "entradilla": "El Alavés derrotó 2-0 al Elche el domingo 20 de diciembre en Mendizorrotza, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 59, un gol de Toni Martínez abrió el marcador para el Alavés (1-0). Al minuto 71, un cabezazo de Lucas Boyé amplió la ventaja del Alavés (2-0).",
-    "El Elche tuvo el 58% de la posesión y remató 7 veces (2 a puerta), frente a 18 remates (7 a puerta) del Alavés.",
-    "Asistieron 15,773 espectadores."
-   ],
-   "marcador": {
-    "visita": "Elche",
-    "vc": 0,
-    "local": "Alavés",
-    "lc": 2
-   },
-   "goles": [
-    {
-     "min": "59'",
-     "jugador": "Toni Martínez",
-     "equipo": "Alavés",
-     "tipo": ""
-    },
-    {
-     "min": "71'",
-     "jugador": "Lucas Boyé",
-     "equipo": "Alavés",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882761",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T17:30Z",
-   "titulo": "Un gol de Enes Ünal da la victoria al Getafe ante el Levante",
-   "entradilla": "El Getafe derrotó 1-0 al Levante el domingo 20 de diciembre en Estadio Coliseum, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 90+1, un penalti transformado por Enes Ünal abrió el marcador para el Getafe (1-0).",
-    "Nacho Pérez vio la tarjeta roja al minuto 90+2 y dejó al Levante con uno menos.",
-    "El Levante tuvo el 52% de la posesión y remató 5 veces (2 a puerta), frente a 16 remates (2 a puerta) del Getafe.",
-    "Asistieron 7,349 espectadores."
-   ],
-   "marcador": {
-    "visita": "Levante",
-    "vc": 0,
-    "local": "Getafe",
-    "lc": 1
-   },
-   "goles": [
-    {
-     "min": "90'+1'",
-     "jugador": "Enes Ünal",
-     "equipo": "Getafe",
-     "tipo": "pen."
-    }
-   ],
    "datos": "ESPN"
   }
  ],

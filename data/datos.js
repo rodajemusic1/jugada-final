@@ -1,17 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T15:46:19.586Z",
+ "actualizado": "2026-12-27T16:48:59.513Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Coventry - Chelsea, en directo: Premier League, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, del Coventry contra el Chelsea, correspondiente a la jornada 17 de la Premier League, en AS.com.",
-   "enlace": "https://as.com/futbol/internacional/coventry-chelsea-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "titulo": "Manchester United - Nottingham Forest en directo: Premier League hoy, en vivo",
+   "resumen": "Sigue el Manchester United - Nottingham Forest, en vivo y en directo online hoy, partido correspondiente a la jornada 17 de la Premier League.",
+   "enlace": "https://as.com/futbol/internacional/manchester-united-nottingham-forest-en-directo-premier-league-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T15:40:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F5WLTYCTGRJWRLV353267A3WNQ.jpg?auth=9bba5abd6d42b868d80e991cfee3e174a1ebf52b521ed93737ec3b07b4a09768",
+   "fecha": "2026-12-27T16:46:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OQQQPK2MK5JN7EGULTPO7RWVPQ.jpg?auth=ec1cc28d458f262188db80c30b0ade95e24d80b2345c95b16626ca79c913c4fd",
    "calor": 15.5,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las increíbles fotos y los videos de la visita de una leyenda del fútbol que participó de la despedida de Tevez al Glaciar Perito Moreno",
+   "resumen": "Edwin van der Sar, que dijo presente en La Bombonera y ya había visitado a Mendoza, disfruta de sus días en el país por la Patagonia",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/las-increibles-fotos-y-los-videos-de-la-visita-de-una-leyenda-del-futbol-que-participo-de-la-despedida-de-tevez-al-glaciar-perito-moreno/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T16:32:53.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5JBWZYGKAZEYHKBLOJ5L2SYBGY.jpg?auth=036b9dead36823da79faebd8187eb4b7e545dc1f02017f1b3652c19a841de1a2&smart=true&width=1440&height=810",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -19,9 +29,71 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T15:38:50.000Z",
+   "fecha": "2026-12-27T16:28:57.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La atajada imposible de Dibu Martínez en la línea que fue decisiva para el triunfo del Chelsea en la Premier League",
+   "resumen": "El arquero argentino tuvo una destacada presentación en la victoria por 3-1 sobre el Coventry City y se lució con una notable intervención en un momento clave del duelo",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/la-atajada-imposible-de-dibu-martinez-en-la-linea-que-fue-decisiva-para-el-triunfo-del-chelsea-en-la-premier-league/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T16:27:05.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/7Y3SV5CQQJFPFMR5GX4L6U6C4I.png?auth=a7ca69255bbc97f957185a15d009416db9c62c0a1aeeeaeedd75c7e1f4431709&smart=true&width=2752&height=1536",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arbeloa, al borde de la destitución",
+   "resumen": "El Fulham sopesa el cese del técnico español, seis meses después de su llegada, tras encadenar 10 partidos sin ganar. Los ‘cottagers’ son 17º con 13 puntos.",
+   "enlace": "https://as.com/futbol/internacional/arbeloa-al-borde-de-la-destitucion-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T16:22:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C7VYMDU6OBPJJDZW7G3JTYIMSM.jpg?auth=7d6e329f6938f24f465609fa5675fc95ac926fb521e6501de0b4cb9fcc46426a",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El cambio de look de una figura de Boca Juniors durante sus vacaciones que sorprendió a los fanáticos",
+   "resumen": "El futbolista, pieza clave para el Vasco Arruabarrena, disfruta de sus últimos días de descanso antes de sumarse a la pretemporada el próximo 2 de enero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-cambio-de-look-de-una-figura-de-boca-juniors-durante-sus-vacaciones-que-sorprendio-a-los-fanaticos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T16:22:26.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/IX5OTX76X5BF7AD7XGSPOKAIPA.JPG?auth=b6bdb777f60332b438eca0a2ba051226a77c6772570d6d0d01c984e50a6c914e&smart=true&width=2527&height=1422",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Empujones, golpes y un intento de robo: el caótico episodio que vivió una figura del Real Madrid durante un concierto",
+   "resumen": "Yan Diomande debió ser evacuado por policías y personal de seguridad luego de quedar rodeado por asistentes en el estadio olímpico de Ébimpé, en Abiyán",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/empujones-golpes-y-un-intento-de-robo-el-caotico-episodio-que-vivio-una-figura-del-real-madrid-durante-un-concierto/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T16:04:24.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/EMUCHBMQKZEKFD7DXJJMPAVDWM.jpg?auth=bbe723a61690094954cff722630cf5527d99c39e1c099360fdd8dfe4541551e4&smart=true&width=1920&height=1080",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "João Pedro vuelve por Navidad",
+   "resumen": "Antes de ser sustituido por molestias, el brasileño marcó un hat-trick en su 1ª titularidad desde octubre para dar los 3 puntos al Chelsea. Suma 8 goles en 8 jornadas.",
+   "enlace": "https://as.com/futbol/internacional/joao-pedro-vuelve-por-navidad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T16:00:50.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253443_160929_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los dos galácticos que quiere el madridismo para 2027",
+   "resumen": "La afición del Real Madrid ya tiene sus preferencias para reforzar al equipo en 2027. Vean sus fichajes soñados.",
+   "enlace": "https://as.com/futbol/videos/los-dos-galacticos-que-quiere-el-madridismo-para-2027-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T15:54:21.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253426_143720_still.0000001.jpg",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -31,7 +103,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T15:13:05.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6cad3e9c392.r_d.865-148-0.webp",
-   "calor": 7.2
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La locura tiene nombre: Hugo Galdeano, el hijo de Apoño y la estrella del Barça",
+   "resumen": "Fue aclamado por más de 50 niños presentes en el Gran Canaria. “Hugo, una foto, por fa”, le gritaban y el extremo se acercó a hacerse varias.",
+   "enlace": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T14:58:33.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253431_152637_still.0000001.jpg",
+   "calor": 10.6,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -41,7 +124,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:36:54.000Z",
    "imagen": "https://vdmedia.as.com/diarioas/imagenes/20269/02/1788385401_still.jpg",
-   "calor": 6.9
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dani Diaz, la mejor noticia del Sanse en lo que va de temporada",
+   "resumen": "El extremo cántabro ha sido el jugador más destacado del filial txuri-urdin, y ya ha demostrado también en el primer equipo de lo que es capaz.",
+   "enlace": "https://as.com/futbol/primera/dani-diaz-la-mejor-noticia-del-sanse-en-lo-que-va-de-temporada-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T14:33:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TLRO6CVLYFM5FBWY2EUYHYSYGA.jpg?auth=6f2b4c4b30863fff4ca716e867605e9e1c4761fa9b9607c4def1805593ad5ccd",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -51,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCJLCQBFV5IH5AEF442XRC5YEE.jpg?auth=3b0138e468f399509aca4e5c3cbc3a626a8e2c00d521661928d0146c86f4424d",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:44:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -91,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -101,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:53:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WEGWSS7JFZHARBP3DOHHG6LUIE.png?auth=5e097c50f3d0dc94cf6775e30c9aca1638d87f53e7ff26bc81bff57c776958f7",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -111,67 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:40:40.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253416_130419_still.0000001.jpg",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Conmoción en el fútbol por la abrupta muerte de un jugador de 26 años que se casó hace dos semanas: “Se desplomó”",
-   "resumen": "La Federación Nigeriana confirmó el fallecimiento de Godfrey Bitok Stephen tras sufrir un colapso durante una práctica en Jos, su ciudad natal",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/conmocion-en-el-futbol-por-la-abrupta-muerte-de-un-jugador-de-26-anos-que-se-caso-hace-dos-semanas-se-desplomo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T12:35:01.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/A2IFMIK6UZHCLDP4Q2KX4PYRHA.jpg?auth=24a59902f10941b3a371d885bd7df509dca65d0c4b0f442014dca0c964495e74&smart=true&width=1920&height=1080",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Edu Villegas, en otras circunstancias",
-   "resumen": "El director deportivo del Ceuta tiene en Sergio Lobera un nuevo compañero de fatigas para un enero de muchas urgencias, su primer mercado sin José Juan Romero desde 2022.",
-   "enlace": "https://as.com/futbol/segunda/edu-villegas-en-otras-circunstancias-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T12:34:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LG5ZFOFV4RL4LFJY5F6PBENFDM.jpg?auth=177f6887dc4a44c94b8ff71afbf024a0719714c5ebc1156326af32b48f268e47",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Kochen se diluye en Dinamarca",
-   "resumen": "El portero cedido por el Barcelona ha perdido la titularidad y solo ha disputado dos de los últimos cinco partidos. El Lyngby dispone de una opción de compra que podría ejecutar al término de la…",
-   "enlace": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T12:31:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W276RA7KD5F5PPDLWCVXTJI3RM.jpeg?auth=153d44cfb0b13edcb9527485317e60c08a6b48066ace23332e0ee271dcec5b7b",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Málaga busca un jefe",
-   "resumen": "Corona quiere dotar de experiencia y jerarquía al vestuario, una necesidad que ya detectaron en verano Loren y Funes y que pretendían cubrir con el fichaje de Gudelj.",
-   "enlace": "https://as.com/futbol/primera/el-malaga-busca-un-jefe-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T11:37:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWIUSDDJKZNF3CIEQGH2GSGCVA.jpg?auth=4bfed6a4f262d7cb5dcb7149bdf676d7c1b2df8830ad5b67cc0aee456427a0de",
    "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Real activa el modo derbi en Zubieta pendiente de su enfermería",
-   "resumen": "El equipo de Matarazzo vuelve este lunes al trabajo en una sesión a puerta abierta con la baja de Barrenetxea, y pendiente de Odriozola, Ochieng y Sarr.",
-   "enlace": "https://as.com/futbol/primera/la-real-activa-el-modo-derbi-en-zubieta-pendiente-de-su-enfermeria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T11:24:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5CAL3A542ZJJXFVS2LSK44JRZE.jpg?auth=174799695430807e2526422c13739586d5bb81569ad2194105e2558aac79339b",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
-   "resumen": "El futbolista aragonés resurge en el Albacete y celebra su estado físico y psicológico. “Ahora es cuando mejor me encuentro en mi carrera”, asegura.",
-   "enlace": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T11:21:04.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253304_140611_still.0000001.jpg",
-   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -181,38 +214,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T11:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-0-0.6-400-300.jpg",
-   "calor": 9.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los gemelos Alvarado golpean dos veces",
-   "resumen": "Héctor juega de central y Hugo, de delantero. Ambos en el Sevilla. El atacante ha firmado el doblete que ha dado la victoria a los suyos en el partido inaugural.",
-   "enlace": "https://as.com/futbol/primera/los-gemelos-alvarado-golpean-dos-veces-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T10:52:14.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253409_115914_still.0000001.jpg",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Maresca: “Hay que dar descanso a Donnarumma; encaja goles tontos”",
-   "resumen": "El entrenador del Manchester City sugirió que habría que sentar al italiano debido a la cantidad de fallos que realiza.",
-   "enlace": "https://as.com/futbol/internacional/maresca-hay-que-dar-descanso-a-donnarumma-encaja-goles-tontos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T10:45:03.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253384_074005_still.0000001.jpg",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las 10 figuras del fútbol y una estrella de la selección argentina que serán libres y podrían cambiar de equipo en 2027",
-   "resumen": "Con el pase en su poder, los futbolistas podrían negociar con cualquier equipo a partir de enero",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/las-10-figuras-del-futbol-y-una-estrella-de-la-seleccion-argentina-que-seran-libres-y-podrian-cambiar-de-equipo-en-2027/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T10:34:24.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/AYZCSCG5YVFU5BOIFNQ65Z2L7A.jpg?auth=ac6ecc6aff5689989118ac910d9761b234aefa5c5d4f9b4df50084b266bb4ebb&smart=true&width=1920&height=1080",
-   "calor": 4.9
+   "calor": 12.7,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -230,9 +233,9 @@ window.DATOS = {
    "resumen": "Jordan Loyd salta del Efes al Olympiacos, reforzando al vigente campeón de la Euroliga en la posición de escolta. El mercado sigue candente antes de que comience la segunda vuelta.",
    "enlace": "https://as.com/baloncesto/euroliga/el-olympiacos-se-hace-con-loyd-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-27T08:56:24.000Z",
+   "fecha": "2026-12-27T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -262,7 +265,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -272,7 +275,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -282,7 +285,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "beisbol",
@@ -292,7 +295,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -303,7 +306,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +316,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -323,8 +326,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 5.6,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -358,15 +361,14 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Premier League: Manchester City y Brighton presionan al Arsenal",
-   "resumen": "Manchester City y Brighton , segundo y tercero de la Premier League , ganaron en sus respectivas visitas al Newcastle por 2-1 y al Fulham por 4-0 este sábado en la 17ª jornada y presionan al líder…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/premier-league-manchester-city-y-brighton-presionan-al-arsenal/3759159",
+   "deporte": "beisbol",
+   "titulo": "MLB: JJ Sports nomina peloteros al Jugador Más Valioso",
+   "resumen": "Jnior Caminero , antesalista de los Rays de Tampa Bay, Fernando Tatis Jr , outfielder de los Padres de San Diego y Elly De La Cruz , campocorto de los Rojos de Cincinnati, son los principales…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/26/mlb-jj-sports-nomina-peloteros-al-jugador-mas-valioso/3759015",
    "fuente": "Diario Libre",
-   "fecha": "2026-12-26T20:57:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/27/premier-league-manchester-city-y-brighton-presionan-al-arsenal-593e908e-focus-0.09-0.32-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
+   "fecha": "2026-12-26T14:44:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/10/20/junior-caminero-gana-el-premio-juan-marichal-al-mejor-dominicano-en-gl-3e91f540-focus-0.04-0.53-400-300.jpg",
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -447,16 +449,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T19:39:08.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/24/6b2d7461c232c.jpeg",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Yadier Molina denuncia amenazas de muerte tras polémica del pelotazo",
-   "resumen": "La pasión que despierta la Liga Venezolana de Béisbol Profesional ( LVBP ) ha cruzado una línea peligrosa en las últimas horas. El dirigente puertorriqueño de los Navegantes del Magallanes , Yadier…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo/3758274",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T18:43:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo-80e0151f-focus-0-0-400-300.jpg",
    "calor": -4.5
   },
   {

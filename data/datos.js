@@ -1,16 +1,67 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T13:54:53.658Z",
+ "actualizado": "2026-12-27T14:47:47.986Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Coventry - Chelsea, en directo: Premier League, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, del Coventry contra el Chelsea, correspondiente a la jornada 17 de la Premier League, en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/coventry-chelsea-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T14:46:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F5WLTYCTGRJWRLV353267A3WNQ.jpg?auth=9bba5abd6d42b868d80e991cfee3e174a1ebf52b521ed93737ec3b07b4a09768",
+   "calor": 15.5,
+   "medios": 3
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T13:31:59.000Z",
+   "fecha": "2026-12-27T14:45:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Modric sorprende",
+   "resumen": "El cambio de Allegri a Amorim y la nueva temporada deportiva del Milan no han modificado la centralidad de Luka Modrić en el proyecto rossonero.",
+   "enlace": "https://as.com/futbol/internacional/modric-sorprende-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T14:36:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MDJ4YQJKDVGLZENG7YBBKFUHEQ.jpg?auth=f6cf96af02a6f42c5979555ff28f4502f1085922b2a89204108f8eb6899e5c35",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Celta se lanza a por Lukaku",
+   "resumen": "La entidad olívica ha pasado de no plantearse su fichaje cuando fue ofrecido a realizar una primera oferta formal. Hay más opciones abiertas",
+   "enlace": "https://as.com/futbol/primera/el-celta-se-lanza-a-por-lukaku-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T14:06:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCJLCQBFV5IH5AEF442XRC5YEE.jpg?auth=3b0138e468f399509aca4e5c3cbc3a626a8e2c00d521661928d0146c86f4424d",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "López-Arostegui liquida al Bilbao Basket",
+   "resumen": "El Tenerife da un nuevo paso hacia la Copa y el equipo de Ponsarnau deberá tratar de olvidar una matinal de pesadilla.",
+   "enlace": "https://as.com/baloncesto/lopez-arostegui-liquida-al-bilbao-basket-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T14:06:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Una gran segunda parte catapulta al Baskonia hacia un nuevo triunfo",
+   "resumen": "El Breogán llegó al descanso con un 45-50 pero el parcial de la segunda parte fue de 57-34 y se confirmó la remontada",
+   "enlace": "https://as.com/baloncesto/acb/una-gran-segunda-parte-catapulta-al-baskonia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T13:44:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,7 +91,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:53:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WEGWSS7JFZHARBP3DOHHG6LUIE.png?auth=5e097c50f3d0dc94cf6775e30c9aca1638d87f53e7ff26bc81bff57c776958f7",
-   "calor": 7
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
+   "resumen": "El pequeño atacante estuvo arropado por una enorme Marea Azulona, su familia. “Han venido todos, serán unos 25″, desvela este jugón que arrasa en redes.",
+   "enlace": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T12:40:40.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253416_130419_still.0000001.jpg",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -50,7 +111,77 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T12:35:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A2IFMIK6UZHCLDP4Q2KX4PYRHA.jpg?auth=24a59902f10941b3a371d885bd7df509dca65d0c4b0f442014dca0c964495e74&smart=true&width=1920&height=1080",
-   "calor": 6.8
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Edu Villegas, en otras circunstancias",
+   "resumen": "El director deportivo del Ceuta tiene en Sergio Lobera un nuevo compañero de fatigas para un enero de muchas urgencias, su primer mercado sin José Juan Romero desde 2022.",
+   "enlace": "https://as.com/futbol/segunda/edu-villegas-en-otras-circunstancias-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T12:34:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LG5ZFOFV4RL4LFJY5F6PBENFDM.jpg?auth=177f6887dc4a44c94b8ff71afbf024a0719714c5ebc1156326af32b48f268e47",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Kochen se diluye en Dinamarca",
+   "resumen": "El portero cedido por el Barcelona ha perdido la titularidad y solo ha disputado dos de los últimos cinco partidos. El Lyngby dispone de una opción de compra que podría ejecutar al término de la…",
+   "enlace": "https://as.com/futbol/internacional/kochen-se-diluye-en-dinamarca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T12:31:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W276RA7KD5F5PPDLWCVXTJI3RM.jpeg?auth=153d44cfb0b13edcb9527485317e60c08a6b48066ace23332e0ee271dcec5b7b",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Málaga busca un jefe",
+   "resumen": "Corona quiere dotar de experiencia y jerarquía al vestuario, una necesidad que ya detectaron en verano Loren y Funes y que pretendían cubrir con el fichaje de Gudelj.",
+   "enlace": "https://as.com/futbol/primera/el-malaga-busca-un-jefe-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T11:37:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWIUSDDJKZNF3CIEQGH2GSGCVA.jpg?auth=4bfed6a4f262d7cb5dcb7149bdf676d7c1b2df8830ad5b67cc0aee456427a0de",
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Real activa el modo derbi en Zubieta pendiente de su enfermería",
+   "resumen": "El equipo de Matarazzo vuelve este lunes al trabajo en una sesión a puerta abierta con la baja de Barrenetxea, y pendiente de Odriozola, Ochieng y Sarr.",
+   "enlace": "https://as.com/futbol/primera/la-real-activa-el-modo-derbi-en-zubieta-pendiente-de-su-enfermeria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T11:24:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5CAL3A542ZJJXFVS2LSK44JRZE.jpg?auth=174799695430807e2526422c13739586d5bb81569ad2194105e2558aac79339b",
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vallejo no rebla: “En el Madrid sufrí lesiones por querer demostrar más de lo que tocaba”",
+   "resumen": "El futbolista aragonés resurge en el Albacete y celebra su estado físico y psicológico. “Ahora es cuando mejor me encuentro en mi carrera”, asegura.",
+   "enlace": "https://as.com/futbol/segunda/vallejo-no-rebla-en-el-madrid-sufri-lesiones-por-querer-demostrar-mas-de-lo-que-tocaba-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T11:21:04.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253304_140611_still.0000001.jpg",
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los gemelos Alvarado golpean dos veces",
+   "resumen": "Héctor juega de central y Hugo, de delantero. Ambos en el Sevilla. El atacante ha firmado el doblete que ha dado la victoria a los suyos en el partido inaugural.",
+   "enlace": "https://as.com/futbol/primera/los-gemelos-alvarado-golpean-dos-veces-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T10:52:14.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253409_115914_still.0000001.jpg",
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Maresca: “Hay que dar descanso a Donnarumma; encaja goles tontos”",
+   "resumen": "El entrenador del Manchester City sugirió que habría que sentar al italiano debido a la cantidad de fallos que realiza.",
+   "enlace": "https://as.com/futbol/internacional/maresca-hay-que-dar-descanso-a-donnarumma-encaja-goles-tontos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T10:45:03.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253384_074005_still.0000001.jpg",
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -60,7 +191,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T10:34:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/AYZCSCG5YVFU5BOIFNQ65Z2L7A.jpg?auth=ac6ecc6aff5689989118ac910d9761b234aefa5c5d4f9b4df50084b266bb4ebb&smart=true&width=1920&height=1080",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -70,17 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Todas las cantadas de Donnarumma: el recopilatorio es tremendo",
-   "resumen": "El portero del Manchester City protagonizó una cantada tremenda ante el Newcastle. En los últimos tiempos no ha estado muy acertado. Estos son algunos de sus errores más groseros.",
-   "enlace": "https://as.com/futbol/videos/todas-las-cantadas-de-donnarumma-el-recopilatorio-es-tremendo-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T09:23:01.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
-   "calor": 5.2
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -90,27 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:56:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "JJ Gabriel, en enero y de puntillas",
-   "resumen": "El cambio de reglamento que entra en vigor el 1 de enero no posibilita que el jugador pueda firmar más de tres años el que será su primer contrato como profesional.",
-   "enlace": "https://as.com/futbol/primera/jj-gabriel-en-enero-y-de-puntillas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T08:24:03.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253379_071151_still.0000001.jpg",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Sevilla aparece en la puja por Ilyass Hidaoui",
-   "resumen": "El joven central marroquí también puede jugar como lateral derecho y ha sido vinculado con anterioridad a Barcelona, Ajax y Everton",
-   "enlace": "https://as.com/futbol/el-sevilla-aparece-en-la-puja-por-ilyass-hidaoui-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T07:59:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLD2AW4XFFB4RAXK4R7VZEP23A.jpg?auth=7b91fae622e4e4a280b7634aa43e93efe8d8623df3ed6c1be7d43aaa97001e63",
-   "calor": 4.5
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -130,27 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Hay caso Zubimendi",
-   "resumen": "El centrocampista, fichado hace año y medio por 70 millones, ha desaparecido de las alineaciones del Arsenal. Los problemas físicos han complicado todavía más su situación.",
-   "enlace": "https://as.com/futbol/internacional/hay-caso-zubimendi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T07:29:23.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261118/1239035_080608_still.0000001.jpg",
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El fenómeno Fortuño",
-   "resumen": "El canterano del Espanyol, que esperaba su oportunidad desde 2022, la está aprovechando a destajo: es el portero de Primera que más para y acaba la mitad de sus partidos imbatido.",
-   "enlace": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T07:27:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SIFZKFGKJFRTOY2TKGVGN7HVI.jpg?auth=1464eafce718523e562cdd25efed7b6ae2c9528c13d2a043d7518f74377abcc6",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -160,17 +241,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De no poder caminar y pedir que le “corten las piernas”, a volver a jugar un partido de fútbol sin dolor: el resurgir de Gabriel Batistuta",
-   "resumen": "El ex futbolista e ídolo de generaciones disfrutó de la despedida de Carlos Tevez sin ningún dolor en sus tobillos",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/de-no-poder-caminar-y-pedir-que-le-corten-las-piernas-a-volver-a-jugar-un-partido-de-futbol-sin-dolor-el-resurgir-de-gabriel-batistuta/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T05:34:40.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WPZP6U4HMZD75NSLG6VEREQIFE.JPG?auth=06c8421b36c65b062b7566b50cdfa30315be25c8a8ff9bd021169864dc4e2501&smart=true&width=2880&height=1920",
-   "calor": 3.3
+   "calor": 5.3
   },
   {
    "deporte": "beisbol",
@@ -180,7 +251,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 5.3
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 3.1
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -200,7 +271,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 8.5,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -211,7 +282,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +292,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -231,58 +302,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La particular comparación que hizo una estrella del fútbol con Messi y Cristiano Ronaldo a más de tres años de su retiro",
-   "resumen": "Eden Hazard analizó si podría sentarse a la mesa de los jugadores que eclipsaron este deporte durante las últimas dos décadas",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/la-particular-comparacion-que-hizo-una-estrella-del-futbol-con-messi-y-cristiano-ronaldo-a-mas-de-tres-anos-de-su-retiro/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T01:59:46.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La cruda confesión de una figura del fútbol femenino que sufrió dos abortos espontáneos mientras espera a su primera hija",
-   "resumen": "La sueca Fridolina Rolfö relató cómo atravesó esas pérdidas cuando era jugadora del Barcelona. La vida le dio una revancha y será madre",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/la-cruda-confesion-de-una-figura-del-futbol-femenino-que-sufrio-dos-abortos-espontaneos-mientras-espera-a-su-primera-hija/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T01:20:51.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lula coloca a Neymar como el último 'crack' brasileño y planta la duda sobre Vini Jr.",
-   "resumen": "Las declaraciones de Lula se producen tras un año de reiterados cruces con el exdelantero del Barcelona y el París Saint-Germain (PSG), y actual jugador del Santos.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261226/lula-coloca-neymar-ultimo-crack-brasileno-planta-duda-sobre-vini-jr_935123.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-27T01:01:33.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Ascender no me ha cambiado: unos compraron coches y yo vendí el mío”",
-   "resumen": "El técnico del Racing, José Alberto, es uno de los triunfadores del 2026: “Trabajar con un psicólogo es lo mejor que he hecho”. Y, a sus 44 años, es uno de los que más futuro tiene: “Santander es…",
-   "enlace": "https://as.com/futbol/primera/ascender-no-me-ha-cambiado-unos-compraron-coches-y-yo-vendi-el-mio-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T00:23:59.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253272_091006_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bisiwu, missing",
-   "resumen": "Los agentes del belga y el Barça discuten una posible cesión después de que el jugador haya sido invisible para Flick. La adaptación no le ha resultado sencilla.",
-   "enlace": "https://as.com/futbol/primera/bisiwu-missing-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T00:06:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FMH67GPGVNMC7NZFJWWWRZ2C7M.jpg?auth=5bbeb797d3e98242dfc7baeb229391c8d7a08635f62a15f8ea9f9613d08b8e2f",
-   "calor": 1.5
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -344,37 +364,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:11:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: “Soy un hombre de palabra”: Towns sacrifica millones en NY",
-   "resumen": "Karl-Anthony Towns afirmó este viernes que se sintió sorprendido al conseguir una extensión de contrato en Nochebuena con los New York Knicks . El pívot All-Star y el equipo acordaron el jueves una…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny/3758915",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T15:27:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Premier League: Brighton golea en casa del Fulham y va segundo",
-   "resumen": "El Brighton continúa siendo la revelación de la Premier League y este sábado, en la 17ª jornada del torneo inglés, goleó 4-0 en casa del Fulham para colocarse provisionalmente segundo en la…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo/3759030",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T15:16:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo-2638b8d3-focus-0.2-0.26-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Luka Doncic le hizo un regalo a cada uno de los empleados",
-   "resumen": "Luka Doncic se hizo sentir en el Crypto.com Arena , a pesar de no haber podido jugar con Los Angeles Lakers este viernes contra los Philadelphia 76ers. Gesto con empleados La estrella de los Lakers le…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados/3758911",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T14:16:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados-9ee01cf7-focus-0.03-0.29-400-300.jpg",
    "calor": 1.5
   },
   {

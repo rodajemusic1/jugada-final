@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T18:55:59.396Z",
+ "actualizado": "2026-12-27T19:47:56.697Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -8,7 +8,7 @@ window.DATOS = {
    "resumen": "Sigue en directo la retransmisión del partido de la jornada 14 de la ACB (Liga Endesa) entre Barça y Real Madrid; hoy, a partir de las 21:00 horas, en AS.",
    "enlace": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T18:51:38.000Z",
+   "fecha": "2026-12-27T19:47:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AZ5POTJE6BNDJI3JRJTUEKARXM.jpg?auth=69833336d83e52356391d2c4eb5b9632c64b8d980edb0ff7761198cab822dcc2",
    "calor": 15.5,
    "medios": 3
@@ -19,10 +19,31 @@ window.DATOS = {
    "resumen": "Sigue el directo, en vivo y online, del Crystal Palace contra el Arsenal, correspondiente a la jornada 17 de la Premier League, en AS.com.",
    "enlace": "https://as.com/futbol/internacional/crystal-palace-arsenal-en-directo-premier-league-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T18:50:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJV6QSWMCBNB7HH3ZBMPOQST4A.jpg?auth=b742ed459e1532ecb64b3925e3d2e3628be0c73fe5561c588c87e1580b0fb2b0",
+   "fecha": "2026-12-27T19:46:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXX3KGIZ7ZO7HC7OCSCOKFUJJY.jpg?auth=6574d2a13e44dc670f556770440f002ce28a68dee5bfad8f3a6b4c276f5595f9",
    "calor": 15.5,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Manchester United vs Nottingham Forest, jornada 17 de Premier League",
+   "resumen": "El Manchester sale de los puestos de descenso gracias a los goles de Tielemans y de Rashford, dos años después.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-manchester-united-vs-nottingham-forest-jornada-17-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T19:44:35.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253456_184442_still.0000001.jpg",
+   "calor": 15.5,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Clásico de despachos",
+   "resumen": "Barça y Madrid, que se enfrentan en Navidad como manda la tradición, han renovado su ‘staff’ y han hecho una veintena de movimientos este curso.",
+   "enlace": "https://as.com/baloncesto/clasico-de-despachos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T19:44:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
+   "calor": 7.5
   },
   {
    "deporte": "futbol",
@@ -30,9 +51,30 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T18:45:00.000Z",
+   "fecha": "2026-12-27T19:35:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Manchester United de Mauricio Pochettino le ganó 2-0 al Nottingham Forest y salió de la zona de descenso en la Premier League",
+   "resumen": "Los Diablos Rojos consiguieron un triunfo fundamental para escapar de la zona baja",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-manchester-united-de-mauricio-pochettino-le-gano-2-0-al-nottingham-forest-y-salio-de-la-zona-de-descenso-en-la-premier-league/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T19:24:16.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WSQFLI6GBFG7BLJRFZ53RLFKVI.JPG?auth=4301c664fc34da4500a8e16de992c73148027950c919fc03cf792cbcca2eadaa&smart=true&width=1594&height=897",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Kuric resucita al Andorra",
+   "resumen": "Un duelo vital para la permanencia en la ACB va a parar a las manos de MoraBanc Andorra, que se deshizo en su cancha de Ilerna Leida. Kuric, clave.",
+   "enlace": "https://as.com/baloncesto/acb/kuric-resucita-al-andorra-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T18:43:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYW65MYXCNN3ZGAVKZ227EFWJQ.jpg?auth=2bf1198bfb673c30b6288f19bf985f16dcb7384a64401fd8ee53d5eebcf3fa2e",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -42,7 +84,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T18:36:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FO3ZNJGXKRENDDYORKF6DRCHYE.JPG?auth=b8aab34ae7df819d381dbcae0a4e1f9e1fd1499218ab23804eceae7a06c48993&smart=true&width=4443&height=2499",
-   "calor": 11.3,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -53,7 +95,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T18:29:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253456_184442_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "beisbol",
@@ -63,17 +105,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 9.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "¡Casi se cae Old Trafford! Locura de gol de Rashford",
-   "resumen": "Más de dos años después, Marcus Rashford volvió a marcar con el Manchester United. El delantero inglés anotó ante el Nottingham Forest y puso fin a una sequía que se prolongaba desde diciembre de…",
-   "enlace": "https://as.com/futbol/videos/hubo-que-esperar-mas-de-dos-anos-pero-merecio-la-pena-rashford-enloquece-old-trafford-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T17:52:15.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253451_175141_still.0000001.jpg",
-   "calor": 7
+   "calor": 8.7
   },
   {
    "deporte": "baloncesto",
@@ -81,9 +113,9 @@ window.DATOS = {
    "resumen": "Casademont Zaragoza se acerca al objetivo de la Copa del Rey después de ganar a domicilio en la pista de Recoletas San Pablo Burgos. Ejim, efectivo nada más aterrizar.",
    "enlace": "https://as.com/baloncesto/acb/este-zaragoza-apunta-alto-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-27T17:48:00.000Z",
+   "fecha": "2026-12-27T17:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWUVBDUMXFOIBLHCTOH3UMODDE.jpg?auth=26090cdf5408463b02997df2570b211fcaac8fc2c268ef4c8d07beaa3395d4cd",
-   "calor": 6.9
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -93,7 +125,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T17:35:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2I7E5BNARIJZJDOJO6LK6ZUXA.jpg?auth=959c5a01618cda5ecbcdbd8bd28d048d8e72c1e2842f721bfcd558878dfa19ca",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -103,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:52:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YV2LLFJPRBLBDNGOB3G3MC5TZI.jpg?auth=a5a1cf0461ddae0be0b2483365bc465c146585845893dff38b84a479641f0185",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -113,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:45:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M4S3JE3M3RHNDKLVC45SG24IRU.jpeg?auth=f57771a7edf51273ee09a126df8b43f73f8549e5eb0986d418ae86e152ec475e",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -123,7 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:45:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAXPAG3ZUBMURLXNHR5XWALOKE.jpg?auth=d94658d9601535194ed27d44a4851c31add8de6ea125590d69861f9c90a2c195",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -133,7 +165,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:32:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5JBWZYGKAZEYHKBLOJ5L2SYBGY.jpg?auth=036b9dead36823da79faebd8187eb4b7e545dc1f02017f1b3652c19a841de1a2&smart=true&width=1440&height=810",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -143,7 +175,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:27:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7Y3SV5CQQJFPFMR5GX4L6U6C4I.png?auth=a7ca69255bbc97f957185a15d009416db9c62c0a1aeeeaeedd75c7e1f4431709&smart=true&width=2752&height=1536",
-   "calor": 14.3,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -154,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:22:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -164,7 +196,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:22:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IX5OTX76X5BF7AD7XGSPOKAIPA.JPG?auth=b6bdb777f60332b438eca0a2ba051226a77c6772570d6d0d01c984e50a6c914e&smart=true&width=2527&height=1422",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -174,7 +206,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:04:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EMUCHBMQKZEKFD7DXJJMPAVDWM.jpg?auth=bbe723a61690094954cff722630cf5527d99c39e1c099360fdd8dfe4541551e4&smart=true&width=1920&height=1080",
-   "calor": 14.1,
+   "calor": 13.6,
    "medios": 3
   },
   {
@@ -185,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:00:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253443_160929_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -195,18 +227,28 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T15:13:05.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6cad3e9c392.r_d.865-148-0.webp",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
-   "deporte": "futbol",
-   "titulo": "La locura tiene nombre: Hugo Galdeano, el hijo de Apoño y la estrella del Barça",
-   "resumen": "Fue aclamado por más de 50 niños presentes en el Gran Canaria. “Hugo, una foto, por fa”, le gritaban y el extremo se acercó a hacerse varias.",
-   "enlace": "https://as.com/futbol/primera/la-locura-tiene-un-nombre-hugo-galdeano-el-hijo-de-apono-y-estrella-del-barca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T14:58:33.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253431_152637_still.0000001.jpg",
-   "calor": 9.5,
+   "deporte": "beisbol",
+   "titulo": "LIDOM: Edward Olivares reforzará al Licey en el round robin",
+   "resumen": "Los Tigres del Licey anunciaron la contratación del jardinero venezolano Edward Olivares como nuevo refuerzo para la etapa semifinal del torneo de béisbol otoño-invernal 2026-27. Olivares , de 30…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin/3759503",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T15:01:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin-b642e564-focus-0.44-0.45-400-300.jpg",
+   "calor": 11.1,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "MLB: Muere en accidente el prospecto de los Marlins, Pedro Montero",
+   "resumen": "Pedro Montero , un lanzador derecho prospecto de los Miami Marlins cuya recta había alcanzado las 97 mph, murió la madrugada del domingo en un accidente de tránsito en El Cercado, su ciudad natal en…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero/3759489",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T14:34:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -216,7 +258,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +268,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:44:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -236,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +288,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -256,7 +298,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T11:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-0-0.6-400-300.jpg",
-   "calor": 11.6,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -267,7 +309,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -277,7 +319,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -287,7 +329,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -297,7 +339,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -320,16 +362,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Flagg mira a los ojos a Wembanyama",
-   "resumen": "El forward/jugador total de Dallas Mavericks firma otra exhibición contra los Suns y escala hacia el nivel de los aspirantes al MVP. El pasado lunes cumplió 20 años.",
-   "enlace": "https://as.com/baloncesto/nba/flagg-mira-a-los-ojos-a-wembanyama-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T05:08:17.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Round Robin: las fortalezas y debilidades de los cuatro aspirantes a la final",
    "resumen": "Estrellas Orientales, Tigres del Licey, Leones del Escogido y Águilas Cibaeñas vuelven al terreno con un objetivo común: conseguir uno de los dos boletos disponibles para la serie final.",
@@ -339,16 +371,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La encrucijada de Sekulic: Martin, Robinson o Dainja",
-   "resumen": "El esloveno debe descartar a un extracomunitario para el Clásico. El imponente estreno del pívot en la Euroliga y la presencia de Tavares pueden condicionar.",
-   "enlace": "https://as.com/baloncesto/la-encrucijada-de-sekulic-martin-robinson-o-dainja-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T03:58:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -369,7 +391,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 3.5
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -389,7 +412,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 3.5
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -440,16 +464,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-24T22:56:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Congresistas critican la respuesta de MLB y exigen transparencia",
-   "resumen": "La extensa carta de 25 páginas que el comisionado de las Grandes Ligas , Rob Manfred , envió el miércoles al Congreso de los Estados Unidos no logró calmar los ánimos en el Capitolio en torno al…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/congresistas-critican-la-respuesta-de-mlb-y-exigen-transparencia/3758220",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T20:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/congresistas-critican-la-respuesta-de-mlb-y-exigen-transparencia-bb18d744-focus-0-0-400-300.jpg",
    "calor": -4.5
   },
   {
@@ -510,16 +524,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Wellington Cepeda no dirigió al Licey por lealtad a Gilbert Gómez",
-   "resumen": "Wellington Cepeda, coach de banca de los Tigres, rechazó la oferta de ser manager del Licey por lealtad a Gilbert Gómez.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/wellington-cepeda-dirigio-licey-lealtad-gilbert_934851.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T04:00:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
    "calor": -2.5
   }
  ],

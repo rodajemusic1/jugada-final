@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T19:47:56.697Z",
+ "actualizado": "2026-12-27T20:48:10.277Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -8,10 +8,10 @@ window.DATOS = {
    "resumen": "Sigue en directo la retransmisión del partido de la jornada 14 de la ACB (Liga Endesa) entre Barça y Real Madrid; hoy, a partir de las 21:00 horas, en AS.",
    "enlace": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T19:47:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AZ5POTJE6BNDJI3JRJTUEKARXM.jpg?auth=69833336d83e52356391d2c4eb5b9632c64b8d980edb0ff7761198cab822dcc2",
-   "calor": 15.5,
-   "medios": 3
+   "fecha": "2026-12-27T20:46:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UTVLW74FPBIYJFP57H7Z42AGHE.jpg?auth=90442ba98e1b829fd02fef540fdcf71139ecccc7cb86bb392afd18eeeca0e3b8",
+   "calor": 19.5,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -19,31 +19,10 @@ window.DATOS = {
    "resumen": "Sigue el directo, en vivo y online, del Crystal Palace contra el Arsenal, correspondiente a la jornada 17 de la Premier League, en AS.com.",
    "enlace": "https://as.com/futbol/internacional/crystal-palace-arsenal-en-directo-premier-league-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T19:46:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXX3KGIZ7ZO7HC7OCSCOKFUJJY.jpg?auth=6574d2a13e44dc670f556770440f002ce28a68dee5bfad8f3a6b4c276f5595f9",
-   "calor": 15.5,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Manchester United vs Nottingham Forest, jornada 17 de Premier League",
-   "resumen": "El Manchester sale de los puestos de descenso gracias a los goles de Tielemans y de Rashford, dos años después.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-manchester-united-vs-nottingham-forest-jornada-17-de-premier-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T19:44:35.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253456_184442_still.0000001.jpg",
-   "calor": 15.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Clásico de despachos",
-   "resumen": "Barça y Madrid, que se enfrentan en Navidad como manda la tradición, han renovado su ‘staff’ y han hecho una veintena de movimientos este curso.",
-   "enlace": "https://as.com/baloncesto/clasico-de-despachos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T19:44:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 7.5
+   "fecha": "2026-12-27T20:46:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5FSI3FGFEFLTBNYKCHAVQH3Y74.jpg?auth=c0a9e0472831716eedaff1ee87f7c9389714fe711df0e919862861894c0a4c22",
+   "calor": 19.5,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -51,9 +30,143 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T19:35:00.000Z",
+   "fecha": "2026-12-27T20:41:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Obradoiro entra en la pelea por la Copa",
+   "resumen": "Su victoria ante el UCAM le iguala con los murcianos en la clasificación y les deja a un triunfo del octavo puesto.",
+   "enlace": "https://as.com/baloncesto/acb/el-obradoiro-entra-en-la-pelea-por-la-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T20:36:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW5DZWZM6VMYXOKCHLWQJCW42Q.jpg?auth=7df3f5a4bc298e96f7d7d610c4f6b56c7a1113b3096c1278166f35c290a814f1",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Boca Juniors cerró la cesión a préstamo de dos futbolistas",
+   "resumen": "Por pedido de Rodolfo Arruabarrena, los jugadores continuarán sus carreras en otros clubes. Los detalles",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T20:33:27.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Valencia asalta el fortín de Girona",
+   "resumen": "Los taronjas se mantienen en la segunda plaza tras una victoria trabajada en Fontajau, donde los locales aún no conocían la derrota.",
+   "enlace": "https://as.com/baloncesto/acb/el-valencia-asalta-el-fortin-de-girona-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T20:29:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2GBB5YKSXZOPHLR5FMMFZ3J3ZY.jpg?auth=68114870077444f99c0318c41be3a1b49be214bccfb0bda5d7a43e1600920a53",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Fallece Pedro Montero, lanzador de los Miami Marlins",
+   "resumen": "Montero firmó su contrato como pelotero profesional con los Marlins el pasado 15 de enero de 2025.",
+   "enlace": "https://listindiario.com/el-deporte/20261227/facellece-pedro-montero-lanzador-miami-marlins_935184.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-27T20:26:12.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3171d7e93d3.jpeg",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se terminó temporada para Irving, de Bucs: fuentes",
+   "resumen": "No se espera que el corredor de los Buccaneers, Bucky Irving, vuelva a jugar esta temporada, según informaron fuentes de la liga a ESPN.",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17680449/buccaneers-bucky-irving-no-volvera-jugar-esta-temporada",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T20:10:53.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pumas anuncia la llegada de refuerzo",
+   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T20:10:53.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Hazard cree que podía igualar a Cristiano",
+   "resumen": "Hazard recordó sus mejores años como futbolista y respondió sobre el lugar que considera que ocupó frente a dos grandes figuras del futbol mundial.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17677906/eden-hazard-igualar-cristiano-ronaldo-pero-no-a-messi",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T20:10:53.000Z",
+   "imagen": null,
+   "calor": 9.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Carolina sigue al frente pese a 3 capturas de Bryce Young",
+   "resumen": "El quarterback de Pittsburgh inicia su primer partido en la NFL ante uno de los rivales más explosivos de la liga.",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nfl/juego/_/juegoId/401873144/panthers-steelers",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T20:07:08.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El arquero de Portugal contó detalles del conflicto que derivó en el retiro de Cristiano Ronaldo de la selección: “La energía no era buena”",
+   "resumen": "Diogo Costa explicó que los jugadores notaron la tensión entre CR7 y el entrenador Jorge Jesus, una situación que luego derivó en la salida del delantero luso",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-arquero-de-portugal-conto-detalles-del-conflicto-que-derivo-en-el-retiro-de-cristiano-ronaldo-de-la-seleccion-la-energia-no-era-buena/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T20:07:04.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VJNTIXPON5CFXJSNQ5OQEYEP3I.JPG?auth=10ede2ac33c5ae2962d44254e92a37f147794c81861cb564af4d4bef67aaf3af&smart=true&width=2769&height=1558",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las polémicas declaraciones del presidente de Brasil sobre Vinicius: juzguen ustedes",
+   "resumen": "Lula da Silva ha encendido el debate en Brasil con unas declaraciones sobre Vinicius durante una transmisión en directo. Unas palabras que sitúan al madridista en el centro de la polémica y que…",
+   "enlace": "https://as.com/futbol/videos/las-polemicas-declaraciones-del-presidente-de-brasil-sobre-vinicius-juzguen-ustedes-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T19:57:11.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253404_111603_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Clásico de despachos",
+   "resumen": "Barça y Madrid, que se enfrentan en Navidad como manda la tradición, han renovado su ‘staff’ y han hecho una veintena de movimientos este curso.",
+   "enlace": "https://as.com/baloncesto/clasico-de-despachos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T19:54:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fichajes: Real Madrid quiere a Haaland u Olise si Vinícius se va",
+   "resumen": "Repasamos las últimas noticias y rumores de transferencias de todo el mundo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17680069/real-madrid-fichajes-haaland-olise-salida-vinicius",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T19:44:02.000Z",
+   "imagen": null,
+   "calor": 17.5,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tigres alista segunda oferta por Miguel Merentiel",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T19:43:47.000Z",
+   "imagen": null,
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -63,7 +176,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T19:24:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WSQFLI6GBFG7BLJRFZ53RLFKVI.JPG?auth=4301c664fc34da4500a8e16de992c73148027950c919fc03cf792cbcca2eadaa&smart=true&width=1594&height=897",
-   "calor": 15.3,
+   "calor": 18.8,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Joao Pedro lidera la victoria del Chelsea, que asciende posiciones",
+   "resumen": "Los Blues se meten a la casa de uno de los coleros de la Premier League con la encomienda de sacar la victoria.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401878736",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T19:19:30.000Z",
+   "imagen": null,
+   "calor": 13.3,
    "medios": 3
   },
   {
@@ -74,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T18:43:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYW65MYXCNN3ZGAVKZ227EFWJQ.jpg?auth=2bf1198bfb673c30b6288f19bf985f16dcb7384a64401fd8ee53d5eebcf3fa2e",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -84,7 +208,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T18:36:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FO3ZNJGXKRENDDYORKF6DRCHYE.JPG?auth=b8aab34ae7df819d381dbcae0a4e1f9e1fd1499218ab23804eceae7a06c48993&smart=true&width=4443&height=2499",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -95,7 +219,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T18:29:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253456_184442_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -105,7 +229,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 8.7
+   "calor": 8.2
   },
   {
    "deporte": "baloncesto",
@@ -115,7 +239,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T17:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWUVBDUMXFOIBLHCTOH3UMODDE.jpg?auth=26090cdf5408463b02997df2570b211fcaac8fc2c268ef4c8d07beaa3395d4cd",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -125,99 +249,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T17:35:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2I7E5BNARIJZJDOJO6LK6ZUXA.jpg?auth=959c5a01618cda5ecbcdbd8bd28d048d8e72c1e2842f721bfcd558878dfa19ca",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dani Martínez, vigilado desde Italia, apunta a Osasuna",
-   "resumen": "La Fiorentina y la Roma tenían en la agenda al canterano rojiblanco, que está cerca de Pamplona mediante la fórmula del 50%. El Atlético ya sondea el mercado de laterales izquierdos.",
-   "enlace": "https://as.com/futbol/primera/dani-martinez-tentado-desde-italia-apunta-a-osasuna-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T16:52:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YV2LLFJPRBLBDNGOB3G3MC5TZI.jpg?auth=a5a1cf0461ddae0be0b2483365bc465c146585845893dff38b84a479641f0185",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Coudet ya está en Elche para inicia su nueva aventura",
-   "resumen": "El técnico argentino ha acudido a las instalaciones del club y, a partir de mañana, se pondrá a las órdenes del equipo.",
-   "enlace": "https://as.com/futbol/primera/coudet-ya-esta-en-elche-para-inicia-su-nueva-aventura-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T16:45:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M4S3JE3M3RHNDKLVC45SG24IRU.jpeg?auth=f57771a7edf51273ee09a126df8b43f73f8549e5eb0986d418ae86e152ec475e",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Bruyne tensa la cuerda y no regresa de las vacaciones",
-   "resumen": "De Bruyne está a punto de despedirse del Nápoles: no estuvo presente en el grupo que se reencontró en el centro de entrenamiento del club. El próximo destino es el PSV.",
-   "enlace": "https://as.com/futbol/internacional/de-bruyne-tensa-la-cuerda-y-no-regresa-de-las-vacaciones-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T16:45:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAXPAG3ZUBMURLXNHR5XWALOKE.jpg?auth=d94658d9601535194ed27d44a4851c31add8de6ea125590d69861f9c90a2c195",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las increíbles fotos y los videos de la visita de una leyenda del fútbol que participó de la despedida de Tevez al Glaciar Perito Moreno",
-   "resumen": "Edwin van der Sar, que dijo presente en La Bombonera y ya había visitado a Mendoza, disfruta de sus días en el país por la Patagonia",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/las-increibles-fotos-y-los-videos-de-la-visita-de-una-leyenda-del-futbol-que-participo-de-la-despedida-de-tevez-al-glaciar-perito-moreno/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T16:32:53.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/5JBWZYGKAZEYHKBLOJ5L2SYBGY.jpg?auth=036b9dead36823da79faebd8187eb4b7e545dc1f02017f1b3652c19a841de1a2&smart=true&width=1440&height=810",
    "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La atajada imposible de Dibu Martínez en la línea que fue decisiva para el triunfo del Chelsea en la Premier League",
-   "resumen": "El arquero argentino tuvo una destacada presentación en la victoria por 3-1 sobre el Coventry City y se lució con una notable intervención en un momento clave del duelo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/la-atajada-imposible-de-dibu-martinez-en-la-linea-que-fue-decisiva-para-el-triunfo-del-chelsea-en-la-premier-league/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T16:27:05.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7Y3SV5CQQJFPFMR5GX4L6U6C4I.png?auth=a7ca69255bbc97f957185a15d009416db9c62c0a1aeeeaeedd75c7e1f4431709&smart=true&width=2752&height=1536",
-   "calor": 13.8,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arbeloa, al borde de la destitución",
-   "resumen": "El Fulham sopesa el cese del técnico español, seis meses después de su llegada, tras encadenar 10 partidos sin ganar. Los ‘cottagers’ son 17º con 13 puntos.",
-   "enlace": "https://as.com/futbol/internacional/arbeloa-al-borde-de-la-destitucion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T16:22:46.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El cambio de look de una figura de Boca Juniors durante sus vacaciones que sorprendió a los fanáticos",
-   "resumen": "El futbolista, pieza clave para el Vasco Arruabarrena, disfruta de sus últimos días de descanso antes de sumarse a la pretemporada el próximo 2 de enero",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-cambio-de-look-de-una-figura-de-boca-juniors-durante-sus-vacaciones-que-sorprendio-a-los-fanaticos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T16:22:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/IX5OTX76X5BF7AD7XGSPOKAIPA.JPG?auth=b6bdb777f60332b438eca0a2ba051226a77c6772570d6d0d01c984e50a6c914e&smart=true&width=2527&height=1422",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Empujones, golpes y un intento de robo: el caótico episodio que vivió una figura del Real Madrid durante un concierto",
-   "resumen": "Yan Diomande debió ser evacuado por policías y personal de seguridad luego de quedar rodeado por asistentes en el estadio olímpico de Ébimpé, en Abiyán",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/empujones-golpes-y-un-intento-de-robo-el-caotico-episodio-que-vivio-una-figura-del-real-madrid-durante-un-concierto/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T16:04:24.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/EMUCHBMQKZEKFD7DXJJMPAVDWM.jpg?auth=bbe723a61690094954cff722630cf5527d99c39e1c099360fdd8dfe4541551e4&smart=true&width=1920&height=1080",
-   "calor": 13.6,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "João Pedro vuelve por Navidad",
-   "resumen": "Antes de ser sustituido por molestias, el brasileño marcó un hat-trick en su 1ª titularidad desde octubre para dar los 3 puntos al Chelsea. Suma 8 goles en 8 jornadas.",
-   "enlace": "https://as.com/futbol/internacional/joao-pedro-vuelve-por-navidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T16:00:50.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253443_160929_still.0000001.jpg",
-   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +259,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T15:13:05.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6cad3e9c392.r_d.865-148-0.webp",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -237,7 +269,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T15:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin-b642e564-focus-0.44-0.45-400-300.jpg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -248,7 +280,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T14:34:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
-   "calor": 4.9
+   "calor": 8.4,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -258,7 +291,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -268,7 +301,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:44:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
-   "calor": 4.5
+   "calor": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bronny supera a LeBron en el primer juego padre-hijo de NBA",
+   "resumen": "El alero de los Sixers, LeBron James, y el base de los Lakers, Bronny James, se convirtieron en el primer dúo de padre e hijo en enfrentarse en la NBA",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17677617/nba-lakers-76ers-bronny-james-lebron-primer-padre-hijo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T13:28:15.000Z",
+   "imagen": null,
+   "calor": 10.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -278,7 +322,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -288,7 +332,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -298,8 +342,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T11:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-0-0.6-400-300.jpg",
-   "calor": 11.2,
-   "medios": 3
+   "calor": 14.7,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -309,37 +353,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 2.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Olympiacos se hace con Loyd",
-   "resumen": "Jordan Loyd salta del Efes al Olympiacos, reforzando al vigente campeón de la Euroliga en la posición de escolta. El mercado sigue candente antes de que comience la segunda vuelta.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-olympiacos-se-hace-con-loyd-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T08:59:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 2.1
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Baba Miller hace el mate del año en la NBA: es una auténtica salvajada",
-   "resumen": "El jugador español de los Clippers firmó este monstruoso póster en su mejor actuación como jugador de la NBA.",
-   "enlace": "https://as.com/baloncesto/videos/baba-miller-hace-el-mate-del-ano-en-la-nba-es-una-autentica-salvajada-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T07:36:41.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Jordi Fernández reconstruye un desastre",
-   "resumen": "Los Nets están siendo un equipo serio, digno y competitivo en el mes de diciembre, con razones para un renacido optimismo: Mikel Brown Jr, Trey Murphy III...",
-   "enlace": "https://as.com/baloncesto/nba/jordi-fernandez-reconstruye-un-desastre-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T07:33:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 1.5
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -402,7 +416,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T14:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/20/junior-caminero-gana-el-premio-juan-marichal-al-mejor-dominicano-en-gl-3e91f540-focus-0.04-0.53-400-300.jpg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -412,7 +426,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -515,16 +529,6 @@ window.DATOS = {
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Los principales líderes de la LIDOM",
-   "resumen": "Ronny Simon fue el pelotero más productivo esta temporada del béisbol invernal.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261224/principales-lideres-lidom_934853.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T04:00:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c5e665fed2.r_d.1357-175-0.jpeg",
-   "calor": -2.5
   }
  ],
  "cronicas": [
@@ -3819,149 +3823,20 @@ window.DATOS = {
     "c-lidom-851513"
    ],
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-nba-401910150",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T20:30Z",
-   "titulo": "Los Raptors sobreviven 108-106 ante los Rockets en un final apretado",
-   "entradilla": "Los Raptors derrotaron 108-106 a los Rockets el domingo 20 de diciembre en el Scotiabank Arena.",
-   "parrafos": [
-    "Por los Raptors, Collin Murray-Boyles fue el máximo anotador con 20 puntos, RJ Barrett capturó 9 rebotes y Immanuel Quickley repartió 7 asistencias.",
-    "El tercer cuarto marcó la diferencia: los Raptors lo ganaron 31-20.",
-    "En los Rockets, Alperen Sengun fue el máximo anotador con 26 puntos y 10 rebotes.",
-    "Los Raptors quedan con récord de 12-16; los Rockets, con 21-8."
-   ],
-   "marcador": {
-    "visita": "Rockets",
-    "vc": 106,
-    "local": "Raptors",
-    "lc": 108
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Rockets",
-      32,
-      27,
-      20,
-      27,
-      106
-     ],
-     [
-      "Raptors",
-      29,
-      22,
-      31,
-      26,
-      108
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882763",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T20:00Z",
-   "titulo": "Doblete de Kylian Mbappé en la victoria del Real Madrid ante el Deportivo",
-   "entradilla": "El Real Madrid derrotó 3-0 al Deportivo el domingo 20 de diciembre en Riazor, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 20, un penalti transformado por Kylian Mbappé abrió el marcador para el Real Madrid (0-1). Al minuto 65, un gol de Kylian Mbappé amplió la ventaja del Real Madrid (0-2). Al minuto 78, un gol de Jude Bellingham aumentó la cuenta (0-3).",
-    "El Real Madrid tuvo el 56% de la posesión y remató 14 veces (6 a puerta), frente a 14 remates (7 a puerta) del Deportivo."
-   ],
-   "marcador": {
-    "visita": "Real Madrid",
-    "vc": 3,
-    "local": "Deportivo",
-    "lc": 0
-   },
-   "goles": [
-    {
-     "min": "20'",
-     "jugador": "Kylian Mbappé",
-     "equipo": "Real Madrid",
-     "tipo": "pen."
-    },
-    {
-     "min": "65'",
-     "jugador": "Kylian Mbappé",
-     "equipo": "Real Madrid",
-     "tipo": ""
-    },
-    {
-     "min": "78'",
-     "jugador": "Jude Bellingham",
-     "equipo": "Real Madrid",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910149",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T20:00Z",
-   "titulo": "Los Nets sobreviven 105-102 ante los Wizards en un final apretado",
-   "entradilla": "Los Nets derrotaron 105-102 a los Wizards el domingo 20 de diciembre en el Barclays Center.",
-   "parrafos": [
-    "Por los Nets, Trey Murphy III fue el máximo anotador con 22 puntos, Mikel Brown Jr. capturó 8 rebotes y Julius Randle repartió 8 asistencias.",
-    "El segundo cuarto marcó la diferencia: los Nets lo ganaron 23-16.",
-    "En los Wizards, Anthony Davis fue el máximo anotador con 23 puntos y 9 rebotes y Trae Young repartió 9 asistencias.",
-    "Los Nets quedan con récord de 10-18; los Wizards, con 10-19."
-   ],
-   "marcador": {
-    "visita": "Wizards",
-    "vc": 102,
-    "local": "Nets",
-    "lc": 105
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Wizards",
-      33,
-      16,
-      26,
-      27,
-      102
-     ],
-     [
-      "Nets",
-      28,
-      23,
-      28,
-      26,
-      105
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T20:30Z",
+   "local": "Rockets",
+   "visita": "Thunder",
+   "lc": 9,
+   "vc": 12,
+   "vivo": true,
+   "estado": "7:34 - 1st"
+  },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
@@ -4051,23 +3926,13 @@ window.DATOS = {
    "cid": "c-nba-401910187"
   },
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T20:30Z",
-   "local": "Rockets",
-   "visita": "Thunder",
-   "lc": null,
-   "vc": null,
-   "estado": "4:30 p. m."
-  },
-  {
    "deporte": "beisbol",
    "liga": "LIDOM",
    "fecha": "2026-12-27T21:00:00Z",
    "local": "Estrellas Orientales",
    "visita": "Águilas Cibaeñas",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "5:00 p. m."
   },
   {
@@ -4076,8 +3941,8 @@ window.DATOS = {
    "fecha": "2026-12-27T21:00:00Z",
    "local": "Tigres del Licey",
    "visita": "Leones del Escogido",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "5:00 p. m."
   },
   {

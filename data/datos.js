@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T05:00:03.043Z",
+ "actualizado": "2026-12-27T05:54:34.824Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "De no poder caminar y pedir que le “corten las piernas”, a volver a jugar un partido de fútbol sin dolor: el resurgir de Gabriel Batistuta",
+   "resumen": "El ex futbolista e ídolo de generaciones disfrutó de la despedida de Carlos Tevez sin ningún dolor en sus tobillos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/de-no-poder-caminar-y-pedir-que-le-corten-las-piernas-a-volver-a-jugar-un-partido-de-futbol-sin-dolor-el-resurgir-de-gabriel-batistuta/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T05:34:40.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WPZP6U4HMZD75NSLG6VEREQIFE.JPG?auth=06c8421b36c65b062b7566b50cdfa30315be25c8a8ff9bd021169864dc4e2501&smart=true&width=2880&height=1920",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Flagg mira a los ojos a Wembanyama",
+   "resumen": "El forward/jugador total de Dallas Mavericks firma otra exhibición contra los Suns y escala hacia el nivel de los aspirantes al MVP. El pasado lunes cumplió 20 años.",
+   "enlace": "https://as.com/baloncesto/nba/flagg-mira-a-los-ojos-a-wembanyama-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T05:08:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UFZZOTBD2BO57OS6WOAQI3ZO5E.jpg?auth=1e9bb652d891571b1a6bbb11a59ec5fbcf38e210dedb624fe072103052be6f40",
+   "calor": 7.1
+  },
   {
    "deporte": "beisbol",
    "titulo": "Round Robin: las fortalezas y debilidades de los cuatro aspirantes a la final",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 9
+   "calor": 8.5
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 15,
+   "calor": 14.5,
    "medios": 3
   },
   {
@@ -51,7 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -61,7 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
@@ -72,7 +92,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T01:01:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "beisbol",
@@ -82,7 +102,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 15,
+   "calor": 14.6,
    "medios": 3
   },
   {
@@ -93,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T23:36:08.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/UK3CL6XNBBEJDCRHVSBQZ5EZ7Q.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -103,7 +123,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -113,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:31:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PBODCP3GKBCDHMMIFGU76E3ZPM.jpg?auth=6b7d297c705539567717527ac1b273f25de6f4bb36dc7c29074843375acc5952",
-   "calor": 12.3,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -124,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:15:54.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253362_222842_still.0000001.jpg",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -134,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMCFBK6GFRA3ZLQK4BMOEIOEUM.jpg?auth=fe51698e3fd037c2215a67b28c8f8be82311215f451019bcd977d568fd12de10",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -144,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T21:43:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -154,7 +174,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:57:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/premier-league-manchester-city-y-brighton-presionan-al-arsenal-593e908e-focus-0.09-0.32-400-300.jpg",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 3
   },
   {
@@ -165,7 +185,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets-ab553df1-focus-0.23-0.46-400-300.jpg",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -175,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:24:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SP26XKVZ3NI75MMV2HITSPOWQI.jpg?auth=2facea4f2f99e66acba2dc4102c4e401f6659b92e59dd4478b723fdd2914e252",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -185,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:14:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WQUWFUCZPVLUBH4NBIIYICAD2I.jpg?auth=9891e06d381eb0be4479c13a4099cb791913b154e89aae7ceb87ca006632439a",
-   "calor": 3.1
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:11:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -205,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:59:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FVJZPKCDDZDCDBJSIRBGQM23IE.png?auth=43f1804ff947541626b51b7bc4565429e7f6b077c3643b690743e696f668691b&smart=true&width=691&height=389",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -215,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T19:52:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YYQIZKUCJVLXNCNGTHCHFV62JI.jpg?auth=8bd29a9e6e359474860a1199f3ca1b5d8d811ec13ff96c10e2b2318ffdf386d9",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -225,7 +245,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:51:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1920&height=1080",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -235,17 +255,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:37:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
-   "calor": 2.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Hull y el árbitro frustran a Iraola",
-   "resumen": "Los tigres empataron mientras el Liverpool estaba con un hombre menos, ya que Gomez tuvo que esperar en la banda para poder ingresar nuevamente al partido. Se enfadó Iraola, que vio cómo su equipo…",
-   "enlace": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T19:31:56.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253354_202219_still.0000001.jpg",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -255,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:14:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
-   "calor": 2.1
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -341,14 +351,14 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "NBA: Jokic firma su triple-doble 205 y Nuggets se toman revancha",
-   "resumen": "Nikola Jokic registró el triple-doble número 205 de su carrera en temporada regular con 22 puntos, 14 rebotes y 14 asistencias, Jamal Murray sumó 27 puntos y los Denver Nuggets vencieron 116-108 a los…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha/3758907",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T10:04:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-jokic-firma-su-triple-doble-205-y-nuggets-se-toman-revancha-b8f78432-focus-0.08-0-400-300.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "titulo": "LeBron James guía a 76ers a victoria ante los Lakers en su regreso a Los Ángeles",
+   "resumen": "LeBron anotó 24 puntos y capturó 12 rebotes en su regreso a Los Ángeles, además de establecer un récord al disputar su 21er partido navideño.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-james-guia-76ers-victoria-lakers-regreso-angeles_935053.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-26T03:19:21.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -469,8 +479,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-24T04:42:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": -0.5,
-   "medios": 2
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -535,6 +544,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910194",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T03:30Z",
+   "titulo": "Los Grizzlies arrollan 122-100 a los Clippers",
+   "entradilla": "Los Grizzlies derrotaron 122-100 a los Clippers el sábado 26 de diciembre en el Intuit Dome.",
+   "parrafos": [
+    "Por los Grizzlies, Taylor Hendricks fue el máximo anotador con 23 puntos, Cedric Coward capturó 6 rebotes y Cam Spencer repartió 11 asistencias.",
+    "El primer cuarto marcó la diferencia: los Grizzlies lo ganaron 32-19.",
+    "En los Clippers, Brandon Ingram fue el máximo anotador con 19 puntos, Baba Miller capturó 10 rebotes y Jalen Pickett repartió 7 asistencias.",
+    "Los Grizzlies quedan con récord de 22-11; los Clippers, con 6-24."
+   ],
+   "marcador": {
+    "visita": "Grizzlies",
+    "vc": 122,
+    "local": "Clippers",
+    "lc": 100
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Grizzlies",
+      32,
+      36,
+      31,
+      23,
+      122
+     ],
+     [
+      "Clippers",
+      19,
+      28,
+      31,
+      22,
+      100
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910192",
    "tipo": "cronica",
@@ -4078,10 +4137,10 @@ window.DATOS = {
    "fecha": "2026-12-27T03:30Z",
    "local": "Clippers",
    "visita": "Grizzlies",
-   "lc": 50,
-   "vc": 72,
-   "vivo": true,
-   "estado": "9:38 - 3rd"
+   "lc": 100,
+   "vc": 122,
+   "estado": "Final",
+   "cid": "c-nba-401910194"
   },
   {
    "deporte": "baloncesto",

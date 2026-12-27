@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T08:04:09.384Z",
+ "actualizado": "2026-12-27T08:55:30.373Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "JJ Gabriel, en enero y de puntillas",
+   "resumen": "El cambio de reglamento que entra en vigor el 1 de enero no posibilita que el jugador pueda firmar más de tres años el que será su primer contrato como profesional.",
+   "enlace": "https://as.com/futbol/primera/jj-gabriel-en-enero-y-de-puntillas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T08:24:03.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253379_071151_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T08:15:00.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Sevilla aparece en la puja por Ilyass Hidaoui",
+   "resumen": "El joven central marroquí también puede jugar como lateral derecho y ha sido vinculado con anterioridad a Barcelona, Ajax y Everton",
+   "enlace": "https://as.com/futbol/el-sevilla-aparece-en-la-puja-por-ilyass-hidaoui-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T07:59:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLD2AW4XFFB4RAXK4R7VZEP23A.jpg?auth=7b91fae622e4e4a280b7634aa43e93efe8d8623df3ed6c1be7d43aaa97001e63",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Difícil ver una rajada así contra tu propio jugador: el hartazgo de Maresca ya es un clamor en Inglaterra",
@@ -10,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:43:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253384_074005_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +61,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 7.2
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Hay caso Zubimendi",
+   "resumen": "El centrocampista, fichado hace año y medio por 70 millones, ha desaparecido de las alineaciones del Arsenal. Los problemas físicos han complicado todavía más su situación.",
+   "enlace": "https://as.com/futbol/internacional/hay-caso-zubimendi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T07:29:23.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261118/1239035_080608_still.0000001.jpg",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El fenómeno Fortuño",
+   "resumen": "El canterano del Espanyol, que esperaba su oportunidad desde 2022, la está aprovechando a destajo: es el portero de Primera que más para y acaba la mitad de sus partidos imbatido.",
+   "enlace": "https://as.com/futbol/primera/el-fenomeno-fortuno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T07:27:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SIFZKFGKJFRTOY2TKGVGN7HVI.jpg?auth=1464eafce718523e562cdd25efed7b6ae2c9528c13d2a043d7518f74377abcc6",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,7 +91,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T05:34:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPZP6U4HMZD75NSLG6VEREQIFE.JPG?auth=06c8421b36c65b062b7566b50cdfa30315be25c8a8ff9bd021169864dc4e2501&smart=true&width=2880&height=1920",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +101,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se tambalea fichaje de David Rodríguez con Cruz Azul",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T04:51:02.000Z",
+   "imagen": null,
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -60,7 +121,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 7.5
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -70,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -90,8 +151,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 9.4,
-   "medios": 2
+   "calor": 13,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -101,7 +162,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 4.5
+   "calor": 8,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -111,7 +173,50 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 12.1,
+   "calor": 7.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pumas anuncia la llegada de refuerzo",
+   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 2.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Hazard cree que podía igualar a Cristiano",
+   "resumen": "Hazard recordó sus mejores años como futbolista y respondió sobre el lugar que considera que ocupó frente a dos grandes figuras del futbol mundial.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17677906/eden-hazard-igualar-cristiano-ronaldo-pero-no-a-messi",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 6.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Premier League pondrá freno a casas de apuestas",
+   "resumen": "El Everton, el Chelsea y el Ipswich están entre los equipos que podrían verse obligados a prescindir de patrocinadores debido a los cambios en la normativa.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17677733/premier-league-pondra-freno-casas-apuestas-sin-licencia",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 10.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Insólito gol de Aston Villa vs. Leeds en Boxing Day",
+   "resumen": "El búlgaro Ilia Gruev protagonizó una jugada absolutamente inesperada que terminó en la ampliación de la ventaja del equipo de Unai Emery.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17677470/insolito-gol-en-contra-aston-villa-vs-leeds-boxing-day-premier-league-ilia-gruev",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 10.1,
    "medios": 3
   },
   {
@@ -122,7 +227,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T01:01:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -132,18 +237,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 9.5,
+   "calor": 9.1,
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "¿Cuál ha sido el peor fichaje invernal de LaLiga?",
-   "resumen": "No siempre se acierta cuando se ficha en el mercado invernal. En esta lista te traemos algunos ejemplos de incorporaciones invernales que no llegaron a cumplir lo esperado.",
-   "enlace": "https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T23:36:08.000Z",
-   "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/UK3CL6XNBBEJDCRHVSBQZ5EZ7Q.jpg",
-   "calor": 3.3
+   "deporte": "baloncesto",
+   "titulo": "Bronny supera a LeBron en el primer juego padre-hijo de NBA",
+   "resumen": "El alero de los Sixers, LeBron James, y el base de los Lakers, Bronny James, se convirtieron en el primer dúo de padre e hijo en enfrentarse en la NBA",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17677617/nba-lakers-76ers-bronny-james-lebron-primer-padre-hijo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-26T22:59:48.000Z",
+   "imagen": null,
+   "calor": 13,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -153,17 +259,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cañón Haaland, tragedia Donnarumma",
-   "resumen": "Un error grosero del italiano pudo costarle caro al City, que vio perder su ventaja cuando su portero regaló el balón a Murphy. Los goles de Haaland y de Doku redimieron a su compañero.",
-   "enlace": "https://as.com/futbol/internacional/doku-redime-a-donnarumma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T22:15:54.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253362_222842_still.0000001.jpg",
-   "calor": 2.6
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -173,17 +269,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:05:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 26 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-26/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T21:43:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 2.3
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -193,8 +279,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:57:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/premier-league-manchester-city-y-brighton-presionan-al-arsenal-593e908e-focus-0.09-0.32-400-300.jpg",
-   "calor": 9.9,
-   "medios": 3
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -204,27 +290,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets-ab553df1-focus-0.23-0.46-400-300.jpg",
-   "calor": 1.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Iraola: “Encontrarán la manera de justificarlo”",
-   "resumen": "El técnico mostró su enfado con el colegiado después de que el Hull City empatase un partido que el Liverpool ganaba al descanso.",
-   "enlace": "https://as.com/futbol/internacional/iraola-encontraran-la-manera-de-justificarlo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T20:24:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SP26XKVZ3NI75MMV2HITSPOWQI.jpg?auth=2facea4f2f99e66acba2dc4102c4e401f6659b92e59dd4478b723fdd2914e252",
-   "calor": 1.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Louzán: “Canarias se merece ser sede del Mundial 2030″",
-   "resumen": "El presidente de la RFEF ha estado presente en la ceremonia de inauguración del XXX Torneo Internacional LaLiga FC Futures, celebrada en la Plaza de Santa Ana.",
-   "enlace": "https://as.com/futbol/primera/louzan-canarias-se-merece-ser-sede-del-mundial-2030-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T20:14:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WQUWFUCZPVLUBH4NBIIYICAD2I.jpg?auth=9891e06d381eb0be4479c13a4099cb791913b154e89aae7ceb87ca006632439a",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -234,46 +300,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:11:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 1.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Un dolor que resulta inexplicable”: conmoción en Italia por la muerte de un futbolista de 19 años",
-   "resumen": "Samuele Esposito falleció, mientras dormía, por razones que son investigadas en la noche previa a Navidad",
-   "enlace": "https://www.infobae.com/deportes/2026/12/26/un-dolor-que-resulta-inexplicable-conmocion-en-italia-por-la-muerte-de-un-futbolista-de-19-anos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-26T19:59:29.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/FVJZPKCDDZDCDBJSIRBGQM23IE.png?auth=43f1804ff947541626b51b7bc4565429e7f6b077c3643b690743e696f668691b&smart=true&width=691&height=389",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Asencio copa los focos en la inauguración de LaLiga Futures",
-   "resumen": "El defensa canario del Real Madrid, con sus muletas, ha estado presente este sábado en la Plaza de Santa Ana, donde saludó a la expedición blanca.",
-   "enlace": "https://as.com/futbol/primera/asencio-copa-los-focos-en-la-inauguracion-de-la-futures-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T19:52:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YYQIZKUCJVLXNCNGTHCHFV62JI.jpg?auth=8bd29a9e6e359474860a1199f3ca1b5d8d811ec13ff96c10e2b2318ffdf386d9",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La polémica en Inglaterra que da la vuelta al mundo: el arquero sacó, pegó en la espalda de un rival y terminó en un insólito gol en contra",
-   "resumen": "La particular acción ocurrió en la Tercera División del país europeo. Qué dice el reglamento y la opinión de los entrenadores",
-   "enlace": "https://www.infobae.com/deportes/2026/12/26/la-polemica-en-inglaterra-que-da-la-vuelta-al-mundo-el-arquero-saco-pego-en-la-espalda-de-un-rival-y-termino-en-un-insolito-gol-en-contra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-26T19:51:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
-   "resumen": "El volante marcó de cabeza en el 1-1 contra el Hull City por la Premier League, con un movimiento similar al de su tanto contra Suiza en la Copa del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-26T19:37:27.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
    "calor": 1.5
   },
   {
@@ -285,6 +311,27 @@ window.DATOS = {
    "fecha": "2026-12-26T15:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
    "calor": 1.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bucks: ¿Qué viene tras ser declarados culpables por la NBA?",
+   "resumen": "¿Cómo se compara esto con Kawhi? Nuestros expertos responden las preguntas más importantes sobre Gary Trent Jr. y los Bucks",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17677732/nba-bucks-que-viene-culpables-evadir-tope-salarial",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-26T15:21:36.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Premier League: Brighton golea en casa del Fulham y va segundo",
+   "resumen": "El Brighton continúa siendo la revelación de la Premier League y este sábado, en la 17ª jornada del torneo inglés, goleó 4-0 en casa del Fulham para colocarse provisionalmente segundo en la…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo/3759030",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T15:16:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo-2638b8d3-focus-0.2-0.26-400-300.jpg",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -328,35 +375,14 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "NBA: LeBron y Bronny James se enfrentan por primera vez",
-   "resumen": "LeBron James y Bronny James hicieron historia durante el enfrentamiento del viernes entre los Philadelphia 76ers y Los Angeles Lakers , al convertirse en el primer dúo de padre e hijo en enfrentarse…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez/3758902",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T12:51:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "‘Overbooking’ en Dubái",
-   "resumen": "Dubái rompe el mercado de fichajes con varias estrategias cruzadas: amplia plantilla, jugadores cedidos y hasta poniendo en marcha su plantilla de la temporada 2027/28.",
-   "enlace": "https://as.com/baloncesto/euroliga/overbooking-en-dubai-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T11:32:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E22YQXGIKFBQRO42PPNENHP4BQ.jpg?auth=9ce88cb644b983674dc1770296b685ceab6adb2b3bff17898bc52476160f587b",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
    "titulo": "LeBron James guía a 76ers a victoria ante los Lakers en su regreso a Los Ángeles",
    "resumen": "LeBron anotó 24 puntos y capturó 12 rebotes en su regreso a Los Ángeles, además de establecer un récord al disputar su 21er partido navideño.",
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-james-guia-76ers-victoria-lakers-regreso-angeles_935053.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -450,6 +476,16 @@ window.DATOS = {
    "calor": -4.5
   },
   {
+   "deporte": "beisbol",
+   "titulo": "Lo bueno, lo malo y lo feo de MLB y el béisbol en 2026",
+   "resumen": "Con el cierre del año, hacemos un repaso por los hechos más relevantes que marcaron la temporada de Grandes Ligas y el béisbol en general.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17674263/mlb-beisbol-lo-bueno-lo-malo-y-lo-feo-del-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T17:43:30.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Quién es el boxeador argentino que atropelló y mató a un vendedor ambulante mientras conducía alcoholizado en Brasil",
    "resumen": "Mariano Agustín Rico, de 29 años, protagonizó un accidente en el que perdió la vida Ednaldo Paulo da Silva",
@@ -518,16 +554,6 @@ window.DATOS = {
    "fecha": "2026-12-24T01:32:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "La pelota y la nochebuena",
-   "resumen": "La llegada de la Nochebuena es motivo combinado de alegría y tristeza para la afición dominicana que sigue el béisbol. El formato actual, qu",
-   "enlace": "https://listindiario.com/el-deporte/20261223/pelota-nochebuena_934889.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:26:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
   },
   {
    "deporte": "boxeo",

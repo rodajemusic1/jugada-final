@@ -1,7 +1,48 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T04:00:20.077Z",
+ "actualizado": "2026-12-27T05:00:03.043Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "Round Robin: las fortalezas y debilidades de los cuatro aspirantes a la final",
+   "resumen": "Estrellas Orientales, Tigres del Licey, Leones del Escogido y Águilas Cibaeñas vuelven al terreno con un objetivo común: conseguir uno de los dos boletos disponibles para la serie final.",
+   "enlace": "https://listindiario.com/el-deporte/20261227/round-robin-fortalezas-debilidades-cuatro-aspirantes-final_935111.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-27T04:00:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
+   "calor": 9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La encrucijada de Sekulic: Martin, Robinson o Dainja",
+   "resumen": "El esloveno debe descartar a un extracomunitario para el Clásico. El imponente estreno del pívot en la Euroliga y la presencia de Tavares pueden condicionar.",
+   "enlace": "https://as.com/baloncesto/la-encrucijada-de-sekulic-martin-robinson-o-dainja-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T03:58:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Clásico de despachos",
+   "resumen": "Barça y Madrid, que se enfrentan en Navidad como manda la tradición, han renovado su ‘staff’ y han hecho una veintena de movimientos este curso.",
+   "enlace": "https://as.com/baloncesto/clasico-de-despachos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T03:58:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27",
+   "resumen": "Conoce el horario y cómo ver el partido de la jornada 14 de la Liga Endesa 2026-27 entre Barça y Real Madrid. Este domingo, 27 de diciembre, a las 21:00 horas.",
+   "enlace": "https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T03:57:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
+   "calor": 15,
+   "medios": 3
+  },
   {
    "deporte": "futbol",
    "titulo": "La particular comparación que hizo una estrella del fútbol con Messi y Cristiano Ronaldo a más de tres años de su retiro",
@@ -10,7 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -20,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -31,7 +72,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T01:01:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -41,7 +82,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 15.5,
+   "calor": 15,
    "medios": 3
   },
   {
@@ -52,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T23:36:08.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/UK3CL6XNBBEJDCRHVSBQZ5EZ7Q.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -62,7 +103,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -72,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:31:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PBODCP3GKBCDHMMIFGU76E3ZPM.jpg?auth=6b7d297c705539567717527ac1b273f25de6f4bb36dc7c29074843375acc5952",
-   "calor": 12.8,
+   "calor": 12.3,
    "medios": 3
   },
   {
@@ -83,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:15:54.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253362_222842_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -93,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMCFBK6GFRA3ZLQK4BMOEIOEUM.jpg?auth=fe51698e3fd037c2215a67b28c8f8be82311215f451019bcd977d568fd12de10",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -103,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T21:43:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -113,7 +154,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:57:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/premier-league-manchester-city-y-brighton-presionan-al-arsenal-593e908e-focus-0.09-0.32-400-300.jpg",
-   "calor": 12,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -124,7 +165,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets-ab553df1-focus-0.23-0.46-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -134,7 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:24:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SP26XKVZ3NI75MMV2HITSPOWQI.jpg?auth=2facea4f2f99e66acba2dc4102c4e401f6659b92e59dd4478b723fdd2914e252",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -144,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:14:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WQUWFUCZPVLUBH4NBIIYICAD2I.jpg?auth=9891e06d381eb0be4479c13a4099cb791913b154e89aae7ceb87ca006632439a",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -154,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:11:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -164,7 +205,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:59:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FVJZPKCDDZDCDBJSIRBGQM23IE.png?auth=43f1804ff947541626b51b7bc4565429e7f6b077c3643b690743e696f668691b&smart=true&width=691&height=389",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -174,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T19:52:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YYQIZKUCJVLXNCNGTHCHFV62JI.jpg?auth=8bd29a9e6e359474860a1199f3ca1b5d8d811ec13ff96c10e2b2318ffdf386d9",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -184,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:51:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1920&height=1080",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -194,7 +235,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:37:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -204,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T19:31:56.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253354_202219_still.0000001.jpg",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:14:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -310,47 +351,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Valdemoro: “Iba al psicólogo a escondidas y llegaron a dudar en renovarme”",
-   "resumen": "Amaya Valdemoro habla, tras el estreno de su ‘Informe Plus’, sobre el lado menos amable del deporte, las inseguridades y los miedos: “Cuanto más arriba estás, más sola te sientes”.",
-   "enlace": "https://as.com/baloncesto/mas_baloncesto/valdemoro-iba-al-psicologo-a-escondidas-y-llegaron-a-dudar-en-renovarme-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T09:24:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IXC42OMOQ5B2VBQS27HUL5ACG4.jpg?auth=8999b612ba858ee27e0f38ad9442ddac5febe1bd2e2a6c5408ce19dfc2150bd9",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Jokic se resiste a ser mundano",
-   "resumen": "Otro triple-doble para Nikola Jokic. Y en Navidad. Y contra los Warriors. El serbio navega las aguas turbulentas de los Nuggets con la grandeza que le caracteriza.",
-   "enlace": "https://as.com/baloncesto/nba/jokic-se-resiste-a-ser-mundano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T08:29:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Mara y Oklahoma agrandan la herida de Gobert y Minnesota",
-   "resumen": "Los Thunder no especularon en su visita a Minnesota para medir la mala racha de los Timberwolves, que se hace un poco más grande. Mara, bien. Shai, genial.",
-   "enlace": "https://as.com/baloncesto/nba/mara-y-oklahoma-agrandan-la-herida-de-gobert-y-minnesota-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T06:47:13.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "LeBron James guía a 76ers a victoria ante los Lakers en su regreso a Los Ángeles",
-   "resumen": "LeBron anotó 24 puntos y capturó 12 rebotes en su regreso a Los Ángeles, además de establecer un récord al disputar su 21er partido navideño.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-james-guia-76ers-victoria-lakers-regreso-angeles_935053.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-26T03:19:21.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Cuba despide a Pedro Chávez, una de las grandes figuras de su béisbol",
    "resumen": "Chávez, nacido el 7 de junio de 1936 en La Salud, un pueblo del municipio Quivicán, de la provincia Mayabeque (oeste), debutó en 1962 en la primera Serie Nacional de Béisbol.",
@@ -378,7 +378,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -520,16 +521,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-24T01:26:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Ronny Simon fue el primer seleccionado en el Draft de Reingreso de Lidom del torneo 2026-27",
-   "resumen": "El brillante jugador de los Toros fue escogido por las Estrellas, El Licey se quedó con Noelvi Marte en la primera ronda, mientras que el Escogido tomó a Roansy Contreras y las Aguilas a Wily Peralta",
-   "enlace": "https://listindiario.com/el-deporte/20261223/ronny-simon-primer-seleccionado-draft-reingreso-nlidom-tornbeo-2026-27_934828.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-23T21:58:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
    "calor": -2.5
   },
   {
@@ -4087,10 +4078,10 @@ window.DATOS = {
    "fecha": "2026-12-27T03:30Z",
    "local": "Clippers",
    "visita": "Grizzlies",
-   "lc": 13,
-   "vc": 26,
+   "lc": 50,
+   "vc": 72,
    "vivo": true,
-   "estado": "3:19 - 1st"
+   "estado": "9:38 - 3rd"
   },
   {
    "deporte": "baloncesto",

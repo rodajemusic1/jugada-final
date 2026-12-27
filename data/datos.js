@@ -1,17 +1,89 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T17:43:21.948Z",
+ "actualizado": "2026-12-27T18:55:59.396Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Manchester United - Nottingham Forest en directo: Premier League hoy, en vivo",
-   "resumen": "Sigue el Manchester United - Nottingham Forest, en vivo y en directo online hoy, partido correspondiente a la jornada 17 de la Premier League.",
-   "enlace": "https://as.com/futbol/internacional/manchester-united-nottingham-forest-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "deporte": "baloncesto",
+   "titulo": "Barcelona - Real Madrid, en directo: el Clásico de la ACB, hoy en vivo",
+   "resumen": "Sigue en directo la retransmisión del partido de la jornada 14 de la ACB (Liga Endesa) entre Barça y Real Madrid; hoy, a partir de las 21:00 horas, en AS.",
+   "enlace": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T17:41:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EWNOW3TZLRJXREGLRU36XZGWO4.jpg?auth=e83fd42f807e3247e0e81002f0f8c82f2d08b9a68e80b50f65e23b62932075e8",
+   "fecha": "2026-12-27T18:51:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AZ5POTJE6BNDJI3JRJTUEKARXM.jpg?auth=69833336d83e52356391d2c4eb5b9632c64b8d980edb0ff7761198cab822dcc2",
    "calor": 15.5,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Crystal Palace - Arsenal, en directo: Premier League, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, del Crystal Palace contra el Arsenal, correspondiente a la jornada 17 de la Premier League, en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/crystal-palace-arsenal-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T18:50:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LJV6QSWMCBNB7HH3ZBMPOQST4A.jpg?auth=b742ed459e1532ecb64b3925e3d2e3628be0c73fe5561c588c87e1580b0fb2b0",
+   "calor": 15.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T18:45:00.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El gigante de Italia que evalua la contratación de Alejandro Garnacho tras la dura sentencia del técnico del Aston Villa sobre su presente",
+   "resumen": "Unai Emery reveló que el argentino \"quiere irse\" del cuadro británico y uno de los animadores de la Serie A tiene en carpeta su nombre para una posible incorporación",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-gigante-de-italia-que-evalua-la-contratacion-de-alejandro-garnacho-tras-la-dura-sentencia-del-tecnico-del-aston-villa-sobre-su-presente/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T18:36:52.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/FO3ZNJGXKRENDDYORKF6DRCHYE.JPG?auth=b8aab34ae7df819d381dbcae0a4e1f9e1fd1499218ab23804eceae7a06c48993&smart=true&width=4443&height=2499",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rashford, un milagro navideño",
+   "resumen": "Un golazo del inglés, y otro de Tielemans, le sirvieron al Manchester United para ganar el domingo al Nottingham Forest y abandonar los puestos de descenso.",
+   "enlace": "https://as.com/futbol/internacional/rashford-un-milagro-navideno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T18:29:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253456_184442_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "El Licey reconoce a Abner Uribe por su brillante temporada con los Cerveceros",
+   "resumen": "El relevista recibió dos placas de reconocimiento por su extraordinaria contribución a la histórica conquista de la Serie Mundial 2026",
+   "enlace": "https://listindiario.com/el-deporte/20261227/licey-reconoce-abner-uribe-brillante-temporada-cerveceros_935169.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-27T18:14:41.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
+   "calor": 9.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¡Casi se cae Old Trafford! Locura de gol de Rashford",
+   "resumen": "Más de dos años después, Marcus Rashford volvió a marcar con el Manchester United. El delantero inglés anotó ante el Nottingham Forest y puso fin a una sequía que se prolongaba desde diciembre de…",
+   "enlace": "https://as.com/futbol/videos/hubo-que-esperar-mas-de-dos-anos-pero-merecio-la-pena-rashford-enloquece-old-trafford-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T17:52:15.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253451_175141_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Este Zaragoza apunta alto",
+   "resumen": "Casademont Zaragoza se acerca al objetivo de la Copa del Rey después de ganar a domicilio en la pista de Recoletas San Pablo Burgos. Ejim, efectivo nada más aterrizar.",
+   "enlace": "https://as.com/baloncesto/acb/este-zaragoza-apunta-alto-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T17:48:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWUVBDUMXFOIBLHCTOH3UMODDE.jpg?auth=26090cdf5408463b02997df2570b211fcaac8fc2c268ef4c8d07beaa3395d4cd",
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -21,28 +93,37 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T17:35:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2I7E5BNARIJZJDOJO6LK6ZUXA.jpg?auth=959c5a01618cda5ecbcdbd8bd28d048d8e72c1e2842f721bfcd558878dfa19ca",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
+   "titulo": "Dani Martínez, vigilado desde Italia, apunta a Osasuna",
+   "resumen": "La Fiorentina y la Roma tenían en la agenda al canterano rojiblanco, que está cerca de Pamplona mediante la fórmula del 50%. El Atlético ya sondea el mercado de laterales izquierdos.",
+   "enlace": "https://as.com/futbol/primera/dani-martinez-tentado-desde-italia-apunta-a-osasuna-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-27T17:30:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "fecha": "2026-12-27T16:52:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YV2LLFJPRBLBDNGOB3G3MC5TZI.jpg?auth=a5a1cf0461ddae0be0b2483365bc465c146585845893dff38b84a479641f0185",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
-   "titulo": "La confesión de Lewandowski cuando vio a Lamine por primera vez: un secreto que vale oro",
-   "resumen": "Lewandowski ha contado cómo fue la primera vez que vio a Lamine Yamal entrenando con el primer equipo del FC Barcelona. El delantero polaco se quedó impresionado al descubrir que aquel talento tenía…",
-   "enlace": "https://as.com/futbol/videos/la-confesion-de-lewandowski-cuando-vio-a-lamine-por-primera-vez-un-secreto-que-vale-oro-f202612-v/",
+   "titulo": "Coudet ya está en Elche para inicia su nueva aventura",
+   "resumen": "El técnico argentino ha acudido a las instalaciones del club y, a partir de mañana, se pondrá a las órdenes del equipo.",
+   "enlace": "https://as.com/futbol/primera/coudet-ya-esta-en-elche-para-inicia-su-nueva-aventura-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-27T16:51:37.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253401_111206_still.0000001.jpg",
-   "calor": 11.1,
-   "medios": 2
+   "fecha": "2026-12-27T16:45:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M4S3JE3M3RHNDKLVC45SG24IRU.jpeg?auth=f57771a7edf51273ee09a126df8b43f73f8549e5eb0986d418ae86e152ec475e",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Bruyne tensa la cuerda y no regresa de las vacaciones",
+   "resumen": "De Bruyne está a punto de despedirse del Nápoles: no estuvo presente en el grupo que se reencontró en el centro de entrenamiento del club. El próximo destino es el PSV.",
+   "enlace": "https://as.com/futbol/internacional/de-bruyne-tensa-la-cuerda-y-no-regresa-de-las-vacaciones-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T16:45:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAXPAG3ZUBMURLXNHR5XWALOKE.jpg?auth=d94658d9601535194ed27d44a4851c31add8de6ea125590d69861f9c90a2c195",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -52,7 +133,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:32:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5JBWZYGKAZEYHKBLOJ5L2SYBGY.jpg?auth=036b9dead36823da79faebd8187eb4b7e545dc1f02017f1b3652c19a841de1a2&smart=true&width=1440&height=810",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -62,7 +143,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:27:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7Y3SV5CQQJFPFMR5GX4L6U6C4I.png?auth=a7ca69255bbc97f957185a15d009416db9c62c0a1aeeeaeedd75c7e1f4431709&smart=true&width=2752&height=1536",
-   "calor": 14.9,
+   "calor": 14.3,
    "medios": 3
   },
   {
@@ -73,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:22:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -83,7 +164,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:22:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IX5OTX76X5BF7AD7XGSPOKAIPA.JPG?auth=b6bdb777f60332b438eca0a2ba051226a77c6772570d6d0d01c984e50a6c914e&smart=true&width=2527&height=1422",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -93,7 +174,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T16:04:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EMUCHBMQKZEKFD7DXJJMPAVDWM.jpg?auth=bbe723a61690094954cff722630cf5527d99c39e1c099360fdd8dfe4541551e4&smart=true&width=1920&height=1080",
-   "calor": 14.7,
+   "calor": 14.1,
    "medios": 3
   },
   {
@@ -104,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T16:00:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253443_160929_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -114,7 +195,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T15:13:05.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6cad3e9c392.r_d.865-148-0.webp",
-   "calor": 6.2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -124,48 +205,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:58:33.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253431_152637_still.0000001.jpg",
-   "calor": 10.1,
+   "calor": 9.5,
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Modric sorprende",
-   "resumen": "El cambio de Allegri a Amorim y la nueva temporada deportiva del Milan no han modificado la centralidad de Luka Modrić en el proyecto rossonero.",
-   "enlace": "https://as.com/futbol/internacional/modric-sorprende-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T14:36:54.000Z",
-   "imagen": "https://vdmedia.as.com/diarioas/imagenes/20269/02/1788385401_still.jpg",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dani Diaz, la mejor noticia del Sanse en lo que va de temporada",
-   "resumen": "El extremo cántabro ha sido el jugador más destacado del filial txuri-urdin, y ya ha demostrado también en el primer equipo de lo que es capaz.",
-   "enlace": "https://as.com/futbol/primera/dani-diaz-la-mejor-noticia-del-sanse-en-lo-que-va-de-temporada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T14:33:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TLRO6CVLYFM5FBWY2EUYHYSYGA.jpg?auth=6f2b4c4b30863fff4ca716e867605e9e1c4761fa9b9607c4def1805593ad5ccd",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Celta se lanza a por Lukaku",
-   "resumen": "La entidad olívica ha pasado de no plantearse su fichaje cuando fue ofrecido a realizar una primera oferta formal. Hay más opciones abiertas",
-   "enlace": "https://as.com/futbol/primera/el-celta-se-lanza-a-por-lukaku-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T14:06:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCJLCQBFV5IH5AEF442XRC5YEE.jpg?auth=3b0138e468f399509aca4e5c3cbc3a626a8e2c00d521661928d0146c86f4424d",
-   "calor": 5.7
-  },
-  {
    "deporte": "baloncesto",
-   "titulo": "López-Arostegui liquida al Bilbao Basket",
+   "titulo": "López-Arostegui liquida al Bilbao Basket, que ficha a Robertson",
    "resumen": "El Tenerife da un nuevo paso hacia la Copa y el equipo de Ponsarnau pone fin a una racha de siete partidos sin caer.",
    "enlace": "https://as.com/baloncesto/lopez-arostegui-liquida-al-bilbao-basket-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
-   "calor": 5.7
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -175,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:44:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -185,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 5.2
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -195,27 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así celebran la Navidad los deportistas y famosos",
-   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
-   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T12:53:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WEGWSS7JFZHARBP3DOHHG6LUIE.png?auth=5e097c50f3d0dc94cf6775e30c9aca1638d87f53e7ff26bc81bff57c776958f7",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "David Sánchez, la perla de La Fábrica que brilla en el Getafe",
-   "resumen": "El pequeño atacante estuvo arropado por una enorme Marea Azulona, su familia. “Han venido todos, serán unos 25″, desvela este jugón que arrasa en redes.",
-   "enlace": "https://as.com/futbol/primera/david-sanchez-la-perla-de-la-fabrica-que-brilla-en-el-getafe-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T12:40:40.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253416_130419_still.0000001.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +256,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T11:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-0-0.6-400-300.jpg",
-   "calor": 12.2,
+   "calor": 11.6,
    "medios": 3
   },
   {
@@ -236,7 +267,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 3.5
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:59:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 3.1
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -256,7 +287,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 2.4
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -266,7 +297,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 2.4
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -276,7 +307,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -318,27 +349,6 @@ window.DATOS = {
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Clásico de despachos",
-   "resumen": "Barça y Madrid, que se enfrentan en Navidad como manda la tradición, han renovado su ‘staff’ y han hecho una veintena de movimientos este curso.",
-   "enlace": "https://as.com/baloncesto/clasico-de-despachos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T03:58:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27",
-   "resumen": "Conoce el horario y cómo ver el partido de la jornada 14 de la Liga Endesa 2026-27 entre Barça y Real Madrid. Este domingo, 27 de diciembre, a las 21:00 horas.",
-   "enlace": "https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T03:57:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -511,17 +521,6 @@ window.DATOS = {
    "fecha": "2026-12-24T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c557cdc1bb.jpeg",
    "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Estrellas reciben a las Aguilas y el Licey será dueño de casa ante el Escogido en inicio Round Robin",
-   "resumen": "Lidom da a conocer el calendario que regirá en el Todos contra Todos que arranca el 27 de diciembre",
-   "enlace": "https://listindiario.com/el-deporte/20261223/estrellas-reciben-aguilas-licey-sera-dueno-casa-escogido-inicio-round-robin_934899.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:44:52.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
-   "calor": 1.5,
-   "medios": 2
   }
  ],
  "cronicas": [

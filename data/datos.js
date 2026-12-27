@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T09:51:50.057Z",
+ "actualizado": "2026-12-27T10:47:24.772Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,29 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T09:25:00.000Z",
+   "fecha": "2026-12-27T10:45:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las 10 figuras del fútbol y una estrella de la selección argentina que serán libres y podrían cambiar de equipo en 2027",
+   "resumen": "Con el pase en su poder, los futbolistas podrían negociar con cualquier equipo a partir de enero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/las-10-figuras-del-futbol-y-una-estrella-de-la-seleccion-argentina-que-seran-libres-y-podrian-cambiar-de-equipo-en-2027/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T10:34:24.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/AYZCSCG5YVFU5BOIFNQ65Z2L7A.jpg?auth=ac6ecc6aff5689989118ac910d9761b234aefa5c5d4f9b4df50084b266bb4ebb&smart=true&width=1920&height=1080",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baba Miller acumula buenas noticias",
+   "resumen": "El español se asienta como titular en los renovados Clippers, un equipo que ya solo mira al futuro, y empieza a dejar muestras claras de sus posibilidades.",
+   "enlace": "https://as.com/baloncesto/nba/baba-miller-acumula-buenas-noticias-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T09:47:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NJMX6CSTJ5N2ZFDUEGI7CJOQNY.jpg?auth=141af6650746c100f841b9cb463bb597c16143fce077dba1edeca3344a507d6e",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:23:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:56:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:24:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253379_071151_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -50,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:59:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLD2AW4XFFB4RAXK4R7VZEP23A.jpg?auth=7b91fae622e4e4a280b7634aa43e93efe8d8623df3ed6c1be7d43aaa97001e63",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -60,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -70,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -80,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:29:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261118/1239035_080608_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -90,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:27:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SIFZKFGKJFRTOY2TKGVGN7HVI.jpg?auth=1464eafce718523e562cdd25efed7b6ae2c9528c13d2a043d7518f74377abcc6",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -100,7 +120,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T05:34:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPZP6U4HMZD75NSLG6VEREQIFE.JPG?auth=06c8421b36c65b062b7566b50cdfa30315be25c8a8ff9bd021169864dc4e2501&smart=true&width=2880&height=1920",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -110,7 +130,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -130,7 +150,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -140,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -150,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -160,8 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 8.5,
-   "medios": 2
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -171,7 +190,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -181,7 +200,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 7.2,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -192,7 +211,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T01:01:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -202,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:23:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253272_091006_still.0000001.jpg",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "futbol",
@@ -212,7 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:06:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FMH67GPGVNMC7NZFJWWWRZ2C7M.jpg?auth=5bbeb797d3e98242dfc7baeb229391c8d7a08635f62a15f8ea9f9613d08b8e2f",
-   "calor": 2.6
+   "calor": 2.2
   },
   {
    "deporte": "futbol",
@@ -222,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/263CH33UXBJQLIUN2BM2QF6HUA.jpg?auth=4020ec0ff3ac0c1fe1bec6ced304ba7b3f0ae26d29cc8d499ddcf3846e3a62d5",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -232,7 +251,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 12.6,
+   "calor": 12.1,
    "medios": 3
   },
   {
@@ -243,17 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XYJT7TYLK5M2HDIJDJ3VAVJV2U.jpg?auth=b54a23e9ae390dc88dbbf2d45e778d2f9b1373d20d2f7d7d48cd3d5c53cc6d07",
-   "calor": 2.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La desigualdad en la Liga F aumenta",
-   "resumen": "Un informe de FifPro advierte que la liga española cada vez es más desigual incluso sin contar con el Barcelona.",
-   "enlace": "https://as.com/futbol/femenino/la-desigualdad-en-la-liga-f-aumenta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T23:59:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UVFKJOEWZVOZTD7FFDW7B5YPEI.jpg?auth=1044ba0b7bb254ae0215b989067ccf1f2ffc4cdd9ccd2677d01816627f08c357",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -263,7 +272,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 3.8
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +282,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:05:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261224/1252924_074103_still.0000001.jpg",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -366,17 +375,6 @@ window.DATOS = {
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: LeBron y Bronny James se enfrentan por primera vez",
-   "resumen": "LeBron James y Bronny James hicieron historia durante el enfrentamiento del viernes entre los Philadelphia 76ers y Los Angeles Lakers , al convertirse en el primer dúo de padre e hijo en enfrentarse…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez/3758902",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T12:51:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",

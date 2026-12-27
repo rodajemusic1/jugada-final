@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T10:47:24.772Z",
+ "actualizado": "2026-12-27T11:50:09.170Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,9 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T10:45:00.000Z",
+   "fecha": "2026-12-27T11:25:33.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.5
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T10:34:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/AYZCSCG5YVFU5BOIFNQ65Z2L7A.jpg?auth=ac6ecc6aff5689989118ac910d9761b234aefa5c5d4f9b4df50084b266bb4ebb&smart=true&width=1920&height=1080",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NJMX6CSTJ5N2ZFDUEGI7CJOQNY.jpg?auth=141af6650746c100f841b9cb463bb597c16143fce077dba1edeca3344a507d6e",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:23:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:56:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -60,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:24:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253379_071151_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -70,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:59:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLD2AW4XFFB4RAXK4R7VZEP23A.jpg?auth=7b91fae622e4e4a280b7634aa43e93efe8d8623df3ed6c1be7d43aaa97001e63",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -100,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:29:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261118/1239035_080608_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -110,7 +110,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:27:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SIFZKFGKJFRTOY2TKGVGN7HVI.jpg?auth=1464eafce718523e562cdd25efed7b6ae2c9528c13d2a043d7518f74377abcc6",
-   "calor": 5.8
+   "calor": 5.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Medina, Gutiérrez, Mejía y Abreu abrirán por el Licey",
+   "resumen": "Los Tigres del Licey confirmaron su rotación de lanzadores abridores para los primeros cuatro compromisos del Round Robin 2026-27 de Lidom . El cuerpo de abridores designado para abrir la semifinal…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey/3759224",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T06:26:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -120,7 +130,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T05:34:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPZP6U4HMZD75NSLG6VEREQIFE.JPG?auth=06c8421b36c65b062b7566b50cdfa30315be25c8a8ff9bd021169864dc4e2501&smart=true&width=2880&height=1920",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -130,7 +140,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -140,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -150,7 +160,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 6.1
+   "calor": 9.6,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -160,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -180,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -190,7 +201,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -200,7 +211,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 6.8,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -211,7 +222,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T01:01:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -221,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:23:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253272_091006_still.0000001.jpg",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "futbol",
@@ -231,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:06:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FMH67GPGVNMC7NZFJWWWRZ2C7M.jpg?auth=5bbeb797d3e98242dfc7baeb229391c8d7a08635f62a15f8ea9f9613d08b8e2f",
-   "calor": 2.2
+   "calor": 1.6
   },
   {
    "deporte": "futbol",
@@ -241,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:05:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/263CH33UXBJQLIUN2BM2QF6HUA.jpg?auth=4020ec0ff3ac0c1fe1bec6ced304ba7b3f0ae26d29cc8d499ddcf3846e3a62d5",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -251,7 +262,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 12.1,
+   "calor": 11.6,
    "medios": 3
   },
   {
@@ -262,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:03:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XYJT7TYLK5M2HDIJDJ3VAVJV2U.jpg?auth=b54a23e9ae390dc88dbbf2d45e778d2f9b1373d20d2f7d7d48cd3d5c53cc6d07",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -324,17 +335,6 @@ window.DATOS = {
    "fecha": "2026-12-26T15:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
    "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Premier League: Brighton golea en casa del Fulham y va segundo",
-   "resumen": "El Brighton continúa siendo la revelación de la Premier League y este sábado, en la 17ª jornada del torneo inglés, goleó 4-0 en casa del Fulham para colocarse provisionalmente segundo en la…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo/3759030",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T15:16:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo-2638b8d3-focus-0.2-0.26-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -527,16 +527,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
    "calor": 1.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Una docena de grand slam en este torneo",
-   "resumen": "En la serie regular del actual torneo concluida el pasado martes 22, fueron conectada la friolera de 216 jonrones , de estos 12 fue",
-   "enlace": "https://listindiario.com/el-deporte/20261223/docena-grand-slam-torneo_934895.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:32:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -4.5
   },
   {
    "deporte": "boxeo",

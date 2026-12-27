@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T20:48:10.277Z",
+ "actualizado": "2026-12-27T21:45:16.393Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -8,21 +8,62 @@ window.DATOS = {
    "resumen": "Sigue en directo la retransmisión del partido de la jornada 14 de la ACB (Liga Endesa) entre Barça y Real Madrid; hoy, a partir de las 21:00 horas, en AS.",
    "enlace": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T20:46:41.000Z",
+   "fecha": "2026-12-27T21:41:59.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UTVLW74FPBIYJFP57H7Z42AGHE.jpg?auth=90442ba98e1b829fd02fef540fdcf71139ecccc7cb86bb392afd18eeeca0e3b8",
-   "calor": 19.5,
-   "medios": 4
+   "calor": 15.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
-   "titulo": "Crystal Palace - Arsenal, en directo: Premier League, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, del Crystal Palace contra el Arsenal, correspondiente a la jornada 17 de la Premier League, en AS.com.",
-   "enlace": "https://as.com/futbol/internacional/crystal-palace-arsenal-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "titulo": "Messi, Paredes y el Flaco López luchan por el premio al mejor jugador de América: todos los nominados",
+   "resumen": "El diario El País de Uruguay realizó su tradicional encuesta y los jugadores albicelestes se dirimen el reconocimiento. Scaloni y Arruabarrena compiten en el rubro de entrenadores",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/messi-paredes-y-el-flaco-lopez-luchan-por-el-premio-al-mejor-jugador-de-america-todos-los-nominados/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T21:15:24.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/BBEXOWQOFRBX3BZKXGZYBAOCC4.jpg?auth=046bb7e94b8b87b272e7cbd21198009cc7df3c7c57c0cf79fa565f2feccb2ed3&smart=true&width=1920&height=1080",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barça asegura la segunda plaza y El Ejido saca billete para la Copa",
+   "resumen": "El equipo azulgrana, que jugó su partido en Santa Coloma al haber baloncesto en el Palau, derrotó al Inter (5-2) en la jornada unificada.",
+   "enlace": "https://as.com/masdeporte/el-barca-asegura-la-segunda-plaza-y-el-ejido-saca-billete-para-la-copa-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-27T20:46:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5FSI3FGFEFLTBNYKCHAVQH3Y74.jpg?auth=c0a9e0472831716eedaff1ee87f7c9389714fe711df0e919862861894c0a4c22",
-   "calor": 19.5,
-   "medios": 4
+   "fecha": "2026-12-27T21:12:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEVNK546UZB67H2SJYACSLXUME.jpg?auth=f73a119b8a7b642a9b9bc4135222125e0c1948425bb35621c18bc1393a49cfe0",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Enzo Henrique crea un cisma",
+   "resumen": "El joven canterano del São Paulo se reivindica como la gran sensación a seguir en Brasil. El Tricolor quiere cerrar su renovación.",
+   "enlace": "https://as.com/futbol/internacional/enzo-henrique-crea-un-cisma-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T21:11:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVZVWYTLFJHP3L4YDEXS4WTATU.jpeg?auth=47cde572f6b36b80b510f6958cb1919814bab878d449cd367842ef78cf701463",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tropezón del Arsenal",
+   "resumen": "Los ‘gunners’ encajaron el 1-1 a balón parado en el 80′ y se dejan dos puntos ante el colista. Havertz marcó con polémica para los de Arteta y Merino disputó los 90 minutos.",
+   "enlace": "https://as.com/futbol/internacional/tropezon-del-arsenal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T21:09:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/75PQ5S6UCVP2FMQIICGG4VFIL4.jpg?auth=eb21e25c3beab09900034655ea1774a6bc79a52a83d0a811156e5afe1923af27",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Crystal Palace vs Arsenal, jornada 17 de Premier League",
+   "resumen": "El Crystal Palace abandona la posición de colista frente al líder. Havertz abrió el marcador en el 71′ y, apenas diez minutos más tarde, Disasi igualó el marcador.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-crystal-palace-vs-arsenal-jornada-17-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T21:07:55.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
+   "calor": 15.2,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -30,10 +71,9 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T20:41:41.000Z",
+   "fecha": "2026-12-27T21:03:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.4,
-   "medios": 2
+   "calor": 7.2
   },
   {
    "deporte": "baloncesto",
@@ -43,7 +83,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:36:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW5DZWZM6VMYXOKCHLWQJCW42Q.jpg?auth=7df3f5a4bc298e96f7d7d610c4f6b56c7a1113b3096c1278166f35c290a814f1",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -53,7 +93,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:33:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -63,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:29:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2GBB5YKSXZOPHLR5FMMFZ3J3ZY.jpg?auth=68114870077444f99c0318c41be3a1b49be214bccfb0bda5d7a43e1600920a53",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "beisbol",
@@ -72,50 +112,29 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/20261227/facellece-pedro-montero-lanzador-miami-marlins_935184.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T20:26:12.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3171d7e93d3.jpeg",
-   "calor": 11.3,
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3171d7e93d3.r_d.365-258-0.jpeg",
+   "calor": 10.8,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Se terminó temporada para Irving, de Bucs: fuentes",
-   "resumen": "No se espera que el corredor de los Buccaneers, Bucky Irving, vuelva a jugar esta temporada, según informaron fuentes de la liga a ESPN.",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17680449/buccaneers-bucky-irving-no-volvera-jugar-esta-temporada",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T20:10:53.000Z",
-   "imagen": null,
-   "calor": 5.7
+   "titulo": "“Todavía no hubo chispa con Mancini”",
+   "resumen": "El presidente de la FIGC, Adriano Galliani, habló sobre su relación con Roberto Mancini y ha establecido los objetivos para la Selección de Italia.",
+   "enlace": "https://as.com/futbol/internacional/todavia-no-hubo-chispa-con-mancini-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T20:12:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L7MV7U4KKFJ37B65QLZ3R36FRA.jpg?auth=dad7e98804c5c7c740132aa0bcf73f79dd12d16fbe4c86aa26a8c19f948766f2",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
-   "titulo": "Pumas anuncia la llegada de refuerzo",
-   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T20:10:53.000Z",
-   "imagen": null,
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Hazard cree que podía igualar a Cristiano",
-   "resumen": "Hazard recordó sus mejores años como futbolista y respondió sobre el lugar que considera que ocupó frente a dos grandes figuras del futbol mundial.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17677906/eden-hazard-igualar-cristiano-ronaldo-pero-no-a-messi",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T20:10:53.000Z",
-   "imagen": null,
-   "calor": 9.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Carolina sigue al frente pese a 3 capturas de Bryce Young",
-   "resumen": "El quarterback de Pittsburgh inicia su primer partido en la NFL ante uno de los rivales más explosivos de la liga.",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nfl/juego/_/juegoId/401873144/panthers-steelers",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T20:07:08.000Z",
-   "imagen": null,
-   "calor": 5.7
+   "titulo": "Vitolo: “Cuando Simeone no esté, se darán cuenta de su importancia en la historia del Atleti”",
+   "resumen": "El centrocampista ha presenciado el torneo de LaLiga FC Futures con sus hijos. El ex de Las Palmas, Sevilla y Atlético se está sacando el título de entrenador.",
+   "enlace": "https://as.com/futbol/primera/vitolo-cuando-simeone-no-este-se-daran-cuenta-de-su-importancia-en-la-historia-del-atleti-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T20:11:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3FVUB74QMFFNHBRTSG5W3DPSYA.jpeg?auth=a7a8fb7de96230bca37c06c454b002eeb9884f99e61951be5b6a36e04e8e283c",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -125,17 +144,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:07:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJNTIXPON5CFXJSNQ5OQEYEP3I.JPG?auth=10ede2ac33c5ae2962d44254e92a37f147794c81861cb564af4d4bef67aaf3af&smart=true&width=2769&height=1558",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las polémicas declaraciones del presidente de Brasil sobre Vinicius: juzguen ustedes",
-   "resumen": "Lula da Silva ha encendido el debate en Brasil con unas declaraciones sobre Vinicius durante una transmisión en directo. Unas palabras que sitúan al madridista en el centro de la polémica y que…",
-   "enlace": "https://as.com/futbol/videos/las-polemicas-declaraciones-del-presidente-de-brasil-sobre-vinicius-juzguen-ustedes-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T19:57:11.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253404_111603_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -145,28 +154,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
-   "titulo": "Fichajes: Real Madrid quiere a Haaland u Olise si Vinícius se va",
-   "resumen": "Repasamos las últimas noticias y rumores de transferencias de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17680069/real-madrid-fichajes-haaland-olise-salida-vinicius",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T19:44:02.000Z",
-   "imagen": null,
-   "calor": 17.5,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tigres alista segunda oferta por Miguel Merentiel",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T19:43:47.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "titulo": "El Getafe aprieta en el mercado de invierno",
+   "resumen": "Las prioridades del club, fichar gente para las bandas y el centro del campo cuanto antes.",
+   "enlace": "https://as.com/futbol/primera/el-getafe-aprieta-en-el-mercado-de-invierno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T19:32:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MH2E3WAJ4XSOL2V77YC4OO4NDM.jpg?auth=275a05ff060fee67b93ce4fa03931a6ffd6281f865b4fb2869f12f61d972f108",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -176,18 +174,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T19:24:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WSQFLI6GBFG7BLJRFZ53RLFKVI.JPG?auth=4301c664fc34da4500a8e16de992c73148027950c919fc03cf792cbcca2eadaa&smart=true&width=1594&height=897",
-   "calor": 18.8,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Joao Pedro lidera la victoria del Chelsea, que asciende posiciones",
-   "resumen": "Los Blues se meten a la casa de uno de los coleros de la Premier League con la encomienda de sacar la victoria.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401878736",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T19:19:30.000Z",
-   "imagen": null,
-   "calor": 13.3,
+   "calor": 14.3,
    "medios": 3
   },
   {
@@ -198,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T18:43:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYW65MYXCNN3ZGAVKZ227EFWJQ.jpg?auth=2bf1198bfb673c30b6288f19bf985f16dcb7384a64401fd8ee53d5eebcf3fa2e",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -208,7 +195,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T18:36:52.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FO3ZNJGXKRENDDYORKF6DRCHYE.JPG?auth=b8aab34ae7df819d381dbcae0a4e1f9e1fd1499218ab23804eceae7a06c48993&smart=true&width=4443&height=2499",
-   "calor": 10.4,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -219,7 +206,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T18:29:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253456_184442_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "beisbol",
@@ -229,7 +216,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 8.2
+   "calor": 7.7
   },
   {
    "deporte": "baloncesto",
@@ -239,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T17:58:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWUVBDUMXFOIBLHCTOH3UMODDE.jpg?auth=26090cdf5408463b02997df2570b211fcaac8fc2c268ef4c8d07beaa3395d4cd",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -249,7 +236,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T17:35:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2I7E5BNARIJZJDOJO6LK6ZUXA.jpg?auth=959c5a01618cda5ecbcdbd8bd28d048d8e72c1e2842f721bfcd558878dfa19ca",
-   "calor": 5.9
+   "calor": 5.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Dani Martínez, vigilado desde Italia, apunta a Osasuna",
+   "resumen": "La Fiorentina y la Roma tenían en la agenda al canterano rojiblanco, que está cerca de Pamplona mediante la fórmula del 50%. El Atlético ya sondea el mercado de laterales izquierdos.",
+   "enlace": "https://as.com/futbol/primera/dani-martinez-tentado-desde-italia-apunta-a-osasuna-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T16:52:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YV2LLFJPRBLBDNGOB3G3MC5TZI.jpg?auth=a5a1cf0461ddae0be0b2483365bc465c146585845893dff38b84a479641f0185",
+   "calor": 5.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Coudet ya está en Elche para iniciar su nueva aventura",
+   "resumen": "El técnico argentino ha acudido a las instalaciones del club y, a partir de mañana, se pondrá a las órdenes del equipo.",
+   "enlace": "https://as.com/futbol/primera/coudet-ya-esta-en-elche-para-inicia-su-nueva-aventura-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T16:45:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M4S3JE3M3RHNDKLVC45SG24IRU.jpeg?auth=f57771a7edf51273ee09a126df8b43f73f8549e5eb0986d418ae86e152ec475e",
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -259,7 +266,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T15:13:05.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6cad3e9c392.r_d.865-148-0.webp",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -269,7 +276,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T15:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin-b642e564-focus-0.44-0.45-400-300.jpg",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -280,7 +287,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T14:34:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -291,7 +298,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -301,18 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:44:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
-   "calor": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Bronny supera a LeBron en el primer juego padre-hijo de NBA",
-   "resumen": "El alero de los Sixers, LeBron James, y el base de los Lakers, Bronny James, se convirtieron en el primer dúo de padre e hijo en enfrentarse en la NBA",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17677617/nba-lakers-76ers-bronny-james-lebron-primer-padre-hijo",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T13:28:15.000Z",
-   "imagen": null,
-   "calor": 10.3,
-   "medios": 3
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -322,7 +318,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -332,7 +328,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -342,8 +338,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T11:13:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-0-0.6-400-300.jpg",
-   "calor": 14.7,
-   "medios": 4
+   "calor": 10.2,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -353,7 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -3508,321 +3504,6 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-lidom-851492",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-20T21:00:00Z",
-   "titulo": "Los Gigantes del Cibao aplastan 7-1 a los Toros del Este",
-   "entradilla": "Los Gigantes del Cibao derrotaron 7-1 a los Toros del Este el domingo 20 de diciembre en el Estadio Julian Javier.",
-   "parrafos": [
-    "Deyvison De Los Santos se fue de 4-3 con un jonrón y tres impulsadas. También destacaron Julio Carreras (4-2, un doble) y Pablo Reyes (5-2). Los Gigantes del Cibao conectaron once imparables por 5 de los Toros del Este.",
-    "El racimo decisivo llegó en la quinta entrada, cuando los Gigantes del Cibao fabricaron cuatro carreras.",
-    "Daniel Mengden se llevó la victoria tras lanzar cinco entradas, en las que permitió una carrera limpia y ponchó a cuatro bateadores. La derrota fue para Evan Grills (dos entradas y un tercio, tres carreras limpias).",
-    "Por los Toros del Este, Braxton Fulford se fue de 3-1 con un jonrón y una impulsada."
-   ],
-   "marcador": {
-    "visita": "Toros del Este",
-    "vc": 1,
-    "local": "Gigantes del Cibao",
-    "lc": 7
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Toros del Este",
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      5,
-      0
-     ],
-     [
-      "Gigantes del Cibao",
-      3,
-      0,
-      0,
-      0,
-      4,
-      0,
-      0,
-      0,
-      "X",
-      7,
-      11,
-      0
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851469",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-20T21:00:00Z",
-   "titulo": "Las Águilas Cibaeñas remontan y vencen 9-3 a los Leones del Escogido",
-   "entradilla": "Las Águilas Cibaeñas derrotaron 9-3 a los Leones del Escogido el domingo 20 de diciembre en el Estadio Quisqueya Juan Marichal.",
-   "parrafos": [
-    "Santiago Espinal se fue de 4-2 con dos impulsadas. También destacaron Aderlin Rodríguez (4-1, dos impulsadas) y Leody Taveras (4-2). Las Águilas Cibaeñas conectaron nueve imparables por 7 de los Leones del Escogido.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la tercera entrada, cuando las Águilas Cibaeñas fabricaron cuatro carreras.",
-    "Devin Smeltzer se llevó la victoria tras lanzar seis entradas, en las que permitió dos carreras limpias y ponchó a cuatro bateadores. La derrota fue para Conner Greene (dos entradas y dos tercios, tres carreras limpias).",
-    "Los Leones del Escogido cometieron tres errores a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Águilas Cibaeñas",
-    "vc": 9,
-    "local": "Leones del Escogido",
-    "lc": 3
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Águilas Cibaeñas",
-      0,
-      1,
-      4,
-      4,
-      0,
-      0,
-      0,
-      0,
-      0,
-      9,
-      9,
-      0
-     ],
-     [
-      "Leones del Escogido",
-      1,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      1,
-      3,
-      7,
-      3
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851513",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-20T21:00:00Z",
-   "titulo": "Los Tigres del Licey remontan y vencen 14-6 a las Estrellas Orientales",
-   "entradilla": "Los Tigres del Licey derrotaron 14-6 a las Estrellas Orientales el domingo 20 de diciembre en el Estadio Tetelo Vargas.",
-   "parrafos": [
-    "Triston Casas se fue de 5-3 con un jonrón y cuatro impulsadas. También destacaron Lourdes Gurriel Jr. (5-3, tres impulsadas) y José Barrero (4-3, dos impulsadas). Los Tigres del Licey conectaron 15 imparables por 9 de las Estrellas Orientales.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la tercera entrada, cuando los Tigres del Licey fabricaron ocho carreras.",
-    "Carlos Duran se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. La derrota fue para Oscar De La Cruz (dos entradas y un tercio, siete carreras limpias).",
-    "Por las Estrellas Orientales, Harold Ramírez se fue de 4-2. Las Estrellas Orientales cometieron cuatro errores a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Tigres del Licey",
-    "vc": 14,
-    "local": "Estrellas Orientales",
-    "lc": 6
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Tigres del Licey",
-      0,
-      0,
-      8,
-      0,
-      0,
-      0,
-      0,
-      6,
-      0,
-      14,
-      15,
-      0
-     ],
-     [
-      "Estrellas Orientales",
-      0,
-      2,
-      0,
-      0,
-      2,
-      2,
-      0,
-      0,
-      0,
-      6,
-      9,
-      4
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-nba-401910151",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T21:00Z",
-   "titulo": "Devin Booker anota 35 y los Suns vencen a los Grizzlies",
-   "entradilla": "Los Suns derrotaron 105-96 a los Grizzlies el domingo 20 de diciembre en el FedExForum.",
-   "parrafos": [
-    "Por los Suns, Devin Booker fue el máximo anotador con 35 puntos y 9 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Suns lo ganaron 34-25.",
-    "En los Grizzlies, Cedric Coward fue el máximo anotador con 31 puntos, Zach Edey capturó 8 rebotes y Cam Spencer repartió 7 asistencias.",
-    "Los Suns quedan con récord de 14-14; los Grizzlies, con 19-11."
-   ],
-   "marcador": {
-    "visita": "Suns",
-    "vc": 105,
-    "local": "Grizzlies",
-    "lc": 96
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Suns",
-      22,
-      26,
-      34,
-      23,
-      105
-     ],
-     [
-      "Grizzlies",
-      23,
-      26,
-      25,
-      22,
-      96
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "r-lidom-2026-12-20",
-   "tipo": "cronica",
-   "resumen": true,
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-20T21:00:00.000Z",
-   "titulo": "Resumen LIDOM: triunfos de Gigantes, Águilas y Tigres el domingo 20",
-   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
-   "parrafos": [
-    "La LIDOM tuvo 3 juegos el domingo 20 de diciembre. Estos fueron los resultados: Toros del Este 1, Gigantes del Cibao 7; Águilas Cibaeñas 9, Leones del Escogido 3; Tigres del Licey 14, Estrellas Orientales 6.",
-    "Los Gigantes del Cibao aplastan 7-1 a los Toros del Este. Deyvison De Los Santos se fue de 4-3 con un jonrón y tres impulsadas. También destacaron Julio Carreras (4-2, un doble) y Pablo Reyes (5-2). Los Gigantes del Cibao conectaron once imparables por 5 de los Toros del Este.",
-    "Las Águilas Cibaeñas remontan y vencen 9-3 a los Leones del Escogido. Santiago Espinal se fue de 4-2 con dos impulsadas. También destacaron Aderlin Rodríguez (4-1, dos impulsadas) y Leody Taveras (4-2). Las Águilas Cibaeñas conectaron nueve imparables por 7 de los Leones del Escogido.",
-    "Los Tigres del Licey remontan y vencen 14-6 a las Estrellas Orientales. Triston Casas se fue de 5-3 con un jonrón y cuatro impulsadas. También destacaron Lourdes Gurriel Jr. (5-3, tres impulsadas) y José Barrero (4-3, dos impulsadas). Los Tigres del Licey conectaron 15 imparables por 9 de las Estrellas Orientales.",
-    "Así va la tabla: Estrellas Orientales (29-19) tiene el primer lugar. Les siguen Leones del Escogido (26-22, a 3.0 juegos), Tigres del Licey (25-23, a 4.0 juegos), Águilas Cibaeñas (24-24, a 5.0 juegos), Gigantes del Cibao (22-26, a 7.0 juegos), Toros del Este (18-30, a 11.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Marco Hernández (Leones del Escogido) en promedio de bateo con .355; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
-   ],
-   "tabla": {
-    "cabeceras": [
-     "Visitante",
-     "C",
-     "Local",
-     "C"
-    ],
-    "filas": [
-     [
-      "Toros del Este",
-      1,
-      "Gigantes del Cibao",
-      7
-     ],
-     [
-      "Águilas Cibaeñas",
-      9,
-      "Leones del Escogido",
-      3
-     ],
-     [
-      "Tigres del Licey",
-      14,
-      "Estrellas Orientales",
-      6
-     ]
-    ]
-   },
-   "cids": [
-    "c-lidom-851492",
-    "c-lidom-851469",
-    "c-lidom-851513"
-   ],
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
@@ -3832,10 +3513,32 @@ window.DATOS = {
    "fecha": "2026-12-27T20:30Z",
    "local": "Rockets",
    "visita": "Thunder",
-   "lc": 9,
-   "vc": 12,
+   "lc": 60,
+   "vc": 56,
    "vivo": true,
-   "estado": "7:34 - 1st"
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-27T21:00:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Águilas Cibaeñas",
+   "lc": 0,
+   "vc": 1,
+   "vivo": true,
+   "estado": "Baja 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-27T21:00:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Leones del Escogido",
+   "lc": 0,
+   "vc": 3,
+   "vivo": true,
+   "estado": "Fin 2ª"
   },
   {
    "deporte": "baloncesto",
@@ -3924,26 +3627,6 @@ window.DATOS = {
    "vc": 113,
    "estado": "Final",
    "cid": "c-nba-401910187"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-27T21:00:00Z",
-   "local": "Estrellas Orientales",
-   "visita": "Águilas Cibaeñas",
-   "lc": 0,
-   "vc": 0,
-   "estado": "5:00 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-27T21:00:00Z",
-   "local": "Tigres del Licey",
-   "visita": "Leones del Escogido",
-   "lc": 0,
-   "vc": 0,
-   "estado": "5:00 p. m."
   },
   {
    "deporte": "baloncesto",

@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T02:59:36.780Z",
+ "actualizado": "2026-12-27T04:00:20.077Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 3
   },
   {
@@ -31,7 +31,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T01:01:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -40,8 +40,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261226/hector-borg-llevo-estrellas-orientales-primer-lugar-posee-siete-ofertas-mlb_935112.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b3041c88dd4a.jpeg",
-   "calor": 16,
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
+   "calor": 15.5,
    "medios": 3
   },
   {
@@ -52,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T23:36:08.000Z",
    "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/UK3CL6XNBBEJDCRHVSBQZ5EZ7Q.jpg",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "beisbol",
@@ -62,7 +62,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -72,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:31:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PBODCP3GKBCDHMMIFGU76E3ZPM.jpg?auth=6b7d297c705539567717527ac1b273f25de6f4bb36dc7c29074843375acc5952",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 3
   },
   {
@@ -83,7 +83,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:15:54.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253362_222842_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -93,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMCFBK6GFRA3ZLQK4BMOEIOEUM.jpg?auth=fe51698e3fd037c2215a67b28c8f8be82311215f451019bcd977d568fd12de10",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -103,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T21:43:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -113,7 +113,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:57:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/premier-league-manchester-city-y-brighton-presionan-al-arsenal-593e908e-focus-0.09-0.32-400-300.jpg",
-   "calor": 12.5,
+   "calor": 12,
    "medios": 3
   },
   {
@@ -124,7 +124,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T20:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets-ab553df1-focus-0.23-0.46-400-300.jpg",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -134,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:24:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SP26XKVZ3NI75MMV2HITSPOWQI.jpg?auth=2facea4f2f99e66acba2dc4102c4e401f6659b92e59dd4478b723fdd2914e252",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -144,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:14:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WQUWFUCZPVLUBH4NBIIYICAD2I.jpg?auth=9891e06d381eb0be4479c13a4099cb791913b154e89aae7ceb87ca006632439a",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -154,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:11:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -164,7 +164,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:59:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FVJZPKCDDZDCDBJSIRBGQM23IE.png?auth=43f1804ff947541626b51b7bc4565429e7f6b077c3643b690743e696f668691b&smart=true&width=691&height=389",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -174,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T19:52:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YYQIZKUCJVLXNCNGTHCHFV62JI.jpg?auth=8bd29a9e6e359474860a1199f3ca1b5d8d811ec13ff96c10e2b2318ffdf386d9",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -184,7 +184,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:51:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1920&height=1080",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -194,7 +194,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:37:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "futbol",
@@ -204,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T19:31:56.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253354_202219_still.0000001.jpg",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:14:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +224,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T15:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -451,17 +451,6 @@ window.DATOS = {
    "calor": -4.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "LIdom: Ovalles: con Ronny Simón, el lineup de las Estrellas está bien",
-   "resumen": "Las Estrellas Orientales tenían un hueco en el primer turno de su alineación y lo atacaron con la primera selección del draft de reingreso: Ronny Simón , campeón de bateo con .358 en el uniforme de…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-ovalles-con-ronny-simon-el-lineup-de-las-estrellas-esta-bien/3758222",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T17:22:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ovalles-con-ronny-simon-el-lineup-de-las-estrellas-esta-bien-07eb508e-focus-0.04-0.33-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Un boxeador argentino atropelló y mató a un vendedor ambulante en Brasil: dio positivo en el test de alcoholemia y quedó detenido",
    "resumen": "Mariano Rico, de 29 años, embistió con su auto a Ednaldo Paulo da Silva, de 48 años, en la localidad de Guarujá, San Pablo. IMÁGENES SENSIBLES",
@@ -534,6 +523,16 @@ window.DATOS = {
    "calor": -2.5
   },
   {
+   "deporte": "beisbol",
+   "titulo": "Ronny Simon fue el primer seleccionado en el Draft de Reingreso de Lidom del torneo 2026-27",
+   "resumen": "El brillante jugador de los Toros fue escogido por las Estrellas, El Licey se quedó con Noelvi Marte en la primera ronda, mientras que el Escogido tomó a Roansy Contreras y las Aguilas a Wily Peralta",
+   "enlace": "https://listindiario.com/el-deporte/20261223/ronny-simon-primer-seleccionado-draft-reingreso-nlidom-tornbeo-2026-27_934828.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-23T21:58:09.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c42addafd4.r_d.211-354-0.jpeg",
+   "calor": -2.5
+  },
+  {
    "deporte": "boxeo",
    "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
    "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
@@ -545,6 +544,106 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910192",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T01:00Z",
+   "titulo": "Los Pistons se imponen 115-106 ante los Bulls",
+   "entradilla": "Los Pistons derrotaron 115-106 a los Bulls el sábado 26 de diciembre en el United Center.",
+   "parrafos": [
+    "Por los Pistons, Isaiah Joe fue el máximo anotador con 28 puntos, Tolu Smith capturó 9 rebotes y Daniss Jenkins repartió 13 asistencias.",
+    "El primer cuarto marcó la diferencia: los Pistons lo ganaron 36-30.",
+    "En los Bulls, Norman Powell fue el máximo anotador con 21 puntos, Nic Claxton capturó 15 rebotes y Josh Giddey repartió 9 asistencias.",
+    "Los Pistons quedan con récord de 18-13; los Bulls, con 13-18."
+   ],
+   "marcador": {
+    "visita": "Pistons",
+    "vc": 115,
+    "local": "Bulls",
+    "lc": 106
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Pistons",
+      36,
+      27,
+      28,
+      24,
+      115
+     ],
+     [
+      "Bulls",
+      30,
+      28,
+      25,
+      23,
+      106
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910193",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T01:00Z",
+   "titulo": "Cooper Flagg anota 41 y los Mavericks vencen a los Suns",
+   "entradilla": "Los Mavericks derrotaron 117-109 a los Suns el sábado 26 de diciembre en el American Airlines Center.",
+   "parrafos": [
+    "Por los Mavericks, Cooper Flagg fue el máximo anotador con 41 puntos y Morez Johnson Jr. capturó 10 rebotes.",
+    "El último cuarto marcó la diferencia: los Mavericks lo ganaron 33-20. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
+    "En los Suns, Devin Booker fue el máximo anotador con 31 puntos, Khaman Maluach capturó 6 rebotes y Collin Gillespie repartió 5 asistencias.",
+    "Los Mavericks quedan con récord de 19-11; los Suns, con 15-16."
+   ],
+   "marcador": {
+    "visita": "Suns",
+    "vc": 109,
+    "local": "Mavericks",
+    "lc": 117
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Suns",
+      29,
+      26,
+      34,
+      20,
+      109
+     ],
+     [
+      "Mavericks",
+      29,
+      23,
+      32,
+      33,
+      117
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910191",
    "tipo": "cronica",
@@ -3985,13 +4084,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-27T03:30Z",
+   "local": "Clippers",
+   "visita": "Grizzlies",
+   "lc": 13,
+   "vc": 26,
+   "vivo": true,
+   "estado": "3:19 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-27T01:00Z",
    "local": "Bulls",
    "visita": "Pistons",
-   "lc": 83,
-   "vc": 91,
-   "vivo": true,
-   "estado": "End of 3rd"
+   "lc": 106,
+   "vc": 115,
+   "estado": "Final",
+   "cid": "c-nba-401910192"
   },
   {
    "deporte": "baloncesto",
@@ -3999,10 +4109,10 @@ window.DATOS = {
    "fecha": "2026-12-27T01:00Z",
    "local": "Mavericks",
    "visita": "Suns",
-   "lc": 86,
-   "vc": 89,
-   "vivo": true,
-   "estado": "10:41 - 4th"
+   "lc": 117,
+   "vc": 109,
+   "estado": "Final",
+   "cid": "c-nba-401910193"
   },
   {
    "deporte": "baloncesto",
@@ -4062,67 +4172,142 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-26T03:30Z",
-   "local": "Warriors",
-   "visita": "Nuggets",
-   "lc": 108,
-   "vc": 116,
-   "estado": "Final",
-   "cid": "c-nba-401909101"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-26T01:00Z",
-   "local": "Timberwolves",
+   "fecha": "2026-12-27T20:30Z",
+   "local": "Rockets",
    "visita": "Thunder",
-   "lc": 107,
-   "vc": 114,
-   "estado": "Final",
-   "cid": "c-nba-401909100"
+   "lc": null,
+   "vc": null,
+   "estado": "4:30 p. m."
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-27T21:00:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Águilas Cibaeñas",
+   "lc": null,
+   "vc": null,
+   "estado": "5:00 p. m."
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-27T21:00:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Leones del Escogido",
+   "lc": null,
+   "vc": null,
+   "estado": "5:00 p. m."
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-25T22:00Z",
-   "local": "Lakers",
-   "visita": "76ers",
-   "lc": 104,
-   "vc": 126,
-   "estado": "Final",
-   "cid": "c-nba-401909099"
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Cavaliers",
+   "visita": "Wizards",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-25T19:30Z",
-   "local": "Celtics",
-   "visita": "Heat",
-   "lc": 131,
-   "vc": 85,
-   "estado": "Final",
-   "cid": "c-nba-401909098"
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Heat",
+   "visita": "Hornets",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-25T17:00Z",
+   "fecha": "2026-12-27T23:00Z",
    "local": "Knicks",
-   "visita": "Spurs",
-   "lc": 91,
-   "vc": 93,
-   "estado": "Final",
-   "cid": "c-nba-401909097"
+   "visita": "Nets",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-27T03:30Z",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Magic",
+   "visita": "Bucks",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Kings",
+   "visita": "Jazz",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T00:00Z",
+   "local": "Pistons",
+   "visita": "Trail Blazers",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T00:00Z",
+   "local": "Spurs",
+   "visita": "Hawks",
+   "lc": null,
+   "vc": null,
+   "estado": "8:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T01:00Z",
+   "local": "Nuggets",
+   "visita": "Pacers",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T01:30Z",
+   "local": "Warriors",
+   "visita": "Timberwolves",
+   "lc": null,
+   "vc": null,
+   "estado": "9:30 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T02:00Z",
    "local": "Clippers",
+   "visita": "76ers",
+   "lc": null,
+   "vc": null,
+   "estado": "10:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T02:00Z",
+   "local": "Lakers",
    "visita": "Grizzlies",
    "lc": null,
    "vc": null,
-   "estado": "11:30 p. m."
+   "estado": "10:00 p. m."
   }
  ],
  "posiciones": {
@@ -4422,10 +4607,10 @@ window.DATOS = {
       ],
       [
        "Detroit Pistons",
-       17,
+       18,
        13,
-       ".567",
-       "5.5"
+       ".581",
+       "5"
       ],
       [
        "Orlando Magic",
@@ -4458,9 +4643,9 @@ window.DATOS = {
       [
        "Chicago Bulls",
        13,
-       17,
-       ".433",
-       "9.5"
+       18,
+       ".419",
+       "10"
       ],
       [
        "Charlotte Hornets",
@@ -4539,10 +4724,10 @@ window.DATOS = {
       ],
       [
        "Dallas Mavericks",
-       18,
+       19,
        11,
-       ".621",
-       "7"
+       ".633",
+       "6.5"
       ],
       [
        "Denver Nuggets",
@@ -4566,14 +4751,14 @@ window.DATOS = {
        "9"
       ],
       [
-       "Phoenix Suns",
+       "Golden State Warriors",
        15,
-       15,
-       ".500",
-       "10.5"
+       16,
+       ".484",
+       "11"
       ],
       [
-       "Golden State Warriors",
+       "Phoenix Suns",
        15,
        16,
        ".484",

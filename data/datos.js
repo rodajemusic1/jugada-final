@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T14:47:47.986Z",
+ "actualizado": "2026-12-27T15:46:19.586Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,7 +8,7 @@ window.DATOS = {
    "resumen": "Sigue el directo, en vivo y online, del Coventry contra el Chelsea, correspondiente a la jornada 17 de la Premier League, en AS.com.",
    "enlace": "https://as.com/futbol/internacional/coventry-chelsea-en-directo-premier-league-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-27T14:46:01.000Z",
+   "fecha": "2026-12-27T15:40:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/F5WLTYCTGRJWRLV353267A3WNQ.jpg?auth=9bba5abd6d42b868d80e991cfee3e174a1ebf52b521ed93737ec3b07b4a09768",
    "calor": 15.5,
    "medios": 3
@@ -19,9 +19,19 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T14:45:23.000Z",
+   "fecha": "2026-12-27T15:38:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.5
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las leyendas del deporte internacional que se llevó 2026",
+   "resumen": "También fallecieron Uliana Semenova, gigante del baloncesto femenino; Wilfredo Gómez y José \"Piculín\" Ortiz, dos de los mayores ídolos deportivos de Puerto Rico; Rafael Antonio Niño, precursor de las…",
+   "enlace": "https://listindiario.com/el-deporte/20261227/leyendas-deporte-internacional-llevo-2026_935156.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-27T15:13:05.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/07/31/6a6cad3e9c392.r_d.865-148-0.webp",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -30,8 +40,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/modric-sorprende-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-27T14:36:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MDJ4YQJKDVGLZENG7YBBKFUHEQ.jpg?auth=f6cf96af02a6f42c5979555ff28f4502f1085922b2a89204108f8eb6899e5c35",
-   "calor": 7.4
+   "imagen": "https://vdmedia.as.com/diarioas/imagenes/20269/02/1788385401_still.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -41,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCJLCQBFV5IH5AEF442XRC5YEE.jpg?auth=3b0138e468f399509aca4e5c3cbc3a626a8e2c00d521661928d0146c86f4424d",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T14:06:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUFD2BWKJBOK5JIDJH22E6CNYE.jpg?auth=62e65ac3081b357c01cd6085edc015d3760194170cc0e8a6f896ba4afffb0f06",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:44:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/T32WD2ZDARLGBO4DEOWTLFHOTU.jpg?auth=7ce17a11ffbcbfd22045c595dee00c5e0977c4ad96279526a08de5ed70ef5da6",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T13:11:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:56:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -91,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:53:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WEGWSS7JFZHARBP3DOHHG6LUIE.png?auth=5e097c50f3d0dc94cf6775e30c9aca1638d87f53e7ff26bc81bff57c776958f7",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -101,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:40:40.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253416_130419_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -111,7 +121,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T12:35:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A2IFMIK6UZHCLDP4Q2KX4PYRHA.jpg?auth=24a59902f10941b3a371d885bd7df509dca65d0c4b0f442014dca0c964495e74&smart=true&width=1920&height=1080",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -121,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:34:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LG5ZFOFV4RL4LFJY5F6PBENFDM.jpg?auth=177f6887dc4a44c94b8ff71afbf024a0719714c5ebc1156326af32b48f268e47",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -131,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:31:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/W276RA7KD5F5PPDLWCVXTJI3RM.jpeg?auth=153d44cfb0b13edcb9527485317e60c08a6b48066ace23332e0ee271dcec5b7b",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -141,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T11:37:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WWIUSDDJKZNF3CIEQGH2GSGCVA.jpg?auth=4bfed6a4f262d7cb5dcb7149bdf676d7c1b2df8830ad5b67cc0aee456427a0de",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -151,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T11:24:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5CAL3A542ZJJXFVS2LSK44JRZE.jpg?auth=174799695430807e2526422c13739586d5bb81569ad2194105e2558aac79339b",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -161,7 +171,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T11:21:04.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253304_140611_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Liga Endesa: Un Real Madrid invicto puede dar la puntilla al proyecto",
+   "resumen": "El Real Madrid , invicto en la Liga Endesa con un récord de 13-0, tratará de recuperar el ánimo tras la derrota el martes en la Euroliga en la pista del Virtus de Bolonia y ahondar en la crisis del…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/27/liga-endesa-un-real-madrid-invicto-puede-dar-la-puntilla-al-proyecto/3759378",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T11:13:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2025/11/09/andres-feliz-real-madrid-beeace53-focus-0-0.6-400-300.jpg",
+   "calor": 9.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -171,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T10:52:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253409_115914_still.0000001.jpg",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -181,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T10:45:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253384_074005_still.0000001.jpg",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -191,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T10:34:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/AYZCSCG5YVFU5BOIFNQ65Z2L7A.jpg?auth=ac6ecc6aff5689989118ac910d9761b234aefa5c5d4f9b4df50084b266bb4ebb&smart=true&width=1920&height=1080",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -201,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:56:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -231,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -241,7 +262,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -251,7 +272,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -261,7 +282,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -271,7 +292,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 8.1,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -282,7 +303,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -292,7 +313,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -302,7 +323,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 2.1
+   "calor": 5.6,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -345,26 +367,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/premier-league-manchester-city-y-brighton-presionan-al-arsenal-593e908e-focus-0.09-0.32-400-300.jpg",
    "calor": 9.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Reid anota el doble decisivo para la victoria de los Hornets",
-   "resumen": "Naz Reid atacó el aro y anotó la canasta que puso a Charlotte Hornets por delante a falta de 70 segundos, para terminar derrotando el sábado 111-107 a los Atlanta Hawks en la NBA . En un encuentro en…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets/3759152",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T20:25:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/27/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets-ab553df1-focus-0.23-0.46-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Clásico del desempate",
-   "resumen": "El Real Madrid y el Barcelona vuelven a citarse 24 días después de la última vez con 174-174 en el balance histórico.",
-   "enlace": "https://as.com/opinion/el-clasico-del-desempate-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T20:11:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -4023,41 +4025,6 @@ window.DATOS = {
      "jugador": "Enes Ünal",
      "equipo": "Getafe",
      "tipo": "pen."
-    }
-   ],
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882764",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T15:15Z",
-   "titulo": "El Atlético se impone 2-0 ante el Celta Vigo",
-   "entradilla": "El Atlético derrotó 2-0 al Celta Vigo el domingo 20 de diciembre en Balaidos, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 45+2, un gol de Marcos Llorente abrió el marcador para el Atlético (0-1). Al minuto 84, un gol de Dávid Hancko amplió la ventaja del Atlético (0-2).",
-    "El Atlético tuvo el 59% de la posesión y remató 17 veces (6 a puerta), frente a 13 remates (3 a puerta) del Celta Vigo.",
-    "Asistieron 20,778 espectadores."
-   ],
-   "marcador": {
-    "visita": "Atlético",
-    "vc": 2,
-    "local": "Celta Vigo",
-    "lc": 0
-   },
-   "goles": [
-    {
-     "min": "45'+2'",
-     "jugador": "Marcos Llorente",
-     "equipo": "Atlético",
-     "tipo": ""
-    },
-    {
-     "min": "84'",
-     "jugador": "Dávid Hancko",
-     "equipo": "Atlético",
-     "tipo": ""
     }
    ],
    "datos": "ESPN"

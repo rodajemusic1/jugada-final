@@ -1,15 +1,35 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T11:50:09.170Z",
+ "actualizado": "2026-12-27T13:02:03.833Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Así celebran la Navidad los deportistas y famosos",
+   "resumen": "Reuniones familiares, felicitaciones y momentos entrañables. Así han compartido los deportistas y famosos su Navidad en las redes sociales.",
+   "enlace": "https://as.com/tikitakas/fotorrelato/asi-celebran-la-navidad-los-deportistas-y-famosos-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T12:53:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WEGWSS7JFZHARBP3DOHHG6LUIE.png?auth=5e097c50f3d0dc94cf6775e30c9aca1638d87f53e7ff26bc81bff57c776958f7",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
    "fuente": "AS",
-   "fecha": "2026-12-27T11:25:33.000Z",
+   "fecha": "2026-12-27T12:45:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Conmoción en el fútbol por la abrupta muerte de un jugador de 26 años que se casó hace dos semanas: “Se desplomó”",
+   "resumen": "La Federación Nigeriana confirmó el fallecimiento de Godfrey Bitok Stephen tras sufrir un colapso durante una práctica en Jos, su ciudad natal",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/conmocion-en-el-futbol-por-la-abrupta-muerte-de-un-jugador-de-26-anos-que-se-caso-hace-dos-semanas-se-desplomo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T12:35:01.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/A2IFMIK6UZHCLDP4Q2KX4PYRHA.jpg?auth=24a59902f10941b3a371d885bd7df509dca65d0c4b0f442014dca0c964495e74&smart=true&width=1920&height=1080",
    "calor": 7.3
   },
   {
@@ -20,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T10:34:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/AYZCSCG5YVFU5BOIFNQ65Z2L7A.jpg?auth=ac6ecc6aff5689989118ac910d9761b234aefa5c5d4f9b4df50084b266bb4ebb&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -29,8 +49,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/baba-miller-acumula-buenas-noticias-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NJMX6CSTJ5N2ZFDUEGI7CJOQNY.jpg?auth=141af6650746c100f841b9cb463bb597c16143fce077dba1edeca3344a507d6e",
-   "calor": 6.5
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:23:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:56:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 6.1
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -60,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:24:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253379_071151_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -70,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:59:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLD2AW4XFFB4RAXK4R7VZEP23A.jpg?auth=7b91fae622e4e4a280b7634aa43e93efe8d8623df3ed6c1be7d43aaa97001e63",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -100,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:29:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261118/1239035_080608_still.0000001.jpg",
-   "calor": 5.3
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -110,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:27:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SIFZKFGKJFRTOY2TKGVGN7HVI.jpg?auth=1464eafce718523e562cdd25efed7b6ae2c9528c13d2a043d7518f74377abcc6",
-   "calor": 5.3
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -120,7 +140,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -130,7 +150,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T05:34:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPZP6U4HMZD75NSLG6VEREQIFE.JPG?auth=06c8421b36c65b062b7566b50cdfa30315be25c8a8ff9bd021169864dc4e2501&smart=true&width=2880&height=1920",
-   "calor": 4.4
+   "calor": 3.8
   },
   {
    "deporte": "beisbol",
@@ -140,7 +160,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -150,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 4.2
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -160,7 +180,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 9.6,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -171,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -201,7 +221,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 2.6
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -211,7 +231,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 6.3,
+   "calor": 5.7,
    "medios": 2
   },
   {
@@ -222,7 +242,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T01:01:33.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2023/12/19/65821ab09d303.r_d.432-211-0.jpeg",
-   "calor": 2.1
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -232,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:23:59.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253272_091006_still.0000001.jpg",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -242,17 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T00:06:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FMH67GPGVNMC7NZFJWWWRZ2C7M.jpg?auth=5bbeb797d3e98242dfc7baeb229391c8d7a08635f62a15f8ea9f9613d08b8e2f",
-   "calor": 1.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las estrellas que más brillan esta Navidad están en LaLiga Futures",
-   "resumen": "El estadio de Gran Canaria acogerá del 27 al 29 de diciembre la XXX edición de este Torneo Internacional. El rival a batir será el Atlético, campeón en 2025 y 2026.",
-   "enlace": "https://as.com/futbol/primera/las-estrellas-que-mas-brillan-esta-navidad-estan-en-laliga-futures-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T00:05:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/263CH33UXBJQLIUN2BM2QF6HUA.jpg?auth=4020ec0ff3ac0c1fe1bec6ced304ba7b3f0ae26d29cc8d499ddcf3846e3a62d5",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -262,18 +272,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 11.6,
+   "calor": 11.5,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La terrible coincidencia que hace temblar al United",
-   "resumen": "El último descenso del Manchester United se produjo en 1974. Año que también fue el del primer título liguero de la Lazio. Ahora son líderes en Italia.",
-   "enlace": "https://as.com/futbol/internacional/la-terrible-coincidencia-que-hace-temblar-al-united-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T00:03:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XYJT7TYLK5M2HDIJDJ3VAVJV2U.jpg?auth=b54a23e9ae390dc88dbbf2d45e778d2f9b1373d20d2f7d7d48cd3d5c53cc6d07",
-   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -335,6 +335,17 @@ window.DATOS = {
    "fecha": "2026-12-26T15:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
    "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Premier League: Brighton golea en casa del Fulham y va segundo",
+   "resumen": "El Brighton continúa siendo la revelación de la Premier League y este sábado, en la 17ª jornada del torneo inglés, goleó 4-0 en casa del Fulham para colocarse provisionalmente segundo en la…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo/3759030",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T15:16:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/26/premier-league-brighton-golea-en-casa-del-fulham-y-va-segundo-2638b8d3-focus-0.2-0.26-400-300.jpg",
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -527,16 +538,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/23/6b2c78958d795.jpeg",
    "calor": 1.5,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
-   "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
-   "enlace": "https://as.com/masdeporte/polideportivo/invictus-million-dollar-baby-la-herencia-de-clint-eastwood-en-el-deporte-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-23T12:58:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UBGCPMRMYJAJPPDQ6RUZ3I7D4A.jpg?auth=1d55145f08576b6b0eb09da5ad7e5665129ecb33e7942083a018b8e5e580cfd8",
-   "calor": -4.5
   }
  ],
  "cronicas": [
@@ -4071,59 +4072,6 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-laliga-401882759",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-20T13:00Z",
-   "titulo": "El Rayo derrota 3-2 al Málaga",
-   "entradilla": "El Rayo derrotó 3-2 al Málaga el domingo 20 de diciembre en Estadio de Vallecas, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 3, un gol de Adrián Niño abrió el marcador para el Málaga (0-1). Al minuto 23, un autogol de Alfonso Herrero puso el empate para el Rayo (1-1). Al minuto 50, un gol de Adrià Pedrosa adelantó al Rayo (2-1).",
-    "Al minuto 52, un gol de Jorge de Frutos amplió la ventaja del Rayo (3-1). Al minuto 82, un gol de Adrián Niño acortó distancias para el Málaga (3-2).",
-    "El Málaga tuvo el 52% de la posesión y remató 17 veces (4 a puerta), frente a 17 remates (8 a puerta) del Rayo."
-   ],
-   "marcador": {
-    "visita": "Málaga",
-    "vc": 2,
-    "local": "Rayo",
-    "lc": 3
-   },
-   "goles": [
-    {
-     "min": "3'",
-     "jugador": "Adrián Niño",
-     "equipo": "Málaga",
-     "tipo": ""
-    },
-    {
-     "min": "23'",
-     "jugador": "Alfonso Herrero",
-     "equipo": "Rayo",
-     "tipo": "p.p."
-    },
-    {
-     "min": "50'",
-     "jugador": "Adrià Pedrosa",
-     "equipo": "Rayo",
-     "tipo": ""
-    },
-    {
-     "min": "52'",
-     "jugador": "Jorge de Frutos",
-     "equipo": "Rayo",
-     "tipo": ""
-    },
-    {
-     "min": "82'",
-     "jugador": "Adrián Niño",
-     "equipo": "Málaga",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -6709,6 +6657,19 @@ window.DATOS = {
       3.1785715
      ],
      [
+      "Cooper Flagg",
+      "Mavericks",
+      29,
+      35.344826,
+      27.62069,
+      6.8965516,
+      8.172414,
+      2.0689654,
+      1.0344827,
+      49.25400161743164,
+      1.5172414
+     ],
+     [
       "Giannis Antetokounmpo",
       "Heat",
       29,
@@ -6722,30 +6683,17 @@ window.DATOS = {
       0.62068963
      ],
      [
-      "Cooper Flagg",
-      "Mavericks",
-      28,
-      35.17857,
-      27.142857,
-      6.892857,
-      7.928571,
-      2.107143,
-      1.0357143,
-      48.928001403808594,
-      1.5714285
-     ],
-     [
       "Devin Booker",
       "Suns",
-      30,
-      35.033333,
-      26.5,
-      3.0333333,
-      4.9666667,
-      1.0333333,
-      0.2,
-      44.96500015258789,
-      2.1666667
+      31,
+      35.129032,
+      26.64516,
+      3.096774,
+      4.935484,
+      1.032258,
+      0.22580644,
+      45.37799835205078,
+      2.2258065
      ],
      [
       "Jamal Murray",
@@ -6852,19 +6800,6 @@ window.DATOS = {
       2
      ],
      [
-      "Deni Avdija",
-      "Trail Blazers",
-      28,
-      33.535713,
-      23.392857,
-      7.535714,
-      6.392857,
-      1.0714285,
-      0.5,
-      46.85499954223633,
-      2.0357144
-     ],
-     [
       "Nikola Jokic",
       "Nuggets",
       29,
@@ -6876,6 +6811,32 @@ window.DATOS = {
       0.7586207,
       53.0989990234375,
       1.2758621
+     ],
+     [
+      "Deni Avdija",
+      "Trail Blazers",
+      29,
+      33.517242,
+      22.896551,
+      7.4827585,
+      6.3103447,
+      1.1034483,
+      0.51724136,
+      46.39799880981445,
+      1.9655173
+     ],
+     [
+      "Zion Williamson",
+      "Pelicans",
+      29,
+      33.827587,
+      22.689655,
+      5.4827585,
+      3,
+      1.5517242,
+      0.8965517,
+      57.27899932861328,
+      0.51724136
      ],
      [
       "Alperen Sengun",
@@ -6891,43 +6852,30 @@ window.DATOS = {
       0.9259259
      ],
      [
-      "Zion Williamson",
-      "Pelicans",
-      28,
-      33.642857,
-      22.464285,
-      5.535714,
-      2.9642856,
-      1.5,
-      0.9285714,
-      57.57600021362305,
-      0.5
-     ],
-     [
       "Julius Randle",
       "Nets",
-      30,
-      33.966667,
-      22.1,
-      6.6,
-      4.3333335,
-      0.96666664,
-      0.1,
-      48.19499969482422,
-      1.7
+      31,
+      34.129032,
+      22.451612,
+      6.677419,
+      4.290323,
+      0.9677419,
+      0.09677419,
+      48.28300094604492,
+      1.7419355
      ],
      [
       "Pascal Siakam",
       "Pacers",
-      29,
-      31.413794,
-      21.931034,
-      5.37931,
-      3.310345,
-      0.79310346,
-      0.3448276,
-      50.10499954223633,
-      1.8275862
+      30,
+      31.5,
+      21.866667,
+      5.366667,
+      3.4666667,
+      0.76666665,
+      0.36666667,
+      49.69499969482422,
+      1.8333334
      ],
      [
       "Kevin Durant",
@@ -6971,28 +6919,41 @@ window.DATOS = {
      [
       "Nickeil Alexander-Walker",
       "Hawks",
-      29,
-      31.965517,
-      20.827587,
-      3.413793,
-      3.0344827,
-      1.1034483,
-      0.51724136,
-      40.082000732421875,
-      3.1034484
+      30,
+      31.933332,
+      20.533333,
+      3.4333334,
+      3.0666666,
+      1.1333333,
+      0.56666666,
+      39.68299865722656,
+      3.0333333
      ],
      [
       "Keyonte George",
       "Jazz",
-      30,
-      33.966667,
-      20.333334,
-      3.8,
-      7.0333333,
-      1.0666667,
-      0.16666667,
-      44.32099914550781,
-      2.2666667
+      31,
+      34,
+      20.225807,
+      3.7741935,
+      7.064516,
+      1.032258,
+      0.16129032,
+      44.08599853515625,
+      2.2580645
+     ],
+     [
+      "Desmond Bane",
+      "Magic",
+      29,
+      34.275864,
+      19.827587,
+      3.4482758,
+      3.2068965,
+      0.9655172,
+      0.4827586,
+      44.819000244140625,
+      4.2413793
      ],
      [
       "Zach LaVine",
@@ -7006,6 +6967,19 @@ window.DATOS = {
       0.54545456,
       49.66699981689453,
       2.7727273
+     ],
+     [
+      "RJ Barrett",
+      "Raptors",
+      22,
+      33.454544,
+      19.681818,
+      6.0454545,
+      4.1363635,
+      0.54545456,
+      0.3181818,
+      45.87900161743164,
+      1.4090909
      ],
      [
       "Jalen Johnson",
@@ -7023,54 +6997,28 @@ window.DATOS = {
      [
       "Brandon Miller",
       "Hornets",
-      27,
-      31.703703,
-      19.518518,
-      4.6296296,
-      3,
-      0.9259259,
-      0.6296296,
-      37.80500030517578,
-      2.6296296
-     ],
-     [
-      "Desmond Bane",
-      "Magic",
       28,
-      34.142857,
+      31.857143,
       19.5,
-      3.5,
-      3.107143,
-      1,
-      0.4642857,
-      44.361000061035156,
-      4.285714
+      4.642857,
+      3.142857,
+      0.89285713,
+      0.60714287,
+      38.06700134277344,
+      2.607143
      ],
      [
       "Michael Porter Jr.",
       "Pelicans",
-      29,
-      33.206898,
-      19.344828,
-      7.0689654,
-      1.8965517,
+      30,
+      33.166668,
+      19.333334,
+      7.133333,
+      1.9333333,
       1,
-      0.3448276,
-      45.02399826049805,
-      3.1034484
-     ],
-     [
-      "RJ Barrett",
-      "Raptors",
-      21,
-      33.238094,
-      19.285715,
-      5.904762,
-      4.095238,
-      0.5714286,
       0.33333334,
-      45.189998626708984,
-      1.4285715
+      44.41899871826172,
+      3.0333333
      ],
      [
       "James Harden",
@@ -7102,7 +7050,7 @@ window.DATOS = {
       "LaMelo Ball",
       "Timberwolves",
       25,
-      29.92,
+      29.56,
       19.16,
       4.4,
       6.4,
@@ -7218,41 +7166,41 @@ window.DATOS = {
      [
       "Donovan Clingan",
       "Trail Blazers",
-      30,
-      27.533333,
-      11,
-      10.733334,
-      2.0666666,
-      0.6,
-      2.0333333,
-      56.66699981689454,
-      0.76666665
+      31,
+      27.419355,
+      11.354838,
+      10.83871,
+      2.032258,
+      0.61290324,
+      2.096774,
+      56.97700119018555,
+      0.7419355
      ],
      [
       "Trae Young",
       "Wizards",
-      31,
-      34.096775,
-      17.32258,
-      2.6451614,
-      8.903226,
-      1.0967742,
-      0.16129032,
-      39.11899948120117,
-      2.3225806
+      32,
+      34.09375,
+      17.1875,
+      2.71875,
+      8.9375,
+      1.1875,
+      0.15625,
+      39.08599853515625,
+      2.28125
      ],
      [
       "Josh Giddey",
       "Bulls",
-      28,
-      28.571428,
-      10.357142,
-      6.642857,
-      8.857142,
-      0.5,
-      0.5,
-      41.367000579833984,
-      1.1428572
+      29,
+      28.689655,
+      10.379311,
+      6.6551723,
+      8.862069,
+      0.4827586,
+      0.4827586,
+      41.37900161743164,
+      1.1034483
      ],
      [
       "Davion Mitchell",
@@ -7270,15 +7218,15 @@ window.DATOS = {
      [
       "Andrew Nembhard",
       "Pacers",
-      26,
-      32.46154,
-      13.038462,
-      2.6538463,
-      7.6153846,
-      0.88461536,
-      0.15384616,
-      39.527000427246094,
-      1.8461539
+      27,
+      32.407406,
+      12.925926,
+      2.7037036,
+      7.5555553,
+      0.9259259,
+      0.14814815,
+      38.78200149536133,
+      1.8148148
      ],
      [
       "Dyson Daniels",
@@ -7561,28 +7509,28 @@ window.DATOS = {
       13.137931
      ],
      [
-      "Chicago Bulls",
-      "",
-      115.86667,
-      42.666668,
-      28.433332,
-      8.1,
-      5.3333335,
-      46.38399887084961,
-      35.70836782455444,
-      15.133333
-     ],
-     [
       "Memphis Grizzlies",
       "",
-      115.5,
-      45.375,
-      26.5,
-      7.59375,
+      115.69697,
+      45.242424,
+      26.636364,
+      7.6666665,
       5,
-      47.053001403808594,
-      37.39902973175049,
-      15.25
+      47.14400100708008,
+      37.07776963710785,
+      15.060606
+     ],
+     [
+      "Chicago Bulls",
+      "",
+      115.548386,
+      42.870968,
+      28.387096,
+      7.935484,
+      5.290323,
+      46.5260009765625,
+      35.33225357532501,
+      15.096774
      ],
      [
       "Cleveland Cavaliers",
@@ -7599,13 +7547,13 @@ window.DATOS = {
      [
       "Minnesota Timberwolves",
       "",
-      114.9375,
-      46.03125,
+      115.28125,
+      46.09375,
       25.8125,
-      8.0625,
+      8.09375,
       5.0625,
-      47.909000396728516,
-      38.38737905025482,
+      47.89699935913086,
+      38.44812512397766,
       14.90625
      ],
      [
@@ -7623,26 +7571,14 @@ window.DATOS = {
      [
       "Dallas Mavericks",
       "",
-      114.344826,
-      43.41379,
-      26.965517,
-      9.586206,
-      5.6551723,
-      47.41600036621094,
-      33.87715816497803,
-      14.5172415
-     ],
-     [
-      "Atlanta Hawks",
-      "",
-      114.24138,
-      45.172413,
-      29.206896,
-      9.551724,
-      3.7931035,
-      45.03200149536133,
-      33.46972167491913,
-      14.275862
+      114.433334,
+      43.266666,
+      27,
+      9.4,
+      5.6,
+      47.659000396728516,
+      34.08450782299042,
+      14.633333
      ],
      [
       "Boston Celtics",
@@ -7657,16 +7593,28 @@ window.DATOS = {
       14.129032
      ],
      [
+      "Atlanta Hawks",
+      "",
+      114,
+      44.966667,
+      29.133333,
+      9.533334,
+      3.7666667,
+      45.09199905395508,
+      33.28038156032562,
+      14.066667
+     ],
+     [
       "Indiana Pacers",
       "",
-      113.76667,
-      42.633335,
-      28.1,
-      7.7,
-      4.3333335,
+      113.90323,
+      42.80645,
+      27.967741,
+      7.677419,
+      4.354839,
       47.54499816894531,
-      35.502392053604126,
-      13.166667
+      35.72092950344086,
+      13.225806
      ],
      [
       "Oklahoma City Thunder",
@@ -7695,74 +7643,62 @@ window.DATOS = {
      [
       "Portland Trail Blazers",
       "",
-      112.86667,
-      46.433334,
-      24.933332,
-      7.1666665,
-      5.4,
-      44.20100021362305,
-      34.13715064525604,
-      15.666667
+      112.870964,
+      46.774193,
+      24.870968,
+      7.387097,
+      5.419355,
+      44.00899887084961,
+      33.86978805065155,
+      15.709678
      ],
      [
       "New Orleans Pelicans",
       "",
-      112.34375,
-      42.90625,
-      22.9375,
-      9.59375,
-      5.125,
-      44.597999572753906,
-      33.537206053733826,
-      14.375
+      112.27273,
+      43.030304,
+      22.69697,
+      9.545455,
+      5.060606,
+      44.57899856567383,
+      33.36663246154785,
+      14.30303
      ],
      [
       "Phoenix Suns",
       "",
-      112.03333,
-      41.166668,
-      25.2,
-      7.8333335,
-      3.7,
-      46.915000915527344,
-      36.089494824409485,
-      13.333333
+      111.935486,
+      40.83871,
+      25.032259,
+      7.903226,
+      3.7096775,
+      46.97600173950195,
+      36.10851168632507,
+      13.258064
      ],
      [
       "Utah Jazz",
       "",
-      111.354836,
-      43.419353,
-      26.774193,
-      7.774194,
-      4.967742,
-      46.34199905395508,
-      35.461604595184326,
-      16.67742
-     ],
-     [
-      "Toronto Raptors",
-      "",
-      111.3,
-      40.766666,
-      27.6,
-      9.2,
-      4.3333335,
-      45.45100021362305,
-      33.79860520362854,
-      12.666667
+      111.4375,
+      43.28125,
+      26.6875,
+      7.625,
+      4.9375,
+      46.301998138427734,
+      35.41666567325592,
+      16.46875
      ],
      [
       "Detroit Pistons",
       "",
-      111.26667,
-      40.533333,
-      27.933332,
-      9.266666,
-      5.366667,
-      46.4370002746582,
-      36.86594069004059,
-      13.433333
+      111.3871,
+      40.258064,
+      28,
+      9.258064,
+      5.354839,
+      46.49700164794922,
+      36.874452233314514,
+      13.193548
      ],
      [
       "Philadelphia 76ers",
@@ -7777,52 +7713,64 @@ window.DATOS = {
       11.419354
      ],
      [
-      "Brooklyn Nets",
+      "Toronto Raptors",
       "",
-      109.833336,
-      41.833332,
-      24.866667,
-      8.066667,
-      4.4333334,
-      44.766998291015625,
-      36.8463397026062,
-      16.4
+      110.41936,
+      40.903225,
+      27.419355,
+      9.354838,
+      4.354839,
+      45.236000061035156,
+      33.17214846611023,
+      12.774194
      ],
      [
-      "Orlando Magic",
+      "Brooklyn Nets",
       "",
-      109.586205,
-      44.275864,
-      26.51724,
-      7.448276,
-      4.275862,
-      45.731998443603516,
-      36.70774698257446,
-      14.931034
+      109.935486,
+      41.935482,
+      24.838709,
+      7.967742,
+      4.387097,
+      44.66299819946289,
+      36.80124282836914,
+      16.32258
      ],
      [
       "Washington Wizards",
       "",
-      108.90323,
-      42.387096,
-      24.451612,
-      7.193548,
-      6,
-      45.729000091552734,
-      34.99511182308197,
-      13.612904
+      109.34375,
+      42.40625,
+      24.65625,
+      7.4375,
+      6.1875,
+      45.82400131225586,
+      35.22190749645233,
+      13.75
      ],
      [
       "Milwaukee Bucks",
       "",
-      108.75,
-      43.78125,
-      25.3125,
+      109.1875,
+      43.96875,
+      25.375,
       7.3125,
       4.34375,
-      43.97999954223633,
-      35.014837980270386,
+      44.058998107910156,
+      35.1111114025116,
       15.0625
+     ],
+     [
+      "Orlando Magic",
+      "",
+      109.066666,
+      44.5,
+      26.433332,
+      7.5333333,
+      4.4,
+      45.49700164794922,
+      36.38676702976227,
+      15.233334
      ],
      [
       "New York Knicks",
@@ -7839,14 +7787,14 @@ window.DATOS = {
      [
       "LA Clippers",
       "",
-      108.344826,
-      40.724136,
-      25.793104,
-      8.4827585,
-      4.37931,
-      44.915000915527344,
-      37.11340129375458,
-      15.724138
+      108.066666,
+      40.966667,
+      25.6,
+      8.4,
+      4.5,
+      44.72200012207031,
+      36.73655390739441,
+      15.766666
      ],
      [
       "Sacramento Kings",
@@ -7863,14 +7811,14 @@ window.DATOS = {
      [
       "Charlotte Hornets",
       "",
-      104.793106,
-      45.724136,
-      22.931034,
-      6.965517,
-      4.6551723,
-      42.63999938964844,
-      34.299516677856445,
-      15.965517
+      105,
+      45.433334,
+      23,
+      6.9,
+      4.6,
+      42.86800003051758,
+      34.63643491268158,
+      15.933333
      ]
     ]
    }
@@ -8159,12 +8107,12 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      8.903226
+      8.9375
      ],
      [
       "Josh Giddey",
       "Bulls",
-      8.857142
+      8.862069
      ]
     ]
    },
@@ -8186,7 +8134,7 @@ window.DATOS = {
      [
       "Cooper Flagg",
       "Mavericks",
-      2.107143
+      2.0689654
      ]
     ]
    },
@@ -8208,7 +8156,7 @@ window.DATOS = {
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2.0333333
+      2.096774
      ]
     ]
    },
@@ -8230,7 +8178,7 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      4.285714
+      4.2413793
      ]
     ]
    }

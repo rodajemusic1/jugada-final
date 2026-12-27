@@ -1,7 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T13:02:03.833Z",
+ "actualizado": "2026-12-27T13:54:53.658Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T13:31:59.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Joventut gana el derbi y toma oxígeno",
+   "resumen": "Un duelo entre equipos necesitados se quedó en el Olímpic. La Penya ganó en casa e iguala al Manresa en la clasificación. Laprovittola, 22 puntos y 6 asistencias.",
+   "enlace": "https://as.com/baloncesto/acb/el-joventut-gana-el-derbi-y-toma-oxigeno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T13:11:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FDJGE22LVJMPTHF5WLKQQ7TVHE.jpg?auth=9632e2923b93a6145a3cf00ee75ecca576db3188dadaec6b69ca49f2ffd9636e",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Hezonja y Diallo ponen al mercado en alerta",
+   "resumen": "Ninguno de los dos aleros está teniendo éxito en su salto a la NBA. Así que los grandes de la Euroliga están ya muy pendientes de sus posibles movimientos.",
+   "enlace": "https://as.com/baloncesto/euroliga/hezonja-y-diallo-ponen-al-mercado-en-alerta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T12:56:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MXYR45UNSROBPBGQ73M5EOFJMA.jpg?auth=b78694920f4a9d1108bd1c6f788540f8d07631e05f2d7b0130026c008cbb5623",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Así celebran la Navidad los deportistas y famosos",
@@ -10,17 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T12:53:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WEGWSS7JFZHARBP3DOHHG6LUIE.png?auth=5e097c50f3d0dc94cf6775e30c9aca1638d87f53e7ff26bc81bff57c776958f7",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T12:45:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T12:35:01.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/A2IFMIK6UZHCLDP4Q2KX4PYRHA.jpg?auth=24a59902f10941b3a371d885bd7df509dca65d0c4b0f442014dca0c964495e74&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T10:34:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/AYZCSCG5YVFU5BOIFNQ65Z2L7A.jpg?auth=ac6ecc6aff5689989118ac910d9761b234aefa5c5d4f9b4df50084b266bb4ebb&smart=true&width=1920&height=1080",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:47:11.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -60,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T09:23:01.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -70,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:56:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/37X6GLRNF5HQRHB3T7R77ECY3Q.jpg?auth=47e3f9f74cf32e0e042ee71a2555c62e1b40ad886f460448ff6a7545f4f8ca7d",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -80,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T08:24:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253379_071151_still.0000001.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -90,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:59:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLD2AW4XFFB4RAXK4R7VZEP23A.jpg?auth=7b91fae622e4e4a280b7634aa43e93efe8d8623df3ed6c1be7d43aaa97001e63",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -100,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:36:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253383_073445_still.0000001.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -110,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:33:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VIPZED5CR5MTRDE6YT7QLJLL4A.jpg?auth=089c57988a52239cd10b206c78d86306ba955626b9560c825c78e2f61141d5f4",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -120,7 +140,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:29:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261118/1239035_080608_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -130,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T07:27:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SIFZKFGKJFRTOY2TKGVGN7HVI.jpg?auth=1464eafce718523e562cdd25efed7b6ae2c9528c13d2a043d7518f74377abcc6",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -140,7 +160,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -150,7 +170,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T05:34:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPZP6U4HMZD75NSLG6VEREQIFE.JPG?auth=06c8421b36c65b062b7566b50cdfa30315be25c8a8ff9bd021169864dc4e2501&smart=true&width=2880&height=1920",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "beisbol",
@@ -160,7 +180,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T05:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -170,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T05:08:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253378_070855_still.0000001.jpg",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -180,7 +200,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -191,7 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -201,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:58:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T03:57:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DJLZ7NJXKNNJBNIB4LY3SMOJ4Y.jpg?auth=45f055c44ea5f2ef3e22e0c9e222e97377ca903ee1b049aaff025152e2ff3f9e",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -221,7 +241,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:59:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/M2HG3CQJXFDB5PAQSPKJ54LMTM.jpg?auth=f2f6846cd640b3be1e2ca89198a740055dc9a4fc32738082024269423d37585a&smart=true&width=1920&height=1080",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -231,7 +251,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T01:20:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WMBRUWZVEFAKDN2JY7DQHNGVJQ.png?auth=1d60240971b53e9ff7b47cddf9948e8688b9c7f9dd325bf90f3d937c5dd9f7a6&smart=true&width=1920&height=1080",
-   "calor": 5.7,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -366,26 +386,6 @@ window.DATOS = {
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sekulic avisa al Madrid: “Todos empiezan a creer más”",
-   "resumen": "El entrenador del Barça ve un cambio de dinámica positiva en sus jugadores y manda un mensaje de confianza de cara al Clásico de mañana.",
-   "enlace": "https://as.com/baloncesto/acb/sekulic-avisa-al-madrid-todos-empiezan-a-creer-mas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T13:39:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Llull, ante su Clásico 126: “Es como jugar el primero”",
-   "resumen": "El madridista explica su manera de vivir los Clásicos después de 125 enfrentamientos antes de jugar mañana en el Palau Blaugrana.",
-   "enlace": "https://as.com/baloncesto/acb/llull-ante-su-clasico-126-es-como-jugar-el-primero-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T13:22:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -7231,15 +7231,15 @@ window.DATOS = {
      [
       "Dyson Daniels",
       "Hawks",
-      29,
-      32.41379,
-      9.034483,
-      8.206897,
-      5.8965516,
-      2.9310346,
-      0.3448276,
-      48.51100158691406,
-      0.31034482
+      30,
+      32.466667,
+      9.466666,
+      8.4,
+      5.8333335,
+      2.9333334,
+      0.33333334,
+      49.402000427246094,
+      0.36666667
      ],
      [
       "Matisse Thybulle",
@@ -7270,15 +7270,15 @@ window.DATOS = {
      [
       "Collin Murray-Boyles",
       "Raptors",
-      24,
-      24.5,
-      11.375,
-      5.5416665,
-      2.125,
-      1.75,
-      1.3333334,
-      48.25899887084961,
-      0.5416667
+      25,
+      24.64,
+      11.4,
+      5.68,
+      2.12,
+      1.84,
+      1.36,
+      48.80400085449219,
+      0.56
      ],
      [
       "VJ Edgecombe",
@@ -7307,6 +7307,19 @@ window.DATOS = {
       0.03846154
      ],
      [
+      "Alex Sarr",
+      "Wizards",
+      31,
+      26.580645,
+      10.870968,
+      6.193548,
+      1.5806452,
+      0.7741935,
+      1.516129,
+      49.80799865722656,
+      1.3870968
+     ],
+     [
       "Joan Beringer",
       "Timberwolves",
       25,
@@ -7320,30 +7333,17 @@ window.DATOS = {
       0
      ],
      [
-      "Alex Sarr",
-      "Wizards",
-      30,
-      26.433332,
-      10.433333,
-      6.0666666,
-      1.6333333,
-      0.6666667,
-      1.4333333,
-      49.382999420166016,
-      1.3
-     ],
-     [
       "Daniel Gafford",
       "Mavericks",
-      29,
-      24.51724,
-      10.5172415,
-      6.37931,
-      2.1724138,
-      0.9655172,
-      1.4137931,
-      68.88899993896484,
-      0.3448276
+      30,
+      24.866667,
+      10.533334,
+      6.4,
+      2.1,
+      0.96666664,
+      1.4333333,
+      68.4489974975586,
+      0.33333334
      ],
      [
       "Stephen Curry",
@@ -7374,41 +7374,41 @@ window.DATOS = {
      [
       "Lauri Markkanen",
       "Jazz",
-      15,
-      30.8,
-      18,
-      6.133333,
-      1.7333333,
-      0.6666667,
-      0.6,
-      40.58000183105469,
-      3.4666667
-     ],
-     [
-      "Tristan da Silva",
-      "Magic",
-      27,
-      30.407408,
-      13.962963,
-      3.7407408,
-      1.6296296,
-      0.5555556,
-      0.18518518,
-      46.233001708984375,
-      3.3333333
+      16,
+      31.1875,
+      18.0625,
+      6.25,
+      1.75,
+      0.6875,
+      0.5625,
+      41.013999938964844,
+      3.4375
      ],
      [
       "Duncan Robinson",
       "Pistons",
-      23,
-      29.826086,
-      15.347826,
-      2.0434783,
-      2.4347825,
-      1.0434783,
-      0.17391305,
-      43.599998474121094,
-      3.3043478
+      24,
+      29.875,
+      15.375,
+      2.0416667,
+      2.4166667,
+      1.0416666,
+      0.16666667,
+      43.29499816894531,
+      3.3333333
+     ],
+     [
+      "Tristan da Silva",
+      "Magic",
+      28,
+      30.571428,
+      14.071428,
+      3.7142856,
+      1.5714285,
+      0.5714286,
+      0.17857143,
+      46.22999954223633,
+      3.3214285
      ]
     ]
    },
@@ -8124,7 +8124,7 @@ window.DATOS = {
      [
       "Dyson Daniels",
       "Hawks",
-      2.9310346
+      2.9333334
      ],
      [
       "Matisse Thybulle",

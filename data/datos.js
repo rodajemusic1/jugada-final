@@ -1,7 +1,91 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-26T23:43:40.658Z",
+ "actualizado": "2026-12-27T01:16:51.247Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Pumas anuncia la llegada de refuerzo",
+   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Hazard cree que podía igualar a Cristiano",
+   "resumen": "Hazard recordó sus mejores años como futbolista y respondió sobre el lugar que considera que ocupó frente a dos grandes figuras del futbol mundial.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17677906/eden-hazard-igualar-cristiano-ronaldo-pero-no-a-messi",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Premier League pondrá freno a casas de apuestas",
+   "resumen": "El Everton, el Chelsea y el Ipswich están entre los equipos que podrían verse obligados a prescindir de patrocinadores debido a los cambios en la normativa.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17677733/premier-league-pondra-freno-casas-apuestas-sin-licencia",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 17.9,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Insólito gol de Aston Villa vs. Leeds en Boxing Day",
+   "resumen": "El búlgaro Ilia Gruev protagonizó una jugada absolutamente inesperada que terminó en la ampliación de la ventaja del equipo de Unai Emery.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17677470/insolito-gol-en-contra-aston-villa-vs-leeds-boxing-day-premier-league-ilia-gruev",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T01:05:39.000Z",
+   "imagen": null,
+   "calor": 13.9,
+   "medios": 3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Héctor Borg llevó a las Estrellas Orientales al primer lugar y ahora posee siete ofertas de MLB",
+   "resumen": "Confirmó que tiene ofertas de hasta siete equipos de Grandes Ligas y que es posible que cambie de organización, aunque los de California le han ofrecido ocupar hasta cuatro posiciones en ligas…",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261226/hector-borg-llevo-estrellas-orientales-primer-lugar-posee-siete-ofertas-mlb_935112.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-27T00:04:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b3041c88dd4a.jpeg",
+   "calor": 16.9,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cuál ha sido el peor fichaje invernal de LaLiga?",
+   "resumen": "No siempre se acierta cuando se ficha en el mercado invernal. En esta lista te traemos algunos ejemplos de incorporaciones invernales que no llegaron a cumplir lo esperado.",
+   "enlace": "https://as.com/futbol/fotorrelato/cual-ha-sido-el-peor-fichaje-invernal-de-laliga-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-26T23:36:08.000Z",
+   "imagen": "https://cloudfront-eu-central-1.images.arcpublishing.com/diarioas/UK3CL6XNBBEJDCRHVSBQZ5EZ7Q.jpg",
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se tambalea fichaje de David Rodríguez con Cruz Azul",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-26T23:01:59.000Z",
+   "imagen": null,
+   "calor": 4.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bronny supera a LeBron en el primer juego padre-hijo de NBA",
+   "resumen": "El alero de los Sixers, LeBron James, y el base de los Lakers, Bronny James, se convirtieron en el primer dúo de padre e hijo en enfrentarse en la NBA",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17677617/nba-lakers-76ers-bronny-james-lebron-primer-padre-hijo",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-26T22:59:48.000Z",
+   "imagen": null,
+   "calor": 16.9,
+   "medios": 4
+  },
   {
    "deporte": "beisbol",
    "titulo": "Ramón Santiago apuesta a la versatilidad ofensiva del Escogido para el Round Robin",
@@ -10,7 +94,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T22:31:51.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 8.9
+   "calor": 8.1
   },
   {
    "deporte": "futbol",
@@ -20,8 +104,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:31:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PBODCP3GKBCDHMMIFGU76E3ZPM.jpg?auth=6b7d297c705539567717527ac1b273f25de6f4bb36dc7c29074843375acc5952",
-   "calor": 14.9,
-   "medios": 3
+   "calor": 18.1,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -31,7 +115,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:15:54.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253362_222842_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Hormiga, delantero con más goles en Olympiacos: ¿por qué no es titular?",
+   "resumen": "Armando González cerró la primera parte de la temporada con nueve anotaciones, tantos que hizo en las tres competencias que disputó con Olympiacos.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17673769/hormiga-gonzalez-por-que-no-es-titular-delantero-mas-goles",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-26T22:06:13.000Z",
+   "imagen": null,
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T22:05:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMCFBK6GFRA3ZLQK4BMOEIOEUM.jpg?auth=fe51698e3fd037c2215a67b28c8f8be82311215f451019bcd977d568fd12de10",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -51,7 +145,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T21:43:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 9.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Ser último en Navidad, como el Manchester United, es sentencia de descenso?",
+   "resumen": "Estar en el último puesto durante las fiestas navideñas no suele ser una buena señal en la Premier League.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17677964/manchester-united-ultimo-navidad-cuantos-clubes-se-salvaron",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-26T20:35:04.000Z",
+   "imagen": null,
+   "calor": 7.7,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Reid anota el doble decisivo para la victoria de los Hornets",
+   "resumen": "Naz Reid atacó el aro y anotó la canasta que puso a Charlotte Hornets por delante a falta de 70 segundos, para terminar derrotando el sábado 111-107 a los Atlanta Hawks en la NBA . En un encuentro en…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets/3759152",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-26T20:25:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/27/nba-reid-anota-el-doble-decisivo-para-la-victoria-de-los-hornets-ab553df1-focus-0.23-0.46-400-300.jpg",
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -61,7 +177,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:24:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SP26XKVZ3NI75MMV2HITSPOWQI.jpg?auth=2facea4f2f99e66acba2dc4102c4e401f6659b92e59dd4478b723fdd2914e252",
-   "calor": 5.8
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -71,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:14:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WQUWFUCZPVLUBH4NBIIYICAD2I.jpg?auth=9891e06d381eb0be4479c13a4099cb791913b154e89aae7ceb87ca006632439a",
-   "calor": 5.8
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T20:11:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/O5LX6SLHR5PULGVRQY255E6VYY.jpg?auth=ade7c68f205ef444960c57478df4103a0282bf8009b46b9f4d06f89ee92016c5",
-   "calor": 5.7
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -91,7 +207,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T19:59:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/FVJZPKCDDZDCDBJSIRBGQM23IE.png?auth=43f1804ff947541626b51b7bc4565429e7f6b077c3643b690743e696f668691b&smart=true&width=691&height=389",
-   "calor": 5.6
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -101,56 +217,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T19:52:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YYQIZKUCJVLXNCNGTHCHFV62JI.jpg?auth=8bd29a9e6e359474860a1199f3ca1b5d8d811ec13ff96c10e2b2318ffdf386d9",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La polémica en Inglaterra que da la vuelta al mundo: el arquero sacó, pegó en la espalda de un rival y terminó en un insólito gol en contra",
-   "resumen": "La particular acción ocurrió en la Tercera División del país europeo. Qué dice el reglamento y la opinión de los entrenadores",
-   "enlace": "https://www.infobae.com/deportes/2026/12/26/la-polemica-en-inglaterra-que-da-la-vuelta-al-mundo-el-arquero-saco-pego-en-la-espalda-de-un-rival-y-termino-en-un-insolito-gol-en-contra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-26T19:51:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QXX5GRJX2VE53HN4GJ6ZFXFURM.jpg?auth=56084deb882536c5abf07f822e4a3e3f620996b20018690a699520b66812b944&smart=true&width=1920&height=1080",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gol de Alexis Mac Allister con el Liverpool que recordó a un tanto clave que marcó con la selección argentina en el Mundial 2026",
-   "resumen": "El volante marcó de cabeza en el 1-1 contra el Hull City por la Premier League, con un movimiento similar al de su tanto contra Suiza en la Copa del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/26/el-gol-de-alexis-mac-allister-con-el-liverpool-que-recordo-a-un-tanto-clave-que-marco-con-la-seleccion-argentina-en-el-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-26T19:37:27.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QAZM4QQ4RZEPRDTRTA33BJUQMQ.png?auth=571b486c5703480bdc577a5f5756b5575d84fe2fb4ea91f225fd642df933ad68&smart=true&width=2752&height=1536",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Hull y el árbitro frustran a Iraola",
-   "resumen": "Los tigres empataron mientras el Liverpool estaba con un hombre menos, ya que Gomez tuvo que esperar en la banda para poder ingresar nuevamente al partido. Se enfadó Iraola, que vio cómo su equipo…",
-   "enlace": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T19:31:56.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253354_202219_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Camavinga agita con Olise",
-   "resumen": "Su post en redes, juntos en el Madison Square Garden, ha removido el culebrón de su fichaje. Olise tiene contrato hasta 2029. El Bayern sólo se abriría a venderlo si se negase a renovar.",
-   "enlace": "https://as.com/futbol/primera/camavinga-agita-con-olise-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T18:20:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RX6QPIQKEVDLDBJO4TOBQSUDDA.jpg?auth=cd4e04544c11ec84b7d7d0d0858211789ac014a69f5d1ca7c3baab0cb1bbc36d",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Louzán: “Me encantaría que Gran Canaria sea sede del Mundial, pero hay que ser cautos”",
-   "resumen": "El presidente de la RFEF no quiso dar por hecho nada y apeló a esperar al dictamen de FIFA.",
-   "enlace": "https://as.com/futbol/mundial/louzan-me-encantaria-que-gran-canaria-sea-sede-del-mundial-pero-hay-que-ser-cautos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T18:18:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KFFOHQJCB5JGFFYACE2OAPNOTM.jpg?auth=4d7400896038081ebc7b3de8b481cfce107e32e56ea5af5ceddc23ccbdbb0c88",
    "calor": 4.8
   },
   {
@@ -161,48 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T18:14:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JSIU556ZWRGYJO7GX7TK57H7Z4.png?auth=6667752734b20db268d0c10c3e91c719f1c99a2db9852990704c3605d7ba94b4",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ramírez insiste: “La prioridad en Maspalomas, para los abonados que sacaron la entrada del derbi”",
-   "resumen": "El presidente de Las Palmás asegura que al duelo canario asistirán “1.500 personas del Tenerife”. Y proclamó: “Lo que menos queremos es no llenar el EGC”.",
-   "enlace": "https://as.com/futbol/ramirez-insiste-no-le-puedo-dar-derecho-a-elegir-butaca-a-quien-dice-que-no-va-al-futbol-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T18:12:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7WA3RXPCD5DNBBDDH6G3F4XWEA.jpg?auth=14072366032e9a12080171eb678d8e70902c751fb3caa8eaa45bb14dc9677833",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arbeloa: “No reconozco a este equipo...”",
-   "resumen": "El técnico español, que no gana desde octubre, atraviesa una situación límite en el Fulham. “Ha sido nuestro peor partido de la temporada”, admitió en rueda de prensa.",
-   "enlace": "https://as.com/futbol/internacional/arbeloa-no-teme-por-su-puesto-siento-esa-confianza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T18:05:52.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253345_185051_still.0000001.jpg",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Baena vuelve a su pico",
-   "resumen": "El andaluz recupera los 55 millones de valor en Transfermarkt que tenía en su llegada. Bajó hasta los 40, pero el Mundial y su inicio de curso le aúpan como clave.",
-   "enlace": "https://as.com/futbol/primera/baena-vuelve-a-su-pico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T17:40:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ML6TH77FBNHZFNVUZGLDT2GJLE.jpg?auth=cc0037ae76393922c8671cc7b094331e09e97d00512fdfc1335b931a067a1eb9",
-   "calor": 4.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Premier League: Pochettino pasa una Navidad \"aburrida\"",
-   "resumen": "En plena crisis del Manchester United , sorprendente colista de la Premier League , su entrenador argentino Mauricio Pochettino dijo este sábado que pasó una Navidad \"aburrida\", lejos de la familia y…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/26/premier-league-pochettino-pasa-una-navidad-aburrida/3759099",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T17:21:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/03/el-newcastle-agrava-la-crisis-del-manchester-united-abb664d9-focus-min0.11-0.38-400-300.jpg",
-   "calor": 12.3,
-   "medios": 3
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +237,17 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T15:27:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-soy-un-hombre-de-palabra-towns-sacrifica-millones-en-ny-0e62e1e1-focus-0.06-0.25-400-300.jpg",
-   "calor": 3.4
+   "calor": 2.6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bucks: ¿Qué viene tras ser declarados culpables por la NBA?",
+   "resumen": "¿Cómo se compara esto con Kawhi? Nuestros expertos responden las preguntas más importantes sobre Gary Trent Jr. y los Bucks",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17677732/nba-bucks-que-viene-culpables-evadir-tope-salarial",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-26T15:21:36.000Z",
+   "imagen": null,
+   "calor": 1
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +257,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T14:16:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-luka-doncic-le-hizo-un-regalo-a-cada-uno-de-los-empleados-9ee01cf7-focus-0.03-0.29-400-300.jpg",
-   "calor": 2.8
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -232,7 +267,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T14:09:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 4.7
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +277,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:39:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 2.5
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +287,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-26T13:22:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BCVKD4LVAJA6HFLJ4LD2QVB2VM.jpg?auth=15611ff4383ac900c4a08f24de955e8299979fc58918cdf89ae549c91c79859c",
-   "calor": 2.3
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -262,8 +297,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-26T12:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/26/nba-lebron-y-bronny-james-se-enfrentan-por-primera-vez-68ec523e-focus-min0.14-0.44-400-300.jpg",
-   "calor": 10.1,
-   "medios": 3
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -283,8 +318,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-26T10:16:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PXDYADVYYFCRHO7YSNZPH3N5XM.JPG?auth=50b819a9d6d7ef1df7ceecb9a23ff1006e245859ee0c9f980cb539f998223238&smart=true&width=3760&height=2507",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -309,44 +344,14 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Jokic se resiste a ser mundano",
-   "resumen": "Otro triple-doble para Nikola Jokic. Y en Navidad. Y contra los Warriors. El serbio navega las aguas turbulentas de los Nuggets con la grandeza que le caracteriza.",
-   "enlace": "https://as.com/baloncesto/nba/jokic-se-resiste-a-ser-mundano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T08:29:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GPB6EOY2IJMWNA7SZ5HDHR7SWM.jpg?auth=62131b970eecf6543344eecc8ef0b1bacb64827b13f03468b861ff53e846ee06",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Mara y Oklahoma agrandan la herida de Gobert y Minnesota",
-   "resumen": "Los Thunder no especularon en su visita a Minnesota para medir la mala racha de los Timberwolves, que se hace un poco más grande. Mara, bien. Shai, genial.",
-   "enlace": "https://as.com/baloncesto/nba/mara-y-oklahoma-agrandan-la-herida-de-gobert-y-minnesota-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T06:47:13.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253259_071935_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Álex Mumbrú siembra el caos en Europa",
-   "resumen": "La Virtus del entrenador español lidera la Liga italiana y se consolida como uno de los equipos más en forma de la Euroliga.",
-   "enlace": "https://as.com/baloncesto/euroliga/alex-mumbru-siembra-el-caos-en-europa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-26T06:17:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EC4LQMQ22BHGHHJY6YKZ3STSC4.jpg?auth=4190d7a52c61cdcab15825012151676dd19c09e7d5e8e9b98f4a031c5382db33",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
    "titulo": "LeBron James guía a 76ers a victoria ante los Lakers en su regreso a Los Ángeles",
    "resumen": "LeBron anotó 24 puntos y capturó 12 rebotes en su regreso a Los Ángeles, además de establecer un récord al disputar su 21er partido navideño.",
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261225/lebron-james-guia-76ers-victoria-lakers-regreso-angeles_935053.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-26T03:19:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f320ac53b8.jpeg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -376,7 +381,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-25T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -439,6 +444,16 @@ window.DATOS = {
    "calor": -4.5
   },
   {
+   "deporte": "beisbol",
+   "titulo": "Lo bueno, lo malo y lo feo de MLB y el béisbol en 2026",
+   "resumen": "Con el cierre del año, hacemos un repaso por los hechos más relevantes que marcaron la temporada de Grandes Ligas y el béisbol en general.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17674263/mlb-beisbol-lo-bueno-lo-malo-y-lo-feo-del-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-24T17:43:30.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
    "deporte": "boxeo",
    "titulo": "Quién es el boxeador argentino que atropelló y mató a un vendedor ambulante mientras conducía alcoholizado en Brasil",
    "resumen": "Mariano Agustín Rico, de 29 años, protagonizó un accidente en el que perdió la vida Ednaldo Paulo da Silva",
@@ -458,16 +473,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-ovalles-con-ronny-simon-el-lineup-de-las-estrellas-esta-bien-07eb508e-focus-0.04-0.33-400-300.jpg",
    "calor": 1.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Licey seleccionó a Noelvi Marte con la intención de fortalecer",
-   "resumen": "Los Tigres del Licey seleccionaron a Noelvi Marte como su primera escogencia en el Draft de Reingreso , de cara a la semifinal del Round Robin de Lidom . Marte, uno de los candidatos al premio de…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-licey-selecciono-a-noelvi-marte-con-la-intencion-de-fortalecer/3758166",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-24T15:41:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/24/lidom-licey-selecciono-a-noelvi-marte-con-la-intencion-de-fortalecer-fa4ca695-focus-0.07-0.39-400-300.jpg",
-   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -532,16 +537,6 @@ window.DATOS = {
    "calor": -4.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "La pelota y la nochebuena",
-   "resumen": "La llegada de la Nochebuena es motivo combinado de alegría y tristeza para la afición dominicana que sigue el béisbol. El formato actual, qu",
-   "enlace": "https://listindiario.com/el-deporte/20261223/pelota-nochebuena_934889.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-24T01:26:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "‘Invictus’, ‘Million Dollar Baby’... la herencia de Clint Eastwood en el deporte",
    "resumen": "El cineasta, que ha muerto a los 96 años, llevó a la pantalla la gran historia del Mundial de Rugby de 1995 o el deseo de una boxeadora de brillar como profesional.",
@@ -553,6 +548,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910189",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-26T22:00Z",
+   "titulo": "Los Pacers se imponen 118-114 ante los Jazz",
+   "entradilla": "Los Pacers derrotaron 118-114 a los Jazz el sábado 26 de diciembre en el Delta Center.",
+   "parrafos": [
+    "Por los Pacers, Pascal Siakam fue el máximo anotador con 20 puntos y Ivica Zubac capturó 14 rebotes.",
+    "El primer cuarto marcó la diferencia: los Pacers lo ganaron 27-17.",
+    "En los Jazz, Lauri Markkanen fue el máximo anotador con 19 puntos, Ace Bailey capturó 9 rebotes y Keyonte George repartió 8 asistencias.",
+    "Los Pacers quedan con récord de 14-17; los Jazz, con 8-24."
+   ],
+   "marcador": {
+    "visita": "Pacers",
+    "vc": 118,
+    "local": "Jazz",
+    "lc": 114
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Pacers",
+      27,
+      34,
+      36,
+      21,
+      118
+     ],
+     [
+      "Jazz",
+      17,
+      32,
+      34,
+      31,
+      114
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910188",
    "tipo": "cronica",
@@ -3887,130 +3932,63 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910147",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T01:00Z",
-   "titulo": "Cooper Flagg anota 48 y los Mavericks vencen a los Bulls",
-   "entradilla": "Los Mavericks derrotaron 128-107 a los Bulls el sábado 19 de diciembre en el American Airlines Center.",
-   "parrafos": [
-    "Por los Mavericks, Cooper Flagg fue el máximo anotador con 48 puntos y Morez Johnson Jr. capturó 9 rebotes.",
-    "El primer cuarto marcó la diferencia: los Mavericks lo ganaron 33-19.",
-    "En los Bulls, Tre Jones fue el máximo anotador con 23 puntos, Patrick Williams capturó 6 rebotes y Josh Giddey repartió 6 asistencias.",
-    "Los Mavericks quedan con récord de 16-11; los Bulls, con 12-16."
-   ],
-   "marcador": {
-    "visita": "Bulls",
-    "vc": 107,
-    "local": "Mavericks",
-    "lc": 128
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Bulls",
-      19,
-      26,
-      31,
-      31,
-      107
-     ],
-     [
-      "Mavericks",
-      33,
-      27,
-      30,
-      38,
-      128
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910146",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-20T00:00Z",
-   "titulo": "Los Hawks vencen 99-91 a los Magic",
-   "entradilla": "Los Hawks derrotaron 99-91 a los Magic el sábado 19 de diciembre en el State Farm Arena.",
-   "parrafos": [
-    "Por los Hawks, Nickeil Alexander-Walker fue el máximo anotador con 24 puntos y Dyson Daniels capturó 9 rebotes.",
-    "El segundo cuarto marcó la diferencia: los Hawks lo ganaron 39-28.",
-    "En los Magic, Desmond Bane fue el máximo anotador con 22 puntos, Goga Bitadze capturó 12 rebotes y Nikola Vucevic repartió 6 asistencias.",
-    "Los Hawks quedan con récord de 17-10; los Magic, con 14-13."
-   ],
-   "marcador": {
-    "visita": "Magic",
-    "vc": 91,
-    "local": "Hawks",
-    "lc": 99
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Magic",
-      22,
-      28,
-      21,
-      20,
-      91
-     ],
-     [
-      "Hawks",
-      18,
-      39,
-      20,
-      22,
-      99
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-26T22:00Z",
-   "local": "Jazz",
-   "visita": "Pacers",
-   "lc": 67,
-   "vc": 86,
+   "fecha": "2026-12-26T23:00Z",
+   "local": "Nets",
+   "visita": "Pelicans",
+   "lc": 101,
+   "vc": 98,
    "vivo": true,
-   "estado": "4:29 - 3rd"
+   "estado": "3:40 - 4th"
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-26T23:00Z",
-   "local": "Nets",
-   "visita": "Pelicans",
-   "lc": 33,
-   "vc": 29,
+   "fecha": "2026-12-27T00:00Z",
+   "local": "Magic",
+   "visita": "Raptors",
+   "lc": 43,
+   "vc": 53,
    "vivo": true,
-   "estado": "9:39 - 2nd"
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T01:00Z",
+   "local": "Bulls",
+   "visita": "Pistons",
+   "lc": 7,
+   "vc": 8,
+   "vivo": true,
+   "estado": "8:56 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T01:00Z",
+   "local": "Mavericks",
+   "visita": "Suns",
+   "lc": 8,
+   "vc": 3,
+   "vivo": true,
+   "estado": "8:08 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-26T22:00Z",
+   "local": "Jazz",
+   "visita": "Pacers",
+   "lc": 114,
+   "vc": 118,
+   "estado": "Final",
+   "cid": "c-nba-401910189"
   },
   {
    "deporte": "baloncesto",
@@ -4088,36 +4066,6 @@ window.DATOS = {
    "vc": 93,
    "estado": "Final",
    "cid": "c-nba-401909097"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T00:00Z",
-   "local": "Magic",
-   "visita": "Raptors",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T01:00Z",
-   "local": "Bulls",
-   "visita": "Pistons",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T01:00Z",
-   "local": "Mavericks",
-   "visita": "Suns",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -4454,14 +4402,14 @@ window.DATOS = {
        "9"
       ],
       [
-       "Chicago Bulls",
-       13,
+       "Indiana Pacers",
+       14,
        17,
-       ".433",
-       "9.5"
+       ".452",
+       "9"
       ],
       [
-       "Indiana Pacers",
+       "Chicago Bulls",
        13,
        17,
        ".433",
@@ -4585,14 +4533,14 @@ window.DATOS = {
        "11"
       ],
       [
-       "Utah Jazz",
+       "New Orleans Pelicans",
        8,
-       23,
-       ".258",
-       "18"
+       24,
+       ".250",
+       "18.5"
       ],
       [
-       "New Orleans Pelicans",
+       "Utah Jazz",
        8,
        24,
        ".250",

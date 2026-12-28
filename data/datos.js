@@ -1,7 +1,69 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T01:26:02.997Z",
+ "actualizado": "2026-12-28T03:00:28.617Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Pumas anuncia la llegada de refuerzo",
+   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T02:35:09.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bicampeón con Atlas continuará su carrera en Liga Expansión",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T02:20:47.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fichajes: Real Madrid quiere a Haaland u Olise si Vinícius se va",
+   "resumen": "Repasamos las últimas noticias y rumores de transferencias de todo el mundo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17680069/real-madrid-fichajes-haaland-olise-salida-vinicius",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T02:18:04.000Z",
+   "imagen": null,
+   "calor": 17.6,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Messi a niña de 13 años: nombres que impresionaron",
+   "resumen": "A sus 39 años, Lionel sobresalió en el Mundial con Argentina marcando 8 goles.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261227/messi-nina-13-anos-nombres-impresionaron_935235.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T01:54:40.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/04/6ac28d633150e.r_d.61-117-0.jpeg",
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Los favoritos",
+   "resumen": "Cada vez que se inicia determinada etapa de Lidom, cualquier tipo de análisis corre el riesgo de quedarse en nebulosa.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261227/favoritos_935223.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T01:26:24.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": 8.7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Robles y González lideran al Escogido en el triunfo ante el Licey",
+   "resumen": "Con un rally de cuatro anotaciones en la décima entrada, los Leones del Escogido iniciaron con victoria el Round Robin al superar 7-4 este d",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261227/robles-gonzalez-lideran-escogido-triunfo-licey_935218.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T01:21:06.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b8c013c80.r_d.632-365-0.jpeg",
+   "calor": 12.7,
+   "medios": 2
+  },
   {
    "deporte": "beisbol",
    "titulo": "Canó y Mateo conducen a las Estrellas sobre las Águilas",
@@ -10,7 +72,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:13:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b31b7798aac3.jpeg",
-   "calor": 9.4
+   "calor": 12.6,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -20,7 +83,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T00:09:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QKEKRPWDCVAPPLBS7YGJ3E4NSA.png?auth=f477562bd461086cdff34fa3d0dcc816478be91cc728df81d31ff5399a021b5a&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -30,8 +93,19 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:55:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDF5DJQQ45O45B46W4NA44K3ZQ.jpg?auth=b50f9cde7944c44090688c1bd72ed3611e82d53a9d4a0d1f5855266b0481a102",
-   "calor": 10.7,
+   "calor": 10,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Joao Pedro lidera la victoria del Chelsea, que asciende posiciones",
+   "resumen": "Los Blues se meten a la casa de uno de los coleros de la Premier League con la encomienda de sacar la victoria.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401878736",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T23:38:20.000Z",
+   "imagen": null,
+   "calor": 12.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +115,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:08:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 6.4
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -51,8 +125,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KUPPCONTDFP2NEGJVTRGSFIF7I.jpg?auth=dd085b9a2142e5e721b1da2caa270d3aa9924467870f20b81d8f2794fe8162c0",
-   "calor": 14.3,
-   "medios": 3
+   "calor": 17.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +136,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFQXCP3QGZNYVJA7HAYB7SKSLY.jpg?auth=2eefac18b7fe093561c1dad74a80deb755511f73356187baa08bfa5bd04d5606",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -72,7 +146,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAV66M5EVNOVFILDGL4KXS5ICY.jpg?auth=6078acb948ab6345f5eb7f6bce1363222658b4dc446e7c4e21ffcc952876e5a4",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -82,7 +156,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:46:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/HO33WWXIOVBDDJKOSWE64MZXMI.png?auth=f796bca57042fd9908d33799e78f9d13d9b556d45c990bce61d28359637e6252&smart=true&width=2752&height=1536",
-   "calor": 10.2,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -93,8 +167,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:45:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
-   "calor": 14.2,
-   "medios": 3
+   "calor": 17.4,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -104,7 +178,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T22:28:04.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a06c2a39a8.r_d.1203-798-0.jpeg",
-   "calor": 8
+   "calor": 7.2
   },
   {
    "deporte": "boxeo",
@@ -114,7 +188,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": 5.9
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -124,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:15:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 9.9,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -135,7 +209,39 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arsenal deja puntos en su visita al Crystal Palace",
+   "resumen": "El líder se adelantó con gol de Havertz y los locales son penúltimos con el empate de Axel Disasi.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401878735/arsenal-crystal-palace",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-27T22:06:17.000Z",
+   "imagen": null,
+   "calor": 7.5,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom blinda el round robin con estrictas revisiones contra sustancias",
+   "resumen": "La expulsión de Trevor Bauer por uso de sustancias para mejorar el agarre de la pelota ha llevado la Lidom a poner candado o al menos cámaras de seguridad . La revisión no se limitará a los…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-blinda-el-round-robin-con-estrictas-revisiones-contra-sustancias/3759689",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T21:51:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-blinda-el-round-robin-con-estrictas-revisiones-contra-sustancias-db9a1805-focus-0-0-400-300.jpg",
+   "calor": 10.9,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Robles: “El ánimo estuvo al 100%, es lo que necesitamos”",
+   "resumen": "Inició el Round Robin y los bicampeones nacionales Leones del Escogido obtuvieron victoria ante los Tigres del Licey, superándolos 7-4 este domingo en el estadio Quisqueya Juan Marichal . Para…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-robles-el-animo-estuvo-al-100-es-lo-que-necesitamos/3759687",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T21:50:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-robles-el-animo-estuvo-al-100-es-lo-que-necesitamos-5d27610f-focus-min0.02-0.34-400-300.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -145,7 +251,19 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:45:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CWO2TMEBTJH2FNR5MEWVTO4MBI.png?auth=cb0ff38a3013a60b3f52eb793fc3ca8979d159dfcf170547a6fa74e3ad18de66&smart=true&width=2752&height=1536",
-   "calor": 5.7
+   "calor": 8.9,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Escogido hace rally de cuatro en la décima y vence al Licey",
+   "resumen": "Los Leones del Escogido iniciaron el Round Robin semifinal de la pelota invernal dominicana con una victoria 7 carreras por 4 sobre los Tigres del Licey este domingo en el Estadio Quisqueya Juan…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-escogido-hace-rally-de-cuatro-en-la-decima-y-vence-al-licey/3759678",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T21:19:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--escogido-hace-rally-de-cuatro-en-la-decima-y-vence-al-licey-43d09d2e-focus-0.05-0.51-400-300.jpg",
+   "calor": 10.7,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -155,7 +273,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:15:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BBEXOWQOFRBX3BZKXGZYBAOCC4.jpg?auth=046bb7e94b8b87b272e7cbd21198009cc7df3c7c57c0cf79fa565f2feccb2ed3&smart=true&width=1920&height=1080",
-   "calor": 9.4,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -166,7 +284,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:12:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEVNK546UZB67H2SJYACSLXUME.jpg?auth=f73a119b8a7b642a9b9bc4135222125e0c1948425bb35621c18bc1393a49cfe0",
-   "calor": 5.4
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -176,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:11:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVZVWYTLFJHP3L4YDEXS4WTATU.jpeg?auth=47cde572f6b36b80b510f6958cb1919814bab878d449cd367842ef78cf701463",
-   "calor": 5.4
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -186,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 5.4
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -196,8 +314,19 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:07:55.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 13.3,
-   "medios": 3
+   "calor": 16.6,
+   "medios": 4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Estrellas se imponen a las Águilas Cibaeñas en el RR",
+   "resumen": "Las Estrellas Orientales derrotaron 5 carreras por 1 a las Águilas Cibaeñas en el Estadio Tetelo Vargas, logrando así su primera victoria en el arranque del Round Robin semifinal de la Lidom . La…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-estrellas-se-imponen-a-las-aguilas-cibaenas-en-el-rr/3759675",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T21:07:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--estrellas-se-imponen-a-las-aguilas-cibaenas-en-el-rr-1e30b306-focus-min0.18-0.53-400-300.jpg",
+   "calor": 10.6,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -207,7 +336,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:03:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 5.3
+   "calor": 8.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +347,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:36:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW5DZWZM6VMYXOKCHLWQJCW42Q.jpg?auth=7df3f5a4bc298e96f7d7d610c4f6b56c7a1113b3096c1278166f35c290a814f1",
-   "calor": 5.1
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -227,7 +357,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:33:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 5.1
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +367,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:29:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2GBB5YKSXZOPHLR5FMMFZ3J3ZY.jpg?auth=68114870077444f99c0318c41be3a1b49be214bccfb0bda5d7a43e1600920a53",
-   "calor": 5
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -247,7 +377,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T20:26:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3171d7e93d3.r_d.365-258-0.jpeg",
-   "calor": 9,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -258,38 +388,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T20:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/nba-aday-mara-es-titular-y-los-thunder-cogen-ritmo-2a02abd5-focus-min0.17-0.2-400-300.jpg",
-   "calor": 9,
+   "calor": 8.2,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Todavía no hubo chispa con Mancini”",
-   "resumen": "El presidente de la FIGC, Adriano Galliani, habló sobre su relación con Roberto Mancini y ha establecido los objetivos para la Selección de Italia.",
-   "enlace": "https://as.com/futbol/internacional/todavia-no-hubo-chispa-con-mancini-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T20:12:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L7MV7U4KKFJ37B65QLZ3R36FRA.jpg?auth=dad7e98804c5c7c740132aa0bcf73f79dd12d16fbe4c86aa26a8c19f948766f2",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Vitolo: “Cuando Simeone no esté, se darán cuenta de su importancia en la historia del Atleti”",
-   "resumen": "El centrocampista ha presenciado el torneo de LaLiga FC Futures con sus hijos. El ex de Las Palmas, Sevilla y Atlético se está sacando el título de entrenador.",
-   "enlace": "https://as.com/futbol/primera/vitolo-cuando-simeone-no-este-se-daran-cuenta-de-su-importancia-en-la-historia-del-atleti-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T20:11:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3FVUB74QMFFNHBRTSG5W3DPSYA.jpeg?auth=a7a8fb7de96230bca37c06c454b002eeb9884f99e61951be5b6a36e04e8e283c",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El arquero de Portugal contó detalles del conflicto que derivó en el retiro de Cristiano Ronaldo de la selección: “La energía no era buena”",
-   "resumen": "Diogo Costa explicó que los jugadores notaron la tensión entre CR7 y el entrenador Jorge Jesus, una situación que luego derivó en la salida del delantero luso",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-arquero-de-portugal-conto-detalles-del-conflicto-que-derivo-en-el-retiro-de-cristiano-ronaldo-de-la-seleccion-la-energia-no-era-buena/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T20:07:04.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VJNTIXPON5CFXJSNQ5OQEYEP3I.JPG?auth=10ede2ac33c5ae2962d44254e92a37f147794c81861cb564af4d4bef67aaf3af&smart=true&width=2769&height=1558",
-   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -299,18 +399,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así disfrutan Mbappé y Vinicius de sus vacaciones navideñas",
-   "resumen": "Los dos jugadores del Real Madrid aprovechan sus vacaciones navideñas para desconectar. Mbappé disfruta de las aguas cristalinas de las Maldivas, mientras Vinicius combina playa, diversión y…",
-   "enlace": "https://as.com/futbol/fotorrelato/asi-disfrutan-mbappe-y-vinicius-de-sus-vacaciones-navidenas-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T19:49:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NOBXX7DTMZAERKY25RGKEGQ3LM.png?auth=bf23a488ff83f90dbe0cfd6c7285357cede22da0dbab59878b82aa2a78f69352",
-   "calor": 8.7,
-   "medios": 2
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -320,29 +409,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T19:46:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/21/euroliga-olympiacos-derrota-al-real-madrid-de-andres-feliz-f28cb9bf-focus-0.28-0.52-400-300.jpg",
-   "calor": 12.7,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Getafe aprieta en el mercado de invierno",
-   "resumen": "Las prioridades del club, fichar gente para las bandas y el centro del campo cuanto antes.",
-   "enlace": "https://as.com/futbol/primera/el-getafe-aprieta-en-el-mercado-de-invierno-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T19:32:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MH2E3WAJ4XSOL2V77YC4OO4NDM.jpg?auth=275a05ff060fee67b93ce4fa03931a6ffd6281f865b4fb2869f12f61d972f108",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Manchester United de Mauricio Pochettino le ganó 2-0 al Nottingham Forest y salió de la zona de descenso en la Premier League",
-   "resumen": "Los Diablos Rojos consiguieron un triunfo fundamental para escapar de la zona baja",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-manchester-united-de-mauricio-pochettino-le-gano-2-0-al-nottingham-forest-y-salio-de-la-zona-de-descenso-en-la-premier-league/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T19:24:16.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WSQFLI6GBFG7BLJRFZ53RLFKVI.JPG?auth=4301c664fc34da4500a8e16de992c73148027950c919fc03cf792cbcca2eadaa&smart=true&width=1594&height=897",
-   "calor": 12.5,
-   "medios": 3
+   "calor": 15.9,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -352,7 +420,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T19:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/06/knicks-ponen-frente-al-abismo-a-los-spurs-de-wembanyama-1c2bedd4-focus-min0.03-0.55-400-300.jpg",
-   "calor": 4.4
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -362,7 +430,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 5.9
+   "calor": 5.1
   },
   {
    "deporte": "beisbol",
@@ -372,7 +440,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T15:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin-b642e564-focus-0.44-0.45-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -383,7 +451,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T14:34:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
-   "calor": 6.1,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -416,69 +484,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Héctor Borg llevó a las Estrellas Orientales al primer lugar y ahora posee siete ofertas de MLB",
-   "resumen": "Confirmó que tiene ofertas de hasta siete equipos de Grandes Ligas y que es posible que cambie de organización, aunque los de California le han ofrecido ocupar hasta cuatro posiciones en ligas…",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261226/hector-borg-llevo-estrellas-orientales-primer-lugar-posee-siete-ofertas-mlb_935112.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-27T00:04:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Ramón Santiago apuesta a la versatilidad ofensiva del Escogido para el Round Robin",
-   "resumen": "La profundidad de su plantilla y la posibilidad de presentar distintas combinaciones en la alineación representan las principales cartas del",
-   "enlace": "https://listindiario.com/el-deporte/20261226/ramon-santiago-apuesta-versatilidad-ofensiva-escogido-round-robin_935109.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-26T22:31:51.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/01/17/696b72cc071ad.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB: JJ Sports nomina peloteros al Jugador Más Valioso",
-   "resumen": "Jnior Caminero , antesalista de los Rays de Tampa Bay, Fernando Tatis Jr , outfielder de los Padres de San Diego y Elly De La Cruz , campocorto de los Rojos de Cincinnati, son los principales…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/26/mlb-jj-sports-nomina-peloteros-al-jugador-mas-valioso/3759015",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-26T14:44:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/10/20/junior-caminero-gana-el-premio-juan-marichal-al-mejor-dominicano-en-gl-3e91f540-focus-0.04-0.53-400-300.jpg",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Las Estrellas con una aterradora ofensiva para el Round Robin",
-   "resumen": "Los ganadores de la serie regular salen entre uno de los dos favoritos para avanzar a la final del torneo de Lidom",
-   "enlace": "https://listindiario.com/el-deporte/20261226/estrellas-aterradora-ofensiva-round-robin_935064.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-26T14:09:29.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b2fca1e59e3e.jpeg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Cuba despide a Pedro Chávez, una de las grandes figuras de su béisbol",
-   "resumen": "Chávez, nacido el 7 de junio de 1936 en La Salud, un pueblo del municipio Quivicán, de la provincia Mayabeque (oeste), debutó en 1962 en la primera Serie Nacional de Béisbol.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261225/cuba-despide-pedro-chavez-grandes-figuras-beisbol_935042.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-26T00:39:42.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/25/6b2f0c686715e.jpeg",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "El peso de la historia vuelve a ponerse a prueba",
-   "resumen": "Los Tigres del Licey vuelve a clasificar al Todos contra Todos con el equipo que pareciera más débil, en el papel.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261225/peso-historia-vuelve-ponerse-prueba_935010.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-25T19:23:36.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
-   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -545,6 +550,106 @@ window.DATOS = {
  ],
  "cronicas": [
   {
+   "id": "c-nba-401910201",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T00:00Z",
+   "titulo": "Los Pistons se imponen 104-97 ante los Trail Blazers",
+   "entradilla": "Los Pistons derrotaron 104-97 a los Trail Blazers el domingo 27 de diciembre en el Little Caesars Arena.",
+   "parrafos": [
+    "Por los Pistons, Kevin Huerter fue el máximo anotador con 19 puntos y Ausar Thompson capturó 15 rebotes.",
+    "El primer cuarto marcó la diferencia: los Pistons lo ganaron 34-14.",
+    "En los Trail Blazers, Toumani Camara fue el máximo anotador con 24 puntos y 11 rebotes y Ja Morant repartió 6 asistencias.",
+    "Los Pistons quedan con récord de 19-13; los Trail Blazers, con 17-15."
+   ],
+   "marcador": {
+    "visita": "Trail Blazers",
+    "vc": 97,
+    "local": "Pistons",
+    "lc": 104
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Trail Blazers",
+      14,
+      26,
+      25,
+      32,
+      97
+     ],
+     [
+      "Pistons",
+      34,
+      31,
+      22,
+      17,
+      104
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910202",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T00:00Z",
+   "titulo": "Los Spurs arrollan 132-96 a los Hawks",
+   "entradilla": "Los Spurs derrotaron 132-96 a los Hawks el domingo 27 de diciembre en el Frost Bank Center.",
+   "parrafos": [
+    "Por los Spurs, Dylan Harper fue el máximo anotador con 26 puntos y Tarris Reed Jr. capturó 9 rebotes.",
+    "El segundo cuarto marcó la diferencia: los Spurs lo ganaron 37-22.",
+    "En los Hawks, Jalen Wilson fue el máximo anotador con 16 puntos, Zuby Ejiofor capturó 10 rebotes y Kingston Flemings repartió 5 asistencias.",
+    "Los Spurs quedan con récord de 28-6; los Hawks, con 18-13."
+   ],
+   "marcador": {
+    "visita": "Hawks",
+    "vc": 96,
+    "local": "Spurs",
+    "lc": 132
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Hawks",
+      19,
+      22,
+      31,
+      24,
+      96
+     ],
+     [
+      "Spurs",
+      28,
+      37,
+      38,
+      29,
+      132
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
    "id": "c-nba-401910196",
    "tipo": "cronica",
    "deporte": "baloncesto",
@@ -595,6 +700,106 @@ window.DATOS = {
    "datos": "ESPN"
   },
   {
+   "id": "c-nba-401910197",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "titulo": "Brandon Miller anota 33 y los Hornets vencen a los Heat",
+   "entradilla": "Los Hornets derrotaron 129-123 a los Heat el domingo 27 de diciembre en el Kaseya Center.",
+   "parrafos": [
+    "Por los Hornets, Brandon Miller fue el máximo anotador con 33 puntos, Hannes Steinbach capturó 7 rebotes y Dennis Schroder repartió 7 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Hornets lo ganaron 38-19.",
+    "En los Heat, Giannis Antetokounmpo fue el máximo anotador con 27 puntos y 10 rebotes y Bam Adebayo repartió 6 asistencias.",
+    "Los Hornets quedan con récord de 13-18; los Heat, con 20-12."
+   ],
+   "marcador": {
+    "visita": "Hornets",
+    "vc": 129,
+    "local": "Heat",
+    "lc": 123
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Hornets",
+      27,
+      37,
+      38,
+      27,
+      129
+     ],
+     [
+      "Heat",
+      38,
+      30,
+      19,
+      36,
+      123
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910198",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "titulo": "Los Knicks se imponen 115-106 ante los Nets",
+   "entradilla": "Los Knicks derrotaron 115-106 a los Nets el domingo 27 de diciembre en el Madison Square Garden.",
+   "parrafos": [
+    "Por los Knicks, Jalen Brunson fue el máximo anotador con 27 puntos y Karl-Anthony Towns capturó 13 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Knicks lo ganaron 31-22.",
+    "En los Nets, Julius Randle fue el máximo anotador con 23 puntos y Day'Ron Sharpe capturó 8 rebotes.",
+    "Los Knicks quedan con récord de 16-16; los Nets, con 12-20."
+   ],
+   "marcador": {
+    "visita": "Nets",
+    "vc": 106,
+    "local": "Knicks",
+    "lc": 115
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Nets",
+      36,
+      24,
+      22,
+      24,
+      106
+     ],
+     [
+      "Knicks",
+      29,
+      27,
+      31,
+      28,
+      115
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
    "id": "c-nba-401910199",
    "tipo": "cronica",
    "deporte": "baloncesto",
@@ -639,6 +844,56 @@ window.DATOS = {
       34,
       25,
       113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910200",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "titulo": "Los Jazz vencen 122-117 a los Kings",
+   "entradilla": "Los Jazz derrotaron 122-117 a los Kings el domingo 27 de diciembre en el Golden 1 Center.",
+   "parrafos": [
+    "Por los Jazz, Lauri Markkanen fue el máximo anotador con 25 puntos, Jaren Jackson Jr. capturó 7 rebotes y Keyonte George repartió 14 asistencias.",
+    "El primer cuarto marcó la diferencia: los Jazz lo ganaron 39-26.",
+    "En los Kings, Darius Acuff Jr. fue el máximo anotador con 37 puntos y Domantas Sabonis capturó 12 rebotes.",
+    "Los Jazz quedan con récord de 9-24; los Kings, con 4-26."
+   ],
+   "marcador": {
+    "visita": "Jazz",
+    "vc": 122,
+    "local": "Kings",
+    "lc": 117
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Jazz",
+      39,
+      36,
+      22,
+      25,
+      122
+     ],
+     [
+      "Kings",
+      26,
+      34,
+      33,
+      24,
+      117
      ]
     ]
    },
@@ -3511,91 +3766,52 @@ window.DATOS = {
     }
    ],
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910158",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T03:00Z",
-   "titulo": "Los Pacers vencen 132-124 a los Clippers",
-   "entradilla": "Los Pacers derrotaron 132-124 a los Clippers el domingo 20 de diciembre en el Intuit Dome.",
-   "parrafos": [
-    "Por los Pacers, Pascal Siakam fue el máximo anotador con 24 puntos, Ivica Zubac capturó 13 rebotes y Andrew Nembhard repartió 10 asistencias.",
-    "El tercer cuarto marcó la diferencia: los Pacers lo ganaron 38-31.",
-    "En los Clippers, Max Strus fue el máximo anotador con 25 puntos, Baba Miller capturó 9 rebotes y Darius Garland repartió 13 asistencias.",
-    "Los Pacers quedan con récord de 12-16; los Clippers, con 5-22."
-   ],
-   "marcador": {
-    "visita": "Pacers",
-    "vc": 132,
-    "local": "Clippers",
-    "lc": 124
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Pacers",
-      38,
-      29,
-      38,
-      27,
-      132
-     ],
-     [
-      "Clippers",
-      35,
-      32,
-      31,
-      26,
-      124
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Heat",
-   "visita": "Hornets",
-   "lc": 115,
-   "vc": 124,
+   "fecha": "2026-12-28T01:00Z",
+   "local": "Nuggets",
+   "visita": "Pacers",
+   "lc": 100,
+   "vc": 79,
    "vivo": true,
-   "estado": "1:05 - 4th"
+   "estado": "8:48 - 4th"
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Knicks",
-   "visita": "Nets",
-   "lc": 111,
-   "vc": 95,
+   "fecha": "2026-12-28T01:30Z",
+   "local": "Warriors",
+   "visita": "Timberwolves",
+   "lc": 58,
+   "vc": 50,
    "vivo": true,
-   "estado": "3:57 - 4th"
+   "estado": "10:40 - 3rd"
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Kings",
-   "visita": "Jazz",
-   "lc": 117,
-   "vc": 118,
+   "fecha": "2026-12-28T02:00Z",
+   "local": "Clippers",
+   "visita": "76ers",
+   "lc": 58,
+   "vc": 58,
    "vivo": true,
-   "estado": "2.6 - 4th"
+   "estado": "27.7 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T02:00Z",
+   "local": "Lakers",
+   "visita": "Grizzlies",
+   "lc": 37,
+   "vc": 45,
+   "vivo": true,
+   "estado": "4:48 - 2nd"
   },
   {
    "deporte": "baloncesto",
@@ -3603,10 +3819,10 @@ window.DATOS = {
    "fecha": "2026-12-28T00:00Z",
    "local": "Pistons",
    "visita": "Trail Blazers",
-   "lc": 65,
-   "vc": 40,
-   "vivo": true,
-   "estado": "Halftime"
+   "lc": 104,
+   "vc": 97,
+   "estado": "Final",
+   "cid": "c-nba-401910201"
   },
   {
    "deporte": "baloncesto",
@@ -3614,21 +3830,10 @@ window.DATOS = {
    "fecha": "2026-12-28T00:00Z",
    "local": "Spurs",
    "visita": "Hawks",
-   "lc": 84,
-   "vc": 52,
-   "vivo": true,
-   "estado": "8:07 - 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-28T01:00Z",
-   "local": "Nuggets",
-   "visita": "Pacers",
-   "lc": 28,
-   "vc": 13,
-   "vivo": true,
-   "estado": "4:19 - 1st"
+   "lc": 132,
+   "vc": 96,
+   "estado": "Final",
+   "cid": "c-nba-401910202"
   },
   {
    "deporte": "baloncesto",
@@ -3645,12 +3850,45 @@ window.DATOS = {
    "deporte": "baloncesto",
    "liga": "NBA",
    "fecha": "2026-12-27T23:00Z",
+   "local": "Heat",
+   "visita": "Hornets",
+   "lc": 123,
+   "vc": 129,
+   "estado": "Final",
+   "cid": "c-nba-401910197"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Knicks",
+   "visita": "Nets",
+   "lc": 115,
+   "vc": 106,
+   "estado": "Final",
+   "cid": "c-nba-401910198"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
    "local": "Magic",
    "visita": "Bucks",
    "lc": 113,
    "vc": 92,
    "estado": "Final",
    "cid": "c-nba-401910199"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Kings",
+   "visita": "Jazz",
+   "lc": 117,
+   "vc": 122,
+   "estado": "Final",
+   "cid": "c-nba-401910200"
   },
   {
    "deporte": "beisbol",
@@ -3772,36 +4010,6 @@ window.DATOS = {
    "vc": 113,
    "estado": "Final",
    "cid": "c-nba-401910187"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-28T01:30Z",
-   "local": "Warriors",
-   "visita": "Timberwolves",
-   "lc": null,
-   "vc": null,
-   "estado": "9:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-28T02:00Z",
-   "local": "Clippers",
-   "visita": "76ers",
-   "lc": null,
-   "vc": null,
-   "estado": "10:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-28T02:00Z",
-   "local": "Lakers",
-   "visita": "Grizzlies",
-   "lc": null,
-   "vc": null,
-   "estado": "10:00 p. m."
   }
  ],
  "posiciones": {
@@ -4088,19 +4296,19 @@ window.DATOS = {
       [
        "Miami Heat",
        20,
-       11,
-       ".645",
-       "3"
-      ],
-      [
-       "Atlanta Hawks",
-       18,
        12,
-       ".600",
-       "4.5"
+       ".625",
+       "3.5"
       ],
       [
        "Detroit Pistons",
+       19,
+       13,
+       ".594",
+       "4.5"
+      ],
+      [
+       "Atlanta Hawks",
        18,
        13,
        ".581",
@@ -4108,17 +4316,17 @@ window.DATOS = {
       ],
       [
        "Orlando Magic",
-       16,
+       17,
        14,
-       ".533",
-       "6.5"
+       ".548",
+       "6"
       ],
       [
        "New York Knicks",
-       15,
        16,
-       ".484",
-       "8"
+       16,
+       ".500",
+       "7.5"
       ],
       [
        "Cleveland Cavaliers",
@@ -4143,10 +4351,10 @@ window.DATOS = {
       ],
       [
        "Charlotte Hornets",
-       12,
+       13,
        18,
-       ".400",
-       "10.5"
+       ".419",
+       "10"
       ],
       [
        "Toronto Raptors",
@@ -4158,9 +4366,9 @@ window.DATOS = {
       [
        "Brooklyn Nets",
        12,
-       19,
-       ".387",
-       "11"
+       20,
+       ".375",
+       "11.5"
       ],
       [
        "Washington Wizards",
@@ -4172,9 +4380,9 @@ window.DATOS = {
       [
        "Milwaukee Bucks",
        5,
-       27,
-       ".156",
-       "18.5"
+       28,
+       ".152",
+       "19"
       ]
      ]
     },
@@ -4183,9 +4391,9 @@ window.DATOS = {
      "filas": [
       [
        "San Antonio Spurs",
-       27,
+       28,
        6,
-       ".818",
+       ".824",
        "-"
       ],
       [
@@ -4193,76 +4401,76 @@ window.DATOS = {
        23,
        8,
        ".742",
-       "3"
+       "3.5"
       ],
       [
        "Houston Rockets",
        22,
        9,
        ".710",
-       "4"
+       "4.5"
       ],
       [
        "Memphis Grizzlies",
        22,
        11,
        ".667",
-       "5"
+       "5.5"
       ],
       [
        "Minnesota Timberwolves",
        21,
        11,
        ".656",
-       "5.5"
+       "6"
       ],
       [
        "Dallas Mavericks",
        19,
        11,
        ".633",
-       "6.5"
+       "7"
       ],
       [
        "Denver Nuggets",
        17,
        12,
        ".586",
-       "8"
+       "8.5"
       ],
       [
        "Oklahoma City Thunder",
        18,
        14,
        ".563",
-       "8.5"
+       "9"
       ],
       [
        "Portland Trail Blazers",
        17,
-       14,
-       ".548",
-       "9"
+       15,
+       ".531",
+       "10"
       ],
       [
        "Golden State Warriors",
        15,
        16,
        ".484",
-       "11"
+       "11.5"
       ],
       [
        "Phoenix Suns",
        15,
        16,
        ".484",
-       "11"
+       "11.5"
       ],
       [
        "Utah Jazz",
-       8,
+       9,
        24,
-       ".250",
+       ".273",
        "18.5"
       ],
       [
@@ -4270,21 +4478,21 @@ window.DATOS = {
        8,
        25,
        ".242",
-       "19"
+       "19.5"
       ],
       [
        "LA Clippers",
        6,
        24,
        ".200",
-       "19.5"
+       "20"
       ],
       [
        "Sacramento Kings",
        4,
-       25,
-       ".138",
-       "21"
+       26,
+       ".133",
+       "22"
       ]
      ]
     }

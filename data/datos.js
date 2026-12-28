@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T17:55:51.572Z",
+ "actualizado": "2026-12-28T19:04:44.003Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,122 @@ window.DATOS = {
    "resumen": "Sigue en directo la gala de entrega de los Globe Soccer Awards que se celebra en Dubai, EAU, este lunes 28 de diciembre de 2026.",
    "enlace": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-28T17:51:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KQEYY7GCBBA2XDPLO6CIYCWWCI.jfif?auth=e86f57166cc5f951ce879009b7908dbce82c3e7b5319389cabd4500cf90ab6f6",
+   "fecha": "2026-12-28T19:00:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MZIHZZOEABD5HN3Z6S546RLMKA.jpg?auth=76ce95c9614724544053fe335c71a2a3895b4d3fa18bd12ae6db4d79a1fe0b77",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Colo Barco, a fondo: quién fue su “padre” en Boca, los entrenamientos “al límite” en la Selección y la casa que le regaló a su familia",
+   "resumen": "El futbolista que milita en el Chelsea tuvo una extensa charla con Agustín Creevy, en la que habló sobre su relación con los jugadores del Xeneize y su deseo de volver en plenitud",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-colo-barco-a-fondo-quien-fue-su-padre-en-boca-los-entrenamientos-al-limite-en-la-seleccion-y-la-casa-que-le-regalo-a-su-familia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T18:49:51.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MTVKP6MH2BCINNFZ3UK5J6OXNU.jpg?auth=cb5d05baff8b4b69824136ccd7454abcb55745227d96dce6da7bb443698e5ca1&smart=true&width=4823&height=2713",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 28 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-28/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T18:48:46.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Premier League se despide del año con Arbeloa sobre el alambre",
+   "resumen": "La derrota del Arsenal 4-0 en casa del sábado contra el Brighton ha puesto contra las cuerdas a Arbeloa, que tuvo que escuchar cánticos en su contra, en los que se pedía su destitución.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261228/premier-league-despide-ano-arbeloa-sobre-alambre_935304.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T18:43:38.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b32ad643a486.jpeg",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Llorente: “No entiendo un fútbol sin Simeone”",
+   "resumen": "El rojiblanco es el protagonista de la última entrega de El camino de Mario, el videopódcast de Mario Suárez. El jugador repasa su trayectoria en la cantera del Madrid, el Alavés, el Atlético, la…",
+   "enlace": "https://as.com/futbol/primera/llorente-no-entiendo-un-futbol-sin-simeone-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T18:38:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CBMNCOPZKRPF3NHBZE76MNPES4.jpg?auth=19793faf0e8e6512496e08b4458941680cb36aa5d22315bd9a174b138e0e0fb3",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un pase quirúrgico y un centro preciso desde la derecha: las dos asistencias de Messi para la remontada histórica ante Inglaterra",
+   "resumen": "Jordan Pickford se estiró en ambas ocasiones pero no pudo contener el remate cruzado de Enzo Fernández y el cabezazo letal del Lautaro Martínez",
+   "enlace": "https://www.infobae.com/deportes/2026/07/15/un-pase-quirurgico-y-un-centro-preciso-desde-la-derecha-las-dos-asistencias-de-messi-para-la-remontada-historica-ante-inglaterra/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T18:28:57.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/6IFSOEBGHREETC5ISHWJBCU4AI.JPG?auth=e09b610e864c1f95414354c94370c93dfd276cdb30d6be3303db3ce371db7c13&smart=true&width=4500&height=2531",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las fotos que compartió Anto Roccuzzo tras el histórico partido de Messi: la amorosa dedicatoria por sus tres goles ante Argelia",
+   "resumen": "Argentina goleó 3-0 en su debut en el Mundial 2026, con un inolvidable hat-trick de La Pulga",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/las-fotos-que-compartio-anto-roccuzzo-tras-el-historico-partido-de-messi-la-amorosa-dedicatoria-por-sus-tres-goles-ante-argelia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T18:23:05.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5ULW76E3PZBXRBZPUOPEHBX6AA.png?auth=dbf768c65c5c1a6c25bf05e3deb795c94c37944109d5ede245a9adc959394113&smart=true&width=2752&height=1536",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Video: el inesperado reclamo de Bellingham a Pickford por el gol de Enzo Fernández en el triunfo de Argentina ante Inglaterra",
+   "resumen": "El volante reaccionó en la repetición de las imágenes. La lectura de sus labios fue captada y la imagen se volvió viral. Los detalles",
+   "enlace": "https://www.infobae.com/deportes/2026/07/16/video-el-inesperado-reclamo-de-bellingham-a-pickford-por-el-gol-de-enzo-fernandez-en-el-triunfo-de-argentina-ante-inglaterra/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T18:17:13.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/F4TRGMAVWNFLDGCCR32XAEIY4Y.png?auth=05fa44259a5beb90ce4308666b1f60159ca7d06301c981bc407a46b47d41e039&smart=true&width=2752&height=1536",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los Globe Soccer Awards 2026 en imágenes",
+   "resumen": "La entrega de premios de los Globe Soccer Awards en Dubái reconoce anualmente a los mejores del año del mundo del fútbol.",
+   "enlace": "https://as.com/futbol/fotorrelato/los-globe-soccer-awards-2026-en-imagenes-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T18:15:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/B6T53POLKFH5FFDGCDN2TKHJJQ.jpg?auth=4d6c32df33fe61b038aa1029b4bfd669eb7c3bc21572795885d9db4222eab9c0",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Quiero a Llull de blanco con 40 años",
+   "resumen": "El talento no entiende de DNI y todo el que adora a este deporte adora al ‘Increíble’ Llull.",
+   "enlace": "https://as.com/opinion/quiero-a-llull-de-blanco-con-40-anos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T18:08:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Akieme se estrena y Corona agiliza la operación salida",
+   "resumen": "El lateral izquierdo apunta a debutar ante el Elche y el Málaga, con las 25 fichas ocupadas, busca acomodo para seis futbolistas, entre ellos dos de sus capitanes.",
+   "enlace": "https://as.com/futbol/primera/akieme-se-estrena-y-corona-agiliza-la-operacion-salida-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T18:01:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2QLLW6YT4BBPVDM6B4L6ACJXKI.jpg?auth=94f32c07cfb007261814d082ecd83bb3a6f55dc07cdfdcaac57c55bd6b9b9fdf",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al ritmo de “La cumbia de los trapos”, Antonela Roccuzzo filmó su celebración íntima tras la clasificación de Argentina a la final del Mundial",
+   "resumen": "La esposa de Lionel Messi mostró su costado más espontáneo para festejar la victoria ante Inglaterra en Atlanta",
+   "enlace": "https://www.infobae.com/deportes/2026/07/16/al-ritmo-de-la-cumbia-de-los-trapos-antonela-roccuzzo-filmo-su-celebracion-intima-tras-la-clasificacion-de-argentina-a-la-final-del-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T18:00:38.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/EJLOZ2F3NJHAXDAA27EOPSN2JA.jpg?auth=c781474ee653576bc15ba9dac08e1ed63364421c58fed445fb2c35e07052b0ac&smart=true&width=1920&height=1080",
+   "calor": 11,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -20,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T17:40:18.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANISZCUZAFEWTL5CB6SFKTV7EE.png?auth=62b365105eef77d4c8a7570a213b5b6fdd73f574de1ca6c139580f248f7dac59",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -30,7 +143,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T17:37:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MYRKYIRTBJCSVNEVGO6TZYS3FE.JPG?auth=4bd431cea48668471115b73b44170dce3ae593ef60482635e62ccadf32500af0&smart=true&width=4540&height=2554",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T17:20:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WETK2APZLBNHRKAVFEIS4INATI.jpg?auth=db3fe1c164ad9f54158fca37b9f73aac67f32cce95e672f1e7f4360442272ebf",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -50,47 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:58:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2ISA7XFGNPSPEQSOJHPH2J3B4.jpg?auth=63f9adca101385bb8f8cf28cbbbc79c2e192fc6dc14850c2bdea49d0816202b2",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Jan, el pichichi de la Futures, lleva el 21 de Jarque y a su hermano en las espinilleras",
-   "resumen": "El mediapunta del Espanyol suma seis goles, dos de ellos contra el Barça. ¿Su secreto? “Hacer caso a mi padre y mi hermano que me piden que chute”, confiesa.",
-   "enlace": "https://as.com/futbol/primera/jan-el-pichichi-de-la-futures-lleva-el-21-de-jarque-y-a-su-hermano-en-las-espinilleras-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T16:57:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUK6ZJ6BNZF4RBLC2IKHFC6CYE.jpeg?auth=e67bb109dbcc6598408a620fea880608a274306bc22f83e58f1904f60e3a0d28",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 28 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-28/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T16:55:36.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
-   "resumen": "Cristiano Ronaldo y Kylian Mbappé han compartido escenario y mantenido un diálogo durante la gala de los Globe Soccer Awards, celebrada en Emiratos Árabes Unidos.",
-   "enlace": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T16:48:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KQEYY7GCBBA2XDPLO6CIYCWWCI.jfif?auth=e86f57166cc5f951ce879009b7908dbce82c3e7b5319389cabd4500cf90ab6f6",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "LaLiga reparte sus premios: Lamine, Mbappé, Espí...",
-   "resumen": "El azulgrana fue elegido mejor jugador de la pasada temporada de LaLiga. Flick, Joan García, Mbappé, Carlos Espí y Arda Güler también fueron premiados.",
-   "enlace": "https://as.com/futbol/lamine-yamal-reina-en-dubai-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T16:24:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MPBIRK2G4FFDFLSFODIMW4A2VI.jpg?auth=f4921927f3909d4a003674f78b6350b882ed391b9554088af54c9725663fc85b",
-   "calor": 6.7
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -100,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:07:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -110,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:00:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -120,72 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Cinco frases de Messi tras la victoria de Argentina ante Suiza: del elogio a Julián Álvarez a su primera vez frente a Inglaterra",
-   "resumen": "El capitán de la Selección habló luego de la clasificación a las semifinales del Mundial, en donde enfrentará a los Tres Leones",
-   "enlace": "https://www.infobae.com/deportes/2026/07/12/cinco-frases-de-messi-tras-la-victoria-de-argentina-ante-suiza-del-elogio-a-julian-alvarez-a-su-primera-vez-frente-a-inglaterra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T15:24:49.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/JH7PZU3A6VGH7BLFGEIV5VYWCQ.JPG?auth=f8bea7a2b08219d538a6779736298016ef0512b17500f88db53359bd037db98d&smart=true&width=622&height=350",
-   "calor": 14.2,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El enojo de Luis de la Fuente con los jugadores de Argentina por las peleas tras la final ante España: “Intolerable”",
-   "resumen": "El entrenador europeo se refirió al foco de conflicto que se registró al término del último partido en el Mundial 2026",
-   "enlace": "https://www.infobae.com/deportes/2026/07/23/el-enojo-de-luis-de-la-fuente-con-los-jugadores-de-argentina-por-las-peleas-tras-la-final-ante-espana-intolerable/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T15:17:53.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/E2FJLMKITBEEZAAHOGZKOW4HRQ.jpg?auth=7ac1cf6f0b1d85dbdc65ac26127693f931c6b4ab8f3bd91caaca00809e842a79&smart=true&width=2787&height=1568",
-   "calor": 10.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El extraño caso del futbolista que usa guantes de arquero para jugar y se volvió viral",
-   "resumen": "Mbaye Ndiaye completó los 90 minutos con una indumentaria permitida por el reglamento, mientras las precipitaciones y una temperatura cercana a cero grados condicionaron el duelo entre Motor Lublin y…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-extrano-caso-del-futbolista-que-usa-guantes-de-arquero-para-jugar-y-se-volvio-viral/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T15:06:13.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/EBPWBUSLZ5CTDHSSR2OPLVRGRU.jpg?auth=4b7acb575e319bd699c451ee1e908c589dde5227ab5d5547d0da5040f913878d&smart=true&width=1920&height=1080",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El llanto de Lionel Messi tras perder la final del Mundial y la ovación que recibió de los hinchas argentinos",
-   "resumen": "El capitán albiceleste se quebró al bajar del podio, mientras los simpatizantes lo despedían con cánticos en el estadio de Nueva Jersey",
-   "enlace": "https://www.infobae.com/deportes/2026/07/19/el-llanto-de-messi-despues-de-perder-la-final-del-mundo-ante-espana-y-recibir-la-medalla-de-subcampeon/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T15:03:15.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/BGMPKC4RQVB5PCUMVSCRD2AGRI.jpg?auth=346ba3b9ae8beb4dc97e4f6b78c808414a04a13379658e454888572707d5d935&smart=true&width=1920&height=1080",
-   "calor": 10.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La decisión del plantel de la selección argentina tras la derrota de Argentina ante España en el Mundial",
-   "resumen": "El plantel que comanda Lionel Scaloni optó por no hacer declaraciones, salvo un futbolista que se expresó mediante las redes sociales",
-   "enlace": "https://www.infobae.com/deportes/2026/07/20/la-decision-del-plantel-de-la-seleccion-argentina-tras-la-derrota-de-argentina-ante-espana-en-el-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:54:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WZK65OB43JAD5HHNC7ITF3KTVY.JPG?auth=ce30ad18cfe8d7d5845673f8d142dae9cc476abbbaf860952ee99189c2c37b15&smart=true&width=4414&height=2483",
-   "calor": 10,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Festejando juntos una vez más”: Antonia Farías, la cocinera de Argentina que comparte cumpleaños con Messi y lo motiva con su mejor plato",
-   "resumen": "Junto con su compañero Diego Iacovone, lleva 12 años celebrando con el astro los 24 de junio. Fue protagonista de uno de los abrazos más emotivos tras la gesta del Mundial de Qatar 2022",
-   "enlace": "https://www.infobae.com/deportes/2026/06/26/festejando-juntos-una-vez-mas-antonia-farias-la-cocinera-de-argentina-que-comparte-cumpleanos-con-messi-y-lo-motiva-con-su-mejor-plato/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:47:11.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DF7OJC7ZGZDMBFMAQZA3PZWNFU.png?auth=d6c42b130e30acc3abbd86f1d5c53baa7992a077f92dad90806a3bdd2aa78e74&smart=true&width=685&height=375",
-   "calor": 9.9,
-   "medios": 2
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 5.8
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -205,7 +213,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 17.4,
+   "calor": 16.9,
    "medios": 4
   },
   {
@@ -216,7 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T12:02:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A27UHVWRZCWJHN23PYKYIQTCA.jpg?auth=36c7b8a27ccccbe2bef8cae647fb8c80c6232d61753ca58f8372516c0965924b",
-   "calor": 16.6,
+   "calor": 16,
    "medios": 4
   },
   {
@@ -227,7 +235,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:47:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 3.9
+   "calor": 3.3
   },
   {
    "deporte": "futbol",
@@ -247,7 +255,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:33:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b323a10e1bf4.r_d.628-315-0.webp",
-   "calor": 15.8,
+   "calor": 15.2,
    "medios": 4
   },
   {
@@ -258,7 +266,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T09:41:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -268,7 +276,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T07:24:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -278,7 +286,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T06:21:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6CCDNMWVMZZJ34BSHN56MMBE.jpg?auth=b4adc084e1905cdcff3a4de9e79f89708193ebe90961e5d485614c5694671ab7",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -392,17 +400,6 @@ window.DATOS = {
    "fecha": "2026-12-27T22:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAV66M5EVNOVFILDGL4KXS5ICY.jpg?auth=6078acb948ab6345f5eb7f6bce1363222658b4dc446e7c4e21ffcc952876e5a4",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça",
-   "resumen": "El Real Madrid se impuso en el Palau 89 a 107 y provocó una gran pitada y pañolada por parte de la afición azulgrana.",
-   "enlace": "https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T22:45:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
-   "calor": 13.5,
-   "medios": 4
   },
   {
    "deporte": "beisbol",

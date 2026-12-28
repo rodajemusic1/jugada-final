@@ -1,17 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T20:53:47.716Z",
+ "actualizado": "2026-12-28T21:51:48.408Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Necaxa suma refuerzo proveniente de Inglaterra",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T21:42:36.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Julián Araujo se une a mexicanos que vuelven de Europa sin gloria",
+   "resumen": "Julián Araujo se suma a una larga lista de futbolistas mexicanos que regresaron a la Liga MX tras no consolidarse en el futbol de Europa, como Diego Lainez, César Huerta y Jorge Sánchez.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17680622/liga-julian-araujo-mexicanos-regresan-europa-sin-gloria",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T21:42:36.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "CR7: gol mil, mejor que Champions o Balón de Oro",
+   "resumen": "Cristiano Ronaldo tuvo una aparición junto a Kylian Mbappé en los premios Globe Soccer en Dubai.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17683576/cristiano-ronaldo-meta-1000-goles-champions-balon-oro",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T21:26:15.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
   {
    "deporte": "futbol",
    "titulo": "Los Globe Soccer Awards 2026 en imágenes",
    "resumen": "La entrega de premios de los Globe Soccer Awards en Dubái reconoce anualmente a los mejores del año del mundo del fútbol.",
    "enlace": "https://as.com/futbol/fotorrelato/los-globe-soccer-awards-2026-en-imagenes-f202612-f/",
    "fuente": "AS",
-   "fecha": "2026-12-28T20:47:12.000Z",
+   "fecha": "2026-12-28T21:05:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PKEP3TDHIBHMRGUTHSNW6JDFPI.jpg?auth=795ad274fbf12b0c7f3e125b8e3bf2093a54adc1c1accd500b0c6bbfabc71efa",
-   "calor": 11.4,
-   "medios": 2
+   "calor": 15.1,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -20,8 +50,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/oporto-nacional-en-directo-primeira-liga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-28T20:29:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3H2PIMRSN5LNNEKC2JTYQ7XCSE.jpg?auth=e97f4fa87947fc4ffc45dd78ecf20e6f09bb1893c77ee9f8a9fab3738742b9ba",
-   "calor": 7.3
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JMJBEHSGCNIYDCQ2KRKYTAXTIM.jpg?auth=01e8d2b006e7de104856680b4b94c5fb8d4257f2225fda82fe101be77d9c699f",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -31,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:25:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 15.3,
+   "calor": 14.8,
    "medios": 3
   },
   {
@@ -42,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:22:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DCJC3P65D5BUTFKSXC5VWVNOWI.jpg?auth=269123e4a4a38509a027206ac9333fa2c45fd8ddc06c956c3616da49d01802b6&smart=true&width=3022&height=1700",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -53,7 +83,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:20:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
-   "calor": 7.2
+   "calor": 6.7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "MLB 2027: Una cifra que puede definir a cada equipo en la LA",
+   "resumen": "Elegimos una estadística de 2026 para cada equipo y analizamos cómo ésta podría determinar el éxito o el fracaso de la campaña 2027.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17683410/mlb-estadistica-2027-americana-exito-fracaso-equipos-la",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T20:14:08.000Z",
+   "imagen": null,
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -63,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:07:50.000Z",
    "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -73,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:06:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QOYBW5YWYVM6BPXXQO4OCR3V5E.jpg?auth=4951829b52054d9f8ff8f48bbcdb6506a5a900a65b1d3dd4f4603387117a7c8e",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -84,8 +124,29 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:02:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RSADEKUJUFDBVOVHWVJT4VL4YA.JPG?auth=37dc13801a43ba9aee305dd238dd65de91f73a049706b107f95152856b6e6461&smart=true&width=3986&height=2747",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "NFL: ¿Qué dejó la Semana 16 después de la jornada dominical?",
+   "resumen": "¿Cuáles fueron las lecciones más importantes que aprendieron los equipos de la liga en el décimo sexto fin de semana de la temporada 2026?",
+   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17682286/nfl-conclusiones-partidos-jornada-dominical-semana-16",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T19:57:27.000Z",
+   "imagen": null,
+   "calor": 5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid y Racing avanzan negociaciones por Thiago",
+   "resumen": "El centrocampista de 19 años busca mayor actividad tras disputar apenas 75 minutos bajo las órdenes de Mourinho esta temporada, según fuentes informaron a ESPN.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17682640/real-madrid-thiago-pitarch-cesion-racing-santander",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T19:56:56.000Z",
+   "imagen": null,
+   "calor": 21,
+   "medios": 5
   },
   {
    "deporte": "futbol",
@@ -95,7 +156,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:50:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WY4SF3LBNBHY5LJVBOIAFKTSJI.png?auth=4a4034e05ac09da6b1fc996512a7c09b5fd3417925124f781961730b25e9ed5b",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -105,7 +166,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 10.5,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -115,72 +177,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:36:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X27YHVKETFLSJHYQFRS3M7FUQQ.jpg?auth=4b234dba5b9e2c3460ed681ef004d7adab2fef2df92422dc9e40242bb2dd12ca",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nacional de Uruguay ofertó por un ex Bayern y PSG que ganó la Euro con Cristiano Ronaldo: “Lo sabíamos cuatro personas y se filtró”",
-   "resumen": "El Bolso amenaza con sacudir la ventana de transferencias con una figura de 29 años: “Es más joven que Paredes y mirá la diferencia que hizo en Boca”",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/nacional-de-uruguay-oferto-por-un-ex-bayern-y-psg-que-gano-la-euro-con-cristiano-ronaldo-lo-sabiamos-cuatro-personas-y-se-filtro/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:25:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OSRCFRTI3ZAMTP4PTFL2ZRCUP4.jpg?auth=e850e8da5be0ed9634d7d30f71db8b6731706e45541f46666955db4ef0b496e1&smart=true&width=1920&height=1280",
-   "calor": 10.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En vilo por Rodrygo y Militao",
-   "resumen": "Acaban contrato en 2028 y el club confía en ellos, pero por ahora no se negocia su renovación. La entidad quiere evaluar cómo han salido de sus graves lesiones.",
-   "enlace": "https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T19:19:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TWEO5735NMSRFRLVXNBFPAEJQ.jpg?auth=9f3249502c1323f66875d3ba8b782096c3a40c56b0c843a2d6764a8be955b942",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Revelaron los diálogos íntimos que tuvo Lionel Messi con Scaloni, De Paul y Cuti Romero en cancha tras el histórico 2-1 sobre Inglaterra",
-   "resumen": "El 10 volvió a ser una pieza determinante de la selección argentina para quedarse con el pase a la final del Mundial, instancia en la que se medirá a España",
-   "enlace": "https://www.infobae.com/deportes/2026/07/16/revelaron-los-dialogos-intimos-que-tuvo-lionel-messi-con-scaloni-de-paul-y-cuti-romero-en-cancha-tras-el-historico-2-1-sobre-inglaterra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:12:45.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/G5PE646OERGI3I73JXN7JAQ4RE.png?auth=1fa1231d8ed2b473b74b3714b12ba7676c1d1ed18a41ee7fbf79a24d414384ee&smart=true&width=1535&height=863",
-   "calor": 10.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las perlitas del debut de Argentina en el Mundial: el gesto de Messi con Agüero y la reacción de Scaloni en los goles",
-   "resumen": "Lágrimas en el festejo del primer tanto, los aspersores del estadio encendidos en pleno cooling break y siete récords batidos por el astro rosarino, en un partido que terminó con una goleada 3-0 ante…",
-   "enlace": "https://www.infobae.com/deportes/2026/06/17/las-perlitas-del-debut-de-argentina-en-el-mundial-del-gesto-de-messi-con-aguero-a-la-reaccion-de-scaloni-en-los-goles/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:09:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2UPV56LPENDONLYVKVR422YYWQ.JPG?auth=845862dc2d942259c469c0cb0691d0fcd2961d73511ec92bc1c9d71e8f5e2869&smart=true&width=3555&height=2369",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los secretos del primer gol de Messi en el Mundial que reveló la tecnología de la pelota: la velocidad del disparo",
-   "resumen": "El capitán argentino anotó las tres conquistas de la Selección, que venció a Argelia por el Grupo J",
-   "enlace": "https://www.infobae.com/deportes/2026/06/17/los-secretos-del-primer-gol-de-messi-en-el-mundial-que-revelo-la-tecnologia-de-la-pelota-la-velocidad-del-disparo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:09:23.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/T64Z43ZM45CDJBOJOGPOWZPRK4.JPG?auth=3d0c1a08490d43850f3319f55c7b58c13da7815af698ad9e91eef834c6befd86&smart=true&width=3720&height=2093",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El polémico premio que ganó Cristiano Ronaldo y su llamativa reflexión sobre su retiro y el de Lionel Messi",
-   "resumen": "El astro portugués participó de la gala de los Globe Soccer Awards en Dubái y fue galardonado como el “mejor jugador de todos los tiempos”. La lista de todos los ganadores",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-polemico-premio-que-gano-cristiano-ronaldo-y-su-llamativa-reflexion-sobre-su-retiro-y-el-de-lionel-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:06:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1687&height=949",
-   "calor": 14.6,
-   "medios": 3
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:07:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -210,7 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:00:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -230,7 +227,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 4.3
+   "calor": 3.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fichajes: Real Madrid quiere a Haaland u Olise si Vinícius se va",
+   "resumen": "Repasamos las últimas noticias y rumores de transferencias de todo el mundo.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17680069/real-madrid-fichajes-haaland-olise-salida-vinicius",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-28T14:30:39.000Z",
+   "imagen": null,
+   "calor": 18.3,
+   "medios": 5
   },
   {
    "deporte": "futbol",
@@ -240,18 +248,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 15.9,
-   "medios": 4
+   "calor": 19.5,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
    "titulo": "Rafael Castro estira a 18 los dominicanos con paso por la NBA",
-   "resumen": "El pasado jueves 24 de diciembre, Rafael Castro informaba en sus redes sociales que se encontraba en Proyecta 4 , la Azua que siente suya, repartiendo porciones de alimentos. Tres días más tardes, el…",
+   "resumen": "El pasado jueves 24 de diciembre, Rafael Castro informaba en sus redes sociales que se encontraba en Proyecto 4 , la Azua que siente suya, repartiendo porciones de alimentos. Tres días más tardes, el…",
    "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba/3760447",
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T11:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba-4205f2a2-focus-min0.01-0.77-400-300.png",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -261,7 +269,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:47:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -271,7 +279,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -281,7 +289,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T09:41:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -488,18 +496,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T15:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin-b642e564-focus-0.44-0.45-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "MLB: Muere en accidente el prospecto de los Marlins, Pedro Montero",
-   "resumen": "Pedro Montero , un lanzador derecho prospecto de los Miami Marlins cuya recta había alcanzado las 97 mph, murió la madrugada del domingo en un accidente de tránsito en El Cercado, su ciudad natal en…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero/3759489",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T14:34:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
-   "calor": -0.5,
+   "calor": 1.5,
    "medios": 2
   },
   {

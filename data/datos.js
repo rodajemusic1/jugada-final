@@ -1,7 +1,18 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T22:54:22.318Z",
+ "actualizado": "2026-12-28T23:51:28.439Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "“Es el mejor de la historia con mucha diferencia”: el discurso del representante de Cristiano Ronaldo que generó controversia",
+   "resumen": "Jorge Mendes, que acompañó al delantero portugués en gran parte de su carrera, se deshizo en elogios con el delantero portugués. Además, reveló a quién considera el mejor en la actualidad",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/es-el-mejor-de-la-historia-con-mucha-diferencia-el-discurso-del-representante-de-cristiano-ronaldo-que-genero-controversia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T23:20:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/LFBUMTCIPRDWXJU2UXVRBAJB6E.jfif?auth=9fbdbe3eb29a0dac411906a57a80fb87666bfff0726c76e2896b5bb73fdc8b0d&smart=true&width=960&height=540",
+   "calor": 11.2,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mate, reposera y sol: la foto que compartió Messi de sus vacaciones en Funes a horas de convertirse en propietario de un nuevo club",
@@ -10,7 +21,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T22:22:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1eaf669416cbbbf1044343e7a3b8482593cecd21181d82f38cdaca1fbad3038d&smart=true&width=640&height=360",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +31,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T22:00:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AO5LHXTM55DHPFEUQFGAIW4F6Q.jpg?auth=b6e0a121db65c57a2f8771a4d8927253e0240b0bb93792c630885ef384f9722f",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T21:56:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CBBN2YBCCNHJXAPCZ6JNIU7XKI.JPG?auth=7a424a2a56765bd136d2bd916ef5ba65902a479f920b5807a9e902cc5ff8efdc&smart=true&width=3039&height=1710",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -40,7 +51,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T21:51:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32d98deec9d.r_d.471-216-0.jpeg",
-   "calor": 13,
+   "calor": 12.5,
    "medios": 2
   },
   {
@@ -51,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:50:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FGHO7X3AINBXJKCLQW5ZWVXQB4.jpg?auth=3d7093d8abbdd54e0b7ac30d0a539797d1f07f2d4cdec0926b23d4aa8c62242f",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -61,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:08:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RQNAGBNKFRKOLNWEWRTT3IHS2M.jpg?auth=c705a4ddfcce0417b829016f4251d511e2bfbc0e929378f9cc22ac5e9c959e65",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -71,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:05:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PKEP3TDHIBHMRGUTHSNW6JDFPI.jpg?auth=795ad274fbf12b0c7f3e125b8e3bf2093a54adc1c1accd500b0c6bbfabc71efa",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -82,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:29:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JMJBEHSGCNIYDCQ2KRKYTAXTIM.jpg?auth=01e8d2b006e7de104856680b4b94c5fb8d4257f2225fda82fe101be77d9c699f",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -92,7 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:25:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 14.3,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -103,7 +114,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:22:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DCJC3P65D5BUTFKSXC5VWVNOWI.jpg?auth=269123e4a4a38509a027206ac9333fa2c45fd8ddc06c956c3616da49d01802b6&smart=true&width=3022&height=1700",
-   "calor": 10.2,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -114,7 +125,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:20:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -124,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:07:50.000Z",
    "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -134,8 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:06:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QOYBW5YWYVM6BPXXQO4OCR3V5E.jpg?auth=4951829b52054d9f8ff8f48bbcdb6506a5a900a65b1d3dd4f4603387117a7c8e",
-   "calor": 10.1,
-   "medios": 2
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -145,7 +155,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:02:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RSADEKUJUFDBVOVHWVJT4VL4YA.JPG?auth=37dc13801a43ba9aee305dd238dd65de91f73a049706b107f95152856b6e6461&smart=true&width=3986&height=2747",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -156,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -166,29 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:36:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/X27YHVKETFLSJHYQFRS3M7FUQQ.jpg?auth=4b234dba5b9e2c3460ed681ef004d7adab2fef2df92422dc9e40242bb2dd12ca",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nacional de Uruguay ofertó por un ex Bayern y PSG que ganó la Euro con Cristiano Ronaldo: “Lo sabíamos cuatro personas y se filtró”",
-   "resumen": "El Bolso amenaza con sacudir la ventana de transferencias con una figura de 29 años: “Es más joven que Paredes y mirá la diferencia que hizo en Boca”",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/nacional-de-uruguay-oferto-por-un-ex-bayern-y-psg-que-gano-la-euro-con-cristiano-ronaldo-lo-sabiamos-cuatro-personas-y-se-filtro/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:25:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OSRCFRTI3ZAMTP4PTFL2ZRCUP4.jpg?auth=e850e8da5be0ed9634d7d30f71db8b6731706e45541f46666955db4ef0b496e1&smart=true&width=1920&height=1280",
-   "calor": 9.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El polémico premio que ganó Cristiano Ronaldo y su llamativa reflexión sobre su retiro y el de Lionel Messi",
-   "resumen": "El astro portugués participó de la gala de los Globe Soccer Awards en Dubái y fue galardonado como el “mejor jugador de todos los tiempos”. La lista de todos los ganadores",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-polemico-premio-que-gano-cristiano-ronaldo-y-su-llamativa-reflexion-sobre-su-retiro-y-el-de-lionel-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:06:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1687&height=949",
-   "calor": 13.6,
-   "medios": 3
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -198,7 +186,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 5.1
+   "calor": 4.6
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Fedom destaca año histórico del béisbol dominicano en 2026",
+   "resumen": "La Federación Dominicana de Béisbol ( Fedom ) calificó el 2026 como un año histórico para el béisbol nacional, tras alcanzar importantes resultados en el escenario internacional, entre ellos la…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/28/fedom-destaca-ano-historico-del-beisbol-dominicano-en-2026/3760603",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-28T16:58:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/fedom-destaca-ano-historico-del-beisbol-dominicano-en-2026-0b78c942-focus-0-0-400-300.jpg",
+   "calor": 10.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -208,7 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:07:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -218,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:00:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -228,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -238,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -248,7 +247,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 14.9,
+   "calor": 14.5,
    "medios": 4
   },
   {
@@ -259,7 +258,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T11:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba-4205f2a2-focus-min0.01-0.77-400-300.png",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -280,6 +279,17 @@ window.DATOS = {
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
    "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid engrandece su liderato con una exhibición en el Clásico, Feliz anota 13",
+   "resumen": "Mantiene su condición de invicto en la Liga Endesa y proclamarse campeón matemático de la primera vuelta.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/real-madrid-engrandece-liderato-exhibicion-clasico-feliz-anota-13_935251.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T10:33:49.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b323a10e1bf4.r_d.628-315-0.webp",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -489,17 +499,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "LIDOM: Edward Olivares reforzará al Licey en el round robin",
-   "resumen": "Los Tigres del Licey anunciaron la contratación del jardinero venezolano Edward Olivares como nuevo refuerzo para la etapa semifinal del torneo de béisbol otoño-invernal 2026-27. Olivares , de 30…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin/3759503",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T15:01:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin-b642e564-focus-0.44-0.45-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Jake Paul bromea tras su dura derrota con Doumbé: “He ganado, ¿no?”",
    "resumen": "El boxeador estadounidense ironizó en redes sociales tras su dura derrota ante Doumbé, que le derrotó por KO tras mandarle a la lona en el sexto asalto.",
@@ -507,17 +506,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-25T08:53:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
-   "calor": -0.5,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Cédric Doumbé noquea a Jake Paul en el sexto asalto y sacude su carrera en el boxeo",
-   "resumen": "El peleador de deportes de contacto venció a Paul, quien prometió retirarse si perdía esta noche en Dubai.",
-   "enlace": "https://as.com/us/masdeporte/cedric-doumbe-noquea-a-jake-paul-en-el-sexto-asalto-y-sacude-su-carrera-en-el-boxeo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-24T22:56:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
    "calor": -0.5,
    "medios": 2
   }
@@ -1234,8 +1222,7 @@ window.DATOS = {
     "Las Estrellas Orientales remontan y vencen 5-1 a las Águilas Cibaeñas. Robinson Canó se fue de 3-2 con un jonrón y una impulsada. También destacaron Jorge Mateo (3-1, un jonrón, dos impulsadas) y Leo Bernal (4-2, una impulsada). Las Estrellas Orientales conectaron nueve imparables por 3 de las Águilas Cibaeñas.",
     "Los Leones del Escogido derrotan 7-4 a los Tigres del Licey. Marco Hernández se fue de 5-2 con un doble y dos impulsadas. También destacaron Erik González (5-2, un doble, una impulsada) y Victor Robles (5-2, una impulsada). Los Leones del Escogido conectaron doce imparables por 6 de los Tigres del Licey.",
     "Así va la tabla: Estrellas Orientales (30-20) tiene el primer lugar. Les siguen Leones del Escogido (27-23, a 3.0 juegos), Tigres del Licey (27-23, a 3.0 juegos), Águilas Cibaeñas (24-26, a 6.0 juegos), Gigantes del Cibao (22-28, a 8.0 juegos), Toros del Este (20-30, a 10.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09.",
-    "Próximos juegos: Estrellas Orientales en casa de Leones del Escogido (7:15 p. m.); Tigres del Licey en casa de Águilas Cibaeñas (7:30 p. m.)."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09."
    ],
    "tabla": {
     "cabeceras": [
@@ -3634,274 +3621,31 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-lidom-851419",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00Z",
-   "titulo": "Paliza de los Toros del Este: 12-2 a los Gigantes del Cibao",
-   "entradilla": "Los Toros del Este derrotaron 12-2 a los Gigantes del Cibao el lunes 21 de diciembre en el Estadio Francisco Micheli.",
-   "parrafos": [
-    "Thayron Liranzo se fue de 5-3 con un jonrón, un doble y dos impulsadas. También destacaron Ismael Alcantara (3-3, dos dobles, tres impulsadas) y Rainer Nunez (3-2, un jonrón, un doble, una impulsada). Los Toros del Este conectaron 14 imparables por 7 de los Gigantes del Cibao.",
-    "El racimo decisivo llegó en la quinta entrada, cuando los Toros del Este fabricaron ocho carreras.",
-    "Justin Courtney se llevó la victoria tras lanzar cinco entradas, en las que permitió cero carreras limpias y ponchó a cuatro bateadores. La derrota fue para Cristopher Molina (dos entradas, cuatro carreras limpias).",
-    "Por los Gigantes del Cibao, Hendry Mendez se fue de 3-1 con un doble y una impulsada. Los Gigantes del Cibao cometieron un error a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Gigantes del Cibao",
-    "vc": 2,
-    "local": "Toros del Este",
-    "lc": 12
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Gigantes del Cibao",
-      0,
-      0,
-      0,
-      0,
-      0,
-      2,
-      0,
-      0,
-      0,
-      2,
-      7,
-      1
-     ],
-     [
-      "Toros del Este",
-      0,
-      0,
-      2,
-      0,
-      8,
-      2,
-      0,
-      0,
-      "X",
-      12,
-      14,
-      3
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851535",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00Z",
-   "titulo": "Jonrón de Franchy Cordero impulsa a los Leones del Escogido sobre las Águilas Cibaeñas",
-   "entradilla": "Los Leones del Escogido derrotaron 8-5 a las Águilas Cibaeñas el lunes 21 de diciembre en el Estadio Cibao.",
-   "parrafos": [
-    "Franchy Cordero se fue de 3-2 con un jonrón y cuatro impulsadas. También destacaron Erik González (5-3, una impulsada) y Sócrates Brito (5-3). Los Leones del Escogido conectaron 13 imparables por 9 de las Águilas Cibaeñas.",
-    "El racimo decisivo llegó en la segunda entrada, cuando los Leones del Escogido fabricaron cinco carreras.",
-    "Brian McKenna se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Hector Perez se apuntó el salvamento. La derrota fue para Esmil Rogers (una entrada y dos tercios, cinco carreras limpias).",
-    "Por las Águilas Cibaeñas, Leody Taveras se fue de 4-3 con un jonrón, un doble y una impulsada. Las Águilas Cibaeñas cometieron dos errores a la defensiva."
-   ],
-   "marcador": {
-    "visita": "Leones del Escogido",
-    "vc": 8,
-    "local": "Águilas Cibaeñas",
-    "lc": 5
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Leones del Escogido",
-      0,
-      5,
-      2,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      8,
-      13,
-      3
-     ],
-     [
-      "Águilas Cibaeñas",
-      0,
-      1,
-      0,
-      1,
-      0,
-      2,
-      1,
-      0,
-      0,
-      5,
-      9,
-      2
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851442",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00Z",
-   "titulo": "Paliza de los Tigres del Licey: 8-2 a las Estrellas Orientales",
-   "entradilla": "Los Tigres del Licey derrotaron 8-2 a las Estrellas Orientales el lunes 21 de diciembre en el Estadio Quisqueya Juan Marichal.",
-   "parrafos": [
-    "Ronny Mauricio se fue de 5-1 con un doble y tres impulsadas. También destacaron Gustavo Nunez (4-1, un doble, dos impulsadas). Los Tigres del Licey conectaron ocho imparables por 8 de las Estrellas Orientales.",
-    "El racimo decisivo llegó en la quinta entrada, cuando los Tigres del Licey fabricaron siete carreras.",
-    "Vladimir Gutierrez se llevó la victoria tras lanzar cinco entradas, en las que permitió cero carreras limpias y ponchó a cuatro bateadores. La derrota fue para Enny Romero (cuatro entradas y un tercio, cinco carreras limpias).",
-    "Por las Estrellas Orientales, Euribiel Angeles se fue de 3-2 con una impulsada."
-   ],
-   "marcador": {
-    "visita": "Estrellas Orientales",
-    "vc": 2,
-    "local": "Tigres del Licey",
-    "lc": 8
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Estrellas Orientales",
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      1,
-      0,
-      2,
-      8,
-      0
-     ],
-     [
-      "Tigres del Licey",
-      0,
-      0,
-      0,
-      0,
-      7,
-      1,
-      0,
-      0,
-      "X",
-      8,
-      8,
-      2
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "r-lidom-2026-12-21",
-   "tipo": "cronica",
-   "resumen": true,
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-21T23:15:00.000Z",
-   "titulo": "Resumen LIDOM: triunfos de Toros, Leones y Tigres el lunes 21",
-   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
-   "parrafos": [
-    "La LIDOM tuvo 3 juegos el lunes 21 de diciembre. Estos fueron los resultados: Gigantes del Cibao 2, Toros del Este 12; Leones del Escogido 8, Águilas Cibaeñas 5; Estrellas Orientales 2, Tigres del Licey 8.",
-    "Paliza de los Toros del Este: 12-2 a los Gigantes del Cibao. Thayron Liranzo se fue de 5-3 con un jonrón, un doble y dos impulsadas. También destacaron Ismael Alcantara (3-3, dos dobles, tres impulsadas) y Rainer Nunez (3-2, un jonrón, un doble, una impulsada). Los Toros del Este conectaron 14 imparables por 7 de los Gigantes del Cibao.",
-    "Jonrón de Franchy Cordero impulsa a los Leones del Escogido sobre las Águilas Cibaeñas. Franchy Cordero se fue de 3-2 con un jonrón y cuatro impulsadas. También destacaron Erik González (5-3, una impulsada) y Sócrates Brito (5-3). Los Leones del Escogido conectaron 13 imparables por 9 de las Águilas Cibaeñas.",
-    "Paliza de los Tigres del Licey: 8-2 a las Estrellas Orientales. Ronny Mauricio se fue de 5-1 con un doble y tres impulsadas. También destacaron Gustavo Nunez (4-1, un doble, dos impulsadas). Los Tigres del Licey conectaron ocho imparables por 8 de las Estrellas Orientales.",
-    "Así va la tabla: Estrellas Orientales (29-20) tiene el primer lugar. Les siguen Leones del Escogido (27-22, a 2.0 juegos), Tigres del Licey (26-23, a 3.0 juegos), Águilas Cibaeñas (24-25, a 5.0 juegos), Gigantes del Cibao (22-27, a 7.0 juegos), Toros del Este (19-30, a 10.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .354; Leandro Lopez (Águilas Cibaeñas) en efectividad (mínimo 15 entradas) con 1.14."
-   ],
-   "tabla": {
-    "cabeceras": [
-     "Visitante",
-     "C",
-     "Local",
-     "C"
-    ],
-    "filas": [
-     [
-      "Gigantes del Cibao",
-      2,
-      "Toros del Este",
-      12
-     ],
-     [
-      "Leones del Escogido",
-      8,
-      "Águilas Cibaeñas",
-      5
-     ],
-     [
-      "Estrellas Orientales",
-      2,
-      "Tigres del Licey",
-      8
-     ]
-    ]
-   },
-   "cids": [
-    "c-lidom-851419",
-    "c-lidom-851535",
-    "c-lidom-851442"
-   ],
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-28T23:15:00Z",
+   "local": "Leones del Escogido",
+   "visita": "Estrellas Orientales",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-28T23:30:00Z",
+   "local": "Águilas Cibaeñas",
+   "visita": "Tigres del Licey",
+   "lc": 0,
+   "vc": 3,
+   "vivo": true,
+   "estado": "Baja 1ª"
+  },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
@@ -4055,26 +3799,6 @@ window.DATOS = {
    "vc": 119,
    "estado": "Final",
    "cid": "c-nba-401910195"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-28T23:15:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Estrellas Orientales",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:15 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-28T23:30:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Tigres del Licey",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:30 p. m."
   },
   {
    "deporte": "baloncesto",

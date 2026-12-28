@@ -1,7 +1,60 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T15:00:39.017Z",
+ "actualizado": "2026-12-28T15:59:36.814Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Dorsey, Smith, Diarra y Satoransky, nombres para un cierre de mercado",
+   "resumen": "El mercado de intercambios en la Euroliga se cierra este martes 29, justo antes de que comience la segunda vuelta de la fase regular. Atentos a las novedades.",
+   "enlace": "https://as.com/baloncesto/euroliga/dorsey-smith-diarra-y-satoransky-nombres-para-un-cierre-de-mercado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T15:44:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cinco frases de Messi tras la victoria de Argentina ante Suiza: del elogio a Julián Álvarez a su primera vez frente a Inglaterra",
+   "resumen": "El capitán de la Selección habló luego de la clasificación a las semifinales del Mundial, en donde enfrentará a los Tres Leones",
+   "enlace": "https://www.infobae.com/deportes/2026/07/12/cinco-frases-de-messi-tras-la-victoria-de-argentina-ante-suiza-del-elogio-a-julian-alvarez-a-su-primera-vez-frente-a-inglaterra/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T15:24:49.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/JH7PZU3A6VGH7BLFGEIV5VYWCQ.JPG?auth=f8bea7a2b08219d538a6779736298016ef0512b17500f88db53359bd037db98d&smart=true&width=622&height=350",
+   "calor": 15.2,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El enojo de Luis de la Fuente con los jugadores de Argentina por las peleas tras la final ante España: “Intolerable”",
+   "resumen": "El entrenador europeo se refirió al foco de conflicto que se registró al término del último partido en el Mundial 2026",
+   "enlace": "https://www.infobae.com/deportes/2026/07/23/el-enojo-de-luis-de-la-fuente-con-los-jugadores-de-argentina-por-las-peleas-tras-la-final-ante-espana-intolerable/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T15:17:53.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/E2FJLMKITBEEZAAHOGZKOW4HRQ.jpg?auth=7ac1cf6f0b1d85dbdc65ac26127693f931c6b4ab8f3bd91caaca00809e842a79&smart=true&width=2787&height=1568",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El extraño caso del futbolista que usa guantes de arquero para jugar y se volvió viral",
+   "resumen": "Mbaye Ndiaye completó los 90 minutos con una indumentaria permitida por el reglamento, mientras las precipitaciones y una temperatura cercana a cero grados condicionaron el duelo entre Motor Lublin y…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-extrano-caso-del-futbolista-que-usa-guantes-de-arquero-para-jugar-y-se-volvio-viral/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T15:06:13.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/EBPWBUSLZ5CTDHSSR2OPLVRGRU.jpg?auth=4b7acb575e319bd699c451ee1e908c589dde5227ab5d5547d0da5040f913878d&smart=true&width=1920&height=1080",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El llanto de Lionel Messi tras perder la final del Mundial y la ovación que recibió de los hinchas argentinos",
+   "resumen": "El capitán albiceleste se quebró al bajar del podio, mientras los simpatizantes lo despedían con cánticos en el estadio de Nueva Jersey",
+   "enlace": "https://www.infobae.com/deportes/2026/07/19/el-llanto-de-messi-despues-de-perder-la-final-del-mundo-ante-espana-y-recibir-la-medalla-de-subcampeon/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T15:03:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/BGMPKC4RQVB5PCUMVSCRD2AGRI.jpg?auth=346ba3b9ae8beb4dc97e4f6b78c808414a04a13379658e454888572707d5d935&smart=true&width=1920&height=1080",
+   "calor": 11,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "La decisión del plantel de la selección argentina tras la derrota de Argentina ante España en el Mundial",
@@ -10,7 +63,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:54:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WZK65OB43JAD5HHNC7ITF3KTVY.JPG?auth=ce30ad18cfe8d7d5845673f8d142dae9cc476abbbaf860952ee99189c2c37b15&smart=true&width=4414&height=2483",
-   "calor": 11.4,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -21,7 +74,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:51:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KLJMSWQGJBXXLSAFMRWEASR2A.JPG?auth=63655e4f14d205b8b00209dd6ac2ddbbcd075686713a3f16bc72b174ba7cdc21",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -31,7 +84,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:47:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DF7OJC7ZGZDMBFMAQZA3PZWNFU.png?auth=d6c42b130e30acc3abbd86f1d5c53baa7992a077f92dad90806a3bdd2aa78e74&smart=true&width=685&height=375",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -41,8 +94,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
    "fuente": "AS",
    "fecha": "2026-12-28T14:45:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3MKBRI7LVBEANE44Z7S5VCSZFM.JPG?auth=3cfc682f7b2ac06c92035dafc48f1f3a8a753714890f1c011f3e619c92dcce3f",
-   "calor": 7.4
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MPBIRK2G4FFDFLSFODIMW4A2VI.jpg?auth=f4921927f3909d4a003674f78b6350b882ed391b9554088af54c9725663fc85b",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -52,47 +105,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:43:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLYW56QRFDKDDJXMLCVWZX7ZA.png?auth=59a8d08bcc2f116b7df573910860545d66de4d9ad10c0c955c2d088f40deab7a&smart=true&width=469&height=264",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Julián Araujo se une a mexicanos que vuelven de Europa sin gloria",
-   "resumen": "Julián Araujo se suma a una larga lista de futbolistas mexicanos que regresaron a la Liga MX tras no consolidarse en el futbol de Europa, como Diego Lainez, César Huerta y Jorge Sánchez.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17680622/liga-julian-araujo-mexicanos-regresan-europa-sin-gloria",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T14:40:19.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rayados está cerca de firmar refuerzo proveniente de Europa",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T14:40:19.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así fue el (casi) perfecto 2026 del Barcelona de Hansi Flick",
-   "resumen": "Dos títulos, una espina europea y una máquina ofensiva que amenaza con pulverizar registros históricos. El equipo azulgrana cierra un año extraordinario y encara 2027 con dos grandes objetivos…",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17651523/asi-fue-el-casi-perfecto-2026-del-barcelona-de-hansi-flick",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T14:40:09.000Z",
-   "imagen": null,
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Barcelona: Balde, un central y otras posibles operaciones",
-   "resumen": "La situación financiera del Barcelona obligaría a dejar salir a alguien para realizar una nueva incorporación.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17682714/barcelona-laliga-balde-central-posibles-operaciones",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T14:40:09.000Z",
-   "imagen": null,
-   "calor": 5.8
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -102,7 +115,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:38:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MFJWMW6C2BCXBF3HWX55X3UA4A.jpg?auth=7847fbc69c5979c785a26e711cd6f5141b405dbf38927feaf07c5df8cdca9f47&smart=true&width=1920&height=1080",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -113,7 +126,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:37:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JFC3D5MXHBAOXDBPDMPPI4DSOA.JPG?auth=aa5479d390e78ab2cb3b824de8cdebff05e3b0e17ee222899e1a5b11103e12b4&smart=true&width=3618&height=2035",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -123,18 +136,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:34:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K7HYX5G3EJHU5PDTCHZZP3GSJI.png?auth=0dc0c20b31b08eed17ac28ac54454806f54292835c0631f9f86c6ed5ce0689d3&smart=true&width=2752&height=1536",
-   "calor": 11.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pumas anuncia la llegada de refuerzo",
-   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T14:34:24.000Z",
-   "imagen": null,
-   "calor": 9.8,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -145,29 +147,39 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "JJ Gabriel, su adaptación a Madrid y qué se sabe de su esperado fichaje",
-   "resumen": "Se espera que en unos días el Real Madrid pueda hacer oficial el fichaje del inglés de 16 años que ya trabaja en la capital española tras decidir dejar al Manchester United.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17675643/real-madrid-jj-gabriel-adaptacion-fichaje-manchester-united",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T14:32:04.000Z",
-   "imagen": null,
-   "calor": 9.8,
+   "titulo": "La respuesta del padre de Rodrigo De Paul a los que difunden teorías conspirativas por la caída de Argentina en la final del Mundial",
+   "resumen": "Roberto salió al cruce de las versiones originadas por la charla de Lionel Messi antes de salir al campo de juego para enfrentar a España",
+   "enlace": "https://www.infobae.com/deportes/2026/07/21/la-respuesta-del-padre-de-rodrigo-de-paul-a-los-que-difunden-teorias-conspirativas-por-la-caida-de-argentina-en-la-final-del-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T14:28:20.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WDPZ4PAPPZHR3AO44XHAM442ZM.png?auth=a06e9ca65b8a0019034825f09265ba99809ec1dc224f93e93fe92cfbdc40e4c6&smart=true&width=2752&height=1536",
+   "calor": 10.7,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Fichajes: Real Madrid quiere a Haaland u Olise si Vinícius se va",
-   "resumen": "Repasamos las últimas noticias y rumores de transferencias de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17680069/real-madrid-fichajes-haaland-olise-salida-vinicius",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T14:30:39.000Z",
-   "imagen": null,
-   "calor": 21.8,
-   "medios": 5
+   "titulo": "“Obra de arte”, “historia” y “genio”: así reflejaron los medios del mundo el gol de Messi en el triunfo de Argentina ante Jordania",
+   "resumen": "Las portadas de los principales portales deportivos hicieron foco en el capitán. “Cuesta encontrar un candidato más firme al título”, resaltó el diario Sport sobre Argentina",
+   "enlace": "https://www.infobae.com/deportes/2026/06/28/obra-de-arte-historia-y-genio-asi-reflejaron-los-medios-del-mundo-el-gol-de-messi-en-el-triunfo-de-argentina-ante-jordania/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T14:26:34.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/4A2HC4JAIJFXHLEXSVVZPG4BQ4.png?auth=6e2bd1dfb8413d8f1db6175eaaf1b3155b1f4754a93a30b673314edee9b999c9&smart=true&width=2752&height=1536",
+   "calor": 10.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Golpe televisivo de la Premier",
+   "resumen": "Las audiencias crecen un 20% en EE UU y se distancian en Navidades con las de LaLiga, que cierra para deleite de Dubái, lugar de vacaciones y de facturación de sus estrellas.",
+   "enlace": "https://as.com/futbol/internacional/golpe-televisivo-de-la-premier-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T14:26:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VKM7XUZXOFWJBKQXF2PA5XRAMI.jpg?auth=c0a5b74f0f74c53aafcd571ac66a8a9c9e187ba20a4fccfe728f11f6ad3f72dc",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -177,8 +189,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 22.9,
-   "medios": 5
+   "calor": 18.4,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -188,8 +200,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T12:22:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KUPPCONTDFP2NEGJVTRGSFIF7I.jpg?auth=dd085b9a2142e5e721b1da2caa270d3aa9924467870f20b81d8f2794fe8162c0",
-   "calor": 22.2,
-   "medios": 5
+   "calor": 17.7,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -199,8 +211,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T12:02:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A27UHVWRZCWJHN23PYKYIQTCA.jpg?auth=36c7b8a27ccccbe2bef8cae647fb8c80c6232d61753ca58f8372516c0965924b",
-   "calor": 22,
-   "medios": 5
+   "calor": 17.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -210,7 +222,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:47:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -230,7 +242,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T09:41:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -240,7 +252,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T07:24:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -250,7 +262,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T06:21:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6CCDNMWVMZZJ34BSHN56MMBE.jpg?auth=b4adc084e1905cdcff3a4de9e79f89708193ebe90961e5d485614c5694671ab7",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -260,7 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T05:25:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/62CHFMMEGNJSHKSQ5Q54AIZNW4.jpg?auth=2a832f054e98fd28736197c66b973d3ffe7513e31a6eacd65c5e22688cfe0878",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -270,7 +282,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T05:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-lograr-la-corona-de-campeon-es-mision-dificil-30a9cce7-focus-0.08-0.3-400-300.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -373,8 +385,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:45:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
-   "calor": 17.5,
-   "medios": 5
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -406,16 +418,6 @@ window.DATOS = {
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Las cuentas del Barça para no quedarse fuera de la Copa",
-   "resumen": "Los azulgranas, con balance de 8-6, necesitan ganar al menos dos de los tres encuentros que les quedan para tener casi asegurado el billete a Valencia.",
-   "enlace": "https://as.com/baloncesto/acb/las-cuentas-del-barca-para-no-quedarse-fuera-de-la-copa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T22:09:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -524,16 +526,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SWQ3SOTOONLPDNSMPRXI6SL7TY.jpg?auth=8fb4e59a87d1a823f5958d64f9c0adc4f7d965f81d6bf4259a13295f0ba51a20",
    "calor": -0.5,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "El impensado cruce entre Momo Benavides y Maurito Stendel tras la pelea en Párense de Manos IV: “Jamás te ninguneé”",
-   "resumen": "Tras el nocaut técnico en 45 segundos, ambos protagonistas dejaron de lado la rivalidad de la previa y se expresaron públicamente mensajes de aliento, respeto y reconocimiento mutuo en redes sociales",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/el-impensado-cruce-entre-momo-benavides-y-maurito-stendel-tras-la-pelea-en-parense-de-manos-iv-jamas-te-ningunee/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T18:29:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/GR3KHXGP25CEPDIBNAZOFM5OSY.png?auth=5323d6b32c75de4160a6befa8f634b4f6fdba7f29e04d370a6cbe644998d67a9&smart=true&width=1170&height=658",
-   "calor": -4.5
   }
  ],
  "cronicas": [

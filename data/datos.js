@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T17:03:26.229Z",
+ "actualizado": "2026-12-28T17:55:51.572Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,20 +8,59 @@ window.DATOS = {
    "resumen": "Sigue en directo la gala de entrega de los Globe Soccer Awards que se celebra en Dubai, EAU, este lunes 28 de diciembre de 2026.",
    "enlace": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-28T17:01:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XD3SI5P7QBGDFNRVRQF5PO2QH4.jpg?auth=2cae20f7db3a25fa0e2ddb4e49ecbb64326746b78a016723aff05dcef3a7f546",
+   "fecha": "2026-12-28T17:51:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KQEYY7GCBBA2XDPLO6CIYCWWCI.jfif?auth=e86f57166cc5f951ce879009b7908dbce82c3e7b5319389cabd4500cf90ab6f6",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "El cariñoso gesto de Cristiano con Jorge Mendes tras entregarle el premio al mejor agente",
-   "resumen": "El jugador portugués fue el encargado de darle el premio a su representante en los Globe Soccer Awards. Les una una gran amistad más allá de lo profesional.",
-   "enlace": "https://as.com/futbol/videos/el-carinoso-gesto-de-cristiano-con-jorge-mendes-tras-entregarle-el-premio-al-mejor-agente-f202612-v/",
+   "titulo": "Al madridista se le va a poner la piel de gallina: el momentazo de Cristiano entregando el premio a Mbappé",
+   "resumen": "El crack portugués le entregó el premio al mejor jugador del año en los Globe Soccer Awards. El francés tiene en Cristiano su ídolo.",
+   "enlace": "https://as.com/futbol/videos/al-madridista-se-le-va-a-poner-la-piel-de-gallina-el-momentazo-de-cristiano-entregando-el-premio-a-mbappe-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T17:40:18.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANISZCUZAFEWTL5CB6SFKTV7EE.png?auth=62b365105eef77d4c8a7570a213b5b6fdd73f574de1ca6c139580f248f7dac59",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Penal errado, asistencia y gol para el empate: el histórico partido de Messi para revertir el partido ante Egipto",
+   "resumen": "El capitán de la selección argentina desperdició un lanzamiento desde los 12 pasos en la primera etapa, pero en el segundo tiempo fue clave: dio el pase para el 1-2 y marcó el 2-2",
+   "enlace": "https://www.infobae.com/deportes/2026/07/07/el-penal-que-fallo-lionel-messi-ante-egipto-en-los-octavos-de-final-del-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T17:37:40.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MYRKYIRTBJCSVNEVGO6TZYS3FE.JPG?auth=4bd431cea48668471115b73b44170dce3ae593ef60482635e62ccadf32500af0&smart=true&width=4540&height=2554",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Real regresa con público, una máscara y dos ausencias en Zubieta",
+   "resumen": "Soler y Ochieng se pierden la sesión a puerta abierta donde Gorrotxategi entrenó con máscara y Odriozola completó la mitad del trabajo del grupo.",
+   "enlace": "https://as.com/futbol/primera/la-real-regresa-con-publico-una-mascara-y-dos-ausencias-en-zubieta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T17:20:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WETK2APZLBNHRKAVFEIS4INATI.jpg?auth=db3fe1c164ad9f54158fca37b9f73aac67f32cce95e672f1e7f4360442272ebf",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El día que Borja Fernández hizo saltar por los aires Balaídos",
+   "resumen": "“Sé que soy yo, sé que fui yo, pero poco más”, asegura. Su gol en el último minuto decidió un derbi que supuso medio ascenso para el Dépor en 2012.",
+   "enlace": "https://as.com/futbol/primera/el-dia-que-borja-fernandez-hizo-saltar-por-los-aires-balaidos-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-28T16:58:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YLKBXUG3HJAGJGJL2G7BGYLCH4.png?auth=298cff4f3b415612e8c76a061bca842c76261094f4079ecd8fcf35cdcdb8c7ca",
-   "calor": 11.5,
-   "medios": 2
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2ISA7XFGNPSPEQSOJHPH2J3B4.jpg?auth=63f9adca101385bb8f8cf28cbbbc79c2e192fc6dc14850c2bdea49d0816202b2",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jan, el pichichi de la Futures, lleva el 21 de Jarque y a su hermano en las espinilleras",
+   "resumen": "El mediapunta del Espanyol suma seis goles, dos de ellos contra el Barça. ¿Su secreto? “Hacer caso a mi padre y mi hermano que me piden que chute”, confiesa.",
+   "enlace": "https://as.com/futbol/primera/jan-el-pichichi-de-la-futures-lleva-el-21-de-jarque-y-a-su-hermano-en-las-espinilleras-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T16:57:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GUK6ZJ6BNZF4RBLC2IKHFC6CYE.jpeg?auth=e67bb109dbcc6598408a620fea880608a274306bc22f83e58f1904f60e3a0d28",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -31,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:55:36.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -41,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:48:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KQEYY7GCBBA2XDPLO6CIYCWWCI.jfif?auth=e86f57166cc5f951ce879009b7908dbce82c3e7b5319389cabd4500cf90ab6f6",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -50,8 +89,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/lamine-yamal-reina-en-dubai-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-28T16:24:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3MKBRI7LVBEANE44Z7S5VCSZFM.JPG?auth=3cfc682f7b2ac06c92035dafc48f1f3a8a753714890f1c011f3e619c92dcce3f",
-   "calor": 7.2
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MPBIRK2G4FFDFLSFODIMW4A2VI.jpg?auth=f4921927f3909d4a003674f78b6350b882ed391b9554088af54c9725663fc85b",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:07:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +110,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:00:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -91,7 +130,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:24:49.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JH7PZU3A6VGH7BLFGEIV5VYWCQ.JPG?auth=f8bea7a2b08219d538a6779736298016ef0512b17500f88db53359bd037db98d&smart=true&width=622&height=350",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 3
   },
   {
@@ -102,7 +141,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:17:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E2FJLMKITBEEZAAHOGZKOW4HRQ.jpg?auth=7ac1cf6f0b1d85dbdc65ac26127693f931c6b4ab8f3bd91caaca00809e842a79&smart=true&width=2787&height=1568",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -113,7 +152,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:06:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EBPWBUSLZ5CTDHSSR2OPLVRGRU.jpg?auth=4b7acb575e319bd699c451ee1e908c589dde5227ab5d5547d0da5040f913878d&smart=true&width=1920&height=1080",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -123,7 +162,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:03:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BGMPKC4RQVB5PCUMVSCRD2AGRI.jpg?auth=346ba3b9ae8beb4dc97e4f6b78c808414a04a13379658e454888572707d5d935&smart=true&width=1920&height=1080",
-   "calor": 10.5,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -134,7 +173,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:54:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WZK65OB43JAD5HHNC7ITF3KTVY.JPG?auth=ce30ad18cfe8d7d5845673f8d142dae9cc476abbbaf860952ee99189c2c37b15&smart=true&width=4414&height=2483",
-   "calor": 10.4,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -145,50 +184,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:47:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DF7OJC7ZGZDMBFMAQZA3PZWNFU.png?auth=d6c42b130e30acc3abbd86f1d5c53baa7992a077f92dad90806a3bdd2aa78e74&smart=true&width=685&height=375",
-   "calor": 10.4,
+   "calor": 9.9,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gesto de Scaloni con Samuel por el gol de pelota parada de Mac Allister y la frase de Messi que lo anticipó",
-   "resumen": "El entrenador inmediatamente reconoció el trabajo del ex defensor en el 1-0 sobre Suiza",
-   "enlace": "https://www.infobae.com/deportes/2026/07/12/el-gesto-de-scaloni-con-samuel-por-el-gol-de-pelota-parada-de-mac-allister-y-la-frase-de-messi-que-lo-anticipo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:43:47.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YJLYW56QRFDKDDJXMLCVWZX7ZA.png?auth=59a8d08bcc2f116b7df573910860545d66de4d9ad10c0c955c2d088f40deab7a&smart=true&width=469&height=264",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El día que Messi le hizo 4 goles en 15 minutos a un equipo del entrenador de la selección española con 16 años",
-   "resumen": "Luis de la Fuente recordó el día que conoció al capitán de la selección argentina",
-   "enlace": "https://www.infobae.com/deportes/2026/07/18/el-dia-que-messi-le-hizo-4-goles-en-15-minutos-a-un-equipo-del-entrenador-de-la-seleccion-espanola-con-16-anos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:38:46.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MFJWMW6C2BCXBF3HWX55X3UA4A.jpg?auth=7847fbc69c5979c785a26e711cd6f5141b405dbf38927feaf07c5df8cdca9f47&smart=true&width=1920&height=1080",
-   "calor": 10.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Scaloni se refirió a Malvinas antes de jugar con Inglaterra: “Esto es un partido de fútbol y no podemos mezclar las cosas”",
-   "resumen": "El entrenador fue consultado sobre lo que rodea al partido de la Argentina contra Los Tres Leones en la previa a la semifinal de este miércoles por el Mundial 2026. Además, deslizó que hará cambios",
-   "enlace": "https://www.infobae.com/deportes/2026/07/14/en-vivo-scaloni-hablara-en-conferencia-de-prensa-antes-del-argentina-inglaterra-por-la-semifinal-del-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:37:20.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/JFC3D5MXHBAOXDBPDMPPI4DSOA.JPG?auth=aa5479d390e78ab2cb3b824de8cdebff05e3b0e17ee222899e1a5b11103e12b4&smart=true&width=3618&height=2035",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La predicción de Kylian Mbappé sobre Lionel Messi para la final del Mundial entre Argentina y España",
-   "resumen": "El delantero francés se despidió del torneo con una derrota 6-4 ante Inglaterra en el partido por el tercer y cuarto puesto. Marcó dos goles y superó a la Pulga como máximo anotador en Copas del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/07/19/la-prediccion-de-kylian-mbappe-sobre-lionel-messi-para-la-final-del-mundial-entre-argentina-y-espana/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:34:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/K7HYX5G3EJHU5PDTCHZZP3GSJI.png?auth=0dc0c20b31b08eed17ac28ac54454806f54292835c0631f9f86c6ed5ce0689d3&smart=true&width=2752&height=1536",
-   "calor": 14.3,
-   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -198,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -208,7 +205,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 17.9,
+   "calor": 17.4,
    "medios": 4
   },
   {
@@ -219,7 +216,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T12:02:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A27UHVWRZCWJHN23PYKYIQTCA.jpg?auth=36c7b8a27ccccbe2bef8cae647fb8c80c6232d61753ca58f8372516c0965924b",
-   "calor": 17,
+   "calor": 16.6,
    "medios": 4
   },
   {
@@ -230,7 +227,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:47:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -240,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -250,7 +247,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:33:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b323a10e1bf4.r_d.628-315-0.webp",
-   "calor": 16.3,
+   "calor": 15.8,
    "medios": 4
   },
   {
@@ -261,7 +258,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T09:41:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -271,7 +268,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T07:24:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -281,7 +278,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T06:21:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6CCDNMWVMZZJ34BSHN56MMBE.jpg?auth=b4adc084e1905cdcff3a4de9e79f89708193ebe90961e5d485614c5694671ab7",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -291,7 +288,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T05:25:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/62CHFMMEGNJSHKSQ5Q54AIZNW4.jpg?auth=2a832f054e98fd28736197c66b973d3ffe7513e31a6eacd65c5e22688cfe0878",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -301,7 +298,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T05:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-lograr-la-corona-de-campeon-es-mision-dificil-30a9cce7-focus-0.08-0.3-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",

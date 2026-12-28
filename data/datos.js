@@ -1,16 +1,101 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T19:04:44.003Z",
+ "actualizado": "2026-12-28T19:56:15.381Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Globe Soccer Awards, en directo: gala y premiados en vivo",
-   "resumen": "Sigue en directo la gala de entrega de los Globe Soccer Awards que se celebra en Dubai, EAU, este lunes 28 de diciembre de 2026.",
-   "enlace": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
+   "titulo": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
+   "resumen": "El equipo parisino eliminó al Barcelona dejando una imagen algo desagradable tras firmar la victoria.",
+   "enlace": "https://as.com/futbol/videos/el-feo-gesto-de-los-jugadores-franceses-tras-ganar-al-barcelona-en-los-cuartos-de-laliga-futures-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-28T19:00:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MZIHZZOEABD5HN3Z6S546RLMKA.jpg?auth=76ce95c9614724544053fe335c71a2a3895b4d3fa18bd12ae6db4d79a1fe0b77",
-   "calor": 7.5
+   "fecha": "2026-12-28T19:50:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WY4SF3LBNBHY5LJVBOIAFKTSJI.png?auth=4a4034e05ac09da6b1fc996512a7c09b5fd3417925124f781961730b25e9ed5b",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 28 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-28/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T19:47:13.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nacional de Uruguay ofertó por un ex Bayern y PSG que ganó la Euro con Cristiano Ronaldo: “Lo sabíamos cuatro personas y se filtró”",
+   "resumen": "El Bolso amenaza con sacudir la ventana de transferencias con una figura de 29 años: “Es más joven que Paredes y mirá la diferencia que hizo en Boca”",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/nacional-de-uruguay-oferto-por-un-ex-bayern-y-psg-que-gano-la-euro-con-cristiano-ronaldo-lo-sabiamos-cuatro-personas-y-se-filtro/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T19:25:56.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OSRCFRTI3ZAMTP4PTFL2ZRCUP4.jpg?auth=e850e8da5be0ed9634d7d30f71db8b6731706e45541f46666955db4ef0b496e1&smart=true&width=1920&height=1280",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En vilo por Rodrygo y Militao",
+   "resumen": "Acaban contrato en 2028 y el club confía en ellos, pero por ahora no se negocia su renovación. La entidad quiere evaluar cómo han salido de sus graves lesiones.",
+   "enlace": "https://as.com/futbol/primera/en-vilo-por-rodrygo-y-militao-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T19:19:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TWEO5735NMSRFRLVXNBFPAEJQ.jpg?auth=9f3249502c1323f66875d3ba8b782096c3a40c56b0c843a2d6764a8be955b942",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Revelaron los diálogos íntimos que tuvo Lionel Messi con Scaloni, De Paul y Cuti Romero en cancha tras el histórico 2-1 sobre Inglaterra",
+   "resumen": "El 10 volvió a ser una pieza determinante de la selección argentina para quedarse con el pase a la final del Mundial, instancia en la que se medirá a España",
+   "enlace": "https://www.infobae.com/deportes/2026/07/16/revelaron-los-dialogos-intimos-que-tuvo-lionel-messi-con-scaloni-de-paul-y-cuti-romero-en-cancha-tras-el-historico-2-1-sobre-inglaterra/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T19:12:45.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/G5PE646OERGI3I73JXN7JAQ4RE.png?auth=1fa1231d8ed2b473b74b3714b12ba7676c1d1ed18a41ee7fbf79a24d414384ee&smart=true&width=1535&height=863",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las perlitas del debut de Argentina en el Mundial: el gesto de Messi con Agüero y la reacción de Scaloni en los goles",
+   "resumen": "Lágrimas en el festejo del primer tanto, los aspersores del estadio encendidos en pleno cooling break y siete récords batidos por el astro rosarino, en un partido que terminó con una goleada 3-0 ante…",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/las-perlitas-del-debut-de-argentina-en-el-mundial-del-gesto-de-messi-con-aguero-a-la-reaccion-de-scaloni-en-los-goles/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T19:09:38.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/2UPV56LPENDONLYVKVR422YYWQ.JPG?auth=845862dc2d942259c469c0cb0691d0fcd2961d73511ec92bc1c9d71e8f5e2869&smart=true&width=3555&height=2369",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los secretos del primer gol de Messi en el Mundial que reveló la tecnología de la pelota: la velocidad del disparo",
+   "resumen": "El capitán argentino anotó las tres conquistas de la Selección, que venció a Argelia por el Grupo J",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/los-secretos-del-primer-gol-de-messi-en-el-mundial-que-revelo-la-tecnologia-de-la-pelota-la-velocidad-del-disparo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T19:09:23.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/T64Z43ZM45CDJBOJOGPOWZPRK4.JPG?auth=3d0c1a08490d43850f3319f55c7b58c13da7815af698ad9e91eef834c6befd86&smart=true&width=3720&height=2093",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El polémico premio que ganó Cristiano Ronaldo y su llamativa reflexión sobre su retiro y el de Lionel Messi",
+   "resumen": "El astro portugués participó de la gala de los Globe Soccer Awards en Dubái y fue galardonado como el “mejor jugador de todos los tiempos”. La lista de todos los ganadores",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-polemico-premio-que-gano-cristiano-ronaldo-y-su-llamativa-reflexion-sobre-su-retiro-y-el-de-lionel-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T19:06:00.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1687&height=949",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Almería regresa al césped con dos ausencias en la enfermería",
+   "resumen": "Los de García Pimienta vuelven tras el parón con las bajas de Daijiro Chirino y Quim Junyent, mientras que Rodrigo Ely continúa progresando con trabajo en solitario.",
+   "enlace": "https://as.com/futbol/segunda/el-almeria-regresa-al-cesped-con-dos-ausencias-en-la-enfermeria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T19:03:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NWPC5MTALFGXPCRBMQGYYGDTNE.jpeg?auth=eae142961a9b89fa55bdb24bf8af0eb478c2d3fe23426e4e690be9dde9a0a5e8",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -20,17 +105,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T18:49:51.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MTVKP6MH2BCINNFZ3UK5J6OXNU.jpg?auth=cb5d05baff8b4b69824136ccd7454abcb55745227d96dce6da7bb443698e5ca1&smart=true&width=4823&height=2713",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 28 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-28/",
+   "titulo": "Lamine se corona en Dubái",
+   "resumen": "El 10 blaugrana recibe el premio al mejor de la última Liga y el MVP de la pasada temporada de los Global Soccer Awards. Cubarsí, mejor jugador emergente.",
+   "enlace": "https://as.com/futbol/lamine-se-corona-en-dubai-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-28T18:48:46.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "fecha": "2026-12-28T18:47:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BTNLOMXA5GGVKLYLFIFTKNDQA.jpg?auth=b38614ea3db03b65cb241811887dc857ed0a4d30aba094ecbd1fa875379302ad",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -40,7 +125,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T18:43:38.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b32ad643a486.jpeg",
-   "calor": 11.3,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -51,7 +136,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:38:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CBMNCOPZKRPF3NHBZE76MNPES4.jpg?auth=19793faf0e8e6512496e08b4458941680cb36aa5d22315bd9a174b138e0e0fb3",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -61,7 +146,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T18:28:57.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6IFSOEBGHREETC5ISHWJBCU4AI.JPG?auth=e09b610e864c1f95414354c94370c93dfd276cdb30d6be3303db3ce371db7c13&smart=true&width=4500&height=2531",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -71,28 +156,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T18:23:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ULW76E3PZBXRBZPUOPEHBX6AA.png?auth=dbf768c65c5c1a6c25bf05e3deb795c94c37944109d5ede245a9adc959394113&smart=true&width=2752&height=1536",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Video: el inesperado reclamo de Bellingham a Pickford por el gol de Enzo Fernández en el triunfo de Argentina ante Inglaterra",
-   "resumen": "El volante reaccionó en la repetición de las imágenes. La lectura de sus labios fue captada y la imagen se volvió viral. Los detalles",
-   "enlace": "https://www.infobae.com/deportes/2026/07/16/video-el-inesperado-reclamo-de-bellingham-a-pickford-por-el-gol-de-enzo-fernandez-en-el-triunfo-de-argentina-ante-inglaterra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T18:17:13.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/F4TRGMAVWNFLDGCCR32XAEIY4Y.png?auth=05fa44259a5beb90ce4308666b1f60159ca7d06301c981bc407a46b47d41e039&smart=true&width=2752&height=1536",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los Globe Soccer Awards 2026 en imágenes",
-   "resumen": "La entrega de premios de los Globe Soccer Awards en Dubái reconoce anualmente a los mejores del año del mundo del fútbol.",
-   "enlace": "https://as.com/futbol/fotorrelato/los-globe-soccer-awards-2026-en-imagenes-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T18:15:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/B6T53POLKFH5FFDGCDN2TKHJJQ.jpg?auth=4d6c32df33fe61b038aa1029b4bfd669eb7c3bc21572795885d9db4222eab9c0",
-   "calor": 7.1
   },
   {
    "deporte": "baloncesto",
@@ -102,68 +167,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Akieme se estrena y Corona agiliza la operación salida",
-   "resumen": "El lateral izquierdo apunta a debutar ante el Elche y el Málaga, con las 25 fichas ocupadas, busca acomodo para seis futbolistas, entre ellos dos de sus capitanes.",
-   "enlace": "https://as.com/futbol/primera/akieme-se-estrena-y-corona-agiliza-la-operacion-salida-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T18:01:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2QLLW6YT4BBPVDM6B4L6ACJXKI.jpg?auth=94f32c07cfb007261814d082ecd83bb3a6f55dc07cdfdcaac57c55bd6b9b9fdf",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al ritmo de “La cumbia de los trapos”, Antonela Roccuzzo filmó su celebración íntima tras la clasificación de Argentina a la final del Mundial",
-   "resumen": "La esposa de Lionel Messi mostró su costado más espontáneo para festejar la victoria ante Inglaterra en Atlanta",
-   "enlace": "https://www.infobae.com/deportes/2026/07/16/al-ritmo-de-la-cumbia-de-los-trapos-antonela-roccuzzo-filmo-su-celebracion-intima-tras-la-clasificacion-de-argentina-a-la-final-del-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T18:00:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/EJLOZ2F3NJHAXDAA27EOPSN2JA.jpg?auth=c781474ee653576bc15ba9dac08e1ed63364421c58fed445fb2c35e07052b0ac&smart=true&width=1920&height=1080",
-   "calor": 11,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al madridista se le va a poner la piel de gallina: el momentazo de Cristiano entregando el premio a Mbappé",
-   "resumen": "El crack portugués le entregó el premio al mejor jugador del año en los Globe Soccer Awards. El francés tiene en Cristiano su ídolo.",
-   "enlace": "https://as.com/futbol/videos/al-madridista-se-le-va-a-poner-la-piel-de-gallina-el-momentazo-de-cristiano-entregando-el-premio-a-mbappe-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T17:40:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ANISZCUZAFEWTL5CB6SFKTV7EE.png?auth=62b365105eef77d4c8a7570a213b5b6fdd73f574de1ca6c139580f248f7dac59",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Penal errado, asistencia y gol para el empate: el histórico partido de Messi para revertir el partido ante Egipto",
-   "resumen": "El capitán de la selección argentina desperdició un lanzamiento desde los 12 pasos en la primera etapa, pero en el segundo tiempo fue clave: dio el pase para el 1-2 y marcó el 2-2",
-   "enlace": "https://www.infobae.com/deportes/2026/07/07/el-penal-que-fallo-lionel-messi-ante-egipto-en-los-octavos-de-final-del-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T17:37:40.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MYRKYIRTBJCSVNEVGO6TZYS3FE.JPG?auth=4bd431cea48668471115b73b44170dce3ae593ef60482635e62ccadf32500af0&smart=true&width=4540&height=2554",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Real regresa con público, una máscara y dos ausencias en Zubieta",
-   "resumen": "Soler y Ochieng se pierden la sesión a puerta abierta donde Gorrotxategi entrenó con máscara y Odriozola completó la mitad del trabajo del grupo.",
-   "enlace": "https://as.com/futbol/primera/la-real-regresa-con-publico-una-mascara-y-dos-ausencias-en-zubieta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T17:20:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WETK2APZLBNHRKAVFEIS4INATI.jpg?auth=db3fe1c164ad9f54158fca37b9f73aac67f32cce95e672f1e7f4360442272ebf",
    "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El día que Borja Fernández hizo saltar por los aires Balaídos",
-   "resumen": "“Sé que soy yo, sé que fui yo, pero poco más”, asegura. Su gol en el último minuto decidió un derbi que supuso medio ascenso para el Dépor en 2012.",
-   "enlace": "https://as.com/futbol/primera/el-dia-que-borja-fernandez-hizo-saltar-por-los-aires-balaidos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T16:58:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R2ISA7XFGNPSPEQSOJHPH2J3B4.jpg?auth=63f9adca101385bb8f8cf28cbbbc79c2e192fc6dc14850c2bdea49d0816202b2",
-   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -173,7 +177,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:07:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:00:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -193,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -213,7 +217,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 16.9,
+   "calor": 16.4,
    "medios": 4
   },
   {
@@ -224,8 +228,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T12:02:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A27UHVWRZCWJHN23PYKYIQTCA.jpg?auth=36c7b8a27ccccbe2bef8cae647fb8c80c6232d61753ca58f8372516c0965924b",
-   "calor": 16,
+   "calor": 15.6,
    "medios": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Rafael Castro estira a 18 los dominicanos con paso por la NBA",
+   "resumen": "El pasado jueves 24 de diciembre, Rafael Castro informaba en sus redes sociales que se encontraba en Proyecta 4 , la Azua que siente suya, repartiendo porciones de alimentos. Tres días más tardes, el…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba/3760447",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-28T11:54:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba-4205f2a2-focus-min0.01-0.77-400-300.png",
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -235,7 +249,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:47:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -245,18 +259,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 3.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid engrandece su liderato con una exhibición en el Clásico, Feliz anota 13",
-   "resumen": "Mantiene su condición de invicto en la Liga Endesa y proclamarse campeón matemático de la primera vuelta.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/real-madrid-engrandece-liderato-exhibicion-clasico-feliz-anota-13_935251.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-28T10:33:49.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b323a10e1bf4.r_d.628-315-0.webp",
-   "calor": 15.2,
-   "medios": 4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -266,7 +269,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T09:41:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -276,7 +279,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T07:24:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -389,16 +392,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFQXCP3QGZNYVJA7HAYB7SKSLY.jpg?auth=2eefac18b7fe093561c1dad74a80deb755511f73356187baa08bfa5bd04d5606",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Clásico es Llull",
-   "resumen": "El incombustible Llull cumplió su 126º Clásico, más que nadie en la historia, con una exhibición en casa de su eterno rival, el Barça, que fue despedido con una pañolada.",
-   "enlace": "https://as.com/opinion/el-clasico-es-llull-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T22:48:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAV66M5EVNOVFILDGL4KXS5ICY.jpg?auth=6078acb948ab6345f5eb7f6bce1363222658b4dc446e7c4e21ffcc952876e5a4",
    "calor": 1.5
   },
   {

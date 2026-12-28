@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T04:11:53.263Z",
+ "actualizado": "2026-12-28T05:24:25.662Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:54:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/04/6ac28d633150e.r_d.61-117-0.jpeg",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:26:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.1
+   "calor": 7.5
   },
   {
    "deporte": "beisbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:21:06.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b8c013c80.r_d.632-365-0.jpeg",
-   "calor": 12.1,
+   "calor": 11.5,
    "medios": 2
   },
   {
@@ -41,8 +41,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:13:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b7798aac3.r_d.138-328-0.jpeg",
-   "calor": 12,
+   "calor": 11.4,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Marte, Luciano y Domínguez oxigenaron estatus a los ojos de MLB",
+   "resumen": "A un bateador se le tolera fallar más de siete de cada 10 turnos (en MLB fue de 7.55 en 2026), pero el pelotero se prepara para cada aparición (entre lo físico, mental y horas de videos) como el…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb/3759682",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-28T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb-bc459f43-focus-0.28-0.42-400-300.jpg",
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -52,7 +62,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T00:09:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QKEKRPWDCVAPPLBS7YGJ3E4NSA.png?auth=f477562bd461086cdff34fa3d0dcc816478be91cc728df81d31ff5399a021b5a&smart=true&width=1920&height=1080",
-   "calor": 5.5
+   "calor": 4.9
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Erik González quiere decir adiós al juego de pelota como SS",
+   "resumen": "Erik González tiene en el bolsillo otro Guante de Oro . A los 35 años, viene de disputar 45 partidos en el exigente campo corto, líder en una posición donde solo cuatro jugadores alcanzaron los 25…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-erik-gonzalez-quiere-decir-adios-al-juego-de-pelota-como-ss/3759575",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T23:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-erik-gonzalez-quiere-decir-adios-al-juego-de-pelota-como-ss-6e0f9fdf-focus-0.01-0.58-400-300.jpg",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:55:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDF5DJQQ45O45B46W4NA44K3ZQ.jpg?auth=b50f9cde7944c44090688c1bd72ed3611e82d53a9d4a0d1f5855266b0481a102",
-   "calor": 9.4,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -73,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:08:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 5
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -83,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KUPPCONTDFP2NEGJVTRGSFIF7I.jpg?auth=dd085b9a2142e5e721b1da2caa270d3aa9924467870f20b81d8f2794fe8162c0",
-   "calor": 12.9,
+   "calor": 12.3,
    "medios": 3
   },
   {
@@ -94,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFQXCP3QGZNYVJA7HAYB7SKSLY.jpg?auth=2eefac18b7fe093561c1dad74a80deb755511f73356187baa08bfa5bd04d5606",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -104,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAV66M5EVNOVFILDGL4KXS5ICY.jpg?auth=6078acb948ab6345f5eb7f6bce1363222658b4dc446e7c4e21ffcc952876e5a4",
-   "calor": 4.8
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -114,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:46:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/HO33WWXIOVBDDJKOSWE64MZXMI.png?auth=f796bca57042fd9908d33799e78f9d13d9b556d45c990bce61d28359637e6252&smart=true&width=2752&height=1536",
-   "calor": 8.8,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -125,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:45:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
-   "calor": 12.8,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -136,7 +156,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T22:28:04.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a06c2a39a8.r_d.1203-798-0.jpeg",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "boxeo",
@@ -146,7 +166,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": 4.6
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -156,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:15:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 8.5,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -167,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -177,7 +197,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-blinda-el-round-robin-con-estrictas-revisiones-contra-sustancias-db9a1805-focus-0-0-400-300.jpg",
-   "calor": 10.3,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -188,7 +208,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:50:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-robles-el-animo-estuvo-al-100-es-lo-que-necesitamos-5d27610f-focus-min0.02-0.34-400-300.jpg",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -198,7 +218,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:45:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CWO2TMEBTJH2FNR5MEWVTO4MBI.png?auth=cb0ff38a3013a60b3f52eb793fc3ca8979d159dfcf170547a6fa74e3ad18de66&smart=true&width=2752&height=1536",
-   "calor": 8.3,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -209,7 +229,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--escogido-hace-rally-de-cuatro-en-la-decima-y-vence-al-licey-43d09d2e-focus-0.05-0.51-400-300.jpg",
-   "calor": 10.1,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -220,7 +240,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:15:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BBEXOWQOFRBX3BZKXGZYBAOCC4.jpg?auth=046bb7e94b8b87b272e7cbd21198009cc7df3c7c57c0cf79fa565f2feccb2ed3&smart=true&width=1920&height=1080",
-   "calor": 8,
+   "calor": 7.4,
    "medios": 2
   },
   {
@@ -231,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:12:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEVNK546UZB67H2SJYACSLXUME.jpg?auth=f73a119b8a7b642a9b9bc4135222125e0c1948425bb35621c18bc1393a49cfe0",
-   "calor": 4
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -241,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:11:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVZVWYTLFJHP3L4YDEXS4WTATU.jpeg?auth=47cde572f6b36b80b510f6958cb1919814bab878d449cd367842ef78cf701463",
-   "calor": 4
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -251,7 +271,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -261,7 +281,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:07:55.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 12,
+   "calor": 11.4,
    "medios": 3
   },
   {
@@ -272,7 +292,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:07:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--estrellas-se-imponen-a-las-aguilas-cibaenas-en-el-rr-1e30b306-focus-min0.18-0.53-400-300.jpg",
-   "calor": 10,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -283,7 +303,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:03:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 3.9
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -293,7 +313,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:36:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW5DZWZM6VMYXOKCHLWQJCW42Q.jpg?auth=7df3f5a4bc298e96f7d7d610c4f6b56c7a1113b3096c1278166f35c290a814f1",
-   "calor": 3.7
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -303,7 +323,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:33:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 3.7
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +333,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:29:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2GBB5YKSXZOPHLR5FMMFZ3J3ZY.jpg?auth=68114870077444f99c0318c41be3a1b49be214bccfb0bda5d7a43e1600920a53",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -323,7 +343,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T20:26:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3171d7e93d3.r_d.365-258-0.jpeg",
-   "calor": 7.6,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -334,7 +354,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T20:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/nba-aday-mara-es-titular-y-los-thunder-cogen-ritmo-2a02abd5-focus-min0.17-0.2-400-300.jpg",
-   "calor": 7.6,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -345,7 +365,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:12:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L7MV7U4KKFJ37B65QLZ3R36FRA.jpg?auth=dad7e98804c5c7c740132aa0bcf73f79dd12d16fbe4c86aa26a8c19f948766f2",
-   "calor": 3.5
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -355,7 +375,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:11:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3FVUB74QMFFNHBRTSG5W3DPSYA.jpeg?auth=a7a8fb7de96230bca37c06c454b002eeb9884f99e61951be5b6a36e04e8e283c",
-   "calor": 3.5
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -365,7 +385,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:07:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJNTIXPON5CFXJSNQ5OQEYEP3I.JPG?auth=10ede2ac33c5ae2962d44254e92a37f147794c81861cb564af4d4bef67aaf3af&smart=true&width=2769&height=1558",
-   "calor": 3.5
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -375,7 +395,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 3.4
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -385,7 +405,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:49:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NOBXX7DTMZAERKY25RGKEGQ3LM.png?auth=bf23a488ff83f90dbe0cfd6c7285357cede22da0dbab59878b82aa2a78f69352",
-   "calor": 7.3,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -396,7 +416,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T19:46:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/11/21/euroliga-olympiacos-derrota-al-real-madrid-de-andres-feliz-f28cb9bf-focus-0.28-0.52-400-300.jpg",
-   "calor": 11.3,
+   "calor": 10.7,
    "medios": 3
   },
   {
@@ -407,7 +427,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:32:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MH2E3WAJ4XSOL2V77YC4OO4NDM.jpg?auth=275a05ff060fee67b93ce4fa03931a6ffd6281f865b4fb2869f12f61d972f108",
-   "calor": 3.2
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -417,7 +437,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T19:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/06/knicks-ponen-frente-al-abismo-a-los-spurs-de-wembanyama-1c2bedd4-focus-min0.03-0.55-400-300.jpg",
-   "calor": 3
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -427,7 +447,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -460,27 +480,6 @@ window.DATOS = {
    "fecha": "2026-12-27T06:26:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
    "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Cuatro equipos, 18 juegos y dos boletos: arranca el RR",
-   "resumen": "La pelota invernal dominicana entra este domingo en su etapa decisiva. Estrellas Orientales, Tigres del Licey , Leones del Escogido y Águilas Cibaeñas comienzan el Round Robin , del que saldrán los…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr/3759038",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T05:32:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/26/lidom-cuatro-equipos-18-juegos-y-dos-boletos-arranca-el-rr-22430203-focus-0-0-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Round Robin: las fortalezas y debilidades de los cuatro aspirantes a la final",
-   "resumen": "Estrellas Orientales, Tigres del Licey, Leones del Escogido y Águilas Cibaeñas vuelven al terreno con un objetivo común: conseguir uno de los dos boletos disponibles para la serie final.",
-   "enlace": "https://listindiario.com/el-deporte/20261227/round-robin-fortalezas-debilidades-cuatro-aspirantes-final_935111.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-27T04:00:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/26/6b306a8b3cdbf.jpeg",
-   "calor": 7.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -533,19 +532,109 @@ window.DATOS = {
    "fecha": "2026-12-24T14:43:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K75OZZNI6JGPVDGUUH7PGXUCZQ.png?auth=d8c4f1d8688aa3961870cd1c43c6329dc7de5f29916ff93f2fc0a7e54615f5da&smart=true&width=1920&height=1080",
    "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul volverá al ring tras su doble fractura de mandíbula para enfrentar a Cédric Doumbé: hora, TV y todo lo que hay que saber",
-   "resumen": "El estadounidense regresa al cuadrilátero en Dubái para medir fuerzas con el especialista francés en un combate de ocho asaltos",
-   "enlace": "https://www.infobae.com/deportes/2026/12/24/jake-paul-volvera-al-ring-tras-su-doble-fractura-de-mandibula-para-enfrentar-a-cedric-doumbe-hora-tv-y-todo-lo-que-hay-que-saber/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-24T04:42:48.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/FKF6KVA4BJFH7LCFBD7YFVOQJA.jpg?auth=94b62202cab51bf2b197f7e7744f8d958218664ae75e48f14ccfd5cb01390b62&smart=true&width=1920&height=1080",
-   "calor": -4.5
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910205",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T02:00Z",
+   "titulo": "Tyrese Maxey anota 39 y los 76ers vencen a los Clippers",
+   "entradilla": "Los 76ers derrotaron 119-117 a los Clippers el domingo 27 de diciembre en el Intuit Dome.",
+   "parrafos": [
+    "Por los 76ers, Tyrese Maxey fue el máximo anotador con 39 puntos y Joel Embiid capturó 10 rebotes.",
+    "El primer cuarto marcó la diferencia: los 76ers lo ganaron 34-30.",
+    "En los Clippers, Brook Lopez fue el máximo anotador con 21 puntos y 9 rebotes y Aaron Gordon repartió 7 asistencias.",
+    "Los 76ers quedan con récord de 21-11; los Clippers, con 6-25."
+   ],
+   "marcador": {
+    "visita": "76ers",
+    "vc": 119,
+    "local": "Clippers",
+    "lc": 117
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "76ers",
+      34,
+      27,
+      28,
+      30,
+      119
+     ],
+     [
+      "Clippers",
+      30,
+      28,
+      27,
+      32,
+      117
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910206",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T02:00Z",
+   "titulo": "Austin Reaves anota 40 y los Lakers vencen a los Grizzlies",
+   "entradilla": "Los Lakers derrotaron 110-98 a los Grizzlies el domingo 27 de diciembre en el crypto.com Arena.",
+   "parrafos": [
+    "Por los Lakers, Austin Reaves fue el máximo anotador con 40 puntos y Walker Kessler capturó 11 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Lakers lo ganaron 36-16.",
+    "En los Grizzlies, Cedric Coward fue el máximo anotador con 16 puntos, Zach Edey capturó 11 rebotes y Cam Spencer repartió 4 asistencias.",
+    "Los Lakers quedan con récord de 24-8; los Grizzlies, con 22-12."
+   ],
+   "marcador": {
+    "visita": "Grizzlies",
+    "vc": 98,
+    "local": "Lakers",
+    "lc": 110
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Grizzlies",
+      30,
+      27,
+      16,
+      25,
+      98
+     ],
+     [
+      "Lakers",
+      25,
+      24,
+      36,
+      25,
+      110
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910204",
    "tipo": "cronica",
@@ -3873,10 +3962,10 @@ window.DATOS = {
    "fecha": "2026-12-28T02:00Z",
    "local": "Clippers",
    "visita": "76ers",
-   "lc": 106,
-   "vc": 112,
-   "vivo": true,
-   "estado": "2:47 - 4th"
+   "lc": 117,
+   "vc": 119,
+   "estado": "Final",
+   "cid": "c-nba-401910205"
   },
   {
    "deporte": "baloncesto",
@@ -3884,10 +3973,10 @@ window.DATOS = {
    "fecha": "2026-12-28T02:00Z",
    "local": "Lakers",
    "visita": "Grizzlies",
-   "lc": 97,
-   "vc": 85,
-   "vivo": true,
-   "estado": "5:37 - 4th"
+   "lc": 110,
+   "vc": 98,
+   "estado": "Final",
+   "cid": "c-nba-401910206"
   },
   {
    "deporte": "baloncesto",
@@ -4358,10 +4447,10 @@ window.DATOS = {
       ],
       [
        "Philadelphia 76ers",
-       20,
+       21,
        11,
-       ".645",
-       "3"
+       ".656",
+       "2.5"
       ],
       [
        "Miami Heat",
@@ -4468,10 +4557,10 @@ window.DATOS = {
       ],
       [
        "Los Angeles Lakers",
-       23,
+       24,
        8,
-       ".742",
-       "3.5"
+       ".750",
+       "3"
       ],
       [
        "Houston Rockets",
@@ -4483,9 +4572,9 @@ window.DATOS = {
       [
        "Memphis Grizzlies",
        22,
-       11,
-       ".667",
-       "5.5"
+       12,
+       ".647",
+       "6"
       ],
       [
        "Minnesota Timberwolves",
@@ -4553,9 +4642,9 @@ window.DATOS = {
       [
        "LA Clippers",
        6,
-       24,
-       ".200",
-       "20"
+       25,
+       ".194",
+       "20.5"
       ],
       [
        "Sacramento Kings",

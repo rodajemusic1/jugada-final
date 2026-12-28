@@ -1,16 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-27T23:44:29.323Z",
+ "actualizado": "2026-12-28T01:26:02.997Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "Canó y Mateo conducen a las Estrellas sobre las Águilas",
+   "resumen": "Ambos jugadores sacaron la bola del parque en el inicio del Round Robin de Lidom",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261227/cano-mateo-conducen-estrellas-sobre-aguilas_935216.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T01:13:48.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b31b7798aac3.jpeg",
+   "calor": 9.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tras el dardo de Lula, Vinícius compartió un álbum con su exigente entrenamiento: el video viral del “picadito” en la playa",
+   "resumen": "La estrella del Real Madrid mantiene su puesta a punto y también se permite compartir momentos distendidos lejos de la competencia oficial",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/tras-el-dardo-de-lula-vinicius-compartio-un-album-con-su-exigente-entrenamiento-el-video-viral-del-picadito-en-la-playa/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T00:09:48.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QKEKRPWDCVAPPLBS7YGJ3E4NSA.png?auth=f477562bd461086cdff34fa3d0dcc816478be91cc728df81d31ff5399a021b5a&smart=true&width=1920&height=1080",
+   "calor": 6.9
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Milagro de Mara y sus Thunder",
    "resumen": "Los Thunder hicieron descansar a varios de sus jugadores principales menos a Aday Mara, uno de los que lideró el asalto a los Rockets en Houston. Mucho mérito.",
    "enlace": "https://as.com/baloncesto/nba/milagro-de-mara-y-sus-thunder-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-27T23:37:02.000Z",
+   "fecha": "2026-12-27T23:55:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDF5DJQQ45O45B46W4NA44K3ZQ.jpg?auth=b50f9cde7944c44090688c1bd72ed3611e82d53a9d4a0d1f5855266b0481a102",
-   "calor": 7.4
+   "calor": 10.7,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:08:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 7.2
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -30,8 +51,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KUPPCONTDFP2NEGJVTRGSFIF7I.jpg?auth=dd085b9a2142e5e721b1da2caa270d3aa9924467870f20b81d8f2794fe8162c0",
-   "calor": 19.1,
-   "medios": 4
+   "calor": 14.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFQXCP3QGZNYVJA7HAYB7SKSLY.jpg?auth=2eefac18b7fe093561c1dad74a80deb755511f73356187baa08bfa5bd04d5606",
-   "calor": 7.1
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAV66M5EVNOVFILDGL4KXS5ICY.jpg?auth=6078acb948ab6345f5eb7f6bce1363222658b4dc446e7c4e21ffcc952876e5a4",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -61,18 +82,19 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:46:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/HO33WWXIOVBDDJKOSWE64MZXMI.png?auth=f796bca57042fd9908d33799e78f9d13d9b556d45c990bce61d28359637e6252&smart=true&width=2752&height=1536",
-   "calor": 7
+   "calor": 10.2,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
    "titulo": "El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça",
-   "resumen": "El Real Madrid se impuso en el Palau 89 a 107 y provocó una gran pitada y pañolada por parte de la afición blaugrana.",
+   "resumen": "El Real Madrid se impuso en el Palau 89 a 107 y provocó una gran pitada y pañolada por parte de la afición azulgrana.",
    "enlace": "https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-27T22:45:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
-   "calor": 19,
-   "medios": 4
+   "calor": 14.2,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -82,7 +104,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T22:28:04.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a06c2a39a8.r_d.1203-798-0.jpeg",
-   "calor": 8.9
+   "calor": 8
   },
   {
    "deporte": "boxeo",
@@ -92,27 +114,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se terminó temporada para Irving, de Bucs: fuentes",
-   "resumen": "No se espera que el corredor de los Buccaneers, Bucky Irving, vuelva a jugar esta temporada, según informaron fuentes de la liga a ESPN.",
-   "enlace": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17680449/buccaneers-bucky-irving-no-volvera-jugar-esta-temporada",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T22:17:45.000Z",
-   "imagen": null,
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pumas anuncia la llegada de refuerzo",
-   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T22:17:45.000Z",
-   "imagen": null,
-   "calor": 5.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -122,7 +124,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:15:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 9.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -132,18 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal deja puntos en su visita al Crystal Palace",
-   "resumen": "El líder se adelantó con gol de Havertz y los locales son penúltimos con el empate de Axel Disasi.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401878735/arsenal-crystal-palace",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T22:06:17.000Z",
-   "imagen": null,
-   "calor": 9.2,
-   "medios": 2
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -153,28 +145,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:45:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CWO2TMEBTJH2FNR5MEWVTO4MBI.png?auth=cb0ff38a3013a60b3f52eb793fc3ca8979d159dfcf170547a6fa74e3ad18de66&smart=true&width=2752&height=1536",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tigres alista segunda oferta por Miguel Merentiel",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T21:25:17.000Z",
-   "imagen": null,
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fichajes: Real Madrid quiere a Haaland u Olise si Vinícius se va",
-   "resumen": "Repasamos las últimas noticias y rumores de transferencias de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17680069/real-madrid-fichajes-haaland-olise-salida-vinicius",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T21:25:12.000Z",
-   "imagen": null,
-   "calor": 16.8,
-   "medios": 4
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -184,7 +155,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:15:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BBEXOWQOFRBX3BZKXGZYBAOCC4.jpg?auth=046bb7e94b8b87b272e7cbd21198009cc7df3c7c57c0cf79fa565f2feccb2ed3&smart=true&width=1920&height=1080",
-   "calor": 10.3,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -195,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:12:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEVNK546UZB67H2SJYACSLXUME.jpg?auth=f73a119b8a7b642a9b9bc4135222125e0c1948425bb35621c18bc1393a49cfe0",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -205,7 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:11:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVZVWYTLFJHP3L4YDEXS4WTATU.jpeg?auth=47cde572f6b36b80b510f6958cb1919814bab878d449cd367842ef78cf701463",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -215,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -225,8 +196,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:07:55.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 18.2,
-   "medios": 4
+   "calor": 13.3,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -236,8 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:03:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 10.2,
-   "medios": 2
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -247,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:36:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW5DZWZM6VMYXOKCHLWQJCW42Q.jpg?auth=7df3f5a4bc298e96f7d7d610c4f6b56c7a1113b3096c1278166f35c290a814f1",
-   "calor": 5.9
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -257,7 +227,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:33:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 5.9
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -267,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:29:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2GBB5YKSXZOPHLR5FMMFZ3J3ZY.jpg?auth=68114870077444f99c0318c41be3a1b49be214bccfb0bda5d7a43e1600920a53",
-   "calor": 5.9
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -277,7 +247,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T20:26:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3171d7e93d3.r_d.365-258-0.jpeg",
-   "calor": 9.8,
+   "calor": 9,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Aday Mara es titular y los Thunder cogen ritmo",
+   "resumen": "Los Oklahoma City Thunder del español Aday Mara , autor de trece puntos y tres tapones, ganaron este domingo por 119-102 en la pista de los Houston Rockets , en una de las victorias más convincentes…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/27/nba-aday-mara-es-titular-y-los-thunder-cogen-ritmo/3759652",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T20:23:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/28/nba-aday-mara-es-titular-y-los-thunder-cogen-ritmo-2a02abd5-focus-min0.17-0.2-400-300.jpg",
+   "calor": 9,
    "medios": 2
   },
   {
@@ -288,7 +269,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:12:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L7MV7U4KKFJ37B65QLZ3R36FRA.jpg?auth=dad7e98804c5c7c740132aa0bcf73f79dd12d16fbe4c86aa26a8c19f948766f2",
-   "calor": 5.7
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -298,7 +279,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:11:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3FVUB74QMFFNHBRTSG5W3DPSYA.jpeg?auth=a7a8fb7de96230bca37c06c454b002eeb9884f99e61951be5b6a36e04e8e283c",
-   "calor": 5.7
+   "calor": 4.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El arquero de Portugal contó detalles del conflicto que derivó en el retiro de Cristiano Ronaldo de la selección: “La energía no era buena”",
+   "resumen": "Diogo Costa explicó que los jugadores notaron la tensión entre CR7 y el entrenador Jorge Jesus, una situación que luego derivó en la salida del delantero luso",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-arquero-de-portugal-conto-detalles-del-conflicto-que-derivo-en-el-retiro-de-cristiano-ronaldo-de-la-seleccion-la-energia-no-era-buena/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T20:07:04.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/VJNTIXPON5CFXJSNQ5OQEYEP3I.JPG?auth=10ede2ac33c5ae2962d44254e92a37f147794c81861cb564af4d4bef67aaf3af&smart=true&width=2769&height=1558",
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -308,7 +299,50 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 5.6
+   "calor": 4.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así disfrutan Mbappé y Vinicius de sus vacaciones navideñas",
+   "resumen": "Los dos jugadores del Real Madrid aprovechan sus vacaciones navideñas para desconectar. Mbappé disfruta de las aguas cristalinas de las Maldivas, mientras Vinicius combina playa, diversión y…",
+   "enlace": "https://as.com/futbol/fotorrelato/asi-disfrutan-mbappe-y-vinicius-de-sus-vacaciones-navidenas-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T19:49:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NOBXX7DTMZAERKY25RGKEGQ3LM.png?auth=bf23a488ff83f90dbe0cfd6c7285357cede22da0dbab59878b82aa2a78f69352",
+   "calor": 8.7,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Liga Endesa: El Real Madrid agranda la herida del Barça en los clásico",
+   "resumen": "El Real Madrid volvió a imponer su autoridad ante el Barça ( 89-107 ) para prolongar su hegemonía en el clásico del baloncesto español , con un triunfo en el Palau Blaugrana que le permitió mantener…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/27/liga-endesa-el-real-madrid-agranda-la-herida-del-barca-en-los-clasico/3759631",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-27T19:46:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/11/21/euroliga-olympiacos-derrota-al-real-madrid-de-andres-feliz-f28cb9bf-focus-0.28-0.52-400-300.jpg",
+   "calor": 12.7,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Getafe aprieta en el mercado de invierno",
+   "resumen": "Las prioridades del club, fichar gente para las bandas y el centro del campo cuanto antes.",
+   "enlace": "https://as.com/futbol/primera/el-getafe-aprieta-en-el-mercado-de-invierno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T19:32:52.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MH2E3WAJ4XSOL2V77YC4OO4NDM.jpg?auth=275a05ff060fee67b93ce4fa03931a6ffd6281f865b4fb2869f12f61d972f108",
+   "calor": 4.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Manchester United de Mauricio Pochettino le ganó 2-0 al Nottingham Forest y salió de la zona de descenso en la Premier League",
+   "resumen": "Los Diablos Rojos consiguieron un triunfo fundamental para escapar de la zona baja",
+   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-manchester-united-de-mauricio-pochettino-le-gano-2-0-al-nottingham-forest-y-salio-de-la-zona-de-descenso-en-la-premier-league/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-27T19:24:16.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WSQFLI6GBFG7BLJRFZ53RLFKVI.JPG?auth=4301c664fc34da4500a8e16de992c73148027950c919fc03cf792cbcca2eadaa&smart=true&width=1594&height=897",
+   "calor": 12.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -318,17 +352,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T19:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/06/knicks-ponen-frente-al-abismo-a-los-spurs-de-wembanyama-1c2bedd4-focus-min0.03-0.55-400-300.jpg",
-   "calor": 5.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Kuric resucita al Andorra",
-   "resumen": "Un duelo vital para la permanencia en la ACB va a parar a las manos de MoraBanc Andorra, que se deshizo en su cancha de Ilerna Leida. Kuric, clave.",
-   "enlace": "https://as.com/baloncesto/acb/kuric-resucita-al-andorra-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T18:43:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EYW65MYXCNN3ZGAVKZ227EFWJQ.jpg?auth=2bf1198bfb673c30b6288f19bf985f16dcb7384a64401fd8ee53d5eebcf3fa2e",
-   "calor": 5
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -338,17 +362,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 6.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Este Zaragoza apunta alto",
-   "resumen": "Casademont Zaragoza se acerca al objetivo de la Copa del Rey después de ganar a domicilio en la pista de Recoletas San Pablo Burgos. Ejim, efectivo nada más aterrizar.",
-   "enlace": "https://as.com/baloncesto/acb/este-zaragoza-apunta-alto-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T17:58:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UWUVBDUMXFOIBLHCTOH3UMODDE.jpg?auth=26090cdf5408463b02997df2570b211fcaac8fc2c268ef4c8d07beaa3395d4cd",
-   "calor": 4.6
+   "calor": 5.9
   },
   {
    "deporte": "beisbol",
@@ -358,7 +372,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T15:01:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-edward-olivares-reforzara-al-licey-en-el-round-robin-b642e564-focus-0.44-0.45-400-300.jpg",
-   "calor": 9.1,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -369,7 +383,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T14:34:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
-   "calor": 6.9,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -411,8 +425,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T00:04:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b3041c88dd4a.r_d.108-436-0.jpeg",
-   "calor": 11.5,
-   "medios": 3
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -465,17 +479,6 @@ window.DATOS = {
    "fecha": "2026-12-25T19:23:36.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/22/6ada660f761ed.r_d.617-380-0.jpeg",
    "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Estrellas definen su rotación y Oscar de la Cruz abrirá ante Águilas",
-   "resumen": "El derecho Oscar de la Cruz será el lanzador abridor de las Estrellas el domingo (5:00 p.m.), en el primer juego del Round Robin , frente a las Águilas Cibaeñas , en el Estadio Tetelo Vargas. Las…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas/3758703",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-25T17:58:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/25/estrellas-definen-su-rotacion-y-oscar-de-la-cruz-abrira-ante-aguilas-69793a51-focus-min0.14-0.64-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -541,6 +544,297 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910196",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "titulo": "Donovan Mitchell anota 34 y los Cavaliers vencen a los Wizards",
+   "entradilla": "Los Cavaliers derrotaron 123-104 a los Wizards el domingo 27 de diciembre en el Rocket Arena.",
+   "parrafos": [
+    "Por los Cavaliers, Donovan Mitchell fue el máximo anotador con 34 puntos, Jarrett Allen capturó 10 rebotes y James Harden repartió 7 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Cavaliers lo ganaron 39-20.",
+    "En los Wizards, Trae Young fue el máximo anotador con 24 puntos y Anthony Davis capturó 10 rebotes.",
+    "Los Cavaliers quedan con récord de 15-17; los Wizards, con 12-21."
+   ],
+   "marcador": {
+    "visita": "Wizards",
+    "vc": 104,
+    "local": "Cavaliers",
+    "lc": 123
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Wizards",
+      29,
+      23,
+      20,
+      32,
+      104
+     ],
+     [
+      "Cavaliers",
+      30,
+      23,
+      39,
+      31,
+      123
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910199",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "titulo": "Los Magic arrollan 113-92 a los Bucks",
+   "entradilla": "Los Magic derrotaron 113-92 a los Bucks el domingo 27 de diciembre en el Kia Center.",
+   "parrafos": [
+    "Por los Magic, Kevin Porter Jr. fue el máximo anotador con 27 puntos y 8 rebotes y Wendell Carter Jr. repartió 6 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Magic lo ganaron 34-19.",
+    "En los Bucks, Kel'el Ware fue el máximo anotador con 16 puntos y 11 rebotes y Kasparas Jakucionis repartió 6 asistencias.",
+    "Los Magic quedan con récord de 17-14; los Bucks, con 5-28."
+   ],
+   "marcador": {
+    "visita": "Bucks",
+    "vc": 92,
+    "local": "Magic",
+    "lc": 113
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Bucks",
+      24,
+      23,
+      19,
+      26,
+      92
+     ],
+     [
+      "Magic",
+      31,
+      23,
+      34,
+      25,
+      113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-lidom-876321",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-27T21:00:00Z",
+   "titulo": "Las Estrellas Orientales remontan y vencen 5-1 a las Águilas Cibaeñas",
+   "entradilla": "Las Estrellas Orientales derrotaron 5-1 a las Águilas Cibaeñas el domingo 27 de diciembre en el Estadio Tetelo Vargas.",
+   "parrafos": [
+    "Robinson Canó se fue de 3-2 con un jonrón y una impulsada. También destacaron Jorge Mateo (3-1, un jonrón, dos impulsadas) y Leo Bernal (4-2, una impulsada). Las Estrellas Orientales conectaron nueve imparables por 3 de las Águilas Cibaeñas.",
+    "Tras ir abajo en el marcador, el racimo decisivo llegó en la tercera entrada, cuando las Estrellas Orientales fabricaron tres carreras.",
+    "Felipe De La Cruz se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. La derrota fue para Luis Pena (tres entradas, cinco carreras limpias).",
+    "Por las Águilas Cibaeñas, Ezequiel Duran se fue de 3-1 con un doble y una impulsada.",
+    "Con este resultado, las Estrellas Orientales quedan con récord de 30-20, mientras que las Águilas Cibaeñas caen a 24-26."
+   ],
+   "marcador": {
+    "visita": "Águilas Cibaeñas",
+    "vc": 1,
+    "local": "Estrellas Orientales",
+    "lc": 5
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Águilas Cibaeñas",
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0
+     ],
+     [
+      "Estrellas Orientales",
+      0,
+      1,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      "X",
+      5,
+      9,
+      0
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-876312",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-27T21:00:00Z",
+   "titulo": "Los Leones del Escogido derrotan 7-4 a los Tigres del Licey",
+   "entradilla": "Los Leones del Escogido derrotaron 7-4 a los Tigres del Licey el domingo 27 de diciembre en el Estadio Quisqueya Juan Marichal, en un juego que necesitó diez entradas.",
+   "parrafos": [
+    "Marco Hernández se fue de 5-2 con un doble y dos impulsadas. También destacaron Erik González (5-2, un doble, una impulsada) y Victor Robles (5-2, una impulsada). Los Leones del Escogido conectaron doce imparables por 6 de los Tigres del Licey.",
+    "El racimo decisivo llegó en la décima entrada, cuando los Leones del Escogido fabricaron cuatro carreras.",
+    "Robinson Martínez se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Brian McKenna se apuntó el salvamento. La derrota fue para Carlos Vargas (un tercio, dos carreras limpias).",
+    "Por los Tigres del Licey, Estevan Florial se fue de 3-1 con un jonrón y una impulsada.",
+    "Con este resultado, los Leones del Escogido quedan con récord de 27-23, mientras que los Tigres del Licey caen a 27-23."
+   ],
+   "marcador": {
+    "visita": "Leones del Escogido",
+    "vc": 7,
+    "local": "Tigres del Licey",
+    "lc": 4
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Leones del Escogido",
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      7,
+      12,
+      2
+     ],
+     [
+      "Tigres del Licey",
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      4,
+      6,
+      0
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "r-lidom-2026-12-27",
+   "tipo": "cronica",
+   "resumen": true,
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-27T21:00:00.000Z",
+   "titulo": "Resumen LIDOM: triunfos de Estrellas y Leones el domingo 27",
+   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
+   "parrafos": [
+    "La LIDOM tuvo 2 juegos el domingo 27 de diciembre. Estos fueron los resultados: Águilas Cibaeñas 1, Estrellas Orientales 5; Leones del Escogido 7, Tigres del Licey 4.",
+    "Las Estrellas Orientales remontan y vencen 5-1 a las Águilas Cibaeñas. Robinson Canó se fue de 3-2 con un jonrón y una impulsada. También destacaron Jorge Mateo (3-1, un jonrón, dos impulsadas) y Leo Bernal (4-2, una impulsada). Las Estrellas Orientales conectaron nueve imparables por 3 de las Águilas Cibaeñas.",
+    "Los Leones del Escogido derrotan 7-4 a los Tigres del Licey. Marco Hernández se fue de 5-2 con un doble y dos impulsadas. También destacaron Erik González (5-2, un doble, una impulsada) y Victor Robles (5-2, una impulsada). Los Leones del Escogido conectaron doce imparables por 6 de los Tigres del Licey.",
+    "Así va la tabla: Estrellas Orientales (30-20) tiene el primer lugar. Les siguen Leones del Escogido (27-23, a 3.0 juegos), Tigres del Licey (27-23, a 3.0 juegos), Águilas Cibaeñas (24-26, a 6.0 juegos), Gigantes del Cibao (22-28, a 8.0 juegos), Toros del Este (20-30, a 10.0 juegos).",
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09."
+   ],
+   "tabla": {
+    "cabeceras": [
+     "Visitante",
+     "C",
+     "Local",
+     "C"
+    ],
+    "filas": [
+     [
+      "Águilas Cibaeñas",
+      1,
+      "Estrellas Orientales",
+      5
+     ],
+     [
+      "Leones del Escogido",
+      7,
+      "Tigres del Licey",
+      4
+     ]
+    ]
+   },
+   "cids": [
+    "c-lidom-876321",
+    "c-lidom-876312"
+   ],
+   "datos": "MLB Stats API"
+  },
   {
    "id": "c-nba-401910195",
    "tipo": "cronica",
@@ -3267,209 +3561,97 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910156",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T01:00Z",
-   "titulo": "Jayson Tatum anota 35 y los Celtics vencen a los Pistons",
-   "entradilla": "Los Celtics derrotaron 118-115 a los Pistons el domingo 20 de diciembre en el TD Garden.",
-   "parrafos": [
-    "Por los Celtics, Jayson Tatum fue el máximo anotador con 35 puntos, Mitchell Robinson capturó 11 rebotes y Derrick White repartió 7 asistencias.",
-    "El segundo cuarto marcó la diferencia: los Celtics lo ganaron 32-26. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
-    "En los Pistons, Daniss Jenkins fue el máximo anotador con 23 puntos, John Collins capturó 10 rebotes y Ausar Thompson repartió 7 asistencias.",
-    "Los Celtics quedan con récord de 21-8; los Pistons, con 16-12."
-   ],
-   "marcador": {
-    "visita": "Pistons",
-    "vc": 115,
-    "local": "Celtics",
-    "lc": 118
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Pistons",
-      37,
-      26,
-      29,
-      23,
-      115
-     ],
-     [
-      "Celtics",
-      33,
-      32,
-      26,
-      27,
-      118
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910157",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T01:00Z",
-   "titulo": "Stephen Curry anota 31 y los Warriors vencen a los Bucks",
-   "entradilla": "Los Warriors derrotaron 116-101 a los Bucks el domingo 20 de diciembre en el Fiserv Forum.",
-   "parrafos": [
-    "Por los Warriors, Stephen Curry fue el máximo anotador con 31 puntos y Charles Bassey capturó 13 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Warriors lo ganaron 36-22.",
-    "En los Bucks, Gary Trent Jr. fue el máximo anotador con 26 puntos, Ryan Rollins capturó 7 rebotes y Ousmane Dieng repartió 7 asistencias.",
-    "Los Warriors quedan con récord de 15-13; los Bucks, con 5-25."
-   ],
-   "marcador": {
-    "visita": "Warriors",
-    "vc": 116,
-    "local": "Bucks",
-    "lc": 101
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Warriors",
-      21,
-      26,
-      36,
-      33,
-      116
-     ],
-     [
-      "Bucks",
-      25,
-      28,
-      22,
-      26,
-      101
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910154",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T00:00Z",
-   "titulo": "Shai Gilgeous-Alexander anota 34 y los Thunder vencen a los Hawks",
-   "entradilla": "Los Thunder derrotaron 120-110 a los Hawks el domingo 20 de diciembre en el State Farm Arena.",
-   "parrafos": [
-    "Por los Thunder, Shai Gilgeous-Alexander fue el máximo anotador con 34 puntos y Isaiah Hartenstein capturó 16 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Thunder lo ganaron 37-31.",
-    "En los Hawks, Onyeka Okongwu fue el máximo anotador con 28 puntos y 10 rebotes y Kingston Flemings repartió 8 asistencias.",
-    "Los Thunder quedan con récord de 15-13; los Hawks, con 17-11."
-   ],
-   "marcador": {
-    "visita": "Thunder",
-    "vc": 120,
-    "local": "Hawks",
-    "lc": 110
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Thunder",
-      29,
-      25,
-      37,
-      29,
-      120
-     ],
-     [
-      "Hawks",
-      24,
-      28,
-      31,
-      27,
-      110
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910155",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-21T00:00Z",
-   "titulo": "Los Spurs vencen 109-96 a los Pelicans",
-   "entradilla": "Los Spurs derrotaron 109-96 a los Pelicans el domingo 20 de diciembre en el Smoothie King Center.",
-   "parrafos": [
-    "Por los Spurs, Victor Wembanyama fue el máximo anotador con 27 puntos y 12 rebotes y Stephon Castle repartió 9 asistencias.",
-    "El tercer cuarto marcó la diferencia: los Spurs lo ganaron 30-18.",
-    "En los Pelicans, Zion Williamson fue el máximo anotador con 17 puntos, Michael Porter Jr. capturó 11 rebotes y Jalen Green repartió 5 asistencias.",
-    "Los Spurs quedan con récord de 24-6; los Pelicans, con 8-22."
-   ],
-   "marcador": {
-    "visita": "Spurs",
-    "vc": 109,
-    "local": "Pelicans",
-    "lc": 96
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Spurs",
-      28,
-      25,
-      30,
-      26,
-      109
-     ],
-     [
-      "Pelicans",
-      28,
-      19,
-      18,
-      31,
-      96
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Heat",
+   "visita": "Hornets",
+   "lc": 115,
+   "vc": 124,
+   "vivo": true,
+   "estado": "1:05 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Knicks",
+   "visita": "Nets",
+   "lc": 111,
+   "vc": 95,
+   "vivo": true,
+   "estado": "3:57 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Kings",
+   "visita": "Jazz",
+   "lc": 117,
+   "vc": 118,
+   "vivo": true,
+   "estado": "2.6 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T00:00Z",
+   "local": "Pistons",
+   "visita": "Trail Blazers",
+   "lc": 65,
+   "vc": 40,
+   "vivo": true,
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T00:00Z",
+   "local": "Spurs",
+   "visita": "Hawks",
+   "lc": 84,
+   "vc": 52,
+   "vivo": true,
+   "estado": "8:07 - 3rd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-28T01:00Z",
+   "local": "Nuggets",
+   "visita": "Pacers",
+   "lc": 28,
+   "vc": 13,
+   "vivo": true,
+   "estado": "4:19 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Cavaliers",
+   "visita": "Wizards",
+   "lc": 123,
+   "vc": 104,
+   "estado": "Final",
+   "cid": "c-nba-401910196"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-27T23:00Z",
+   "local": "Magic",
+   "visita": "Bucks",
+   "lc": 113,
+   "vc": 92,
+   "estado": "Final",
+   "cid": "c-nba-401910199"
+  },
   {
    "deporte": "beisbol",
    "liga": "LIDOM",
@@ -3478,8 +3660,8 @@ window.DATOS = {
    "visita": "Águilas Cibaeñas",
    "lc": 5,
    "vc": 1,
-   "vivo": true,
-   "estado": "Mitad 7ª"
+   "estado": "Final",
+   "cid": "c-lidom-876321"
   },
   {
    "deporte": "beisbol",
@@ -3487,65 +3669,10 @@ window.DATOS = {
    "fecha": "2026-12-27T21:00:00Z",
    "local": "Tigres del Licey",
    "visita": "Leones del Escogido",
-   "lc": 2,
-   "vc": 3,
-   "vivo": true,
-   "estado": "Baja 8ª"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Cavaliers",
-   "visita": "Wizards",
-   "lc": 35,
-   "vc": 37,
-   "vivo": true,
-   "estado": "8:59 - 2nd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Heat",
-   "visita": "Hornets",
-   "lc": 49,
-   "vc": 35,
-   "vivo": true,
-   "estado": "9:04 - 2nd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Knicks",
-   "visita": "Nets",
-   "lc": 36,
-   "vc": 40,
-   "vivo": true,
-   "estado": "10:27 - 2nd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Magic",
-   "visita": "Bucks",
-   "lc": 33,
-   "vc": 31,
-   "vivo": true,
-   "estado": "9:10 - 2nd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-27T23:00Z",
-   "local": "Kings",
-   "visita": "Jazz",
-   "lc": 30,
-   "vc": 46,
-   "vivo": true,
-   "estado": "9:43 - 2nd"
+   "lc": 4,
+   "vc": 7,
+   "estado": "Final",
+   "cid": "c-lidom-876312"
   },
   {
    "deporte": "baloncesto",
@@ -3645,36 +3772,6 @@ window.DATOS = {
    "vc": 113,
    "estado": "Final",
    "cid": "c-nba-401910187"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-28T00:00Z",
-   "local": "Pistons",
-   "visita": "Trail Blazers",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-28T00:00Z",
-   "local": "Spurs",
-   "visita": "Hawks",
-   "lc": null,
-   "vc": null,
-   "estado": "8:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-28T01:00Z",
-   "local": "Nuggets",
-   "visita": "Pacers",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -4025,10 +4122,10 @@ window.DATOS = {
       ],
       [
        "Cleveland Cavaliers",
-       14,
+       15,
        17,
-       ".452",
-       "9"
+       ".469",
+       "8.5"
       ],
       [
        "Indiana Pacers",
@@ -4068,9 +4165,9 @@ window.DATOS = {
       [
        "Washington Wizards",
        12,
-       20,
-       ".375",
-       "11.5"
+       21,
+       ".364",
+       "12"
       ],
       [
        "Milwaukee Bucks",

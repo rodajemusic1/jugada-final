@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T05:24:25.662Z",
+ "actualizado": "2026-12-28T07:42:44.455Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Desgracias y sustos en la Bahía",
+   "resumen": "Problema de rodilla para Stephen Curry. Mala noticia tras la victoria de los Warriors contra unos Wolves en ruta descendente y que perdieron por lesión a Kuminga.",
+   "enlace": "https://as.com/baloncesto/nba/desgracias-y-sustos-en-la-bahia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T07:24:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El crack del Barça que se viene y al que todos sacan una cabeza: vean esta acción y entenderán",
+   "resumen": "Hugo Galdeano se ha acreditado el ‘8′ del FC Barcelona por méritos propios y lo está demostrando en LaLiga FC Futures de Gran Canaria.",
+   "enlace": "https://as.com/futbol/videos/el-crack-del-barca-que-se-viene-y-al-que-todos-sacan-una-cabeza-vean-esta-accion-y-entenderan-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T07:09:09.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261228/1253492_063024_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Antetokounmpo, tenemos un problema",
+   "resumen": "Los Heat vuelven a perder de forma calamitosa: una ventaja de 22 puntos se acabó convirtiendo en una desventaja de 19 contra unos Hornets en estado de gracia.",
+   "enlace": "https://as.com/baloncesto/nba/antetokounmpo-tenemos-un-problema-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T06:21:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6CCDNMWVMZZJ34BSHN56MMBE.jpg?auth=b4adc084e1905cdcff3a4de9e79f89708193ebe90961e5d485614c5694671ab7",
+   "calor": 6.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La noche del ‘flu game’ de Austin Reaves",
+   "resumen": "Otra vez sin Luka Doncic, los Lakers responden tras dos derrotas muy feas y después de una primera parte complicada y arrasan a los Grizzlies en el tercer cuarto.",
+   "enlace": "https://as.com/baloncesto/nba/la-noche-del-flu-game-de-austin-reaves-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T05:25:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/62CHFMMEGNJSHKSQ5Q54AIZNW4.jpg?auth=2a832f054e98fd28736197c66b973d3ffe7513e31a6eacd65c5e22688cfe0878",
+   "calor": 6.4
+  },
   {
    "deporte": "futbol",
    "titulo": "De Messi a niña de 13 años: nombres que impresionaron",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:54:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/04/6ac28d633150e.r_d.61-117-0.jpeg",
-   "calor": 5.8
+   "calor": 4.6
   },
   {
    "deporte": "beisbol",
@@ -20,7 +60,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:26:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.5
+   "calor": 6.4
   },
   {
    "deporte": "beisbol",
@@ -30,7 +70,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:21:06.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b8c013c80.r_d.632-365-0.jpeg",
-   "calor": 11.5,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -41,7 +81,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:13:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b7798aac3.r_d.138-328-0.jpeg",
-   "calor": 11.4,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -52,7 +92,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb-bc459f43-focus-0.28-0.42-400-300.jpg",
-   "calor": 5.3
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -62,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T00:09:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QKEKRPWDCVAPPLBS7YGJ3E4NSA.png?auth=f477562bd461086cdff34fa3d0dcc816478be91cc728df81d31ff5399a021b5a&smart=true&width=1920&height=1080",
-   "calor": 4.9
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -72,7 +112,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-erik-gonzalez-quiere-decir-adios-al-juego-de-pelota-como-ss-6e0f9fdf-focus-0.01-0.58-400-300.jpg",
-   "calor": 6.8
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -82,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:55:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDF5DJQQ45O45B46W4NA44K3ZQ.jpg?auth=b50f9cde7944c44090688c1bd72ed3611e82d53a9d4a0d1f5855266b0481a102",
-   "calor": 8.8,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -93,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:08:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 4.4
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -103,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KUPPCONTDFP2NEGJVTRGSFIF7I.jpg?auth=dd085b9a2142e5e721b1da2caa270d3aa9924467870f20b81d8f2794fe8162c0",
-   "calor": 12.3,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -114,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFQXCP3QGZNYVJA7HAYB7SKSLY.jpg?auth=2eefac18b7fe093561c1dad74a80deb755511f73356187baa08bfa5bd04d5606",
-   "calor": 4.3
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -124,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAV66M5EVNOVFILDGL4KXS5ICY.jpg?auth=6078acb948ab6345f5eb7f6bce1363222658b4dc446e7c4e21ffcc952876e5a4",
-   "calor": 4.2
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -134,7 +174,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:46:58.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/HO33WWXIOVBDDJKOSWE64MZXMI.png?auth=f796bca57042fd9908d33799e78f9d13d9b556d45c990bce61d28359637e6252&smart=true&width=2752&height=1536",
-   "calor": 8.2,
+   "calor": 7,
    "medios": 2
   },
   {
@@ -145,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:45:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
-   "calor": 12.2,
+   "calor": 11,
    "medios": 3
   },
   {
@@ -156,7 +196,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T22:28:04.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a06c2a39a8.r_d.1203-798-0.jpeg",
-   "calor": 6
+   "calor": 4.9
   },
   {
    "deporte": "boxeo",
@@ -166,7 +206,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": 4
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -176,7 +216,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:15:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 7.9,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -187,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 3.9
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -197,7 +237,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-blinda-el-round-robin-con-estrictas-revisiones-contra-sustancias-db9a1805-focus-0-0-400-300.jpg",
-   "calor": 9.7,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -208,7 +248,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:50:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-robles-el-animo-estuvo-al-100-es-lo-que-necesitamos-5d27610f-focus-min0.02-0.34-400-300.jpg",
-   "calor": 5.7
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -218,7 +258,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:45:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CWO2TMEBTJH2FNR5MEWVTO4MBI.png?auth=cb0ff38a3013a60b3f52eb793fc3ca8979d159dfcf170547a6fa74e3ad18de66&smart=true&width=2752&height=1536",
-   "calor": 7.7,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -229,7 +269,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--escogido-hace-rally-de-cuatro-en-la-decima-y-vence-al-licey-43d09d2e-focus-0.05-0.51-400-300.jpg",
-   "calor": 9.5,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -240,7 +280,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T21:15:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BBEXOWQOFRBX3BZKXGZYBAOCC4.jpg?auth=046bb7e94b8b87b272e7cbd21198009cc7df3c7c57c0cf79fa565f2feccb2ed3&smart=true&width=1920&height=1080",
-   "calor": 7.4,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -251,7 +291,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:12:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEVNK546UZB67H2SJYACSLXUME.jpg?auth=f73a119b8a7b642a9b9bc4135222125e0c1948425bb35621c18bc1393a49cfe0",
-   "calor": 3.4
+   "calor": 2.2
   },
   {
    "deporte": "futbol",
@@ -261,7 +301,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:11:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVZVWYTLFJHP3L4YDEXS4WTATU.jpeg?auth=47cde572f6b36b80b510f6958cb1919814bab878d449cd367842ef78cf701463",
-   "calor": 3.4
+   "calor": 2.2
   },
   {
    "deporte": "futbol",
@@ -271,18 +311,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 3.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Crystal Palace vs Arsenal, jornada 17 de Premier League",
-   "resumen": "El Crystal Palace abandona la posición de colista frente al líder. Havertz abrió el marcador en el 71′ y, apenas diez minutos más tarde, Disasi igualó el marcador.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-crystal-palace-vs-arsenal-jornada-17-de-premier-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T21:07:55.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
-   "calor": 11.4,
-   "medios": 3
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -292,7 +321,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:07:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--estrellas-se-imponen-a-las-aguilas-cibaenas-en-el-rr-1e30b306-focus-min0.18-0.53-400-300.jpg",
-   "calor": 9.4,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -303,7 +332,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:03:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 3.3
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +342,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:36:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW5DZWZM6VMYXOKCHLWQJCW42Q.jpg?auth=7df3f5a4bc298e96f7d7d610c4f6b56c7a1113b3096c1278166f35c290a814f1",
-   "calor": 3.1
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -323,7 +352,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:33:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 3.1
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -333,7 +362,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:29:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2GBB5YKSXZOPHLR5FMMFZ3J3ZY.jpg?auth=68114870077444f99c0318c41be3a1b49be214bccfb0bda5d7a43e1600920a53",
-   "calor": 3
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -343,7 +372,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T20:26:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3171d7e93d3.r_d.365-258-0.jpeg",
-   "calor": 7,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -354,7 +383,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T20:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/nba-aday-mara-es-titular-y-los-thunder-cogen-ritmo-2a02abd5-focus-min0.17-0.2-400-300.jpg",
-   "calor": 7,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -365,7 +394,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:12:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L7MV7U4KKFJ37B65QLZ3R36FRA.jpg?auth=dad7e98804c5c7c740132aa0bcf73f79dd12d16fbe4c86aa26a8c19f948766f2",
-   "calor": 2.9
+   "calor": 1.7
   },
   {
    "deporte": "futbol",
@@ -375,7 +404,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T20:11:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3FVUB74QMFFNHBRTSG5W3DPSYA.jpeg?auth=a7a8fb7de96230bca37c06c454b002eeb9884f99e61951be5b6a36e04e8e283c",
-   "calor": 2.9
+   "calor": 1.7
   },
   {
    "deporte": "futbol",
@@ -385,17 +414,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T20:07:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VJNTIXPON5CFXJSNQ5OQEYEP3I.JPG?auth=10ede2ac33c5ae2962d44254e92a37f147794c81861cb564af4d4bef67aaf3af&smart=true&width=2769&height=1558",
-   "calor": 2.9
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Clásico de despachos",
-   "resumen": "Barça y Madrid, que se enfrentan en Navidad como manda la tradición, han renovado su ‘staff’ y han hecho una veintena de movimientos este curso.",
-   "enlace": "https://as.com/baloncesto/clasico-de-despachos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T19:54:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I2JBDMXK6VJDFAVOHVXOUXNVXQ.jpg?auth=5fae3c37591d0ddbe4467c2222228d1faa7272684c81e367653c0431a1d150fc",
-   "calor": 2.8
+   "calor": 1.7
   },
   {
    "deporte": "futbol",
@@ -405,19 +424,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:49:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NOBXX7DTMZAERKY25RGKEGQ3LM.png?auth=bf23a488ff83f90dbe0cfd6c7285357cede22da0dbab59878b82aa2a78f69352",
-   "calor": 6.7,
+   "calor": 5.6,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Liga Endesa: El Real Madrid agranda la herida del Barça en los clásico",
-   "resumen": "El Real Madrid volvió a imponer su autoridad ante el Barça ( 89-107 ) para prolongar su hegemonía en el clásico del baloncesto español , con un triunfo en el Palau Blaugrana que le permitió mantener…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/27/liga-endesa-el-real-madrid-agranda-la-herida-del-barca-en-los-clasico/3759631",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T19:46:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/11/21/euroliga-olympiacos-derrota-al-real-madrid-de-andres-feliz-f28cb9bf-focus-0.28-0.52-400-300.jpg",
-   "calor": 10.7,
-   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -427,17 +435,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T19:32:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MH2E3WAJ4XSOL2V77YC4OO4NDM.jpg?auth=275a05ff060fee67b93ce4fa03931a6ffd6281f865b4fb2869f12f61d972f108",
-   "calor": 2.6
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Wembanyama será baja ante Atlanta por esguince en el tobillo",
-   "resumen": "El francés Victor Wembanyama , quien sufre un leve esguince en el tobillo izquierdo, se perderá el partido de la NBA que los San Antonio Spurs disputarán contra los Atlanta Hawks, anunció este domingo…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/27/nba-wembanyama-sera-baja-ante-atlanta-por-esguince-en-el-tobillo/3759623",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T19:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/06/06/knicks-ponen-frente-al-abismo-a-los-spurs-de-wembanyama-1c2bedd4-focus-min0.03-0.55-400-300.jpg",
-   "calor": 2.4
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -447,7 +445,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",

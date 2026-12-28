@@ -1,7 +1,92 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T19:56:15.381Z",
+ "actualizado": "2026-12-28T20:53:47.716Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Los Globe Soccer Awards 2026 en imágenes",
+   "resumen": "La entrega de premios de los Globe Soccer Awards en Dubái reconoce anualmente a los mejores del año del mundo del fútbol.",
+   "enlace": "https://as.com/futbol/fotorrelato/los-globe-soccer-awards-2026-en-imagenes-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T20:47:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PKEP3TDHIBHMRGUTHSNW6JDFPI.jpg?auth=795ad274fbf12b0c7f3e125b8e3bf2093a54adc1c1accd500b0c6bbfabc71efa",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Oporto - Nacional, en directo: Primeira Liga, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/oporto-nacional-en-directo-primeira-liga-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T20:29:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3H2PIMRSN5LNNEKC2JTYQ7XCSE.jpg?auth=e97f4fa87947fc4ffc45dd78ecf20e6f09bb1893c77ee9f8a9fab3738742b9ba",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
+   "resumen": "Sergio Rochet, guardameta de Uruguay que estuvo cerca de aterrizar en el fútbol argentino en 2022, se convertirá en refuerzo del elenco estadounidense",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T20:25:59.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
+   "resumen": "El Xeneize se quiere reforzar de cara a la Copa Libertadores y las conversaciones para apuntalar un sector clave de la cancha “están en marcha”",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/boca-juniors-avanzo-en-las-negociaciones-para-incorporar-a-un-jugador-del-futbol-frances-esta-cada-vez-mas-cerca/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T20:22:26.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/DCJC3P65D5BUTFKSXC5VWVNOWI.jpg?auth=269123e4a4a38509a027206ac9333fa2c45fd8ddc06c956c3616da49d01802b6&smart=true&width=3022&height=1700",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi se convirtió en propietario de un nuevo club en Europa: “¡Bienvenido, Leo!\"",
+   "resumen": "El astro argentino sumó el Nueva Elda Fútbol Sala a su red de clubes. Los detalles",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/messi-se-convirtio-en-propietario-de-un-nuevo-club-en-europa-bienvenido-leo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T20:20:00.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "“LeBron no está acostumbrado a un equipo más grande que él”",
+   "resumen": "La jornada más especial del año acabó siendo un poco descafeinada, aunque también demuestra el nivel de quienes aspiran a ganar la NBA.",
+   "enlace": "https://as.com/baloncesto/nba/lebron-no-esta-acostumbrado-a-un-equipo-mas-grande-que-el-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T20:07:50.000Z",
+   "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta",
+   "resumen": "Los gemelos Mateo lideraron la victoria de los blancos y Bagayoko volvió a ser clave en la eliminación del Barça. La Juve aguantó y el Betis resucitó.",
+   "enlace": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T20:06:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QOYBW5YWYVM6BPXXQO4OCR3V5E.jpg?auth=4951829b52054d9f8ff8f48bbcdb6506a5a900a65b1d3dd4f4603387117a7c8e",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El penal que erró Lionel Messi a los 8 minutos de Argentina-Austria: por qué estuvo bien cobrada la infracción sobre Lautaro Martínez",
+   "resumen": "El árbitro egipcio Amin Mohamed debió recurrir al VAR tras un llamado de Khamis Almarri y finalmente sancionó la pena máxima",
+   "enlace": "https://www.infobae.com/deportes/2026/06/22/el-penal-que-erro-lionel-messi-a-los-8-minutos-de-argentina-austria-por-que-estuvo-bien-cobrada-la-infraccion-sobre-lautaro-martinez/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T20:02:51.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RSADEKUJUFDBVOVHWVJT4VL4YA.JPG?auth=37dc13801a43ba9aee305dd238dd65de91f73a049706b107f95152856b6e6461&smart=true&width=3986&height=2747",
+   "calor": 11.1,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "El feo gesto de los jugadores franceses tras ganar al Barcelona en los cuartos de LaLiga Futures",
@@ -10,7 +95,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:50:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WY4SF3LBNBHY5LJVBOIAFKTSJI.png?auth=4a4034e05ac09da6b1fc996512a7c09b5fd3417925124f781961730b25e9ed5b",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -20,7 +105,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:47:13.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Abqar, la llave del mercado del Getafe",
+   "resumen": "El conjunto azulón insiste en encontrar una salida al central marroquí, incluso asumiendo parte de su ficha. Su marcha permitiría a la dirección deportiva afrontar incorporaciones de mayor nivel.",
+   "enlace": "https://as.com/futbol/primera/abqar-la-llave-del-mercado-del-getafe-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T19:36:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X27YHVKETFLSJHYQFRS3M7FUQQ.jpg?auth=4b234dba5b9e2c3460ed681ef004d7adab2fef2df92422dc9e40242bb2dd12ca",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +125,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T19:25:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OSRCFRTI3ZAMTP4PTFL2ZRCUP4.jpg?auth=e850e8da5be0ed9634d7d30f71db8b6731706e45541f46666955db4ef0b496e1&smart=true&width=1920&height=1280",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -41,7 +136,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T19:19:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TWEO5735NMSRFRLVXNBFPAEJQ.jpg?auth=9f3249502c1323f66875d3ba8b782096c3a40c56b0c843a2d6764a8be955b942",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -51,7 +146,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T19:12:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/G5PE646OERGI3I73JXN7JAQ4RE.png?auth=1fa1231d8ed2b473b74b3714b12ba7676c1d1ed18a41ee7fbf79a24d414384ee&smart=true&width=1535&height=863",
-   "calor": 11.1,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -62,7 +157,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T19:09:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2UPV56LPENDONLYVKVR422YYWQ.JPG?auth=845862dc2d942259c469c0cb0691d0fcd2961d73511ec92bc1c9d71e8f5e2869&smart=true&width=3555&height=2369",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -73,7 +168,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T19:09:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/T64Z43ZM45CDJBOJOGPOWZPRK4.JPG?auth=3d0c1a08490d43850f3319f55c7b58c13da7815af698ad9e91eef834c6befd86&smart=true&width=3720&height=2093",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -84,80 +179,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T19:06:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1687&height=949",
-   "calor": 15.1,
+   "calor": 14.6,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Almería regresa al césped con dos ausencias en la enfermería",
-   "resumen": "Los de García Pimienta vuelven tras el parón con las bajas de Daijiro Chirino y Quim Junyent, mientras que Rodrigo Ely continúa progresando con trabajo en solitario.",
-   "enlace": "https://as.com/futbol/segunda/el-almeria-regresa-al-cesped-con-dos-ausencias-en-la-enfermeria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T19:03:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NWPC5MTALFGXPCRBMQGYYGDTNE.jpeg?auth=eae142961a9b89fa55bdb24bf8af0eb478c2d3fe23426e4e690be9dde9a0a5e8",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Colo Barco, a fondo: quién fue su “padre” en Boca, los entrenamientos “al límite” en la Selección y la casa que le regaló a su familia",
-   "resumen": "El futbolista que milita en el Chelsea tuvo una extensa charla con Agustín Creevy, en la que habló sobre su relación con los jugadores del Xeneize y su deseo de volver en plenitud",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-colo-barco-a-fondo-quien-fue-su-padre-en-boca-los-entrenamientos-al-limite-en-la-seleccion-y-la-casa-que-le-regalo-a-su-familia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T18:49:51.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MTVKP6MH2BCINNFZ3UK5J6OXNU.jpg?auth=cb5d05baff8b4b69824136ccd7454abcb55745227d96dce6da7bb443698e5ca1&smart=true&width=4823&height=2713",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine se corona en Dubái",
-   "resumen": "El 10 blaugrana recibe el premio al mejor de la última Liga y el MVP de la pasada temporada de los Global Soccer Awards. Cubarsí, mejor jugador emergente.",
-   "enlace": "https://as.com/futbol/lamine-se-corona-en-dubai-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T18:47:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7BTNLOMXA5GGVKLYLFIFTKNDQA.jpg?auth=b38614ea3db03b65cb241811887dc857ed0a4d30aba094ecbd1fa875379302ad",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Premier League se despide del año con Arbeloa sobre el alambre",
-   "resumen": "La derrota del Arsenal 4-0 en casa del sábado contra el Brighton ha puesto contra las cuerdas a Arbeloa, que tuvo que escuchar cánticos en su contra, en los que se pedía su destitución.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261228/premier-league-despide-ano-arbeloa-sobre-alambre_935304.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-28T18:43:38.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b32ad643a486.jpeg",
-   "calor": 10.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Llorente: “No entiendo un fútbol sin Simeone”",
-   "resumen": "El rojiblanco es el protagonista de la última entrega de El camino de Mario, el videopódcast de Mario Suárez. El jugador repasa su trayectoria en la cantera del Madrid, el Alavés, el Atlético, la…",
-   "enlace": "https://as.com/futbol/primera/llorente-no-entiendo-un-futbol-sin-simeone-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T18:38:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CBMNCOPZKRPF3NHBZE76MNPES4.jpg?auth=19793faf0e8e6512496e08b4458941680cb36aa5d22315bd9a174b138e0e0fb3",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un pase quirúrgico y un centro preciso desde la derecha: las dos asistencias de Messi para la remontada histórica ante Inglaterra",
-   "resumen": "Jordan Pickford se estiró en ambas ocasiones pero no pudo contener el remate cruzado de Enzo Fernández y el cabezazo letal del Lautaro Martínez",
-   "enlace": "https://www.infobae.com/deportes/2026/07/15/un-pase-quirurgico-y-un-centro-preciso-desde-la-derecha-las-dos-asistencias-de-messi-para-la-remontada-historica-ante-inglaterra/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T18:28:57.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6IFSOEBGHREETC5ISHWJBCU4AI.JPG?auth=e09b610e864c1f95414354c94370c93dfd276cdb30d6be3303db3ce371db7c13&smart=true&width=4500&height=2531",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las fotos que compartió Anto Roccuzzo tras el histórico partido de Messi: la amorosa dedicatoria por sus tres goles ante Argelia",
-   "resumen": "Argentina goleó 3-0 en su debut en el Mundial 2026, con un inolvidable hat-trick de La Pulga",
-   "enlace": "https://www.infobae.com/deportes/2026/06/17/las-fotos-que-compartio-anto-roccuzzo-tras-el-historico-partido-de-messi-la-amorosa-dedicatoria-por-sus-tres-goles-ante-argelia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T18:23:05.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/5ULW76E3PZBXRBZPUOPEHBX6AA.png?auth=dbf768c65c5c1a6c25bf05e3deb795c94c37944109d5ede245a9adc959394113&smart=true&width=2752&height=1536",
-   "calor": 10.7,
-   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -167,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -177,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:07:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -187,7 +210,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:00:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -197,7 +220,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -207,7 +230,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -217,18 +240,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 16.4,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Real Madrid quiere a Gonzalo Petit para reforzar al Castilla",
-   "resumen": "El delantero uruguayo del Betis está lejos de tener el protagonismo esperado en su cesión al Cádiz y busca una nueva salida en el mercado invernal",
-   "enlace": "https://as.com/futbol/el-real-madrid-quiere-a-gonzalo-petit-para-reforzar-al-castilla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T12:02:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A27UHVWRZCWJHN23PYKYIQTCA.jpg?auth=36c7b8a27ccccbe2bef8cae647fb8c80c6232d61753ca58f8372516c0965924b",
-   "calor": 15.6,
+   "calor": 15.9,
    "medios": 4
   },
   {
@@ -239,7 +251,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T11:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba-4205f2a2-focus-min0.01-0.77-400-300.png",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -249,7 +261,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:47:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -259,7 +271,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -269,7 +281,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T09:41:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -385,16 +397,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Martínez: “Llull ha aparecido en un momento muy importante del partido”",
-   "resumen": "El técnico del Real Madrid destacó que “todos han aportado y han sumado”: “Es una victoria de equipo”.",
-   "enlace": "https://as.com/baloncesto/acb/pedro-martinez-llull-ha-aparecido-en-un-momento-muy-importante-del-partido-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T22:54:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFQXCP3QGZNYVJA7HAYB7SKSLY.jpg?auth=2eefac18b7fe093561c1dad74a80deb755511f73356187baa08bfa5bd04d5606",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Vladimir Guerrero Jr. fuera por virus estomacal",
    "resumen": "Los Tigres del Licey anunciaron que Vladdy Jr. no estará en la alineación por virus estomacal.",
@@ -497,7 +499,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T14:34:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
-   "calor": 5.5,
+   "calor": -0.5,
    "medios": 2
   },
   {
@@ -3900,48 +3902,6 @@ window.DATOS = {
     "c-lidom-851442"
    ],
    "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-laliga-401882765",
-   "tipo": "cronica",
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2026-12-21T20:00Z",
-   "titulo": "El Athletic derrota 2-1 al Betis",
-   "entradilla": "El Athletic derrotó 2-1 al Betis el lunes 21 de diciembre en San Mamés, en partido de LaLiga.",
-   "parrafos": [
-    "Al minuto 10, un gol de Nelson Deossa abrió el marcador para el Betis (0-1). Al minuto 49, un gol de Robert Navarro puso el empate para el Athletic (1-1). Al minuto 66, un tiro libre de Nico Williams adelantó al Athletic (2-1).",
-    "Iñaki Williams vio la tarjeta roja al minuto 44 y dejó al Athletic con uno menos.",
-    "El Betis tuvo el 52% de la posesión y remató 11 veces (4 a puerta), frente a 18 remates (4 a puerta) del Athletic.",
-    "En la clasificación, el Athletic es 6º con 27 puntos, y el Betis es 4º con 31 puntos."
-   ],
-   "marcador": {
-    "visita": "Betis",
-    "vc": 1,
-    "local": "Athletic",
-    "lc": 2
-   },
-   "goles": [
-    {
-     "min": "10'",
-     "jugador": "Nelson Deossa",
-     "equipo": "Betis",
-     "tipo": ""
-    },
-    {
-     "min": "49'",
-     "jugador": "Robert Navarro",
-     "equipo": "Athletic",
-     "tipo": ""
-    },
-    {
-     "min": "66'",
-     "jugador": "Nico Williams",
-     "equipo": "Athletic",
-     "tipo": ""
-    }
-   ],
-   "datos": "ESPN"
   }
  ],
  "partidos": [

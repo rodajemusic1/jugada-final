@@ -1,16 +1,87 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T15:59:36.814Z",
+ "actualizado": "2026-12-28T17:03:26.229Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Globe Soccer Awards, en directo: gala y premiados en vivo",
+   "resumen": "Sigue en directo la gala de entrega de los Globe Soccer Awards que se celebra en Dubai, EAU, este lunes 28 de diciembre de 2026.",
+   "enlace": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T17:01:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XD3SI5P7QBGDFNRVRQF5PO2QH4.jpg?auth=2cae20f7db3a25fa0e2ddb4e49ecbb64326746b78a016723aff05dcef3a7f546",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El cariñoso gesto de Cristiano con Jorge Mendes tras entregarle el premio al mejor agente",
+   "resumen": "El jugador portugués fue el encargado de darle el premio a su representante en los Globe Soccer Awards. Les una una gran amistad más allá de lo profesional.",
+   "enlace": "https://as.com/futbol/videos/el-carinoso-gesto-de-cristiano-con-jorge-mendes-tras-entregarle-el-premio-al-mejor-agente-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T16:58:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YLKBXUG3HJAGJGJL2G7BGYLCH4.png?auth=298cff4f3b415612e8c76a061bca842c76261094f4079ecd8fcf35cdcdb8c7ca",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 28 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-28/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T16:55:36.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cristiano: “Si sigue así, Mbappé será Balón de Oro”",
+   "resumen": "Cristiano Ronaldo y Kylian Mbappé han compartido escenario y mantenido un diálogo durante la gala de los Globe Soccer Awards, celebrada en Emiratos Árabes Unidos.",
+   "enlace": "https://as.com/futbol/internacional/cristiano-si-sigue-asi-mbappe-sera-balon-de-oro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T16:48:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KQEYY7GCBBA2XDPLO6CIYCWWCI.jfif?auth=e86f57166cc5f951ce879009b7908dbce82c3e7b5319389cabd4500cf90ab6f6",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "LaLiga reparte sus premios: Lamine, Mbappé, Espí...",
+   "resumen": "El azulgrana fue elegido mejor jugador de la pasada temporada de LaLiga. Flick, Joan García, Mbappé, Carlos Espí y Arda Güler también fueron premiados.",
+   "enlace": "https://as.com/futbol/lamine-yamal-reina-en-dubai-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T16:24:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3MKBRI7LVBEANE44Z7S5VCSZFM.JPG?auth=3cfc682f7b2ac06c92035dafc48f1f3a8a753714890f1c011f3e619c92dcce3f",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Homesley deja el Zaragoza",
+   "resumen": "Caleb Homesley ha llegado a un acuerdo con Casademont Zaragoza para romper la vinculación que unía a ambas partes. Se citan razones personales para ello.",
+   "enlace": "https://as.com/baloncesto/acb/homesley-deja-el-zaragoza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T16:07:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Martínez: “El Dubái juega muy físico”",
+   "resumen": "Pedro Martínez habla tras el Clásico que se disputó ayer en Liga Endesa y, sobre todo, del compromiso de este martes en la Euroliga contra el Dubái.",
+   "enlace": "https://as.com/baloncesto/euroliga/martinez-el-dubai-juega-muy-fisico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T16:00:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
+   "calor": 7
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Dorsey, Smith, Diarra y Satoransky, nombres para un cierre de mercado",
    "resumen": "El mercado de intercambios en la Euroliga se cierra este martes 29, justo antes de que comience la segunda vuelta de la fase regular. Atentos a las novedades.",
    "enlace": "https://as.com/baloncesto/euroliga/dorsey-smith-diarra-y-satoransky-nombres-para-un-cierre-de-mercado-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-28T15:44:25.000Z",
+   "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,7 +91,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:24:49.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JH7PZU3A6VGH7BLFGEIV5VYWCQ.JPG?auth=f8bea7a2b08219d538a6779736298016ef0512b17500f88db53359bd037db98d&smart=true&width=622&height=350",
-   "calor": 15.2,
+   "calor": 14.7,
    "medios": 3
   },
   {
@@ -31,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:17:53.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E2FJLMKITBEEZAAHOGZKOW4HRQ.jpg?auth=7ac1cf6f0b1d85dbdc65ac26127693f931c6b4ab8f3bd91caaca00809e842a79&smart=true&width=2787&height=1568",
-   "calor": 11.2,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -42,7 +113,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:06:13.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/EBPWBUSLZ5CTDHSSR2OPLVRGRU.jpg?auth=4b7acb575e319bd699c451ee1e908c589dde5227ab5d5547d0da5040f913878d&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -52,7 +123,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T15:03:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BGMPKC4RQVB5PCUMVSCRD2AGRI.jpg?auth=346ba3b9ae8beb4dc97e4f6b78c808414a04a13379658e454888572707d5d935&smart=true&width=1920&height=1080",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -63,18 +134,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:54:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WZK65OB43JAD5HHNC7ITF3KTVY.JPG?auth=ce30ad18cfe8d7d5845673f8d142dae9cc476abbbaf860952ee99189c2c37b15&smart=true&width=4414&height=2483",
-   "calor": 11,
+   "calor": 10.4,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Diomande, el jugador más revalorizado del mundo",
-   "resumen": "El extremo del Real Madrid está viviendo un sueño desde su llegada al club blanco. Su estado de forma y su nivel han hecho que consiga este espectacular dato.",
-   "enlace": "https://as.com/futbol/videos/diomande-el-jugador-mas-revalorizado-del-mundo-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T14:51:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KLJMSWQGJBXXLSAFMRWEASR2A.JPG?auth=63655e4f14d205b8b00209dd6ac2ddbbcd075686713a3f16bc72b174ba7cdc21",
-   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -84,18 +145,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:47:11.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DF7OJC7ZGZDMBFMAQZA3PZWNFU.png?auth=d6c42b130e30acc3abbd86f1d5c53baa7992a077f92dad90806a3bdd2aa78e74&smart=true&width=685&height=375",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Globe Soccer Awards, en directo: gala y premiados en vivo",
-   "resumen": "Sigue en directo la gala de entrega de los Globe Soccer Awards que se celebra en Dubai, EAU, este lunes 28 de diciembre de 2026.",
-   "enlace": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T14:45:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MPBIRK2G4FFDFLSFODIMW4A2VI.jpg?auth=f4921927f3909d4a003674f78b6350b882ed391b9554088af54c9725663fc85b",
-   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -105,7 +156,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:43:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLYW56QRFDKDDJXMLCVWZX7ZA.png?auth=59a8d08bcc2f116b7df573910860545d66de4d9ad10c0c955c2d088f40deab7a&smart=true&width=469&height=264",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -115,7 +166,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:38:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MFJWMW6C2BCXBF3HWX55X3UA4A.jpg?auth=7847fbc69c5979c785a26e711cd6f5141b405dbf38927feaf07c5df8cdca9f47&smart=true&width=1920&height=1080",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -126,7 +177,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:37:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JFC3D5MXHBAOXDBPDMPPI4DSOA.JPG?auth=aa5479d390e78ab2cb3b824de8cdebff05e3b0e17ee222899e1a5b11103e12b4&smart=true&width=3618&height=2035",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -136,8 +187,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T14:34:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/K7HYX5G3EJHU5PDTCHZZP3GSJI.png?auth=0dc0c20b31b08eed17ac28ac54454806f54292835c0631f9f86c6ed5ce0689d3&smart=true&width=2752&height=1536",
-   "calor": 10.8,
-   "medios": 2
+   "calor": 14.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -147,39 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La respuesta del padre de Rodrigo De Paul a los que difunden teorías conspirativas por la caída de Argentina en la final del Mundial",
-   "resumen": "Roberto salió al cruce de las versiones originadas por la charla de Lionel Messi antes de salir al campo de juego para enfrentar a España",
-   "enlace": "https://www.infobae.com/deportes/2026/07/21/la-respuesta-del-padre-de-rodrigo-de-paul-a-los-que-difunden-teorias-conspirativas-por-la-caida-de-argentina-en-la-final-del-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:28:20.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WDPZ4PAPPZHR3AO44XHAM442ZM.png?auth=a06e9ca65b8a0019034825f09265ba99809ec1dc224f93e93fe92cfbdc40e4c6&smart=true&width=2752&height=1536",
-   "calor": 10.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Obra de arte”, “historia” y “genio”: así reflejaron los medios del mundo el gol de Messi en el triunfo de Argentina ante Jordania",
-   "resumen": "Las portadas de los principales portales deportivos hicieron foco en el capitán. “Cuesta encontrar un candidato más firme al título”, resaltó el diario Sport sobre Argentina",
-   "enlace": "https://www.infobae.com/deportes/2026/06/28/obra-de-arte-historia-y-genio-asi-reflejaron-los-medios-del-mundo-el-gol-de-messi-en-el-triunfo-de-argentina-ante-jordania/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:26:34.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/4A2HC4JAIJFXHLEXSVVZPG4BQ4.png?auth=6e2bd1dfb8413d8f1db6175eaaf1b3155b1f4754a93a30b673314edee9b999c9&smart=true&width=2752&height=1536",
-   "calor": 10.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Golpe televisivo de la Premier",
-   "resumen": "Las audiencias crecen un 20% en EE UU y se distancian en Navidades con las de LaLiga, que cierra para deleite de Dubái, lugar de vacaciones y de facturación de sus estrellas.",
-   "enlace": "https://as.com/futbol/internacional/golpe-televisivo-de-la-premier-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T14:26:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VKM7XUZXOFWJBKQXF2PA5XRAMI.jpg?auth=c0a5b74f0f74c53aafcd571ac66a8a9c9e187ba20a4fccfe728f11f6ad3f72dc",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -189,18 +208,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 18.4,
-   "medios": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Barcelona - Real Madrid: resumen y resultado, ACB (89-107)",
-   "resumen": "Contundente victoria del Real Madrid en el Palau Blaugrana para seguir líder invicto en la ACB: 14-0. El Barça está roto, una caricatura que necesita cambios.",
-   "enlace": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T12:22:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KUPPCONTDFP2NEGJVTRGSFIF7I.jpg?auth=dd085b9a2142e5e721b1da2caa270d3aa9924467870f20b81d8f2794fe8162c0",
-   "calor": 17.7,
+   "calor": 17.9,
    "medios": 4
   },
   {
@@ -211,7 +219,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T12:02:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5A27UHVWRZCWJHN23PYKYIQTCA.jpg?auth=36c7b8a27ccccbe2bef8cae647fb8c80c6232d61753ca58f8372516c0965924b",
-   "calor": 17.5,
+   "calor": 17,
    "medios": 4
   },
   {
@@ -222,7 +230,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T10:47:30.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +240,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T10:45:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 4.9
+   "calor": 4.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid engrandece su liderato con una exhibición en el Clásico, Feliz anota 13",
+   "resumen": "Mantiene su condición de invicto en la Liga Endesa y proclamarse campeón matemático de la primera vuelta.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/real-madrid-engrandece-liderato-exhibicion-clasico-feliz-anota-13_935251.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T10:33:49.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b323a10e1bf4.r_d.628-315-0.webp",
+   "calor": 16.3,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +261,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T09:41:44.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +271,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T07:24:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +281,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T06:21:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6CCDNMWVMZZJ34BSHN56MMBE.jpg?auth=b4adc084e1905cdcff3a4de9e79f89708193ebe90961e5d485614c5694671ab7",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -272,7 +291,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T05:25:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/62CHFMMEGNJSHKSQ5Q54AIZNW4.jpg?auth=2a832f054e98fd28736197c66b973d3ffe7513e31a6eacd65c5e22688cfe0878",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "beisbol",
@@ -282,7 +301,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T05:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-lograr-la-corona-de-campeon-es-mision-dificil-30a9cce7-focus-0.08-0.3-400-300.jpg",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -407,17 +426,6 @@ window.DATOS = {
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Madrid hace sangrar al Barça",
-   "resumen": "Los blancos, con Llull, su gran capitán, a la cabeza (18 puntos), humillan a su eterno rival (89-107), provocan la pañolada del Palau y agravan la crisis de una sección en ruinas y la situación de su…",
-   "enlace": "https://as.com/baloncesto/acb/el-madrid-hace-sangrar-al-barca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T22:15:49.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 5.5,
-   "medios": 2
   },
   {
    "deporte": "beisbol",

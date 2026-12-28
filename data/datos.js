@@ -1,16 +1,97 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T09:17:41.912Z",
+ "actualizado": "2026-12-28T11:03:53.316Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Va camino de encumbrarse como hicieran Iniesta o Granero: la perla madrileña que oposita a MVP tiene una zurda de escándalo",
-   "resumen": "David Sánchez, el talentoso ‘10′ del Getafe, está cuajando un gran inicio de torneo en LaLiga FC Futures de Gran Canaria y es una de las grandes sensaciones.",
-   "enlace": "https://as.com/futbol/videos/va-camino-de-encumbrarse-como-hicieran-iniesta-o-granero-la-perla-madrilena-que-oposita-a-mvp-tiene-una-zurda-de-escandalo-f202612-v/",
+   "deporte": "baloncesto",
+   "titulo": "Una vida extra para Sekulic",
+   "resumen": "El técnico del Barcelona seguirá en su cargo al menos hasta el partido del miércoles, en Estambul. Ya suenan, eso sí, nombres para ocupar su puesto.",
+   "enlace": "https://as.com/baloncesto/euroliga/una-vida-extra-para-sekulic-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-28T08:26:12.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261228/1253524_082503_still.0000001.jpg",
-   "calor": 7.1
+   "fecha": "2026-12-28T10:45:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid engrandece su liderato con una exhibición en el Clásico, Feliz anota 13",
+   "resumen": "Mantiene su condición de invicto en la Liga Endesa y proclamarse campeón matemático de la primera vuelta.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/real-madrid-engrandece-liderato-exhibicion-clasico-feliz-anota-13_935251.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T10:33:49.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323a10e1bf4.webp",
+   "calor": 19.2,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nou Mestalla, el kilómetro 0 para otro Valencia",
+   "resumen": "El club che puede llegar a triplicar sus ingresos con el traslado al nuevo estadio y frenará el golpe de siete temporadas sin jugar competición europea.",
+   "enlace": "https://as.com/futbol/primera/nou-mestalla-el-kilometro-0-para-otro-valencia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T09:56:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/S2D5F2H4KZIGJNK2ZUVTIFW2LY.jpg?auth=54844cd52a294e060b1a2dd007cbfa4a7c67a65aee8ffbb0c8fd4927ce7ab84b",
+   "calor": 6.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Knicks ganan decimosexto derbi de NY seguido con otro doble-doble de Towns",
+   "resumen": "El dominicano Towns sumó 24 puntos, con siete de diez en tiros, y trece rebotes para alcanzar los 30 dobles dobles en los 30 partidos que ha disputado esta temporada.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/knicks-ganan-decimosexto-derbi-ny-seguido-doble-doble-towns_935247.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T09:41:44.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
+   "calor": 8.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "LaLiga FC Futures, en directo: ¡el desenlace de la fase de grupos está que arde!",
+   "resumen": "Sigue en vivo el pase a las rondas eliminatorias del torneo de alevines fútbol 7 en Las Palmas de Gran Canaria con la última jornada de la fase de grupos en disputa.",
+   "enlace": "https://as.com/futbol/videos/laliga-fc-futures-en-directo-el-desenlace-de-la-fase-de-grupos-esta-que-arde-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T09:31:09.000Z",
+   "imagen": null,
+   "calor": 5.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De la Víbora: “Me ha cambiado la vida”",
+   "resumen": "David de la Víbora ahora juega en UCLA, una de las mejores universidades de EEUU y repasa en AS su presente.",
+   "enlace": "https://as.com/futbol/internacional/de-la-vibora-lo-mejor-para-mi-salud-era-irme-del-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T09:10:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMFQIPKSGJA33DPUI6G4KMWBG4.jpg?auth=7ffb1e2fe094b5dd0d2589821a8ab7769de1d9796db5a72fccce77bb1fb8093a",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El día que cambió la carrera de Raphinha",
+   "resumen": "El 16 de agosto, Flick le colocó sin previo aviso en la posición de ‘9’ en el amistoso contra el Basilea. El resultado ha sido casi milagroso.",
+   "enlace": "https://as.com/futbol/el-dia-que-cambio-la-carrera-de-raphinha-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T08:46:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RGSLU6BS2VH7JB3EUKFCHBKLRA.JPG?auth=c7f3458320de9e9073415943cd44bc0fb35c984764de017d641b9a9744b7183f",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gabri Veiga, acierto pleno",
+   "resumen": "El Oporto apostó por el español al pagar 15 millones de euros y firmarle un contrato hasta 2030 con una cláusula de 65 millones de euros.",
+   "enlace": "https://as.com/futbol/internacional/gabri-veiga-acierto-pleno-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T08:43:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QJX2LJRPBBGB3ORI7J5XKZVLGE.jpg?auth=82446fb94c81e6aec134a72c38283fb2efed6577aa7ee2b38e6fa33cc669fb6c",
+   "calor": 6.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los retos de Mbappé para 2027",
+   "resumen": "La Champions y el Balón de Oro son los dos grandes desafíos del astro francés para el próximo año. También tiene pendiente ganar un gran título con el Madrid.",
+   "enlace": "https://as.com/futbol/primera/los-retos-de-mbappe-para-2027-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T08:28:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PVVTJRYXZNP6TBBGZDYK7WMB2I.jpg?auth=2cb208f6caef75cbd6a1386a1ad479edb871213836bd995022e93946b2930702",
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -20,17 +101,48 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T07:24:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
-   "calor": 6.6
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
-   "titulo": "Rayados está cerca de firmar refuerzo proveniente de Europa",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T07:07:41.000Z",
-   "imagen": null,
-   "calor": 4.9
+   "titulo": "El peor año del Metropolitano",
+   "resumen": "Ocho derrotas del Atlético en casa en 2026, el peor registro desde que se mudó. Barça (3) y Betis (2), verdugos. Nunca había perdido más de cuatro. En la Liga 26-27, es el 11º mejor local, con 14…",
+   "enlace": "https://as.com/futbol/primera/el-peor-ano-del-metropolitano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T07:14:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NRD5WHARO5MQTD2XZP255URHLI.jpg?auth=7ab42460bf0cdd0ee751ec54812d983537ff4ed3ee0ef04f8fdd9af6e0b92679",
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Gea no basta",
+   "resumen": "El portero español es de lo poco salvable de la temporada de la Fiorentina en la Serie A. El conjunto viola podría acabar descendiendo 25 años después.",
+   "enlace": "https://as.com/futbol/internacional/de-gea-no-basta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T07:12:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PEZ3ASAL3FH2RHYPDW5YR3UQ2Y.jpg?auth=6d312b9d76263f53a457a1c16ded5275f157e46cdfcac6e441c383102ee1a572",
+   "calor": 5.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Operación abierta con Thiago",
+   "resumen": "Real Madrid y Thiago ven con buenos ojos una cesión de seis meses, pero Mourinho es reticente: su ‘ok’ desatascaría todo. El Racing lidera una numerosa puja. Sólo ha jugado 75′.",
+   "enlace": "https://as.com/futbol/primera/operacion-abierta-con-thiago-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T06:51:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EZ7KZ6J3MVDZ5IMHVM7BGWW33I.JPG?auth=95df8cc19be585fcf401827cf7dfaa117d68f37f8f92de4665906211fb3de31a",
+   "calor": 5.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Real Madrid más solidario",
+   "resumen": "La Fundación Real Madrid celebró su primera cena de gala benéfica en Dubai. Tchouameni, Rüdiger, Carvajal, Bale o Casemiro acudieron.",
+   "enlace": "https://as.com/futbol/primera/el-real-madrid-mas-solidario-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T06:26:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZLK4UOOI5BDFDORSC27P5MVUYA.png?auth=8bd23a5f15636a1a4254b37b09ea4318051857cc6e2228de67b30134bed37d1b",
+   "calor": 17.2,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T06:21:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6CCDNMWVMZZJ34BSHN56MMBE.jpg?auth=b4adc084e1905cdcff3a4de9e79f89708193ebe90961e5d485614c5694671ab7",
-   "calor": 6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -50,28 +162,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T05:25:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/62CHFMMEGNJSHKSQ5Q54AIZNW4.jpg?auth=2a832f054e98fd28736197c66b973d3ffe7513e31a6eacd65c5e22688cfe0878",
-   "calor": 5.6
+   "calor": 4.7
   },
   {
-   "deporte": "futbol",
-   "titulo": "Pumas anuncia la llegada de refuerzo",
-   "resumen": "El defensa mexicano llega como refuerzo a los Pumas para el torneo Clausura 2027 de la Liga MX.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17678892/pumas-alexis-pena-refuerzo-defensa-fichaje-necaxa",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T04:41:55.000Z",
-   "imagen": null,
-   "calor": 3.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fichajes: Real Madrid quiere a Haaland u Olise si Vinícius se va",
-   "resumen": "Repasamos las últimas noticias y rumores de transferencias de todo el mundo.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17680069/real-madrid-fichajes-haaland-olise-salida-vinicius",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-28T02:18:04.000Z",
-   "imagen": null,
-   "calor": 14.5,
-   "medios": 4
+   "deporte": "beisbol",
+   "titulo": "Lidom: Lograr la corona de campeón es misión difícil",
+   "resumen": "En los 50 juegos de la serie regular los equipos Licey , Escogido , Águilas, Estrellas, Gigantes y Toros, pasan por un proceso de metamorfosis que incluye manager y jugadores. En la serie semifinal…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/28/lidom-lograr-la-corona-de-campeon-es-mision-dificil/3759515",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-28T05:23:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-lograr-la-corona-de-campeon-es-mision-dificil-30a9cce7-focus-0.08-0.3-400-300.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -81,7 +182,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:54:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/10/04/6ac28d633150e.r_d.61-117-0.jpeg",
-   "calor": 3.8
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -91,7 +192,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:26:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.6
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -101,7 +202,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:21:06.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b8c013c80.r_d.632-365-0.jpeg",
-   "calor": 9.5,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -112,7 +213,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:13:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b7798aac3.r_d.138-328-0.jpeg",
-   "calor": 9.5,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -123,17 +224,37 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb-bc459f43-focus-0.28-0.42-400-300.jpg",
-   "calor": 3.4
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Tras el dardo de Lula, Vinícius compartió un álbum con su exigente entrenamiento: el video viral del “picadito” en la playa",
-   "resumen": "La estrella del Real Madrid mantiene su puesta a punto y también se permite compartir momentos distendidos lejos de la competencia oficial",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/tras-el-dardo-de-lula-vinicius-compartio-un-album-con-su-exigente-entrenamiento-el-video-viral-del-picadito-en-la-playa/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T00:09:48.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QKEKRPWDCVAPPLBS7YGJ3E4NSA.png?auth=f477562bd461086cdff34fa3d0dcc816478be91cc728df81d31ff5399a021b5a&smart=true&width=1920&height=1080",
-   "calor": 2.9
+   "titulo": "Vinicius, crecen los problemas",
+   "resumen": "El 77% de los encuestados de AS lo vendería en enero y sólo el 4% lo mantendría. El 91% considera que debe ser suplente. Y el 87%, que generaría problemas en ese rol.",
+   "enlace": "https://as.com/futbol/primera/vinicius-crecen-los-problemas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T00:58:04.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253321_162858_still.0000001.jpg",
+   "calor": 2.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El muro antes del muro",
+   "resumen": "Mourinho y Courtois celebran que 2026 cierra con una dupla de centrales que funciona y con futuro. Huijsen y Konaté han hecho ‘clic’ y le dan al Madrid estabilidad.",
+   "enlace": "https://as.com/futbol/primera/el-muro-antes-del-muro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T00:56:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JIXFYVODANHQPIGSSE7LSR2TWU.jpg?auth=cf5022eaef1ac6333125c51bc1038e4c6991abeb8dac4a84e20d4d1182a78908",
+   "calor": 2.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick se frota las manos",
+   "resumen": "El técnico alemán confía recuperar a Lamine y Christensen para el derbi y también a Joan García, que se probará la máscara en los próximos días.",
+   "enlace": "https://as.com/futbol/primera/flick-se-frota-las-manos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-28T00:54:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GZ4EVUDKMXEMMSMMQBKHJJWFQU.jpg?auth=066c60047cc3ef2b68a06bee540bce00d508fb17d48a30e6695d8ab34f8a57bb",
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -143,7 +264,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-erik-gonzalez-quiere-decir-adios-al-juego-de-pelota-como-ss-6e0f9fdf-focus-0.01-0.58-400-300.jpg",
-   "calor": 4.8
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -153,19 +274,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:55:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDF5DJQQ45O45B46W4NA44K3ZQ.jpg?auth=b50f9cde7944c44090688c1bd72ed3611e82d53a9d4a0d1f5855266b0481a102",
-   "calor": 6.8,
+   "calor": 5.9,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Joao Pedro lidera la victoria del Chelsea, que asciende posiciones",
-   "resumen": "Los Blues se meten a la casa de uno de los coleros de la Premier League con la encomienda de sacar la victoria.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401878736",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T23:38:20.000Z",
-   "imagen": null,
-   "calor": 9.2,
-   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -175,7 +285,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:08:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5GYDOFKNQ5CXXDESGJRO2OQ2TE.jpg?auth=9820ae589682200597dc87bfb4d540ee58dd188edf00dc80bbce379b03d26f28",
-   "calor": 2.4
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -185,7 +295,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T23:01:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KUPPCONTDFP2NEGJVTRGSFIF7I.jpg?auth=dd085b9a2142e5e721b1da2caa270d3aa9924467870f20b81d8f2794fe8162c0",
-   "calor": 14.4,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -196,7 +306,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:54:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JFQXCP3QGZNYVJA7HAYB7SKSLY.jpg?auth=2eefac18b7fe093561c1dad74a80deb755511f73356187baa08bfa5bd04d5606",
-   "calor": 2.3
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -206,18 +316,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:48:07.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OAV66M5EVNOVFILDGL4KXS5ICY.jpg?auth=6078acb948ab6345f5eb7f6bce1363222658b4dc446e7c4e21ffcc952876e5a4",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El álbum de fotos y videos de las excéntricas vacaciones de Mbappé y Ester Expósito: buceo con tiburones, yate y una casa en el mar",
-   "resumen": "El delantero del Real Madrid y la actriz española disfrutaron de unos días libres en las Maldivas",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/el-album-de-fotos-y-videos-de-las-excentricas-vacaciones-de-mbappe-y-ester-exposito-buceo-con-tiburones-yate-y-una-casa-en-el-mar/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T22:46:58.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/HO33WWXIOVBDDJKOSWE64MZXMI.png?auth=f796bca57042fd9908d33799e78f9d13d9b556d45c990bce61d28359637e6252&smart=true&width=2752&height=1536",
-   "calor": 6.2,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +326,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:45:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
-   "calor": 14.2,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -238,7 +337,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T22:28:04.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a06c2a39a8.r_d.1203-798-0.jpeg",
-   "calor": 4.1
+   "calor": 3.5
   },
   {
    "deporte": "boxeo",
@@ -248,7 +347,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -258,7 +357,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:15:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -269,18 +368,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T22:09:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 1.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Arsenal deja puntos en su visita al Crystal Palace",
-   "resumen": "El líder se adelantó con gol de Havertz y los locales son penúltimos con el empate de Axel Disasi.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401878735/arsenal-crystal-palace",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-27T22:06:17.000Z",
-   "imagen": null,
-   "calor": 4.4,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -290,7 +378,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:51:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-blinda-el-round-robin-con-estrictas-revisiones-contra-sustancias-db9a1805-focus-0-0-400-300.jpg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -301,18 +389,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-27T21:50:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-robles-el-animo-estuvo-al-100-es-lo-que-necesitamos-5d27610f-focus-min0.02-0.34-400-300.jpg",
-   "calor": 3.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lionel Messi respondió a la conmovedora carta de una nena que pidió ayuda para los inundados de Corrientes",
-   "resumen": "La familia del futbolista se contactó con los padres de Antonella García, de 11 años, para coordinar el envío de colchones, alimentos y agua destinados a los vecinos de Paso de la Patria afectados por…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/lionel-messi-respondio-a-la-conmovedora-carta-de-una-nena-que-pidio-ayuda-para-los-inundados-de-corrientes/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T21:45:48.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CWO2TMEBTJH2FNR5MEWVTO4MBI.png?auth=cb0ff38a3013a60b3f52eb793fc3ca8979d159dfcf170547a6fa74e3ad18de66&smart=true&width=2752&height=1536",
-   "calor": 5.7,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -326,17 +403,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Messi, Paredes y el Flaco López luchan por el premio al mejor jugador de América: todos los nominados",
-   "resumen": "El diario El País de Uruguay realizó su tradicional encuesta y los jugadores albicelestes se dirimen el reconocimiento. Scaloni y Arruabarrena compiten en el rubro de entrenadores",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/messi-paredes-y-el-flaco-lopez-luchan-por-el-premio-al-mejor-jugador-de-america-todos-los-nominados/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T21:15:24.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/BBEXOWQOFRBX3BZKXGZYBAOCC4.jpg?auth=046bb7e94b8b87b272e7cbd21198009cc7df3c7c57c0cf79fa565f2feccb2ed3&smart=true&width=1920&height=1080",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El Barça asegura la segunda plaza y El Ejido saca billete para la Copa",
    "resumen": "El equipo azulgrana, que jugó su partido en Santa Coloma al haber baloncesto en el Palau, derrotó al Inter (5-2) en la jornada unificada.",
@@ -344,26 +410,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-27T21:12:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEVNK546UZB67H2SJYACSLXUME.jpg?auth=f73a119b8a7b642a9b9bc4135222125e0c1948425bb35621c18bc1393a49cfe0",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Enzo Henrique crea un cisma",
-   "resumen": "El joven canterano del São Paulo se reivindica como la gran sensación a seguir en Brasil. El Tricolor quiere cerrar su renovación.",
-   "enlace": "https://as.com/futbol/internacional/enzo-henrique-crea-un-cisma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T21:11:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVZVWYTLFJHP3L4YDEXS4WTATU.jpeg?auth=47cde572f6b36b80b510f6958cb1919814bab878d449cd367842ef78cf701463",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tropezón del Arsenal",
-   "resumen": "Los ‘gunners’ encajaron el 1-1 a balón parado en el 80′ y se dejan dos puntos ante el colista. Havertz marcó con polémica para los de Arteta y Merino disputó los 90 minutos.",
-   "enlace": "https://as.com/futbol/internacional/tropezon-del-arsenal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T21:09:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253473_210629_still.0000001.jpg",
    "calor": 1.5
   },
   {
@@ -378,17 +424,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 27 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-27/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T21:03:31.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "El Obradoiro entra en la pelea por la Copa",
    "resumen": "Su victoria ante el UCAM le iguala con los murcianos en la clasificación y les deja a un triunfo del octavo puesto.",
@@ -399,26 +434,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "Boca Juniors cerró la cesión a préstamo de dos futbolistas",
-   "resumen": "Por pedido de Rodolfo Arruabarrena, los jugadores continuarán sus carreras en otros clubes. Los detalles",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T20:33:27.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Valencia asalta el fortín de Girona",
-   "resumen": "Los taronjas se mantienen en la segunda plaza tras una victoria trabajada en Fontajau, donde los locales aún no conocían la derrota.",
-   "enlace": "https://as.com/baloncesto/acb/el-valencia-asalta-el-fortin-de-girona-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T20:29:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2GBB5YKSXZOPHLR5FMMFZ3J3ZY.jpg?auth=68114870077444f99c0318c41be3a1b49be214bccfb0bda5d7a43e1600920a53",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Fallece Pedro Montero, lanzador de los Miami Marlins",
    "resumen": "Montero firmó su contrato como pelotero profesional con los Marlins el pasado 15 de enero de 2025.",
@@ -426,17 +441,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T20:26:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b3171d7e93d3.r_d.365-258-0.jpeg",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Aday Mara es titular y los Thunder cogen ritmo",
-   "resumen": "Los Oklahoma City Thunder del español Aday Mara , autor de trece puntos y tres tapones, ganaron este domingo por 119-102 en la pista de los Houston Rockets , en una de las victorias más convincentes…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/27/nba-aday-mara-es-titular-y-los-thunder-cogen-ritmo/3759652",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T20:23:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/nba-aday-mara-es-titular-y-los-thunder-cogen-ritmo-2a02abd5-focus-min0.17-0.2-400-300.jpg",
    "calor": 5.5,
    "medios": 2
   },
@@ -471,16 +475,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/mlb-muere-en-accidente-el-prospecto-de-los-marlins-pedro-montero-87795c3c-focus-0.03-0.4-400-300.jpg",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Medina, Gutiérrez, Mejía y Abreu abrirán por el Licey",
-   "resumen": "Los Tigres del Licey confirmaron su rotación de lanzadores abridores para los primeros cuatro compromisos del Round Robin 2026-27 de Lidom . El cuerpo de abridores designado para abrir la semifinal…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey/3759224",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T06:26:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-medina-gutierrez-mejia-y-abreu-abriran-por-el-licey-3c2de70e-focus-0.09-0.4-400-300.jpg",
-   "calor": 3.5
   },
   {
    "deporte": "boxeo",

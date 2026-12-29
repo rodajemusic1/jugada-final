@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T04:10:50.048Z",
+ "actualizado": "2026-12-29T05:59:41.431Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Valencia visita a un Baskonia al alza",
+   "resumen": "Los de Perasovic son 16º (por el cuarto puesto del equipo taronja), pero han ganado cinco de sus últimos seis partidos europeos.",
+   "enlace": "https://as.com/baloncesto/euroliga/el-valencia-visita-a-un-baskonia-al-alza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T05:04:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Implosión en el Barça Basket",
+   "resumen": "La humillación en el Clásico del Palau incendia a la sección en plenos fastos del centenario. Laporta está descontento con Xevi Pujol, arquitecto del proyecto; y Sekulic está en el alambre. El…",
+   "enlace": "https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T05:04:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CADUJ6ZVNZAZDF7UGBE5AIC2PQ.png?auth=62d9bf4c3d01e36ceae38bebc8b84dc9f4ff1ae25a727f895e760047bda2b932",
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Las Aguilan desatan gran ofensiva y derrotan 10 vueltas por 6 al Licey",
+   "resumen": "Desde el primer episodio los cibaeños atacaron sin piedad el pitcheo de los Tigres para lograr su primer triunfo en el Round Robin",
+   "enlace": "https://listindiario.com/el-deporte/20261229/aguilan-desatan-gran-ofensiva-derrotan-10-vueltas-6-licey_935373.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-29T04:07:11.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
+   "calor": 8.6
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "¿Cuánto cuesta ir al play?",
+   "resumen": "Ir al estadio Quisqueya Juan Marichal para disfrutar de una noche de béisbol implica mucho más que comprar una boleta. Detrás de cada partid",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261229/cuesta-play_935360.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-29T04:00:00.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
+   "calor": 8.5
+  },
   {
    "deporte": "boxeo",
    "titulo": "El “Canelo” ya no está en la élite del boxeo",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 7.3
+   "calor": 6.4
   },
   {
    "deporte": "beisbol",
@@ -20,7 +60,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -30,7 +70,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T03:01:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DHVGSHT6XBEJJC7UR4Q7WA6SMU.png?auth=b82510d0d6997c48c06bbcc6dda8cc82054b5757d423eca313d69209187ecfae&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -40,7 +80,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": 8.6
+   "calor": 7.7
   },
   {
    "deporte": "futbol",
@@ -50,7 +90,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T01:58:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2FYU7WFHURA5NMKF2X7GDZSKAM.png?auth=e38b62097b7db80a30add4ddc22685bbc065009a1718e779589a55c4434577fc&smart=true&width=2752&height=1536",
-   "calor": 6.4
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -60,8 +100,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T01:54:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 12.4,
+   "calor": 11.5,
    "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Ramón Santiago valora el nivel de resiliencia de los Leones",
+   "resumen": "Este lunes, los Leones del Escogido cayeron debajo temprano en el marcador, aunque no por muchas carreras. En el partido contra las Estrellas Orientales , los bicampeones nacionales tuvieron un…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones/3760889",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T01:35:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones-49d7b5e3-focus-0-0-400-300.jpg",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -71,7 +121,48 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T01:05:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R5F7BMJ2I5GRVNHNFMVIVIVDQM.jpg?auth=26c24ad83cad7d8f475cc180171bd7a61f17e34d25d4adc8e07614b67500a5b6&smart=true&width=1920&height=1080",
-   "calor": 10,
+   "calor": 9.1,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "El 54 % de planteles en Lidom ha pasado por las Grandes Ligas",
+   "resumen": "Vladimir Guerrero Jr. , Fernando Tatis Jr. , Geraldo Perdomo, Ezequiel Durán, Luis García Jr., Marcell Ozuna, Jesús Sánchez… Y la lista puede subir en unos playoffs que acaban de comenzar. El público…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas/3760762",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0-0-400-300.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Un toque por tercera a las bases del béisbol latinoamericano",
+   "resumen": "Los entrenadores independientes dominicanos y venezolanos son responsables de formar a alrededor de un cuarto de los planteles de jugadores en las Grandes Ligas de hoy. En los últimos 30 años se…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/29/un-toque-por-tercera-a-las-bases-del-beisbol-latinoamericano/3760767",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/29/un-toque-por-tercera-a-las-bases-del-beisbol-latinoamericano-efbf09e5-focus-0-0-400-300.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Leones vienen de atrás en el noveno para mantener invicto",
+   "resumen": "Los bicampeones nacionales, Leones del Escogido , vinieron de atrás este martes en el noveno episodio para vencer 4-3 a las Estrellas Orientales y dejarlas en el terreno para extender a 2-0 su invicto…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-leones-vienen-de-atras-en-el-noveno-para-mantener-invicto/3760859",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T00:43:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-leones-vienen-de-atras-en-el-noveno-para-mantener-invicto-5e1baf54-focus-0.1-0.54-400-300.jpg",
+   "calor": 6.9
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Águilas remontan ante el Licey, ganan primero del round robin",
+   "resumen": "Las Águilas Cibaeñas hicieron sentir su poder ofensivo en su casa y consiguieron su primera victoria del Round Robin al derrotar 10-6 a sus archirrivales, los Tigres del Licey , la noche de este lunes…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/aguilas-remontan-ante-el-licey-ganan-primero-del-round-robin/3760819",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T00:04:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/29/aguilas-remontan-ante-el-licey-ganan-primero-del-round-robin-544a813b-focus-min0.46-0.54-400-300.jpg",
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -82,7 +173,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T00:02:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GOCWZBORRJF3JP5JEPPKIYCACI.png?auth=a7b2f9c5d46b1a91aaa841026fa3df9844c48064fc98849bffe8492af93a5c2a&smart=true&width=2752&height=1536",
-   "calor": 5.4
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -92,7 +183,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T23:20:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/LFBUMTCIPRDWXJU2UXVRBAJB6E.jfif?auth=9fbdbe3eb29a0dac411906a57a80fb87666bfff0726c76e2896b5bb73fdc8b0d&smart=true&width=960&height=540",
-   "calor": 13.1,
+   "calor": 12.2,
    "medios": 3
   },
   {
@@ -103,7 +194,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T22:50:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/07/01/mundial-de-futbol-2026-mexico-avanza-a-8vos-vence-a-ecuador-1cf2bdd7-focus-min0.27-0.13-400-300.jpg",
-   "calor": 4.8
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -113,7 +204,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T22:22:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1eaf669416cbbbf1044343e7a3b8482593cecd21181d82f38cdaca1fbad3038d&smart=true&width=640&height=360",
-   "calor": 4.6
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -123,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T22:00:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AO5LHXTM55DHPFEUQFGAIW4F6Q.jpg?auth=b6e0a121db65c57a2f8771a4d8927253e0240b0bb93792c630885ef384f9722f",
-   "calor": 4.4
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -133,7 +224,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T21:56:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CBBN2YBCCNHJXAPCZ6JNIU7XKI.JPG?auth=7a424a2a56765bd136d2bd916ef5ba65902a479f920b5807a9e902cc5ff8efdc&smart=true&width=3039&height=1710",
-   "calor": 4.4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -143,7 +234,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T21:51:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32d98deec9d.r_d.471-216-0.jpeg",
-   "calor": 10.3,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -154,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:50:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FGHO7X3AINBXJKCLQW5ZWVXQB4.jpg?auth=3d7093d8abbdd54e0b7ac30d0a539797d1f07f2d4cdec0926b23d4aa8c62242f",
-   "calor": 4.3
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -164,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:08:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RQNAGBNKFRKOLNWEWRTT3IHS2M.jpg?auth=c705a4ddfcce0417b829016f4251d511e2bfbc0e929378f9cc22ac5e9c959e65",
-   "calor": 4
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -174,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:05:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PKEP3TDHIBHMRGUTHSNW6JDFPI.jpg?auth=795ad274fbf12b0c7f3e125b8e3bf2093a54adc1c1accd500b0c6bbfabc71efa",
-   "calor": 12,
+   "calor": 11,
    "medios": 3
   },
   {
@@ -185,7 +276,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:29:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JMJBEHSGCNIYDCQ2KRKYTAXTIM.jpg?auth=01e8d2b006e7de104856680b4b94c5fb8d4257f2225fda82fe101be77d9c699f",
-   "calor": 3.7
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -195,7 +286,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:25:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 11.6,
+   "calor": 10.7,
    "medios": 3
   },
   {
@@ -206,7 +297,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:22:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DCJC3P65D5BUTFKSXC5VWVNOWI.jpg?auth=269123e4a4a38509a027206ac9333fa2c45fd8ddc06c956c3616da49d01802b6&smart=true&width=3022&height=1700",
-   "calor": 7.6,
+   "calor": 6.7,
    "medios": 2
   },
   {
@@ -217,7 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:07:50.000Z",
    "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
-   "calor": 3.5
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -227,7 +318,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T19:06:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1687&height=949",
-   "calor": 15,
+   "calor": 14.1,
    "medios": 4
   },
   {
@@ -238,7 +329,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 2.5
+   "calor": 1.6
   },
   {
    "deporte": "beisbol",
@@ -248,7 +339,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T16:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/fedom-destaca-ano-historico-del-beisbol-dominicano-en-2026-0b78c942-focus-0-0-400-300.jpg",
-   "calor": 11.9,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -374,16 +465,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "La noche del ‘flu game’ de Austin Reaves",
-   "resumen": "Otra vez sin Luka Doncic, los Lakers responden tras dos derrotas muy feas y después de una primera parte complicada y arrasan a los Grizzlies en el tercer cuarto.",
-   "enlace": "https://as.com/baloncesto/nba/la-noche-del-flu-game-de-austin-reaves-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T05:25:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/62CHFMMEGNJSHKSQ5Q54AIZNW4.jpg?auth=2a832f054e98fd28736197c66b973d3ffe7513e31a6eacd65c5e22688cfe0878",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Lidom: Lograr la corona de campeón es misión difícil",
    "resumen": "En los 50 juegos de la serie regular los equipos Licey , Escogido , Águilas, Estrellas, Gigantes y Toros, pasan por un proceso de metamorfosis que incluye manager y jugadores. En la serie semifinal…",
@@ -426,47 +507,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Marte, Luciano y Domínguez oxigenaron estatus a los ojos de MLB",
-   "resumen": "A un bateador se le tolera fallar más de siete de cada 10 turnos (en MLB fue de 7.55 en 2026), pero el pelotero se prepara para cada aparición (entre lo físico, mental y horas de videos) como el…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb/3759682",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-28T01:00:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/marte-luciano-y-dominguez-oxigenaron-estatus-a-los-ojos-de-mlb-bc459f43-focus-0.28-0.42-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Erik González quiere decir adiós al juego de pelota como SS",
-   "resumen": "Erik González tiene en el bolsillo otro Guante de Oro . A los 35 años, viene de disputar 45 partidos en el exigente campo corto, líder en una posición donde solo cuatro jugadores alcanzaron los 25…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-erik-gonzalez-quiere-decir-adios-al-juego-de-pelota-como-ss/3759575",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T23:59:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-erik-gonzalez-quiere-decir-adios-al-juego-de-pelota-como-ss-6e0f9fdf-focus-0.01-0.58-400-300.jpg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Milagro de Mara y sus Thunder",
-   "resumen": "Los Thunder hicieron descansar a varios de sus jugadores principales menos a Aday Mara, uno de los que lideró el asalto a los Rockets en Houston. Mucho mérito.",
-   "enlace": "https://as.com/baloncesto/nba/milagro-de-mara-y-sus-thunder-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-27T23:55:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JDF5DJQQ45O45B46W4NA44K3ZQ.jpg?auth=b50f9cde7944c44090688c1bd72ed3611e82d53a9d4a0d1f5855266b0481a102",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Vladimir Guerrero Jr. fuera por virus estomacal",
-   "resumen": "Los Tigres del Licey anunciaron que Vladdy Jr. no estará en la alineación por virus estomacal.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261227/vladimir-guerrero-jr-fuera-virus-estomacal_935198.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-27T22:28:04.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a06c2a39a8.r_d.1203-798-0.jpeg",
-   "calor": 3.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Las extrañas escenas de Jake Paul tras el brutal KO que sufrió: paseo en un lujoso yate con Jutta Leerdam y una incómoda visita a un DJ",
    "resumen": "El boxeador e influencer estadounidense compartió varios momentos de su estadía navideña en Emiratos Árabes Unidos junto a su pareja y distintas actividades luego de su pobre regreso al ring",
@@ -474,50 +514,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom blinda el round robin con estrictas revisiones contra sustancias",
-   "resumen": "La expulsión de Trevor Bauer por uso de sustancias para mejorar el agarre de la pelota ha llevado la Lidom a poner candado o al menos cámaras de seguridad . La revisión no se limitará a los…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-blinda-el-round-robin-con-estrictas-revisiones-contra-sustancias/3759689",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T21:51:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-blinda-el-round-robin-con-estrictas-revisiones-contra-sustancias-29c2f1ef-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Robles: “El ánimo estuvo al 100%, es lo que necesitamos”",
-   "resumen": "Inició el Round Robin y los bicampeones nacionales Leones del Escogido obtuvieron victoria ante los Tigres del Licey, superándolos 7-4 este domingo en el estadio Quisqueya Juan Marichal . Para…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-robles-el-animo-estuvo-al-100-es-lo-que-necesitamos/3759687",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T21:50:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom-robles-el-animo-estuvo-al-100-es-lo-que-necesitamos-5d27610f-focus-min0.02-0.34-400-300.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Escogido hace rally de cuatro en la décima y vence al Licey",
-   "resumen": "Los Leones del Escogido iniciaron el Round Robin semifinal de la pelota invernal dominicana con una victoria 7 carreras por 4 sobre los Tigres del Licey este domingo en el Estadio Quisqueya Juan…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-escogido-hace-rally-de-cuatro-en-la-decima-y-vence-al-licey/3759678",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T21:19:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--escogido-hace-rally-de-cuatro-en-la-decima-y-vence-al-licey-43d09d2e-focus-0.05-0.51-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Estrellas se imponen a las Águilas Cibaeñas en el RR",
-   "resumen": "Las Estrellas Orientales derrotaron 5 carreras por 1 a las Águilas Cibaeñas en el Estadio Tetelo Vargas, logrando así su primera victoria en el arranque del Round Robin semifinal de la Lidom . La…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/27/lidom-estrellas-se-imponen-a-las-aguilas-cibaenas-en-el-rr/3759675",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-27T21:07:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/lidom--estrellas-se-imponen-a-las-aguilas-cibaenas-en-el-rr-1e30b306-focus-min0.18-0.53-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -532,6 +529,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910209",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-29T02:00Z",
+   "titulo": "Devin Booker anota 32 y los Suns vencen a los Warriors",
+   "entradilla": "Los Suns derrotaron 110-107 a los Warriors el lunes 28 de diciembre en el Mortgage Matchup Center.",
+   "parrafos": [
+    "Por los Suns, Devin Booker fue el máximo anotador con 32 puntos, Khaman Maluach capturó 9 rebotes y Dejounte Murray repartió 6 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Suns lo ganaron 39-21.",
+    "En los Warriors, Brandon Williams fue el máximo anotador con 34 puntos, Charles Bassey capturó 12 rebotes y Gui Santos repartió 8 asistencias.",
+    "Los Suns quedan con récord de 16-16; los Warriors, con 16-17."
+   ],
+   "marcador": {
+    "visita": "Warriors",
+    "vc": 107,
+    "local": "Suns",
+    "lc": 110
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Warriors",
+      26,
+      21,
+      33,
+      27,
+      107
+     ],
+     [
+      "Suns",
+      21,
+      39,
+      31,
+      19,
+      110
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910208",
    "tipo": "cronica",
@@ -3435,24 +3482,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-29T02:00Z",
-   "local": "Suns",
-   "visita": "Warriors",
-   "lc": 103,
-   "vc": 93,
+   "fecha": "2026-12-29T03:30Z",
+   "local": "Nuggets",
+   "visita": "Timberwolves",
+   "lc": 93,
+   "vc": 103,
    "vivo": true,
-   "estado": "4:35 - 4th"
+   "estado": "4:08 - 4th"
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-29T03:30Z",
-   "local": "Nuggets",
-   "visita": "Timberwolves",
-   "lc": 22,
-   "vc": 31,
-   "vivo": true,
-   "estado": "5.2 - 1st"
+   "fecha": "2026-12-29T02:00Z",
+   "local": "Suns",
+   "visita": "Warriors",
+   "lc": 110,
+   "vc": 107,
+   "estado": "Final",
+   "cid": "c-nba-401910209"
   },
   {
    "deporte": "baloncesto",
@@ -4072,17 +4119,17 @@ window.DATOS = {
        "10"
       ],
       [
-       "Golden State Warriors",
+       "Phoenix Suns",
        16,
        16,
        ".500",
        "11"
       ],
       [
-       "Phoenix Suns",
-       15,
+       "Golden State Warriors",
        16,
-       ".484",
+       17,
+       ".485",
        "11.5"
       ],
       [

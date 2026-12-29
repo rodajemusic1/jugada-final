@@ -1,7 +1,88 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T05:59:41.431Z",
+ "actualizado": "2026-12-29T07:35:00.830Z",
  "noticias": [
+  {
+   "deporte": "boxeo",
+   "titulo": "Jake Paul: “Tengo que decidir si sigo peleando o no”",
+   "resumen": "En declaraciones en el World Sports Summit el boxeador deja entrever su retirada tras su derrota ante Doumbé y asegura que, si vuelve a competir, lo haría ante KSI.",
+   "enlace": "https://as.com/masdeporte/polideportivo/jake-paul-tengo-que-decidir-si-sigo-peleando-o-no-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T07:26:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T07:09:07.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
+   "resumen": "Un fan que quería hacerse un selfie con Lamine acabó golpeándo al jugador accidentalmente. El gesto ha causado todo tipo de reacciones en redes.",
+   "enlace": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T07:07:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TEWUUKEIFBFBZAWQX2MQA24BG4.png?auth=166c9a50408fb464bd06c47138804518b0488290c0c0cb83681d7e3fb8249557",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Rudy Gobert y la fórmula anti-Jokic",
+   "resumen": "En cuadro y tras el golpe de la lesión de Jonathan Kuminga el domingo, los Wolves ganaron en Denver con un partidazo de Jaden McDaniels y Rudy Gobert.",
+   "enlace": "https://as.com/baloncesto/nba/rudy-gobert-y-la-formula-anti-jokic-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T07:05:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los detalles de la “Ciudad Deportiva de Independiente” que financiará el Kun Agüero en Villa Domínico",
+   "resumen": "El ex futbolista, que es parte de la nueva dirigencia del Rojo, inició las recorridas para un proyecto de ampliación que contempla más de 3 mil metros cuadrados de obra",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/los-detalles-de-la-ciudad-deportiva-de-independiente-que-financiara-el-kun-aguero-en-villa-dominico/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T06:56:09.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RMXBUZPKF5DGFLVZE3UKV4QYMQ.jpg?auth=afa3f0bfb15603d2e203f27407c4ad5b13ab3726be0ce4c2b0f4cc64cb7a8990&smart=true&width=1920&height=1080",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El día que Maradona les salvó la vista a dos pequeños gemelos y el gesto que sorprendió a dos estrellas: “Nadie se enteró”",
+   "resumen": "En 2005, el Diez encabezó una colecta solidaria en silencio que involucró a figuras de distintos equipos del fútbol italiano. Y se le apareció de sorpresa al plantel de la Roma, donde causó una…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/el-dia-que-maradona-les-salvo-la-vista-a-dos-pequenos-gemelos-y-el-gesto-que-sorprendio-a-dos-estrellas-nadie-se-entero/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T06:45:05.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/II2QXI52TFDUJD455WNRTF7IFA.jpeg?auth=740c2be3f872ad82951c483d54364033bfa2bb21e4e8b9e27063962a85fa8703&smart=true&width=1071&height=603",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rüdiger quiere más años, pero escucha ofertas de fuera",
+   "resumen": "El central termina contrato en verano, está feliz en el proyecto y a expensas de una llamada del club para renovar. Tiene más opciones.",
+   "enlace": "https://as.com/futbol/rudiger-quiere-mas-anos-pero-escucha-ofertas-de-fuera-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T06:30:22.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261011/1224322_170049_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "La máquina verde del 12+1",
+   "resumen": "Si ganan mañana en Chicago, los Celtics cerrarán diciembre con pleno de victorias, incluida la final de la NBA Cup. Por ahora, sin rival en el Este.",
+   "enlace": "https://as.com/baloncesto/nba/la-maquina-verde-del-121-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T06:00:10.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
+   "calor": 6.7
+  },
   {
    "deporte": "baloncesto",
    "titulo": "El Valencia visita a un Baskonia al alza",
@@ -10,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CADUJ6ZVNZAZDF7UGBE5AIC2PQ.png?auth=62d9bf4c3d01e36ceae38bebc8b84dc9f4ff1ae25a727f895e760047bda2b932",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -30,7 +111,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 8.6
+   "calor": 7.8
   },
   {
    "deporte": "beisbol",
@@ -40,7 +121,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": 8.5
+   "calor": 7.7
   },
   {
    "deporte": "boxeo",
@@ -50,7 +131,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 6.4
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -60,7 +141,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 6.1
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -70,7 +151,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T03:01:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DHVGSHT6XBEJJC7UR4Q7WA6SMU.png?auth=b82510d0d6997c48c06bbcc6dda8cc82054b5757d423eca313d69209187ecfae&smart=true&width=1920&height=1080",
-   "calor": 6
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -80,7 +161,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": 7.7
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -90,7 +171,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T01:58:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2FYU7WFHURA5NMKF2X7GDZSKAM.png?auth=e38b62097b7db80a30add4ddc22685bbc065009a1718e779589a55c4434577fc&smart=true&width=2752&height=1536",
-   "calor": 5.5
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -100,7 +181,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T01:54:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 11.5,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -111,7 +192,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones-49d7b5e3-focus-0-0-400-300.jpg",
-   "calor": 7.3
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -121,7 +202,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T01:05:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R5F7BMJ2I5GRVNHNFMVIVIVDQM.jpg?auth=26c24ad83cad7d8f475cc180171bd7a61f17e34d25d4adc8e07614b67500a5b6&smart=true&width=1920&height=1080",
-   "calor": 9.1,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -132,7 +213,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0-0-400-300.jpg",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -142,7 +223,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/un-toque-por-tercera-a-las-bases-del-beisbol-latinoamericano-efbf09e5-focus-0-0-400-300.jpg",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "beisbol",
@@ -152,7 +233,47 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-leones-vienen-de-atras-en-el-noveno-para-mantener-invicto-5e1baf54-focus-0.1-0.54-400-300.jpg",
-   "calor": 6.9
+   "calor": 6.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Liga de los esprinters: Valera casi rompe el récord de Vinicius",
+   "resumen": "El futbolista del Elche alcanzó los 35,96 Km/h ante el Racing. Segunda mejor marca de LaLiga en la última década; casi rompe el récord de Vinicius de la temporada 23-24",
+   "enlace": "https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T00:36:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCW5DZEXTRFVTIK7YYMHXCPA2M.jpg?auth=80de27b94a63e2537196841803b11ade7f600227a8e39004d51c0343212d5171",
+   "calor": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Inscripciones a contrarreloj",
+   "resumen": "Los clubes lamentan que sus primeros refuerzos, como el de Prpic por el Levante, corren peligro de no ser inscritos a tiempo para poder debutar.",
+   "enlace": "https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T00:35:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NZ5XIUN2OBDFPA3MPVPQ6FZQ2A.jpeg?auth=f566f022ccaf73194ca1c774569dc35ed4e3828c9320267fa57468a5bb4f4758",
+   "calor": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El 2027 y el Depor esperan a Yeremay",
+   "resumen": "El canario se llevó la gran alegría del ascenso, pero en lo personal ha vivido un complicado 2026 marcado por la pubalgia y un bajón de rendimiento que lo han mandado al banquillo las tres últimas…",
+   "enlace": "https://as.com/futbol/primera/el-2027-y-el-depor-esperan-a-yeremay-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T00:34:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RZYLMZWXU5FNXNEFEYHUUALF4A.jpg?auth=3fb7ec6318ae58c49aa43c328a30b6a6b0eb2fb67aa352118f65d04383811042",
+   "calor": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Destino sorpresa para Donnarumma en plena tormenta",
+   "resumen": "Debido a los altibajos en el rendimiento del portero italiano y al ‘Caso City’, podría estar perfilándose un regreso del portero a Italia el próximo verano.",
+   "enlace": "https://as.com/futbol/internacional/destino-sorpresa-para-donnarumma-en-plena-tormenta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T00:32:56.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -162,7 +283,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/aguilas-remontan-ante-el-licey-ganan-primero-del-round-robin-544a813b-focus-min0.46-0.54-400-300.jpg",
-   "calor": 10.5,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -173,7 +294,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T00:02:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GOCWZBORRJF3JP5JEPPKIYCACI.png?auth=a7b2f9c5d46b1a91aaa841026fa3df9844c48064fc98849bffe8492af93a5c2a&smart=true&width=2752&height=1536",
-   "calor": 4.5
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -183,7 +304,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T23:20:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/LFBUMTCIPRDWXJU2UXVRBAJB6E.jfif?auth=9fbdbe3eb29a0dac411906a57a80fb87666bfff0726c76e2896b5bb73fdc8b0d&smart=true&width=960&height=540",
-   "calor": 12.2,
+   "calor": 11.4,
    "medios": 3
   },
   {
@@ -194,37 +315,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T22:50:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/07/01/mundial-de-futbol-2026-mexico-avanza-a-8vos-vence-a-ecuador-1cf2bdd7-focus-min0.27-0.13-400-300.jpg",
-   "calor": 3.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mate, reposera y sol: la foto que compartió Messi de sus vacaciones en Funes a horas de convertirse en propietario de un nuevo club",
-   "resumen": "El futbolista de Inter Miami disfruta del descanso en familia en su ciudad natal, mientras se confirmó su llegada como nuevo dueño del Nueva Elda Fútbol Sala de España",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/mate-reposera-y-sol-la-foto-que-compartio-messi-de-sus-vacaciones-en-funes-a-horas-de-convertirse-en-propietario-de-un-nuevo-club/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T22:22:55.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1eaf669416cbbbf1044343e7a3b8482593cecd21181d82f38cdaca1fbad3038d&smart=true&width=640&height=360",
-   "calor": 3.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Soy la flor del mal en una pradera de colores”",
-   "resumen": "Éric Cantona se cita con AS para charlar sobre ‘La Retirada’, el documental en el que reconstruye la huida de sus abuelos de las tropas franquistas en 1939. Y avisa: “El auge del fascismo se nutre de…",
-   "enlace": "https://as.com/futbol/soy-la-flor-del-mal-en-una-pradera-de-colores-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T22:00:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AO5LHXTM55DHPFEUQFGAIW4F6Q.jpg?auth=b6e0a121db65c57a2f8771a4d8927253e0240b0bb93792c630885ef384f9722f",
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La contundente defensa de una figura del Atlético de Madrid a Julián Álvarez tras su frustrada venta al Barcelona: “Es maravilloso”",
-   "resumen": "Marcos Llorente respaldó al delantero argentino: “Se ha podido equivocar, pero al final las cosas ya están hechas”",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/la-contundente-defensa-de-una-figura-del-atletico-de-madrid-a-julian-alvarez-tras-su-frustrada-venta-al-barcelona-es-maravilloso/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T21:56:46.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CBBN2YBCCNHJXAPCZ6JNIU7XKI.JPG?auth=7a424a2a56765bd136d2bd916ef5ba65902a479f920b5807a9e902cc5ff8efdc&smart=true&width=3039&height=1710",
-   "calor": 3.5
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -234,70 +325,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T21:51:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32d98deec9d.r_d.471-216-0.jpeg",
-   "calor": 9.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pablo Durán, pesadilla para el Deportivo",
-   "resumen": "El Búfalo de Tomiño anotó el tanto de la victoria del filial del Celta en Riazor, contra el primer equipo coruñés, en octubre de 2023.",
-   "enlace": "https://as.com/futbol/primera/pablo-duran-pesadilla-para-el-deportivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T21:50:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FGHO7X3AINBXJKCLQW5ZWVXQB4.jpg?auth=3d7093d8abbdd54e0b7ac30d0a539797d1f07f2d4cdec0926b23d4aa8c62242f",
-   "calor": 3.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Everton da un paso al frente por Roberto",
-   "resumen": "El club de Liverpool, que ofrecía al Sporting de Portugal 45 millones por Luis Suárez, está dispuesto a abonar la cláusula del delantero del Espanyol, según ‘The Times’.",
-   "enlace": "https://as.com/futbol/primera/el-everton-da-un-paso-al-frente-por-roberto-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T21:08:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RQNAGBNKFRKOLNWEWRTT3IHS2M.jpg?auth=c705a4ddfcce0417b829016f4251d511e2bfbc0e929378f9cc22ac5e9c959e65",
-   "calor": 3.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los Globe Soccer Awards 2026 en imágenes",
-   "resumen": "La entrega de premios de los Globe Soccer Awards en Dubái reconoce anualmente a los mejores del año del mundo del fútbol.",
-   "enlace": "https://as.com/futbol/fotorrelato/los-globe-soccer-awards-2026-en-imagenes-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T21:05:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PKEP3TDHIBHMRGUTHSNW6JDFPI.jpg?auth=795ad274fbf12b0c7f3e125b8e3bf2093a54adc1c1accd500b0c6bbfabc71efa",
-   "calor": 11,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oporto 3-1 Nacional: goles, resumen y resultado",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/oporto-nacional-en-directo-primeira-liga-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T20:29:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JMJBEHSGCNIYDCQ2KRKYTAXTIM.jpg?auth=01e8d2b006e7de104856680b4b94c5fb8d4257f2225fda82fe101be77d9c699f",
-   "calor": 2.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
-   "resumen": "Sergio Rochet, guardameta de Uruguay que estuvo cerca de aterrizar en el fútbol argentino en 2022, se convertirá en refuerzo del elenco estadounidense",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T20:25:59.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 10.7,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Boca Juniors avanzó en las negociaciones para incorporar a un jugador del fútbol francés: “Está cada vez más cerca”",
-   "resumen": "El Xeneize se quiere reforzar de cara a la Copa Libertadores y las conversaciones para apuntalar un sector clave de la cancha “están en marcha”",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/boca-juniors-avanzo-en-las-negociaciones-para-incorporar-a-un-jugador-del-futbol-frances-esta-cada-vez-mas-cerca/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T20:22:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DCJC3P65D5BUTFKSXC5VWVNOWI.jpg?auth=269123e4a4a38509a027206ac9333fa2c45fd8ddc06c956c3616da49d01802b6&smart=true&width=3022&height=1700",
-   "calor": 6.7,
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -308,7 +336,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:07:50.000Z",
    "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
-   "calor": 2.6
+   "calor": 1.8
   },
   {
    "deporte": "futbol",
@@ -318,7 +346,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T19:06:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1687&height=949",
-   "calor": 14.1,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -329,7 +357,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -445,26 +473,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Desgracias y sustos en la Bahía",
-   "resumen": "Problema de rodilla para Stephen Curry. Mala noticia tras la victoria de los Warriors contra unos Wolves en ruta descendente y que perdieron por lesión a Kuminga.",
-   "enlace": "https://as.com/baloncesto/nba/desgracias-y-sustos-en-la-bahia-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T07:24:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNZKLWUCSZNSZK7IK7GLZQX2CI.jpg?auth=b22b632b180118f7a007d9857562c3886afe4553c4afaa09da693796fc0914ec",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Antetokounmpo, tenemos un problema",
-   "resumen": "Los Heat vuelven a perder de forma calamitosa: una ventaja de 22 puntos se acabó convirtiendo en una desventaja de 19 contra unos Hornets en estado de gracia.",
-   "enlace": "https://as.com/baloncesto/nba/antetokounmpo-tenemos-un-problema-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T06:21:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3A6CCDNMWVMZZJ34BSHN56MMBE.jpg?auth=b4adc084e1905cdcff3a4de9e79f89708193ebe90961e5d485614c5694671ab7",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Lidom: Lograr la corona de campeón es misión difícil",
    "resumen": "En los 50 juegos de la serie regular los equipos Licey , Escogido , Águilas, Estrellas, Gigantes y Toros, pasan por un proceso de metamorfosis que incluye manager y jugadores. En la serie semifinal…",
@@ -482,7 +490,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:26:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -492,7 +500,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:21:06.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b8c013c80.r_d.632-365-0.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -503,7 +511,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:13:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b7798aac3.r_d.138-328-0.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -514,7 +522,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": -4.5
+   "calor": -0.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -529,6 +538,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910210",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-29T03:30Z",
+   "titulo": "Los Timberwolves se imponen 113-101 ante los Nuggets",
+   "entradilla": "Los Timberwolves derrotaron 113-101 a los Nuggets el lunes 28 de diciembre en el Ball Arena.",
+   "parrafos": [
+    "Por los Timberwolves, Jaden McDaniels fue el máximo anotador con 25 puntos, Rudy Gobert capturó 20 rebotes y LaMelo Ball repartió 7 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Timberwolves lo ganaron 37-27.",
+    "En los Nuggets, Nikola Jokic fue el máximo anotador con 32 puntos y 7 rebotes y Jamal Murray repartió 9 asistencias.",
+    "Los Timberwolves quedan con récord de 22-12; los Nuggets, con 18-13."
+   ],
+   "marcador": {
+    "visita": "Timberwolves",
+    "vc": 113,
+    "local": "Nuggets",
+    "lc": 101
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Timberwolves",
+      31,
+      37,
+      18,
+      27,
+      113
+     ],
+     [
+      "Nuggets",
+      22,
+      27,
+      24,
+      28,
+      101
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910209",
    "tipo": "cronica",
@@ -3485,10 +3544,10 @@ window.DATOS = {
    "fecha": "2026-12-29T03:30Z",
    "local": "Nuggets",
    "visita": "Timberwolves",
-   "lc": 93,
-   "vc": 103,
-   "vivo": true,
-   "estado": "4:08 - 4th"
+   "lc": 101,
+   "vc": 113,
+   "estado": "Final",
+   "cid": "c-nba-401910210"
   },
   {
    "deporte": "baloncesto",
@@ -4077,18 +4136,18 @@ window.DATOS = {
        "4.5"
       ],
       [
-       "Memphis Grizzlies",
+       "Minnesota Timberwolves",
        22,
        12,
        ".647",
        "6"
       ],
       [
-       "Minnesota Timberwolves",
-       21,
+       "Memphis Grizzlies",
+       22,
        12,
-       ".636",
-       "6.5"
+       ".647",
+       "6"
       ],
       [
        "Dallas Mavericks",
@@ -4100,9 +4159,9 @@ window.DATOS = {
       [
        "Denver Nuggets",
        18,
-       12,
-       ".600",
-       "8"
+       13,
+       ".581",
+       "8.5"
       ],
       [
        "Oklahoma City Thunder",

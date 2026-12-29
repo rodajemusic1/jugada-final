@@ -1,7 +1,99 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T19:59:38.975Z",
+ "actualizado": "2026-12-29T20:55:51.520Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Los detalles del llamado de Messi a un goleador del Ascenso para que fuera refuerzo de uno de sus clubes: “Está detrás de los detalles”",
+   "resumen": "El astro rosarino se comunicó personalmente con Martín Pino, máximo goleador del fútbol argentino en 2026, para llevárselo al CD Eldense",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/los-detalles-del-llamado-de-messi-a-un-goleador-del-ascenso-para-que-fuera-refuerzo-de-uno-de-sus-clubes-esta-detras-de-los-detalles/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T20:52:42.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/F6EK4ZDZRNGMXLLKERG2XC54NE.png?auth=a1fa5eff67f8924d3a462ce1755d2a69962a6ab47c361f52d989342d9924a053&smart=true&width=1920&height=1080",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Everton - Manchester City en directo: Premier League hoy, en vivo",
+   "resumen": "Sigue el Everton - Manchester City, en vivo y en directo online hoy, partido correspondiente a la jornada 18 de la Premier League.",
+   "enlace": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T20:46:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7DSJT3TBBJADN5C5PZFCX2UFE.jpg?auth=09e983e7b759b642b03bfadc12308ca1f4056aa9e0b8583aa447152d76afdc75",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Real Madrid - Dubái, en directo: Euroliga 2026/27 hoy en vivo",
+   "resumen": "Sigue en directo la retransmisión del partido de la jornada 20 de la Euroliga 2026/27 entre Real Madrid y Dubái; hoy, a las 21:00 horas, en AS.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T20:41:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLMHKP6E4NDNHMERDAN3BSH5RM.jpg?auth=57bb2228d75518f94e8b9332e319c0e0b889cd907f14042590b9a276991259bd",
+   "calor": 19.4,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pelotazo desde mitad de cancha, control impecable y definición precisa: el golazo de Lionel Messi para abrir el marcador ante Cabo Verde",
+   "resumen": "Antes de la media hora del primer tiempo, el capitán argentino anotó otro gran tanto para poner el 1-0 contra los africanos y sumar el séptimo en su cuenta personal en la presente Copa del Mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/07/03/pelotazo-largo-control-impecable-y-definicion-precisa-el-golazo-de-lionel-messi-para-abrir-el-marcador-ante-cabo-verde/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T20:14:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/I36RIVY4QRHORGL565S4CUYSN4.JPG?auth=45b3a281d879cac38e60ca143abd49bfe23810b173b341e752eb1c10effbe429&smart=true&width=1389&height=781",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La palabra de Messi tras el triunfo de Argentina ante Austria: del enojo por el penal errado al “pasito a pasito” de la ilusión",
+   "resumen": "El capitán anotó dos goles en la segunda victoria de la Albiceleste en el Mundial e hizo historia: “Es espectacular por cómo se dio”",
+   "enlace": "https://www.infobae.com/deportes/2026/06/22/la-palabra-de-messi-tras-el-triunfo-de-argentina-ante-austria-del-enojo-por-el-penal-errado-al-pasito-a-pasito-de-la-ilusion/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T20:12:29.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/UU24G2QIVNBXNLGVCQRUW3IFSI.JPG?auth=9b043bf2706caa4ef307c458cab54d3ad4bce0f91a4c386039e82d1be8814fd8&smart=true&width=3594&height=2022",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El gol de tiro libre de Lionel Messi ante Jordania en el Mundial: el efusivo festejo de Anto Roccuzzo con sus hijos",
+   "resumen": "El capitán ingresó desde el banco de suplentes, anotó el 3-1 y sumó su sexto grito en la Copa del Mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/06/28/el-gol-de-tiro-libre-de-lionel-messi-ante-jordania-en-el-mundial-el-efusivo-festejo-de-anto-roccuzzo-con-sus-hijos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T20:05:04.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/JWBLBJ3XIBCQDDJLD4IAE2PZCE.JPG?auth=8aebcf453e890fec850697f16f2301b370abc6b5ef32bf33d46b6c6154789c5d&smart=true&width=4005&height=2253",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Betis logra la triple corona",
+   "resumen": "Los verdiblancos ganaron al Madrid (0-2) y se alzaron con su tercer título de 2026. Ratificaron en Las Palmas la hegemonía demostrada en Brunete y Orlando.",
+   "enlace": "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T20:03:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIVRLKLTA5CJVLUBVOAJ3XOW2Y.jpeg?auth=33c1ef7a0d889dd320aa325e378a1ee95edc244866bbb457a35e0cf1dc947a81",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“La pelota de los tres goles de Messi”: el video que publicó Claudio Tapia tras el triunfo de Argentina y el detalle que hizo furor",
+   "resumen": "El presidente de la AFA le entregó el balón al capitán luego de su gran actuación en el debut de la Albiceleste en el Mundial",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/la-pelota-de-los-tres-goles-de-messi-el-video-que-publico-claudio-tapia-tras-el-triunfo-de-argentina-y-el-detalle-que-hizo-furor/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T20:01:31.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/IMGNGNPQ4RHANGN2IGQDJENS5E.png?auth=4f16fe7ff8c9707887bedeafbfdd0486b8f7829a5572142ef0496ebc2cb90c69&smart=true&width=473&height=266",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:57:23.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "La foto familiar que subió Antonela Roccuzzo tras otro golazo de Lionel Messi en la victoria de Argentina ante Jordania en el Mundial",
@@ -10,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T19:54:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MAWLSW36DFBW7CXWAGDTEY7KGE.png?auth=c0452ccb95bd1c17f9a925fa23a9c0d23c2311eb86b596f1d87029717d21eaf1&smart=true&width=2752&height=1536",
-   "calor": 7.5
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -20,40 +112,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T19:50:49.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KCWIPI3HKVBLTPCTPBIXNSB4IM.jpg?auth=326a536db7c7e363903e7c4ce68d0b7c1bf062b3445ecac4490db0d14488994a&smart=true&width=1920&height=1080",
-   "calor": 7.4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Real Madrid - Dubái, en directo: Euroliga 2026/27 hoy en vivo",
-   "resumen": "Sigue en directo la retransmisión del partido de la jornada 20 de la Euroliga 2026/27 entre Real Madrid y Dubái; hoy, a las 21:00 horas, en AS.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:50:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6AGIJCCAGNMOLHFDOKVUKIC2H4.jpg?auth=7db788cd4617822dba392c407d7b62105b197c4605faa7ebc0b836690be30757",
-   "calor": 19.4,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "LaLiga FC Futures, en directo: semifinales y final, en vivo y online",
-   "resumen": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta. La final, a las 20h.",
-   "enlace": "https://as.com/futbol/laliga-fc-futures-en-directo-semifinales-y-final-en-vivo-y-online-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:50:37.000Z",
-   "imagen": null,
-   "calor": 9.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Everton - Manchester City en directo: Premier League hoy, en vivo",
-   "resumen": "Sigue el Everton - Manchester City, en vivo y en directo online hoy, partido correspondiente a la jornada 18 de la Premier League.",
-   "enlace": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:50:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SCT4NLPKBJGLJ65675ANNF77U.jpg?auth=2ca5afec086c093e15d95917cfc922460541806594b1fc5e0947d92dcb1148e3",
-   "calor": 11.4,
-   "medios": 2
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -63,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:48:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFWXRLSD3JG6HHVTQWZDOEIM6Y.png?auth=081228abe50bb57aa647f1e6f9cb86f749fc43ffe59bd613684fa0eaa20e9388",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -73,7 +132,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T19:42:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CZLCSDLQ5VBXDPK5FUHOUB6M4U.JPG?auth=2ef160f5f392e4408ddce0c265aa2ad7bc3af77ab74eb7e40ac1f4a719b4997d&smart=true&width=7321&height=4797",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -83,7 +142,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T19:38:21.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IIPNGJOQWJEIVD5NQHBDQJDKUY.JPG?auth=4e39c9d1f6a516dca578275960bdd809c48474317ee154b144d5ccb5673d9c3f&smart=true&width=2933&height=1933",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -93,7 +152,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T19:38:10.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/X2Q3KROKEVASVFH3W7X2KCGG74.JPG?auth=0f216fd43902ed88f473a27472a724d53ade087f419c016ce11dfb55a61f21e9&smart=true&width=2287&height=1286",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -103,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G4TJYHGJBBLHNAMNNXASYYACOM.jpg?auth=75c2c6337df4618946c88bd0ed8dd13fcb0cc1bc82cc9ec2814fafa6bf94a167",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -113,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKKTBC667JLFJOYZP62FMNXE3A.jpg?auth=044119634f59ddfa40ac1cce7c04a7dd97b6b91236b19d495c1b8fdac4ded356",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -123,38 +182,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:17:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MI5TZWKVOZK6PHAPFCUZ23IX5I.jpg?auth=ad0f3c77e7d222ea75a55efbc0d71c6933ccfd6918438c83afeaea133fbc559d",
-   "calor": 11.1,
+   "calor": 10.7,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T18:50:26.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El nuevo acuerdo de Hermoso con la Roma",
-   "resumen": "Los representantes de Mario Hermoso y los directivos de la Roma están arreglando los últimos detalles antes de hacer oficial la renovación del contrato del defensa español con los giallorossi.",
-   "enlace": "https://as.com/futbol/internacional/el-nuevo-acuerdo-de-hermoso-con-la-roma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T18:45:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z4PH4K5X4FBCJOIQUNPNVA6FGU.jpg?auth=333ee82a62dc2778f2dca18744b3eab8a4b38e970d496d95c56c39584647c64d",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "André, por Kevin de Bruyne",
-   "resumen": "Según pudo confirmar AS, el Nápoles cierra la contratación del brasileño, procedente del Corinthians. Firma por cinco temporadas, hasta 2032.",
-   "enlace": "https://as.com/futbol/internacional/andre-por-kevin-de-bruyne-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T18:43:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/24VRH4ETPNGF5E5PJ5IMUF3N3E.jpeg?auth=87258fd235a302cc24342323b8ac2c7911352908b28c4a9dcee4606a89ca0532",
-   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -164,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:42:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +203,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T18:35:56.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33fd46575b1.webp",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -185,37 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW3UCQMNQZBF3BIHUWCZYE5EOU.jpg?auth=bc13f85ff8244fee22c6433613dc3442eaae320e08c1b2662b951ce56b208b58",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Van Bommel impresionó a la expedición del Atleti",
-   "resumen": "Llorente identificó al extremo del PSV como el rival más duro al que ha defendido. Muchos en el club rojiblanco quedaron encandilados con su actuación en el 1-1 de Eindhoven. Pero es una pieza…",
-   "enlace": "https://as.com/futbol/primera/van-bommel-impresiono-a-la-expedicion-del-atleti-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T18:03:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HLCPZSVNXVJKNKJJVTFLRVGZ4Y.jpg?auth=32c116a1ac74f81dbf64799e3836fe9755ee8ca5367bae13d3b8f5a38716c58f",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Konaté: “Todavía me preguntan, ‘¿Por qué te fuiste del Liverpool?’\"",
-   "resumen": "El central del Real Madrid se abre a ‘BBC Sport’ sobre su salida de los ‘Reds’, su sueño madridista y ser el mejor del mundo.",
-   "enlace": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T17:47:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T6FSGAKEBRCK5KDOKLICXLNLKY.JPG?auth=378d9f5d14efa1228a2382b3f0ca439a6cba97148521b17b5c57809f6d136de6",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Depor pondrá autobuses gratuitos para sus aficionados en el derbi",
-   "resumen": "Fletará ocho autocares que saldrán de Riazor el domingo por la tarde y regresarán tras el duelo con el Celta. El partido fue declarado de alto riesgo.",
-   "enlace": "https://as.com/futbol/primera/el-depor-pondra-autobuses-gratuitos-para-sus-aficionados-en-el-derbi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T17:46:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BGYY6T52QBDCHIHJ7VR4NIEKXU.jpg?auth=12119aea28b306d86551329053c0e9f913293520f45eebb6a6d4205484bd3edb",
-   "calor": 6.4
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T16:02:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FUQNRFTUJB4BCG64N6ZXVBH7Y.png?auth=0021f51acf093e8020b6547d6a7f72edb0096c0553ad86d7ad72fc01eec92c98",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -235,7 +234,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:45:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W6LXXXPPGJGE7N3GZUCYJ7DSAM.JPG?auth=90b85abe68f0015c48f028e06f6bd973c1eb3438a4670762e2f54c347c61cdee&smart=true&width=5167&height=3440",
-   "calor": 13.4,
+   "calor": 12.9,
    "medios": 3
   },
   {
@@ -246,7 +245,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T14:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-0-0-400-300.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -256,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:40:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -266,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:14:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "boxeo",
@@ -276,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -286,7 +285,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:37:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -296,7 +295,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "futbol",
@@ -306,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 4
   },
   {
@@ -512,17 +511,6 @@ window.DATOS = {
    "fecha": "2026-12-28T01:21:06.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b8c013c80.r_d.632-365-0.jpeg",
    "calor": -2.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Las extrañas escenas de Jake Paul tras el brutal KO que sufrió: paseo en un lujoso yate con Jutta Leerdam y una incómoda visita a un DJ",
-   "resumen": "El boxeador e influencer estadounidense compartió varios momentos de su estadía navideña en Emiratos Árabes Unidos junto a su pareja y distintas actividades luego de su pobre regreso al ring",
-   "enlace": "https://www.infobae.com/deportes/2026/12/27/las-extranas-escenas-de-jake-paul-tras-el-brutal-ko-que-sufrio-paseo-en-un-lujoso-yate-con-jutta-leerdam-y-una-incomoda-visita-a-un-dj/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-27T22:19:34.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": -0.5,
-   "medios": 2
   }
  ],
  "cronicas": [

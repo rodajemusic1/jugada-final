@@ -1,16 +1,16 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T14:12:32.928Z",
+ "actualizado": "2026-12-29T15:03:30.578Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "El entrenamiento del Barcelona con público, en imágenes",
-   "resumen": "Los jugadores del FC Barcelona se ejercitan ante la mirada de sus aficionados en una sesión especial con público en las gradas.",
-   "enlace": "https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f/",
+   "titulo": "Adu Ares cerca del top 5 de ventas del Eibar",
+   "resumen": "El traspaso del extremo al Krasnodar se ha cerrado en 4M€, además de unas variables que rondan el millón. “Afrontaremos el mercado invernal con ambición”, ha explicado el presidente Jon Ander Ulazia.",
+   "enlace": "https://as.com/futbol/adu-ares-cerca-del-top-5-de-ventas-del-eibar-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T14:09:07.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMSWCO6TAZJP5NF5QROOKJTHNU.jpg?auth=459c8eb66c14b0055b4863825a015044cd45ba91cf4079d60cdcb39e9a3ae970",
-   "calor": 7.5
+   "fecha": "2026-12-29T14:48:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QASOPI7MKZBODNPIBXWDS5PJZI.jpg?auth=ff122f379d8e7a60f0cc77f727b7ef59ffcdfcf00721ddcd16829af44edf595c",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -18,9 +18,9 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
    "fuente": "AS",
-   "fecha": "2026-12-29T13:59:21.000Z",
+   "fecha": "2026-12-29T14:32:33.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:53:44.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TVO7UYQ62VD5TBQQH6XDH5O4MM.png?auth=9d1b200861778e755e9ba7b82418ecc52e62fc4fdbbff68505b49e95a4ad479b&smart=true&width=2752&height=1536",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:44:39.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:42:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -60,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:42:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MREJZFVETNMSPDFPHFKD66ZNGY.jpg?auth=fcbc276ae56f8b9158c99b1c61cf909092c09bcf4211942c478e3f84dd1a363b",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -70,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:41:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E2DWIPJ3LJFS3NUEFEM3LDA5MM.jpg?auth=5e91328a12986f15e65b542641c1b4168cccb29dc3c070869d5ff6ecb8bbd5be",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:40:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -90,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:40:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -100,7 +100,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:28:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KIGBMOPHHFMD7O4Z6EORCRGOHQ.jpg?auth=7026874691c01f91c5d94501d9b662748f85906e17834302dc1e17c805718242",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -110,7 +110,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:23:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/52MCHQ6IPNFQ5IHX77S4WTXNEQ.jpg?auth=50a3ac1c78620905ed3c2065459ba665b9b04ef1f2aa73626c15ab375d95cb82&smart=true&width=1920&height=1080",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -120,7 +120,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:31:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2YJFGNHAJFCHZIICTRZCN3GS2Y.jpg?auth=b6105b9bc3067479c1df31d3744edbb83828549cc10eef0934b399c8b4736d53",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -130,7 +130,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:27:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HRANW5JAFVPP7FET2WVMGP6NJA.jpg?auth=ed3283dfa291a22927696a8c2834a42820b321d0ef7d9d69dc1c481b545f7f57",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -140,7 +140,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T12:23:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -150,7 +150,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:14:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -160,7 +160,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:08:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BV3B5PF4EFG2ZI3F7D6OHQ2F6Q.jpg?auth=431c2ada239979ef270926a9f42492728d62e5eb9747daedb4fdd9013967a16d",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -170,7 +170,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:07:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WOV2D4I6KJJ6FB3MEKUL4EZ4QY.jpg?auth=aef6afd15f7221c5e7fe9cbcceb3a0833d237c31adfd2cee465e253359a9d0f2",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "boxeo",
@@ -180,7 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -190,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:37:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -200,7 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -210,7 +210,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 17.1,
+   "calor": 16.7,
    "medios": 4
   },
   {
@@ -221,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -231,7 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:05:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -241,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T06:00:10.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
-   "calor": 3.4
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -251,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -261,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -271,17 +271,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.4
+   "calor": 3
   },
   {
    "deporte": "beisbol",
-   "titulo": "Las Aguilan desatan gran ofensiva y derrotan 10 vueltas por 6 al Licey",
+   "titulo": "Las Águilas desatan gran ofensiva y derrotan 10 vueltas por 6 al Licey",
    "resumen": "Desde el primer episodio los cibaeños atacaron sin piedad el pitcheo de los Tigres para lograr su primer triunfo en el Round Robin",
    "enlace": "https://listindiario.com/el-deporte/20261229/aguilan-desatan-gran-ofensiva-derrotan-10-vueltas-6-licey_935373.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 4.5
+   "calor": 8,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -291,7 +292,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "boxeo",
@@ -301,7 +302,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -311,7 +312,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -321,7 +322,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -6592,17 +6593,17 @@ window.DATOS = {
       0.20689656
      ],
      [
-      "Donovan Clingan",
-      "Trail Blazers",
+      "Rudy Gobert",
+      "Timberwolves",
       32,
-      27.125,
-      11.3125,
-      10.8125,
-      1.96875,
-      0.625,
-      2.125,
-      56.980998992919915,
-      0.75
+      31.125,
+      9.9375,
+      10.9375,
+      2.34375,
+      0.59375,
+      0.96875,
+      54.459999084472656,
+      0
      ],
      [
       "Trae Young",
@@ -6685,28 +6686,28 @@ window.DATOS = {
      [
       "Kris Dunn",
       "Nuggets",
-      30,
-      23.333334,
-      5.9,
-      3.7,
-      3.7666667,
-      1.9333333,
-      0.4,
-      43.87099838256836,
-      0.6333333
+      31,
+      23.548388,
+      5.935484,
+      3.7096775,
+      3.7419355,
+      1.967742,
+      0.38709676,
+      43.55799865722656,
+      0.6451613
      ],
      [
       "Collin Murray-Boyles",
       "Raptors",
-      25,
-      24.64,
-      11.4,
-      5.68,
-      2.12,
-      1.84,
-      1.36,
-      48.80400085449219,
-      0.56
+      26,
+      24.846153,
+      11.5,
+      5.9615383,
+      2.1153846,
+      1.8461539,
+      1.3076923,
+      49.090999603271484,
+      0.53846157
      ],
      [
       "VJ Edgecombe",
@@ -6720,6 +6721,19 @@ window.DATOS = {
       0.4516129,
       44.72200012207031,
       1.6129032
+     ],
+     [
+      "Donovan Clingan",
+      "Trail Blazers",
+      32,
+      27.125,
+      11.3125,
+      10.8125,
+      1.96875,
+      0.625,
+      2.125,
+      56.980998992919915,
+      0.75
      ],
      [
       "Aday Mara",
@@ -6824,6 +6838,19 @@ window.DATOS = {
       0.16,
       42.70100021362305,
       3.36
+     ],
+     [
+      "Tristan da Silva",
+      "Magic",
+      29,
+      30.48276,
+      14.137931,
+      3.689655,
+      1.5862069,
+      0.5862069,
+      0.1724138,
+      46.54100036621094,
+      3.275862
      ]
     ]
    },

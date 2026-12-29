@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T15:59:19.776Z",
+ "actualizado": "2026-12-29T16:59:59.312Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T16:46:25.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Boca Juniors activó el “plan salidas” y gestiona el préstamo de nueve jugadores",
+   "resumen": "El Xeneize se desprenderá de varios futbolistas que no tendrán lugar en el plantel y juveniles que necesitan rodaje",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T16:26:37.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Castro, de celebrar el título de Orlando por la tele a jugar esta final",
+   "resumen": "El jugador del Betis vivió aquella final desde la tele y esta tarde la disfrutará in situ. Además, quiere fichar a su hermano Rober, que está en el Sevilla.",
+   "enlace": "https://as.com/futbol/primera/castro-de-celebrar-el-titulo-del-betis-en-orlando-por-la-tele-a-jugar-esta-final-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T16:21:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QERKETC3JRBBJHMPHKXUU7D6GA.jpeg?auth=111dd108b5999612f3e56df8054848962d05ac6772b49d7ee1b758c50eebdf62",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resultados Euroliga, jornada 20: horarios, TV, partidos y clasificación",
+   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 20. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
+   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-20-horarios-tv-partidos-y-clasificacion-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T16:02:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FUQNRFTUJB4BCG64N6ZXVBH7Y.png?auth=0021f51acf093e8020b6547d6a7f72edb0096c0553ad86d7ad72fc01eec92c98",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Javi Villar, a un paso del Fortuna",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T15:48:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFVZM5GJVA6IJPALNVZVORVFFU.jpg?auth=0b4de5d8fb1ed380138f6594b1729a48611d4bafdbedef9793749503ee46e811",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,8 +60,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:45:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W6LXXXPPGJGE7N3GZUCYJ7DSAM.JPG?auth=90b85abe68f0015c48f028e06f6bd973c1eb3438a4670762e2f54c347c61cdee&smart=true&width=5167&height=3440",
-   "calor": 11.4,
-   "medios": 2
+   "calor": 14.9,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -31,7 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:43:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E4NIP3NLZRAH7NL2ZQW23S4IHQ.jpg?auth=24c8d7e855e61fe45d9995dcf6c71c8729805c51c2848ec69fcc96993885b057&smart=true&width=1920&height=1080",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -41,7 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:41:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -51,17 +91,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:37:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U264F4CGHFEXDE2PIJQ7267HPM.png?auth=de434654614de01234516574c92860bab9553b9d2a5dd79085d5206cdbfeff9e&smart=true&width=2752&height=1536",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "titulo": "Nueva vida para Arbeloa",
+   "resumen": "El Fulham, que ya piensa en Vítor Pereira como posible sustituto del español, recibe al Arsenal con el exmadridista en la cuerda floja: “Confío en mis jugadores”.",
+   "enlace": "https://as.com/futbol/internacional/vida-extra-para-arbeloa-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T15:28:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.2
+   "fecha": "2026-12-29T15:12:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSGR3KLHFRIJXC4HYJ64JR2OX4.jpg?auth=05ec30b854a84c749a02637e1b621407515f4ba41a57f92055ad109bd9ee0824",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sorpasso en el fútbol argentino",
+   "resumen": "Boca supera a River en valor de plantilla con una cotización total de 149,2 millones de euros frente a los 127 millones del conjunto millonario, según Transfermarkt.",
+   "enlace": "https://as.com/futbol/sorpasso-en-el-futbol-argentino-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T13:56:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/74EQYKWJRFILTGQT4JHFZHHAWQ.jpg?auth=e64f605477488ae9fc30ac21dce2e71a877b708bf62410a3c5f6898829bc0efe",
+   "calor": 10,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -71,7 +122,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:53:44.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TVO7UYQ62VD5TBQQH6XDH5O4MM.png?auth=9d1b200861778e755e9ba7b82418ecc52e62fc4fdbbff68505b49e95a4ad479b&smart=true&width=2752&height=1536",
-   "calor": 6.5
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jobe, el tesoro a atrapar",
+   "resumen": "El jugador del Dortmund ha dado un salto de calidad incuestionable. Los equipos de Premier no quieren repetir el ‘error’ de Jude Bellingham.",
+   "enlace": "https://as.com/futbol/internacional/jobe-el-tesoro-a-atrapar-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T13:50:49.000Z",
+   "imagen": "https://www.youtube.com/watch?v=7Z3_sPZbAN4",
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -81,7 +142,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:42:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 6.4
+   "calor": 9.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -91,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:42:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MREJZFVETNMSPDFPHFKD66ZNGY.jpg?auth=fcbc276ae56f8b9158c99b1c61cf909092c09bcf4211942c478e3f84dd1a363b",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -101,17 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:41:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E2DWIPJ3LJFS3NUEFEM3LDA5MM.jpg?auth=5e91328a12986f15e65b542641c1b4168cccb29dc3c070869d5ff6ecb8bbd5be",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Boca Juniors activó el “plan salidas” y gestiona el préstamo de ocho jugadores",
-   "resumen": "El Xeneize se desprenderá de varios futbolistas que no tendrán lugar en el plantel y juveniles que necesitan rodaje",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T13:40:32.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -121,47 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:40:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oyarzabal: “Si me veis frustrado es porque quiero hacerlo mejor”",
-   "resumen": "El capitán de la Real asegura a punto de terminar 2026 que “ni aunque me hubieran dado a elegir habría imaginado todo lo que me ha pasado; estoy muy feliz”.",
-   "enlace": "https://as.com/futbol/primera/oyarzabal-si-me-veis-frustrado-es-porque-quiero-hacerlo-mejor-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T13:28:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KIGBMOPHHFMD7O4Z6EORCRGOHQ.jpg?auth=7026874691c01f91c5d94501d9b662748f85906e17834302dc1e17c805718242",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La emoción de la modelo italiana Giulia Ciancio tras conocer la casa de su pareja Leo Balerdi en San Luis: “El valor de las cosas más simples”",
-   "resumen": "La pareja aprovechó el parate por la Navidad y viajó desde Roma hasta Villa Mercedes para pasar la fiesta con la familia del futbolista",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-emocion-de-la-modelo-italiana-giulia-ciancio-tras-conocer-la-casa-de-su-pareja-leo-balerdi-en-san-luis-el-valor-de-las-cosas-mas-simples/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T13:23:15.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/52MCHQ6IPNFQ5IHX77S4WTXNEQ.jpg?auth=50a3ac1c78620905ed3c2065459ba665b9b04ef1f2aa73626c15ab375d95cb82&smart=true&width=1920&height=1080",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La tienda de los milagros",
-   "resumen": "El Barcelona quiere estrenar este enero su nueva megastore en el Spotify Camp Nou, clave para lograr más recursos económicos.",
-   "enlace": "https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T12:31:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2YJFGNHAJFCHZIICTRZCN3GS2Y.jpg?auth=b6105b9bc3067479c1df31d3744edbb83828549cc10eef0934b399c8b4736d53",
    "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al-Thani, tras los pasos de una impugnación de la Junta del Málaga",
-   "resumen": "El jeque, apartado de la gestión del Málaga desde 2020, estudia impugnar los acuerdos de la Junta de Accionistas de 2025 mientras su hijo Rakan permanece en prisión.",
-   "enlace": "https://as.com/futbol/primera/al-thani-tras-los-pasos-de-una-impugnacion-de-la-junta-del-malaga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T12:27:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HRANW5JAFVPP7FET2WVMGP6NJA.jpg?auth=ed3283dfa291a22927696a8c2834a42820b321d0ef7d9d69dc1c481b545f7f57",
-   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -171,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:14:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "boxeo",
@@ -181,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -191,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:37:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -201,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -211,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 16.2,
+   "calor": 15.7,
    "medios": 4
   },
   {
@@ -222,7 +234,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +244,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:05:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -242,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T06:00:10.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -262,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -272,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T05:00:00.000Z",
    "imagen": null,
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -282,7 +294,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -460,16 +472,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Robinson, sobre los Knicks: “Me echaron de allí y no quiero volver”",
-   "resumen": "El pívot, campeón de la Copa NBA con Boston Celtics, asegura que entiende su salida y cree que su adiós fue “una bendición disfrazada”.",
-   "enlace": "https://as.com/baloncesto/nba/robinson-sobre-los-knicks-me-echaron-de-alli-y-no-quiero-volver-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T14:33:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 1.5
-  },
-  {
    "deporte": "futbol",
    "titulo": "La contundente frase de un directivo de Fiorentina sobre el futuro de Franco Mastantuono en medio de las charlas con el Real Madrid",
    "resumen": "Fabio Paratici, director deportivo del club del Calcio, habló de la situación que vive el delantero argentino de 19 años en Italia",
@@ -477,17 +479,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid engrandece su liderato con una exhibición en el Clásico, Feliz anota 13",
-   "resumen": "Mantiene su condición de invicto en la Liga Endesa y proclamarse campeón matemático de la primera vuelta.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/real-madrid-engrandece-liderato-exhibicion-clasico-feliz-anota-13_935251.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-28T10:33:49.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b323a10e1bf4.r_d.628-315-0.webp",
    "calor": 13.5,
    "medios": 4
   },
@@ -6594,17 +6585,17 @@ window.DATOS = {
       0.20689656
      ],
      [
-      "Donovan Clingan",
-      "Trail Blazers",
+      "Rudy Gobert",
+      "Timberwolves",
       32,
-      27.125,
-      11.3125,
-      10.8125,
-      1.96875,
-      0.625,
-      2.125,
-      56.980998992919915,
-      0.75
+      31.125,
+      9.9375,
+      10.9375,
+      2.34375,
+      0.59375,
+      0.96875,
+      54.459999084472656,
+      0
      ],
      [
       "Trae Young",
@@ -6687,28 +6678,28 @@ window.DATOS = {
      [
       "Kris Dunn",
       "Nuggets",
-      30,
-      23.333334,
-      5.9,
-      3.7,
-      3.7666667,
-      1.9333333,
-      0.4,
-      43.87099838256836,
-      0.6333333
+      31,
+      23.548388,
+      5.935484,
+      3.7096775,
+      3.7419355,
+      1.967742,
+      0.38709676,
+      43.55799865722656,
+      0.6451613
      ],
      [
       "Collin Murray-Boyles",
       "Raptors",
-      25,
-      24.64,
-      11.4,
-      5.68,
-      2.12,
-      1.84,
-      1.36,
-      48.80400085449219,
-      0.56
+      26,
+      24.846153,
+      11.5,
+      5.9615383,
+      2.1153846,
+      1.8461539,
+      1.3076923,
+      49.090999603271484,
+      0.53846157
      ],
      [
       "VJ Edgecombe",
@@ -6722,6 +6713,19 @@ window.DATOS = {
       0.4516129,
       44.72200012207031,
       1.6129032
+     ],
+     [
+      "Donovan Clingan",
+      "Trail Blazers",
+      32,
+      27.125,
+      11.3125,
+      10.8125,
+      1.96875,
+      0.625,
+      2.125,
+      56.980998992919915,
+      0.75
      ],
      [
       "Aday Mara",
@@ -6826,6 +6830,19 @@ window.DATOS = {
       0.16,
       42.70100021362305,
       3.36
+     ],
+     [
+      "Tristan da Silva",
+      "Magic",
+      29,
+      30.48276,
+      14.137931,
+      3.689655,
+      1.5862069,
+      0.5862069,
+      0.1724138,
+      46.54100036621094,
+      3.275862
      ]
     ]
    },

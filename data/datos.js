@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T07:35:00.830Z",
+ "actualizado": "2026-12-29T09:08:33.306Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "El ejemplar mensaje de Cristiano a los líderes mundiales por las guerras que todo el mundo debe escuchar",
+   "resumen": "El portugués fue protagonistan al recoger su galardon con un impecable discurso que se ha hecho muy viral en redes.",
+   "enlace": "https://as.com/futbol/videos/el-ejemplar-mensaje-de-cristiano-a-los-lideres-mundiales-por-las-guerras-que-todo-el-mundo-debe-escuchar-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T08:21:54.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253858_081451_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Fuimos un faro de luz para despertar a todo un país”",
+   "resumen": "Subcampeones como Herminio Menéndez y Pere Lluís Millet, y un sinfín de olímpicos en tiro, natación, hockey hierba, fútbol o esquí rememoran medio siglo después los Juegos de 1976.",
+   "enlace": "https://as.com/masdeporte/polideportivo/fuimos-un-faro-de-luz-para-despertar-a-todo-un-pais-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T07:31:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QJJMSNHJ3BDVDFSOIGC5L27VVA.jpg?auth=57a6c54beb01c39fe6c4d199bf0d16f94750113bdead69bc35fe96dc4f3a7a6d",
+   "calor": 6.7
+  },
   {
    "deporte": "boxeo",
    "titulo": "Jake Paul: “Tengo que decidir si sigo peleando o no”",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 11.4,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -21,17 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:09:07.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El ‘guantazo’ de un fan a Lamine por el que claman en redes: “¿Hasta cuando va a durar esto?”",
-   "resumen": "Un fan que quería hacerse un selfie con Lamine acabó golpeándo al jugador accidentalmente. El gesto ha causado todo tipo de reacciones en redes.",
-   "enlace": "https://as.com/futbol/videos/el-guantazo-de-un-fan-a-lamine-por-el-que-claman-en-redes-hasta-cuando-va-a-durar-esto-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T07:07:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TEWUUKEIFBFBZAWQX2MQA24BG4.png?auth=166c9a50408fb464bd06c47138804518b0488290c0c0cb83681d7e3fb8249557",
-   "calor": 7.3
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:05:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 7.3
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -51,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T06:56:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RMXBUZPKF5DGFLVZE3UKV4QYMQ.jpg?auth=afa3f0bfb15603d2e203f27407c4ad5b13ab3726be0ce4c2b0f4cc64cb7a8990&smart=true&width=1920&height=1080",
-   "calor": 7.2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -61,7 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T06:45:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/II2QXI52TFDUJD455WNRTF7IFA.jpeg?auth=740c2be3f872ad82951c483d54364033bfa2bb21e4e8b9e27063962a85fa8703&smart=true&width=1071&height=603",
-   "calor": 7.1
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -71,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T06:30:22.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261011/1224322_170049_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T06:00:10.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -91,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 6.2
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -101,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CADUJ6ZVNZAZDF7UGBE5AIC2PQ.png?auth=62d9bf4c3d01e36ceae38bebc8b84dc9f4ff1ae25a727f895e760047bda2b932",
-   "calor": 6.2
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -111,7 +121,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 7.8
+   "calor": 7
   },
   {
    "deporte": "beisbol",
@@ -121,7 +131,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": 7.7
+   "calor": 6.9
   },
   {
    "deporte": "boxeo",
@@ -131,7 +141,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 5.6
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -141,7 +151,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 5.3
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -151,7 +161,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T03:01:48.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DHVGSHT6XBEJJC7UR4Q7WA6SMU.png?auth=b82510d0d6997c48c06bbcc6dda8cc82054b5757d423eca313d69209187ecfae&smart=true&width=1920&height=1080",
-   "calor": 5.2
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -161,7 +171,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -171,7 +181,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T01:58:33.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2FYU7WFHURA5NMKF2X7GDZSKAM.png?auth=e38b62097b7db80a30add4ddc22685bbc065009a1718e779589a55c4434577fc&smart=true&width=2752&height=1536",
-   "calor": 4.7
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +191,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T01:54:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 10.7,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -192,7 +202,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones-49d7b5e3-focus-0-0-400-300.jpg",
-   "calor": 6.5
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -202,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T01:05:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R5F7BMJ2I5GRVNHNFMVIVIVDQM.jpg?auth=26c24ad83cad7d8f475cc180171bd7a61f17e34d25d4adc8e07614b67500a5b6&smart=true&width=1920&height=1080",
-   "calor": 8.3,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -213,7 +223,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0-0-400-300.jpg",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -223,7 +233,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/un-toque-por-tercera-a-las-bases-del-beisbol-latinoamericano-efbf09e5-focus-0-0-400-300.jpg",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -233,7 +243,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-leones-vienen-de-atras-en-el-noveno-para-mantener-invicto-5e1baf54-focus-0.1-0.54-400-300.jpg",
-   "calor": 6.1
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -243,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T00:36:27.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCW5DZEXTRFVTIK7YYMHXCPA2M.jpg?auth=80de27b94a63e2537196841803b11ade7f600227a8e39004d51c0343212d5171",
-   "calor": 4
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -253,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T00:35:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NZ5XIUN2OBDFPA3MPVPQ6FZQ2A.jpeg?auth=f566f022ccaf73194ca1c774569dc35ed4e3828c9320267fa57468a5bb4f4758",
-   "calor": 4
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -263,17 +273,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T00:34:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RZYLMZWXU5FNXNEFEYHUUALF4A.jpg?auth=3fb7ec6318ae58c49aa43c328a30b6a6b0eb2fb67aa352118f65d04383811042",
-   "calor": 4
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
    "titulo": "Destino sorpresa para Donnarumma en plena tormenta",
-   "resumen": "Debido a los altibajos en el rendimiento del portero italiano y al ‘Caso City’, podría estar perfilándose un regreso del portero a Italia el próximo verano.",
+   "resumen": "Debido a los altibajos en el rendimiento del portero italiano y al ‘Caso City’, podría estar perfilándose un regreso del portero a Italia el próximo verano. El Inter, atento.",
    "enlace": "https://as.com/futbol/internacional/destino-sorpresa-para-donnarumma-en-plena-tormenta-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T00:32:56.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -283,7 +293,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/aguilas-remontan-ante-el-licey-ganan-primero-del-round-robin-544a813b-focus-min0.46-0.54-400-300.jpg",
-   "calor": 9.7,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -294,7 +304,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T00:02:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GOCWZBORRJF3JP5JEPPKIYCACI.png?auth=a7b2f9c5d46b1a91aaa841026fa3df9844c48064fc98849bffe8492af93a5c2a&smart=true&width=2752&height=1536",
-   "calor": 3.7
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -304,18 +314,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T23:20:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/LFBUMTCIPRDWXJU2UXVRBAJB6E.jfif?auth=9fbdbe3eb29a0dac411906a57a80fb87666bfff0726c76e2896b5bb73fdc8b0d&smart=true&width=960&height=540",
-   "calor": 11.4,
+   "calor": 10.6,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El fútbol mexicano se une por muerte de la esposa de Julián Quiñones",
-   "resumen": "La Federación Mexicana de Fútbol ( FMF ), el seleccionador Rafael Márquez y varios equipos clubes este lunes el fallecimiento de Ana Gabriela Esparza Flores , esposa del goleador Julián Quiñones , una…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/28/el-futbol-mexicano-se-une-por-muerte-de-la-esposa-de-julian-quinones/3760798",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-28T22:50:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/07/01/mundial-de-futbol-2026-mexico-avanza-a-8vos-vence-a-ecuador-1cf2bdd7-focus-min0.27-0.13-400-300.jpg",
-   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -325,7 +325,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T21:51:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32d98deec9d.r_d.471-216-0.jpeg",
-   "calor": 8.6,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -336,7 +336,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:07:50.000Z",
    "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -522,17 +522,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-27T22:19:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WAAO7CKXQZDCREC7CVDQRUJMNQ.jpg?auth=a0a37f031a1ede2311f5e4891eb6971994b57783a785379417827956a3644357&smart=true&width=1920&height=1080",
-   "calor": -0.5,
-   "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul bromea tras su dura derrota con Doumbé: “He ganado, ¿no?”",
-   "resumen": "El boxeador estadounidense ironizó en redes sociales tras su dura derrota ante Doumbé, que le derrotó por KO tras mandarle a la lona en el sexto asalto.",
-   "enlace": "https://as.com/masdeporte/polideportivo/jake-paul-bromea-tras-su-dura-derrota-con-doumbe-he-ganado-no-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-25T08:53:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6XME67X7IZMJTDBAK7QIRN4B4I.jpg?auth=59d2578e61296e294c25dd7c1dfc05fc413c464e000eaab6de9abcf24ca2c7b3",
    "calor": -0.5,
    "medios": 2
   }

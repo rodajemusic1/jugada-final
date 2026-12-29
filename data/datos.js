@@ -1,16 +1,100 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T22:48:09.642Z",
+ "actualizado": "2026-12-29T23:48:01.593Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Resumen y goles del Hull vs Leeds United, jornada 18 de Premier League",
-   "resumen": "Goleada espectacular del Leeds ante el Hull City (0-5). Calvert-Lewin abrió el marcador desde el punto de penalti y Justin y Elvedi ampliaron la ventaja antes del descanso. En la segunda mitad, Stach…",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-hull-vs-leeds-united-jornada-18-de-premier-league-f202612-v/",
+   "titulo": "Las mejores fotografías deportivas del 2026",
+   "resumen": "De las grandes victorias a las escenas más insólitas, las imágenes que marcaron un año lleno de emociones deportivas.",
+   "enlace": "https://as.com/masdeporte/fotorrelato/las-mejores-fotografias-deportivas-del-2026-f202612-f/",
    "fuente": "AS",
-   "fecha": "2026-12-29T22:25:52.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254095_220627_still.0000001.jpg",
+   "fecha": "2026-12-29T23:34:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BG4KLP4UPJBZFDMRT2AZC3OHNU.jpg?auth=ea08523c7f7b90bbbf683cc58551e85ff4949b54c2d90586467d95464a5315be",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La asistencia del Diablito Echeverri y el gol de Gianluca Prestianni en la victoria del Benfica en el clásico frente al Sporting Lisboa",
+   "resumen": "El ex River habilitó al surgido de Vélez, quien también aportó un pase-gol sobre el final",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-asistencia-del-diablito-echeverri-y-el-gol-de-gianluca-prestianni-en-la-victoria-del-benfica-en-el-clasico-frente-al-sporting-lisboa/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T23:27:37.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/NZKN34Z6EBH63BVOS4ZRPOU2HY.jpg?auth=1f5fd326b421e97c661ab20a8f16a15827c16392f9f9af9d90c534af1bb7c489&smart=true&width=1387&height=780",
    "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Reyer pone freno al Tenerife",
+   "resumen": "El Reyer obtuvo el triunfo en su feudo frente a La laguna Tenerife, al que corta la racha europea, apretando las cosas en el grupo que ambos comparten.",
+   "enlace": "https://as.com/baloncesto/eurocup/el-reyer-pone-freno-al-tenerife-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T23:15:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDZ7HAC46ND3TH5JQPT2R2IIUY.jpg?auth=f9642707c1a11cc29b6c310ee341179a89ac2530d8a5303a079df50a02bf2510",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Notae salva los muebles en Manresa",
+   "resumen": "Kids&Us Manresa salvó uno de los partidos que debía ganar para mantener opciones en la fase de grupos de la EuroCup. El Balkan no ganó en el Congost.",
+   "enlace": "https://as.com/baloncesto/eurocup/notae-salva-los-muebles-en-manresa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T23:15:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4Y7TOCEKZVK4TPF2QEHDUSQGSQ.jpg?auth=91bb5f11a28d4595a0b942240a4ad4c570e78253ab32d26ebd5298eaa29a1aab",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "“El arbitraje ha sido malo, pero no es el motivo de la derrota”",
+   "resumen": "Pedro Martínez se lamentó por encajar de nuevo 100 puntos. “Hoy ha sido un día duro, pero debemos poner en valor que no es lo normal”.",
+   "enlace": "https://as.com/baloncesto/el-arbitraje-ha-sido-malo-pero-no-es-el-motivo-de-la-derrota-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:59:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Inicia la nueva aventura de Ronaldo y Roberto Carlos",
+   "resumen": "Los dos exfutbolistas son parte de los accionistas que se han hecho cargo del Inter de Limeira, un equipo que ha celebrado dos ascensos de manera consecutiva.",
+   "enlace": "https://as.com/futbol/internacional/inicia-la-nueva-aventura-de-ronaldo-y-roberto-carlos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:59:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GMIWB5BYJ5AP3DQVZBDSVMTA6I.JPG?auth=7759e688431bed23e2e9b549068903a8bbd1cdeac917e20e5d6cc76154fd88c4",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Real Madrid - Dubái: Euroliga 2026/27",
+   "resumen": "Dos días después de su excelente triunfo en el Clásico, el Real Madrid mostró su peor cara ante el Dubái. Los triples de Llull y la segunda parte de Feliz, de lo poco salvable.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:53:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPX3BJA4BNJ3PPM7NWRADJGBQY.jpg?auth=514faefe383ac6c14b5972d00304b024b2c0f77d53f545bae788161b84c23092",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Everton vs Manchester City, jornada 18 de Premier League",
+   "resumen": "Los de Enzo Maresca no encontraron la manera de superar a los locales, que tuvieron ocasiones para llevarse la victoria. Rulli fue decisivo con varias intervenciones, mientras que un remate de Erling…",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-everton-vs-manchester-city-jornada-18-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:47:42.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254100_224015_still.0000001.jpg",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Prestianni reina en Lisboa",
+   "resumen": "El argentino marcó el gol de la remontada para que el Benfica venciese el derbi ante el Sporting. También asistió para la sentencia. Los de Silva siguen a tres puntos del Oporto.",
+   "enlace": "https://as.com/futbol/internacional/prestianni-reina-en-lisboa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:45:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XWVIQTVBVZBCBOM6DUPZTE6G2M.jpg?auth=1bc60caeae908b28134baad726e2543ab9434b6fbc846b385ed1bda56bfbd57d",
+   "calor": 11,
    "medios": 2
   },
   {
@@ -21,7 +105,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:24:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BXNJVP2USVAP7EVCTTNA2VWA4U.JPG?auth=cfcd988687ab1f42b83808288025c6ab3528dc99e3f227dd3c0f517eec66b0d0",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -30,8 +114,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/el-city-se-olvida-de-cerrar-el-ano-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T22:16:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVE736GBBFISZI22TZUGBPGQTA.jpg?auth=ade3ec133875a8209e5d58124797f300ccde668bdf42addea84c9b18f0ef85e4",
-   "calor": 7.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254100_224015_still.0000001.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +125,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:15:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -51,18 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:11:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISDXIFJWFZCNJCHC2OVLXLKXTE.jpeg?auth=3bdf66d283355bbfb9aae2a8889468f58b17d1cf6c89c55abe5146e81b795282",
-   "calor": 7.2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Real Madrid - Dubái: Euroliga 2026/27",
-   "resumen": "Dos días después de su excelente triunfo en el Clásico, el Real Madrid mostró su peor cara ante el Dubái. Los triples de Llull y la segunda parte de Feliz, de lo poco salvable.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:00:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
-   "calor": 11.1,
-   "medios": 2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -72,7 +145,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T21:44:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -83,7 +156,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T21:36:57.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254096_220748_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -93,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T21:35:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -103,7 +176,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T21:29:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E2JFREQMZBGDZMSREM6MG6BUKE.png?auth=86a9e9e8393ac78659a62cbae670798e9bcb2a2b2dd9bbae8af99e9ec2d9b662&smart=true&width=2752&height=1536",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -114,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T21:28:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VGBZNZV3WJPJNKJEDZZSDCLRKQ.jpg?auth=f76108faf021a3a87503273e638ccdd6dd104bf675057db3d453a2e52eb38067",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -125,7 +198,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T21:19:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b34239943d96.jpeg",
-   "calor": 8.8
+   "calor": 8.3
   },
   {
    "deporte": "baloncesto",
@@ -135,7 +208,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T21:05:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QHA5WN4F7FCANGSUXKKVAFQPI4.JPG?auth=5ca8ef4de22094098a9d560697940d90f44419d8877677dd150cb257a9b47259&smart=true&width=5588&height=3143",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -146,7 +219,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T20:57:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2Y5KZPZN3YU5XSFQLUTCW4XHJ4.jpg?auth=b5d7216c5ae37f2aba7384bea56ee2696fee42b075fe05d202595ead0b8a9b54",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -156,8 +229,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T20:53:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AA5RT5UWDZMTZD7Y7JHW36SMHE.jpg?auth=07d6f0d52e585625a9380c51126b0f3900e37335e9b5382fe24ffca5eea8cb7e",
-   "calor": 14.5,
-   "medios": 3
+   "calor": 10,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -167,7 +240,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:52:42.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/F6EK4ZDZRNGMXLLKERG2XC54NE.png?auth=a1fa5eff67f8924d3a462ce1755d2a69962a6ab47c361f52d989342d9924a053&smart=true&width=1920&height=1080",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -177,47 +250,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T20:35:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA467FJDFVNFFBWYZYLUKHQLNA.jpg?auth=b6e7b7242fea139f74b0fb20813af1f78b076bb49499ce5a91aca2487cd6063b",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pelotazo desde mitad de cancha, control impecable y definición precisa: el golazo de Lionel Messi para abrir el marcador ante Cabo Verde",
-   "resumen": "Antes de la media hora del primer tiempo, el capitán argentino anotó otro gran tanto para poner el 1-0 contra los africanos y sumar el séptimo en su cuenta personal en la presente Copa del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/07/03/pelotazo-largo-control-impecable-y-definicion-precisa-el-golazo-de-lionel-messi-para-abrir-el-marcador-ante-cabo-verde/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T20:14:32.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/I36RIVY4QRHORGL565S4CUYSN4.JPG?auth=45b3a281d879cac38e60ca143abd49bfe23810b173b341e752eb1c10effbe429&smart=true&width=1389&height=781",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La palabra de Messi tras el triunfo de Argentina ante Austria: del enojo por el penal errado al “pasito a pasito” de la ilusión",
-   "resumen": "El capitán anotó dos goles en la segunda victoria de la Albiceleste en el Mundial e hizo historia: “Es espectacular por cómo se dio”",
-   "enlace": "https://www.infobae.com/deportes/2026/06/22/la-palabra-de-messi-tras-el-triunfo-de-argentina-ante-austria-del-enojo-por-el-penal-errado-al-pasito-a-pasito-de-la-ilusion/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T20:12:29.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/UU24G2QIVNBXNLGVCQRUW3IFSI.JPG?auth=9b043bf2706caa4ef307c458cab54d3ad4bce0f91a4c386039e82d1be8814fd8&smart=true&width=3594&height=2022",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gol de tiro libre de Lionel Messi ante Jordania en el Mundial: el efusivo festejo de Anto Roccuzzo con sus hijos",
-   "resumen": "El capitán ingresó desde el banco de suplentes, anotó el 3-1 y sumó su sexto grito en la Copa del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/06/28/el-gol-de-tiro-libre-de-lionel-messi-ante-jordania-en-el-mundial-el-efusivo-festejo-de-anto-roccuzzo-con-sus-hijos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T20:05:04.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/JWBLBJ3XIBCQDDJLD4IAE2PZCE.JPG?auth=8aebcf453e890fec850697f16f2301b370abc6b5ef32bf33d46b6c6154789c5d&smart=true&width=4005&height=2253",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Betis logra la triple corona",
-   "resumen": "Los verdiblancos ganaron al Madrid (0-2) y se alzaron con su tercer título de 2026. Ratificaron en Las Palmas la hegemonía demostrada en Brunete y Orlando.",
-   "enlace": "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T20:03:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QAFAGLAIZHJ3DVH62UQI5QWPM.jpeg?auth=11392444db816758f426bd15b83fa75208c8c50d4e710f429886425a8fd3dfd3",
-   "calor": 6.1
+   "calor": 9.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G4TJYHGJBBLHNAMNNXASYYACOM.jpg?auth=75c2c6337df4618946c88bd0ed8dd13fcb0cc1bc82cc9ec2814fafa6bf94a167",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +271,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKKTBC667JLFJOYZP62FMNXE3A.jpg?auth=044119634f59ddfa40ac1cce7c04a7dd97b6b91236b19d495c1b8fdac4ded356",
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -248,7 +282,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:42:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -258,7 +292,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T18:35:56.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33fd46575b1.webp",
-   "calor": 9.4,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -269,7 +303,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW3UCQMNQZBF3BIHUWCZYE5EOU.jpg?auth=bc13f85ff8244fee22c6433613dc3442eaae320e08c1b2662b951ce56b208b58",
-   "calor": 5.4
+   "calor": 4.9
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Ramón Santiago tiene su plan para el relevo largo escarlata",
+   "resumen": "Los Leones del Escogido ganaron sus dos primeros partidos del Round Robin, pero su dirigente, Ramón Santiago , reconoce que al bullpen le hace falta una pieza, uno o dos lanzadores que pueden trabajar…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-ramon-santiago-tiene-su-plan-para-el-relevo-largo-escarlata/3761579",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T18:12:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2025/12/27/el-mensaje-de-los-leones-del-escogido-el-momento-es-ya-3d131c0b-focus-0.12-0.49-400-300.jpg",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -279,7 +323,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T17:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/chris-duarte-anota-13-para-un-baskonia-que-resbalo-ante-el-valencia-c18fbf60-focus-0.24-0.52-400-300.jpg",
-   "calor": 8.9,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -290,17 +334,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T16:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/06/knicks-ponen-frente-al-abismo-a-los-spurs-de-wembanyama-1c2bedd4-focus-min0.04-0.69-400-300.jpg",
-   "calor": 4.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resultados Euroliga, jornada 20: horarios, TV, partidos y clasificación",
-   "resumen": "Euroliga 2026-27: resultados de los partidos y clasificación de la temporada en su jornada 20. Real Madrid, Barcelona, Baskonia, Valencia Basket…",
-   "enlace": "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-20-horarios-tv-partidos-y-clasificacion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T16:02:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FUQNRFTUJB4BCG64N6ZXVBH7Y.png?auth=0021f51acf093e8020b6547d6a7f72edb0096c0553ad86d7ad72fc01eec92c98",
-   "calor": 4.1
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -310,28 +344,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:45:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W6LXXXPPGJGE7N3GZUCYJ7DSAM.JPG?auth=90b85abe68f0015c48f028e06f6bd973c1eb3438a4670762e2f54c347c61cdee&smart=true&width=5167&height=3440",
-   "calor": 12,
+   "calor": 11.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Récords de LeBron James a sus 42 años en la NBA",
-   "resumen": "LeBron James cumple este miércoles 42 años , todavía en la élite de la NBA, con cuatro anillos, un sinfín de récords y el enorme desafío de coronarse campeón con unos Philadelphia 76ers que no ganan…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/records-de-lebron-james-a-sus-42-anos-en-la-nba/3761387",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-29T14:30:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-0-0-400-300.jpg",
-   "calor": 3.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Musa: “El Madrid me ofreció seguir cinco años, pero no estábamos en la misma página”",
-   "resumen": "“Me pidieron 20 fotos. Recibí tanto amor de la gente de Madrid que no es fácil de procesar a nivel emocional”, asegura el escolta antes del Real Madrid-Dubai BC.",
-   "enlace": "https://as.com/baloncesto/euroliga/musa-el-madrid-me-ofrecio-seguir-cinco-anos-pero-no-estabamos-en-la-misma-pagina-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T13:40:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 2.9
   },
   {
    "deporte": "boxeo",
@@ -341,7 +355,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -495,7 +509,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T16:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/fedom-destaca-ano-historico-del-beisbol-dominicano-en-2026-0b78c942-focus-0-0-400-300.jpg",
-   "calor": 11.5,
+   "calor": 5.5,
    "medios": 3
   },
   {
@@ -516,16 +530,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T01:26:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Robles y González lideran al Escogido en el triunfo ante el Licey",
-   "resumen": "Con un rally de cuatro anotaciones en la décima entrada, los Leones del Escogido iniciaron con victoria el Round Robin al superar 7-4 este d",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261227/robles-gonzalez-lideran-escogido-triunfo-licey_935218.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-28T01:21:06.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/27/6b31b8c013c80.r_d.632-365-0.jpeg",
    "calor": -2.5
   }
  ],
@@ -816,8 +820,7 @@ window.DATOS = {
     "Los Leones del Escogido dejan en el terreno a las Estrellas Orientales. Hernán Pérez se fue de 4-2 con un doble. También destacaron Carlos Santana (3-2). Los Leones del Escogido conectaron ocho imparables por 6 de las Estrellas Orientales.",
     "Las Águilas Cibaeñas remontan y vencen 10-6 a los Tigres del Licey. Santiago Espinal se fue de 4-2 con un doble y tres impulsadas. También destacaron Leody Taveras (4-2, dos impulsadas) y Jasson Domínguez (5-3). Las Águilas Cibaeñas conectaron 14 imparables por 11 de los Tigres del Licey.",
     "Así va la tabla: Estrellas Orientales (30-20) tiene el primer lugar. Les siguen Leones del Escogido (27-23, a 3.0 juegos), Tigres del Licey (27-23, a 3.0 juegos), Águilas Cibaeñas (24-26, a 6.0 juegos), Gigantes del Cibao (22-28, a 8.0 juegos), Toros del Este (20-30, a 10.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09.",
-    "Próximos juegos: Águilas Cibaeñas en casa de Leones del Escogido (7:15 p. m.); Tigres del Licey en casa de Estrellas Orientales (7:30 p. m.)."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09."
    ],
    "tabla": {
     "cabeceras": [
@@ -3260,204 +3263,31 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-lidom-851416",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-22T23:15:00Z",
-   "titulo": "Los Toros del Este se imponen 5-1 ante las Águilas Cibaeñas",
-   "entradilla": "Los Toros del Este derrotaron 5-1 a las Águilas Cibaeñas el martes 22 de diciembre en el Estadio Francisco Micheli.",
-   "parrafos": [
-    "Enmanuel Valdez se fue de 4-2 con un jonrón, un doble y una impulsada. También destacaron Manuel Pena (4-2, un doble, dos impulsadas) y Thayron Liranzo (3-2, una impulsada). Los Toros del Este conectaron once imparables por 3 de las Águilas Cibaeñas.",
-    "El racimo decisivo llegó en la primera entrada, cuando los Toros del Este fabricaron tres carreras.",
-    "Deyni Olivero se llevó la victoria tras lanzar dos entradas, en las que permitió cero carreras limpias y ponchó a un bateador. La derrota fue para Dario Agrazal (dos entradas y un tercio, cuatro carreras limpias).",
-    "Con este resultado, los Toros del Este quedan con récord de 20-30, mientras que las Águilas Cibaeñas caen a 24-26."
-   ],
-   "marcador": {
-    "visita": "Águilas Cibaeñas",
-    "vc": 1,
-    "local": "Toros del Este",
-    "lc": 5
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Águilas Cibaeñas",
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      1,
-      3,
-      0
-     ],
-     [
-      "Toros del Este",
-      3,
-      1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      "X",
-      5,
-      11,
-      1
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851441",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-22T23:15:00Z",
-   "titulo": "Jonrón de Ronny Mauricio impulsa a los Tigres del Licey sobre los Leones del Escogido",
-   "entradilla": "Los Tigres del Licey derrotaron 10-7 a los Leones del Escogido el martes 22 de diciembre en el Estadio Quisqueya Juan Marichal.",
-   "parrafos": [
-    "Ronny Mauricio se fue de 3-1 con un jonrón y dos impulsadas. También destacaron Triston Casas (4-2, un doble, dos impulsadas) y Sergio Alcántara (4-2, un doble, una impulsada). Los Tigres del Licey conectaron diez imparables por 10 de los Leones del Escogido.",
-    "Tras ir abajo en el marcador, el racimo decisivo llegó en la cuarta entrada, cuando los Tigres del Licey fabricaron seis carreras.",
-    "Nico Tellache se llevó la victoria tras lanzar tres entradas, en las que permitió dos carreras limpias y ponchó a un bateador. J.C. Mejía se apuntó el salvamento. La derrota fue para Jarlín García (un tercio, dos carreras limpias).",
-    "Por los Leones del Escogido, Sócrates Brito se fue de 5-3 con un jonrón y tres impulsadas.",
-    "Con este resultado, los Tigres del Licey quedan con récord de 27-23, mientras que los Leones del Escogido caen a 27-23."
-   ],
-   "marcador": {
-    "visita": "Leones del Escogido",
-    "vc": 7,
-    "local": "Tigres del Licey",
-    "lc": 10
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Leones del Escogido",
-      0,
-      4,
-      2,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      7,
-      10,
-      0
-     ],
-     [
-      "Tigres del Licey",
-      2,
-      0,
-      0,
-      6,
-      2,
-      0,
-      0,
-      0,
-      "X",
-      10,
-      10,
-      2
-     ]
-    ]
-   },
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "r-lidom-2026-12-22",
-   "tipo": "cronica",
-   "resumen": true,
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-22T23:15:00.000Z",
-   "titulo": "Resumen LIDOM: triunfos de Estrellas, Toros y Tigres el martes 22",
-   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
-   "parrafos": [
-    "La LIDOM tuvo 3 juegos el martes 22 de diciembre. Estos fueron los resultados: Estrellas Orientales 7, Gigantes del Cibao 4; Águilas Cibaeñas 1, Toros del Este 5; Leones del Escogido 7, Tigres del Licey 10.",
-    "Jonrón de Jansel Luis impulsa a las Estrellas Orientales sobre los Gigantes del Cibao. Jansel Luis se fue de 4-2 con un jonrón, un triple y tres impulsadas. También destacaron Junior Perez (5-2, dos dobles, dos impulsadas) y Juan Santana (5-2). Las Estrellas Orientales conectaron once imparables por 9 de los Gigantes del Cibao.",
-    "Los Toros del Este se imponen 5-1 ante las Águilas Cibaeñas. Enmanuel Valdez se fue de 4-2 con un jonrón, un doble y una impulsada. También destacaron Manuel Pena (4-2, un doble, dos impulsadas) y Thayron Liranzo (3-2, una impulsada). Los Toros del Este conectaron once imparables por 3 de las Águilas Cibaeñas.",
-    "Jonrón de Ronny Mauricio impulsa a los Tigres del Licey sobre los Leones del Escogido. Ronny Mauricio se fue de 3-1 con un jonrón y dos impulsadas. También destacaron Triston Casas (4-2, un doble, dos impulsadas) y Sergio Alcántara (4-2, un doble, una impulsada). Los Tigres del Licey conectaron diez imparables por 10 de los Leones del Escogido.",
-    "Así va la tabla: Estrellas Orientales (30-20) tiene el primer lugar. Les siguen Leones del Escogido (27-23, a 3.0 juegos), Tigres del Licey (27-23, a 3.0 juegos), Águilas Cibaeñas (24-26, a 6.0 juegos), Gigantes del Cibao (22-28, a 8.0 juegos), Toros del Este (20-30, a 10.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09."
-   ],
-   "tabla": {
-    "cabeceras": [
-     "Visitante",
-     "C",
-     "Local",
-     "C"
-    ],
-    "filas": [
-     [
-      "Estrellas Orientales",
-      7,
-      "Gigantes del Cibao",
-      4
-     ],
-     [
-      "Águilas Cibaeñas",
-      1,
-      "Toros del Este",
-      5
-     ],
-     [
-      "Leones del Escogido",
-      7,
-      "Tigres del Licey",
-      10
-     ]
-    ]
-   },
-   "cids": [
-    "c-lidom-851485",
-    "c-lidom-851416",
-    "c-lidom-851441"
-   ],
-   "datos": "MLB Stats API"
   }
  ],
  "partidos": [
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-29T23:15:00Z",
+   "local": "Leones del Escogido",
+   "visita": "Águilas Cibaeñas",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Baja 2ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-29T23:30:00Z",
+   "local": "Estrellas Orientales",
+   "visita": "Tigres del Licey",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Baja 1ª"
+  },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
@@ -3545,26 +3375,6 @@ window.DATOS = {
    "vc": 7,
    "estado": "Final",
    "cid": "c-lidom-876312"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-29T23:15:00Z",
-   "local": "Leones del Escogido",
-   "visita": "Águilas Cibaeñas",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:15 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-29T23:30:00Z",
-   "local": "Estrellas Orientales",
-   "visita": "Tigres del Licey",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:30 p. m."
   },
   {
    "deporte": "baloncesto",

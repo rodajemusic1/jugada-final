@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-28T23:51:28.439Z",
+ "actualizado": "2026-12-29T02:02:13.810Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Las burlas de las promesas del PSG a los juveniles del Barcelona en un torneo Sub 12 que causaron indignación",
+   "resumen": "Los parisinos se clasificaron a las semifinales de La Liga FC Futures, un certamen para categorías formativas",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/las-burlas-de-las-promesas-del-psg-a-los-juveniles-del-barcelona-en-un-torneo-sub-12-que-causaron-indignacion/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T01:58:33.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/2FYU7WFHURA5NMKF2X7GDZSKAM.png?auth=e38b62097b7db80a30add4ddc22685bbc065009a1718e779589a55c4434577fc&smart=true&width=2752&height=1536",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Era mi sueño que él me leyera”: la emoción de la niña que le escribió a Messi para que ayude a los evacuados en Corrientes",
+   "resumen": "Antonella García, de once años, pidió ayuda para los vecinos de Paso de la Patria afectados por la creciente del río Paraná y, días después, recibió una respuesta desde el entorno del futbolista",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/era-mi-sueno-que-el-me-leyera-la-emocion-de-la-nina-que-le-escribio-a-messi-para-que-ayude-a-los-evacuados-en-corrientes/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T01:05:56.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/R5F7BMJ2I5GRVNHNFMVIVIVDQM.jpg?auth=26c24ad83cad7d8f475cc180171bd7a61f17e34d25d4adc8e07614b67500a5b6&smart=true&width=1920&height=1080",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El álbum de Tagliafico que hizo furor: el pedido de los hinchas de River e Independiente, Paredes en el GTA 6 y el detalle indiscreto",
+   "resumen": "El futbolista compartió postales de sus vacaciones junto a Carolina Calvagni y la publicación generó pedidos futboleros, bromas por el parecido con su excompañero y comentarios sobre una foto junto a…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/el-album-de-tagliafico-que-hizo-furor-el-pedido-de-los-hinchas-de-river-e-independiente-paredes-en-el-gta-6-y-el-detalle-indiscreto/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T00:02:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/GOCWZBORRJF3JP5JEPPKIYCACI.png?auth=a7b2f9c5d46b1a91aaa841026fa3df9844c48064fc98849bffe8492af93a5c2a&smart=true&width=2752&height=1536",
+   "calor": 6.5
+  },
   {
    "deporte": "futbol",
    "titulo": "“Es el mejor de la historia con mucha diferencia”: el discurso del representante de Cristiano Ronaldo que generó controversia",
@@ -10,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T23:20:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/LFBUMTCIPRDWXJU2UXVRBAJB6E.jfif?auth=9fbdbe3eb29a0dac411906a57a80fb87666bfff0726c76e2896b5bb73fdc8b0d&smart=true&width=960&height=540",
-   "calor": 11.2,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -21,7 +52,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T22:22:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1eaf669416cbbbf1044343e7a3b8482593cecd21181d82f38cdaca1fbad3038d&smart=true&width=640&height=360",
-   "calor": 6.8
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -31,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T22:00:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AO5LHXTM55DHPFEUQFGAIW4F6Q.jpg?auth=b6e0a121db65c57a2f8771a4d8927253e0240b0bb93792c630885ef384f9722f",
-   "calor": 6.6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -41,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T21:56:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/CBBN2YBCCNHJXAPCZ6JNIU7XKI.JPG?auth=7a424a2a56765bd136d2bd916ef5ba65902a479f920b5807a9e902cc5ff8efdc&smart=true&width=3039&height=1710",
-   "calor": 6.5
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -51,7 +82,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-28T21:51:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32d98deec9d.r_d.471-216-0.jpeg",
-   "calor": 12.5,
+   "calor": 11.4,
    "medios": 2
   },
   {
@@ -62,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:50:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FGHO7X3AINBXJKCLQW5ZWVXQB4.jpg?auth=3d7093d8abbdd54e0b7ac30d0a539797d1f07f2d4cdec0926b23d4aa8c62242f",
-   "calor": 6.5
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -72,7 +103,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:08:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RQNAGBNKFRKOLNWEWRTT3IHS2M.jpg?auth=c705a4ddfcce0417b829016f4251d511e2bfbc0e929378f9cc22ac5e9c959e65",
-   "calor": 6.1
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -82,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T21:05:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PKEP3TDHIBHMRGUTHSNW6JDFPI.jpg?auth=795ad274fbf12b0c7f3e125b8e3bf2093a54adc1c1accd500b0c6bbfabc71efa",
-   "calor": 10.1,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -93,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:29:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JMJBEHSGCNIYDCQ2KRKYTAXTIM.jpg?auth=01e8d2b006e7de104856680b4b94c5fb8d4257f2225fda82fe101be77d9c699f",
-   "calor": 5.8
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -103,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:25:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 13.8,
+   "calor": 12.7,
    "medios": 3
   },
   {
@@ -114,7 +145,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:22:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/DCJC3P65D5BUTFKSXC5VWVNOWI.jpg?auth=269123e4a4a38509a027206ac9333fa2c45fd8ddc06c956c3616da49d01802b6&smart=true&width=3022&height=1700",
-   "calor": 9.8,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -125,7 +156,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T20:20:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
-   "calor": 5.7
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -135,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:07:50.000Z",
    "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
-   "calor": 5.6
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -145,38 +176,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T20:06:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QOYBW5YWYVM6BPXXQO4OCR3V5E.jpg?auth=4951829b52054d9f8ff8f48bbcdb6506a5a900a65b1d3dd4f4603387117a7c8e",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El penal que erró Lionel Messi a los 8 minutos de Argentina-Austria: por qué estuvo bien cobrada la infracción sobre Lautaro Martínez",
-   "resumen": "El árbitro egipcio Amin Mohamed debió recurrir al VAR tras un llamado de Khamis Almarri y finalmente sancionó la pena máxima",
-   "enlace": "https://www.infobae.com/deportes/2026/06/22/el-penal-que-erro-lionel-messi-a-los-8-minutos-de-argentina-austria-por-que-estuvo-bien-cobrada-la-infraccion-sobre-lautaro-martinez/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T20:02:51.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RSADEKUJUFDBVOVHWVJT4VL4YA.JPG?auth=37dc13801a43ba9aee305dd238dd65de91f73a049706b107f95152856b6e6461&smart=true&width=3986&height=2747",
-   "calor": 9.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 28 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-28/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T19:47:13.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Abqar, la llave del mercado del Getafe",
-   "resumen": "El conjunto azulón insiste en encontrar una salida al central marroquí, incluso asumiendo parte de su ficha. Su marcha permitiría a la dirección deportiva afrontar incorporaciones de mayor nivel.",
-   "enlace": "https://as.com/futbol/primera/abqar-la-llave-del-mercado-del-getafe-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T19:36:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/X27YHVKETFLSJHYQFRS3M7FUQQ.jpg?auth=4b234dba5b9e2c3460ed681ef004d7adab2fef2df92422dc9e40242bb2dd12ca",
-   "calor": 5.4
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -186,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T18:08:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 4.6
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -196,7 +196,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T16:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/fedom-destaca-ano-historico-del-beisbol-dominicano-en-2026-0b78c942-focus-0-0-400-300.jpg",
-   "calor": 10.1,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -207,7 +207,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:07:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 3.6
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T16:00:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 3.6
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T15:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 3.5
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-28T14:33:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HXNJRUYCZRKB3ABFKO7C3LYXVE.jpg?auth=9f8c9670c788a0273376d37ef5d0e5c710d82d90953e4bbbb018accbd27e50a4",
-   "calor": 2.8
+   "calor": 1.8
   },
   {
    "deporte": "futbol",
@@ -247,7 +247,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-28T13:47:34.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 14.5,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -415,6 +415,17 @@ window.DATOS = {
    "calor": 1.5
   },
   {
+   "deporte": "baloncesto",
+   "titulo": "El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça",
+   "resumen": "El Real Madrid se impuso en el Palau 89 a 107 y provocó una gran pitada y pañolada por parte de la afición azulgrana.",
+   "enlace": "https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-27T22:45:22.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253478_223218_still.0000001.jpg",
+   "calor": 13.5,
+   "medios": 4
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Vladimir Guerrero Jr. fuera por virus estomacal",
    "resumen": "Los Tigres del Licey anunciaron que Vladdy Jr. no estará en la alineación por virus estomacal.",
@@ -496,7 +507,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-27T18:14:41.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/27/6b3154dcebb00.jpeg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -3221,406 +3232,6 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910164",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "titulo": "Devin Booker anota 40 y los Suns vencen a los Timberwolves",
-   "entradilla": "Los Suns derrotaron 119-113 a los Timberwolves el lunes 21 de diciembre en el Target Center.",
-   "parrafos": [
-    "Por los Suns, Devin Booker fue el máximo anotador con 40 puntos y Oso Ighodaro capturó 9 rebotes.",
-    "El primer cuarto marcó la diferencia: los Suns lo ganaron 34-26.",
-    "En los Timberwolves, LaMelo Ball fue el máximo anotador con 39 puntos y Rudy Gobert capturó 14 rebotes.",
-    "Los Suns quedan con récord de 15-14; los Timberwolves, con 20-10."
-   ],
-   "marcador": {
-    "visita": "Suns",
-    "vc": 119,
-    "local": "Timberwolves",
-    "lc": 113
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Suns",
-      34,
-      31,
-      24,
-      30,
-      119
-     ],
-     [
-      "Timberwolves",
-      26,
-      32,
-      27,
-      28,
-      113
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910165",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "titulo": "Los Grizzlies se imponen 102-90 ante los Pelicans",
-   "entradilla": "Los Grizzlies derrotaron 102-90 a los Pelicans el lunes 21 de diciembre en el Smoothie King Center.",
-   "parrafos": [
-    "Por los Grizzlies, Cedric Coward fue el máximo anotador con 18 puntos y 9 rebotes y Cam Spencer repartió 7 asistencias.",
-    "El segundo cuarto marcó la diferencia: los Grizzlies lo ganaron 22-17.",
-    "En los Pelicans, Jalen Green fue el máximo anotador con 16 puntos y Michael Porter Jr. capturó 10 rebotes.",
-    "Los Grizzlies quedan con récord de 20-11; los Pelicans, con 8-23."
-   ],
-   "marcador": {
-    "visita": "Grizzlies",
-    "vc": 102,
-    "local": "Pelicans",
-    "lc": 90
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Grizzlies",
-      30,
-      22,
-      20,
-      30,
-      102
-     ],
-     [
-      "Pelicans",
-      26,
-      17,
-      15,
-      32,
-      90
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910166",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T01:00Z",
-   "titulo": "Dylan Harper anota 30 y los Spurs vencen a los Bucks",
-   "entradilla": "Los Spurs derrotaron 118-103 a los Bucks el lunes 21 de diciembre en el Frost Bank Center.",
-   "parrafos": [
-    "Por los Spurs, Dylan Harper fue el máximo anotador con 30 puntos y Tarris Reed Jr. capturó 9 rebotes.",
-    "El primer cuarto marcó la diferencia: los Spurs lo ganaron 31-19.",
-    "En los Bucks, Ryan Rollins fue el máximo anotador con 20 puntos y Kel'el Ware capturó 10 rebotes.",
-    "Los Spurs quedan con récord de 25-6; los Bucks, con 5-26."
-   ],
-   "marcador": {
-    "visita": "Bucks",
-    "vc": 103,
-    "local": "Spurs",
-    "lc": 118
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Bucks",
-      19,
-      28,
-      28,
-      28,
-      103
-     ],
-     [
-      "Spurs",
-      31,
-      19,
-      28,
-      40,
-      118
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910162",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:30Z",
-   "titulo": "Los Nets se imponen 112-95 ante los Trail Blazers",
-   "entradilla": "Los Nets derrotaron 112-95 a los Trail Blazers el lunes 21 de diciembre en el Barclays Center.",
-   "parrafos": [
-    "Por los Nets, Tyler Bilodeau fue el máximo anotador con 19 puntos, Danny Wolf capturó 10 rebotes y Grant Nelson repartió 7 asistencias.",
-    "El segundo cuarto marcó la diferencia: los Nets lo ganaron 31-23.",
-    "En los Trail Blazers, Jrue Holiday fue el máximo anotador con 14 puntos y Donovan Clingan capturó 8 rebotes.",
-    "Los Nets quedan con récord de 11-18; los Trail Blazers, con 17-12."
-   ],
-   "marcador": {
-    "visita": "Trail Blazers",
-    "vc": 95,
-    "local": "Nets",
-    "lc": 112
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Trail Blazers",
-      26,
-      23,
-      26,
-      20,
-      95
-     ],
-     [
-      "Nets",
-      32,
-      31,
-      33,
-      16,
-      112
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910163",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:30Z",
-   "titulo": "Los Heat superan 128-122 a los Bulls",
-   "entradilla": "Los Heat derrotaron 128-122 a los Bulls el lunes 21 de diciembre en el Kaseya Center.",
-   "parrafos": [
-    "Por los Heat, Giannis Antetokounmpo fue el máximo anotador con 24 puntos, Pelle Larsson capturó 10 rebotes y Davion Mitchell repartió 9 asistencias.",
-    "El primer cuarto marcó la diferencia: los Heat lo ganaron 40-28.",
-    "En los Bulls, Norman Powell fue el máximo anotador con 40 puntos y Josh Giddey capturó 10 rebotes.",
-    "Los Heat quedan con récord de 20-9; los Bulls, con 12-17."
-   ],
-   "marcador": {
-    "visita": "Bulls",
-    "vc": 122,
-    "local": "Heat",
-    "lc": 128
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Bulls",
-      28,
-      25,
-      29,
-      40,
-      122
-     ],
-     [
-      "Heat",
-      40,
-      25,
-      30,
-      33,
-      128
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910159",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:00Z",
-   "titulo": "Los Hornets se imponen 107-96 ante los 76ers",
-   "entradilla": "Los Hornets derrotaron 107-96 a los 76ers el lunes 21 de diciembre en el Spectrum Center.",
-   "parrafos": [
-    "Por los Hornets, Grayson Allen fue el máximo anotador con 22 puntos y Naz Reid capturó 16 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Hornets lo ganaron 26-16.",
-    "En los 76ers, Jaylen Brown fue el máximo anotador con 25 puntos, VJ Edgecombe capturó 7 rebotes y LeBron James repartió 9 asistencias.",
-    "Los Hornets quedan con récord de 10-18; los 76ers, con 19-10."
-   ],
-   "marcador": {
-    "visita": "76ers",
-    "vc": 96,
-    "local": "Hornets",
-    "lc": 107
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "76ers",
-      30,
-      25,
-      16,
-      25,
-      96
-     ],
-     [
-      "Hornets",
-      27,
-      34,
-      26,
-      20,
-      107
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910160",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:00Z",
-   "titulo": "Los Cavaliers superan 107-100 a los Knicks",
-   "entradilla": "Los Cavaliers derrotaron 107-100 a los Knicks el lunes 21 de diciembre en el Rocket Arena.",
-   "parrafos": [
-    "Por los Cavaliers, Sam Merrill fue el máximo anotador con 26 puntos, Evan Mobley capturó 12 rebotes y Donovan Mitchell repartió 7 asistencias.",
-    "El primer cuarto marcó la diferencia: los Cavaliers lo ganaron 31-22.",
-    "En los Knicks, Karl-Anthony Towns fue el máximo anotador con 22 puntos y 19 rebotes.",
-    "Los Cavaliers quedan con récord de 13-17; los Knicks, con 15-14."
-   ],
-   "marcador": {
-    "visita": "Knicks",
-    "vc": 100,
-    "local": "Cavaliers",
-    "lc": 107
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Knicks",
-      22,
-      25,
-      19,
-      34,
-      100
-     ],
-     [
-      "Cavaliers",
-      31,
-      22,
-      22,
-      32,
-      107
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910161",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-22T00:00Z",
-   "titulo": "Desmond Bane anota 30 y los Magic vencen a los Kings",
-   "entradilla": "Los Magic derrotaron 136-103 a los Kings el lunes 21 de diciembre en el Kia Center.",
-   "parrafos": [
-    "Por los Magic, Desmond Bane fue el máximo anotador con 30 puntos, Nikola Vucevic capturó 7 rebotes y Jalen Suggs repartió 11 asistencias.",
-    "El primer cuarto marcó la diferencia: los Magic lo ganaron 38-24.",
-    "En los Kings, De'Andre Hunter fue el máximo anotador con 18 puntos, Dylan Cardwell capturó 9 rebotes y Darius Acuff Jr. repartió 6 asistencias.",
-    "Los Magic quedan con récord de 15-13; los Kings, con 4-24."
-   ],
-   "marcador": {
-    "visita": "Kings",
-    "vc": 103,
-    "local": "Magic",
-    "lc": 136
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Kings",
-      24,
-      25,
-      27,
-      27,
-      103
-     ],
-     [
-      "Magic",
-      38,
-      32,
-      41,
-      25,
-      136
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -3630,10 +3241,10 @@ window.DATOS = {
    "fecha": "2026-12-28T23:15:00Z",
    "local": "Leones del Escogido",
    "visita": "Estrellas Orientales",
-   "lc": 0,
-   "vc": 0,
+   "lc": 1,
+   "vc": 3,
    "vivo": true,
-   "estado": "Alta 2ª"
+   "estado": "Alta 7ª"
   },
   {
    "deporte": "beisbol",
@@ -3641,10 +3252,32 @@ window.DATOS = {
    "fecha": "2026-12-28T23:30:00Z",
    "local": "Águilas Cibaeñas",
    "visita": "Tigres del Licey",
-   "lc": 0,
-   "vc": 3,
+   "lc": 9,
+   "vc": 5,
    "vivo": true,
-   "estado": "Baja 1ª"
+   "estado": "Alta 6ª"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-29T00:30Z",
+   "local": "Raptors",
+   "visita": "Pelicans",
+   "lc": 62,
+   "vc": 54,
+   "vivo": true,
+   "estado": "10:01 - 3rd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-29T01:00Z",
+   "local": "Celtics",
+   "visita": "Cavaliers",
+   "lc": 46,
+   "vc": 41,
+   "vivo": true,
+   "estado": "4:30 - 2nd"
   },
   {
    "deporte": "baloncesto",
@@ -3799,26 +3432,6 @@ window.DATOS = {
    "vc": 119,
    "estado": "Final",
    "cid": "c-nba-401910195"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-29T00:30Z",
-   "local": "Raptors",
-   "visita": "Pelicans",
-   "lc": null,
-   "vc": null,
-   "estado": "8:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-29T01:00Z",
-   "local": "Celtics",
-   "visita": "Cavaliers",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",

@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T17:55:39.647Z",
+ "actualizado": "2026-12-29T19:08:37.439Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,51 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
    "fuente": "AS",
-   "fecha": "2026-12-29T17:30:16.000Z",
+   "fecha": "2026-12-29T19:03:17.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Real Madrid - Dubái, en directo: Euroliga 2026/27 hoy en vivo",
+   "resumen": "Sigue en directo la retransmisión del partido de la jornada 20 de la Euroliga 2026/27 entre Real Madrid y Dubái; hoy, a las 21:00 horas, en AS.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:01:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6AGIJCCAGNMOLHFDOKVUKIC2H4.jpg?auth=7db788cd4617822dba392c407d7b62105b197c4605faa7ebc0b836690be30757",
+   "calor": 19.4,
+   "medios": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El mercado de la Euroliga cierra sin grandes movimientos",
+   "resumen": "Ninguno de los cuatro equipos españoles refuerza sus plantillas, aunque podrán fichar a jugadores que no hayan disputado esta temporada la máxima competición continental.",
+   "enlace": "https://as.com/baloncesto/euroliga/el-mercado-de-la-euroliga-cierra-sin-grandes-movimientos-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T18:42:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
    "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Los Celtics hallan cohesión con el resurgimiento de Tatum y suma de George y Robinson",
+   "resumen": "Los Celtics no pierden desde el 29 de noviembre en San Antonio y luego se desquitaron de esa derrota al vencer a los Spurs en la final de la Copa NBA.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261229/celtics-hallan-cohesion-resurgimiento-tatum-suma-george-robinson_935427.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-29T18:35:56.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33fd46575b1.webp",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Bilbao Basket presume de “solvencia”",
+   "resumen": "Aprobados todos los puntos con el cien por cien de respaldo. Cinco ejercicios con beneficios y 4,8 millones de presupuesto.",
+   "enlace": "https://as.com/baloncesto/el-bilbao-basket-presume-de-solvencia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T18:30:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW3UCQMNQZBF3BIHUWCZYE5EOU.jpg?auth=bc13f85ff8244fee22c6433613dc3442eaae320e08c1b2662b951ce56b208b58",
+   "calor": 7.2
   },
   {
    "deporte": "futbol",
@@ -20,7 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T16:26:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 6.8
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -30,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T16:21:41.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254027_170837_still.0000001.jpg",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T16:02:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FUQNRFTUJB4BCG64N6ZXVBH7Y.png?auth=0021f51acf093e8020b6547d6a7f72edb0096c0553ad86d7ad72fc01eec92c98",
-   "calor": 6.6
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -50,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T15:48:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFVZM5GJVA6IJPALNVZVORVFFU.jpg?auth=0b4de5d8fb1ed380138f6594b1729a48611d4bafdbedef9793749503ee46e811",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -60,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:45:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W6LXXXPPGJGE7N3GZUCYJ7DSAM.JPG?auth=90b85abe68f0015c48f028e06f6bd973c1eb3438a4670762e2f54c347c61cdee&smart=true&width=5167&height=3440",
-   "calor": 14.4,
+   "calor": 13.8,
    "medios": 3
   },
   {
@@ -71,7 +113,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:43:24.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E4NIP3NLZRAH7NL2ZQW23S4IHQ.jpg?auth=24c8d7e855e61fe45d9995dcf6c71c8729805c51c2848ec69fcc96993885b057&smart=true&width=1920&height=1080",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -81,7 +123,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:41:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -91,7 +133,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:37:35.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U264F4CGHFEXDE2PIJQ7267HPM.png?auth=de434654614de01234516574c92860bab9553b9d2a5dd79085d5206cdbfeff9e&smart=true&width=2752&height=1536",
-   "calor": 6.3
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -101,7 +143,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T15:12:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSGR3KLHFRIJXC4HYJ64JR2OX4.jpg?auth=05ec30b854a84c749a02637e1b621407515f4ba41a57f92055ad109bd9ee0824",
-   "calor": 6.1
+   "calor": 5.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Récords de LeBron James a sus 42 años en la NBA",
+   "resumen": "LeBron James cumple este miércoles 42 años , todavía en la élite de la NBA, con cuatro anillos, un sinfín de récords y el enorme desafío de coronarse campeón con unos Philadelphia 76ers que no ganan…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/records-de-lebron-james-a-sus-42-anos-en-la-nba/3761387",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T14:30:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-0-0-400-300.jpg",
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -111,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:56:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/74EQYKWJRFILTGQT4JHFZHHAWQ.jpg?auth=e64f605477488ae9fc30ac21dce2e71a877b708bf62410a3c5f6898829bc0efe",
-   "calor": 9.5,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -122,7 +174,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:53:44.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TVO7UYQ62VD5TBQQH6XDH5O4MM.png?auth=9d1b200861778e755e9ba7b82418ecc52e62fc4fdbbff68505b49e95a4ad479b&smart=true&width=2752&height=1536",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -132,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:50:49.000Z",
    "imagen": "https://www.youtube.com/watch?v=7Z3_sPZbAN4",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -142,7 +194,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T13:42:38.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 9.4,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -153,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:42:25.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MREJZFVETNMSPDFPHFKD66ZNGY.jpg?auth=fcbc276ae56f8b9158c99b1c61cf909092c09bcf4211942c478e3f84dd1a363b",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -163,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:41:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E2DWIPJ3LJFS3NUEFEM3LDA5MM.jpg?auth=5e91328a12986f15e65b542641c1b4168cccb29dc3c070869d5ff6ecb8bbd5be",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -173,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:40:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:14:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "boxeo",
@@ -193,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 4.4
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:37:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 4.1
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -223,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 15.2,
+   "calor": 14.6,
    "medios": 4
   },
   {
@@ -234,7 +286,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 2.3
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -244,7 +296,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:05:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 2.1
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -411,26 +463,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "“LeBron no está acostumbrado a un equipo más grande que él”",
-   "resumen": "La jornada más especial del año acabó siendo un poco descafeinada, aunque también demuestra el nivel de quienes aspiran a ganar la NBA.",
-   "enlace": "https://as.com/baloncesto/nba/lebron-no-esta-acostumbrado-a-un-equipo-mas-grande-que-el-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T20:07:50.000Z",
-   "imagen": "https://www.youtube.com/watch?v=m3Ylfu9q1kI",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Quiero a Llull de blanco con 40 años",
-   "resumen": "El talento no entiende de DNI y todo el que adora a este deporte adora al ‘Increíble’ Llull.",
-   "enlace": "https://as.com/opinion/quiero-a-llull-de-blanco-con-40-anos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T18:08:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DKQLAACPCVJBNPLX7DCXTXNISI.jpg?auth=a35f8594a5157085950cf7bebfbf911694dd26861599080e2f2a3bec141c00b9",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Fedom destaca año histórico del béisbol dominicano en 2026",
    "resumen": "La Federación Dominicana de Béisbol ( Fedom ) calificó el 2026 como un año histórico para el béisbol nacional, tras alcanzar importantes resultados en el escenario internacional, entre ellos la…",
@@ -440,47 +472,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/fedom-destaca-ano-historico-del-beisbol-dominicano-en-2026-0b78c942-focus-0-0-400-300.jpg",
    "calor": 11.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Homesley deja el Zaragoza",
-   "resumen": "Caleb Homesley ha llegado a un acuerdo con Casademont Zaragoza para romper la vinculación que unía a ambas partes. Se citan razones personales para ello.",
-   "enlace": "https://as.com/baloncesto/acb/homesley-deja-el-zaragoza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T16:07:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y22C7OF3CNMGZLLUYJORYPUGBM.jpg?auth=061b5f47455a7e13d12ad2d517bcea0d9294e399336d0ed9c692664ae84b4386",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Martínez: “El Dubái juega muy físico”",
-   "resumen": "Pedro Martínez habla tras el Clásico que se disputó ayer en Liga Endesa y, sobre todo, del compromiso de este martes en la Euroliga contra el Dubái.",
-   "enlace": "https://as.com/baloncesto/euroliga/martinez-el-dubai-juega-muy-fisico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T16:00:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Dorsey, Smith, Diarra y Satoransky, nombres para un cierre de mercado",
-   "resumen": "El mercado de intercambios en la Euroliga se cierra este martes 29, justo antes de que comience la segunda vuelta de la fase regular. Atentos a las novedades.",
-   "enlace": "https://as.com/baloncesto/euroliga/dorsey-smith-diarra-y-satoransky-nombres-para-un-cierre-de-mercado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T15:56:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OMG744EF75DRXBLQC4J5DYJDN4.jpg?auth=9571e6468cf9c96986a8f0c149c7d59770edbf31e83f4fb46eb6a9c344f05611",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La contundente frase de un directivo de Fiorentina sobre el futuro de Franco Mastantuono en medio de las charlas con el Real Madrid",
-   "resumen": "Fabio Paratici, director deportivo del club del Calcio, habló de la situación que vive el delantero argentino de 19 años en Italia",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/la-contundente-frase-de-un-directivo-de-fiorentina-sobre-el-futuro-de-franco-mastantuono-en-medio-de-las-charlas-con-el-real-madrid/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T13:47:34.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
-   "calor": 13.5,
-   "medios": 4
   },
   {
    "deporte": "beisbol",

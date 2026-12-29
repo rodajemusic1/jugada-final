@@ -1,7 +1,58 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T11:55:43.052Z",
+ "actualizado": "2026-12-29T13:12:29.763Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Joan García, primera toma de contacto fallida con la máscara",
+   "resumen": "Al portero catalán se le vio incómodo durante el entrenamiento, tocándose todo el rato la protección facial. No participó en el partidillo y hubo cónclave con los médicos.",
+   "enlace": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T12:47:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2J7LVY3V5ZL7ZOXXOSFQITHBWQ.jpg?auth=26c829b56044d0f99a3441ab8189c1dc2ea63dea66e46d46a0b520379e4b528a",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La tienda de los milagros",
+   "resumen": "El Barcelona quiere estrenar este enero su nueva megastore en el Spotify Camp Nou, clave para lograr más recursos económicos.",
+   "enlace": "https://as.com/futbol/primera/la-tienda-de-los-milagros-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T12:31:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2YJFGNHAJFCHZIICTRZCN3GS2Y.jpg?auth=b6105b9bc3067479c1df31d3744edbb83828549cc10eef0934b399c8b4736d53",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La broma sobre Messi que hizo un club de Europa por el Día de los Inocentes: “¡Bienvenido, Leo!\"",
+   "resumen": "El Nueva Elda Fútbol Sala hizo un chiste para aprovechar la red de inversiones en el fútbol del astro argentino",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-broma-sobre-messi-que-hizo-un-club-de-europa-por-el-dia-de-los-inocentes-bienvenido-leo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T12:23:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic: “Tenemos que mejorar en la identidad que queremos tener”",
+   "resumen": "El técnico del Barcelona sabe que el partido contra el EFES es una final para él: si llega una nueva derrota, es muy probable que su etapa llegue a su fin.",
+   "enlace": "https://as.com/baloncesto/euroliga/sekulic-tenemos-que-mejorar-en-la-identidad-que-queremos-tener-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T12:14:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "LaLiga FC Futures, en directo: semifinales y final, en vivo y online",
+   "resumen": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta. La final, a las 20h.",
+   "enlace": "https://as.com/futbol/laliga-fc-futures-en-directo-semifinales-y-final-en-vivo-y-online-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T12:03:31.000Z",
+   "imagen": null,
+   "calor": 9.4,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mate, reposera y sol: la foto que compartió Messi de sus vacaciones en Funes antes de regresar al Inter Miami",
@@ -10,17 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T11:50:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1eaf669416cbbbf1044343e7a3b8482593cecd21181d82f38cdaca1fbad3038d&smart=true&width=640&height=360",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine y Joan García, a punto para el derbi",
-   "resumen": "El delantero se ejercitó con total normalidad en la primera sesión tras el parón navideño, mientras que el portero pudo estrenar ya su máscara.",
-   "enlace": "https://as.com/futbol/lamine-y-joan-garcia-a-punto-para-el-derbi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T11:49:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TVTCSDYMPNIYXJBWNVZKOZVWQM.jpg?auth=7819df7e4dc029dbd86abb7cc5fd708666d751cc85cd8c0b300dc81dc665906a",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "boxeo",
@@ -30,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -40,29 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T11:48:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "LaLiga FC Futures, en directo: semifinales y final, en vivo y online",
-   "resumen": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta. La final, a las 20h.",
-   "enlace": "https://as.com/futbol/laliga-fc-futures-en-directo-semifinales-y-final-en-vivo-y-online-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T11:48:10.000Z",
-   "imagen": null,
-   "calor": 9.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pavlin se viste de Zidane para dar la final al Madrid",
-   "resumen": "Ethan Balboa, con un doblete, y Pavlin remontaron el partido contra la Juventus y esperan rival para la gran final de la Futures.",
-   "enlace": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T11:44:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MIE7SM7FHJCXBECYDRXX2XPJKA.png?auth=e4dbd84b6db8457beff85725b0b75d891b12d5a288b5694c3600e9db31089322",
-   "calor": 11.4,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -73,19 +92,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:42:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZXFNUAQSY5DBDGIBXOQN7B7CPE.jfif?auth=10030573930e842306b63af98e7b9e6ab571a17a628c340b661fb04e7593bfee",
-   "calor": 11.4,
+   "calor": 10.8,
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
-   "resumen": "Pavlin, delantero búlgaro del Real Madrid, anotó el gol en el último minuto que le dio la victoria y el pase a la final al conjunto blanco.",
-   "enlace": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v/",
+   "deporte": "baloncesto",
+   "titulo": "Qué es Project B, la nueva liga de baloncesto femenino que lidera Russell Westbrook",
+   "resumen": "Salarios millonarios, acciones para las jugadoras y un formato global 5x5: así es la liga que busca revolucionar el baloncesto femenino.",
+   "enlace": "https://as.com/baloncesto/que-es-project-b-la-nueva-liga-de-baloncesto-femenino-que-lidera-russell-westbrook-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T11:38:54.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253924_113655_still.0000001.jpg",
-   "calor": 11.4,
-   "medios": 2
+   "fecha": "2026-12-29T11:37:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -95,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 7.1
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -105,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T10:59:40.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -115,7 +133,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T10:50:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7VTCKVCZHZDZTFMC2V2LRBZKDE.jpg?auth=9bd0b6d72ddf2262e73da4a7356f1dc0734227e305917b20509c3cf738625a2c&smart=true&width=1920&height=1079",
-   "calor": 7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -125,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T10:46:56.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253909_105250_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -135,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T10:44:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRO5PTT7SZC6TL54LROV4ZPQFQ.jpg?auth=65f92c15cadd1a1126c5d605570e980621db5841d88b36d8bc8e90f81aaa2a33",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -145,17 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T10:43:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2QOWGNBBPFGKPCOI62EVZDILPU.jpg?auth=c83e19757b3e4a4ec59b4c010717a1e4400e56d1b3785adc19bee716e28a8fa2",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Messi se convirtió en propietario de un nuevo club en Europa: “¡Bienvenido, Leo!\"",
-   "resumen": "El astro rosarino sumó al Nueva Elda Fútbol Sala dentro de su red de inversiones en el fútbol",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/messi-se-convirtio-en-propietario-de-un-nuevo-club-en-europa-bienvenido-leo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T10:38:30.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -165,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:59:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YGSUWZW2AVD77OPJRXV5VHXORI.JPG?auth=329372003d117bdf269e849bc57adbd3c324424b13289dda9f2c8e4a7df4f226",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -175,8 +183,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 18.2,
+   "calor": 17.6,
    "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La vida sin Agoumé",
+   "resumen": "El centrocampista francés será baja por sanción en la visita al Villarreal tras haber jugado todas las jornadas anteriores partiendo en el once titular.",
+   "enlace": "https://as.com/futbol/la-vida-sin-agoume-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T09:21:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KMXA3PUG7JPKPPP3Q5JBNC4C3I.jpg?auth=1964e2f3586f94c396547064919bf4b53440b1a0c01988641a5ab8f68319c990",
+   "calor": 5.6
   },
   {
    "deporte": "boxeo",
@@ -186,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 5.3
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -196,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:05:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 5.1
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T06:00:10.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -216,7 +234,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 4.1
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +244,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 4.1
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -236,7 +254,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T05:00:00.000Z",
    "imagen": null,
-   "calor": 4.5
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -246,7 +264,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "beisbol",
@@ -256,7 +274,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "boxeo",
@@ -266,7 +284,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 3.4
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -276,7 +294,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 3.1
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -286,7 +304,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -296,7 +314,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T01:54:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.5,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -307,7 +325,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones-49d7b5e3-focus-0-0-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -317,7 +335,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0-0-400-300.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -327,7 +345,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/un-toque-por-tercera-a-las-bases-del-beisbol-latinoamericano-efbf09e5-focus-0-0-400-300.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -337,7 +355,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-leones-vienen-de-atras-en-el-noveno-para-mantener-invicto-5e1baf54-focus-0.1-0.54-400-300.jpg",
-   "calor": 3.9
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -347,7 +365,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/aguilas-remontan-ante-el-licey-ganan-primero-del-round-robin-544a813b-focus-min0.46-0.54-400-300.jpg",
-   "calor": 7.6,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -463,26 +481,6 @@ window.DATOS = {
    "fecha": "2026-12-28T11:54:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba-4205f2a2-focus-min0.01-0.77-400-300.png",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Liderado por Joel Soriano, Monbus Obra con ganas de fiesta presenta sus credenciales",
-   "resumen": "El centro dominicano fue el mejor en la cancha por los ganadores frente al UCAM Murcia con 22 puntos, siete rebotes y 25 de valoración.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/liderado-joel-soriano-monbus-obra-ganas-fiesta-presenta-credenciales_935253.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-28T10:47:30.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b323e096a54d.jpeg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Una vida extra para Sekulic",
-   "resumen": "El técnico del Barcelona seguirá en su cargo al menos hasta el partido del miércoles, en Estambul. Ya suenan, eso sí, nombres para ocupar su puesto.",
-   "enlace": "https://as.com/baloncesto/euroliga/una-vida-extra-para-sekulic-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-28T10:45:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -6511,15 +6509,15 @@ window.DATOS = {
      [
       "Yaxel Lendeborg",
       "Warriors",
-      32,
-      32.21875,
-      18.5,
-      7.3125,
-      4.34375,
-      0.90625,
-      0.75,
-      45.904998779296875,
-      1.75
+      33,
+      32.18182,
+      18.424242,
+      7.212121,
+      4.3333335,
+      0.93939394,
+      0.72727275,
+      45.45500183105469,
+      1.7272727
      ],
      [
       "LeBron James",
@@ -6587,17 +6585,17 @@ window.DATOS = {
       0.20689656
      ],
      [
-      "Donovan Clingan",
-      "Trail Blazers",
+      "Rudy Gobert",
+      "Timberwolves",
       32,
-      27.125,
-      11.3125,
-      10.8125,
-      1.96875,
-      0.625,
-      2.125,
-      56.980998992919915,
-      0.75
+      31.125,
+      9.9375,
+      10.9375,
+      2.34375,
+      0.59375,
+      0.96875,
+      54.459999084472656,
+      0
      ],
      [
       "Trae Young",
@@ -6680,15 +6678,15 @@ window.DATOS = {
      [
       "Kris Dunn",
       "Nuggets",
-      30,
-      23.333334,
-      5.9,
-      3.7,
-      3.7666667,
-      1.9333333,
-      0.4,
-      43.87099838256836,
-      0.6333333
+      31,
+      23.548388,
+      5.935484,
+      3.7096775,
+      3.7419355,
+      1.967742,
+      0.38709676,
+      43.55799865722656,
+      0.6451613
      ],
      [
       "Collin Murray-Boyles",
@@ -6715,6 +6713,19 @@ window.DATOS = {
       0.4516129,
       44.72200012207031,
       1.6129032
+     ],
+     [
+      "Donovan Clingan",
+      "Trail Blazers",
+      32,
+      27.125,
+      11.3125,
+      10.8125,
+      1.96875,
+      0.625,
+      2.125,
+      56.980998992919915,
+      0.75
      ],
      [
       "Aday Mara",
@@ -6819,6 +6830,19 @@ window.DATOS = {
       0.16,
       42.70100021362305,
       3.36
+     ],
+     [
+      "Tristan da Silva",
+      "Magic",
+      29,
+      30.48276,
+      14.137931,
+      3.689655,
+      1.5862069,
+      0.5862069,
+      0.1724138,
+      46.54100036621094,
+      3.275862
      ]
     ]
    },

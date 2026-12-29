@@ -1,7 +1,134 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T20:55:51.520Z",
+ "actualizado": "2026-12-29T21:53:50.058Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Real Madrid - Dubái, en directo: Euroliga 2026/27 hoy en vivo",
+   "resumen": "Sigue en directo la retransmisión del partido de la jornada 20 de la Euroliga 2026/27 entre Real Madrid y Dubái; hoy, a las 21:00 horas, en AS.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T21:51:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
+   "calor": 19.5,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Everton - Manchester City en directo: Premier League hoy, en vivo",
+   "resumen": "Sigue el Everton - Manchester City, en vivo y en directo online hoy, partido correspondiente a la jornada 18 de la Premier League.",
+   "enlace": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T21:51:18.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C6EATIVLPVJDJGSU244GH747DI.jpg?auth=987050a13a003dd0875975d5ea4bba87449dc0ea7fd399a248c0c0c768a1242b",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La impactante oferta que podría sacar a Simeone del Atlético de Madrid: se convertiría en el entrenador mejor pagado de la historia",
+   "resumen": "El contrato del Cholo con el club español vence en junio de 2027. El argentino lleva ocho títulos en la institución, pero la irregularidad de las últimas temporadas disparó algunos cuestionamientos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-impactante-oferta-que-podria-sacar-a-simeone-del-atletico-de-madrid-se-convertiria-en-el-entrenador-mejor-pagado-de-la-historia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T21:44:23.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Tottenham vs Brighton, jornada 18 de Premier League",
+   "resumen": "Tottenham y Brighton firmaron tablas (1-1) en un duelo intenso en el que los Spurs se adelantaron por medio de Omar Marmoush, pero los visitantes reaccionaron con un tanto de Kostoulas.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-tottenham-vs-brighton-jornada-18-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T21:38:59.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Chitón a De Zerbi",
+   "resumen": "Marmoush se reivindicó marcando tras la rajada de De Zerbi, pero los remates estrellados contra el palo por el egipcio y Pedro Porro impidieron al Tottenhan sumar de tres.",
+   "enlace": "https://as.com/futbol/internacional/chiton-a-de-zerbi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T21:36:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YHPBRNEUQZMHLDDCQ5MJW6BM3Q.jpg?auth=32d86bca62e285eb0a0e3bee73b8070133f04735bd49b732543b061ae5203d38",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T21:35:49.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Nació Mariah, la quinta hija de Neymar y tercera del futbolista con Bruna Biancardi: las tiernas imágenes del momento del parto",
+   "resumen": "El delantero del Santos compartió un video grabado en el hospital Pro Matre de São Paulo, donde reveló el peso y la talla de la recién nacida junto a un mensaje de bienvenida",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/nacio-mariah-la-quinta-hija-de-neymar-y-tercera-del-futbolista-con-bruna-biancardi-las-tiernas-imagenes-del-momento-del-parto/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T21:29:08.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/E2JFREQMZBGDZMSREM6MG6BUKE.png?auth=86a9e9e8393ac78659a62cbae670798e9bcb2a2b2dd9bbae8af99e9ec2d9b662&smart=true&width=2752&height=1536",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Baskonia vs. Valencia Basket de Euroliga",
+   "resumen": "Valencia Basket se llevó un espectacular triunfo ante el Baskonia (93-105) en el Buesa Arena, apoyado en su enorme potencial ofensivo. Los taronja supieron resistir el intento de remontada local para…",
+   "enlace": "https://as.com/videos/euroliga/resumen-del-baskonia-vs-valencia-basket-de-euroliga-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T21:28:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VGBZNZV3WJPJNKJEDZZSDCLRKQ.jpg?auth=f76108faf021a3a87503273e638ccdd6dd104bf675057db3d453a2e52eb38067",
+   "calor": 7.3
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Noel Reyes, dominicano residente en Japón, gana dos títulos internacionales",
+   "resumen": "El pugilista vegano, residente en Japón, Noel Reyes Cepeda (Zapatoki), ganó dos títulos internacionales al vencer por abandono en el primer",
+   "enlace": "https://listindiario.com/el-deporte/boxeo/20261229/noel-reyes-dominicano-residente-japon-gana-dos-titulos-internacionales_935446.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-29T21:19:27.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b34239943d96.jpeg",
+   "calor": 9.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Traspaso bomba en la NBA: la nueva estrella que sumó Golden State Warriors para acompañar a Curry y la histórica figura que se marchó",
+   "resumen": "La franquicia de San Francisco obtuvo al pivote Anthony Davis para potenciar a un plantel que buscará pelear por el campeonato",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/traspaso-bomba-en-la-nba-la-nueva-estrella-que-sumo-golden-state-warriors-para-acompanar-a-curry-y-la-historica-figura-que-se-marcho/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T21:05:40.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/QHA5WN4F7FCANGSUXKKVAFQPI4.JPG?auth=5ca8ef4de22094098a9d560697940d90f44419d8877677dd150cb257a9b47259&smart=true&width=5588&height=3143",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pesimismo con Aspas y Borja Iglesias",
+   "resumen": "Los dos estandartes del Celta tienen muy difícil llegar en condiciones para disputar el derbi del próximo domingo contra el Deportivo en Balaídos.",
+   "enlace": "https://as.com/futbol/primera/pesimismo-con-aspas-y-borja-iglesias-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T20:57:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2Y5KZPZN3YU5XSFQLUTCW4XHJ4.jpg?auth=b5d7216c5ae37f2aba7384bea56ee2696fee42b075fe05d202595ead0b8a9b54",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Valencia toma el Buesa y despide 2026 con catorce victorias",
+   "resumen": "Los levantinos ya ganaban con claridad al descanso con un gran segundo cuarto. El 32-55 marcó el partido",
+   "enlace": "https://as.com/baloncesto/euroliga/el-valencia-toma-el-buesa-y-despide-2026-con-catorce-victorias-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T20:53:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AA5RT5UWDZMTZD7Y7JHW36SMHE.jpg?auth=07d6f0d52e585625a9380c51126b0f3900e37335e9b5382fe24ffca5eea8cb7e",
+   "calor": 11,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Los detalles del llamado de Messi a un goleador del Ascenso para que fuera refuerzo de uno de sus clubes: “Está detrás de los detalles”",
@@ -10,29 +137,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:52:42.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/F6EK4ZDZRNGMXLLKERG2XC54NE.png?auth=a1fa5eff67f8924d3a462ce1755d2a69962a6ab47c361f52d989342d9924a053&smart=true&width=1920&height=1080",
-   "calor": 7.5
+   "calor": 7
   },
   {
    "deporte": "futbol",
-   "titulo": "Everton - Manchester City en directo: Premier League hoy, en vivo",
-   "resumen": "Sigue el Everton - Manchester City, en vivo y en directo online hoy, partido correspondiente a la jornada 18 de la Premier League.",
-   "enlace": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "titulo": "Benfica - Sporting CP, en directo: Primeira Liga, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/benfica-sporting-cp-en-directo-primeira-liga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T20:46:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7DSJT3TBBJADN5C5PZFCX2UFE.jpg?auth=09e983e7b759b642b03bfadc12308ca1f4056aa9e0b8583aa447152d76afdc75",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Real Madrid - Dubái, en directo: Euroliga 2026/27 hoy en vivo",
-   "resumen": "Sigue en directo la retransmisión del partido de la jornada 20 de la Euroliga 2026/27 entre Real Madrid y Dubái; hoy, a las 21:00 horas, en AS.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T20:41:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MLMHKP6E4NDNHMERDAN3BSH5RM.jpg?auth=57bb2228d75518f94e8b9332e319c0e0b889cd907f14042590b9a276991259bd",
-   "calor": 19.4,
-   "medios": 4
+   "fecha": "2026-12-29T20:35:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA467FJDFVNFFBWYZYLUKHQLNA.jpg?auth=b6e7b7242fea139f74b0fb20813af1f78b076bb49499ce5a91aca2487cd6063b",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -42,7 +157,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:14:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/I36RIVY4QRHORGL565S4CUYSN4.JPG?auth=45b3a281d879cac38e60ca143abd49bfe23810b173b341e752eb1c10effbe429&smart=true&width=1389&height=781",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -52,7 +167,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:12:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UU24G2QIVNBXNLGVCQRUW3IFSI.JPG?auth=9b043bf2706caa4ef307c458cab54d3ad4bce0f91a4c386039e82d1be8814fd8&smart=true&width=3594&height=2022",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -62,7 +177,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:05:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JWBLBJ3XIBCQDDJLD4IAE2PZCE.JPG?auth=8aebcf453e890fec850697f16f2301b370abc6b5ef32bf33d46b6c6154789c5d&smart=true&width=4005&height=2253",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -71,8 +186,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/el-betis-logra-la-triple-corona-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T20:03:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XIVRLKLTA5CJVLUBVOAJ3XOW2Y.jpeg?auth=33c1ef7a0d889dd320aa325e378a1ee95edc244866bbb457a35e0cf1dc947a81",
-   "calor": 7.1
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QAFAGLAIZHJ3DVH62UQI5QWPM.jpeg?auth=11392444db816758f426bd15b83fa75208c8c50d4e710f429886425a8fd3dfd3",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -82,17 +197,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:01:31.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/IMGNGNPQ4RHANGN2IGQDJENS5E.png?auth=4f16fe7ff8c9707887bedeafbfdd0486b8f7829a5572142ef0496ebc2cb90c69&smart=true&width=473&height=266",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:57:23.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -102,57 +207,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T19:54:14.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MAWLSW36DFBW7CXWAGDTEY7KGE.png?auth=c0452ccb95bd1c17f9a925fa23a9c0d23c2311eb86b596f1d87029717d21eaf1&smart=true&width=2752&height=1536",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El llamativo entrenamiento del Dibu Martínez con pelotas de voley en plena recuperación para su debut en el Mundial 2026",
-   "resumen": "El arquero de la selección argentina será titular en el estreno contra Argelia y tomó ciertas medidas junto al cuerpo técnico para no forzar el dedo anular fracturado en su mano derecha",
-   "enlace": "https://www.infobae.com/deportes/2026/06/15/el-llamativo-entrenamiento-del-dibu-martinez-con-pelotas-de-voley-en-plena-recuperacion-para-su-debut-en-el-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T19:50:49.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/KCWIPI3HKVBLTPCTPBIXNSB4IM.jpg?auth=326a536db7c7e363903e7c4ce68d0b7c1bf062b3445ecac4490db0d14488994a&smart=true&width=1920&height=1080",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Zerbi le había criticado en la previa y en el 4′ marca gol: ojo a la celebración de Marmoush y la cara de su ténico",
-   "resumen": "El técnico de los Spurs se hizo viral en la previa tras decir que al delantero debía mejorar el remate, la lucha, correr, las ocasiones, el regate y la calidad de juego. Hoy abrió el marcador casi en…",
-   "enlace": "https://as.com/futbol/videos/de-zerbi-le-habia-criticado-en-la-previa-y-en-el-4-marca-gol-ojo-a-la-celebracion-de-marmoush-y-la-cara-de-su-tenico-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:48:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFWXRLSD3JG6HHVTQWZDOEIM6Y.png?auth=081228abe50bb57aa647f1e6f9cb86f749fc43ffe59bd613684fa0eaa20e9388",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El termómetro del gran triunfo de Argentina en su debut en el Mundial: de las 12 ovaciones a Messi y su gesto con el público",
-   "resumen": "El público albiceleste deliró con la goleada por 3-0 de la selección argentina ante Argelia y no paró de ovacionar a la máxima estrella de los campeones del mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/06/17/el-termometro-del-gran-triunfo-de-argentina-en-su-debut-en-el-mundial-de-las-12-ovaciones-a-messi-y-su-gesto-con-el-publico/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T19:42:07.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/CZLCSDLQ5VBXDPK5FUHOUB6M4U.JPG?auth=2ef160f5f392e4408ddce0c265aa2ad7bc3af77ab74eb7e40ac1f4a719b4997d&smart=true&width=7321&height=4797",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Messi no pudo convertir en la final y Mbappé quedó como máximo goleador de los Mundiales: los impactantes números de Leo",
-   "resumen": "El francés también culminó como top scorer de la edición 2026",
-   "enlace": "https://www.infobae.com/deportes/2026/07/19/messi-no-pudo-convertir-en-la-final-y-mbappe-quedo-como-maximo-goleador-de-los-mundiales-los-impactantes-numeros-de-leo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T19:38:21.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/IIPNGJOQWJEIVD5NQHBDQJDKUY.JPG?auth=4e39c9d1f6a516dca578275960bdd809c48474317ee154b144d5ccb5673d9c3f&smart=true&width=2933&height=1933",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El cambio de club que puede modificar la situación de Franco Mastantuono en la selección argentina",
-   "resumen": "El mediocampista ofensivo podría dejar la Fiorentina y el plan del Real Madrid es que sume minutos en otra entidad del Calcio",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/el-cambio-de-club-que-puede-modificar-la-situacion-de-franco-mastantuono-en-la-seleccion-argentina/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T19:38:10.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/X2Q3KROKEVASVFH3W7X2KCGG74.JPG?auth=0f216fd43902ed88f473a27472a724d53ade087f419c016ce11dfb55a61f21e9&smart=true&width=2287&height=1286",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G4TJYHGJBBLHNAMNNXASYYACOM.jpg?auth=75c2c6337df4618946c88bd0ed8dd13fcb0cc1bc82cc9ec2814fafa6bf94a167",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -172,17 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKKTBC667JLFJOYZP62FMNXE3A.jpg?auth=044119634f59ddfa40ac1cce7c04a7dd97b6b91236b19d495c1b8fdac4ded356",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tottenham - Brighton, en directo: Premier League, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/tottenham-brighton-en-directo-premier-league-hoy-en-vivo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:17:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MI5TZWKVOZK6PHAPFCUZ23IX5I.jpg?auth=ad0f3c77e7d222ea75a55efbc0d71c6933ccfd6918438c83afeaea133fbc559d",
-   "calor": 10.7,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -193,7 +238,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:42:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +248,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T18:35:56.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33fd46575b1.webp",
-   "calor": 10.3,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -214,7 +259,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW3UCQMNQZBF3BIHUWCZYE5EOU.jpg?auth=bc13f85ff8244fee22c6433613dc3442eaae320e08c1b2662b951ce56b208b58",
-   "calor": 6.3
+   "calor": 5.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Wembanyama lidera votación para el Juego de las Estrellas de la NBA",
+   "resumen": "El francés Víctor Wembanyama , estrella de los San Antonio Spurs , lidera las votaciones al Juego de las Estrellas de la NBA , según anunció la liga este martes. Con 1.251.687 votos , el fenómeno…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/wembanyama-lidera-votacion-para-el-juego-de-las-estrellas-de-la-nba/3761490",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T16:29:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/06/06/knicks-ponen-frente-al-abismo-a-los-spurs-de-wembanyama-1c2bedd4-focus-min0.04-0.69-400-300.jpg",
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -224,18 +279,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T16:02:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FUQNRFTUJB4BCG64N6ZXVBH7Y.png?auth=0021f51acf093e8020b6547d6a7f72edb0096c0553ad86d7ad72fc01eec92c98",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tras la clasificación de España ante Bélgica, así quedó el cuadro de cuartos de final del Mundial 2026",
-   "resumen": "Otro seleccionado se anotó en las semifinales y ahora restarán definirse dos cupos para la fase final",
-   "enlace": "https://www.infobae.com/deportes/2026/07/10/tras-la-clasificacion-de-espana-ante-belgica-asi-quedo-el-cuadro-de-cuartos-de-final-del-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T15:45:28.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/W6LXXXPPGJGE7N3GZUCYJ7DSAM.JPG?auth=90b85abe68f0015c48f028e06f6bd973c1eb3438a4670762e2f54c347c61cdee&smart=true&width=5167&height=3440",
-   "calor": 12.9,
-   "medios": 3
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -245,7 +289,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T14:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-0-0-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -255,7 +299,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:40:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +309,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:14:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "boxeo",
@@ -275,7 +319,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -285,17 +329,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:37:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 2.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Shengelia y su salida del Barcelona: “Yo fui el último en irme”",
-   "resumen": "El georgiano explica en Encestando los detalles de un verano muy movido en el que acabó siguiendo los pasos de Xavi Pascual y yéndose al Dubai BC.",
-   "enlace": "https://as.com/baloncesto/euroliga/shengelia-y-su-salida-del-barcelona-yo-fui-el-ultimo-en-irme-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T11:09:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 2.6
+   "calor": 2.4
   },
   {
    "deporte": "futbol",
@@ -305,7 +339,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 13.7,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -316,36 +350,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Rudy Gobert y la fórmula anti-Jokic",
-   "resumen": "En cuadro y tras el golpe de la lesión de Jonathan Kuminga el domingo, los Wolves ganaron en Denver con un partidazo de Jaden McDaniels y Rudy Gobert.",
-   "enlace": "https://as.com/baloncesto/nba/rudy-gobert-y-la-formula-anti-jokic-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T07:05:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La máquina verde del 12+1",
-   "resumen": "Si ganan mañana en Chicago, los Celtics cerrarán diciembre con pleno de victorias, incluida la final de la NBA Cup. Por ahora, sin rival en el Este.",
-   "enlace": "https://as.com/baloncesto/nba/la-maquina-verde-del-121-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T06:00:10.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Valencia visita a un Baskonia al alza",
-   "resumen": "Los de Perasovic son 16º (por el cuarto puesto del equipo taronja), pero han ganado cinco de sus últimos seis partidos europeos.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-valencia-visita-a-un-baskonia-al-alza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T05:04:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
    "calor": 1.5
   },
   {
@@ -3438,78 +3442,6 @@ window.DATOS = {
     "c-lidom-851416",
     "c-lidom-851441"
    ],
-   "datos": "MLB Stats API"
-  },
-  {
-   "id": "c-lidom-851485",
-   "tipo": "cronica",
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-22T21:00:00Z",
-   "titulo": "Jonrón de Jansel Luis impulsa a las Estrellas Orientales sobre los Gigantes del Cibao",
-   "entradilla": "Las Estrellas Orientales derrotaron 7-4 a los Gigantes del Cibao el martes 22 de diciembre en el Estadio Julian Javier.",
-   "parrafos": [
-    "Jansel Luis se fue de 4-2 con un jonrón, un triple y tres impulsadas. También destacaron Junior Perez (5-2, dos dobles, dos impulsadas) y Juan Santana (5-2). Las Estrellas Orientales conectaron once imparables por 9 de los Gigantes del Cibao.",
-    "El racimo decisivo llegó en la segunda entrada, cuando las Estrellas Orientales fabricaron cinco carreras.",
-    "Edwin Núñez se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Junior Santos se apuntó el salvamento. La derrota fue para Dinelson Lamet (una entrada y un tercio, cinco carreras limpias).",
-    "Por los Gigantes del Cibao, Yordany De Los Santos se fue de 5-2 con un jonrón y una impulsada. Los Gigantes del Cibao cometieron un error a la defensiva.",
-    "Con este resultado, las Estrellas Orientales quedan con récord de 30-20, mientras que los Gigantes del Cibao caen a 22-28."
-   ],
-   "marcador": {
-    "visita": "Estrellas Orientales",
-    "vc": 7,
-    "local": "Gigantes del Cibao",
-    "lc": 4
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1",
-     "2",
-     "3",
-     "4",
-     "5",
-     "6",
-     "7",
-     "8",
-     "9",
-     "C",
-     "H",
-     "E"
-    ],
-    "filas": [
-     [
-      "Estrellas Orientales",
-      2,
-      5,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      7,
-      11,
-      0
-     ],
-     [
-      "Gigantes del Cibao",
-      0,
-      0,
-      0,
-      1,
-      1,
-      0,
-      0,
-      2,
-      0,
-      4,
-      9,
-      1
-     ]
-    ]
-   },
    "datos": "MLB Stats API"
   }
  ],

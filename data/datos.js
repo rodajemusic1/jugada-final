@@ -1,16 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T19:08:37.439Z",
+ "actualizado": "2026-12-29T19:59:38.975Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:03:17.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "titulo": "La foto familiar que subió Antonela Roccuzzo tras otro golazo de Lionel Messi en la victoria de Argentina ante Jordania en el Mundial",
+   "resumen": "La esposa del capitán compartió en Instagram una postal desde la tribuna de Dallas con Mateo y Ciro, en una noche en la que el equipo ganó 3-1",
+   "enlace": "https://www.infobae.com/deportes/2026/06/28/la-habitual-foto-familiar-que-subio-antonela-roccuzzo-tras-otro-golazo-de-lionel-messi-en-la-victoria-de-argentina-ante-jordania-en-el-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T19:54:14.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MAWLSW36DFBW7CXWAGDTEY7KGE.png?auth=c0452ccb95bd1c17f9a925fa23a9c0d23c2311eb86b596f1d87029717d21eaf1&smart=true&width=2752&height=1536",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El llamativo entrenamiento del Dibu Martínez con pelotas de voley en plena recuperación para su debut en el Mundial 2026",
+   "resumen": "El arquero de la selección argentina será titular en el estreno contra Argelia y tomó ciertas medidas junto al cuerpo técnico para no forzar el dedo anular fracturado en su mano derecha",
+   "enlace": "https://www.infobae.com/deportes/2026/06/15/el-llamativo-entrenamiento-del-dibu-martinez-con-pelotas-de-voley-en-plena-recuperacion-para-su-debut-en-el-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T19:50:49.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KCWIPI3HKVBLTPCTPBIXNSB4IM.jpg?auth=326a536db7c7e363903e7c4ce68d0b7c1bf062b3445ecac4490db0d14488994a&smart=true&width=1920&height=1080",
+   "calor": 7.4
   },
   {
    "deporte": "baloncesto",
@@ -18,10 +28,133 @@ window.DATOS = {
    "resumen": "Sigue en directo la retransmisión del partido de la jornada 20 de la Euroliga 2026/27 entre Real Madrid y Dubái; hoy, a las 21:00 horas, en AS.",
    "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-29T19:01:23.000Z",
+   "fecha": "2026-12-29T19:50:41.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6AGIJCCAGNMOLHFDOKVUKIC2H4.jpg?auth=7db788cd4617822dba392c407d7b62105b197c4605faa7ebc0b836690be30757",
    "calor": 19.4,
    "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "LaLiga FC Futures, en directo: semifinales y final, en vivo y online",
+   "resumen": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta. La final, a las 20h.",
+   "enlace": "https://as.com/futbol/laliga-fc-futures-en-directo-semifinales-y-final-en-vivo-y-online-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:50:37.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Everton - Manchester City en directo: Premier League hoy, en vivo",
+   "resumen": "Sigue el Everton - Manchester City, en vivo y en directo online hoy, partido correspondiente a la jornada 18 de la Premier League.",
+   "enlace": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:50:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2SCT4NLPKBJGLJ65675ANNF77U.jpg?auth=2ca5afec086c093e15d95917cfc922460541806594b1fc5e0947d92dcb1148e3",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Zerbi le había criticado en la previa y en el 4′ marca gol: ojo a la celebración de Marmoush y la cara de su ténico",
+   "resumen": "El técnico de los Spurs se hizo viral en la previa tras decir que al delantero debía mejorar el remate, la lucha, correr, las ocasiones, el regate y la calidad de juego. Hoy abrió el marcador casi en…",
+   "enlace": "https://as.com/futbol/videos/de-zerbi-le-habia-criticado-en-la-previa-y-en-el-4-marca-gol-ojo-a-la-celebracion-de-marmoush-y-la-cara-de-su-tenico-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:48:47.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XFWXRLSD3JG6HHVTQWZDOEIM6Y.png?auth=081228abe50bb57aa647f1e6f9cb86f749fc43ffe59bd613684fa0eaa20e9388",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El termómetro del gran triunfo de Argentina en su debut en el Mundial: de las 12 ovaciones a Messi y su gesto con el público",
+   "resumen": "El público albiceleste deliró con la goleada por 3-0 de la selección argentina ante Argelia y no paró de ovacionar a la máxima estrella de los campeones del mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/el-termometro-del-gran-triunfo-de-argentina-en-su-debut-en-el-mundial-de-las-12-ovaciones-a-messi-y-su-gesto-con-el-publico/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T19:42:07.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/CZLCSDLQ5VBXDPK5FUHOUB6M4U.JPG?auth=2ef160f5f392e4408ddce0c265aa2ad7bc3af77ab74eb7e40ac1f4a719b4997d&smart=true&width=7321&height=4797",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi no pudo convertir en la final y Mbappé quedó como máximo goleador de los Mundiales: los impactantes números de Leo",
+   "resumen": "El francés también culminó como top scorer de la edición 2026",
+   "enlace": "https://www.infobae.com/deportes/2026/07/19/messi-no-pudo-convertir-en-la-final-y-mbappe-quedo-como-maximo-goleador-de-los-mundiales-los-impactantes-numeros-de-leo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T19:38:21.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/IIPNGJOQWJEIVD5NQHBDQJDKUY.JPG?auth=4e39c9d1f6a516dca578275960bdd809c48474317ee154b144d5ccb5673d9c3f&smart=true&width=2933&height=1933",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El cambio de club que puede modificar la situación de Franco Mastantuono en la selección argentina",
+   "resumen": "El mediocampista ofensivo podría dejar la Fiorentina y el plan del Real Madrid es que sume minutos en otra entidad del Calcio",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/el-cambio-de-club-que-puede-modificar-la-situacion-de-franco-mastantuono-en-la-seleccion-argentina/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T19:38:10.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/X2Q3KROKEVASVFH3W7X2KCGG74.JPG?auth=0f216fd43902ed88f473a27472a724d53ade087f419c016ce11dfb55a61f21e9&smart=true&width=2287&height=1286",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Movistar Estudiantes estrena su plataforma ‘Alumni’",
+   "resumen": "Con ella pretende reunir a las personas que han formado parte de este club en su historia.",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/el-movistar-estudiantes-estrena-su-plataforma-alumni-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:30:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G4TJYHGJBBLHNAMNNXASYYACOM.jpg?auth=75c2c6337df4618946c88bd0ed8dd13fcb0cc1bc82cc9ec2814fafa6bf94a167",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Anthony Davis, traspasado a los Warriors",
+   "resumen": "Los Warriors concretan un traspaso con los Wizards en el que intercambian, entre otros, a Anthony Davis y Draymond Green. Acuerdo de dimensiones culturales importantes.",
+   "enlace": "https://as.com/baloncesto/nba/anthony-davis-traspasado-a-los-warriors-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:30:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKKTBC667JLFJOYZP62FMNXE3A.jpg?auth=044119634f59ddfa40ac1cce7c04a7dd97b6b91236b19d495c1b8fdac4ded356",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tottenham - Brighton, en directo: Premier League, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/tottenham-brighton-en-directo-premier-league-hoy-en-vivo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T19:17:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MI5TZWKVOZK6PHAPFCUZ23IX5I.jpg?auth=ad0f3c77e7d222ea75a55efbc0d71c6933ccfd6918438c83afeaea133fbc559d",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T18:50:26.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El nuevo acuerdo de Hermoso con la Roma",
+   "resumen": "Los representantes de Mario Hermoso y los directivos de la Roma están arreglando los últimos detalles antes de hacer oficial la renovación del contrato del defensa español con los giallorossi.",
+   "enlace": "https://as.com/futbol/internacional/el-nuevo-acuerdo-de-hermoso-con-la-roma-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T18:45:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Z4PH4K5X4FBCJOIQUNPNVA6FGU.jpg?auth=333ee82a62dc2778f2dca18744b3eab8a4b38e970d496d95c56c39584647c64d",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "André, por Kevin de Bruyne",
+   "resumen": "Según pudo confirmar AS, el Nápoles cierra la contratación del brasileño, procedente del Corinthians. Firma por cinco temporadas, hasta 2032.",
+   "enlace": "https://as.com/futbol/internacional/andre-por-kevin-de-bruyne-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T18:43:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/24VRH4ETPNGF5E5PJ5IMUF3N3E.jpeg?auth=87258fd235a302cc24342323b8ac2c7911352908b28c4a9dcee4606a89ca0532",
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -31,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:42:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +174,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T18:35:56.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33fd46575b1.webp",
-   "calor": 11.2,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -52,27 +185,37 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW3UCQMNQZBF3BIHUWCZYE5EOU.jpg?auth=bc13f85ff8244fee22c6433613dc3442eaae320e08c1b2662b951ce56b208b58",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "Boca Juniors activó el “plan salidas” y gestiona el préstamo de nueve jugadores",
-   "resumen": "El Xeneize se desprenderá de varios futbolistas que no tendrán lugar en el plantel y juveniles que necesitan rodaje",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T16:26:37.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Castro, de celebrar el título de Orlando por la tele a jugar esta final",
-   "resumen": "El jugador del Betis vivió aquella final desde la tele y esta tarde la disfrutará in situ. Además, quiere fichar a su hermano Rober, que está en el Sevilla.",
-   "enlace": "https://as.com/futbol/primera/castro-de-celebrar-el-titulo-del-betis-en-orlando-por-la-tele-a-jugar-esta-final-f202612-n/",
+   "titulo": "Van Bommel impresionó a la expedición del Atleti",
+   "resumen": "Llorente identificó al extremo del PSV como el rival más duro al que ha defendido. Muchos en el club rojiblanco quedaron encandilados con su actuación en el 1-1 de Eindhoven. Pero es una pieza…",
+   "enlace": "https://as.com/futbol/primera/van-bommel-impresiono-a-la-expedicion-del-atleti-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T16:21:41.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254027_170837_still.0000001.jpg",
-   "calor": 6.1
+   "fecha": "2026-12-29T18:03:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HLCPZSVNXVJKNKJJVTFLRVGZ4Y.jpg?auth=32c116a1ac74f81dbf64799e3836fe9755ee8ca5367bae13d3b8f5a38716c58f",
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Konaté: “Todavía me preguntan, ‘¿Por qué te fuiste del Liverpool?’\"",
+   "resumen": "El central del Real Madrid se abre a ‘BBC Sport’ sobre su salida de los ‘Reds’, su sueño madridista y ser el mejor del mundo.",
+   "enlace": "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T17:47:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/T6FSGAKEBRCK5KDOKLICXLNLKY.JPG?auth=378d9f5d14efa1228a2382b3f0ca439a6cba97148521b17b5c57809f6d136de6",
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Depor pondrá autobuses gratuitos para sus aficionados en el derbi",
+   "resumen": "Fletará ocho autocares que saldrán de Riazor el domingo por la tarde y regresarán tras el duelo con el Celta. El partido fue declarado de alto riesgo.",
+   "enlace": "https://as.com/futbol/primera/el-depor-pondra-autobuses-gratuitos-para-sus-aficionados-en-el-derbi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T17:46:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BGYY6T52QBDCHIHJ7VR4NIEKXU.jpg?auth=12119aea28b306d86551329053c0e9f913293520f45eebb6a6d4205484bd3edb",
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -82,17 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T16:02:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FUQNRFTUJB4BCG64N6ZXVBH7Y.png?auth=0021f51acf093e8020b6547d6a7f72edb0096c0553ad86d7ad72fc01eec92c98",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Javi Villar, a un paso del Fortuna",
-   "resumen": "El Celta tiene un acuerdo con el jugador, pero antes deberá rescindir su contrato con el Albacete. Llegaría para reforzar el centro del campo y la defensa",
-   "enlace": "https://as.com/futbol/segunda/javi-villar-a-un-paso-del-fortuna-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T15:48:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DFVZM5GJVA6IJPALNVZVORVFFU.jpg?auth=0b4de5d8fb1ed380138f6594b1729a48611d4bafdbedef9793749503ee46e811",
-   "calor": 5.8
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -102,48 +235,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T15:45:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W6LXXXPPGJGE7N3GZUCYJ7DSAM.JPG?auth=90b85abe68f0015c48f028e06f6bd973c1eb3438a4670762e2f54c347c61cdee&smart=true&width=5167&height=3440",
-   "calor": 13.8,
+   "calor": 13.4,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Tras el triunfo ante Egipto, Scaloni habló del particular apodo que recibió del plantel de Argentina: el origen",
-   "resumen": "El entrenador de la selección se quebró en el vestuario del Atlanta Stadium después de la remontada para avanzar a cuartos de final del Mundial 2026, y fue él mismo quien contó ante la prensa el mote…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/07/tras-el-triunfo-ante-egipto-scaloni-hablo-del-particular-apodo-que-recibio-del-plantel-de-argentina-el-origen/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T15:43:24.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/E4NIP3NLZRAH7NL2ZQW23S4IHQ.jpg?auth=24c8d7e855e61fe45d9995dcf6c71c8729805c51c2848ec69fcc96993885b057&smart=true&width=1920&height=1080",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
-   "resumen": "Los más de 350.000 socios que tiene River Plate tendrán una nueva instancia para adquirir los tickets del esperado partido amistoso que el equipo que lidera Leonardo Ponzio protagonizará el martes 19…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T15:41:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La respuesta del Papu Gómez cuando le preguntaron si Nico Paz podría ser el heredero de Lionel Messi en la selección argentina",
-   "resumen": "El ex futbolista de la Albiceleste se refirió al buen rendimiento de la joven estrella del Como",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-respuesta-del-papu-gomez-cuando-le-preguntaron-si-nico-paz-podria-ser-el-heredero-de-lionel-messi-en-la-seleccion-argentina/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T15:37:35.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/U264F4CGHFEXDE2PIJQ7267HPM.png?auth=de434654614de01234516574c92860bab9553b9d2a5dd79085d5206cdbfeff9e&smart=true&width=2752&height=1536",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nueva vida para Arbeloa",
-   "resumen": "El Fulham, que ya piensa en Vítor Pereira como posible sustituto del español, recibe al Arsenal con el exmadridista en la cuerda floja: “Confío en mis jugadores”.",
-   "enlace": "https://as.com/futbol/internacional/vida-extra-para-arbeloa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T15:12:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SSGR3KLHFRIJXC4HYJ64JR2OX4.jpg?auth=05ec30b854a84c749a02637e1b621407515f4ba41a57f92055ad109bd9ee0824",
-   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -153,68 +246,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T14:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-0-0-400-300.jpg",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sorpasso en el fútbol argentino",
-   "resumen": "Boca supera a River en valor de plantilla con una cotización total de 149,2 millones de euros frente a los 127 millones del conjunto millonario, según Transfermarkt.",
-   "enlace": "https://as.com/futbol/sorpasso-en-el-futbol-argentino-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T13:56:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/74EQYKWJRFILTGQT4JHFZHHAWQ.jpg?auth=e64f605477488ae9fc30ac21dce2e71a877b708bf62410a3c5f6898829bc0efe",
-   "calor": 8.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lautaro Martínez comparó su gol a Inglaterra con el de Maradona y confesó que sueña con heredar la 10 de Lionel Messi en la selección argentina",
-   "resumen": "El capitán del Inter rememoró lo acontecido en el Mundial y dejó en claro su intención de quedarse con el mítico dorsal en la Albiceleste",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/lautaro-martinez-comparo-su-gol-a-inglaterra-con-el-de-maradona-y-confeso-que-suena-con-heredar-la-10-de-lionel-messi-en-la-seleccion-argentina/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T13:53:44.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/TVO7UYQ62VD5TBQQH6XDH5O4MM.png?auth=9d1b200861778e755e9ba7b82418ecc52e62fc4fdbbff68505b49e95a4ad479b&smart=true&width=2752&height=1536",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Jobe, el tesoro a atrapar",
-   "resumen": "El jugador del Dortmund ha dado un salto de calidad incuestionable. Los equipos de Premier no quieren repetir el ‘error’ de Jude Bellingham.",
-   "enlace": "https://as.com/futbol/internacional/jobe-el-tesoro-a-atrapar-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T13:50:49.000Z",
-   "imagen": "https://www.youtube.com/watch?v=7Z3_sPZbAN4",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
-   "resumen": "Sergio Rochet, guardameta de Uruguay que estuvo cerca de aterrizar en el fútbol argentino en 2022, se convertirá en refuerzo del elenco estadounidense",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T13:42:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
-   "calor": 8.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La protección de la infancia, el partido más importante de la Futures",
-   "resumen": "Raúl Gómez Palazón es el responsable de la Oficina de Protección de la Infancia de LaLiga, cuyo objetivo es que los niños puedan disfrutar del torneo “en un entorno seguro”. Esta figura nació en la…",
-   "enlace": "https://as.com/futbol/primera/la-proteccion-de-la-infancia-el-partido-mas-importante-de-la-futures-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T13:42:25.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MREJZFVETNMSPDFPHFKD66ZNGY.jpg?auth=fcbc276ae56f8b9158c99b1c61cf909092c09bcf4211942c478e3f84dd1a363b",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ramón, operado de una fibrosis en la rodilla derecha",
-   "resumen": "El centrocampista de Órgiva, muy castigado por las lesiones, estará varias semanas de baja en plena incertidumbre sobre su futuro en el Málaga.",
-   "enlace": "https://as.com/futbol/primera/ramon-operado-de-una-fibrosis-en-la-rodilla-derecha-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T13:41:41.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E2DWIPJ3LJFS3NUEFEM3LDA5MM.jpg?auth=5e91328a12986f15e65b542641c1b4168cccb29dc3c070869d5ff6ecb8bbd5be",
    "calor": 4.8
   },
   {
@@ -225,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:40:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -235,7 +266,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:14:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "boxeo",
@@ -245,7 +276,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -255,7 +286,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:37:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 3.7
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +296,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 3.5
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -275,7 +306,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 14.6,
+   "calor": 14.2,
    "medios": 4
   },
   {
@@ -286,7 +317,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -316,16 +347,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Implosión en el Barça Basket",
-   "resumen": "La humillación en el Clásico incendia a la sección en plenos fastos del centenario. Laporta está descontento con Xevi Pujol. El despropósito es tal que el club se plantea rescindir a fichajes que…",
-   "enlace": "https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T05:04:24.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
    "calor": 1.5
   },
   {
@@ -388,17 +409,6 @@ window.DATOS = {
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
    "calor": 3.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Los mejores de RD en el 2026",
-   "resumen": "Cierra el año 2026 que en unas horas pasará a la historia y encuentra al baloncesto dominicano en uno de sus mejores momentos históricos.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/mejores-rd-2026_935352.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-29T01:54:19.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.5,
-   "medios": 2
   },
   {
    "deporte": "beisbol",

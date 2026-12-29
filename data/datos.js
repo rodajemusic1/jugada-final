@@ -1,27 +1,67 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T21:53:50.058Z",
+ "actualizado": "2026-12-29T22:48:09.642Z",
  "noticias": [
   {
-   "deporte": "baloncesto",
-   "titulo": "Real Madrid - Dubái, en directo: Euroliga 2026/27 hoy en vivo",
-   "resumen": "Sigue en directo la retransmisión del partido de la jornada 20 de la Euroliga 2026/27 entre Real Madrid y Dubái; hoy, a las 21:00 horas, en AS.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Hull vs Leeds United, jornada 18 de Premier League",
+   "resumen": "Goleada espectacular del Leeds ante el Hull City (0-5). Calvert-Lewin abrió el marcador desde el punto de penalti y Justin y Elvedi ampliaron la ventaja antes del descanso. En la segunda mitad, Stach…",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-hull-vs-leeds-united-jornada-18-de-premier-league-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-29T21:51:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
-   "calor": 19.5,
-   "medios": 4
+   "fecha": "2026-12-29T22:25:52.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254095_220627_still.0000001.jpg",
+   "calor": 11.3,
+   "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Everton - Manchester City en directo: Premier League hoy, en vivo",
-   "resumen": "Sigue el Everton - Manchester City, en vivo y en directo online hoy, partido correspondiente a la jornada 18 de la Premier League.",
-   "enlace": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+   "titulo": "Trent fue la llave de Thiago",
+   "resumen": "A Mourinho le “convence” como centrocampista. Esto es lo que le llevó a dar su brazo a torcer y dejar salir a Thiago. Ha jugado ahí dos veces esta temporada: Inter y Real Ávila.",
+   "enlace": "https://as.com/futbol/primera/trent-fue-la-llave-de-thiago-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T21:51:18.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/C6EATIVLPVJDJGSU244GH747DI.jpg?auth=987050a13a003dd0875975d5ea4bba87449dc0ea7fd399a248c0c0c768a1242b",
-   "calor": 11.5,
+   "fecha": "2026-12-29T22:24:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BXNJVP2USVAP7EVCTTNA2VWA4U.JPG?auth=cfcd988687ab1f42b83808288025c6ab3528dc99e3f227dd3c0f517eec66b0d0",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El City se olvida de cerrar el año",
+   "resumen": "Un insulso Manchester City cerró 2026 con un empate a nada frente al Everton, en partido que sirvió para que Rulli debutase en la Premier League. Maresca sentó a Donnarumma.",
+   "enlace": "https://as.com/futbol/internacional/el-city-se-olvida-de-cerrar-el-ano-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:16:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVE736GBBFISZI22TZUGBPGQTA.jpg?auth=ade3ec133875a8209e5d58124797f300ccde668bdf42addea84c9b18f0ef85e4",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Dubái asalta Madrid",
+   "resumen": "Rotundo triunfo del Dubái de Pascual en el Movistar Arena frente a un Real Madrid superado desde el inicio. Y la Euroliga se les complica: 10ª derrota en 20 partidos.",
+   "enlace": "https://as.com/baloncesto/euroliga/dubai-asalta-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:15:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Estas son las estrellas del futuro: Havryluak, Jan, Bagayoko, Carlos Gallardo...",
+   "resumen": "El Betis se alzó con el título de campeón de la XXX edición del torneo internacional LaLiga FC Futures y estos han sido los premiados.",
+   "enlace": "https://as.com/futbol/primera/estas-son-las-estrellas-del-futuro-havryluak-jan-bagayoko-alvaro-martinez-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:11:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISDXIFJWFZCNJCHC2OVLXLKXTE.jpeg?auth=3bdf66d283355bbfb9aae2a8889468f58b17d1cf6c89c55abe5146e81b795282",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Real Madrid - Dubái: Euroliga 2026/27",
+   "resumen": "Dos días después de su excelente triunfo en el Clásico, el Real Madrid mostró su peor cara ante el Dubái. Los triples de Llull y la segunda parte de Feliz, de lo poco salvable.",
+   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T22:00:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
+   "calor": 11.1,
    "medios": 2
   },
   {
@@ -32,18 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T21:44:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 15.4,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Tottenham vs Brighton, jornada 18 de Premier League",
-   "resumen": "Tottenham y Brighton firmaron tablas (1-1) en un duelo intenso en el que los Spurs se adelantaron por medio de Omar Marmoush, pero los visitantes reaccionaron con un tanto de Kostoulas.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-tottenham-vs-brighton-jornada-18-de-premier-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T21:38:59.000Z",
-   "imagen": null,
-   "calor": 9.9,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -53,8 +82,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/chiton-a-de-zerbi-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T21:36:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YHPBRNEUQZMHLDDCQ5MJW6BM3Q.jpg?auth=32d86bca62e285eb0a0e3bee73b8070133f04735bd49b732543b061ae5203d38",
-   "calor": 7.4
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254096_220748_still.0000001.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -64,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T21:35:49.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -74,7 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T21:29:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E2JFREQMZBGDZMSREM6MG6BUKE.png?auth=86a9e9e8393ac78659a62cbae670798e9bcb2a2b2dd9bbae8af99e9ec2d9b662&smart=true&width=2752&height=1536",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 2
   },
   {
@@ -85,7 +114,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T21:28:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VGBZNZV3WJPJNKJEDZZSDCLRKQ.jpg?auth=f76108faf021a3a87503273e638ccdd6dd104bf675057db3d453a2e52eb38067",
-   "calor": 7.3
+   "calor": 10.8,
+   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -95,7 +125,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T21:19:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b34239943d96.jpeg",
-   "calor": 9.2
+   "calor": 8.8
   },
   {
    "deporte": "baloncesto",
@@ -105,7 +135,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T21:05:40.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/QHA5WN4F7FCANGSUXKKVAFQPI4.JPG?auth=5ca8ef4de22094098a9d560697940d90f44419d8877677dd150cb257a9b47259&smart=true&width=5588&height=3143",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -116,7 +146,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T20:57:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2Y5KZPZN3YU5XSFQLUTCW4XHJ4.jpg?auth=b5d7216c5ae37f2aba7384bea56ee2696fee42b075fe05d202595ead0b8a9b54",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -126,8 +156,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T20:53:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AA5RT5UWDZMTZD7Y7JHW36SMHE.jpg?auth=07d6f0d52e585625a9380c51126b0f3900e37335e9b5382fe24ffca5eea8cb7e",
-   "calor": 11,
-   "medios": 2
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -137,17 +167,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:52:42.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/F6EK4ZDZRNGMXLLKERG2XC54NE.png?auth=a1fa5eff67f8924d3a462ce1755d2a69962a6ab47c361f52d989342d9924a053&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Benfica - Sporting CP, en directo: Primeira Liga, hoy en vivo",
+   "titulo": "Benfica 3-1 Sporting: goles, resumen y resultado",
    "resumen": "",
    "enlace": "https://as.com/futbol/internacional/benfica-sporting-cp-en-directo-primeira-liga-hoy-en-vivo-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T20:35:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA467FJDFVNFFBWYZYLUKHQLNA.jpg?auth=b6e7b7242fea139f74b0fb20813af1f78b076bb49499ce5a91aca2487cd6063b",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -157,7 +187,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:14:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/I36RIVY4QRHORGL565S4CUYSN4.JPG?auth=45b3a281d879cac38e60ca143abd49bfe23810b173b341e752eb1c10effbe429&smart=true&width=1389&height=781",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -167,7 +197,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:12:29.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UU24G2QIVNBXNLGVCQRUW3IFSI.JPG?auth=9b043bf2706caa4ef307c458cab54d3ad4bce0f91a4c386039e82d1be8814fd8&smart=true&width=3594&height=2022",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -177,7 +207,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T20:05:04.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JWBLBJ3XIBCQDDJLD4IAE2PZCE.JPG?auth=8aebcf453e890fec850697f16f2301b370abc6b5ef32bf33d46b6c6154789c5d&smart=true&width=4005&height=2253",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -187,27 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T20:03:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4QAFAGLAIZHJ3DVH62UQI5QWPM.jpeg?auth=11392444db816758f426bd15b83fa75208c8c50d4e710f429886425a8fd3dfd3",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“La pelota de los tres goles de Messi”: el video que publicó Claudio Tapia tras el triunfo de Argentina y el detalle que hizo furor",
-   "resumen": "El presidente de la AFA le entregó el balón al capitán luego de su gran actuación en el debut de la Albiceleste en el Mundial",
-   "enlace": "https://www.infobae.com/deportes/2026/06/17/la-pelota-de-los-tres-goles-de-messi-el-video-que-publico-claudio-tapia-tras-el-triunfo-de-argentina-y-el-detalle-que-hizo-furor/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T20:01:31.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/IMGNGNPQ4RHANGN2IGQDJENS5E.png?auth=4f16fe7ff8c9707887bedeafbfdd0486b8f7829a5572142ef0496ebc2cb90c69&smart=true&width=473&height=266",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La foto familiar que subió Antonela Roccuzzo tras otro golazo de Lionel Messi en la victoria de Argentina ante Jordania en el Mundial",
-   "resumen": "La esposa del capitán compartió en Instagram una postal desde la tribuna de Dallas con Mateo y Ciro, en una noche en la que el equipo ganó 3-1",
-   "enlace": "https://www.infobae.com/deportes/2026/06/28/la-habitual-foto-familiar-que-subio-antonela-roccuzzo-tras-otro-golazo-de-lionel-messi-en-la-victoria-de-argentina-ante-jordania-en-el-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T19:54:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MAWLSW36DFBW7CXWAGDTEY7KGE.png?auth=c0452ccb95bd1c17f9a925fa23a9c0d23c2311eb86b596f1d87029717d21eaf1&smart=true&width=2752&height=1536",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -217,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G4TJYHGJBBLHNAMNNXASYYACOM.jpg?auth=75c2c6337df4618946c88bd0ed8dd13fcb0cc1bc82cc9ec2814fafa6bf94a167",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -227,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T19:30:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKKTBC667JLFJOYZP62FMNXE3A.jpg?auth=044119634f59ddfa40ac1cce7c04a7dd97b6b91236b19d495c1b8fdac4ded356",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -238,7 +248,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:42:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -248,7 +258,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T18:35:56.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33fd46575b1.webp",
-   "calor": 9.9,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -259,7 +269,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T18:30:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PW3UCQMNQZBF3BIHUWCZYE5EOU.jpg?auth=bc13f85ff8244fee22c6433613dc3442eaae320e08c1b2662b951ce56b208b58",
-   "calor": 5.8
+   "calor": 5.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Chris Duarte anota 13 para un Baskonia que resbaló ante el Valencia",
+   "resumen": "Valencia Basket heló al Buesa Arena en cuatro minutos de vendaval en los que los taronjas endosaron un 4-20 a un Kosner Baskonia que fue otro equipo en la segunda parte, pero no llegó a alcanzar a su…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/chris-duarte-anota-13-para-un-baskonia-que-resbalo-ante-el-valencia/3761561",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T17:38:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/29/chris-duarte-anota-13-para-un-baskonia-que-resbalo-ante-el-valencia-c18fbf60-focus-0.24-0.52-400-300.jpg",
+   "calor": 8.9,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -269,7 +290,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T16:29:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/06/knicks-ponen-frente-al-abismo-a-los-spurs-de-wembanyama-1c2bedd4-focus-min0.04-0.69-400-300.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -279,7 +300,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T16:02:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4FUQNRFTUJB4BCG64N6ZXVBH7Y.png?auth=0021f51acf093e8020b6547d6a7f72edb0096c0553ad86d7ad72fc01eec92c98",
-   "calor": 4.6
+   "calor": 4.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Tras la clasificación de España ante Bélgica, así quedó el cuadro de cuartos de final del Mundial 2026",
+   "resumen": "Otro seleccionado se anotó en las semifinales y ahora restarán definirse dos cupos para la fase final",
+   "enlace": "https://www.infobae.com/deportes/2026/07/10/tras-la-clasificacion-de-espana-ante-belgica-asi-quedo-el-cuadro-de-cuartos-de-final-del-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T15:45:28.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/W6LXXXPPGJGE7N3GZUCYJ7DSAM.JPG?auth=90b85abe68f0015c48f028e06f6bd973c1eb3438a4670762e2f54c347c61cdee&smart=true&width=5167&height=3440",
+   "calor": 12,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -289,7 +321,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T14:30:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/25/nba-lebron-vuelve-a-casa-por-navidad-con-doncic-en-duda-eed7c704-focus-0-0-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -299,17 +331,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T13:40:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
-   "calor": 3.4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sekulic: “Tenemos que mejorar en la identidad que queremos tener”",
-   "resumen": "El técnico del Barcelona sabe que el partido contra el EFES es una final para él: si llega una nueva derrota, es muy probable que su etapa llegue a su fin.",
-   "enlace": "https://as.com/baloncesto/euroliga/sekulic-tenemos-que-mejorar-en-la-identidad-que-queremos-tener-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T12:14:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 2.7
+   "calor": 2.9
   },
   {
    "deporte": "boxeo",
@@ -319,17 +341,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 2.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Qué es Project B, la nueva liga de baloncesto femenino que lidera Russell Westbrook",
-   "resumen": "Salarios millonarios, acciones para las jugadoras y un formato global 5x5: así es la liga que busca revolucionar el baloncesto femenino.",
-   "enlace": "https://as.com/baloncesto/que-es-project-b-la-nueva-liga-de-baloncesto-femenino-que-lidera-russell-westbrook-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T11:37:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 2.4
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -3540,8 +3552,8 @@ window.DATOS = {
    "fecha": "2026-12-29T23:15:00Z",
    "local": "Leones del Escogido",
    "visita": "Águilas Cibaeñas",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:15 p. m."
   },
   {
@@ -3550,8 +3562,8 @@ window.DATOS = {
    "fecha": "2026-12-29T23:30:00Z",
    "local": "Estrellas Orientales",
    "visita": "Tigres del Licey",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:30 p. m."
   },
   {

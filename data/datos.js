@@ -1,16 +1,116 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T13:12:29.763Z",
+ "actualizado": "2026-12-29T14:12:32.928Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Joan García, primera toma de contacto fallida con la máscara",
-   "resumen": "Al portero catalán se le vio incómodo durante el entrenamiento, tocándose todo el rato la protección facial. No participó en el partidillo y hubo cónclave con los médicos.",
-   "enlace": "https://as.com/futbol/joan-garcia-primera-toma-de-contacto-fallida-con-la-mascara-f202612-n/",
+   "titulo": "El entrenamiento del Barcelona con público, en imágenes",
+   "resumen": "Los jugadores del FC Barcelona se ejercitan ante la mirada de sus aficionados en una sesión especial con público en las gradas.",
+   "enlace": "https://as.com/futbol/fotorrelato/el-entrenamiento-del-barcelona-con-publico-en-imagenes-f202612-f/",
    "fuente": "AS",
-   "fecha": "2026-12-29T12:47:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2J7LVY3V5ZL7ZOXXOSFQITHBWQ.jpg?auth=26c829b56044d0f99a3441ab8189c1dc2ea63dea66e46d46a0b520379e4b528a",
+   "fecha": "2026-12-29T14:09:07.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZMSWCO6TAZJP5NF5QROOKJTHNU.jpg?auth=459c8eb66c14b0055b4863825a015044cd45ba91cf4079d60cdcb39e9a3ae970",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T13:59:21.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lautaro Martínez comparó su gol a Inglaterra con el de Maradona y confesó que sueña con heredar la 10 de Lionel Messi en la selección argentina",
+   "resumen": "El capitán del Inter rememoró lo acontecido en el Mundial y dejó en claro su intención de quedarse con el mítico dorsal en la Albiceleste",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/lautaro-martinez-comparo-su-gol-a-inglaterra-con-el-de-maradona-y-confeso-que-suena-con-heredar-la-10-de-lionel-messi-en-la-seleccion-argentina/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T13:53:44.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TVO7UYQ62VD5TBQQH6XDH5O4MM.png?auth=9d1b200861778e755e9ba7b82418ecc52e62fc4fdbbff68505b49e95a4ad479b&smart=true&width=2752&height=1536",
    "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
+   "resumen": "Los más de 350.000 socios que tiene River Plate tendrán una nueva instancia para adquirir los tickets del esperado partido amistoso que el equipo que lidera Leonardo Ponzio protagonizará el martes 19…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T13:44:39.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Estuvo en el radar de Boca, fue verdugo de River, jugó dos Mundiales y será el nuevo arquero del Inter Miami de Lionel Messi",
+   "resumen": "Sergio Rochet, guardameta de Uruguay que estuvo cerca de aterrizar en el fútbol argentino en 2022, se convertirá en refuerzo del elenco estadounidense",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/estuvo-en-el-radar-de-boca-fue-verdugo-de-river-jugo-dos-mundiales-y-sera-el-nuevo-arquero-del-inter-miami-de-lionel-messi/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T13:42:38.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MQICLFMXTZHF7NOTJ7CDLQ6Z3A.JPG?auth=0557f5e2914df444430a8eefef0c54002d02257996df64270a72b66b0ce1ea27&smart=true&width=3838&height=2159",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La protección de la infancia, el partido más importante de la Futures",
+   "resumen": "Raúl Gómez Palazón es el responsable de la Oficina de Protección de la Infancia de LaLiga, cuyo objetivo es que los niños puedan disfrutar del torneo “en un entorno seguro”. Esta figura nació en la…",
+   "enlace": "https://as.com/futbol/primera/la-proteccion-de-la-infancia-el-partido-mas-importante-de-la-futures-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T13:42:25.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MREJZFVETNMSPDFPHFKD66ZNGY.jpg?auth=fcbc276ae56f8b9158c99b1c61cf909092c09bcf4211942c478e3f84dd1a363b",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ramón, operado de una fibrosis en la rodilla derecha",
+   "resumen": "El centrocampista de Órgiva, muy castigado por las lesiones, estará varias semanas de baja en plena incertidumbre sobre su futuro en el Málaga.",
+   "enlace": "https://as.com/futbol/primera/ramon-operado-de-una-fibrosis-en-la-rodilla-derecha-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T13:41:41.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E2DWIPJ3LJFS3NUEFEM3LDA5MM.jpg?auth=5e91328a12986f15e65b542641c1b4168cccb29dc3c070869d5ff6ecb8bbd5be",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Boca Juniors activó el “plan salidas” y gestiona el préstamo de ocho jugadores",
+   "resumen": "El Xeneize se desprenderá de varios futbolistas que no tendrán lugar en el plantel y juveniles que necesitan rodaje",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T13:40:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MPB6DT2T5NDO5JD3WDEAMGRWH4.jpg?auth=6da9ecd64afa3993516ea67b8b37f22e8d430b67b851fce9d1b9412195e7bebd&smart=true&width=2742&height=1542",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Musa: “El Madrid me ofreció seguir cinco años, pero no estábamos en la misma página”",
+   "resumen": "“Me pidieron 20 fotos. Recibí tanto amor de la gente de Madrid que no es fácil de procesar a nivel emocional”, asegura el escolta antes del Real Madrid-Dubai BC.",
+   "enlace": "https://as.com/baloncesto/euroliga/musa-el-madrid-me-ofrecio-seguir-cinco-anos-pero-no-estabamos-en-la-misma-pagina-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T13:40:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXQRI5DO2FKYHEWLL2LZGUUJE4.jpg?auth=c13e70964564beba8eb94015d70e8bab8a34a303a8cc037a6c684d6e37cb0ff1",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Oyarzabal: “Si me veis frustrado es porque quiero hacerlo mejor”",
+   "resumen": "El capitán de la Real asegura a punto de terminar 2026 que “ni aunque me hubieran dado a elegir habría imaginado todo lo que me ha pasado; estoy muy feliz”.",
+   "enlace": "https://as.com/futbol/primera/oyarzabal-si-me-veis-frustrado-es-porque-quiero-hacerlo-mejor-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T13:28:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KIGBMOPHHFMD7O4Z6EORCRGOHQ.jpg?auth=7026874691c01f91c5d94501d9b662748f85906e17834302dc1e17c805718242",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La emoción de la modelo italiana Giulia Ciancio tras conocer la casa de su pareja Leo Balerdi en San Luis: “El valor de las cosas más simples”",
+   "resumen": "La pareja aprovechó el parate por la Navidad y viajó desde Roma hasta Villa Mercedes para pasar la fiesta con la familia del futbolista",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-emocion-de-la-modelo-italiana-giulia-ciancio-tras-conocer-la-casa-de-su-pareja-leo-balerdi-en-san-luis-el-valor-de-las-cosas-mas-simples/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T13:23:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/52MCHQ6IPNFQ5IHX77S4WTXNEQ.jpg?auth=50a3ac1c78620905ed3c2065459ba665b9b04ef1f2aa73626c15ab375d95cb82&smart=true&width=1920&height=1080",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -20,7 +120,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:31:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2YJFGNHAJFCHZIICTRZCN3GS2Y.jpg?auth=b6105b9bc3067479c1df31d3744edbb83828549cc10eef0934b399c8b4736d53",
-   "calor": 7.2
+   "calor": 6.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al-Thani, tras los pasos de una impugnación de la Junta del Málaga",
+   "resumen": "El jeque, apartado de la gestión del Málaga desde 2020, estudia impugnar los acuerdos de la Junta de Accionistas de 2025 mientras su hijo Rakan permanece en prisión.",
+   "enlace": "https://as.com/futbol/primera/al-thani-tras-los-pasos-de-una-impugnacion-de-la-junta-del-malaga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T12:27:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HRANW5JAFVPP7FET2WVMGP6NJA.jpg?auth=ed3283dfa291a22927696a8c2834a42820b321d0ef7d9d69dc1c481b545f7f57",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +140,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T12:23:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -40,28 +150,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T12:14:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3USYL74VBRM2ZFCKV5G4OV7WI4.jpg?auth=8774928a750f45e30aba3360716ece4fc852be1f567997a4e0e82318254ef378",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
-   "titulo": "LaLiga FC Futures, en directo: semifinales y final, en vivo y online",
-   "resumen": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta. La final, a las 20h.",
-   "enlace": "https://as.com/futbol/laliga-fc-futures-en-directo-semifinales-y-final-en-vivo-y-online-f202612-d/",
+   "titulo": "Todos a bordo en el Depor para el derbi",
+   "resumen": "El regreso de las vacaciones deja le enfermería vacía. Zakaria y Ede, bajas recurrentes de los blanquiazules, trabajan con normalidad con la mirada puesta en el Celta",
+   "enlace": "https://as.com/futbol/todos-a-bordo-en-el-depor-para-el-derbi-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T12:03:31.000Z",
-   "imagen": null,
-   "calor": 9.4,
-   "medios": 2
+   "fecha": "2026-12-29T12:08:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BV3B5PF4EFG2ZI3F7D6OHQ2F6Q.jpg?auth=431c2ada239979ef270926a9f42492728d62e5eb9747daedb4fdd9013967a16d",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Mate, reposera y sol: la foto que compartió Messi de sus vacaciones en Funes antes de regresar al Inter Miami",
-   "resumen": "El futbolista de Inter Miami disfruta del descanso en familia en su ciudad natal, mientras se confirmó su llegada como nuevo dueño del Nueva Elda Fútbol Sala de España",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/mate-reposera-y-sol-la-foto-que-compartio-messi-de-sus-vacaciones-en-funes-a-horas-de-convertirse-en-propietario-de-un-nuevo-club/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T11:50:19.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1eaf669416cbbbf1044343e7a3b8482593cecd21181d82f38cdaca1fbad3038d&smart=true&width=640&height=360",
-   "calor": 6.8
+   "titulo": "Musso vuelve, Julián afina y Baena está muy cerca",
+   "resumen": "El portero es la novedad de hoy. Puntería para la Araña, que se muestra fino. Baena trabaja al margen con balón a buen ritmo y apura su vuelta.",
+   "enlace": "https://as.com/futbol/primera/musso-vuelve-julian-afina-y-baena-esta-muy-cerca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T12:07:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WOV2D4I6KJJ6FB3MEKUL4EZ4QY.jpg?auth=aef6afd15f7221c5e7fe9cbcceb3a0833d237c31adfd2cee465e253359a9d0f2",
+   "calor": 6.5
   },
   {
    "deporte": "boxeo",
@@ -71,29 +180,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
-   "resumen": "Los más de 350.000 socios que tiene River Plate tendrán una nueva instancia para adquirir los tickets del esperado partido amistoso que el equipo que lidera Leonardo Ponzio protagonizará el martes 19…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T11:48:19.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
-   "calor": 10.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Muere el jugador de fútbol australiano Jarman Impey a los 31 años en un accidente náutico",
-   "resumen": "La embarcación en la que navegaba junto a otros tres ocupantes volcó en el río Murray este lunes. Impey no pudo ser rescatado y este martes se halló su cuerpo.",
-   "enlace": "https://as.com/masdeporte/polideportivo/muere-el-jugador-de-futbol-australiano-jarman-impey-a-los-31-anos-en-un-accidente-nautico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T11:42:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZXFNUAQSY5DBDGIBXOQN7B7CPE.jfif?auth=10030573930e842306b63af98e7b9e6ab571a17a628c340b661fb04e7593bfee",
-   "calor": 10.8,
-   "medios": 2
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -103,7 +190,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:37:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M37SNRP5A64MHGN77A64TIFXPE.jpg?auth=6a609d1038aee3533bb34f7b72ccc7dd57953004c40704c29c86a2d07565317e",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -113,67 +200,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:09:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T10:59:40.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lo apodaron el “nuevo Messi”, pero una extraña lesión lo dejó al borde del retiro: después de 1.400 días volvió a entrenar en un club",
-   "resumen": "Gerard Deulofeu se integró nuevamente al plantel del Udinese con 32 años, tras permanecer inactivo desde enero de 2023 por una lesión en la rodilla",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/lo-apodaron-el-nuevo-messi-pero-una-extrana-lesion-lo-dejo-al-borde-del-retiro-despues-de-1400-dias-volvio-a-entrenar-en-un-club/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T10:50:47.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/7VTCKVCZHZDZTFMC2V2LRBZKDE.jpg?auth=9bd0b6d72ddf2262e73da4a7356f1dc0734227e305917b20509c3cf738625a2c&smart=true&width=1920&height=1079",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Maldini: “La lealtad es algo muy raro en el fútbol de ahora”",
-   "resumen": "“El verdadero liderazgo se demuestra a través de las acciones más que de las palabras, el talento natural no ofrece garantía de éxito y los datos nunca podrán sustituir al juicio humano en el fútbol”…",
-   "enlace": "https://as.com/futbol/internacional/maldini-la-lealtad-es-algo-muy-raro-en-el-futbol-de-ahora-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T10:46:56.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253909_105250_still.0000001.jpg",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los futbolistas más devaluados del año 2026",
-   "resumen": "Figuras clave como Vinicius, Valverde o Bukayo Saka se encuentran entre los jugadores que han visto su valor de mercado, según Transfermarkt, más devaluado desde el inicio de este año.",
-   "enlace": "https://as.com/futbol/fotorrelato/los-futbolistas-mas-devaluados-del-ano-2026-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T10:44:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRO5PTT7SZC6TL54LROV4ZPQFQ.jpg?auth=65f92c15cadd1a1126c5d605570e980621db5841d88b36d8bc8e90f81aaa2a33",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sandro: “Nos importa muy poco que venga más gente del Tenerife que nunca”",
-   "resumen": "El domingo podría jugar un derbi canario por primera vez. “No tengo ninguna duda de que la afición de Las Palmas estará con el equipo”, proclamaba hoy.",
-   "enlace": "https://as.com/futbol/segunda/sandro-nos-importa-muy-poco-que-venga-mas-gente-del-tenerife-que-nunca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T10:43:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2QOWGNBBPFGKPCOI62EVZDILPU.jpg?auth=c83e19757b3e4a4ec59b4c010717a1e4400e56d1b3785adc19bee716e28a8fa2",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oficial: Thiago Pitarch, cedido al Racing",
-   "resumen": "Tras el OK de Mourinho, Thiago Pitarch sale cedido al Racing hasta final de temporada.",
-   "enlace": "https://as.com/futbol/oficial-thiago-pitarch-cedido-al-racing-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T09:59:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YGSUWZW2AVD77OPJRXV5VHXORI.JPG?auth=329372003d117bdf269e849bc57adbd3c324424b13289dda9f2c8e4a7df4f226",
-   "calor": 5.9
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -183,18 +210,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T09:22:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
-   "calor": 17.6,
+   "calor": 17.1,
    "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La vida sin Agoumé",
-   "resumen": "El centrocampista francés será baja por sanción en la visita al Villarreal tras haber jugado todas las jornadas anteriores partiendo en el once titular.",
-   "enlace": "https://as.com/futbol/la-vida-sin-agoume-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T09:21:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KMXA3PUG7JPKPPP3Q5JBNC4C3I.jpg?auth=1964e2f3586f94c396547064919bf4b53440b1a0c01988641a5ab8f68319c990",
-   "calor": 5.6
   },
   {
    "deporte": "boxeo",
@@ -204,7 +221,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +231,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:05:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T06:00:10.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -244,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -254,7 +271,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -264,7 +281,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -274,7 +291,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "boxeo",
@@ -284,7 +301,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -294,7 +311,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -304,7 +321,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -314,7 +331,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T01:54:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -325,7 +342,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones-49d7b5e3-focus-0-0-400-300.jpg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -390,17 +407,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "El polémico premio que ganó Cristiano Ronaldo y su llamativa reflexión sobre su retiro y el de Lionel Messi",
-   "resumen": "El astro portugués participó de la gala de los Globe Soccer Awards en Dubái y fue galardonado como el “mejor jugador de todos los tiempos”. La lista de todos los ganadores",
-   "enlace": "https://www.infobae.com/deportes/2026/12/28/el-polemico-premio-que-gano-cristiano-ronaldo-y-su-llamativa-reflexion-sobre-su-retiro-y-el-de-lionel-messi/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T19:06:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6Q54UIWTSREKDKNIGXSLXK3NPM.jpg?auth=212add709fc6d1bdfecace5d7ab2ea62e270f00f0781f15511a6fd54fe6d02f3&smart=true&width=1687&height=949",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Quiero a Llull de blanco con 40 años",
    "resumen": "El talento no entiende de DNI y todo el que adora a este deporte adora al ‘Increíble’ Llull.",
@@ -452,17 +458,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "futbol",
-   "titulo": "La predicción de Kylian Mbappé sobre Lionel Messi para la final del Mundial entre Argentina y España",
-   "resumen": "El delantero francés se despidió del torneo con una derrota 6-4 ante Inglaterra en el partido por el tercer y cuarto puesto. Marcó dos goles y superó a la Pulga como máximo anotador en Copas del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/07/19/la-prediccion-de-kylian-mbappe-sobre-lionel-messi-para-la-final-del-mundial-entre-argentina-y-espana/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-28T14:34:38.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/K7HYX5G3EJHU5PDTCHZZP3GSJI.png?auth=0dc0c20b31b08eed17ac28ac54454806f54292835c0631f9f86c6ed5ce0689d3&smart=true&width=2752&height=1536",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Robinson, sobre los Knicks: “Me echaron de allí y no quiero volver”",
    "resumen": "El pívot, campeón de la Copa NBA con Boston Celtics, asegura que entiende su salida y cree que su adiós fue “una bendición disfrazada”.",
@@ -473,14 +468,26 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Rafael Castro estira a 18 los dominicanos con paso por la NBA",
-   "resumen": "El pasado jueves 24 de diciembre, Rafael Castro informaba en sus redes sociales que se encontraba en Proyecto 4 , la Azua que siente suya, repartiendo porciones de alimentos. Tres días más tardes, el…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba/3760447",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-28T11:54:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/28/rafael-castro-estira-a-18-los-dominicanos-con-paso-por-la-nba-4205f2a2-focus-min0.01-0.77-400-300.png",
-   "calor": 3.5
+   "deporte": "futbol",
+   "titulo": "La contundente frase de un directivo de Fiorentina sobre el futuro de Franco Mastantuono en medio de las charlas con el Real Madrid",
+   "resumen": "Fabio Paratici, director deportivo del club del Calcio, habló de la situación que vive el delantero argentino de 19 años en Italia",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/la-contundente-frase-de-un-directivo-de-fiorentina-sobre-el-futuro-de-franco-mastantuono-en-medio-de-las-charlas-con-el-real-madrid/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-28T13:47:34.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/YJLXTQP3QZFOZHVC4BPRK3BPPA?auth=e028cc419109be700b3a6934401b6c8c7a0344c194a37dbc566d5c293cd8d689&smart=true&width=2458&height=1382",
+   "calor": 13.5,
+   "medios": 4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid engrandece su liderato con una exhibición en el Clásico, Feliz anota 13",
+   "resumen": "Mantiene su condición de invicto en la Liga Endesa y proclamarse campeón matemático de la primera vuelta.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/real-madrid-engrandece-liderato-exhibicion-clasico-feliz-anota-13_935251.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-28T10:33:49.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b323a10e1bf4.r_d.628-315-0.webp",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -6585,17 +6592,17 @@ window.DATOS = {
       0.20689656
      ],
      [
-      "Rudy Gobert",
-      "Timberwolves",
+      "Donovan Clingan",
+      "Trail Blazers",
       32,
-      31.125,
-      9.9375,
-      10.9375,
-      2.34375,
-      0.59375,
-      0.96875,
-      54.459999084472656,
-      0
+      27.125,
+      11.3125,
+      10.8125,
+      1.96875,
+      0.625,
+      2.125,
+      56.980998992919915,
+      0.75
      ],
      [
       "Trae Young",
@@ -6678,15 +6685,15 @@ window.DATOS = {
      [
       "Kris Dunn",
       "Nuggets",
-      31,
-      23.548388,
-      5.935484,
-      3.7096775,
-      3.7419355,
-      1.967742,
-      0.38709676,
-      43.55799865722656,
-      0.6451613
+      30,
+      23.333334,
+      5.9,
+      3.7,
+      3.7666667,
+      1.9333333,
+      0.4,
+      43.87099838256836,
+      0.6333333
      ],
      [
       "Collin Murray-Boyles",
@@ -6713,19 +6720,6 @@ window.DATOS = {
       0.4516129,
       44.72200012207031,
       1.6129032
-     ],
-     [
-      "Donovan Clingan",
-      "Trail Blazers",
-      32,
-      27.125,
-      11.3125,
-      10.8125,
-      1.96875,
-      0.625,
-      2.125,
-      56.980998992919915,
-      0.75
      ],
      [
       "Aday Mara",
@@ -6830,19 +6824,6 @@ window.DATOS = {
       0.16,
       42.70100021362305,
       3.36
-     ],
-     [
-      "Tristan da Silva",
-      "Magic",
-      29,
-      30.48276,
-      14.137931,
-      3.689655,
-      1.5862069,
-      0.5862069,
-      0.1724138,
-      46.54100036621094,
-      3.275862
      ]
     ]
    },

@@ -1,7 +1,112 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T11:00:49.086Z",
+ "actualizado": "2026-12-29T11:55:43.052Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mate, reposera y sol: la foto que compartió Messi de sus vacaciones en Funes antes de regresar al Inter Miami",
+   "resumen": "El futbolista de Inter Miami disfruta del descanso en familia en su ciudad natal, mientras se confirmó su llegada como nuevo dueño del Nueva Elda Fútbol Sala de España",
+   "enlace": "https://www.infobae.com/deportes/2026/12/28/mate-reposera-y-sol-la-foto-que-compartio-messi-de-sus-vacaciones-en-funes-a-horas-de-convertirse-en-propietario-de-un-nuevo-club/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T11:50:19.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/ZDT4UPMBTJFWDGC72DRL33EADU.jpg?auth=1eaf669416cbbbf1044343e7a3b8482593cecd21181d82f38cdaca1fbad3038d&smart=true&width=640&height=360",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine y Joan García, a punto para el derbi",
+   "resumen": "El delantero se ejercitó con total normalidad en la primera sesión tras el parón navideño, mientras que el portero pudo estrenar ya su máscara.",
+   "enlace": "https://as.com/futbol/lamine-y-joan-garcia-a-punto-para-el-derbi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T11:49:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TVTCSDYMPNIYXJBWNVZKOZVWQM.jpg?auth=7819df7e4dc029dbd86abb7cc5fd708666d751cc85cd8c0b300dc81dc665906a",
+   "calor": 7.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Paddy Pimblett: “¿Topuria? Mira lo enano que es para mi categoría\"",
+   "resumen": "El luchador británico volvió a la carga contra el hispano-georgiano en el World Sport Summit: “Volverá al peso pluma cuando le meta la espinilla en la mandíbula”.",
+   "enlace": "https://as.com/masdeporte/polideportivo/paddy-pimblett-topuria-mira-lo-enano-que-es-para-mi-categoria-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T11:48:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
+   "resumen": "Los más de 350.000 socios que tiene River Plate tendrán una nueva instancia para adquirir los tickets del esperado partido amistoso que el equipo que lidera Leonardo Ponzio protagonizará el martes 19…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-29T11:48:19.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/T5HN5YISBBCEHPCU66VM43ARKI.jpg?auth=263f0294754b54a1c8aee5546f61b5104c9588d78146ae9607b8f60007088292&smart=true&width=1920&height=1080",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "LaLiga FC Futures, en directo: semifinales y final, en vivo y online",
+   "resumen": "La Juve tratará de frenar en semis a un Madrid que golea y el Betis, a un PSG que asusta. La final, a las 20h.",
+   "enlace": "https://as.com/futbol/laliga-fc-futures-en-directo-semifinales-y-final-en-vivo-y-online-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T11:48:10.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pavlin se viste de Zidane para dar la final al Madrid",
+   "resumen": "Ethan Balboa, con un doblete, y Pavlin remontaron el partido contra la Juventus y esperan rival para la gran final de la Futures.",
+   "enlace": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T11:44:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MIE7SM7FHJCXBECYDRXX2XPJKA.png?auth=e4dbd84b6db8457beff85725b0b75d891b12d5a288b5694c3600e9db31089322",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Muere el jugador de fútbol australiano Jarman Impey a los 31 años en un accidente náutico",
+   "resumen": "La embarcación en la que navegaba junto a otros tres ocupantes volcó en el río Murray este lunes. Impey no pudo ser rescatado y este martes se halló su cuerpo.",
+   "enlace": "https://as.com/masdeporte/polideportivo/muere-el-jugador-de-futbol-australiano-jarman-impey-a-los-31-anos-en-un-accidente-nautico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T11:42:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZXFNUAQSY5DBDGIBXOQN7B7CPE.jfif?auth=10030573930e842306b63af98e7b9e6ab571a17a628c340b661fb04e7593bfee",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El histórico golazo del Madrid para pasar a la final: de tijera y en el último minuto",
+   "resumen": "Pavlin, delantero búlgaro del Real Madrid, anotó el gol en el último minuto que le dio la victoria y el pase a la final al conjunto blanco.",
+   "enlace": "https://as.com/futbol/videos/el-historico-golazo-del-madrid-para-pasar-a-la-final-de-tijera-y-en-el-ultimo-minuto-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T11:38:54.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253924_113655_still.0000001.jpg",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Shengelia y su salida del Barcelona: “Yo fui el último en irme”",
+   "resumen": "El georgiano explica en Encestando los detalles de un verano muy movido en el que acabó siguiendo los pasos de Xavi Pascual y yéndose al Dubai BC.",
+   "enlace": "https://as.com/baloncesto/euroliga/shengelia-y-su-salida-del-barcelona-yo-fui-el-ultimo-en-irme-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T11:09:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XZA56SXE4NOUXNQCRCIWX4UBXE.jpg?auth=9d90591d4d69b3c5b4b48288c17c5fa91b2bdfa1a2d5938307a34a59c8edca18",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T10:59:40.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "Lo apodaron el “nuevo Messi”, pero una extraña lesión lo dejó al borde del retiro: después de 1.400 días volvió a entrenar en un club",
@@ -10,17 +115,37 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T10:50:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/7VTCKVCZHZDZTFMC2V2LRBZKDE.jpg?auth=9bd0b6d72ddf2262e73da4a7356f1dc0734227e305917b20509c3cf738625a2c&smart=true&width=1920&height=1079",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+   "titulo": "Maldini: “La lealtad es algo muy raro en el fútbol de ahora”",
+   "resumen": "“El verdadero liderazgo se demuestra a través de las acciones más que de las palabras, el talento natural no ofrece garantía de éxito y los datos nunca podrán sustituir al juicio humano en el fútbol”…",
+   "enlace": "https://as.com/futbol/internacional/maldini-la-lealtad-es-algo-muy-raro-en-el-futbol-de-ahora-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T10:47:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "fecha": "2026-12-29T10:46:56.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253909_105250_still.0000001.jpg",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los futbolistas más devaluados del año 2026",
+   "resumen": "Figuras clave como Vinicius, Valverde o Bukayo Saka se encuentran entre los jugadores que han visto su valor de mercado, según Transfermarkt, más devaluado desde el inicio de este año.",
+   "enlace": "https://as.com/futbol/fotorrelato/los-futbolistas-mas-devaluados-del-ano-2026-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T10:44:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRO5PTT7SZC6TL54LROV4ZPQFQ.jpg?auth=65f92c15cadd1a1126c5d605570e980621db5841d88b36d8bc8e90f81aaa2a33",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sandro: “Nos importa muy poco que venga más gente del Tenerife que nunca”",
+   "resumen": "El domingo podría jugar un derbi canario por primera vez. “No tengo ninguna duda de que la afición de Las Palmas estará con el equipo”, proclamaba hoy.",
+   "enlace": "https://as.com/futbol/segunda/sandro-nos-importa-muy-poco-que-venga-mas-gente-del-tenerife-que-nunca-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-29T10:43:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2QOWGNBBPFGKPCOI62EVZDILPU.jpg?auth=c83e19757b3e4a4ec59b4c010717a1e4400e56d1b3785adc19bee716e28a8fa2",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,27 +155,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-29T10:38:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/PSG5SRPM5VBZXKHY54JP7VSHDQ.JPG?auth=8bfa2ed088a11961eb979d5aa3709e41f1a4152e3392b068e2d663ea2c0b39c3&smart=true&width=2419&height=1613",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
-   "titulo": "El ejemplar mensaje de Cristiano a los líderes mundiales por las guerras que todo el mundo debe escuchar",
-   "resumen": "El portugués fue protagonistan al recoger su galardon con un impecable discurso que se ha hecho muy viral en redes.",
-   "enlace": "https://as.com/futbol/videos/el-ejemplar-mensaje-de-cristiano-a-los-lideres-mundiales-por-las-guerras-que-todo-el-mundo-debe-escuchar-f202612-v/",
+   "titulo": "Oficial: Thiago Pitarch, cedido al Racing",
+   "resumen": "Tras el OK de Mourinho, Thiago Pitarch sale cedido al Racing hasta final de temporada.",
+   "enlace": "https://as.com/futbol/oficial-thiago-pitarch-cedido-al-racing-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T08:21:54.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253858_081451_still.0000001.jpg",
-   "calor": 6.2
+   "fecha": "2026-12-29T09:59:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YGSUWZW2AVD77OPJRXV5VHXORI.JPG?auth=329372003d117bdf269e849bc57adbd3c324424b13289dda9f2c8e4a7df4f226",
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
-   "titulo": "“Fuimos un faro de luz para despertar a todo un país”",
-   "resumen": "Subcampeones como Herminio Menéndez y Pere Lluís Millet, y un sinfín de olímpicos en tiro, natación, hockey hierba, fútbol o esquí rememoran medio siglo después los Juegos de 1976.",
-   "enlace": "https://as.com/masdeporte/polideportivo/fuimos-un-faro-de-luz-para-despertar-a-todo-un-pais-f202612-n/",
+   "titulo": "Vota a los mejores de 2026 en AS: el mejor once, el mejor jugador, el mejor entrenador...",
+   "resumen": "2026 está cerca de llegar a su fin y en AS queremos saber quiénes han sido los mejores del año para ti.",
+   "enlace": "https://as.com/futbol/internacional/vota-a-los-mejores-del-2026-en-as-el-mejor-once-el-mejor-jugador-el-mejor-entrenador-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T07:31:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QJJMSNHJ3BDVDFSOIGC5L27VVA.jpg?auth=57a6c54beb01c39fe6c4d199bf0d16f94750113bdead69bc35fe96dc4f3a7a6d",
-   "calor": 5.8
+   "fecha": "2026-12-29T09:22:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZVR76N3Z2RJR5OQMSICJX2FLUQ.jpg?auth=c5fa28349863b624c007fccc143739d71a912bd1fb260c9a8f4271817d10ef7a",
+   "calor": 18.2,
+   "medios": 4
   },
   {
    "deporte": "boxeo",
@@ -60,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -70,37 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:05:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7SYJHXKLNZIL3LKJD36Q6KZMZI.jpg?auth=48fa36c083296e6ecdd85a77f09ee518c607afb53151f055c564ac348d235504",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los detalles de la “Ciudad Deportiva de Independiente” que financiará el Kun Agüero en Villa Domínico",
-   "resumen": "El ex futbolista, que es parte de la nueva dirigencia del Rojo, inició las recorridas para un proyecto de ampliación que contempla más de 3 mil metros cuadrados de obra",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/los-detalles-de-la-ciudad-deportiva-de-independiente-que-financiara-el-kun-aguero-en-villa-dominico/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T06:56:09.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RMXBUZPKF5DGFLVZE3UKV4QYMQ.jpg?auth=afa3f0bfb15603d2e203f27407c4ad5b13ab3726be0ce4c2b0f4cc64cb7a8990&smart=true&width=1920&height=1080",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El día que Maradona les salvó la vista a dos pequeños gemelos y el gesto que sorprendió a dos estrellas: “Nadie se enteró”",
-   "resumen": "En 2005, el Diez encabezó una colecta solidaria en silencio que involucró a figuras de distintos equipos del fútbol italiano. Y se le apareció de sorpresa al plantel de la Roma, donde causó una…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/el-dia-que-maradona-les-salvo-la-vista-a-dos-pequenos-gemelos-y-el-gesto-que-sorprendio-a-dos-estrellas-nadie-se-entero/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T06:45:05.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/II2QXI52TFDUJD455WNRTF7IFA.jpeg?auth=740c2be3f872ad82951c483d54364033bfa2bb21e4e8b9e27063962a85fa8703&smart=true&width=1071&height=603",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rüdiger quiere más años, pero escucha ofertas de fuera",
-   "resumen": "El central termina contrato en verano, está feliz en el proyecto y a expensas de una llamada del club para renovar. Tiene más opciones.",
-   "enlace": "https://as.com/futbol/rudiger-quiere-mas-anos-pero-escucha-ofertas-de-fuera-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T06:30:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261011/1224322_170049_still.0000001.jpg",
-   "calor": 5.2
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -110,7 +206,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T06:00:10.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1253837_064305_still.0000001.jpg",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -120,7 +216,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QW6MLZ5QFVN5NABPCUPAFN7LJA.jpg?auth=0a905b42ba945140f7200a801bbbf8d46458f1ee48a4b826c22bc15ad909ae1e",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -129,8 +225,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T05:04:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CADUJ6ZVNZAZDF7UGBE5AIC2PQ.png?auth=62d9bf4c3d01e36ceae38bebc8b84dc9f4ff1ae25a727f895e760047bda2b932",
-   "calor": 4.5
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_still.0000001.jpg",
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -140,7 +236,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T05:00:00.000Z",
    "imagen": null,
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "beisbol",
@@ -150,7 +246,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -160,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "boxeo",
@@ -170,7 +266,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -180,17 +276,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Guillermo Barros Schelotto dirigió su primera práctica en Racing: el ex defensor de River que se transformará en el primer refuerzo",
-   "resumen": "El Mellizo se presentó ante el plantel en Ezeiza y comenzó a transmitir sus primeras ideas. En simultáneo, la dirigencia avanza con la incorporación del lateral izquierdo procedente del fútbol…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/guillermo-barros-schelotto-dirigio-su-primera-practica-en-racing-el-ex-defensor-de-river-que-se-transformara-en-su-primer-refuerzo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T03:01:48.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/DHVGSHT6XBEJJC7UR4Q7WA6SMU.png?auth=b82510d0d6997c48c06bbcc6dda8cc82054b5757d423eca313d69209187ecfae&smart=true&width=1920&height=1080",
-   "calor": 3.5
+   "calor": 3.1
   },
   {
    "deporte": "beisbol",
@@ -200,17 +286,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las burlas de las promesas del PSG a los juveniles del Barcelona en un torneo Sub 12 que causaron indignación",
-   "resumen": "Los parisinos se clasificaron a las semifinales de La Liga FC Futures, un certamen para categorías formativas",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/las-burlas-de-las-promesas-del-psg-a-los-juveniles-del-barcelona-en-un-torneo-sub-12-que-causaron-indignacion/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T01:58:33.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2FYU7WFHURA5NMKF2X7GDZSKAM.png?auth=e38b62097b7db80a30add4ddc22685bbc065009a1718e779589a55c4434577fc&smart=true&width=2752&height=1536",
-   "calor": 3
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -220,7 +296,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T01:54:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -231,18 +307,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones-49d7b5e3-focus-0-0-400-300.jpg",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Era mi sueño que él me leyera”: la emoción de la niña que le escribió a Messi para que ayude a los evacuados en Corrientes",
-   "resumen": "Antonella García, de once años, pidió ayuda para los vecinos de Paso de la Patria afectados por la creciente del río Paraná y, días después, recibió una respuesta desde el entorno del futbolista",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/era-mi-sueno-que-el-me-leyera-la-emocion-de-la-nina-que-le-escribio-a-messi-para-que-ayude-a-los-evacuados-en-corrientes/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T01:05:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/R5F7BMJ2I5GRVNHNFMVIVIVDQM.jpg?auth=26c24ad83cad7d8f475cc180171bd7a61f17e34d25d4adc8e07614b67500a5b6&smart=true&width=1920&height=1080",
-   "calor": 6.5,
-   "medios": 2
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -252,7 +317,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0-0-400-300.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -262,7 +327,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/un-toque-por-tercera-a-las-bases-del-beisbol-latinoamericano-efbf09e5-focus-0-0-400-300.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -272,47 +337,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-leones-vienen-de-atras-en-el-noveno-para-mantener-invicto-5e1baf54-focus-0.1-0.54-400-300.jpg",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Liga de los esprinters: Valera casi rompe el récord de Vinicius",
-   "resumen": "El futbolista del Elche alcanzó los 35,96 Km/h ante el Racing. Segunda mejor marca de LaLiga en la última década; casi rompe el récord de Vinicius de la temporada 23-24",
-   "enlace": "https://as.com/futbol/primera/la-liga-de-los-esprinters-valera-casi-rompe-el-record-de-vinicius-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T00:36:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCW5DZEXTRFVTIK7YYMHXCPA2M.jpg?auth=80de27b94a63e2537196841803b11ade7f600227a8e39004d51c0343212d5171",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Inscripciones a contrarreloj",
-   "resumen": "Los clubes lamentan que sus primeros refuerzos, como el de Prpic por el Levante, corren peligro de no ser inscritos a tiempo para poder debutar.",
-   "enlace": "https://as.com/futbol/primera/inscripciones-a-contrarreloj-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T00:35:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NZ5XIUN2OBDFPA3MPVPQ6FZQ2A.jpeg?auth=f566f022ccaf73194ca1c774569dc35ed4e3828c9320267fa57468a5bb4f4758",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El 2027 y el Depor esperan a Yeremay",
-   "resumen": "El canario se llevó la gran alegría del ascenso, pero en lo personal ha vivido un complicado 2026 marcado por la pubalgia y un bajón de rendimiento que lo han mandado al banquillo las tres últimas…",
-   "enlace": "https://as.com/futbol/primera/el-2027-y-el-depor-esperan-a-yeremay-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T00:34:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RZYLMZWXU5FNXNEFEYHUUALF4A.jpg?auth=3fb7ec6318ae58c49aa43c328a30b6a6b0eb2fb67aa352118f65d04383811042",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Destino sorpresa para Donnarumma en plena tormenta",
-   "resumen": "Debido a los altibajos en el rendimiento del portero italiano y al ‘Caso City’, podría estar perfilándose un regreso del portero a Italia el próximo verano. El Inter, atento.",
-   "enlace": "https://as.com/futbol/internacional/destino-sorpresa-para-donnarumma-en-plena-tormenta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T00:32:56.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253389_091653_still.0000001.jpg",
-   "calor": 2.3
+   "calor": 3.9
   },
   {
    "deporte": "beisbol",
@@ -322,7 +347,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T00:04:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/aguilas-remontan-ante-el-licey-ganan-primero-del-round-robin-544a813b-focus-min0.46-0.54-400-300.jpg",
-   "calor": 8,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -460,16 +485,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Knicks ganan decimosexto derbi de NY seguido con otro doble-doble de Towns",
-   "resumen": "El dominicano Towns sumó 24 puntos, con siete de diez en tiros, y trece rebotes para alcanzar los 30 dobles dobles en los 30 partidos que ha disputado esta temporada.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261228/knicks-ganan-decimosexto-derbi-ny-seguido-doble-doble-towns_935247.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-28T09:41:44.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b322e5850c4d.webp",
-   "calor": 3.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Lidom: Lograr la corona de campeón es misión difícil",
    "resumen": "En los 50 juegos de la serie regular los equipos Licey , Escogido , Águilas, Estrellas, Gigantes y Toros, pasan por un proceso de metamorfosis que incluye manager y jugadores. En la serie semifinal…",
@@ -477,7 +492,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-28T05:23:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/27/lidom-lograr-la-corona-de-campeon-es-mision-dificil-30a9cce7-focus-0.08-0.3-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -6052,19 +6067,6 @@ window.DATOS = {
       2.1666667
      ],
      [
-      "Jayson Tatum",
-      "Celtics",
-      28,
-      35.07143,
-      27.75,
-      7.035714,
-      6.857143,
-      1.1428572,
-      0.6785714,
-      43.29899978637695,
-      3.1785715
-     ],
-     [
       "Cooper Flagg",
       "Mavericks",
       29,
@@ -6076,6 +6078,19 @@ window.DATOS = {
       1.0344827,
       49.25400161743164,
       1.5172414
+     ],
+     [
+      "Jayson Tatum",
+      "Celtics",
+      29,
+      35.03448,
+      27.551723,
+      6.9310346,
+      6.862069,
+      1.1034483,
+      0.6551724,
+      43.071998596191406,
+      3.137931
      ],
      [
       "Giannis Antetokounmpo",
@@ -6093,28 +6108,28 @@ window.DATOS = {
      [
       "Devin Booker",
       "Suns",
-      31,
-      35.129032,
-      26.64516,
-      3.096774,
-      4.935484,
-      1.032258,
-      0.22580644,
-      45.37799835205078,
-      2.2258065
+      32,
+      35.21875,
+      26.8125,
+      3.03125,
+      4.90625,
+      1.03125,
+      0.21875,
+      45.928001403808594,
+      2.3125
      ],
      [
       "Jamal Murray",
       "Nuggets",
-      29,
-      35.793102,
-      26.551723,
-      4.448276,
-      5.5172415,
-      1.3448275,
-      0.9310345,
-      50.29100036621094,
-      3.310345
+      30,
+      35.833332,
+      26.3,
+      4.4333334,
+      5.633333,
+      1.3666667,
+      0.96666664,
+      49.62699890136719,
+      3.2333333
      ],
      [
       "Jalen Brunson",
@@ -6145,15 +6160,15 @@ window.DATOS = {
      [
       "Donovan Mitchell",
       "Cavaliers",
-      31,
-      34.16129,
-      25.258064,
-      4.225806,
-      5.225806,
-      1.6129032,
-      0.3548387,
-      49.13800048828125,
-      2.6774194
+      32,
+      34.21875,
+      25.21875,
+      4.1875,
+      5.21875,
+      1.625,
+      0.34375,
+      48.74800109863281,
+      2.65625
      ],
      [
       "Darius Acuff Jr.",
@@ -6210,15 +6225,15 @@ window.DATOS = {
      [
       "Nikola Jokic",
       "Nuggets",
-      30,
-      35.733334,
-      23.266666,
-      10,
-      9.166667,
-      1.5333333,
-      0.76666665,
-      52.98799896240234,
-      1.2666667
+      31,
+      35.741936,
+      23.548388,
+      9.903226,
+      8.935484,
+      1.548387,
+      0.7419355,
+      52.652000427246094,
+      1.3548387
      ],
      [
       "Alperen Sengun",
@@ -6232,19 +6247,6 @@ window.DATOS = {
       0.8214286,
       55.834999084472656,
       0.9285714
-     ],
-     [
-      "Zion Williamson",
-      "Pelicans",
-      29,
-      33.827587,
-      22.689655,
-      5.4827585,
-      3,
-      1.5517242,
-      0.8965517,
-      57.27899932861328,
-      0.51724136
      ],
      [
       "Deni Avdija",
@@ -6271,6 +6273,19 @@ window.DATOS = {
       0.09375,
       48.0620002746582,
       1.78125
+     ],
+     [
+      "Zion Williamson",
+      "Pelicans",
+      30,
+      33.7,
+      22.333334,
+      5.4,
+      2.9666667,
+      1.5,
+      0.8666667,
+      57.41199874877929,
+      0.5
      ],
      [
       "Pascal Siakam",
@@ -6351,6 +6366,19 @@ window.DATOS = {
       2.967742
      ],
      [
+      "RJ Barrett",
+      "Raptors",
+      23,
+      33.565216,
+      20,
+      5.9565215,
+      4.173913,
+      0.5217391,
+      0.3478261,
+      46.09400177001953,
+      1.3913044
+     ],
+     [
       "Brandon Miller",
       "Hornets",
       29,
@@ -6377,6 +6405,19 @@ window.DATOS = {
       4.2
      ],
      [
+      "James Harden",
+      "Cavaliers",
+      31,
+      34.032257,
+      19.709677,
+      4.516129,
+      6.645161,
+      0.9354839,
+      0.48387095,
+      42.75199890136719,
+      2.903226
+     ],
+     [
       "Zach LaVine",
       "Kings",
       23,
@@ -6388,32 +6429,6 @@ window.DATOS = {
       0.5217391,
       48.88199996948242,
       2.6956522
-     ],
-     [
-      "RJ Barrett",
-      "Raptors",
-      22,
-      33.454544,
-      19.681818,
-      6.0454545,
-      4.1363635,
-      0.54545456,
-      0.3181818,
-      45.87900161743164,
-      1.4090909
-     ],
-     [
-      "James Harden",
-      "Cavaliers",
-      30,
-      33.966667,
-      19.566668,
-      4.5,
-      6.733333,
-      0.93333334,
-      0.46666667,
-      42.74800109863281,
-      2.9
      ],
      [
       "Bam Adebayo",
@@ -6429,19 +6444,6 @@ window.DATOS = {
       0.96875
      ],
      [
-      "Michael Porter Jr.",
-      "Pelicans",
-      30,
-      33.166668,
-      19.333334,
-      7.133333,
-      1.9333333,
-      1,
-      0.33333334,
-      44.41899871826172,
-      3.0333333
-     ],
-     [
       "Dylan Harper",
       "Spurs",
       27,
@@ -6455,17 +6457,17 @@ window.DATOS = {
       1.1481482
      ],
      [
-      "LaMelo Ball",
-      "Timberwolves",
-      26,
-      29.653847,
-      19,
-      4.423077,
-      6.3846154,
-      1.3461539,
-      0.15384616,
-      41.89799880981445,
-      3.4230769
+      "Michael Porter Jr.",
+      "Pelicans",
+      31,
+      32.935482,
+      19.032259,
+      6.903226,
+      1.9354838,
+      0.9677419,
+      0.32258064,
+      44.71900177001953,
+      3
      ],
      [
       "Darius Garland",
@@ -6481,6 +6483,32 @@ window.DATOS = {
       2.25
      ],
      [
+      "LaMelo Ball",
+      "Timberwolves",
+      27,
+      29.592592,
+      18.814816,
+      4.3703704,
+      6.4074073,
+      1.3703704,
+      0.14814815,
+      41.79800033569336,
+      3.3703704
+     ],
+     [
+      "Paul George",
+      "Celtics",
+      26,
+      30.461538,
+      18.538462,
+      4.8846154,
+      3.6923077,
+      2,
+      0.26923078,
+      43.970001220703125,
+      3.1153846
+     ],
+     [
       "Yaxel Lendeborg",
       "Warriors",
       32,
@@ -6492,19 +6520,6 @@ window.DATOS = {
       0.75,
       45.904998779296875,
       1.75
-     ],
-     [
-      "Paul George",
-      "Celtics",
-      25,
-      30.28,
-      18.48,
-      4.76,
-      3.6,
-      1.88,
-      0.24,
-      43.71699905395508,
-      3.08
      ],
      [
       "LeBron James",
@@ -6522,15 +6537,15 @@ window.DATOS = {
      [
       "Immanuel Quickley",
       "Raptors",
-      28,
-      32.25,
-      17.785715,
-      3.7857144,
-      7,
-      0.89285713,
-      0.035714287,
-      40.24700164794922,
-      2.4642856
+      29,
+      32.13793,
+      17.965517,
+      3.7931035,
+      7.1034484,
+      0.9310345,
+      0.03448276,
+      40.81100082397461,
+      2.4827585
      ],
      [
       "Domantas Sabonis",
@@ -6894,26 +6909,26 @@ window.DATOS = {
      [
       "Denver Nuggets",
       "",
-      116.4,
-      41.8,
-      28.233334,
-      9.433333,
-      4.4,
-      48.57699966430664,
-      35.07157564163208,
+      115.90323,
+      41.64516,
+      28.096775,
+      9.4838705,
+      4.516129,
+      48.23699951171875,
+      35.14313995838165,
       13
      ],
      [
       "Cleveland Cavaliers",
       "",
-      115.5625,
-      43.34375,
-      26.4375,
-      7.71875,
-      4.875,
-      47.16400146484375,
-      36.52312457561493,
-      13.59375
+      115.69697,
+      43.21212,
+      26.363636,
+      7.6969695,
+      4.818182,
+      47.141998291015625,
+      36.48960590362549,
+      13.545455
      ],
      [
       "Chicago Bulls",
@@ -6954,14 +6969,26 @@ window.DATOS = {
      [
       "Minnesota Timberwolves",
       "",
-      114.93939,
-      46.272728,
-      25.848484,
-      8.060606,
-      5.090909,
-      47.874000549316406,
-      38.252755999565125,
-      15.030303
+      114.882355,
+      46.558823,
+      26.147058,
+      8.088235,
+      5.0882354,
+      47.90399932861328,
+      38.056012988090515,
+      15.205882
+     ],
+     [
+      "Boston Celtics",
+      "",
+      114.78125,
+      45.3125,
+      27.40625,
+      8.59375,
+      4.53125,
+      45.689998626708984,
+      37.82639503479004,
+      14.0625
      ],
      [
       "Dallas Mavericks",
@@ -6974,18 +7001,6 @@ window.DATOS = {
       47.659000396728516,
       34.08450782299042,
       14.633333
-     ],
-     [
-      "Boston Celtics",
-      "",
-      114.16129,
-      45.419353,
-      27.225807,
-      8.548388,
-      4.580645,
-      45.542999267578125,
-      37.70131766796112,
-      14.129032
      ],
      [
       "Indiana Pacers",
@@ -7026,14 +7041,14 @@ window.DATOS = {
      [
       "Golden State Warriors",
       "",
-      112.8125,
-      43.84375,
-      28.375,
-      8.28125,
-      5.15625,
-      45.16600036621094,
-      35.767510533332825,
-      15.75
+      112.63636,
+      43.81818,
+      28.363636,
+      8.272727,
+      5.121212,
+      45.21799850463867,
+      35.766422748565674,
+      15.787879
      ],
      [
       "Portland Trail Blazers",
@@ -7048,28 +7063,28 @@ window.DATOS = {
       15.90625
      ],
      [
-      "New Orleans Pelicans",
-      "",
-      112.27273,
-      43.030304,
-      22.69697,
-      9.545455,
-      5.060606,
-      44.57899856567383,
-      33.36663246154785,
-      14.30303
-     ],
-     [
       "Phoenix Suns",
       "",
-      111.935486,
-      40.83871,
-      25.032259,
-      7.903226,
-      3.7096775,
-      46.97600173950195,
-      36.10851168632507,
-      13.258064
+      111.875,
+      40.71875,
+      25.03125,
+      8.03125,
+      3.71875,
+      46.96900177001953,
+      35.88818609714508,
+      13.09375
+     ],
+     [
+      "New Orleans Pelicans",
+      "",
+      111.76471,
+      42.882355,
+      22.647058,
+      9.5,
+      5.1764708,
+      44.63100051879883,
+      33.49609375,
+      14.5
      ],
      [
       "Utah Jazz",
@@ -7110,14 +7125,14 @@ window.DATOS = {
      [
       "Toronto Raptors",
       "",
-      110.41936,
-      40.903225,
-      27.419355,
-      9.354838,
-      4.354839,
-      45.236000061035156,
-      33.17214846611023,
-      12.774194
+      110.34375,
+      41.09375,
+      27.40625,
+      9.40625,
+      4.3125,
+      45.28200149536133,
+      32.990655303001404,
+      12.875
      ],
      [
       "Brooklyn Nets",
@@ -7495,14 +7510,14 @@ window.DATOS = {
     "dec": 1,
     "top": [
      [
-      "Nikola Jokic",
-      "Nuggets",
-      9.166667
-     ],
-     [
       "Trae Young",
       "Wizards",
       9.060606
+     ],
+     [
+      "Nikola Jokic",
+      "Nuggets",
+      8.935484
      ],
      [
       "Josh Giddey",

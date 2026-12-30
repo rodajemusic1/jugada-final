@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T10:57:05.511Z",
+ "actualizado": "2026-12-30T11:52:40.706Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,9 +8,19 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
    "fuente": "AS",
-   "fecha": "2026-12-30T10:48:29.000Z",
+   "fecha": "2026-12-30T11:46:06.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
    "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Las incógnitas del Project B",
+   "resumen": "Mariona Ortiz disputó su último partido con el Casademont Zaragoza antes de incorporarse a una nueva competición que ha rebajado sus aspiraciones y que ha perdido por el camino a Leo Fiebich, por…",
+   "enlace": "https://as.com/baloncesto/mas_baloncesto/las-incognitas-del-project-b-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T11:32:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -20,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:43:36.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254177_094144_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "boxeo",
@@ -30,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -40,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:35:32.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261115/1237947_071428_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -50,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:17:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SUAZQMRNXVN3LN2KFZ3SY2CYUU.jpg?auth=b0ef8234faa6a4be198c679a6fd06c464c8c59722e710dd683eb51b58505c344",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -60,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:17:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUS7DD25M5ALNAFJDUBDSWBJ4E.jpg?auth=513c5b3929bd6fb063e8827e9c05b4f6ed9096a8143fca117f9e154e324b192e",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -70,7 +80,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T09:16:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/I24NCWU5YBDP7IEWDURR2UHUFY.png?auth=eecab883df565445627d814b49e59228512837a2400698bc63184f93caaf60b5&smart=true&width=2752&height=1536",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -80,7 +90,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:16:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DVGZTDW6NO7XALMIMWWTR5WO4.jpg?auth=cfad27ab7a4fed8dd7bc85020fb1fd75c5449a2ac0a052b2217608f421c930b3",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 3
   },
   {
@@ -91,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:15:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WLQWEYML45J2DOD6S7X5GZ7JEU.jpg?auth=d08ea612b3560628e73d0e19561ae2df20127cb7f4def693e65be6b5e5227b30",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -101,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -121,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:28:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/J2LYLSF5ANLOFF2OKNNDJ6AWCA.jpg?auth=f20b40e5764d5452cfbfadea53120300fbda5052473c19f8d264b077d2b79c58",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254193_102820_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -141,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
@@ -152,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:58:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261214/1249455_165858_still.0000001.jpg",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:34:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4WFWTSI7JINXPTTBXT3HQIGCA.jpg?auth=d1cc30eca701fb756648a6103e8027793f35fb23accc957b406335d92b582e85",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -172,7 +182,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T05:00:00.000Z",
    "imagen": null,
-   "calor": 5
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -182,7 +192,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T03:43:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3D2RXCIUHNGBHBHYVQNM2MCDUU.png?auth=402a05a573a1fa9f028f69db3618968c5ba93a121af3c2a155af6f1df5af516c&smart=true&width=2752&height=1536",
-   "calor": 7.9,
+   "calor": 7.4,
    "medios": 2
   },
   {
@@ -193,7 +203,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:27:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -204,7 +214,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:09:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34758859b1c.r_d.620-370-0.jpeg",
-   "calor": 9.6,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -215,7 +225,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T02:26:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346b94e4d61.r_d.491-522-0.jpeg",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -225,7 +235,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T02:11:18.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPPSK5WNMZGNDKHRL53CLEQ37Q.png?auth=a3376ad1a148276bae05de538cc49b766bba54ee2731d581d22843630d2e084b&smart=true&width=1920&height=1080",
-   "calor": 3.1
+   "calor": 2.7
   },
   {
    "deporte": "futbol",
@@ -235,7 +245,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T01:49:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GMITQWAQYRFBVNRU3R6NBFMCNA.png?auth=655361793ab00a310763627710942ca0488a0de959ba31db530d7d796cedf699&smart=true&width=2752&height=1536",
-   "calor": 2.9
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -245,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T00:43:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DY7ENCWBVFKHEKA54IDMHDU6M.jpg?auth=431aec8e8a1afa4520e6e4b879903268b9f18cc5585db3ebc60d1e76a8ce5c58",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "futbol",
@@ -255,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T00:41:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMRATORDKRHQDN4VOOU5AOBGZE.jpg?auth=9d11619020c7df9b00c4a35b181398213932dcc0e0a55758e0b191ea5d81ace0",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "beisbol",
@@ -265,7 +275,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/las-calles-de-rd-cementerio-de-peloteros-a-todos-niveles-7bf14886-focus-min0.04-0.62-400-300.jpg",
-   "calor": 2.1
+   "calor": 1.7
   },
   {
    "deporte": "beisbol",
@@ -275,7 +285,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T23:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/estrellas-disparan-14-hits-en-el-triunfo-sobre-licey-8-2-649dc43d-focus-min0.04-0.58-400-300.jpg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -286,7 +296,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T23:37:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b3433211f327.jpeg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -297,7 +307,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T23:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom--aguilas-vencen-a-los-leones-en-el-quisqueya-bd39e597-focus-min0.02-0.28-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -308,7 +318,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T23:15:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDZ7HAC46ND3TH5JQPT2R2IIUY.jpg?auth=f9642707c1a11cc29b6c310ee341179a89ac2530d8a5303a079df50a02bf2510",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -318,7 +328,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T23:15:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4Y7TOCEKZVK4TPF2QEHDUSQGSQ.jpg?auth=91bb5f11a28d4595a0b942240a4ad4c570e78253ab32d26ebd5298eaa29a1aab",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -332,7 +342,7 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Resumen del Real Madrid - Dubái: Euroliga 2026/27",
+   "titulo": "Resumen y resultado del Real Madrid - Dubai Basketball: Euroliga 2026/27",
    "resumen": "Dos días después de su excelente triunfo en el Clásico, el Real Madrid mostró su peor cara ante el Dubái. Los triples de Llull y la segunda parte de Feliz, de lo poco salvable.",
    "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
    "fuente": "AS",
@@ -396,21 +406,11 @@ window.DATOS = {
   },
   {
    "deporte": "baloncesto",
-   "titulo": "El Movistar Estudiantes estrena su plataforma ‘Alumni’",
-   "resumen": "Con ella pretende reunir a las personas que han formado parte de este club en su historia.",
-   "enlace": "https://as.com/baloncesto/mas_baloncesto/el-movistar-estudiantes-estrena-su-plataforma-alumni-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T19:30:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G4TJYHGJBBLHNAMNNXASYYACOM.jpg?auth=75c2c6337df4618946c88bd0ed8dd13fcb0cc1bc82cc9ec2814fafa6bf94a167",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
    "titulo": "Anthony Davis, traspasado a los Warriors",
    "resumen": "Los Warriors concretan un traspaso con los Wizards en el que intercambian, entre otros, a Anthony Davis y Draymond Green. Acuerdo de dimensiones culturales importantes.",
    "enlace": "https://as.com/baloncesto/nba/anthony-davis-traspasado-a-los-warriors-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-29T19:30:00.000Z",
+   "fecha": "2026-12-29T19:40:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKKTBC667JLFJOYZP62FMNXE3A.jpg?auth=044119634f59ddfa40ac1cce7c04a7dd97b6b91236b19d495c1b8fdac4ded356",
    "calor": 5.5,
    "medios": 2
@@ -465,7 +465,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T05:00:00.000Z",
    "imagen": null,
-   "calor": 2
+   "calor": -4
   },
   {
    "deporte": "beisbol",
@@ -7156,38 +7156,38 @@ window.DATOS = {
      [
       "Houston Rockets",
       "",
-      117.70968,
-      45.096775,
-      28.35484,
-      7.7419353,
-      5.387097,
-      49.01300048828125,
-      36.96911334991455,
-      13.645162
+      117.5625,
+      44.78125,
+      28.3125,
+      7.8125,
+      5.3125,
+      48.98699951171875,
+      37.161532044410706,
+      13.78125
      ],
      [
       "Miami Heat",
       "",
-      117.59375,
-      42.625,
-      28.84375,
-      7.84375,
-      5.15625,
-      46.95399856567383,
-      35.389360785484314,
-      14.0625
+      117.030304,
+      42.39394,
+      28.757576,
+      7.939394,
+      5.090909,
+      46.928001403808594,
+      35.682159662246704,
+      14.272727
      ],
      [
       "Los Angeles Lakers",
       "",
-      116.5,
-      41.875,
-      24.4375,
-      10.09375,
-      5.78125,
-      47.624000549316406,
-      36.104318499565125,
-      15.25
+      116.93939,
+      41.78788,
+      24.666666,
+      10,
+      5.787879,
+      47.89099884033203,
+      36.30623519420624,
+      15.30303
      ],
      [
       "Denver Nuggets",
@@ -7214,40 +7214,28 @@ window.DATOS = {
       13.545455
      ],
      [
-      "Chicago Bulls",
-      "",
-      115.548386,
-      42.870968,
-      28.387096,
-      7.935484,
-      5.290323,
-      46.5260009765625,
-      35.33225357532501,
-      15.096774
-     ],
-     [
       "San Antonio Spurs",
       "",
-      115.382355,
-      47.235294,
-      27.588236,
-      8.617647,
-      6.2941175,
-      46.013999938964844,
-      34.06079411506653,
-      12.205882
+      115.6,
+      47.25714,
+      27.742857,
+      8.457143,
+      6.428571,
+      46.11000061035156,
+      34.266263246536255,
+      12.114285
      ],
      [
-      "Memphis Grizzlies",
+      "Chicago Bulls",
       "",
-      115.17647,
-      45.088234,
-      26.382353,
-      7.647059,
-      5.029412,
-      46.986000061035156,
-      36.77369952201843,
-      15.088235
+      115.40625,
+      42.96875,
+      28.5,
+      7.90625,
+      5.3125,
+      46.41400146484375,
+      35.372549295425415,
+      15.28125
      ],
      [
       "Minnesota Timberwolves",
@@ -7260,6 +7248,18 @@ window.DATOS = {
       47.90399932861328,
       38.056012988090515,
       15.205882
+     ],
+     [
+      "Memphis Grizzlies",
+      "",
+      114.85714,
+      45.142857,
+      26.285715,
+      7.571429,
+      5,
+      46.62099838256836,
+      36.55993938446045,
+      14.771428
      ],
      [
       "Boston Celtics",
@@ -7276,50 +7276,62 @@ window.DATOS = {
      [
       "Dallas Mavericks",
       "",
-      114.433334,
-      43.266666,
-      27,
-      9.4,
-      5.6,
-      47.659000396728516,
-      34.08450782299042,
-      14.633333
+      114.451614,
+      43.258064,
+      26.935484,
+      9.5161295,
+      5.677419,
+      47.67399978637695,
+      34.61187183856964,
+      14.645162
      ],
      [
       "Indiana Pacers",
       "",
-      113.53125,
-      42.8125,
-      28,
-      7.53125,
-      4.3125,
-      47.59700012207031,
-      35.862693190574646,
-      13.40625
+      113.72727,
+      42.636364,
+      28.121212,
+      7.4848485,
+      4.3030305,
+      47.68899917602539,
+      36.14775836467743,
+      13.212121
      ],
      [
       "Oklahoma City Thunder",
       "",
-      113.4375,
-      44.4375,
-      23.5625,
-      7.75,
-      4.875,
-      47.00400161743164,
-      36.37245297431946,
-      11.75
+      113.51515,
+      44.121212,
+      23.69697,
+      7.787879,
+      4.878788,
+      47.15399932861328,
+      36.53483986854553,
+      11.69697
      ],
      [
       "Atlanta Hawks",
       "",
-      113.41936,
-      45.129032,
-      28.838709,
-      9.387096,
-      3.7096775,
-      44.74599838256836,
-      32.9484224319458,
-      13.903226
+      113.375,
+      45.25,
+      28.71875,
+      9.625,
+      3.84375,
+      44.61600112915039,
+      33.01043212413788,
+      13.875
+     ],
+     [
+      "Portland Trail Blazers",
+      "",
+      112.969696,
+      46.696968,
+      24.969696,
+      7.3333335,
+      5.5151515,
+      44.345001220703125,
+      33.815425634384155,
+      15.818182
      ],
      [
       "Golden State Warriors",
@@ -7332,18 +7344,6 @@ window.DATOS = {
       45.21799850463867,
       35.766422748565674,
       15.787879
-     ],
-     [
-      "Portland Trail Blazers",
-      "",
-      112.375,
-      46.78125,
-      24.8125,
-      7.375,
-      5.53125,
-      43.926998138427734,
-      33.75886380672455,
-      15.90625
      ],
      [
       "Phoenix Suns",
@@ -7382,6 +7382,18 @@ window.DATOS = {
       16.272728
      ],
      [
+      "Philadelphia 76ers",
+      "",
+      111.545456,
+      41,
+      25.515152,
+      8.575758,
+      4.818182,
+      46.11600112915039,
+      34.649911522865295,
+      11.393939
+     ],
+     [
       "Detroit Pistons",
       "",
       111.15625,
@@ -7392,18 +7404,6 @@ window.DATOS = {
       46.301998138427734,
       36.7972731590271,
       13.1875
-     ],
-     [
-      "Philadelphia 76ers",
-      "",
-      111.03125,
-      40.65625,
-      25.28125,
-      8.4375,
-      4.6875,
-      46.07600021362305,
-      34.51824188232422,
-      11.53125
      ],
      [
       "Toronto Raptors",
@@ -7420,26 +7420,14 @@ window.DATOS = {
      [
       "Brooklyn Nets",
       "",
-      109.8125,
-      42,
-      24.875,
-      7.875,
-      4.375,
-      44.56399917602539,
-      36.853933334350586,
-      16.21875
-     ],
-     [
-      "Orlando Magic",
-      "",
-      109.19355,
-      44.387096,
-      26.483871,
-      7.580645,
-      4.451613,
-      45.617000579833984,
-      36.28173768520355,
-      15.193548
+      110.06061,
+      41.909092,
+      24.90909,
+      7.848485,
+      4.3030305,
+      44.4640007019043,
+      37.35465109348297,
+      16.09091
      ],
      [
       "Washington Wizards",
@@ -7466,52 +7454,64 @@ window.DATOS = {
       12.6875
      ],
      [
-      "Milwaukee Bucks",
-      "",
-      108.666664,
-      43.757576,
-      25.30303,
-      7.3333335,
-      4.242424,
-      43.91400146484375,
-      34.92063581943512,
-      15.060606
-     ],
-     [
       "LA Clippers",
       "",
-      108.354836,
-      41.032257,
-      25.580645,
-      8.387096,
-      4.419355,
-      44.69599914550781,
-      37.00787425041199,
-      15.580646
+      108.65625,
+      41.1875,
+      25.53125,
+      8.21875,
+      4.46875,
+      44.777000427246094,
+      36.93998456001282,
+      15.46875
+     ],
+     [
+      "Milwaukee Bucks",
+      "",
+      108.52941,
+      43.588234,
+      25.382353,
+      7.2941175,
+      4.2352943,
+      43.97200012207031,
+      35.108619928359985,
+      15.029411
+     ],
+     [
+      "Orlando Magic",
+      "",
+      108.25,
+      44.25,
+      26.25,
+      7.5,
+      4.375,
+      45.34400177001953,
+      35.674381256103516,
+      15.09375
      ],
      [
       "Sacramento Kings",
       "",
-      107.13333,
-      41.766666,
-      24.533333,
-      7.633333,
-      3.6666667,
-      44.941001892089844,
-      34.2156857252121,
-      15.333333
+      106.41936,
+      42.225807,
+      24.451612,
+      7.548387,
+      3.6451614,
+      44.46500015258789,
+      33.90151560306549,
+      15.387096
      ],
      [
       "Charlotte Hornets",
       "",
-      105.77419,
-      45.19355,
-      23,
-      6.774194,
-      4.516129,
-      43.119998931884766,
-      34.99999940395355,
-      15.580646
+      105.65625,
+      45.21875,
+      23.09375,
+      6.78125,
+      4.625,
+      43.316001892089844,
+      35.107168555259705,
+      15.53125
      ]
     ]
    }

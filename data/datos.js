@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T09:58:46.620Z",
+ "actualizado": "2026-12-30T10:57:05.511Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T10:48:29.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Es una de las obras de arte más impactantes de Lamine Yamal en un entrenamiento: disfruten porque es muy top",
@@ -10,17 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:43:36.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254177_094144_still.0000001.jpg",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T09:42:38.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "boxeo",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -40,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:35:32.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261115/1237947_071428_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -50,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:17:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SUAZQMRNXVN3LN2KFZ3SY2CYUU.jpg?auth=b0ef8234faa6a4be198c679a6fd06c464c8c59722e710dd683eb51b58505c344",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -60,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:17:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUS7DD25M5ALNAFJDUBDSWBJ4E.jpg?auth=513c5b3929bd6fb063e8827e9c05b4f6ed9096a8143fca117f9e154e324b192e",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -70,7 +70,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T09:16:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/I24NCWU5YBDP7IEWDURR2UHUFY.png?auth=eecab883df565445627d814b49e59228512837a2400698bc63184f93caaf60b5&smart=true&width=2752&height=1536",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -80,7 +80,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:16:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DVGZTDW6NO7XALMIMWWTR5WO4.jpg?auth=cfad27ab7a4fed8dd7bc85020fb1fd75c5449a2ac0a052b2217608f421c930b3",
-   "calor": 15.1,
+   "calor": 14.7,
    "medios": 3
   },
   {
@@ -91,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:15:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WLQWEYML45J2DOD6S7X5GZ7JEU.jpg?auth=d08ea612b3560628e73d0e19561ae2df20127cb7f4def693e65be6b5e5227b30",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -99,9 +99,9 @@ window.DATOS = {
    "resumen": "Victoria sencilla de los Thunder contra los Bucks, el peor equipo del torneo, gracias al impacto positivo de Mara como suplente y Shai de líder con 40 de anotación.",
    "enlace": "https://as.com/baloncesto/nba/oklahoma-abusa-del-peor-equipo-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-30T08:35:04.000Z",
+   "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -121,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:28:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/J2LYLSF5ANLOFF2OKNNDJ6AWCA.jpg?auth=f20b40e5764d5452cfbfadea53120300fbda5052473c19f8d264b077d2b79c58",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -130,8 +130,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/nba/doncic-era-duda-doncic-la-clava-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ODJFTSH5G5MJDJH4QCI27U5RWQ.jpg?auth=ded9d924a2eb2c1da8239630f3ede411282db7db3502cfba3f914beefb276eb6",
-   "calor": 6.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254193_102820_still.0000001.jpg",
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -141,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -152,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:58:34.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261214/1249455_165858_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:34:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4WFWTSI7JINXPTTBXT3HQIGCA.jpg?auth=d1cc30eca701fb756648a6103e8027793f35fb23accc957b406335d92b582e85",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "beisbol",
@@ -172,7 +172,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T05:00:00.000Z",
    "imagen": null,
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -182,7 +182,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T03:43:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3D2RXCIUHNGBHBHYVQNM2MCDUU.png?auth=402a05a573a1fa9f028f69db3618968c5ba93a121af3c2a155af6f1df5af516c&smart=true&width=2752&height=1536",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -193,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:27:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 10.2,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -204,7 +204,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:09:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34758859b1c.r_d.620-370-0.jpeg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -215,7 +215,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T02:26:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346b94e4d61.r_d.491-522-0.jpeg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -225,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T02:11:18.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPPSK5WNMZGNDKHRL53CLEQ37Q.png?auth=a3376ad1a148276bae05de538cc49b766bba54ee2731d581d22843630d2e084b&smart=true&width=1920&height=1080",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -235,7 +235,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T01:49:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GMITQWAQYRFBVNRU3R6NBFMCNA.png?auth=655361793ab00a310763627710942ca0488a0de959ba31db530d7d796cedf699&smart=true&width=2752&height=1536",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "futbol",
@@ -245,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T00:43:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DY7ENCWBVFKHEKA54IDMHDU6M.jpg?auth=431aec8e8a1afa4520e6e4b879903268b9f18cc5585db3ebc60d1e76a8ce5c58",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "futbol",
@@ -255,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T00:41:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMRATORDKRHQDN4VOOU5AOBGZE.jpg?auth=9d11619020c7df9b00c4a35b181398213932dcc0e0a55758e0b191ea5d81ace0",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "beisbol",
@@ -265,7 +265,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/las-calles-de-rd-cementerio-de-peloteros-a-todos-niveles-7bf14886-focus-min0.04-0.62-400-300.jpg",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -275,7 +275,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T23:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/estrellas-disparan-14-hits-en-el-triunfo-sobre-licey-8-2-649dc43d-focus-min0.04-0.58-400-300.jpg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -286,7 +286,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T23:37:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b3433211f327.jpeg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -297,7 +297,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T23:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom--aguilas-vencen-a-los-leones-en-el-quisqueya-bd39e597-focus-min0.02-0.28-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -308,7 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T23:15:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDZ7HAC46ND3TH5JQPT2R2IIUY.jpg?auth=f9642707c1a11cc29b6c310ee341179a89ac2530d8a5303a079df50a02bf2510",
-   "calor": 2.1
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -318,17 +318,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T23:15:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4Y7TOCEKZVK4TPF2QEHDUSQGSQ.jpg?auth=91bb5f11a28d4595a0b942240a4ad4c570e78253ab32d26ebd5298eaa29a1aab",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
-   "titulo": "“El arbitraje ha sido malo, pero no es el motivo de la derrota”",
-   "resumen": "Pedro Martínez se lamentó por encajar de nuevo 100 puntos. “Hoy ha sido un día duro, pero debemos poner en valor que no es lo normal”.",
+   "titulo": "Martínez: “El arbitraje ha sido malo, pero no es el motivo”",
+   "resumen": "Pedro Martínez se lamentó por encajar de nuevo 100 puntos: “Hoy ha sido un día duro, pero debemos poner en valor que no es lo normal”.",
    "enlace": "https://as.com/baloncesto/el-arbitraje-ha-sido-malo-pero-no-es-el-motivo-de-la-derrota-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T22:59:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -338,7 +338,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:53:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPX3BJA4BNJ3PPM7NWRADJGBQY.jpg?auth=514faefe383ac6c14b5972d00304b024b2c0f77d53f545bae788161b84c23092",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -349,7 +349,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:15:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -376,7 +376,7 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "titulo": "El Valencia toma el Buesa y despide 2026 con catorce victorias",
-   "resumen": "Los levantinos ya ganaban con claridad al descanso con un gran segundo cuarto. El 32-55 marcó el partido",
+   "resumen": "Los levantinos ya ganaban con claridad al descanso con un gran segundo cuarto. El 32-55 marcó el partido.",
    "enlace": "https://as.com/baloncesto/euroliga/el-valencia-toma-el-buesa-y-despide-2026-con-catorce-victorias-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-29T20:53:36.000Z",
@@ -475,7 +475,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:07:11.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -486,7 +486,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T04:00:00.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",

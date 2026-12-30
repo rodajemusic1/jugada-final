@@ -1,7 +1,67 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T21:53:32.038Z",
+ "actualizado": "2026-12-30T22:52:13.763Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "La asignatura pendiente de la portería a cero en la Liga",
+   "resumen": "Valles no acaba imbatido un partido liguero desde la visita al Elche a comienzos de noviembre, acumulando cinco jornadas consecutivas recibiendo goles",
+   "enlace": "https://as.com/futbol/la-asignatura-pendiente-de-la-porteria-a-cero-en-la-liga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:46:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TBQPICYA5VOPVBMNXZKOWPRTVI.jpg?auth=b4cccfcfb2486ea0182b896dabdb4aab894d8e620e426a3a0c5cfd8920eaaae7",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:38:35.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El UCAM Murcia se aferra a la Copa",
+   "resumen": "Dylan Ennis lideró el triunfo ante el Asisa Joventut con 24 puntos, una victoria que mantiene intactas sus opciones de estar en la Copa de Valencia.",
+   "enlace": "https://as.com/baloncesto/acb/el-ucam-murcia-se-aferra-a-la-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:31:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Nedovic conserva la magia",
+   "resumen": "El serbio firma 16 puntos en su redebut con un Unicaja que se aferra a la Copa con una trabajada victoria ante un buen conjunto gallego.",
+   "enlace": "https://as.com/baloncesto/nedovic-conserva-la-magia-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:30:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Aston Villa 2-5 Liverpool: goles, resumen y resultado",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/aston-villa-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:24:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XYROPGW7XVMO3IJTZWNMOYLWFA.jpg?auth=78e88f0c452782f1b34cdf37dfe3d149e174b6fa263044de0272822ea180918a",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
+   "resumen": "El club catalán compartió en sus redes sociales este vídeo, que ya había publicado meses atrás en la misma cuenta, acompañado del mensaje: “Somos el Barcelona real, el que resiste a las modas, las…",
+   "enlace": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:02:42.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254365_190909_still.0000001.jpg",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "El fútbol llora al portero del Santos Diógenes, muerto en un accidente de lancha",
@@ -10,18 +70,38 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T21:45:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
-   "calor": 19.4,
+   "calor": 18.9,
    "medios": 4
   },
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+   "titulo": "Adiós 2026, ¿adiós Arbeloa?",
+   "resumen": "El Arsenal remonta en Craven Cottage y pone la puntilla al técnico español del Fulham. Los ‘cottagers’ empatan a 13 puntos con el colista y los ‘gunners’ sacan 6 al City.",
+   "enlace": "https://as.com/futbol/internacional/adios-2026-adios-arbeloa-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-30T21:35:25.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
+   "fecha": "2026-12-30T21:34:20.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254385_203638_still.0000001.jpg",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Otro Rashford, otro United",
+   "resumen": "El inglés volvió a marcar, y el Manchester United ganó su segundo partido consecutivo para dejar la zona de descenso a cuatro puntos. Rashford abrió la lata nada más empezar el partido, y Fernandes…",
+   "enlace": "https://as.com/futbol/internacional/otro-rashford-otro-united-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T21:27:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SGA763DJU5LUVL5XPIDGTY36UU.jpg?auth=95b9873e50ff599c765fb04dc03fa4cbcb5979c6eb3b7851812c5e008a93b18f",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Récord de lesiones en LaLiga",
+   "resumen": "Un informe de Howden afirma que los futbolistas sufrieron 1.221 percances físicos en la temporada 25-26. Le acabaron costando 203 millones de euros a los clubes.",
+   "enlace": "https://as.com/futbol/primera/record-de-lesiones-en-laliga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T21:22:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDRXAJVUOYDG4EVZXXISDCGVNI.jpg?auth=8286a2de0442c61a8a03314e829e6719c61194496027e41729498c9e9bd5f259",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -31,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:04:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -41,17 +121,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T20:37:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R53U3I2N3ZHRLCOB2E4D3LBA54.jpg?auth=2b905712ed547af2dd8c5bd3f624b600dff8b072739b8757d53b58109d8b4454&smart=true&width=640&height=360",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Es la acción ofensiva del año de un portero: vean lo de Raya y alucinen",
-   "resumen": "Con el Arsenal empatando el español se inventó esta asistencia de 50 metrosimposible. Tienen que verla.",
-   "enlace": "https://as.com/futbol/videos/es-la-accion-ofensiva-del-ano-de-un-portero-vean-lo-de-raya-y-alucinen-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T20:37:18.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254385_203638_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:30:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -71,7 +141,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T20:30:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U4HXVPYRNJGVFKFTNS6HH3MYSU.JPG?auth=0ef510bb0712911ac5cb7d59becabfa31c27369b32f74c29d892d3553aacabd0&smart=true&width=2100&height=1181",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:10:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -91,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:03:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -101,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +181,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:38:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 6.4
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Oficial: Hermoso firma la renovación con la Roma",
+   "resumen": "El conjunto giallorosso hizo oficial la prolongación del contrato del defensa español hasta 2028 con opción a una temporada más.",
+   "enlace": "https://as.com/futbol/internacional/oficial-hermoso-firma-la-renovacion-con-la-roma-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T19:38:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA4MQMHSQFNODKT77NHYXFDPWM.jpg?auth=806d26f533dccaf080edeec2254c588987e91dddecd198fb29497cb2baf6bbb7",
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -121,7 +201,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T19:35:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WDSIROVLMJCTXNCMEKRJ6ZXO5A.jpg?auth=0824975330b08a7b4179a46e48ac0b5caf6d8b13fafdd37ddcd77eb15634511e&smart=true&width=1920&height=1080",
-   "calor": 14.3,
+   "calor": 13.9,
    "medios": 3
   },
   {
@@ -132,7 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:30:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -142,7 +222,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T19:29:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E4NTAMNO2BADFCCGTMRQA3HP4Q.jpg?auth=39cb6e27532260125ca043e721c8a30a1d322e0619efd578a1312c2567150ee2&smart=true&width=2774&height=1560",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -152,7 +232,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:29:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ipswich 0 - Chelsea 4: resumen, goles y resultado | Premier League, en vivo hoy",
+   "resumen": "Sigue el directo, en vivo y online, del Ipswich contra el Chelsea correspondiente a la jornada 18 de la Premier Leagu en AS.com.",
+   "enlace": "https://as.com/futbol/internacional/ipswich-chelsea-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T19:15:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W564I72535OGPDUGVTQ5XYJS6M.jpg?auth=c79e7ac0133c421fa6ad916ada3cbf817246e3ac102112ce2e2b890d3e220b75",
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -162,7 +252,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:49:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/I47VFUM5YNEXLC4NLKNLXSGPOU.com?auth=4655182b21099be4cc3771c2a85c33baa07df0e4f380c18a4c8e91df4dd60307&smart=true&width=3797&height=2136",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -172,7 +262,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 11.9,
+   "calor": 11.4,
    "medios": 2
   },
   {
@@ -183,7 +273,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:33:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
-   "calor": 13.8,
+   "calor": 13.3,
    "medios": 3
   },
   {
@@ -194,68 +284,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.8
+   "calor": 7.3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Deportistas extranjeros que murieron de forma trágica",
-   "resumen": "El mundo del deporte no escapa a los accidentes de todo tipo que pueden acabar con una vida en tan solo un instante.",
-   "enlace": "https://as.com/masdeporte/fotorrelato/deportistas-extranjeros-que-murieron-de-forma-tragica-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T18:14:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KT2P4KO5ZJOYVGJ5652UGNCHUE.jpg?auth=52d2ffc3dfa792a441050b0d153e78bad4ef774d51ec761f5220317f77dcdb5b",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fútbol: El fútbol internacional está de luto",
-   "resumen": "El mundo del fútbol está conmocionado este miércoles por la muerte del portero Diógenes del Santos de Brasil en un accidente de lancha cerca de Rio de Janeiro , en el que también perdieron la vida su…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/30/futbol-el-futbol-internacional-esta-de-luto/3762453",
+   "deporte": "beisbol",
+   "titulo": "Lidom: Luis Peña es escogido Novato del Año",
+   "resumen": "El lanzador derecho de las Águilas Cibaeñas , Luis Enrique Peña , fue seleccionado como Novato del Año del campeonato 2026-2027 de la Lidom . Peña se llevó la distinción con una convincente votación…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano/3762538",
    "fuente": "Diario Libre",
-   "fecha": "2026-12-30T16:41:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/30/futbol-el-futbol-internacional-esta-de-luto-e945a99f-focus-0.12-0.64-400-300.jpg",
-   "calor": 8.9,
+   "fecha": "2026-12-30T17:58:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
+   "calor": 11,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Terror absoluto del PSG",
-   "resumen": "Los parisinos serán uno de los equipos más activos en el mercado invernal para cubrir las bajas de larga duración de Doué y Kvaratskhelia.",
-   "enlace": "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T16:35:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KCKWDGSU5VE7PDE3YSNGSMEH3Y.jpg?auth=042741401b41298b8cf8f70d9dae9b701a9ff38c460c1e811d60216689e5cf53",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Carreira: “Son partidos picantes, pido a la gente que tenga cabeza”",
-   "resumen": "El canterano del Celta lanza un mensaje de cordialidad para que no haya enfrentamientos entre las aficiones. Confía en la victoria de su equipo ante el eterno rival",
-   "enlace": "https://as.com/futbol/primera/carreira-son-partidos-picantes-pido-a-la-gente-que-tenga-cabeza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T16:00:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y7OLLFBTCRIPFKP557F3SR5Y3M.jpg?auth=1118622284c4c624f9f4090a97f352d85cc87a00ba1f91deb82828e1623acead",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Haaland, el culebrón de 2027",
-   "resumen": "El nombre del delantero noruego aparece de nuevo en el radar del Barcelona, que no ha cerrado del todo el asunto del ‘9′.",
-   "enlace": "https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T15:57:46.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261208/1247432_222516_still.0000001.jpg",
-   "calor": 4.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La impactante oferta que podría sacar a Simeone del Atlético de Madrid: se convertiría en el entrenador mejor pagado de la historia",
-   "resumen": "El contrato del Cholo con el club español vence en junio de 2027. El argentino lleva ocho títulos en la institución, pero la irregularidad de las últimas temporadas disparó algunos cuestionamientos",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-impactante-oferta-que-podria-sacar-a-simeone-del-atletico-de-madrid-se-convertiria-en-el-entrenador-mejor-pagado-de-la-historia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T14:40:45.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -265,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 11.8,
+   "calor": 11.3,
    "medios": 3
   },
   {
@@ -276,7 +316,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 3.3
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -286,7 +326,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 7.3,
+   "calor": 6.8,
    "medios": 2
   },
   {
@@ -297,7 +337,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -307,7 +347,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "boxeo",
@@ -327,26 +367,6 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/06/nba-necesitamos-que-sea-mas-agresivo-kerr-sobre-yaxel-794fcab3-focus-min0.06-0.59-400-300.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Oklahoma abusa del peor equipo",
-   "resumen": "Victoria sencilla de los Thunder contra los Bucks, el peor equipo del torneo, gracias al impacto positivo de Mara como suplente y Shai de líder con 40 de anotación.",
-   "enlace": "https://as.com/baloncesto/nba/oklahoma-abusa-del-peor-equipo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T08:36:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Baba brilla a pesar del descalabro",
-   "resumen": "Ni uno de los mejores días del español Baba Miller salva a los Clippers de una quema cruel en casa de los Pacers, que les remontaron 23 puntos en la segunda mitad.",
-   "enlace": "https://as.com/baloncesto/nba/baba-brilla-a-pesar-del-descalabro-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T08:32:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
    "calor": 1.5
   },
   {
@@ -505,17 +525,6 @@ window.DATOS = {
    "fecha": "2026-12-29T05:00:00.000Z",
    "imagen": null,
    "calor": -4
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Las Águilas desatan gran ofensiva y derrotan 10 vueltas por 6 al Licey",
-   "resumen": "Desde el primer episodio los cibaeños atacaron sin piedad el pitcheo de los Tigres para lograr su primer triunfo en el Round Robin",
-   "enlace": "https://listindiario.com/el-deporte/20261229/aguilan-desatan-gran-ofensiva-derrotan-10-vueltas-6-licey_935373.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-29T04:07:11.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
-   "calor": 1.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",
@@ -3918,8 +3927,8 @@ window.DATOS = {
    "fecha": "2026-12-30T23:30:00Z",
    "local": "Águilas Cibaeñas",
    "visita": "Leones del Escogido",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:30 p. m."
   },
   {
@@ -3928,8 +3937,8 @@ window.DATOS = {
    "fecha": "2026-12-30T23:30:00Z",
    "local": "Tigres del Licey",
    "visita": "Estrellas Orientales",
-   "lc": null,
-   "vc": null,
+   "lc": 0,
+   "vc": 0,
    "estado": "7:30 p. m."
   },
   {

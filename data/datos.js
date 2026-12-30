@@ -1,7 +1,28 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T22:52:13.763Z",
+ "actualizado": "2026-12-30T23:47:07.254Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Gularte: “Tenemos que hacer el clic mental para ir a buscar el ascenso; la calidad está”",
+   "resumen": "El central uruguayo recuerda que, “antes del Barcelona, tenemos un partido que es fundamental e importantísimo, porque necesitamos los puntos”.",
+   "enlace": "https://as.com/futbol/gularte-tenemos-que-hacer-el-clic-mental-para-ir-a-buscar-el-ascenso-la-calidad-esta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T23:33:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XULP4GPHLJEZRECAOKRBBU4BPY.jpg?auth=3cff62cef3f71db4d5ed6eb60a76a6047e593744fdcf77f735e6179eff75fdbc",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Resumen y goles del Coventry vs Brentford, jornada 18 de Premier League",
+   "resumen": "Nueva derrota de los pupilos de Lampard, que se ponen a tres puntos de las posiciones de descenso. El Brentford, a las puertas de Europa.",
+   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-coventry-vs-brentford-jornada-18-de-premier-league-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T23:16:53.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254405_231454_still.0000001.jpg",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "La asignatura pendiente de la portería a cero en la Liga",
@@ -10,7 +31,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TBQPICYA5VOPVBMNXZKOWPRTVI.jpg?auth=b4cccfcfb2486ea0182b896dabdb4aab894d8e620e426a3a0c5cfd8920eaaae7",
-   "calor": 7.5
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La Copa es un dilema",
+   "resumen": "Buena parte de la afición del Sevilla apuesta por colocar un once titular ante el Tenerife y rotar más en LaLiga. Agoumé, sancionado, será titular en el torneo del KO.",
+   "enlace": "https://as.com/futbol/primera/la-copa-es-un-dilema-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:46:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CEWWFUM2CZHW5LSYDCWUMYYG3E.jpg?auth=c90b55f1136db6ff913d5d6719f1bc7f8cf63720ed7d55f3cb2536ce706ea46e",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La llegada de Alexia dispara al London City",
+   "resumen": "Con su fichaje, el club inglés ha subido un 60 por ciento de abonos, un 142 en asistencia al campo y un 300 en RRSS.",
+   "enlace": "https://as.com/futbol/femenino/la-llegada-de-alexia-dispara-al-london-city-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:41:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNPWQYKZJVYYOX7MDO5DV3UZFQ.jpg?auth=d55ef81222e9a9b88a7854c7f92192210d990644619fceb59fdec63b4177e349",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -20,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:38:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -30,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:31:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -40,27 +81,37 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
-   "titulo": "Aston Villa 2-5 Liverpool: goles, resumen y resultado",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/aston-villa-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+   "titulo": "Operación Remontada",
+   "resumen": "El staff de Mourinho está convencido de que el Madrid puede plantarle cara al Barcelona y pelear el título pese a los ocho puntos de desventaja con los de Flick.",
+   "enlace": "https://as.com/futbol/primera/operacion-remontada-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-30T22:24:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XYROPGW7XVMO3IJTZWNMOYLWFA.jpg?auth=78e88f0c452782f1b34cdf37dfe3d149e174b6fa263044de0272822ea180918a",
-   "calor": 7.3
+   "fecha": "2026-12-30T22:28:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
-   "titulo": "El Espanyol calienta el derbi con este potente vídeo: “El club de la Barcelona auténtica...”",
-   "resumen": "El club catalán compartió en sus redes sociales este vídeo, que ya había publicado meses atrás en la misma cuenta, acompañado del mensaje: “Somos el Barcelona real, el que resiste a las modas, las…",
-   "enlace": "https://as.com/futbol/videos/el-espanyol-calienta-el-derbi-con-este-potente-video-el-club-de-la-barcelona-autentica-f202612-v/",
+   "titulo": "Iraola aplasta a Emery",
+   "resumen": "El Liverpool remontó un 2-0 del Villa tras la expulsión de Mings. Una segunda mitad de ensueño para anular la exhibición de los locales hasta quedar con uno menos.",
+   "enlace": "https://as.com/futbol/internacional/iraola-aplasta-a-emery-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-30T22:02:42.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254365_190909_still.0000001.jpg",
-   "calor": 7.1
+   "fecha": "2026-12-30T22:19:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OH35CSXJ7FNUPLSLK3ZGZAHKVY.jpg?auth=cc031891e887c42a64e09780bce008c85925eceaf9839a5c17ce9be741bcb1d7",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Del ‘otro Zidane’ a una ‘bomba’ de 140M€",
+   "resumen": "Goleada del Chelsea para despedir el año por todo lo alto. Caicedo, por partida doble, Morgan Rogers y João Pedro dan una alegría a Xabi.",
+   "enlace": "https://as.com/futbol/internacional/del-otro-zidane-a-una-bomba-de-140m-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:08:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIXRXQ6MVNJIROMFGFSF42WSSU.jpg?auth=ab439d864b4c381c17b626008410c5c682eb2f33ea55e44c4d932f8dfc157fa3",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -70,8 +121,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T21:45:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
-   "calor": 18.9,
-   "medios": 4
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -80,8 +131,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/adios-2026-adios-arbeloa-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-30T21:34:20.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254385_203638_still.0000001.jpg",
-   "calor": 6.9
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254402_230655_still.0000001.jpg",
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -90,8 +141,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/internacional/otro-rashford-otro-united-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-30T21:27:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SGA763DJU5LUVL5XPIDGTY36UU.jpg?auth=95b9873e50ff599c765fb04dc03fa4cbcb5979c6eb3b7851812c5e008a93b18f",
-   "calor": 6.8
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254401_230610_still.0000001.jpg",
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -101,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:22:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDRXAJVUOYDG4EVZXXISDCGVNI.jpg?auth=8286a2de0442c61a8a03314e829e6719c61194496027e41729498c9e9bd5f259",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:04:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -121,7 +172,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T20:37:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R53U3I2N3ZHRLCOB2E4D3LBA54.jpg?auth=2b905712ed547af2dd8c5bd3f624b600dff8b072739b8757d53b58109d8b4454&smart=true&width=640&height=360",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:30:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -141,7 +192,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T20:30:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U4HXVPYRNJGVFKFTNS6HH3MYSU.JPG?auth=0ef510bb0712911ac5cb7d59becabfa31c27369b32f74c29d892d3553aacabd0&smart=true&width=2100&height=1181",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -151,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:10:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -161,7 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:03:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -171,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -181,17 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:38:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oficial: Hermoso firma la renovación con la Roma",
-   "resumen": "El conjunto giallorosso hizo oficial la prolongación del contrato del defensa español hasta 2028 con opción a una temporada más.",
-   "enlace": "https://as.com/futbol/internacional/oficial-hermoso-firma-la-renovacion-con-la-roma-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T19:38:26.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VA4MQMHSQFNODKT77NHYXFDPWM.jpg?auth=806d26f533dccaf080edeec2254c588987e91dddecd198fb29497cb2baf6bbb7",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -201,7 +242,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T19:35:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WDSIROVLMJCTXNCMEKRJ6ZXO5A.jpg?auth=0824975330b08a7b4179a46e48ac0b5caf6d8b13fafdd37ddcd77eb15634511e&smart=true&width=1920&height=1080",
-   "calor": 13.9,
+   "calor": 13.4,
    "medios": 3
   },
   {
@@ -212,17 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:30:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Brilló en Paraguay y está a un paso de reforzar a un equipo de la Liga Profesional: quién es el primer futbolista de Mali que jugará en Argentina",
-   "resumen": "Gimnasia y Esgrima La Plata tiene todo encaminado para concretar llegada de Dramané Diarrá, delantero de 23 años y 1.88 metros de altura",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/brillo-en-paraguay-y-esta-a-un-paso-de-reforzar-a-un-equipo-de-la-liga-profesional-quien-es-el-primer-futbolista-de-mali-que-jugara-en-argentina/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T19:29:54.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/E4NTAMNO2BADFCCGTMRQA3HP4Q.jpg?auth=39cb6e27532260125ca043e721c8a30a1d322e0619efd578a1312c2567150ee2&smart=true&width=2774&height=1560",
-   "calor": 5.8
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -232,27 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:29:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ipswich 0 - Chelsea 4: resumen, goles y resultado | Premier League, en vivo hoy",
-   "resumen": "Sigue el directo, en vivo y online, del Ipswich contra el Chelsea correspondiente a la jornada 18 de la Premier Leagu en AS.com.",
-   "enlace": "https://as.com/futbol/internacional/ipswich-chelsea-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T19:15:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/W564I72535OGPDUGVTQ5XYJS6M.jpg?auth=c79e7ac0133c421fa6ad916ada3cbf817246e3ac102112ce2e2b890d3e220b75",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "A los 48 años, una leyenda del fútbol retomó los estudios tras admitir que compró un título falso: “Le dedico siete horas al día y no duermo”",
-   "resumen": "El histórico arquero italiano Gianluigi Buffon volvió a volcarse a los libros después de alejarse de las canchas",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/a-los-48-anos-una-leyenda-del-futbol-retomo-los-estudios-tras-admitir-que-compro-un-titulo-falso-le-dedico-siete-horas-al-dia-y-no-duermo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T18:49:09.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/I47VFUM5YNEXLC4NLKNLXSGPOU.com?auth=4655182b21099be4cc3771c2a85c33baa07df0e4f380c18a4c8e91df4dd60307&smart=true&width=3797&height=2136",
-   "calor": 5.5
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -262,7 +273,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 11.4,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -273,7 +284,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:33:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
-   "calor": 13.3,
+   "calor": 12.9,
    "medios": 3
   },
   {
@@ -284,7 +295,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "beisbol",
@@ -294,7 +305,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
-   "calor": 11,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -305,7 +316,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 11.3,
+   "calor": 10.8,
    "medios": 3
   },
   {
@@ -316,7 +327,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -326,7 +337,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 6.8,
+   "calor": 6.4,
    "medios": 2
   },
   {
@@ -337,7 +348,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 2.1
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -347,7 +358,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "boxeo",
@@ -1074,8 +1085,7 @@ window.DATOS = {
     "Jonrón de Robert Moore impulsa a las Águilas Cibaeñas sobre los Leones del Escogido. Robert Moore se fue de 4-1 con un jonrón y una impulsada. También destacaron Santiago Espinal (4-2, un doble, una impulsada) y Webster Rivas (4-2). Las Águilas Cibaeñas conectaron nueve imparables por 6 de los Leones del Escogido.",
     "Paliza de las Estrellas Orientales: 8-2 a los Tigres del Licey. Ronny Simon se fue de 5-4 con un jonrón y dos impulsadas. También destacaron Jorge Mateo (4-2, un doble, dos impulsadas) y Robinson Canó (4-2, un triple, una impulsada). Las Estrellas Orientales conectaron 14 imparables por 7 de los Tigres del Licey.",
     "Así va la tabla: Estrellas Orientales (30-20) tiene el primer lugar. Les siguen Leones del Escogido (27-23, a 3.0 juegos), Tigres del Licey (27-23, a 3.0 juegos), Águilas Cibaeñas (24-26, a 6.0 juegos), Gigantes del Cibao (22-28, a 8.0 juegos), Toros del Este (20-30, a 10.0 juegos).",
-    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09.",
-    "Próximos juegos: Leones del Escogido en casa de Águilas Cibaeñas (7:30 p. m.); Estrellas Orientales en casa de Tigres del Licey (7:30 p. m.)."
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09."
    ],
    "tabla": {
     "cabeceras": [
@@ -3757,6 +3767,28 @@ window.DATOS = {
  ],
  "partidos": [
   {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-30T23:30:00Z",
+   "local": "Águilas Cibaeñas",
+   "visita": "Leones del Escogido",
+   "lc": 0,
+   "vc": 2,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
+  {
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-30T23:30:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Estrellas Orientales",
+   "lc": 0,
+   "vc": 0,
+   "vivo": true,
+   "estado": "Alta 1ª"
+  },
+  {
    "deporte": "baloncesto",
    "liga": "NBA",
    "fecha": "2026-12-30T03:30Z",
@@ -3920,26 +3952,6 @@ window.DATOS = {
    "vc": 7,
    "estado": "Final",
    "cid": "c-lidom-876312"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-30T23:30:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Leones del Escogido",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:30 p. m."
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-30T23:30:00Z",
-   "local": "Tigres del Licey",
-   "visita": "Estrellas Orientales",
-   "lc": 0,
-   "vc": 0,
-   "estado": "7:30 p. m."
   },
   {
    "deporte": "baloncesto",

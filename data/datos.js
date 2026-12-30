@@ -1,28 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T20:55:04.777Z",
+ "actualizado": "2026-12-30T21:53:32.038Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "El fútbol llora al portero del Santos Diógenes, muerto en un accidente de lancha",
+   "resumen": "Era buscado desde el martes, cuando una fuerte corriente sacudió una de las dos lanchas en las que la familia realizaba un paseo junto a unos amigos. Varios pasajeros cayeron al mar.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261230/futbol-llora-portero-santos-diogenes-muerto-accidente-lancha_935580.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-30T21:45:25.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
+   "calor": 19.4,
+   "medios": 4
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
    "fuente": "AS",
-   "fecha": "2026-12-30T20:39:08.000Z",
+   "fecha": "2026-12-30T21:35:25.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.4,
-   "medios": 2
+   "calor": 7.3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Arsenal viene de atrás para darle la vuelta al Fulham",
-   "resumen": "El Arsenal de Arteta está en lo más alto de la Premier League con 38 puntos y en caso de ganar extendería su diferencia con el City a seis puntos.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879191/arsenal-fulham",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T20:38:02.000Z",
-   "imagen": null,
-   "calor": 9.9,
-   "medios": 2
+   "deporte": "baloncesto",
+   "titulo": "Una victoria con sabor de Copa",
+   "resumen": "El FIATC Girona se impuso al colista, el MoraBanc Andorra, y está muy cerca de certificar su clasificación para el torneo de Valencia.",
+   "enlace": "https://as.com/baloncesto/acb/una-victoria-con-sabor-de-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T21:04:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -32,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T20:37:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R53U3I2N3ZHRLCOB2E4D3LBA54.jpg?auth=2b905712ed547af2dd8c5bd3f624b600dff8b072739b8757d53b58109d8b4454&smart=true&width=640&height=360",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -42,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:37:18.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254385_203638_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -52,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:30:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -62,47 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T20:30:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/U4HXVPYRNJGVFKFTNS6HH3MYSU.JPG?auth=0ef510bb0712911ac5cb7d59becabfa31c27369b32f74c29d892d3553aacabd0&smart=true&width=2100&height=1181",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Messi lo llamó y lo fichó para su equipo el Eldense",
-   "resumen": "La Pulga se comunicó directamente con Martín Pino, una de las figuras de Godoy Cruz en la pasada temporada, y concretó la negociación.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17687924/eldense-lionel-messi-goleador-primera-nacional-godoy-cruz-mercado-de-pases",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T20:20:48.000Z",
-   "imagen": null,
-   "calor": 5.7
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Karim López será operado tras sufrir una lesión",
-   "resumen": "El jugador sufrió el problema físico el pasado 9 de diciembre durante encuentro entre Memphis Hustle y Austin Spurs, correspondiente a la NBA G League.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17688399/mexicano-karim-lopez-sera-operado-lesion-grizzlies",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T20:20:48.000Z",
-   "imagen": null,
-   "calor": 5.7
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA All Star: Wemby y Giannis lideran votación",
-   "resumen": "Victor Wembanyama y Giannis Antetokounmpo lideran la primera votación al Juego de Estrellas de la NBA 2027.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17686274/nba-all-star-2027-wembanyama-antetokounmpo-votacion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T20:20:48.000Z",
-   "imagen": null,
-   "calor": 5.7
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul evalúa retiro y combate vs. KSI",
-   "resumen": "Jake Paul ha dejado entrever que podría alejarse del boxeo, pero sigue abierto a enfrentarse al youtuber KSI tras haber sido noqueado por Cedric Doumbé.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17686173/jake-paul-ksi-boxeo-posible-retiro",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T20:20:48.000Z",
-   "imagen": null,
-   "calor": 5.7
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:10:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -122,17 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:03:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 7.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Manchester United se adelanta con gol tempranero ante Sunderland",
-   "resumen": "Los Red Devils reciben al Sunderland en la Premier League.",
-   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879188/sunderland-manchester-united",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T19:52:29.000Z",
-   "imagen": null,
-   "calor": 5.5
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -142,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -152,8 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:38:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 10.9,
-   "medios": 2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -163,8 +121,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T19:35:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WDSIROVLMJCTXNCMEKRJ6ZXO5A.jpg?auth=0824975330b08a7b4179a46e48ac0b5caf6d8b13fafdd37ddcd77eb15634511e&smart=true&width=1920&height=1080",
-   "calor": 10.8,
-   "medios": 2
+   "calor": 14.3,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -173,8 +131,8 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/bilbao-ya-se-ve-en-la-copa-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-30T19:30:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5QZ3LZF3FNC3D32TGLCIDB6VM.jpg?auth=6a2090b9e15990d72ac45552e9d391fb991a8d4aa2f1b037f9c5ba1ed8fe840b",
-   "calor": 6.8
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -184,8 +142,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T19:29:54.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/E4NTAMNO2BADFCCGTMRQA3HP4Q.jpg?auth=39cb6e27532260125ca043e721c8a30a1d322e0619efd578a1312c2567150ee2&smart=true&width=2774&height=1560",
-   "calor": 10.8,
-   "medios": 2
+   "calor": 6.3
   },
   {
    "deporte": "baloncesto",
@@ -195,28 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:29:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 6.8
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Paro patronal de MLB pone al béisbol invernal en el centro de las miradas",
-   "resumen": "El béisbol invernal asume el protagonismo beisbolero tras un paro patronal que amenaza la temporada 2027 de Grandes Ligas.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17687956/paro-patronal-mlb-beisbol-invernal-centro-atencion",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T19:21:41.000Z",
-   "imagen": null,
-   "calor": 9.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Jugadores que buscan recuperar protagonismo en la Liga MX",
-   "resumen": "Kevin Mier, Luis Ángel Malagón, Canelo Angulo, Hueso Reyes y Djuka Durdevic enfrentan decisiones sobre su continuidad rumbo al Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17649145/liga-mx-suplentes-cambios-equipo-clausura-2027-mier-malagon-durdevic",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T19:02:22.000Z",
-   "imagen": null,
-   "calor": 5.1
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -226,7 +162,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:49:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/I47VFUM5YNEXLC4NLKNLXSGPOU.com?auth=4655182b21099be4cc3771c2a85c33baa07df0e4f380c18a4c8e91df4dd60307&smart=true&width=3797&height=2136",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -236,18 +172,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 16.4,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Atlas busca par de mediocampistas en el futbol argentino",
-   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
-   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T18:40:45.000Z",
-   "imagen": null,
-   "calor": 8.9,
+   "calor": 11.9,
    "medios": 2
   },
   {
@@ -258,8 +183,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:33:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
-   "calor": 10.3,
-   "medios": 2
+   "calor": 13.8,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -269,7 +194,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.3
+   "calor": 7.8
   },
   {
    "deporte": "futbol",
@@ -279,39 +204,58 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T18:14:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KT2P4KO5ZJOYVGJ5652UGNCHUE.jpg?auth=52d2ffc3dfa792a441050b0d153e78bad4ef774d51ec761f5220317f77dcdb5b",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
-   "deporte": "boxeo",
-   "titulo": "¿Cómo podemos evaluar el año de 'Canelo' Álvarez?",
-   "resumen": "El mexicano volvió a ser campeón de peso supermediano tras una larga espera, pero solo tuvo una pelea en el 2026.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17683486/canelo-alvarez-2026-como-evaluar-su-ano",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T18:06:35.000Z",
-   "imagen": null,
+   "deporte": "futbol",
+   "titulo": "Fútbol: El fútbol internacional está de luto",
+   "resumen": "El mundo del fútbol está conmocionado este miércoles por la muerte del portero Diógenes del Santos de Brasil en un accidente de lancha cerca de Rio de Janeiro , en el que también perdieron la vida su…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/30/futbol-el-futbol-internacional-esta-de-luto/3762453",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-30T16:41:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/30/futbol-el-futbol-internacional-esta-de-luto-e945a99f-focus-0.12-0.64-400-300.jpg",
+   "calor": 8.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Terror absoluto del PSG",
+   "resumen": "Los parisinos serán uno de los equipos más activos en el mercado invernal para cubrir las bajas de larga duración de Doué y Kvaratskhelia.",
+   "enlace": "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T16:35:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KCKWDGSU5VE7PDE3YSNGSMEH3Y.jpg?auth=042741401b41298b8cf8f70d9dae9b701a9ff38c460c1e811d60216689e5cf53",
+   "calor": 4.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Carreira: “Son partidos picantes, pido a la gente que tenga cabeza”",
+   "resumen": "El canterano del Celta lanza un mensaje de cordialidad para que no haya enfrentamientos entre las aficiones. Confía en la victoria de su equipo ante el eterno rival",
+   "enlace": "https://as.com/futbol/primera/carreira-son-partidos-picantes-pido-a-la-gente-que-tenga-cabeza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T16:00:58.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y7OLLFBTCRIPFKP557F3SR5Y3M.jpg?auth=1118622284c4c624f9f4090a97f352d85cc87a00ba1f91deb82828e1623acead",
    "calor": 4.6
   },
   {
    "deporte": "futbol",
-   "titulo": "Luto en el futbol mundial: murió Diógenes, arquero del Santos, tras accidente de lancha",
-   "resumen": "El futbolista de 25 años había sufrido un un accidente de lancha el martes en Búzios, Río de Janeiro.",
-   "enlace": "https://espndeportes.espn.com/futbol/brasil/nota/_/id/17686281/diogenes-murio-arquero-santos-lancha-rio-brasil",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T17:59:45.000Z",
-   "imagen": null,
-   "calor": 12.5,
-   "medios": 3
+   "titulo": "Haaland, el culebrón de 2027",
+   "resumen": "El nombre del delantero noruego aparece de nuevo en el radar del Barcelona, que no ha cerrado del todo el asunto del ‘9′.",
+   "enlace": "https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T15:57:46.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261208/1247432_222516_still.0000001.jpg",
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Real Madrid sigue a extremo de 15 años del Leganés, Dwyane Malonga",
-   "resumen": "Dwayne Malonga es un extremo muy potente, que destaca por su capacidad física y que este año está marcando la diferencia con el Cadete A del Leganés.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17687477/real-madrid-dwyane-malonga-interes-extremo-leganes",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T14:38:00.000Z",
-   "imagen": null,
-   "calor": 14.9,
-   "medios": 4
+   "titulo": "La impactante oferta que podría sacar a Simeone del Atlético de Madrid: se convertiría en el entrenador mejor pagado de la historia",
+   "resumen": "El contrato del Cholo con el club español vence en junio de 2027. El argentino lleva ocho títulos en la institución, pero la irregularidad de las últimas temporadas disparó algunos cuestionamientos",
+   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-impactante-oferta-que-podria-sacar-a-simeone-del-atletico-de-madrid-se-convertiria-en-el-entrenador-mejor-pagado-de-la-historia/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T14:40:45.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -321,8 +265,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 16.2,
-   "medios": 4
+   "calor": 11.8,
+   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -332,7 +276,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -342,7 +286,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 7.8,
+   "calor": 7.3,
    "medios": 2
   },
   {
@@ -353,7 +297,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -363,7 +307,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "boxeo",
@@ -373,7 +317,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -393,6 +337,16 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
+   "calor": 1.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baba brilla a pesar del descalabro",
+   "resumen": "Ni uno de los mejores días del español Baba Miller salva a los Clippers de una quema cruel en casa de los Pacers, que les remontaron 23 puntos en la segunda mitad.",
+   "enlace": "https://as.com/baloncesto/nba/baba-brilla-a-pesar-del-descalabro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T08:32:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
    "calor": 1.5
   },
   {
@@ -523,16 +477,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "MLB 2027: Una cifra que puede definir a cada equipo en la LN",
-   "resumen": "Tomamos una estadística de 2026 por equipo y analizamos cómo ésta podría determinar el éxito o el fracaso de la temporada 2027.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17685097/mlb-estadistica-2027-nacional-exito-fracaso-equipos-ln",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-29T17:34:03.000Z",
-   "imagen": null,
-   "calor": 0
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Paddy Pimblett: “¿Topuria? Mira lo enano que es para mi categoría\"",
    "resumen": "El luchador británico volvió a la carga contra el hispano-georgiano en el World Sport Summit: “Volverá al peso pluma cuando le meta la espinilla en la mandíbula”.",
@@ -550,7 +494,27 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": -0.5,
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Sindo Garay y el béisbol de dominicano",
+   "resumen": "\"Lleva en su alma la bayamesa, tristes recuerdos de tradiciones, cuando contempla sus verdes llanos, lágrimas vierte por sus pasiones. \" Sindo Garay “ En estos momentos en que Cuba está bajo el fuego…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/29/sindo-garay-y-el-beisbol-de-dominicano/3760803",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-29T05:00:00.000Z",
+   "imagen": null,
+   "calor": -4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Las Águilas desatan gran ofensiva y derrotan 10 vueltas por 6 al Licey",
+   "resumen": "Desde el primer episodio los cibaeños atacaron sin piedad el pitcheo de los Tigres para lograr su primer triunfo en el Round Robin",
+   "enlace": "https://listindiario.com/el-deporte/20261229/aguilan-desatan-gran-ofensiva-derrotan-10-vueltas-6-licey_935373.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-29T04:07:11.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b33319917bfb.jpeg",
+   "calor": 1.5,
    "medios": 2
   },
   {

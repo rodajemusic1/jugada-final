@@ -1,16 +1,76 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T19:04:58.816Z",
+ "actualizado": "2026-12-30T19:58:24.259Z",
  "noticias": [
   {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T19:56:32.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.5
+  },
+  {
    "deporte": "baloncesto",
-   "titulo": "Efes - Barcelona, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "",
+   "titulo": "La determinación del Leyma Coruña decanta el derbi gallego",
+   "resumen": "Alonzo Verge brilla de nuevo con luz propia, en una victoria marcada por el acierto exterior de los herculinos. El Breogán entra en crisis y encadena cinco derrotas seguidas.",
+   "enlace": "https://as.com/baloncesto/acb/la-determinacion-del-leyma-coruna-decanta-el-derbi-gallego-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T19:46:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Resumen del Efes - Barcelona: Euroliga de baloncesto 2026",
+   "resumen": "El Barça sigue su caída libre: 12 derrotas en los últimos 15 partidos. Sin ideas y con agujeros defensivos, volvió a mostrar su peor cara en Estambul.",
    "enlace": "https://as.com/baloncesto/euroliga/efes-barcelona-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-30T19:01:44.000Z",
+   "fecha": "2026-12-30T19:38:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 7.5
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Quién es quién en el accidente de lancha en Búzios en el que murió Diógenes, arquero del Santos: la lista de víctimas y los sobrevivientes",
+   "resumen": "El futbolista falleció junto a su hijo, su madre y la niñera del pequeño. Su esposa Maria Clara Coutinho se salvó de la muerte y presentó una denuncia contra el conductor de la embarcación",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/quien-es-quien-en-el-accidente-de-lancha-en-buzios-en-el-que-murio-diogenes-arquero-del-santos-la-lista-de-victimas-y-los-sobrevivientes/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T19:35:03.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WDSIROVLMJCTXNCMEKRJ6ZXO5A.jpg?auth=0824975330b08a7b4179a46e48ac0b5caf6d8b13fafdd37ddcd77eb15634511e&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Bilbao ya se ve en la Copa",
+   "resumen": "Los ‘hombres de negro’ siguen siendo una roca en casa y remontan tras una mala primera parte ante el Lleida.",
+   "enlace": "https://as.com/baloncesto/bilbao-ya-se-ve-en-la-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T19:30:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D5QZ3LZF3FNC3D32TGLCIDB6VM.jpg?auth=6a2090b9e15990d72ac45552e9d391fb991a8d4aa2f1b037f9c5ba1ed8fe840b",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brilló en Paraguay y está a un paso de reforzar a un equipo de la Liga Profesional: quién es el primer futbolista de Mali que jugará en Argentina",
+   "resumen": "Gimnasia y Esgrima La Plata tiene todo encaminado para concretar llegada de Dramané Diarrá, delantero de 23 años y 1.88 metros de altura",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/brillo-en-paraguay-y-esta-a-un-paso-de-reforzar-a-un-equipo-de-la-liga-profesional-quien-es-el-primer-futbolista-de-mali-que-jugara-en-argentina/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T19:29:54.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/E4NTAMNO2BADFCCGTMRQA3HP4Q.jpg?auth=39cb6e27532260125ca043e721c8a30a1d322e0619efd578a1312c2567150ee2&smart=true&width=2774&height=1560",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Sekulic se quema en el Bósforo",
+   "resumen": "En una actuación humillante para su afición, los azulgrana, con su entrenador al borde de la destitución, cierran el año arrastrándose contra el Efes de Laso: 101-75. Las próximas horas podrían traer…",
+   "enlace": "https://as.com/baloncesto/euroliga/sekulic-se-quema-en-el-bosforo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T19:29:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DZ43HZ5XRJCJFL5VTUJGNLGFTM.jpg?auth=e92fde6b03c66b056f4aa2072c0b1e308f672bfe850f62d1e4867dff55a8b957",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -20,7 +80,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:49:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/I47VFUM5YNEXLC4NLKNLXSGPOU.com?auth=4655182b21099be4cc3771c2a85c33baa07df0e4f380c18a4c8e91df4dd60307&smart=true&width=3797&height=2136",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "beisbol",
@@ -30,7 +90,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 13.3,
+   "calor": 12.9,
    "medios": 2
   },
   {
@@ -41,17 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T18:43:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254355_184144_still.0000001.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T18:33:58.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -61,7 +111,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:33:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "beisbol",
@@ -71,7 +121,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 9.2
+   "calor": 8.8
   },
   {
    "deporte": "futbol",
@@ -81,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T18:14:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KT2P4KO5ZJOYVGJ5652UGNCHUE.jpg?auth=52d2ffc3dfa792a441050b0d153e78bad4ef774d51ec761f5220317f77dcdb5b",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -91,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T16:35:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KCKWDGSU5VE7PDE3YSNGSMEH3Y.jpg?auth=042741401b41298b8cf8f70d9dae9b701a9ff38c460c1e811d60216689e5cf53",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -101,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T16:00:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y7OLLFBTCRIPFKP557F3SR5Y3M.jpg?auth=1118622284c4c624f9f4090a97f352d85cc87a00ba1f91deb82828e1623acead",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -111,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T15:57:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261208/1247432_222516_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -121,7 +171,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T14:40:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 9.3,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -132,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/25ML4MLGM5GM7HCKOYGVCQ32OE.jpeg?auth=e876706a93ca248bb7249cfd55f4eb4475109c4fe640033bfee85d26c5eee041",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -142,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:31:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ON45DNNWJZMPRBHT57NWIAKMPQ.jpg?auth=d569d2ddf1a7e7a3ffc8fe662e7ac7f89f0700b66750dba95669960a0fcd3ab0",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -152,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 13.2,
+   "calor": 12.7,
    "medios": 3
   },
   {
@@ -163,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:02:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYOLWELRNVLQNGTQMTNVYZLVM4.jpg?auth=e9a32821535765b7de2d044cfa90993038462f06b23bda2646cbc1e83022efda",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "boxeo",
@@ -173,7 +223,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -183,7 +233,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:32:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WF42WUIJ6VAUZNYMJ6GZ23I3FA.jpg?auth=c2c9b00db239eff543d9a33dddd64660f69f5d1227f18cf13652d98c23868420&smart=true&width=1920&height=1080",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -193,28 +243,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 8.7,
+   "calor": 8.3,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El revolucionario cambio que propuso una leyenda del fútbol: “Algunos partidos son realmente aburridos”",
-   "resumen": "El campeón del mundo con Italia Alessandro Del Piero planteó una importante modificación dentro del deporte",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/el-revolucionario-cambio-que-propuso-una-leyenda-del-futbol-algunos-partidos-son-realmente-aburridos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T12:19:55.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/V2ZKBUEAIFGHFIT3GBLPCKIP7A.JPG?auth=3184154ebbaba85b11404fa1f9507c57193036e263a8790baa508d9df43270a6&smart=true&width=8640&height=5760",
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Courtois está a años luz de todos”",
-   "resumen": "Luis Llopis, entrenador de porteros en cinco Champions, repasa su trayectoria en AS. “Mandaba vídeos a Thibaut y me contestaba a las 2:00″, recuerda. Ancelotti, Zidane, Lunin...",
-   "enlace": "https://as.com/futbol/primera/courtois-esta-a-anos-luz-de-todos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T12:08:45.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254057_191630_still.0000001.jpg",
-   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 3.7
+   "calor": 3.3
   },
   {
    "deporte": "boxeo",
@@ -244,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -254,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/06/nba-necesitamos-que-sea-mas-agresivo-kerr-sobre-yaxel-794fcab3-focus-min0.06-0.59-400-300.jpg",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -264,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -274,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
-   "calor": 2.2
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -284,7 +314,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -294,7 +324,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254193_102820_still.0000001.jpg",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -304,7 +334,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 9.6,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -401,36 +431,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom--aguilas-vencen-a-los-leones-en-el-quisqueya-bd39e597-focus-min0.02-0.28-400-300.jpg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Reyer pone freno al Tenerife",
-   "resumen": "El Reyer obtuvo el triunfo en su feudo frente a La laguna Tenerife, al que corta la racha europea, apretando las cosas en el grupo que ambos comparten.",
-   "enlace": "https://as.com/baloncesto/eurocup/el-reyer-pone-freno-al-tenerife-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T23:15:58.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDZ7HAC46ND3TH5JQPT2R2IIUY.jpg?auth=f9642707c1a11cc29b6c310ee341179a89ac2530d8a5303a079df50a02bf2510",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Notae salva los muebles en Manresa",
-   "resumen": "Kids&Us Manresa salvó uno de los partidos que debía ganar para mantener opciones en la fase de grupos de la EuroCup. El Balkan no ganó en el Congost.",
-   "enlace": "https://as.com/baloncesto/eurocup/notae-salva-los-muebles-en-manresa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T23:15:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4Y7TOCEKZVK4TPF2QEHDUSQGSQ.jpg?auth=91bb5f11a28d4595a0b942240a4ad4c570e78253ab32d26ebd5298eaa29a1aab",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Martínez: “El arbitraje ha sido malo, pero no es el motivo”",
-   "resumen": "Pedro Martínez se lamentó por encajar de nuevo 100 puntos: “Hoy ha sido un día duro, pero debemos poner en valor que no es lo normal”.",
-   "enlace": "https://as.com/baloncesto/el-arbitraje-ha-sido-malo-pero-no-es-el-motivo-de-la-derrota-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:59:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 1.5
   },
   {
    "deporte": "boxeo",

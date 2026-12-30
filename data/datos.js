@@ -1,7 +1,48 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T15:03:31.224Z",
+ "actualizado": "2026-12-30T16:26:21.592Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T16:19:05.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Efes - Barcelona, en directo: Euroliga de baloncesto 2026 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la jornada 20 de la Euroliga de baloncesto entre Anadolu Efes y Barcelona; hoy, a las 18:30, en As.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/efes-barcelona-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T16:07:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NH7IFAU6IVMDXL6YWW7ZPN7SCU.jpg?auth=1aba9655a7f45cddf1da33e931d222ffec0f96970796ec12087a387e6aa46f0c",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ha entendido el Real Madrid mejor que muchos: tremenda reflexión de Pitarch sobre su falta de minutos",
+   "resumen": "El centrocampista no se escondió en su presentación como nuevo refuerzo racinguista. Deben escucharlo.",
+   "enlace": "https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T15:58:03.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254306_153426_still.0000001.jpg",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Haaland, el culebrón de 2027",
+   "resumen": "El nombre del delantero noruego aparece de nuevo en el radar del Barcelona, que no ha cerrado del todo el asunto del ‘9′.",
+   "enlace": "https://as.com/futbol/primera/haaland-el-culebron-de-2027-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T15:57:46.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261208/1247432_222516_still.0000001.jpg",
+   "calor": 7.3
+  },
   {
    "deporte": "futbol",
    "titulo": "La impactante oferta que podría sacar a Simeone del Atlético de Madrid: se convertiría en el entrenador mejor pagado de la historia",
@@ -10,18 +51,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T14:40:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 11.3,
+   "calor": 10.6,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+   "titulo": "Pellegrini vigila al ‘nuevo Isco’",
+   "resumen": "El chileno piropea a Rica Fúnez, de 19 años, que lleva cuatro goles este año y anotó en el derbi de filiales. Fundamental también en la Youth League, espera estrenarse pronto con el Betis.",
+   "enlace": "https://as.com/futbol/primera/pellegrini-vigila-al-nuevo-isco-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-30T14:40:00.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
+   "fecha": "2026-12-30T14:35:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/25ML4MLGM5GM7HCKOYGVCQ32OE.jpeg?auth=e876706a93ca248bb7249cfd55f4eb4475109c4fe640033bfee85d26c5eee041",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Vargas y su posible salida: “En el fútbol nunca se sabe...”",
+   "resumen": "El suizo ha vuelto a brillar y es uno de los grandes activos del Sevilla para este próximo mercado de enero. Sobre la fe cristiana: “Siempre sentí que había algo superior”.",
+   "enlace": "https://as.com/futbol/primera/vargas-y-su-posible-salida-en-el-futbol-nunca-se-sabe-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T14:31:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ON45DNNWJZMPRBHT57NWIAKMPQ.jpg?auth=d569d2ddf1a7e7a3ffc8fe662e7ac7f89f0700b66750dba95669960a0fcd3ab0",
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -30,9 +81,19 @@ window.DATOS = {
    "enlace": "https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TQQSUKGF4NBT3PBCXWW6I5VACQ.jpg?auth=235cf367b121cfa6c7d6f830d80ce78796fa5ded8dba8232edc6d76282b54576",
-   "calor": 15.2,
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
+   "calor": 14.5,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Hancko vuelve, Hjulmand trota y Simeone tiene claro el once",
+   "resumen": "El eslovaco, tras dos días al margen del equipo, realizó parte del entrenamiento con el grupo y apura para estar en Vallecas. Lookman, Baena, Sorloth continúan fuera.",
+   "enlace": "https://as.com/futbol/primera/hancko-vuelve-hjulmand-trota-y-simeone-tiene-claro-el-once-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T14:02:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYOLWELRNVLQNGTQMTNVYZLVM4.jpg?auth=e9a32821535765b7de2d044cfa90993038462f06b23bda2646cbc1e83022efda",
+   "calor": 6.3
   },
   {
    "deporte": "boxeo",
@@ -42,7 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 6.8
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -52,7 +113,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:32:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WF42WUIJ6VAUZNYMJ6GZ23I3FA.jpg?auth=c2c9b00db239eff543d9a33dddd64660f69f5d1227f18cf13652d98c23868420&smart=true&width=1920&height=1080",
-   "calor": 6.7
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +123,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 10.7,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -73,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T12:19:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V2ZKBUEAIFGHFIT3GBLPCKIP7A.JPG?auth=3184154ebbaba85b11404fa1f9507c57193036e263a8790baa508d9df43270a6&smart=true&width=8640&height=5760",
-   "calor": 6.1
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -83,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:08:45.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254057_191630_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -93,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -103,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 5.7
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -113,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:58:55.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254219_115503_still.0000001.jpg",
-   "calor": 5.5
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -123,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:44:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJOT4NN3GNP67GYOODUYRD366E.jpg?auth=a828e9ecfbe45bf359b2ad5073365e806016260420f07465f573934306317938",
-   "calor": 5.3
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -133,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:39:23.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254277_135012_still.0000001.jpg",
-   "calor": 5.3
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -143,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:18:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G2IQKXE2QBCJRAMXKC55WA6JQM.jpeg?auth=2255c749f92df262c37c48ba1fc5cfdc394918b3bef21e7d25160ac529713a21",
-   "calor": 5.1
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -153,37 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:02:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NTZUNOEMJDABM3OK5TJVMQJOA.jpg?auth=d1d75f3d9f305a8dc14fc1823bcdeaff9dcb016009b7ec4375b54cce3ef56f02",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Es la obra de arte más impactante de Lamine Yamal en un entrenamiento: disfruten porque es muy top",
-   "resumen": "El astro blaugrana ha vuelto a los entrenamientos a pleno rendimiento y en la sesión a puertas abiertas regaló a los culés una jugada y un golazo al alcance unicamente de los elegidos. Fue mucho.",
-   "enlace": "https://as.com/futbol/videos/es-una-de-las-obras-de-arte-mas-impactantes-de-lamine-yamal-en-un-entrenamiento-disfruten-porque-es-muy-top-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T09:43:36.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254177_094144_still.0000001.jpg",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Si el Liverpool decide no renovarme...”",
-   "resumen": "Alexis Mac Allister, con contrato hasta junio de 2028, no cierra la puerta a una posible salida de Anfield si su actual club decir no renovarle, según reveló en ‘DSports’.",
-   "enlace": "https://as.com/futbol/internacional/si-el-liverpool-decide-no-renovarme-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T09:40:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCMSFJFRX5OSZJDBS2SZ34F2LY.jpg?auth=49a96445d475f6fba21aeb82ba6d15253999a14677f09b746170cb23ebaae4ef",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los sacrificados de Corona",
-   "resumen": "Aznou eleva a seis la lista de descartes del Málaga para enero, aunque su salida no liberaría una ficha del primer equipo. El club también pretende ceder a Carlos López.",
-   "enlace": "https://as.com/futbol/primera/los-sacrificados-de-corona-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T09:39:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXYDMG33VJCVDL3HOND4TR6IDU.jpg?auth=bff7d7d0c637408273e0a46a808b2cec0051807df05814becf286937569236c0",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "boxeo",
@@ -193,38 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Olise, sueldo de galáctico",
-   "resumen": "El Bayern está dispuesto a situar al francés casi a la misma altura que Kane y por encima de Musiala para blindar a su gran estrella. El Madrid, vigilante.",
-   "enlace": "https://as.com/futbol/internacional/olise-sueldo-de-galactico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T09:35:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261115/1237947_071428_still.0000001.jpg",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Chile desmiente oficialmente que negocie con Pellegrini",
-   "resumen": "La Federación del país andino, con una presidencia en funciones hasta enero, emitió un comunicado tras las informaciones aparecidas en la Prensa chilena",
-   "enlace": "https://as.com/futbol/chile-desmiente-oficialmente-que-negocie-con-pellegrini-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T09:17:54.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SUAZQMRNXVN3LN2KFZ3SY2CYUU.jpg?auth=b0ef8234faa6a4be198c679a6fd06c464c8c59722e710dd683eb51b58505c344",
-   "calor": 4.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Real Madrid, Barça... y Kike Salas",
-   "resumen": "El portal estadístico Whoscored incluye al defensa del Sevilla en un once ideal de 2026 donde solo figuran, además, jugadores del club de Chamartín o azulgranas.",
-   "enlace": "https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T09:16:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DVGZTDW6NO7XALMIMWWTR5WO4.jpg?auth=cfad27ab7a4fed8dd7bc85020fb1fd75c5449a2ac0a052b2217608f421c930b3",
-   "calor": 12.6,
-   "medios": 3
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +234,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/06/nba-necesitamos-que-sea-mas-agresivo-kerr-sobre-yaxel-794fcab3-focus-min0.06-0.59-400-300.jpg",
-   "calor": 4.3
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -244,7 +244,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 4.3
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -254,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
-   "calor": 4.2
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -264,8 +264,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 10.1,
-   "medios": 2
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -275,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254193_102820_still.0000001.jpg",
-   "calor": 3.7
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -285,7 +284,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 11.6,
+   "calor": 10.9,
    "medios": 3
   },
   {
@@ -296,7 +295,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:34:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4WFWTSI7JINXPTTBXT3HQIGCA.jpg?auth=d1cc30eca701fb756648a6103e8027793f35fb23accc957b406335d92b582e85",
-   "calor": 3.3
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -306,7 +305,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T05:00:00.000Z",
    "imagen": null,
-   "calor": 3
+   "calor": 2.3
   },
   {
    "deporte": "beisbol",
@@ -316,7 +315,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:27:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -412,17 +411,6 @@ window.DATOS = {
    "fecha": "2026-12-29T22:59:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
    "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen y resultado del Real Madrid - Dubai Basketball: Euroliga 2026/27",
-   "resumen": "Dos días después de su excelente triunfo en el Clásico, el Real Madrid mostró su peor cara ante el Dubái. Los triples de Llull y la segunda parte de Feliz, de lo poco salvable.",
-   "enlace": "https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:53:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPX3BJA4BNJ3PPM7NWRADJGBQY.jpg?auth=514faefe383ac6c14b5972d00304b024b2c0f77d53f545bae788161b84c23092",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "boxeo",
@@ -6826,41 +6814,41 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      29,
-      31.275862,
-      14.5172415,
-      12.689655,
-      4.5172415,
-      0.62068963,
-      0.20689656,
-      61.33800125122071,
-      0.2413793
+      30,
+      30.933332,
+      14.2,
+      12.633333,
+      4.4333334,
+      0.6,
+      0.2,
+      59.856998443603516,
+      0.23333333
      ],
      [
       "Walker Kessler",
       "Lakers",
-      31,
-      31.774193,
-      12.032258,
-      11.290322,
-      2,
-      0.9032258,
-      2.3548386,
-      66.5250015258789,
-      0.032258064
+      32,
+      31.84375,
+      12.0625,
+      11.375,
+      2.03125,
+      0.875,
+      2.375,
+      66.94200134277344,
+      0.03125
      ],
      [
-      "Isaiah Hartenstein",
-      "Thunder",
-      29,
-      27.413794,
-      8.551724,
-      11.034483,
-      3.5172415,
-      0.9655172,
-      0.55172414,
-      55.61199951171874,
-      0.20689656
+      "Donovan Clingan",
+      "Trail Blazers",
+      33,
+      27.181818,
+      11.363636,
+      10.969697,
+      1.939394,
+      0.6060606,
+      2.121212,
+      57.564998626708984,
+      0.72727275
      ],
      [
       "Rudy Gobert",
@@ -6891,67 +6879,67 @@ window.DATOS = {
      [
       "Josh Giddey",
       "Bulls",
-      29,
-      28.689655,
-      10.379311,
-      6.6551723,
-      8.862069,
-      0.4827586,
-      0.4827586,
-      41.37900161743164,
-      1.1034483
+      30,
+      28.733334,
+      10.533334,
+      6.8,
+      8.966666,
+      0.46666667,
+      0.5,
+      42,
+      1.1333333
      ],
      [
       "Davion Mitchell",
       "Heat",
-      31,
-      34.677418,
-      14.806452,
-      2.548387,
-      8.580646,
-      1.0645162,
-      0.4516129,
-      49.284000396728516,
-      1.9032258
+      32,
+      34.75,
+      14.6875,
+      2.59375,
+      8.59375,
+      1.0625,
+      0.4375,
+      49.29999923706055,
+      1.90625
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      28,
-      32.17857,
-      12.535714,
-      2.6785715,
-      7.535714,
-      0.89285713,
-      0.14285715,
-      37.930999755859375,
-      1.75
+      29,
+      32.206898,
+      12.448276,
+      2.586207,
+      7.586207,
+      0.8965517,
+      0.13793103,
+      38.29800033569336,
+      1.6896552
      ],
      [
       "Dyson Daniels",
       "Hawks",
-      31,
-      32.29032,
-      9.580646,
-      8.387096,
-      5.7419353,
-      2.903226,
-      0.32258064,
-      49.05699920654297,
-      0.38709676
+      32,
+      32.375,
+      9.84375,
+      8.59375,
+      5.78125,
+      2.96875,
+      0.34375,
+      49.82099914550781,
+      0.375
      ],
      [
       "Matisse Thybulle",
       "Lakers",
-      31,
-      23.580645,
-      6.516129,
-      2.387097,
-      1.032258,
-      2.3225806,
-      0.7741935,
-      43.902000427246094,
-      1.3870968
+      32,
+      23.59375,
+      6.3125,
+      2.375,
+      1.0625,
+      2.34375,
+      0.75,
+      43.11399841308594,
+      1.34375
      ],
      [
       "Kris Dunn",
@@ -6982,41 +6970,28 @@ window.DATOS = {
      [
       "VJ Edgecombe",
       "76ers",
-      31,
-      34.19355,
-      13.387096,
-      5.580645,
-      4.483871,
-      1.6774193,
-      0.4516129,
-      44.72200012207031,
-      1.6129032
-     ],
-     [
-      "Donovan Clingan",
-      "Trail Blazers",
       32,
-      27.125,
-      11.3125,
-      10.8125,
-      1.96875,
-      0.625,
-      2.125,
-      56.980998992919915,
-      0.75
+      34.0625,
+      13.46875,
+      5.53125,
+      4.46875,
+      1.71875,
+      0.5,
+      44.891998291015625,
+      1.625
      ],
      [
       "Aday Mara",
       "Thunder",
-      27,
-      24.407408,
-      11.814815,
-      7.703704,
-      2.1851852,
-      0.4074074,
-      1.7777778,
-      62.5,
-      0.074074075
+      28,
+      24.642857,
+      11.857142,
+      7.821429,
+      2.2142856,
+      0.39285713,
+      1.7857143,
+      62.60900115966797,
+      0.071428575
      ],
      [
       "Alex Sarr",
@@ -7032,6 +7007,19 @@ window.DATOS = {
       1.40625
      ],
      [
+      "Daniel Gafford",
+      "Mavericks",
+      31,
+      25.096775,
+      10.32258,
+      6.322581,
+      2.096774,
+      0.9354839,
+      1.451613,
+      67.18800354003906,
+      0.32258064
+     ],
+     [
       "Joan Beringer",
       "Timberwolves",
       25,
@@ -7043,19 +7031,6 @@ window.DATOS = {
       1.44,
       63.15800094604492,
       0
-     ],
-     [
-      "Daniel Gafford",
-      "Mavericks",
-      30,
-      24.866667,
-      10.533334,
-      6.4,
-      2.1,
-      0.96666664,
-      1.4333333,
-      68.4489974975586,
-      0.33333334
      ],
      [
       "Stephen Curry",
@@ -7086,15 +7061,15 @@ window.DATOS = {
      [
       "Klay Thompson",
       "Heat",
-      31,
-      24.516129,
-      13.903226,
-      1.967742,
-      2.064516,
-      0.516129,
-      0.7419355,
-      41.26100158691406,
-      3.451613
+      32,
+      24.5625,
+      13.875,
+      1.9375,
+      2.03125,
+      0.5,
+      0.8125,
+      41.340999603271484,
+      3.46875
      ],
      [
       "Duncan Robinson",
@@ -7108,19 +7083,6 @@ window.DATOS = {
       0.16,
       42.70100021362305,
       3.36
-     ],
-     [
-      "Tristan da Silva",
-      "Magic",
-      29,
-      30.48276,
-      14.137931,
-      3.689655,
-      1.5862069,
-      0.5862069,
-      0.1724138,
-      46.54100036621094,
-      3.275862
      ]
     ]
    },
@@ -7797,7 +7759,7 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      12.689655
+      12.633333
      ],
      [
       "Victor Wembanyama",
@@ -7817,14 +7779,14 @@ window.DATOS = {
       9.060606
      ],
      [
+      "Josh Giddey",
+      "Bulls",
+      8.966666
+     ],
+     [
       "Nikola Jokic",
       "Nuggets",
       8.935484
-     ],
-     [
-      "Josh Giddey",
-      "Bulls",
-      8.862069
      ]
     ]
    },
@@ -7836,12 +7798,12 @@ window.DATOS = {
      [
       "Dyson Daniels",
       "Hawks",
-      2.903226
+      2.96875
      ],
      [
       "Matisse Thybulle",
       "Lakers",
-      2.3225806
+      2.34375
      ],
      [
       "Cooper Flagg",
@@ -7863,12 +7825,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.3548386
+      2.375
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2.125
+      2.121212
      ]
     ]
    },

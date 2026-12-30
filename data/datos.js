@@ -1,16 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T13:10:52.473Z",
+ "actualizado": "2026-12-30T14:12:00.819Z",
  "noticias": [
+  {
+   "deporte": "boxeo",
+   "titulo": "El rotundo cambio físico del Monstruo Naoya Inoue para subir de categoría por quinta vez en su carrera y hacer historia en el boxeo: “Fortaleceré mi cuerpo”",
+   "resumen": "El púgil japonés se enfrenta a un nuevo desafío al buscar un nuevo título en la división pluma. Enfrentará a Bruce Carrington el próximo 9 de marzo",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/el-rotundo-cambio-fisico-del-monstruo-naoya-inoue-para-subir-de-categoria-por-quinta-vez-en-su-carrera-y-hacer-historia-en-el-boxeo-fortalecere-mi-cuerpo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T13:35:27.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
    "fuente": "AS",
-   "fecha": "2026-12-30T13:00:01.000Z",
+   "fecha": "2026-12-30T13:35:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Conmoción en el mundo del fútbol por la muerte del arquero de Santos Diógenes Vinicius: el mensaje de Neymar",
+   "resumen": "El Piexe decretó tres días de luto oficial y puso sus instalaciones a disposición de los familiares del arquero",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/conmocion-en-el-mundo-del-futbol-por-la-muerte-del-arquero-de-santos-diogenes-vinicius-el-mensaje-de-neymar/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T13:32:17.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WF42WUIJ6VAUZNYMJ6GZ23I3FA.jpg?auth=c2c9b00db239eff543d9a33dddd64660f69f5d1227f18cf13652d98c23868420&smart=true&width=1920&height=1080",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Triple-doble de LeBron en la víspera de sus 42 y Doncic regresa con 40 tras baja navideña",
+   "resumen": "LeBron solo tardó 22 minutos y 30 segundos en lograr un triple-doble de 16 puntos, 10 rebotes y 11 asistencias, además de tres robos.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261230/triple-doble-lebron-vispera-42-doncic-regresa-40-baja-navidena_935521.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-30T13:29:10.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
+   "calor": 11.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -20,7 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T12:19:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V2ZKBUEAIFGHFIT3GBLPCKIP7A.JPG?auth=3184154ebbaba85b11404fa1f9507c57193036e263a8790baa508d9df43270a6&smart=true&width=8640&height=5760",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:08:45.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254057_191630_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KLWLBPCPMZEYPJHM6UCNSXH6CM.jpg?auth=c8f1e005998073fd19b924a85834c50dd03e21c181b5ee51844a61071517d667",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -60,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:58:55.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254219_115503_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -70,17 +101,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:44:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJOT4NN3GNP67GYOODUYRD366E.jpg?auth=a828e9ecfbe45bf359b2ad5073365e806016260420f07465f573934306317938",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
    "titulo": "Robbie Keane: “Bellingham ya es una superestrella”",
-   "resumen": "El exfutolista y entrenador irlandés ha compartido charla con AS en Dubái dentro del World Sports Summit.",
+   "resumen": "El exfutbolista y entrenador irlandés ha compartido charla con AS en Dubái dentro del World Sports Summit.",
    "enlace": "https://as.com/futbol/internacional/robbie-keane-bellingham-ya-es-una-superestrella-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-30T10:39:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QYZY5MAMC5MKPNXFXNW4RCCMSY.jpg?auth=16af6b6394b626e121679aaf4b67ca10e20e94130e427592737051841c0a31ca",
-   "calor": 6.2
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254277_135012_still.0000001.jpg",
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -90,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:18:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G2IQKXE2QBCJRAMXKC55WA6JQM.jpeg?auth=2255c749f92df262c37c48ba1fc5cfdc394918b3bef21e7d25160ac529713a21",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -100,17 +131,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:02:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3NTZUNOEMJDABM3OK5TJVMQJOA.jpg?auth=d1d75f3d9f305a8dc14fc1823bcdeaff9dcb016009b7ec4375b54cce3ef56f02",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Es una de las obras de arte más impactantes de Lamine Yamal en un entrenamiento: disfruten porque es muy top",
+   "titulo": "Es la obra de arte más impactante de Lamine Yamal en un entrenamiento: disfruten porque es muy top",
    "resumen": "El astro blaugrana ha vuelto a los entrenamientos a pleno rendimiento y en la sesión a puertas abiertas regaló a los culés una jugada y un golazo al alcance unicamente de los elegidos. Fue mucho.",
    "enlace": "https://as.com/futbol/videos/es-una-de-las-obras-de-arte-mas-impactantes-de-lamine-yamal-en-un-entrenamiento-disfruten-porque-es-muy-top-f202612-v/",
    "fuente": "AS",
    "fecha": "2026-12-30T09:43:36.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254177_094144_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -120,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:40:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OCMSFJFRX5OSZJDBS2SZ34F2LY.jpg?auth=49a96445d475f6fba21aeb82ba6d15253999a14677f09b746170cb23ebaae4ef",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -130,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KXYDMG33VJCVDL3HOND4TR6IDU.jpg?auth=bff7d7d0c637408273e0a46a808b2cec0051807df05814becf286937569236c0",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "boxeo",
@@ -140,7 +171,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -150,7 +181,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:35:32.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261115/1237947_071428_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -160,7 +191,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:17:54.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SUAZQMRNXVN3LN2KFZ3SY2CYUU.jpg?auth=b0ef8234faa6a4be198c679a6fd06c464c8c59722e710dd683eb51b58505c344",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -170,17 +201,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:17:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUS7DD25M5ALNAFJDUBDSWBJ4E.jpg?auth=513c5b3929bd6fb063e8827e9c05b4f6ed9096a8143fca117f9e154e324b192e",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La historia desconocida detrás del presagio de Messi sobre el Mundial que ganó: “Mi hijo se escapó del cochecito en plena entrevista”",
-   "resumen": "En los últimos días, se hizo viral un video de una nota de 2011, en el que la Pulga anticipaba que iba a ganar una Copa del Mundo: “Algo me dice que lo voy a conseguir”. Detrás, aparece un niño…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/la-historia-desconocida-detras-del-presagio-de-messi-sobre-el-mundial-que-gano-mi-hijo-se-escapo-del-cochecito-en-plena-entrevista/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T09:16:46.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/I24NCWU5YBDP7IEWDURR2UHUFY.png?auth=eecab883df565445627d814b49e59228512837a2400698bc63184f93caaf60b5&smart=true&width=2752&height=1536",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -190,7 +211,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:16:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DVGZTDW6NO7XALMIMWWTR5WO4.jpg?auth=cfad27ab7a4fed8dd7bc85020fb1fd75c5449a2ac0a052b2217608f421c930b3",
-   "calor": 13.5,
+   "calor": 13,
    "medios": 3
   },
   {
@@ -201,7 +222,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/06/nba-necesitamos-que-sea-mas-agresivo-kerr-sobre-yaxel-794fcab3-focus-min0.06-0.59-400-300.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -211,7 +232,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -221,7 +242,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -231,7 +252,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -242,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254193_102820_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -252,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 12.6,
+   "calor": 12.1,
    "medios": 3
   },
   {
@@ -263,7 +284,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:34:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4WFWTSI7JINXPTTBXT3HQIGCA.jpg?auth=d1cc30eca701fb756648a6103e8027793f35fb23accc957b406335d92b582e85",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -273,7 +294,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T05:00:00.000Z",
    "imagen": null,
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "beisbol",
@@ -283,7 +304,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:27:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 8.6,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -294,7 +315,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:09:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34758859b1c.r_d.620-370-0.jpeg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -305,7 +326,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T02:26:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346b94e4d61.r_d.491-522-0.jpeg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -413,17 +434,6 @@ window.DATOS = {
    "calor": 3.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Traspaso bomba en la NBA: la nueva estrella que sumó Golden State Warriors para acompañar a Curry y la histórica figura que se marchó",
-   "resumen": "La franquicia de San Francisco obtuvo al pivote Anthony Davis para potenciar a un plantel que buscará pelear por el campeonato",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/traspaso-bomba-en-la-nba-la-nueva-estrella-que-sumo-golden-state-warriors-para-acompanar-a-curry-y-la-historica-figura-que-se-marcho/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T21:05:40.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/QHA5WN4F7FCANGSUXKKVAFQPI4.JPG?auth=5ca8ef4de22094098a9d560697940d90f44419d8877677dd150cb257a9b47259&smart=true&width=5588&height=3143",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Expulsan a Lázaro Alonso por publicar \"Viva Cuba libre\"",
    "resumen": "El jugador cubano Lázaro Alonso fue expulsado de la liga nicaragüense de béisbol tras publicar en sus redes sociales \" Viva Cuba libre \", según un comunicado que se reseña este martes. Alonso , que…",
@@ -473,7 +483,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T07:26:42.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -6815,41 +6825,41 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      29,
-      31.275862,
-      14.5172415,
-      12.689655,
-      4.5172415,
-      0.62068963,
-      0.20689656,
-      61.33800125122071,
-      0.2413793
+      30,
+      30.933332,
+      14.2,
+      12.633333,
+      4.4333334,
+      0.6,
+      0.2,
+      59.856998443603516,
+      0.23333333
      ],
      [
       "Walker Kessler",
       "Lakers",
-      31,
-      31.774193,
-      12.032258,
-      11.290322,
-      2,
-      0.9032258,
-      2.3548386,
-      66.5250015258789,
-      0.032258064
+      32,
+      31.84375,
+      12.0625,
+      11.375,
+      2.03125,
+      0.875,
+      2.375,
+      66.94200134277344,
+      0.03125
      ],
      [
-      "Isaiah Hartenstein",
-      "Thunder",
-      29,
-      27.413794,
-      8.551724,
-      11.034483,
-      3.5172415,
-      0.9655172,
-      0.55172414,
-      55.61199951171874,
-      0.20689656
+      "Donovan Clingan",
+      "Trail Blazers",
+      33,
+      27.181818,
+      11.363636,
+      10.969697,
+      1.939394,
+      0.6060606,
+      2.121212,
+      57.564998626708984,
+      0.72727275
      ],
      [
       "Rudy Gobert",
@@ -6880,41 +6890,41 @@ window.DATOS = {
      [
       "Josh Giddey",
       "Bulls",
-      29,
-      28.689655,
-      10.379311,
-      6.6551723,
-      8.862069,
-      0.4827586,
-      0.4827586,
-      41.37900161743164,
-      1.1034483
+      30,
+      28.733334,
+      10.533334,
+      6.8,
+      8.966666,
+      0.46666667,
+      0.5,
+      42,
+      1.1333333
      ],
      [
       "Davion Mitchell",
       "Heat",
-      31,
-      34.677418,
-      14.806452,
-      2.548387,
-      8.580646,
-      1.0645162,
-      0.4516129,
-      49.284000396728516,
-      1.9032258
+      32,
+      34.75,
+      14.6875,
+      2.59375,
+      8.59375,
+      1.0625,
+      0.4375,
+      49.29999923706055,
+      1.90625
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      28,
-      32.17857,
-      12.535714,
-      2.6785715,
-      7.535714,
-      0.89285713,
-      0.14285715,
-      37.930999755859375,
-      1.75
+      29,
+      32.206898,
+      12.448276,
+      2.586207,
+      7.586207,
+      0.8965517,
+      0.13793103,
+      38.29800033569336,
+      1.6896552
      ],
      [
       "Dyson Daniels",
@@ -6932,15 +6942,15 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      31,
-      23.580645,
-      6.516129,
-      2.387097,
-      1.032258,
-      2.3225806,
-      0.7741935,
-      43.902000427246094,
-      1.3870968
+      32,
+      23.59375,
+      6.3125,
+      2.375,
+      1.0625,
+      2.34375,
+      0.75,
+      43.11399841308594,
+      1.34375
      ],
      [
       "Kris Dunn",
@@ -6982,19 +6992,6 @@ window.DATOS = {
       1.6129032
      ],
      [
-      "Donovan Clingan",
-      "Trail Blazers",
-      32,
-      27.125,
-      11.3125,
-      10.8125,
-      1.96875,
-      0.625,
-      2.125,
-      56.980998992919915,
-      0.75
-     ],
-     [
       "Aday Mara",
       "Thunder",
       27,
@@ -7021,6 +7018,19 @@ window.DATOS = {
       1.40625
      ],
      [
+      "Daniel Gafford",
+      "Mavericks",
+      31,
+      25.096775,
+      10.32258,
+      6.322581,
+      2.096774,
+      0.9354839,
+      1.451613,
+      67.18800354003906,
+      0.32258064
+     ],
+     [
       "Joan Beringer",
       "Timberwolves",
       25,
@@ -7032,19 +7042,6 @@ window.DATOS = {
       1.44,
       63.15800094604492,
       0
-     ],
-     [
-      "Daniel Gafford",
-      "Mavericks",
-      30,
-      24.866667,
-      10.533334,
-      6.4,
-      2.1,
-      0.96666664,
-      1.4333333,
-      68.4489974975586,
-      0.33333334
      ],
      [
       "Stephen Curry",
@@ -7075,15 +7072,15 @@ window.DATOS = {
      [
       "Klay Thompson",
       "Heat",
-      31,
-      24.516129,
-      13.903226,
-      1.967742,
-      2.064516,
-      0.516129,
-      0.7419355,
-      41.26100158691406,
-      3.451613
+      32,
+      24.5625,
+      13.875,
+      1.9375,
+      2.03125,
+      0.5,
+      0.8125,
+      41.340999603271484,
+      3.46875
      ],
      [
       "Duncan Robinson",
@@ -7786,7 +7783,7 @@ window.DATOS = {
      [
       "Domantas Sabonis",
       "Kings",
-      12.689655
+      12.633333
      ],
      [
       "Victor Wembanyama",
@@ -7806,14 +7803,14 @@ window.DATOS = {
       9.060606
      ],
      [
+      "Josh Giddey",
+      "Bulls",
+      8.966666
+     ],
+     [
       "Nikola Jokic",
       "Nuggets",
       8.935484
-     ],
-     [
-      "Josh Giddey",
-      "Bulls",
-      8.862069
      ]
     ]
    },
@@ -7830,7 +7827,7 @@ window.DATOS = {
      [
       "Matisse Thybulle",
       "Lakers",
-      2.3225806
+      2.34375
      ],
      [
       "Cooper Flagg",
@@ -7852,12 +7849,12 @@ window.DATOS = {
      [
       "Walker Kessler",
       "Lakers",
-      2.3548386
+      2.375
      ],
      [
       "Donovan Clingan",
       "Trail Blazers",
-      2.125
+      2.121212
      ]
     ]
    },

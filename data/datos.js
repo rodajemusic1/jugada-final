@@ -1,16 +1,127 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T09:00:43.852Z",
+ "actualizado": "2026-12-30T09:58:46.620Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "El secreto mejor guardado de Neymar sale a la luz y ha revolucionado Brasil, las redes y a medio mundo: impensable",
-   "resumen": "El exfutbolista y presentador brasileño, Neto, ha causado furor al admitir en una entrevista en YouTube una confesión que Neymar le hizo sobre su futuro, su carrera y un objetivo que hasta ahora era…",
-   "enlace": "https://as.com/futbol/videos/el-secreto-mejor-guardado-de-neymar-sale-a-la-luz-y-ha-revolucionado-brasil-las-redes-y-a-medio-mundo-impensable-f202612-v/",
+   "titulo": "Es una de las obras de arte más impactantes de Lamine Yamal en un entrenamiento: disfruten porque es muy top",
+   "resumen": "El astro blaugrana ha vuelto a los entrenamientos a pleno rendimiento y en la sesión a puertas abiertas regaló a los culés una jugada y un golazo al alcance unicamente de los elegidos. Fue mucho.",
+   "enlace": "https://as.com/futbol/videos/es-una-de-las-obras-de-arte-mas-impactantes-de-lamine-yamal-en-un-entrenamiento-disfruten-porque-es-muy-top-f202612-v/",
    "fuente": "AS",
-   "fecha": "2026-12-30T08:37:45.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254160_083306_still.0000001.jpg",
+   "fecha": "2026-12-30T09:43:36.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254177_094144_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T09:42:38.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "Tsarukyan se olvida de Topuria: “Si no lucho con Gaethje, sería bueno hacerlo con Lopes”",
+   "resumen": "El luchador armenio dejó fuera al hispano-georgiano de una posible pelea por el título del peso ligero y también negó un cercano combate con Usman Nurmagomedov.",
+   "enlace": "https://as.com/masdeporte/polideportivo/tsarukyan-se-olvida-de-topuria-si-no-lucho-con-gaethje-seria-bueno-hacerlo-con-lopes-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T09:39:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
    "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Olise, sueldo de galáctico",
+   "resumen": "El Bayern está dispuesto a situar al francés casi a la misma altura que Kane y por encima de Musiala para blindar a su gran estrella. El Madrid, vigilante.",
+   "enlace": "https://as.com/futbol/internacional/olise-sueldo-de-galactico-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T09:35:32.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261115/1237947_071428_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Chile desmiente oficialmente que negocie con Pellegrini",
+   "resumen": "La Federación del país andino, con una presidencia en funciones hasta enero, emitió un comunicado tras las informaciones aparecidas en la Prensa chilena",
+   "enlace": "https://as.com/futbol/chile-desmiente-oficialmente-que-negocie-con-pellegrini-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T09:17:54.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SUAZQMRNXVN3LN2KFZ3SY2CYUU.jpg?auth=b0ef8234faa6a4be198c679a6fd06c464c8c59722e710dd683eb51b58505c344",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick lo vuelve a hacer: recupera al mejor Koundé",
+   "resumen": "Con el francés, el entrenador del Barcelona ha vuelto a demostrar su capacidad para recuperar el mejor rendimiento de sus futbolistas.",
+   "enlace": "https://as.com/futbol/primera/flick-lo-vuelve-a-hacer-recupera-al-mejor-kounde-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T09:17:49.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZUS7DD25M5ALNAFJDUBDSWBJ4E.jpg?auth=513c5b3929bd6fb063e8827e9c05b4f6ed9096a8143fca117f9e154e324b192e",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La historia desconocida detrás del presagio de Messi sobre el Mundial que ganó: “Mi hijo se escapó del cochecito en plena entrevista”",
+   "resumen": "En los últimos días, se hizo viral un video de una nota de 2011, en el que la Pulga anticipaba que iba a ganar una Copa del Mundo: “Algo me dice que lo voy a conseguir”. Detrás, aparece un niño…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/la-historia-desconocida-detras-del-presagio-de-messi-sobre-el-mundial-que-gano-mi-hijo-se-escapo-del-cochecito-en-plena-entrevista/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T09:16:46.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/I24NCWU5YBDP7IEWDURR2UHUFY.png?auth=eecab883df565445627d814b49e59228512837a2400698bc63184f93caaf60b5&smart=true&width=2752&height=1536",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid, Barça... y Kike Salas",
+   "resumen": "El portal estadístico Whoscored incluye al defensa del Sevilla en un once ideal de 2026 donde solo figuran, además, jugadores del club de Chamartín o azulgranas.",
+   "enlace": "https://as.com/futbol/primera/real-madrid-barca-y-kike-salas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T09:16:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5DVGZTDW6NO7XALMIMWWTR5WO4.jpg?auth=cfad27ab7a4fed8dd7bc85020fb1fd75c5449a2ac0a052b2217608f421c930b3",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Zakharyan sigue sin hueco en la Real Sociedad",
+   "resumen": "En su cuarta temporada como txuri-urdin, el jugador ruso apenas acumula 167 minutos en la Liga y sigue sin justificar los 12 millones que costó su llegada.",
+   "enlace": "https://as.com/futbol/primera/zakharyan-sigue-sin-hueco-en-la-real-sociedad-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T09:15:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WLQWEYML45J2DOD6S7X5GZ7JEU.jpg?auth=d08ea612b3560628e73d0e19561ae2df20127cb7f4def693e65be6b5e5227b30",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Oklahoma abusa del peor equipo",
+   "resumen": "Victoria sencilla de los Thunder contra los Bucks, el peor equipo del torneo, gracias al impacto positivo de Mara como suplente y Shai de líder con 40 de anotación.",
+   "enlace": "https://as.com/baloncesto/nba/oklahoma-abusa-del-peor-equipo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T08:35:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
+   "calor": 6.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Baba brilla a pesar del descalabro",
+   "resumen": "Ni uno de los mejores días del español Baba Miller salva a los Clippers de una quema cruel en casa de los Pacers, que les remontaron 23 puntos en la segunda mitad.",
+   "enlace": "https://as.com/baloncesto/nba/baba-brilla-a-pesar-del-descalabro-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T08:32:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lukaku, a un paso del Celta",
+   "resumen": "El equipo vigués y el internacional belga ya han llegado a un acuerdo, ahora solo falta que se desvincule del Fenerbahçe. Podría debutar en el derbi",
+   "enlace": "https://as.com/futbol/primera/lukaku-a-un-paso-del-celta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T08:28:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/J2LYLSF5ANLOFF2OKNNDJ6AWCA.jpg?auth=f20b40e5764d5452cfbfadea53120300fbda5052473c19f8d264b077d2b79c58",
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ODJFTSH5G5MJDJH4QCI27U5RWQ.jpg?auth=ded9d924a2eb2c1da8239630f3ede411282db7db3502cfba3f914beefb276eb6",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -30,8 +141,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 14.7,
+   "calor": 14.2,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bellingham, seis años más",
+   "resumen": "Como adelantó AS, todo está acordado entre ambas partes y se anunciará a inicios de enero. El club quiere situarlo en la órbita de los mejores. Su liderazgo empuja al vestuario en las dificultades.",
+   "enlace": "https://as.com/futbol/bellingham-seis-anos-mas-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T06:58:34.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261214/1249455_165858_still.0000001.jpg",
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +162,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:34:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4WFWTSI7JINXPTTBXT3HQIGCA.jpg?auth=d1cc30eca701fb756648a6103e8027793f35fb23accc957b406335d92b582e85",
-   "calor": 6.3
+   "calor": 5.8
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "El histórico jonrón 50 de Ricardo Carty en Lidom",
+   "resumen": "\"Si la vida no te sonríe, hazle cosquillas.\" Anónimo “ La serie semifinal está mostrando las profundas debilidades de los equipos y, aunque quieran bailar hombro con hombro, se observa un desnivel en…",
+   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/30/el-historico-jonron-50-de-ricardo-carty-en-lidom/3761583",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-30T05:00:00.000Z",
+   "imagen": null,
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -51,7 +182,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T03:43:36.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3D2RXCIUHNGBHBHYVQNM2MCDUU.png?auth=402a05a573a1fa9f028f69db3618968c5ba93a121af3c2a155af6f1df5af516c&smart=true&width=2752&height=1536",
-   "calor": 8.9,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -62,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:27:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -73,7 +204,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:09:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34758859b1c.r_d.620-370-0.jpeg",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -84,7 +215,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T02:26:19.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346b94e4d61.r_d.491-522-0.jpeg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -94,7 +225,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T02:11:18.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WPPSK5WNMZGNDKHRL53CLEQ37Q.png?auth=a3376ad1a148276bae05de538cc49b766bba54ee2731d581d22843630d2e084b&smart=true&width=1920&height=1080",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -104,7 +235,27 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T01:49:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GMITQWAQYRFBVNRU3R6NBFMCNA.png?auth=655361793ab00a310763627710942ca0488a0de959ba31db530d7d796cedf699&smart=true&width=2752&height=1536",
-   "calor": 3.9
+   "calor": 3.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gerard Martín trae de vuelta el perfil bajo",
+   "resumen": "La progresión del defensa del Barcelona es el triunfo de la normalidad dentro y fuera del campo. La renovación y la Selección, temas pendientes.",
+   "enlace": "https://as.com/futbol/primera/gerard-martin-trae-de-vuelta-el-perfil-bajo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T00:43:15.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2DY7ENCWBVFKHEKA54IDMHDU6M.jpg?auth=431aec8e8a1afa4520e6e4b879903268b9f18cc5585db3ebc60d1e76a8ce5c58",
+   "calor": 2.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La palanca de Pace se llama ‘match-day’",
+   "resumen": "A pesar de sus 9,2 millones de pérdidas, al no haber cerrado grandes traspasos, la cifra de negocio del Espanyol aumenta en 9,86 millones gracias a la televisión y a los aficionados.",
+   "enlace": "https://as.com/futbol/primera/la-palanca-de-pace-se-llama-match-day-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T00:41:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMRATORDKRHQDN4VOOU5AOBGZE.jpg?auth=9d11619020c7df9b00c4a35b181398213932dcc0e0a55758e0b191ea5d81ace0",
+   "calor": 2.9
   },
   {
    "deporte": "beisbol",
@@ -114,7 +265,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T00:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/las-calles-de-rd-cementerio-de-peloteros-a-todos-niveles-7bf14886-focus-min0.04-0.62-400-300.jpg",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "beisbol",
@@ -124,7 +275,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T23:38:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/estrellas-disparan-14-hits-en-el-triunfo-sobre-licey-8-2-649dc43d-focus-min0.04-0.58-400-300.jpg",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -135,29 +286,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T23:37:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b3433211f327.jpeg",
-   "calor": 8.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las mejores fotografías deportivas del 2026",
-   "resumen": "De las grandes victorias a las escenas más insólitas, las imágenes que marcaron un año lleno de emociones deportivas.",
-   "enlace": "https://as.com/masdeporte/fotorrelato/las-mejores-fotografias-deportivas-del-2026-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T23:34:34.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BG4KLP4UPJBZFDMRT2AZC3OHNU.jpg?auth=ea08523c7f7b90bbbf683cc58551e85ff4949b54c2d90586467d95464a5315be",
-   "calor": 6.8,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La asistencia del Diablito Echeverri y el gol de Gianluca Prestianni en la victoria del Benfica en el clásico frente al Sporting Lisboa",
-   "resumen": "El ex River habilitó al surgido de Vélez, quien también aportó un pase-gol sobre el final",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-asistencia-del-diablito-echeverri-y-el-gol-de-gianluca-prestianni-en-la-victoria-del-benfica-en-el-clasico-frente-al-sporting-lisboa/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T23:27:37.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/NZKN34Z6EBH63BVOS4ZRPOU2HY.jpg?auth=1f5fd326b421e97c661ab20a8f16a15827c16392f9f9af9d90c534af1bb7c489&smart=true&width=1387&height=780",
-   "calor": 6.7,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -168,7 +297,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T23:25:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom--aguilas-vencen-a-los-leones-en-el-quisqueya-bd39e597-focus-min0.02-0.28-400-300.jpg",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -179,7 +308,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T23:15:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GDZ7HAC46ND3TH5JQPT2R2IIUY.jpg?auth=f9642707c1a11cc29b6c310ee341179a89ac2530d8a5303a079df50a02bf2510",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -189,7 +318,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T23:15:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4Y7TOCEKZVK4TPF2QEHDUSQGSQ.jpg?auth=91bb5f11a28d4595a0b942240a4ad4c570e78253ab32d26ebd5298eaa29a1aab",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -199,17 +328,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:59:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/AMZLGG2TFZG5LB5P4QQA47KRBE.JPG?auth=fa613fb334a7c204d98d41b012cf61b1cba112ed34441b2846735a9df84e4d6a",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Inicia la nueva aventura de Ronaldo y Roberto Carlos",
-   "resumen": "Los dos exfutbolistas son parte de los accionistas que se han hecho cargo del Inter de Limeira, un equipo que ha celebrado dos ascensos de manera consecutiva.",
-   "enlace": "https://as.com/futbol/internacional/inicia-la-nueva-aventura-de-ronaldo-y-roberto-carlos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:59:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GMIWB5BYJ5AP3DQVZBDSVMTA6I.JPG?auth=7759e688431bed23e2e9b549068903a8bbd1cdeac917e20e5d6cc76154fd88c4",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -219,39 +338,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:53:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CPX3BJA4BNJ3PPM7NWRADJGBQY.jpg?auth=514faefe383ac6c14b5972d00304b024b2c0f77d53f545bae788161b84c23092",
-   "calor": 10.4,
+   "calor": 10,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Prestianni reina en Lisboa",
-   "resumen": "El argentino marcó el gol de la remontada para que el Benfica venciese el derbi ante el Sporting. También asistió para la sentencia. Los de Silva siguen a tres puntos del Oporto.",
-   "enlace": "https://as.com/futbol/internacional/prestianni-reina-en-lisboa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:45:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XWVIQTVBVZBCBOM6DUPZTE6G2M.jpg?auth=1bc60caeae908b28134baad726e2543ab9434b6fbc846b385ed1bda56bfbd57d",
-   "calor": 6.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Trent fue la llave de Thiago",
-   "resumen": "A Mourinho le “convence” como centrocampista. Esto es lo que le llevó a dar su brazo a torcer y dejar salir a Thiago. Ha jugado ahí dos veces esta temporada: Inter y Real Ávila.",
-   "enlace": "https://as.com/futbol/primera/trent-fue-la-llave-de-thiago-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:24:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BXNJVP2USVAP7EVCTTNA2VWA4U.JPG?auth=cfcd988687ab1f42b83808288025c6ab3528dc99e3f227dd3c0f517eec66b0d0",
-   "calor": 2.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El City se olvida de cerrar el año",
-   "resumen": "Un insulso Manchester City cerró 2026 con un empate a nada frente al Everton, en partido que sirvió para que Rulli debutase en la Premier League. Maresca sentó a Donnarumma.",
-   "enlace": "https://as.com/futbol/internacional/el-city-se-olvida-de-cerrar-el-ano-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:16:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254100_224015_still.0000001.jpg",
-   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -261,59 +349,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T22:15:30.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 6.1,
+   "calor": 5.6,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Estas son las estrellas del futuro: Havryluak, Jan, Bagayoko, Carlos Gallardo...",
-   "resumen": "El Betis se alzó con el título de campeón de la XXX edición del torneo internacional LaLiga FC Futures y estos han sido los premiados.",
-   "enlace": "https://as.com/futbol/primera/estas-son-las-estrellas-del-futuro-havryluak-jan-bagayoko-alvaro-martinez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T22:11:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ISDXIFJWFZCNJCHC2OVLXLKXTE.jpeg?auth=3bdf66d283355bbfb9aae2a8889468f58b17d1cf6c89c55abe5146e81b795282",
-   "calor": 2.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La impactante oferta que podría sacar a Simeone del Atlético de Madrid: se convertiría en el entrenador mejor pagado de la historia",
-   "resumen": "El contrato del Cholo con el club español vence en junio de 2027. El argentino lleva ocho títulos en la institución, pero la irregularidad de las últimas temporadas disparó algunos cuestionamientos",
-   "enlace": "https://www.infobae.com/deportes/2026/12/29/la-impactante-oferta-que-podria-sacar-a-simeone-del-atletico-de-madrid-se-convertiria-en-el-entrenador-mejor-pagado-de-la-historia/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-29T21:44:23.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 5.9,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Nace la Icons Football League, la nueva competición de fútbol seis",
-   "resumen": "La Icons Football League (IFL) se presentó oficialmente este martes en Dubái y se trata de una nueva competición internacional de fútbol 6 que \"reunirá a grandes leyendas de este deporte en un formato…",
-   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/29/nace-la-icons-football-league-la-nueva-competicion-de-futbol-seis/3761752",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-29T21:38:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/documents/10157/0/image_content_5941284_20151212141606-focus-0.32-0.52-400-300.jpg",
-   "calor": 1.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Chitón a De Zerbi",
-   "resumen": "Marmoush se reivindicó marcando tras la rajada de De Zerbi, pero los remates estrellados contra el palo por el egipcio y Pedro Porro impidieron al Tottenhan sumar de tres.",
-   "enlace": "https://as.com/futbol/internacional/chiton-a-de-zerbi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T21:36:57.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254096_220748_still.0000001.jpg",
-   "calor": 1.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T21:35:49.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 1.8
   },
   {
    "deporte": "boxeo",
@@ -323,7 +360,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T21:19:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b34239943d96.jpeg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -377,27 +414,6 @@ window.DATOS = {
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/YKKTBC667JLFJOYZP62FMNXE3A.jpg?auth=044119634f59ddfa40ac1cce7c04a7dd97b6b91236b19d495c1b8fdac4ded356",
    "calor": 5.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Andrés Feliz anota 20 puntos, pero el Real Madrid cae ante el Dubai",
-   "resumen": "Andrés Feliz aportó 20 puntos en la derrota del Real Madrid ante el Dubai Basketball, que se impuso este martes 102-88 en el Movistar Arena, en un partido en el que el conjunto visitante marcó…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/andres-feliz-anota-20-puntos-pero-el-real-madrid-cae-ante-el-dubai/3761635",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-29T19:19:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/18/andres-feliz-anota-24-puntos-en-triunfo-del-real-madrid-en-euroliga-c436cae4-focus-0.16-0.11-400-300.jpg",
-   "calor": 9.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El mercado de la Euroliga cierra sin grandes movimientos",
-   "resumen": "Ninguno de los cuatro equipos españoles refuerza sus plantillas, aunque podrán fichar a jugadores que no hayan disputado esta temporada la máxima competición continental.",
-   "enlace": "https://as.com/baloncesto/euroliga/el-mercado-de-la-euroliga-cierra-sin-grandes-movimientos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T18:42:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -480,7 +496,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -490,7 +506,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:05:59.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -500,16 +516,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T02:22:37.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b3318e2c316e.jpeg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Ramón Santiago valora el nivel de resiliencia de los Leones",
-   "resumen": "Este lunes, los Leones del Escogido cayeron debajo temprano en el marcador, aunque no por muchas carreras. En el partido contra las Estrellas Orientales , los bicampeones nacionales tuvieron un…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones/3760889",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-29T01:35:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/29/lidom-ramon-santiago-valora-el-nivel-de-resiliencia-de-los-leones-49d7b5e3-focus-0-0-400-300.jpg",
    "calor": -2.5
   }
  ],

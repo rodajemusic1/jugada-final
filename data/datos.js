@@ -1,16 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T17:54:17.029Z",
+ "actualizado": "2026-12-30T19:04:58.816Z",
  "noticias": [
   {
    "deporte": "baloncesto",
    "titulo": "Efes - Barcelona, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la jornada 20 de la Euroliga de baloncesto entre Anadolu Efes y Barcelona; hoy, a las 18:30, en As.com.",
+   "resumen": "",
    "enlace": "https://as.com/baloncesto/euroliga/efes-barcelona-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
    "fuente": "AS",
-   "fecha": "2026-12-30T17:51:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NH7IFAU6IVMDXL6YWW7ZPN7SCU.jpg?auth=1aba9655a7f45cddf1da33e931d222ffec0f96970796ec12087a387e6aa46f0c",
+   "fecha": "2026-12-30T19:01:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
    "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "A los 48 años, una leyenda del fútbol retomó los estudios tras admitir que compró un título falso: “Le dedico siete horas al día y no duermo”",
+   "resumen": "El histórico arquero italiano Gianluigi Buffon volvió a volcarse a los libros después de alejarse de las canchas",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/a-los-48-anos-una-leyenda-del-futbol-retomo-los-estudios-tras-admitir-que-compro-un-titulo-falso-le-dedico-siete-horas-al-dia-y-no-duermo/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T18:49:09.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/I47VFUM5YNEXLC4NLKNLXSGPOU.com?auth=4655182b21099be4cc3771c2a85c33baa07df0e4f380c18a4c8e91df4dd60307&smart=true&width=3797&height=2136",
+   "calor": 7.4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Luis Peña, de las Águilas, gana el premio Novato del Año de LIDOM 2026-2027",
+   "resumen": "Se llevó la distinción con una convincente votación de 146 puntos, producto de 22 sufragios de primer lugar, 11 de segundo y tres de tercero, para un total de 36 votos recibidos.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/luis-pena-aguilas-gana-premio-novato-ano-lidom-2026-2027_935558.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-30T18:45:15.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
+   "calor": 13.3,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La influencia de Marcos Llorente llega a Londres",
+   "resumen": "Pep Chavarría, ex del rayo, se ha destapado como una de las sensaciones del Chelsea. Así mostraba en un vídeo de Miguel Ángel Román una de sus rutinas diarias, que recuerdan a Marcos Llorente.",
+   "enlace": "https://as.com/futbol/videos/la-influencia-de-marcos-llorente-llega-a-londres-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T18:43:23.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254355_184144_still.0000001.jpg",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -18,18 +49,8 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
    "fuente": "AS",
-   "fecha": "2026-12-30T17:40:14.000Z",
+   "fecha": "2026-12-30T18:33:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La masterclass del Racing sobre por qué no puede fichar a Endrick",
-   "resumen": "Chema Aragón, director deportivo del equipo cántabro, lo dejó muy claro tras la presentación de Thiago Pitarch. Presten atención.",
-   "enlace": "https://as.com/futbol/videos/la-masterclass-del-racing-sobre-por-que-no-puede-fichar-a-endrick-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T17:23:17.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254327_165059_still.0000001.jpg",
    "calor": 7.2
   },
   {
@@ -38,8 +59,28 @@ window.DATOS = {
    "resumen": "El futbolista de 25 años realizaba una excursión con familia y amigos. Su madre, su hijo de 11 meses y la niñera también fallecieron",
    "enlace": "https://www.infobae.com/deportes/2026/12/30/como-fue-el-accidente-de-una-lancha-en-buzios-en-el-que-murio-diogenes-vinicius-da-silva-arquero-brasileno-del-santos/",
    "fuente": "Infobae",
-   "fecha": "2026-12-30T17:01:28.000Z",
+   "fecha": "2026-12-30T18:33:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
+   "calor": 7.2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Luciano, Noelvi y El Marciano: sacándole el jugo a la Lidom",
+   "resumen": "Siempre se ha dicho que nuestra liga ha sido una plataforma de proyección o relanzamiento para muchos, algo que se ha visto esta campaña co",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/luciano-noelvi-marciano-sacandole-jugo-lidom_935557.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-30T18:28:48.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": 9.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Deportistas extranjeros que murieron de forma trágica",
+   "resumen": "El mundo del deporte no escapa a los accidentes de todo tipo que pueden acabar con una vida en tan solo un instante.",
+   "enlace": "https://as.com/masdeporte/fotorrelato/deportistas-extranjeros-que-murieron-de-forma-tragica-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T18:14:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KT2P4KO5ZJOYVGJ5652UGNCHUE.jpg?auth=52d2ffc3dfa792a441050b0d153e78bad4ef774d51ec761f5220317f77dcdb5b",
    "calor": 7.1
   },
   {
@@ -50,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T16:35:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KCKWDGSU5VE7PDE3YSNGSMEH3Y.jpg?auth=042741401b41298b8cf8f70d9dae9b701a9ff38c460c1e811d60216689e5cf53",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -60,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T16:00:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y7OLLFBTCRIPFKP557F3SR5Y3M.jpg?auth=1118622284c4c624f9f4090a97f352d85cc87a00ba1f91deb82828e1623acead",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -70,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T15:57:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261208/1247432_222516_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -80,7 +121,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T14:40:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 9.9,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -91,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/25ML4MLGM5GM7HCKOYGVCQ32OE.jpeg?auth=e876706a93ca248bb7249cfd55f4eb4475109c4fe640033bfee85d26c5eee041",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -101,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:31:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ON45DNNWJZMPRBHT57NWIAKMPQ.jpg?auth=d569d2ddf1a7e7a3ffc8fe662e7ac7f89f0700b66750dba95669960a0fcd3ab0",
-   "calor": 5.8
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 13.7,
+   "calor": 13.2,
    "medios": 3
   },
   {
@@ -122,7 +163,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:02:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYOLWELRNVLQNGTQMTNVYZLVM4.jpg?auth=e9a32821535765b7de2d044cfa90993038462f06b23bda2646cbc1e83022efda",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "boxeo",
@@ -132,7 +173,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -142,7 +183,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:32:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WF42WUIJ6VAUZNYMJ6GZ23I3FA.jpg?auth=c2c9b00db239eff543d9a33dddd64660f69f5d1227f18cf13652d98c23868420&smart=true&width=1920&height=1080",
-   "calor": 5.3
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -152,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 9.3,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -163,7 +204,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T12:19:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V2ZKBUEAIFGHFIT3GBLPCKIP7A.JPG?auth=3184154ebbaba85b11404fa1f9507c57193036e263a8790baa508d9df43270a6&smart=true&width=8640&height=5760",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -173,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:08:45.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254057_191630_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -193,27 +234,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Tottenham sacude el mercado por Varela",
-   "resumen": "Según pudo saber AS, el club inglés inició los contactos oficiales por el internacional luso. El Monza, abierto a su venta en enero.",
-   "enlace": "https://as.com/futbol/internacional/el-tottenham-sacude-el-mercado-por-varela-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T10:58:55.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254219_115503_still.0000001.jpg",
-   "calor": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Betis vuelve al trabajo sin Antony ni Ceballos",
-   "resumen": "El brasileño y el utrerano son dudas para la visita del Alavés mientras que Pellegrini ya tiene a su disposición a Fornals, Valentín Gómez y Lo Celso.",
-   "enlace": "https://as.com/futbol/el-betis-vuelve-al-trabajo-sin-antony-ni-ceballos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T10:44:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJOT4NN3GNP67GYOODUYRD366E.jpg?auth=a828e9ecfbe45bf359b2ad5073365e806016260420f07465f573934306317938",
-   "calor": 3.9
+   "calor": 3.7
   },
   {
    "deporte": "boxeo",
@@ -223,7 +244,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 3.4
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +254,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/06/nba-necesitamos-que-sea-mas-agresivo-kerr-sobre-yaxel-794fcab3-focus-min0.06-0.59-400-300.jpg",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +274,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
-   "calor": 2.8
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -263,7 +284,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254193_102820_still.0000001.jpg",
-   "calor": 2.3
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -283,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 10.2,
+   "calor": 9.6,
    "medios": 3
   },
   {
@@ -294,7 +315,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:34:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4WFWTSI7JINXPTTBXT3HQIGCA.jpg?auth=d1cc30eca701fb756648a6103e8027793f35fb23accc957b406335d92b582e85",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -495,16 +516,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "¿Cuánto cuesta ir al play?",
-   "resumen": "Ir al estadio Quisqueya Juan Marichal para disfrutar de una noche de béisbol implica mucho más que comprar una boleta. Detrás de cada partid",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261229/cuesta-play_935360.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-29T04:00:00.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b331d9d0660b.jpeg",
-   "calor": -2.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "El “Canelo” ya no está en la élite del boxeo",
    "resumen": "A pesar de haber conquistado un campeonato mundial, este año quedó fuera del top 10 de la clasificación de The Ring.",
@@ -512,16 +523,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T03:42:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "JOSé TENA: \"Nadie me quería por flaquito\"",
-   "resumen": "José Tena narra que a pesar de poseer el talento para el juego muchos programas de béisbol le cerraron las puertas porque su peso no superaba las 120 y 125 libras",
-   "enlace": "https://listindiario.com/el-deporte/20261228/jose-tena-nadie-me-queria-flaquito_935365.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-29T03:05:59.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b33227c3c325.jpeg",
    "calor": -4.5
   }
  ],

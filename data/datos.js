@@ -1,15 +1,15 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-30T16:58:06.493Z",
+ "actualizado": "2026-12-30T17:54:17.029Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Cómo fue el accidente de una lancha en Búzios en el que murió Diógenes Vinicius da Silva, arquero brasileño del Santos",
-   "resumen": "El futbolista de 25 años realizaba un viaje con familia y amigos separadas en dos embarcaciones. Su madre, su hijo de 11 meses y la niñera también fallecieron",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/como-fue-el-accidente-de-una-lancha-en-buzios-en-el-que-murio-diogenes-vinicius-da-silva-arquero-brasileno-del-santos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T16:54:51.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
+   "deporte": "baloncesto",
+   "titulo": "Efes - Barcelona, en directo: Euroliga de baloncesto 2026 en vivo hoy",
+   "resumen": "Sigue la retransmisión en directo de la jornada 20 de la Euroliga de baloncesto entre Anadolu Efes y Barcelona; hoy, a las 18:30, en As.com.",
+   "enlace": "https://as.com/baloncesto/euroliga/efes-barcelona-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T17:51:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NH7IFAU6IVMDXL6YWW7ZPN7SCU.jpg?auth=1aba9655a7f45cddf1da33e931d222ffec0f96970796ec12087a387e6aa46f0c",
    "calor": 7.5
   },
   {
@@ -18,29 +18,39 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
    "fuente": "AS",
-   "fecha": "2026-12-30T16:51:03.000Z",
+   "fecha": "2026-12-30T17:40:14.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
    "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Terror absoluto al PSG",
+   "titulo": "La masterclass del Racing sobre por qué no puede fichar a Endrick",
+   "resumen": "Chema Aragón, director deportivo del equipo cántabro, lo dejó muy claro tras la presentación de Thiago Pitarch. Presten atención.",
+   "enlace": "https://as.com/futbol/videos/la-masterclass-del-racing-sobre-por-que-no-puede-fichar-a-endrick-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T17:23:17.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254327_165059_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cómo fue el accidente de una lancha en Búzios en el que murió Diógenes Vinicius da Silva, arquero brasileño del Santos",
+   "resumen": "El futbolista de 25 años realizaba una excursión con familia y amigos. Su madre, su hijo de 11 meses y la niñera también fallecieron",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/como-fue-el-accidente-de-una-lancha-en-buzios-en-el-que-murio-diogenes-vinicius-da-silva-arquero-brasileno-del-santos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T17:01:28.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Terror absoluto del PSG",
    "resumen": "Los parisinos serán uno de los equipos más activos en el mercado invernal para cubrir las bajas de larga duración de Doué y Kvaratskhelia.",
    "enlace": "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-30T16:35:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KCKWDGSU5VE7PDE3YSNGSMEH3Y.jpg?auth=042741401b41298b8cf8f70d9dae9b701a9ff38c460c1e811d60216689e5cf53",
-   "calor": 7.3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Efes - Barcelona, en directo: Euroliga de baloncesto 2026 en vivo hoy",
-   "resumen": "Sigue la retransmisión en directo de la jornada 20 de la Euroliga de baloncesto entre Anadolu Efes y Barcelona; hoy, a las 18:30, en As.com.",
-   "enlace": "https://as.com/baloncesto/euroliga/efes-barcelona-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T16:28:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NH7IFAU6IVMDXL6YWW7ZPN7SCU.jpg?auth=1aba9655a7f45cddf1da33e931d222ffec0f96970796ec12087a387e6aa46f0c",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -50,18 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T16:00:58.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y7OLLFBTCRIPFKP557F3SR5Y3M.jpg?auth=1118622284c4c624f9f4090a97f352d85cc87a00ba1f91deb82828e1623acead",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ha entendido el Real Madrid mejor que muchos: tremenda reflexión de Pitarch sobre su falta de minutos",
-   "resumen": "El centrocampista no se escondió en su presentación como nuevo refuerzo racinguista. Deben escucharlo.",
-   "enlace": "https://as.com/futbol/videos/ha-entendido-el-real-madrid-mejor-que-muchos-tremenda-reflexion-de-pitarch-sobre-su-falta-de-minutos-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T15:58:03.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254306_153426_still.0000001.jpg",
-   "calor": 15,
-   "medios": 3
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -71,7 +70,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T15:57:46.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261208/1247432_222516_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -81,7 +80,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T14:40:45.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
-   "calor": 10.4,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -92,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:35:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/25ML4MLGM5GM7HCKOYGVCQ32OE.jpeg?auth=e876706a93ca248bb7249cfd55f4eb4475109c4fe640033bfee85d26c5eee041",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -102,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:31:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ON45DNNWJZMPRBHT57NWIAKMPQ.jpg?auth=d569d2ddf1a7e7a3ffc8fe662e7ac7f89f0700b66750dba95669960a0fcd3ab0",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 14.2,
+   "calor": 13.7,
    "medios": 3
   },
   {
@@ -123,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:02:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYOLWELRNVLQNGTQMTNVYZLVM4.jpg?auth=e9a32821535765b7de2d044cfa90993038462f06b23bda2646cbc1e83022efda",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "boxeo",
@@ -133,7 +132,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -143,7 +142,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:32:17.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WF42WUIJ6VAUZNYMJ6GZ23I3FA.jpg?auth=c2c9b00db239eff543d9a33dddd64660f69f5d1227f18cf13652d98c23868420&smart=true&width=1920&height=1080",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -153,7 +152,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -164,7 +163,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T12:19:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/V2ZKBUEAIFGHFIT3GBLPCKIP7A.JPG?auth=3184154ebbaba85b11404fa1f9507c57193036e263a8790baa508d9df43270a6&smart=true&width=8640&height=5760",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -174,7 +173,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:08:45.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261229/1254057_191630_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -184,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T12:04:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -194,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T11:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5RNH7LUTHZDKLH6B4QRKQPSO7A.jpg?auth=b04a1f2270db52e6774b6a4ab75dd6d1161cc06f15160ab8211311d5d98e8d3d",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -204,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:58:55.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254219_115503_still.0000001.jpg",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -214,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T10:44:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CJOT4NN3GNP67GYOODUYRD366E.jpg?auth=a828e9ecfbe45bf359b2ad5073365e806016260420f07465f573934306317938",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "boxeo",
@@ -224,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +233,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/06/nba-necesitamos-que-sea-mas-agresivo-kerr-sobre-yaxel-794fcab3-focus-min0.06-0.59-400-300.jpg",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -244,7 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:36:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/P6ZRJ6PVFVKLNP22ZI5YHCSMCY.jpg?auth=3103a5dcf6c44d43d379d49e34e036e0608ed97863f63343e7df28d11b2bdff6",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -254,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T08:32:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/G3BGZFWGDFL3ROLM5CIUW2T2XI.jpg?auth=8b2d645a736e833107cc90ce0db28f3d4a86febd63c53690a04caecdf677af17",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "beisbol",
@@ -264,7 +263,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -274,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:28:00.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254193_102820_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -284,7 +283,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T07:19:48.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 3
   },
   {
@@ -295,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T06:34:22.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/U4WFWTSI7JINXPTTBXT3HQIGCA.jpg?auth=d1cc30eca701fb756648a6103e8027793f35fb23accc957b406335d92b582e85",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -462,7 +461,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",

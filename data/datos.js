@@ -1,7 +1,18 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T21:49:38.560Z",
+ "actualizado": "2026-12-31T22:49:21.693Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Giro sorpresivo en el futuro de Franco Mastantuono: la lesión que podría abrirle la puerta del Real Madrid",
+   "resumen": "Endrick deberá operarse y podría no volver a jugar en lo que resta de la temporada; el club merengue estudia traer de vuelta al mediocampista argentino, cuyo agente ya recibió cuatro ofertas de cesión…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/giro-sorpresivo-en-el-futuro-de-franco-mastantuono-la-lesion-que-podria-abrirle-la-puerta-del-real-madrid/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T21:58:12.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
+   "calor": 15.1,
+   "medios": 3
+  },
   {
    "deporte": "futbol",
    "titulo": "De la Fuente: “Les he dicho cosas que no les ha dicho ningún otro entrenador”",
@@ -10,7 +21,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T19:32:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZO3BSX6ASZCGXCXDB64OZTAPFA.jpg?auth=2882d84bbfca0dfe349b19e52c174911b1a41ca358ded741da1cc8c286e8d88a",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -20,7 +31,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T19:07:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:51:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJKOES5RENG7ZN52SJR2UUHFQ4.jpg?auth=f893611880b479130d3f2b11eb33905dcb96fb0eabdd3edc0fc5d6fe00d4f03d",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -40,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:50:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CYHHNW3DDNNBLCHSHTVGIJ4BXY.jpg?auth=eb7bc0eb143abffcb51e9a388fb8fb4a8c376b38d685e065b0c81a7132197cc8",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -50,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:22:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/33ZRIDINBVB6DMXCND666VLJDE.jpg?auth=ca8fbb16e551633c6ecd0f190d4790e2ff26a990ef8ccc821a1c990d43ebb7df&smart=true&width=1920&height=1080",
-   "calor": 9.8,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -61,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:04:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BKSY3QXP4VA2TIP6X6JAIMVVWE.png?auth=0ae7e7aa7c35b442408781dfa481d03a1f5f9bee01371a8c45efce748874a637&smart=true&width=1920&height=1080",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -71,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOWPKENLGZJVPHWE43FT3VMLGY.jpg?auth=31b0e93e4c58935988ac6937fc3910e95c5b1ae55ddf34edd822dbe551489d1e",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -81,7 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:27:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KUTWORTEPVD3FP6N2TJ7AYVVBY.JPG?auth=10ecd783ee475242004874e69287812500b79fc0bb183db9dfe02526eb419af9&smart=true&width=2624&height=1404",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -91,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:26:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
-   "calor": 13.3,
+   "calor": 12.8,
    "medios": 3
   },
   {
@@ -102,7 +113,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:24:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S2NM37A6L5BEDKC5QOS7JHF3GE.jpg?auth=b0f455e42b16f31c4cbdad5e93dd9a65eec281c4c7c8ef0a2cc68a5782cb603c&smart=true&width=2752&height=1536",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -112,7 +123,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:23:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TKUJKSXT25EL3ALOIXNIEAGU6Q.JPG?auth=c753b81dabadbf4538e12096eb15806199f2bc7591cfb59181f8282b84ba5efd&smart=true&width=2073&height=1166",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -123,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:21:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZEDBOCXU5BG5PL7PKOMXYMMVM4.jpeg?auth=f40a1207a4590cdddffac4fe4171f7ea50bb7a8f4c2c7b6157ae229bac117dca",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -133,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:16:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 9.2,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -144,17 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:11:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GLUSOTSTLJEUDCQB2VOUFEZJ7Y.jpg?auth=9e59f9c1894e02eb489641fba42c07e6e3442a89f1659c825440a841b8465280",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mbappé convirtió dos goles en la victoria ante Irak, llegó a los 16 tantos y acecha a Messi como el máximo artillero de los Mundiales",
-   "resumen": "En su partido 100 con la camiseta de Francia, el delantero del Real Madrid fue la figura del triunfo que le dio la clasificación a la siguiente ronda al equipo de Deschamps",
-   "enlace": "https://www.infobae.com/deportes/2026/06/23/mbappe-convirtio-dos-goles-en-la-victoria-ante-irak-llego-a-los-16-tantos-y-acecha-a-messi-como-el-maximo-artillero-de-los-mundiales/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T17:11:19.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/KYPRTFK5FNBPZN4RGYBGS557JI.png?auth=0b6a364e73b1aeb4b6e2df9e46218776fabda05b2cfefa00a7b3477547fc7784&smart=true&width=2752&height=1536",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -164,7 +165,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T16:20:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TYCGB7YHLZGONEEJT7XAKROJSE.JPG?auth=479a4c50c7beed4b1703b9d063458e94274c1540b6cd6131650149531ff407df&smart=true&width=4005&height=2253",
-   "calor": 16.8,
+   "calor": 16.3,
    "medios": 4
   },
   {
@@ -175,7 +176,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T15:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
-   "calor": 10.4,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -186,7 +187,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -196,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T14:51:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +207,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 13.6,
+   "calor": 13.1,
    "medios": 3
   },
   {
@@ -217,7 +218,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 14.9,
+   "calor": 14.4,
    "medios": 4
   },
   {
@@ -228,7 +229,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 6.8,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -239,7 +240,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 3
   },
   {
@@ -250,7 +251,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 6.5,
+   "calor": 6,
    "medios": 2
   },
   {
@@ -557,6 +558,156 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910227",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T20:00Z",
+   "titulo": "Nickeil Alexander-Walker anota 32 y los Hawks vencen a los Bucks",
+   "entradilla": "Los Hawks derrotaron 128-111 a los Bucks el jueves 31 de diciembre en el State Farm Arena.",
+   "parrafos": [
+    "Por los Hawks, Nickeil Alexander-Walker fue el máximo anotador con 32 puntos y Dyson Daniels capturó 11 rebotes.",
+    "El primer cuarto marcó la diferencia: los Hawks lo ganaron 31-26.",
+    "En los Bucks, Kel'el Ware fue el máximo anotador con 29 puntos y 13 rebotes y Ousmane Dieng repartió 8 asistencias.",
+    "Los Hawks quedan con récord de 20-13; los Bucks, con 5-30."
+   ],
+   "marcador": {
+    "visita": "Bucks",
+    "vc": 111,
+    "local": "Hawks",
+    "lc": 128
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Bucks",
+      26,
+      20,
+      34,
+      31,
+      111
+     ],
+     [
+      "Hawks",
+      31,
+      25,
+      37,
+      35,
+      128
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910228",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T20:00Z",
+   "titulo": "Donovan Mitchell anota 42 y los Cavaliers vencen a los Clippers",
+   "entradilla": "Los Cavaliers derrotaron 135-123 a los Clippers el jueves 31 de diciembre en el Rocket Arena.",
+   "parrafos": [
+    "Por los Cavaliers, Donovan Mitchell fue el máximo anotador con 42 puntos y Evan Mobley capturó 10 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Cavaliers lo ganaron 36-22.",
+    "En los Clippers, Darius Garland fue el máximo anotador con 23 puntos, Yanic Konan Niederhauser capturó 9 rebotes y Keaton Wagler repartió 6 asistencias.",
+    "Los Cavaliers quedan con récord de 16-18; los Clippers, con 6-27."
+   ],
+   "marcador": {
+    "visita": "Clippers",
+    "vc": 123,
+    "local": "Cavaliers",
+    "lc": 135
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Clippers",
+      24,
+      39,
+      22,
+      38,
+      123
+     ],
+     [
+      "Cavaliers",
+      35,
+      30,
+      36,
+      34,
+      135
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910229",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T20:00Z",
+   "titulo": "Los Magic arrollan 135-110 a los Pacers",
+   "entradilla": "Los Magic derrotaron 135-110 a los Pacers el jueves 31 de diciembre en el Gainbridge Fieldhouse.",
+   "parrafos": [
+    "Por los Magic, Desmond Bane fue el máximo anotador con 22 puntos, Nikola Vucevic capturó 9 rebotes y Jalen Suggs repartió 13 asistencias.",
+    "El primer cuarto marcó la diferencia: los Magic lo ganaron 32-19.",
+    "En los Pacers, Aaron Nesmith fue el máximo anotador con 20 puntos, Ivica Zubac capturó 10 rebotes y Andrew Nembhard repartió 5 asistencias.",
+    "Los Magic quedan con récord de 18-15; los Pacers, con 15-19."
+   ],
+   "marcador": {
+    "visita": "Magic",
+    "vc": 135,
+    "local": "Pacers",
+    "lc": 110
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Magic",
+      32,
+      29,
+      36,
+      38,
+      135
+     ],
+     [
+      "Pacers",
+      19,
+      27,
+      26,
+      38,
+      110
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910226",
    "tipo": "cronica",
@@ -3566,13 +3717,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-31T21:00Z",
+   "local": "Timberwolves",
+   "visita": "Nuggets",
+   "lc": 79,
+   "vc": 86,
+   "vivo": true,
+   "estado": "2:09 - 3rd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-31T20:00Z",
    "local": "Hawks",
    "visita": "Bucks",
-   "lc": 93,
-   "vc": 80,
-   "vivo": true,
-   "estado": "End of 3rd"
+   "lc": 128,
+   "vc": 111,
+   "estado": "Final",
+   "cid": "c-nba-401910227"
   },
   {
    "deporte": "baloncesto",
@@ -3580,10 +3742,10 @@ window.DATOS = {
    "fecha": "2026-12-31T20:00Z",
    "local": "Cavaliers",
    "visita": "Clippers",
-   "lc": 99,
-   "vc": 85,
-   "vivo": true,
-   "estado": "19.4 - 3rd"
+   "lc": 135,
+   "vc": 123,
+   "estado": "Final",
+   "cid": "c-nba-401910228"
   },
   {
    "deporte": "baloncesto",
@@ -3591,21 +3753,10 @@ window.DATOS = {
    "fecha": "2026-12-31T20:00Z",
    "local": "Pacers",
    "visita": "Magic",
-   "lc": 72,
-   "vc": 93,
-   "vivo": true,
-   "estado": "1:33 - 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T21:00Z",
-   "local": "Timberwolves",
-   "visita": "Nuggets",
-   "lc": 33,
-   "vc": 38,
-   "vivo": true,
-   "estado": "8:09 - 2nd"
+   "lc": 110,
+   "vc": 135,
+   "estado": "Final",
+   "cid": "c-nba-401910229"
   },
   {
    "deporte": "baloncesto",
@@ -4088,17 +4239,17 @@ window.DATOS = {
       ],
       [
        "Atlanta Hawks",
-       19,
+       20,
        13,
-       ".594",
-       "5.5"
+       ".606",
+       "5"
       ],
       [
        "Orlando Magic",
-       17,
+       18,
        15,
-       ".531",
-       "7.5"
+       ".545",
+       "7"
       ],
       [
        "New York Knicks",
@@ -4109,17 +4260,17 @@ window.DATOS = {
       ],
       [
        "Cleveland Cavaliers",
-       15,
+       16,
        18,
-       ".455",
-       "10"
+       ".471",
+       "9.5"
       ],
       [
        "Indiana Pacers",
        15,
-       18,
-       ".455",
-       "10"
+       19,
+       ".441",
+       "10.5"
       ],
       [
        "Charlotte Hornets",
@@ -4159,9 +4310,9 @@ window.DATOS = {
       [
        "Milwaukee Bucks",
        5,
-       29,
-       ".147",
-       "20.5"
+       30,
+       ".143",
+       "21"
       ]
      ]
     },
@@ -4262,9 +4413,9 @@ window.DATOS = {
       [
        "LA Clippers",
        6,
-       26,
-       ".188",
-       "22"
+       27,
+       ".182",
+       "22.5"
       ],
       [
        "Sacramento Kings",

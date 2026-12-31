@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T01:13:50.518Z",
+ "actualizado": "2026-12-31T02:13:31.217Z",
  "noticias": [
+  {
+   "deporte": "boxeo",
+   "titulo": "Boxeo conquistó 7 medallas de oro y se coronó campeón como disciplina JCC 2026",
+   "resumen": "El siete de agosto de 2026 quedó registrado como “un día de ensueño del boxeo olímpico dominicano”, en el que sus siete peleadores que subie",
+   "enlace": "https://listindiario.com/el-deporte/boxeo/20261230/boxeo-conquisto-7-medallas-oro-corono-campeon-disciplina-jcc-2026_935626.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T01:27:46.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
+   "calor": 9.1
+  },
   {
    "deporte": "beisbol",
    "titulo": "La joya del automovilismo argentino que tiene a los managers de Colapinto y descartó correr en el TC para competir en Europa",
@@ -10,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -20,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T00:25:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCQ7WXS4LVBHDOEI3BVM2NXGWE.jpg?auth=37ad6e2d93f3439cb804d041531e23c957d47c36f699448a6c0a5812b238ac3d",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -30,7 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T23:59:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WG26EMB2MRECXNUI7JJ47H2BG4.png?auth=a9b6c630e6b284f93604f649ca5a43694f17639ff3545c70c6fe0fd982d55dc7&smart=true&width=2752&height=1536",
-   "calor": 14.9,
+   "calor": 14.4,
    "medios": 3
   },
   {
@@ -41,7 +51,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T23:16:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254405_231454_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -51,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TBQPICYA5VOPVBMNXZKOWPRTVI.jpg?auth=b4cccfcfb2486ea0182b896dabdb4aab894d8e620e426a3a0c5cfd8920eaaae7",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -61,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CEWWFUM2CZHW5LSYDCWUMYYG3E.jpg?auth=c90b55f1136db6ff913d5d6719f1bc7f8cf63720ed7d55f3cb2536ce706ea46e",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -71,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:41:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNPWQYKZJVYYOX7MDO5DV3UZFQ.jpg?auth=d55ef81222e9a9b88a7854c7f92192210d990644619fceb59fdec63b4177e349",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -81,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:38:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -91,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:31:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -101,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -111,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:28:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -121,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:19:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OH35CSXJ7FNUPLSLK3ZGZAHKVY.jpg?auth=cc031891e887c42a64e09780bce008c85925eceaf9839a5c17ce9be741bcb1d7",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -131,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIXRXQ6MVNJIROMFGFSF42WSSU.jpg?auth=ab439d864b4c381c17b626008410c5c682eb2f33ea55e44c4d932f8dfc157fa3",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -141,7 +151,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T21:45:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
-   "calor": 13.8,
+   "calor": 13.3,
    "medios": 3
   },
   {
@@ -152,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:34:20.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254402_230655_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -162,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:27:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254401_230610_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -172,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:22:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDRXAJVUOYDG4EVZXXISDCGVNI.jpg?auth=8286a2de0442c61a8a03314e829e6719c61194496027e41729498c9e9bd5f259",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -182,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:04:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -192,7 +202,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T20:37:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/R53U3I2N3ZHRLCOB2E4D3LBA54.jpg?auth=2b905712ed547af2dd8c5bd3f624b600dff8b072739b8757d53b58109d8b4454&smart=true&width=640&height=360",
-   "calor": 5.2
+   "calor": 4.7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: más de 75 millones de espectadores en el primer mes",
+   "resumen": "Tras una semana inaugural de récords , la NBA ha seguido cautivando a las audiencias de todo el país. Más de 75 millones de personas en Estados Unidos sintonizaron los partidos de la NBA durante el…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/30/nba-mas-de-75-millones-de-espectadores-en-el-primer-mes/3762636",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-30T20:35:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.05-0.5-400-300.jpg",
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -202,7 +222,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:30:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 5.1
+   "calor": 4.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Arsenal le regresa al Fulham y amplía a seis puntos",
+   "resumen": "El Arsenal de Mikel Arteta remontó para llevarse los tres puntos este miércoles ante un Fulham en apuros (2-1) y ampliar a seis unidades su colchón como líder de la Premier League . También este…",
+   "enlace": "https://www.diariolibre.com/deportes/futbol/2026/12/30/el-arsenal-le-regresa-al-fulham-y-amplia-a-seis-puntos/3762682",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-30T20:17:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/31/b31c1291c72586e221124f98b6e24533f38963ec-902e29df-focus-0.29-0.57-400-300.jpg",
+   "calor": 12.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -212,7 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:10:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -222,7 +253,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:03:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -232,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -242,18 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:38:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Quién es quién en el accidente de lancha en Búzios en el que murió Diógenes, arquero del Santos: la lista de víctimas y los sobrevivientes",
-   "resumen": "El futbolista falleció junto a su hijo, su madre y la niñera del pequeño. Su esposa Maria Clara Coutinho se salvó de la muerte y presentó una denuncia contra el conductor de la embarcación",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/quien-es-quien-en-el-accidente-de-lancha-en-buzios-en-el-que-murio-diogenes-arquero-del-santos-la-lista-de-victimas-y-los-sobrevivientes/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T19:35:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WDSIROVLMJCTXNCMEKRJ6ZXO5A.jpg?auth=0824975330b08a7b4179a46e48ac0b5caf6d8b13fafdd37ddcd77eb15634511e&smart=true&width=1920&height=1080",
-   "calor": 12.7,
-   "medios": 3
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +283,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:30:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +293,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:29:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -283,7 +303,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -294,7 +314,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -304,7 +324,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
-   "calor": 9.9,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -315,7 +335,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 3
   },
   {
@@ -326,7 +346,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -336,7 +356,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T13:29:10.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -367,16 +387,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Juego de Estrellas de la NBA: Towns y Lendeborg entre más votados",
-   "resumen": "Yaxel Lendeborg aspira a conseguir en su primera temporada en la NBA lo que a Karl-Anthony Towns y a Al Horford les tomó tres campañas. El novato de los Warriors de Golden State figura junto a Towns…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/30/juego-de-estrellas-de-la-nba-towns-y-lendeborg-entre-mas-votados/3761600",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T08:36:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/10/06/nba-necesitamos-que-sea-mas-agresivo-kerr-sobre-yaxel-794fcab3-focus-min0.06-0.59-400-300.jpg",
    "calor": 1.5
   },
   {
@@ -482,7 +492,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-29T19:43:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/lazaro-alonso-hr-1200x675-9dca26ed-focus-0-0.76-400-300.jpg",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -3149,56 +3159,6 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910183",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-24T02:00Z",
-   "titulo": "Los Pacers arrollan 111-82 a los Suns",
-   "entradilla": "Los Pacers derrotaron 111-82 a los Suns el miércoles 23 de diciembre en el Mortgage Matchup Center.",
-   "parrafos": [
-    "Por los Pacers, Obi Toppin fue el máximo anotador con 25 puntos, Pascal Siakam capturó 8 rebotes y Andrew Nembhard repartió 9 asistencias.",
-    "El tercer cuarto marcó la diferencia: los Pacers lo ganaron 38-18.",
-    "En los Suns, Devin Booker fue el máximo anotador con 26 puntos, Rasheer Fleming capturó 5 rebotes y Oso Ighodaro repartió 3 asistencias.",
-    "Los Pacers quedan con récord de 13-17; los Suns, con 15-15."
-   ],
-   "marcador": {
-    "visita": "Pacers",
-    "vc": 111,
-    "local": "Suns",
-    "lc": 82
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Pacers",
-      20,
-      32,
-      38,
-      21,
-      111
-     ],
-     [
-      "Suns",
-      35,
-      14,
-      18,
-      15,
-      82
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
@@ -3211,7 +3171,7 @@ window.DATOS = {
    "lc": 2,
    "vc": 2,
    "vivo": true,
-   "estado": "Baja 5ª"
+   "estado": "Baja 8ª"
   },
   {
    "deporte": "beisbol",
@@ -3219,10 +3179,10 @@ window.DATOS = {
    "fecha": "2026-12-30T23:30:00Z",
    "local": "Tigres del Licey",
    "visita": "Estrellas Orientales",
-   "lc": 1,
-   "vc": 1,
+   "lc": 3,
+   "vc": 2,
    "vivo": true,
-   "estado": "Alta 5ª"
+   "estado": "Alta 7ª"
   },
   {
    "deporte": "baloncesto",
@@ -3230,10 +3190,10 @@ window.DATOS = {
    "fecha": "2026-12-31T00:00Z",
    "local": "Pistons",
    "visita": "Pelicans",
-   "lc": 52,
-   "vc": 55,
+   "lc": 95,
+   "vc": 80,
    "vivo": true,
-   "estado": "35.4 - 2nd"
+   "estado": "7:39 - 4th"
   },
   {
    "deporte": "baloncesto",
@@ -3241,10 +3201,10 @@ window.DATOS = {
    "fecha": "2026-12-31T00:30Z",
    "local": "Raptors",
    "visita": "Wizards",
-   "lc": 38,
-   "vc": 28,
+   "lc": 73,
+   "vc": 64,
    "vivo": true,
-   "estado": "11:17 - 2nd"
+   "estado": "8:18 - 3rd"
   },
   {
    "deporte": "baloncesto",
@@ -3252,10 +3212,32 @@ window.DATOS = {
    "fecha": "2026-12-31T01:00Z",
    "local": "Bulls",
    "visita": "Celtics",
-   "lc": 0,
-   "vc": 5,
+   "lc": 51,
+   "vc": 57,
    "vivo": true,
-   "estado": "10:35 - 1st"
+   "estado": "Halftime"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T02:00Z",
+   "local": "Suns",
+   "visita": "76ers",
+   "lc": 4,
+   "vc": 2,
+   "vivo": true,
+   "estado": "10:33 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T02:00Z",
+   "local": "Jazz",
+   "visita": "Knicks",
+   "lc": 0,
+   "vc": 2,
+   "vivo": true,
+   "estado": "11:15 - 1st"
   },
   {
    "deporte": "baloncesto",
@@ -3421,26 +3403,6 @@ window.DATOS = {
    "vc": 7,
    "estado": "Final",
    "cid": "c-lidom-876312"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T02:00Z",
-   "local": "Suns",
-   "visita": "76ers",
-   "lc": null,
-   "vc": null,
-   "estado": "10:00 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T02:00Z",
-   "local": "Jazz",
-   "visita": "Knicks",
-   "lc": null,
-   "vc": null,
-   "estado": "10:00 p. m."
   },
   {
    "deporte": "baloncesto",

@@ -1,7 +1,59 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T09:00:00.289Z",
+ "actualizado": "2026-12-31T09:59:23.189Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T09:42:48.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En directo: entrenamiento del Real Madrid a puertas abiertas en Valdebebas",
+   "resumen": "El equipo de Mourinho entrena hoy rodeado de aficionados en el último entrenamiento del año. Sigue la señal en directo.",
+   "enlace": "https://as.com/futbol/videos/en-directo-entrenamiento-del-real-madrid-a-puertas-abiertas-en-valdebebas-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T09:30:29.000Z",
+   "imagen": "https://www.youtube.com/watch?v=Qg3vkRgtYWM",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los propósitos del Getafe en 2027",
+   "resumen": "El conjunto azulón espera un año cargado de retos deportivos e institucionales. Europa, la mayor ilusión.",
+   "enlace": "https://as.com/futbol/primera/los-propositos-del-getafe-en-2027-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T09:23:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFUIK4J6WNME5GCOE23CTUWFTE.jpg?auth=559258147536a573e89a14f511a14b6c72875cecb2b09d2f71fab6e55976cc0c",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fofana, loco por el Sevilla",
+   "resumen": "El centrocampista francés, que ha renacido futbolísticamente, declara en las redes su amor por el club de Nervión: “Fue la mejor decisión, estoy contento de estar aquí”.",
+   "enlace": "https://as.com/futbol/primera/fofana-loco-por-el-sevilla-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T09:19:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TBDQCFDRZHO7GOGIN65UXD7WA.jpg?auth=d97aba50f6f678ec2ae997d9c89cd57a14e36df6d1612051a7193bfd64b2413b",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los ‘mirlos blancos’ del mercado",
+   "resumen": "Voracidad por los jóvenes entre los gigantes europeos. Unos nombres que se comprarán a golpe de talonario.",
+   "enlace": "https://as.com/futbol/internacional/los-mirlos-blancos-del-mercado-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T09:17:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NO25GZCVJRIH5HPFNTNRRGNI6U.jpg?auth=99609234ff132fede63e52ee0e594b4ba50eb63ce737acf8e8b3518e290925eb",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "Pesquer y el tapón del lateral izquierdo",
@@ -10,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:53:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JQAGTUZWBND3LDMZZPJBLFTJ6M.webp?auth=1b9b234840fb2c0242428e68d4fe98baa5d2c4b101db62410b5c0738656a7ca3",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -20,17 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:42:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCSVLTDUA5H4XOLKKXOQDY7UFM.jpeg?auth=7ed1793133c1fe4ca23e6f4f44a098ac05e5d6c7580616cff12bc7aac0f08220",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T08:42:05.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -50,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:04:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2AIHTO32MNPXZLTCX3YGJ4LD6M.jpg?auth=e804d0861cbdc1d498663302436a05ff36f0cd82c1ee0ebd36be5288142a822e",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -60,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:01:15.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261011/1224224_075054_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -70,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T07:49:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNRXQYUFBZNX5ME6R2LGXKNVVI.jpg?auth=d632cb4afb49ae7f93c1e30775ad3a3a7067621a8ddc37ace73cb804dcf11f6f",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -90,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:17:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UUPQXPEOORIX7PTYN2WCNM67TY.jpg?auth=343fbc4820b5e95e6f110e439e1306c8818baf0cffd1e723eb4290465753e912",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -100,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:15:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TWTTVRAPUP4TCYP3LNOSD62H34.jpg?auth=0998b0f365a16367d0c7eb061ad784c0c64fc2130697e3971bfe4fffa06545f4",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -110,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:10:06.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253348_191355_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -120,7 +162,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:01:42.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253261_074110_still.0000001.jpg",
-   "calor": 6
+   "calor": 5.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Galaxy destituye al gerente general tras auditoría",
+   "resumen": "Galaxy dio a conocer los resultados de una auditoría de un tercero sobre sus operaciones futbolísticas y Will Kuntz deja de ser director general.",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17689408/galaxy-los-angeles-mls-auditoria-gerente-general",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:39.000Z",
+   "imagen": null,
+   "calor": 3.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Cooper Flagg se lesiona pero cierra un gran mes",
+   "resumen": "Cooper Flag cerró diciembre con 39 puntos, 11 rebotes y 10 asistencias, aunque se lesionó el brazo derecho en el juego del martes.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17689473/nba-mavericks-cooper-flag-lesion-brazo-cierra-gran-mes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:39.000Z",
+   "imagen": null,
+   "calor": 7.9,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -130,7 +193,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b35d8a41dc09.jpeg",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -141,18 +204,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 10.9,
+   "calor": 10.4,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Las perlitas de las vacaciones de Lionel Messi: tres horas de pádel, anécdotas y el detalle que causó furor",
-   "resumen": "El astro disfruta de sus últimos días en Rosario, pero también se entrena con diversas actividades. Los detalles",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/las-perlitas-de-las-vacaciones-de-lionel-messi-tres-horas-de-padel-anecdotas-y-el-detalle-que-causo-furor/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T03:36:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OQGQSAIGSREGFKMXHNRISHEP6M.jpg?auth=84f98a2d4f235ee4e345eca5f6107cef7ffa7f47f96139bdc4a3e222587cf044&smart=true&width=1920&height=1080",
-   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -162,7 +215,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.5
+   "calor": 8,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +226,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -182,7 +236,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -193,7 +247,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "boxeo",
@@ -203,7 +257,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 5.7
+   "calor": 9.2,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -213,7 +268,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": 13.5,
+   "calor": 13,
    "medios": 3
   },
   {
@@ -224,18 +279,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 3.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los detalles de la charla por Zoom en la que Nico Paz le dijo “no” al Real Madrid: “Mourinho estaba en shock”",
-   "resumen": "El periodista italiano Fabrizio Romano relató el momento en el que el mediocampista argentino rechazó volver al club merengue y eligió quedarse en el Como para jugar como titular en la Champions",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/los-detalles-de-la-charla-por-zoom-en-la-que-nico-paz-le-dijo-no-al-real-madrid-mourinho-estaba-en-shock/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T23:59:08.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/WG26EMB2MRECXNUI7JJ47H2BG4.png?auth=a9b6c630e6b284f93604f649ca5a43694f17639ff3545c70c6fe0fd982d55dc7&smart=true&width=2752&height=1536",
-   "calor": 7,
-   "medios": 2
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -245,37 +289,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones-9b86e0c1-focus-min0.08-0.37-400-300.jpg",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Resumen y goles del Coventry vs Brentford, jornada 18 de Premier League",
-   "resumen": "Nueva derrota de los pupilos de Lampard, que se ponen a tres puntos de las posiciones de descenso. El Brentford, a las puertas de Europa.",
-   "enlace": "https://as.com/futbol/videos/resumen-y-goles-del-coventry-vs-brentford-jornada-18-de-premier-league-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T23:16:53.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254405_231454_still.0000001.jpg",
-   "calor": 2.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Narrador del Rayo Majadahonda y speaker del Atlético: “El ambiente en el Cerro es muy divertido y la gente se vuelca”",
-   "resumen": "Alejandro Gutiérrez narra a los majariegos habitualmente en Primera Federación. Además, es el speaker suplente de los colchoneros. Conoce como pocos lo que se vive en el Cerro del Espino en los…",
-   "enlace": "https://as.com/futbol/copa_del_rey/narrador-del-rayo-majadahonda-y-speaker-del-atletico-el-ambiente-en-el-cerro-es-muy-divertido-y-con-la-gente-volcada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T22:53:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CUQEWG5MBJANHDXTYD2JMQGJOM.JPG?auth=5fc62ccf59fc06c07b8adbc37ec454c37afc2cf5668fa40de34b7acccc0ceb1e",
-   "calor": 2.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Hancko, premio a la regularidad",
-   "resumen": "El eslovaco, jugador con más minutos de la 25-26, también lidera la lista en la 26-27. Su gol en Vigo cierra un gran año para el zaguero.",
-   "enlace": "https://as.com/futbol/primera/hancko-premio-a-la-regularidad-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T22:52:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JW3N24ZQGJIFREBQSNLVEM5ZOE.jpg?auth=edf640f451558221edac37740ff1454743201cf41857962199e898f84924387f",
-   "calor": 2.4
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -285,7 +299,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:31:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -295,7 +309,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
-   "calor": 2.3
+   "calor": 1.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El fútbol llora al portero del Santos Diógenes, muerto en un accidente de lancha",
+   "resumen": "Era buscado desde el martes, cuando una fuerte corriente sacudió una de las dos lanchas en las que la familia realizaba un paseo junto a unos amigos. Varios pasajeros cayeron al mar.",
+   "enlace": "https://listindiario.com/el-deporte/futbol/20261230/futbol-llora-portero-santos-diogenes-muerto-accidente-lancha_935580.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-30T21:45:25.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -325,7 +350,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:33:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4MAYF5BFVNBNN735F5GBALFJY.jpg?auth=f840cb6086ca7f764d974824713037f4582d529bd2259809f6e40b751530151b",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -389,6 +415,16 @@ window.DATOS = {
   },
   {
    "deporte": "beisbol",
+   "titulo": "Paro patronal de MLB pone al béisbol invernal en el centro de las miradas",
+   "resumen": "El béisbol invernal asume el protagonismo beisbolero tras un paro patronal que amenaza la temporada 2027 de Grandes Ligas.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17687956/paro-patronal-mlb-beisbol-invernal-centro-atencion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T19:21:41.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "beisbol",
    "titulo": "Luis Peña, de las Águilas, gana el premio Novato del Año de LIDOM 2026-2027",
    "resumen": "Se llevó la distinción con una convincente votación de 146 puntos, producto de 22 sufragios de primer lugar, 11 de segundo y tres de tercero, para un total de 36 votos recibidos.",
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/luis-pena-aguilas-gana-premio-novato-ano-lidom-2026-2027_935558.html",
@@ -406,8 +442,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T18:33:09.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -420,6 +456,16 @@ window.DATOS = {
    "calor": 3.5
   },
   {
+   "deporte": "boxeo",
+   "titulo": "¿Cómo podemos evaluar el año de 'Canelo' Álvarez?",
+   "resumen": "El mexicano volvió a ser campeón de peso supermediano tras una larga espera, pero solo tuvo una pelea en el 2026.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17683486/canelo-alvarez-2026-como-evaluar-su-ano",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T18:06:35.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Lidom: Luis Peña es escogido Novato del Año",
    "resumen": "El lanzador derecho de las Águilas Cibaeñas , Luis Enrique Peña , fue seleccionado como Novato del Año del campeonato 2026-2027 de la Lidom . Peña se llevó la distinción con una convincente votación…",
@@ -428,17 +474,6 @@ window.DATOS = {
    "fecha": "2026-12-30T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
    "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Un Real Madrid en horas muy bajas",
-   "resumen": "El equipo de Pedro Martínez dio una gran sensación de impotencia contra el Dubai BC, ve lejos el factor cancha en cuartos y marcha en su peor ritmo en una fase regular.",
-   "enlace": "https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T14:23:51.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 5.5,
    "medios": 2
   },
   {
@@ -490,18 +525,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:27:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Smeltzer y Moore guían a las Águilas, vencen al Escogido y empatan en la cima",
-   "resumen": "En su presentación más sólida de la temporada, el zurdo Smeltzer lanzó cinco entradas en blanco, limitando a la ofensiva rival a apenas un hit, un boleto y cinco ponches .",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261229/smeltzer-moore-guian-aguilas-vencen-escogido-empatan-cima_935514.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-30T03:09:25.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34758859b1c.r_d.620-370-0.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {

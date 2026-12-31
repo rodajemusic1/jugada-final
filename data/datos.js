@@ -1,26 +1,46 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T15:01:44.855Z",
+ "actualizado": "2026-12-31T15:58:09.475Z",
  "noticias": [
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Barcelona ya negocia con Paolo Galbiati",
-   "resumen": "Después de una reunión de emergencia tras dos debacles seguida, en el Clásico de Liga y en Estambul en Euroliga, el destino de Sekulic ha quedado sellado.",
-   "enlace": "https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T14:51:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 7.4
-  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
    "fuente": "AS",
-   "fecha": "2026-12-31T14:21:00.000Z",
+   "fecha": "2026-12-31T15:43:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
+   "resumen": "Se guardó un último truco el mago Mbappé para este año. En el entrenamiento abierto dejó este recurso maravilloso.",
+   "enlace": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T15:35:27.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7YUQYWVZKNBQXNCKR6W6YFP62M.png?auth=e4eb278768b28168ed106d62f007ac8528d9086cbb2e1d18224f8b1f786027ad",
+   "calor": 7.3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Siete veces en la cima",
+   "resumen": "Las Estrellas Orientales ganaron la pasada serie regular con marca de 30-20. Desde la campaña de 1955-56, cuando se comenzó a aplicar el for",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261231/siete-veces-cima_935671.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T15:08:29.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": 9.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barcelona sentencia a Sekulic y negocia con Paolo Galbiati",
+   "resumen": "Después de una reunión de emergencia tras dos debacles seguida, en el Clásico de Liga y en Estambul en Euroliga, el destino de Sekulic ha quedado sellado.",
+   "enlace": "https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T14:51:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +50,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T13:57:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4XIJMZFIBCGVE2XKBEGZJHRF4.jpg?auth=97526f799169d2fa9f90ffdb9fcc972219021c7bc9e2a9c325c3f768768c54bc",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -40,8 +60,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b365ec1e515e.jpeg",
-   "calor": 13,
-   "medios": 2
+   "calor": 16.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -51,7 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T13:45:39.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6LXSLQIIHJE6HLCJAO4ERWGC5M.jpg?auth=727e78cd7d105fe110acd2d5ede3e2bd360c7ed2de4fb91b72cda773e43e5921&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -61,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T13:42:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HUKGO7ZQNVDZBAPZHN5FCZSIR4.jpeg?auth=520e06746e40549ce17dad09e92dd1a462a337f0ad31cde4bab004baf72881d4",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -71,17 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T13:30:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMATSXLONJHV3AW7HEE7F5JRBE.jpg?auth=ab20ada8e2f4d0de2731620b30834284d8a2cd506309e4fb624cb24e6573cb11",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Surrealista lo sucedido en Japón: un técnico saca un dibujo de una palmera en pleno partido y vean lo que sucede",
-   "resumen": "El equipo japonés Fujieda MYFC ha revolucionado las jugadas ensayadas. Esta imagen está dando la vuelta al mundo.",
-   "enlace": "https://as.com/futbol/videos/surrealista-lo-sucedido-en-japon-un-tenico-saca-un-dibujo-de-una-palmera-en-pleno-partido-y-vean-lo-que-sucede-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T13:19:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VBCRYA4E45AK7AXMVLF5K7TUHU.png?auth=0ae6b4d18080feecbae8e0340439f9a31d3c59000da6e2d75ce5dd92d63dd572",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -91,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:55:42.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254468_100305_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -101,8 +111,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 14.3,
-   "medios": 3
+   "calor": 17.8,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -112,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:25:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKI3H2VODZBS7LQ6GHELSB5RI4.jpg?auth=dfe8ea5fc835a434ec25c233183f8017b3e072de56103d62a69ba0877aa4e574",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -122,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -133,7 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:13:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ELABGSLERRDCHC3ZMZABSUYDMM.jpg?auth=729b0b33238527c938889dcc1dc839e15afadced2a87295ed1d09972ed945f90",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -143,7 +153,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 14,
+   "calor": 13.6,
    "medios": 3
   },
   {
@@ -154,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:59:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDGV7IQMBGEBAT35SVTTEAO2U.jpg?auth=686c3eff7227369f5d069f3c892c60459a1e54a7e16cd809b8220f7db0ed4223",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -164,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEIYOYSJTFDJ5HJJERA44FA2ZA.jpg?auth=4b5d0f577de48016ab2790cbc74a762014883b648073cb75221696c924e5190e",
-   "calor": 6
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -174,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:55:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2VTYVE62TJF4RGJOQCSCMKB7FU.jpg?auth=3000b14d201a3dcaff3e1dd26dd8de08aa94a79d34b0c2b43bdca96792293813",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -184,7 +194,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 9.9,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -195,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2N3EI22XXBCQHBBDMDNOAR7NNE.jpeg?auth=f66b45c1ab40a529f5bd66ef1247e86a2d57d1ec264484abcda9e50f08fa962d",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "futbol",
@@ -205,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:39:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/B7LKHLWLURAIHMVXI6QUE7U3KY.jfif?auth=c19b2cd979a4501a41759aa108529fc43cb429bfbe6c9a9cd73f0a8206b25a86",
-   "calor": 5.8
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -215,7 +225,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T09:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon-196e32fa-focus-0.08-0.33-400-300.jpg",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -226,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 4.2
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -236,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -246,7 +256,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35d8a41dc09.r_d.414-292-0.jpeg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -257,7 +267,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -429,17 +439,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Cómo fue el accidente de una lancha en Búzios en el que murió Diógenes Vinicius da Silva, arquero brasileño del Santos",
-   "resumen": "El futbolista de 25 años realizaba una excursión con familia y amigos. Su madre, su hijo de 11 meses y la niñera también fallecieron",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/como-fue-el-accidente-de-una-lancha-en-buzios-en-el-que-murio-diogenes-vinicius-da-silva-arquero-brasileno-del-santos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T18:33:09.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Luciano, Noelvi y El Marciano: sacándole el jugo a la Lidom",
    "resumen": "Siempre se ha dicho que nuestra liga ha sido una plataforma de proyección o relanzamiento para muchos, algo que se ha visto esta campaña co",
@@ -478,7 +477,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -500,17 +499,6 @@ window.DATOS = {
    "fecha": "2026-12-30T05:00:00.000Z",
    "imagen": null,
    "calor": -4
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Simon lidera la ofensiva, Estrellas se imponen 8-2 a los Tigres del Licey",
-   "resumen": "Simon se erigió como el gran héroe del encuentro al conectar cuatro indiscutibles en cinco turnos, incluyendo un cuadrangular de dos carreras en la segunda entrada frente al abridor rival.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261229/simon-lidera-ofensiva-estrellas-imponen-8-2-tigres-licey_935515.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-30T03:27:47.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 1.5,
-   "medios": 2
   },
   {
    "deporte": "boxeo",

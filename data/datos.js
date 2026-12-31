@@ -1,7 +1,78 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T13:09:07.237Z",
+ "actualizado": "2026-12-31T14:09:53.148Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mbappé, rey indiscutible",
+   "resumen": "El delantero del Real Madrid ha sido elegido por los lectores de AS que han votado en la encuesta de los mejores de 2026 como el rey indiscutible. Repite como el mejor delantero, doblando en votos a…",
+   "enlace": "https://as.com/futbol/primera/mbappe-rey-indiscutible-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T13:57:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4XIJMZFIBCGVE2XKBEGZJHRF4.jpg?auth=97526f799169d2fa9f90ffdb9fcc972219021c7bc9e2a9c325c3f768768c54bc",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El dominicano Chris Duarte es elegido mejor jugador de diciembre en la ACB",
+   "resumen": "Duarte, que está disputando su segunda campaña en la Liga Endesa -primera en su actual club- ha liderado al conjunto vitoriano al pleno de cinco triunfos entre las jornadas 10 y 14.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/dominicano-chris-duarte-elegido-mejor-jugador-diciembre-acb_935654.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T13:56:35.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b365ec1e515e.jpeg",
+   "calor": 13.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T13:48:15.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Parentiel”: el álbum de fotos de las vacaciones familiares que compartieron Paredes y Merentiel en Miami",
+   "resumen": "Los futbolistas de Boca pasearon por las playas de Florida antes de retomar las tareas en Boca",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/parentiel-el-album-de-fotos-de-las-vacaciones-familiares-que-compartieron-paredes-y-merentiel-en-miami/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T13:45:39.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/6LXSLQIIHJE6HLCJAO4ERWGC5M.jpg?auth=727e78cd7d105fe110acd2d5ede3e2bd360c7ed2de4fb91b72cda773e43e5921&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Beñat San José: “El Atlético es un equipo muy versátil”",
+   "resumen": "El técnico del Rayo Vallecano afronta el primer partido del año ante los rojiblancos, de los que señala que tiene una de las mejores plantillas de Europa.",
+   "enlace": "https://as.com/futbol/benat-san-jose-el-atletico-es-un-equipo-muy-versatil-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T13:42:30.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HUKGO7ZQNVDZBAPZHN5FCZSIR4.jpeg?auth=520e06746e40549ce17dad09e92dd1a462a337f0ad31cde4bab004baf72881d4",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bernardo Silva, galáctico terrenal",
+   "resumen": "Mourinho le definió como “la antiestrella” y el vestuario del Real Madrid le adora. En Mónaco no tenía lavavajillas, en Mánchester se movía en Smart... “Su educación es exquisita”, dicen en…",
+   "enlace": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T13:30:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMATSXLONJHV3AW7HEE7F5JRBE.jpg?auth=ab20ada8e2f4d0de2731620b30834284d8a2cd506309e4fb624cb24e6573cb11",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Surrealista lo sucedido en Japón: un técnico saca un dibujo de una palmera en pleno partido y vean lo que sucede",
+   "resumen": "El equipo japonés Fujieda MYFC ha revolucionado las jugadas ensayadas. Esta imagen está dando la vuelta al mundo.",
+   "enlace": "https://as.com/futbol/videos/surrealista-lo-sucedido-en-japon-un-tenico-saca-un-dibujo-de-una-palmera-en-pleno-partido-y-vean-lo-que-sucede-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T13:19:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VBCRYA4E45AK7AXMVLF5K7TUHU.png?auth=0ae6b4d18080feecbae8e0340439f9a31d3c59000da6e2d75ce5dd92d63dd572",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "Casi un mes sin Courtois",
@@ -10,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:55:42.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254468_100305_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,18 +91,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 11.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T12:29:16.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 14.7,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -41,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:25:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKI3H2VODZBS7LQ6GHELSB5RI4.jpg?auth=dfe8ea5fc835a434ec25c233183f8017b3e072de56103d62a69ba0877aa4e574",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -62,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:13:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ELABGSLERRDCHC3ZMZABSUYDMM.jpg?auth=729b0b33238527c938889dcc1dc839e15afadced2a87295ed1d09972ed945f90",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -72,8 +133,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 11,
-   "medios": 2
+   "calor": 14.5,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -83,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:59:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDGV7IQMBGEBAT35SVTTEAO2U.jpg?auth=686c3eff7227369f5d069f3c892c60459a1e54a7e16cd809b8220f7db0ed4223",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -93,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEIYOYSJTFDJ5HJJERA44FA2ZA.jpg?auth=4b5d0f577de48016ab2790cbc74a762014883b648073cb75221696c924e5190e",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -103,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:55:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2VTYVE62TJF4RGJOQCSCMKB7FU.jpg?auth=3000b14d201a3dcaff3e1dd26dd8de08aa94a79d34b0c2b43bdca96792293813",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -112,18 +173,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/warriors-superan-rockets-106-105-nba-lendeborg-aporta-19-puntos_935644.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3641d60983c.webp",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Es la peor manera de empezar en un equipo: el gazapo de Coudet en su rueda de presentación con el Elche",
-   "resumen": "El técnico argentino tuvo esta confusión en su presentación con el cojunto ilicitano. No ha tardado en hacerse viral.",
-   "enlace": "https://as.com/futbol/videos/es-la-peor-manera-de-empezar-en-un-equipo-el-gazapo-de-coudet-en-su-rueda-de-presentacion-con-el-elche-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:46:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJLOPYE4CZD3VO4KNIF4X7SOEY.png?auth=9822e111765ce8e6ef9d868be739d2b7fd2c768b1cf2056801681a95b82601d4",
-   "calor": 10.8,
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
+   "calor": 10.4,
    "medios": 2
   },
   {
@@ -134,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2N3EI22XXBCQHBBDMDNOAR7NNE.jpeg?auth=f66b45c1ab40a529f5bd66ef1247e86a2d57d1ec264484abcda9e50f08fa962d",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -144,48 +195,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:39:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/B7LKHLWLURAIHMVXI6QUE7U3KY.jfif?auth=c19b2cd979a4501a41759aa108529fc43cb429bfbe6c9a9cd73f0a8206b25a86",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pablo: “Si un club quiere a un jugador nuestro, sabe lo que tiene que hacer: pagar la cláusula”",
-   "resumen": "El entrenador del Castellón compareció hoy pese al que el partido contra el Oviedo se disputa el domingo.",
-   "enlace": "https://as.com/futbol/pablo-si-un-club-quiere-a-un-jugador-nuestro-sabe-lo-que-tiene-que-hacer-pagar-la-clausula-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:33:22.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QI3V52OG55DRLFYYQHBQRFW5ZU.jpg?auth=da6477d989e04e7b880ba098b4a1126e507b6ddfe0e8e8836eaa321b091b284e",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El último entrenamiento del año del Real Madrid, a puerta abierta",
-   "resumen": "El año se acaba y el Real Madrid ha querido abrir su último entrenamiento para sus seguidores. Buen ambiente entre los jugadores, aunque la nota negativa la puso la lesión de Courtois.",
-   "enlace": "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:24:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WSSHFI4X7ZBKNKLGD4CLXWZSJY.jpg?auth=0310ed8c5f496ad7594189a5742fb20929e9a1063e9043301ceea6705469004d",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fiesta en Valdebebas: “Cuando mis hijos ven esto por la tele se emocionan”",
-   "resumen": "Los jugadores de la plantilla estuvieron acompañados en el último entrenamiento de 2026.",
-   "enlace": "https://as.com/futbol/primera/fiesta-en-el-real-madrid-noto-que-me-quieren-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:19:17.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/375A4BB2VVJYPJREULR3GLVKZM.jpg?auth=01dbdd9ffb1e0edbb420a0f385c2827bd16d8a8132ad3a5484ed69805aed2644",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Éric Hély: “Konaté era centrocampista, pero le convencimos para ser un fabuloso central”",
-   "resumen": "“Era humilde, educado y trabajador, se implicaba en todo”, recuerda Éric Hély, director de la Academia del Sochaux, a donde llegó con 15 años. Fue un pilar en su madurez.",
-   "enlace": "https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T10:29:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MF67JPMCSZA2PFBTEFYGDVNG3M.png?auth=c958f20fa64e0fde97a1ef76d35c9a84b7071aef3262609ee10319aa8a8928fe",
    "calor": 6.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Abasaro: Pueblo Arriba consuma el milagro y se corona campeón",
+   "resumen": "Hay noches en las que el baloncesto deja de ser un juego para convertirse en liturgia, y el séptimo capítulo de la Gran Final del XXV Torneo de Baloncesto Superior de Santiago Rodríguez tuvo la firma…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon/3762983",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-31T09:19:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon-196e32fa-focus-0.08-0.33-400-300.jpg",
+   "calor": 11.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +216,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -205,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "beisbol",
@@ -214,8 +235,8 @@ window.DATOS = {
    "enlace": "https://listindiario.com/el-deporte/beisbol/20261231/estrellas-racimo-4-carreras-noveno-vencen-licey_935639.html",
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b35d8a41dc09.jpeg",
-   "calor": 9.1,
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35d8a41dc09.r_d.414-292-0.jpeg",
+   "calor": 8.6,
    "medios": 2
   },
   {
@@ -226,7 +247,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -237,8 +258,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.5,
+   "calor": 5.9,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Towns roza el triple-doble en la remontada de los Knicks",
+   "resumen": "Karl-Anthony Towns aportó 20 puntos , 14 rebotes y ocho asistencias para ayudar a los New York Knicks a remontar y vencer 115-111 al Utah Jazz la noche del miércoles. El entrenador de los Knicks…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/nba-towns-roza-el-triple-doble-en-la-remontada-de-los-knicks/3762967",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-31T02:55:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.51-400-300.jpg",
+   "calor": 9.9,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -248,7 +280,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 4.3
+   "calor": 7.8,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Yaxel Lendeborg brilla con 19 puntos en agónico triunfo",
+   "resumen": "El dominicano Yaxel Lendeborg aportó 19 puntos y siete rebotes para guiar a los Golden State Warriors a una emocionante victoria por 106-105 sobre los Houston Rockets la noche del miércoles, en un…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/nba-yaxel-lendeborg-brilla-con-19-puntos-en-agonico-triunfo/3762977",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-31T02:40:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-0.04-0.27-400-300.jpg",
+   "calor": 11.8,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -258,7 +302,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -269,7 +313,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T02:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom--estrellas-vienen-de-atras-para-vencer-a-los-tigres-18ec0f5c-focus-0.02-0.57-400-300.jpg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -280,7 +324,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "boxeo",
@@ -290,7 +334,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 3.7
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -371,46 +415,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:33:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4MAYF5BFVNBNN735F5GBALFJY.jpg?auth=f840cb6086ca7f764d974824713037f4582d529bd2259809f6e40b751530151b",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sekulic: “En la primera parte no ha funcionado nada”",
-   "resumen": "El técnico azulgrana ha evitado hablar sobre su futuro. “No nos ha ido bien en los últimos partidos”, ha dicho.",
-   "enlace": "https://as.com/baloncesto/sekulic-en-la-primera-parte-no-ha-funcionado-nada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T20:30:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Burgos se pierde en la Eurocup",
-   "resumen": "Los de Porfirio Fisac cierran el 2026 con otra derrota europea, esta vez ante el Rigas Zelli.",
-   "enlace": "https://as.com/baloncesto/eurocup/el-burgos-se-pierde-en-la-eurocup-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T20:10:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Anadolu Efes vs. Barça de Euroliga",
-   "resumen": "Los culés cuajan un partido para el olvido y se llevan un repaso tremendo del equipo turco.",
-   "enlace": "https://as.com/videos/euroliga/resumen-del-anadolu-efes-vs-barca-de-euroliga-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T20:03:24.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "La determinación del Leyma Coruña decanta el derbi gallego",
-   "resumen": "Alonzo Verge brilla de nuevo con luz propia, en una victoria marcada por el acierto exterior de los herculinos. El Breogán entra en crisis y encadena cinco derrotas seguidas.",
-   "enlace": "https://as.com/baloncesto/acb/la-determinacion-del-leyma-coruna-decanta-el-derbi-gallego-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T19:46:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
    "calor": 1.5
   },
   {
@@ -6084,28 +6088,28 @@ window.DATOS = {
      [
       "Jayson Tatum",
       "Celtics",
-      29,
-      35.03448,
-      27.551723,
-      6.9310346,
-      6.862069,
-      1.1034483,
-      0.6551724,
-      43.071998596191406,
-      3.137931
+      30,
+      35.033333,
+      27.433332,
+      6.9,
+      6.9666667,
+      1.1,
+      0.6666667,
+      43.06700134277344,
+      3.1
      ],
      [
       "Devin Booker",
       "Suns",
-      32,
-      35.21875,
-      26.8125,
-      3.03125,
-      4.90625,
-      1.03125,
-      0.21875,
-      45.928001403808594,
-      2.3125
+      33,
+      35.303032,
+      27.09091,
+      2.969697,
+      4.939394,
+      1.030303,
+      0.21212122,
+      46.21500015258789,
+      2.3939395
      ],
      [
       "Giannis Antetokounmpo",
@@ -6136,15 +6140,15 @@ window.DATOS = {
      [
       "Jalen Brunson",
       "Knicks",
-      31,
-      35.451614,
-      25.741936,
-      2.967742,
-      6.064516,
-      0.8064516,
-      0.2580645,
-      42.94499969482422,
-      2.3225806
+      32,
+      35.5625,
+      25.65625,
+      3,
+      6.0625,
+      0.78125,
+      0.25,
+      42.604000091552734,
+      2.28125
      ],
      [
       "Austin Reaves",
@@ -6173,6 +6177,19 @@ window.DATOS = {
       2.65625
      ],
      [
+      "Tyrese Maxey",
+      "76ers",
+      33,
+      34.878788,
+      24.757576,
+      3.3939395,
+      5.3333335,
+      1.2424242,
+      0.6363636,
+      46.957000732421875,
+      2.1515152
+     ],
+     [
       "Franz Wagner",
       "Magic",
       23,
@@ -6197,19 +6214,6 @@ window.DATOS = {
       0.32258064,
       40.257999420166016,
       2.935484
-     ],
-     [
-      "Tyrese Maxey",
-      "76ers",
-      32,
-      34.75,
-      24.46875,
-      3.34375,
-      5.25,
-      1.21875,
-      0.625,
-      46.73899841308594,
-      2.1875
      ],
      [
       "Anthony Davis",
@@ -6240,15 +6244,15 @@ window.DATOS = {
      [
       "Alperen Sengun",
       "Rockets",
-      29,
-      33.517242,
-      23.172413,
-      9.172414,
-      7.206897,
-      0.9310345,
-      0.79310346,
-      56.00000000000001,
-      0.9310345
+      30,
+      33.533333,
+      22.966667,
+      9.2,
+      7.266667,
+      0.9,
+      0.76666665,
+      55.319000244140625,
+      0.9
      ],
      [
       "Deni Avdija",
@@ -6279,15 +6283,15 @@ window.DATOS = {
      [
       "Zion Williamson",
       "Pelicans",
-      30,
-      33.7,
-      22.333334,
-      5.4,
-      2.9666667,
-      1.5,
-      0.8666667,
-      57.41199874877929,
-      0.5
+      31,
+      33.64516,
+      22.161291,
+      5.387097,
+      2.8709676,
+      1.516129,
+      0.83870965,
+      56.590999603271484,
+      0.48387095
      ],
      [
       "Pascal Siakam",
@@ -6318,15 +6322,15 @@ window.DATOS = {
      [
       "Karl-Anthony Towns",
       "Knicks",
-      30,
-      33.2,
-      21.233334,
-      13.366667,
-      4,
-      0.8333333,
-      0.8,
-      56.02000045776367,
-      1.7333333
+      31,
+      33.322582,
+      21.193548,
+      13.354838,
+      4.129032,
+      0.83870965,
+      0.8064516,
+      56.386001586914055,
+      1.7096775
      ],
      [
       "Tyler Herro",
@@ -6340,6 +6344,19 @@ window.DATOS = {
       0.21428572,
       44.17599868774414,
       3.0357144
+     ],
+     [
+      "RJ Barrett",
+      "Raptors",
+      24,
+      33.666668,
+      20.625,
+      5.9166665,
+      4.25,
+      0.5,
+      0.33333334,
+      46.78200149536133,
+      1.4166666
      ],
      [
       "Nickeil Alexander-Walker",
@@ -6357,28 +6374,15 @@ window.DATOS = {
      [
       "Keyonte George",
       "Jazz",
-      32,
-      34.125,
-      20.25,
-      3.6875,
-      7.28125,
-      1.03125,
-      0.15625,
-      43.85200119018555,
-      2.21875
-     ],
-     [
-      "RJ Barrett",
-      "Raptors",
-      23,
-      33.565216,
-      20,
-      5.9565215,
-      4.173913,
-      0.5217391,
-      0.3478261,
-      46.09400177001953,
-      1.3913044
+      33,
+      34.21212,
+      20.212122,
+      3.6969697,
+      7.3939395,
+      1.030303,
+      0.15151516,
+      43.400001525878906,
+      2.2121212
      ],
      [
       "Brandon Miller",
@@ -6500,28 +6504,28 @@ window.DATOS = {
      [
       "Paul George",
       "Celtics",
-      26,
-      30.461538,
-      18.538462,
-      4.8846154,
-      3.6923077,
+      27,
+      30.555555,
+      18.777779,
+      4.888889,
+      3.6666667,
       2,
-      0.26923078,
-      43.970001220703125,
-      3.1153846
+      0.25925925,
+      44.551998138427734,
+      3.148148
      ],
      [
       "Yaxel Lendeborg",
       "Warriors",
-      33,
-      32.18182,
-      18.424242,
-      7.212121,
-      4.3333335,
-      0.93939394,
-      0.72727275,
-      45.45500183105469,
-      1.7272727
+      34,
+      32.294117,
+      18.441177,
+      7.2058825,
+      4.2647057,
+      0.9705882,
+      0.7647059,
+      45.65700149536133,
+      1.7058823
      ],
      [
       "LeBron James",
@@ -6604,15 +6608,15 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      33,
-      34.121212,
-      17.39394,
-      2.7878788,
-      9.060606,
-      1.1818181,
-      0.15151516,
-      39.277000427246094,
-      2.3636363
+      34,
+      34.058823,
+      17.382353,
+      2.735294,
+      9.058824,
+      1.1764706,
+      0.14705883,
+      39.20199966430664,
+      2.3529413
      ],
      [
       "Josh Giddey",
@@ -6786,15 +6790,15 @@ window.DATOS = {
      [
       "Lauri Markkanen",
       "Jazz",
-      17,
-      31.529411,
-      18.470589,
-      6.117647,
-      1.8235294,
-      0.7058824,
-      0.64705884,
-      41.73899841308594,
-      3.5882354
+      18,
+      31.722221,
+      18.777779,
+      6.2222223,
+      1.7777778,
+      0.7777778,
+      0.6111111,
+      41.869998931884766,
+      3.6666667
      ],
      [
       "Klay Thompson",
@@ -6812,15 +6816,15 @@ window.DATOS = {
      [
       "Duncan Robinson",
       "Pistons",
-      25,
-      29.92,
-      15.24,
-      2.12,
-      2.4,
-      1.04,
-      0.16,
-      42.70100021362305,
-      3.36
+      26,
+      29.76923,
+      15.076923,
+      2.0769231,
+      2.3076923,
+      1,
+      0.26923078,
+      42.75600051879883,
+      3.3461537
      ]
     ]
    },
@@ -7492,7 +7496,7 @@ window.DATOS = {
      [
       "Karl-Anthony Towns",
       "Knicks",
-      13.366667
+      13.354838
      ],
      [
       "Domantas Sabonis",
@@ -7514,7 +7518,7 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      9.060606
+      9.058824
      ],
      [
       "Josh Giddey",

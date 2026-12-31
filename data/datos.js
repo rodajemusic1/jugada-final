@@ -1,7 +1,39 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T10:57:54.711Z",
+ "actualizado": "2026-12-31T11:53:58.466Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Es la peor manera de empezar en un equipo: el gazapo de Coudet en su rueda de presentación con el Elche",
+   "resumen": "El técnico argentino tuvo esta confusión en su presentación con el cojunto ilicitano. No ha tardado en hacerse viral.",
+   "enlace": "https://as.com/futbol/videos/es-la-peor-manera-de-empezar-en-un-equipo-el-gazapo-de-coudet-en-su-rueda-de-presentacion-con-el-elche-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:46:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJLOPYE4CZD3VO4KNIF4X7SOEY.png?auth=9822e111765ce8e6ef9d868be739d2b7fd2c768b1cf2056801681a95b82601d4",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:41:52.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El último entrenamiento del año del Real Madrid, a puerta abierta",
+   "resumen": "El año se acaba y el Real Madrid ha querido abrir su último entrenamiento para sus seguidores. Buen ambiente entre los jugadores, aunque la nota negativa la puso la lesión de Courtois.",
+   "enlace": "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:24:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WSSHFI4X7ZBKNKLGD4CLXWZSJY.jpg?auth=0310ed8c5f496ad7594189a5742fb20929e9a1063e9043301ceea6705469004d",
+   "calor": 11.3,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Olmo, el jugador poliédrico",
@@ -10,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:55:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDOJ2YSD7RJWXCRQCAXBCZBZWQ.jpg?auth=ffa8b787ecbcf4982e3949b3ee24fca41d5c8f3df477813a0358a7a0ebc4a05e",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -20,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:54:40.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254468_100305_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -30,28 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:47:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ESWXWF6IRBBBDAE3KKYB32ZSWQ.png?auth=db56af87a70529d60e8ab09a660828ff1e96e3d48edc20f9873257bddcac6e5c",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:42:48.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En directo: entrenamiento del Real Madrid a puertas abiertas",
-   "resumen": "El equipo de Mourinho entrena hoy rodeado de aficionados en el último entrenamiento del año. Sigue la señal en directo.",
-   "enlace": "https://as.com/futbol/videos/en-directo-entrenamiento-del-real-madrid-a-puertas-abiertas-en-valdebebas-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:30:29.000Z",
-   "imagen": "https://www.youtube.com/watch?v=Qg3vkRgtYWM",
-   "calor": 10.8,
-   "medios": 2
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -61,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:29:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BRSIBBAU4FGYNNPXGVGSGDDAFE.jpg?auth=96236ed661c1d1942af93149ee58c4fcdc89980b45a8925007ecdaa684f6b997",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -71,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:28:49.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBM3KASUAVCQNJSW5EWH3J6MKY.jpg?auth=acc1ba0541421ec98a8bf06250bb8121c17025db1afd4580fcd2bf92028c31cc",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -81,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:23:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFUIK4J6WNME5GCOE23CTUWFTE.jpg?auth=559258147536a573e89a14f511a14b6c72875cecb2b09d2f71fab6e55976cc0c",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -91,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:19:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TBDQCFDRZHO7GOGIN65UXD7WA.jpg?auth=d97aba50f6f678ec2ae997d9c89cd57a14e36df6d1612051a7193bfd64b2413b",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -101,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T09:17:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NO25GZCVJRIH5HPFNTNRRGNI6U.jpg?auth=99609234ff132fede63e52ee0e594b4ba50eb63ce737acf8e8b3518e290925eb",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -111,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:53:47.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JQAGTUZWBND3LDMZZPJBLFTJ6M.webp?auth=1b9b234840fb2c0242428e68d4fe98baa5d2c4b101db62410b5c0738656a7ca3",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -121,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:42:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCSVLTDUA5H4XOLKKXOQDY7UFM.jpeg?auth=7ed1793133c1fe4ca23e6f4f44a098ac05e5d6c7580616cff12bc7aac0f08220",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -141,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:04:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2AIHTO32MNPXZLTCX3YGJ4LD6M.jpg?auth=e804d0861cbdc1d498663302436a05ff36f0cd82c1ee0ebd36be5288142a822e",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -151,27 +162,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:01:15.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261011/1224224_075054_still.0000001.jpg",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sorloth, palanca del mercado",
-   "resumen": "El Atleti planea dos o tres fichajes en enero. El Fenerbahçe tienta al noruego, pero tiene que llegar a las exigencias rojiblancas. Su baja dejaría dinero y una vacante en ataque",
-   "enlace": "https://as.com/futbol/primera/sorloth-palanca-del-mercado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T07:49:05.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNRXQYUFBZNX5ME6R2LGXKNVVI.jpg?auth=d632cb4afb49ae7f93c1e30775ad3a3a7067621a8ddc37ace73cb804dcf11f6f",
-   "calor": 5.9
+   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Mes perfecto para los Celtics",
+   "titulo": "Diciembre perfecto para Boston",
    "resumen": "Los Celtics cumplen un diciembre sin derrotas, 12-0 más la final de la Copa NBA que ganaron a los Spurs, y asustan a quien se encuentran, como los Bulls en Chicago.",
    "enlace": "https://as.com/baloncesto/nba/mes-perfecto-para-los-celtics-f202612-n/",
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 5.2
+   "calor": 4.8
   },
   {
    "deporte": "beisbol",
@@ -181,8 +182,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b35d8a41dc09.jpeg",
-   "calor": 10.2,
-   "medios": 2
+   "calor": 5.8
   },
   {
    "deporte": "beisbol",
@@ -192,7 +192,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 9.9,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -203,7 +203,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.5
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +213,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -223,7 +223,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 9.3,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -234,7 +234,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "boxeo",
@@ -244,7 +244,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -254,8 +254,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": 12.5,
-   "medios": 3
+   "calor": 8.1,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -265,7 +265,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -275,7 +275,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones-9b86e0c1-focus-min0.08-0.37-400-300.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -480,7 +480,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T05:00:00.000Z",
    "imagen": null,
-   "calor": 2
+   "calor": -4
   },
   {
    "deporte": "beisbol",
@@ -6871,14 +6871,14 @@ window.DATOS = {
      [
       "Houston Rockets",
       "",
-      117.5625,
-      44.78125,
-      28.3125,
-      7.8125,
-      5.3125,
-      48.98699951171875,
-      37.161532044410706,
-      13.78125
+      117.181816,
+      44.81818,
+      28.30303,
+      7.909091,
+      5.3636365,
+      48.72200012207031,
+      36.88007295131683,
+      13.666667
      ],
      [
       "Miami Heat",
@@ -6943,14 +6943,14 @@ window.DATOS = {
      [
       "Chicago Bulls",
       "",
-      115.40625,
-      42.96875,
-      28.5,
-      7.90625,
-      5.3125,
-      46.41400146484375,
-      35.372549295425415,
-      15.28125
+      114.93939,
+      43.060608,
+      28.242424,
+      7.878788,
+      5.242424,
+      46.077999114990234,
+      35.12084484100342,
+      15.242424
      ],
      [
       "Minnesota Timberwolves",
@@ -6979,14 +6979,14 @@ window.DATOS = {
      [
       "Boston Celtics",
       "",
-      114.78125,
-      45.3125,
-      27.40625,
-      8.59375,
-      4.53125,
-      45.689998626708984,
-      37.82639503479004,
-      14.0625
+      114.78788,
+      45.424244,
+      27.151516,
+      8.727273,
+      4.5151515,
+      45.61800003051758,
+      37.789905071258545,
+      14.030303
      ],
      [
       "Dallas Mavericks",
@@ -7051,86 +7051,86 @@ window.DATOS = {
      [
       "Golden State Warriors",
       "",
-      112.63636,
-      43.81818,
-      28.363636,
-      8.272727,
-      5.121212,
-      45.21799850463867,
-      35.766422748565674,
-      15.787879
+      112.44118,
+      44.02941,
+      28.17647,
+      8.264706,
+      5.0588236,
+      45.07899856567383,
+      35.653409361839294,
+      15.764706
      ],
      [
       "Phoenix Suns",
       "",
-      111.875,
-      40.71875,
-      25.03125,
-      8.03125,
-      3.71875,
-      46.96900177001953,
-      35.88818609714508,
-      13.09375
-     ],
-     [
-      "New Orleans Pelicans",
-      "",
-      111.76471,
-      42.882355,
-      22.647058,
-      9.5,
-      5.1764708,
-      44.63100051879883,
-      33.49609375,
-      14.5
+      112.21212,
+      40.727272,
+      25,
+      8,
+      3.6363637,
+      47.02000045776367,
+      36.46649122238159,
+      13.121212
      ],
      [
       "Utah Jazz",
       "",
-      111.757576,
-      43.060608,
-      26.90909,
-      7.5757575,
-      5,
-      46.43899917602539,
-      35.43179929256439,
-      16.272728
+      111.73529,
+      43.058823,
+      26.911764,
+      7.5588236,
+      4.9117646,
+      46.30099868774414,
+      35.40372550487518,
+      16.294117
      ],
      [
       "Philadelphia 76ers",
       "",
-      111.545456,
-      41,
-      25.515152,
-      8.575758,
-      4.818182,
-      46.11600112915039,
-      34.649911522865295,
-      11.393939
+      111.70588,
+      40.882355,
+      25.352942,
+      8.6470585,
+      4.8235292,
+      46.277000427246094,
+      34.60869491100311,
+      11.382353
+     ],
+     [
+      "New Orleans Pelicans",
+      "",
+      111.34286,
+      42.82857,
+      22.571428,
+      9.571428,
+      5.114286,
+      44.58700180053711,
+      33.39749872684479,
+      14.6285715
      ],
      [
       "Detroit Pistons",
       "",
-      111.15625,
-      40.5,
-      28.03125,
-      9.4375,
-      5.40625,
-      46.301998138427734,
-      36.7972731590271,
-      13.1875
+      111.27273,
+      40.454544,
+      28.030304,
+      9.484848,
+      5.5454545,
+      46.334999084472656,
+      36.942148208618164,
+      13.242424
      ],
      [
       "Toronto Raptors",
       "",
-      110.34375,
-      41.09375,
-      27.40625,
-      9.40625,
-      4.3125,
-      45.28200149536133,
-      32.990655303001404,
-      12.875
+      110.42424,
+      41.18182,
+      27.424242,
+      9.30303,
+      4.2727275,
+      45.43299865722656,
+      32.87796080112457,
+      12.818182
      ],
      [
       "Brooklyn Nets",
@@ -7145,28 +7145,28 @@ window.DATOS = {
       16.09091
      ],
      [
-      "Washington Wizards",
-      "",
-      109.181816,
-      42.39394,
-      24.757576,
-      7.4545455,
-      6.121212,
-      45.744998931884766,
-      35.4809433221817,
-      13.878788
-     ],
-     [
       "New York Knicks",
       "",
-      108.8125,
-      44.28125,
-      26.75,
-      6.96875,
-      4.28125,
-      44.917999267578125,
-      35.74766218662262,
-      12.6875
+      109,
+      44.18182,
+      26.757576,
+      6.969697,
+      4.3030305,
+      44.99700164794922,
+      35.6330543756485,
+      12.69697
+     ],
+     [
+      "Washington Wizards",
+      "",
+      108.911766,
+      42,
+      24.764706,
+      7.470588,
+      6.0882354,
+      45.74700164794922,
+      35.39276123046875,
+      13.8529415
      ],
      [
       "LA Clippers",

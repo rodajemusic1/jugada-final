@@ -1,16 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T11:53:58.466Z",
+ "actualizado": "2026-12-31T13:09:07.237Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Es la peor manera de empezar en un equipo: el gazapo de Coudet en su rueda de presentación con el Elche",
-   "resumen": "El técnico argentino tuvo esta confusión en su presentación con el cojunto ilicitano. No ha tardado en hacerse viral.",
-   "enlace": "https://as.com/futbol/videos/es-la-peor-manera-de-empezar-en-un-equipo-el-gazapo-de-coudet-en-su-rueda-de-presentacion-con-el-elche-f202612-v/",
+   "titulo": "Casi un mes sin Courtois",
+   "resumen": "Sufre un esguince de grado 2, sin afectación del peroné, en el tobillo derecho. Sucedió en una mala caída durante el entrenamiento con público. Entre tres y cuatro semanas de baja.",
+   "enlace": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-31T11:46:59.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJLOPYE4CZD3VO4KNIF4X7SOEY.png?auth=9822e111765ce8e6ef9d868be739d2b7fd2c768b1cf2056801681a95b82601d4",
-   "calor": 11.4,
+   "fecha": "2026-12-31T12:55:42.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254468_100305_still.0000001.jpg",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi",
+   "resumen": "El mediocampista del Xeneize se quedó con el galardón entregado por un medio uruguayo y se impuso en la pulseada sobre la Pulga",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/leandro-paredes-le-gano-a-lionel-messi-y-fue-elegido-como-el-mejor-jugador-de-america-en-2026-el-llamativo-registro-del-rosarino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T12:39:28.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
+   "calor": 11.3,
    "medios": 2
   },
   {
@@ -19,9 +29,132 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
    "fuente": "AS",
-   "fecha": "2026-12-31T11:41:52.000Z",
+   "fecha": "2026-12-31T12:29:16.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Simeone acaba el año sonriendo: Sorloth y Lookman, con el grupo",
+   "resumen": "El Atlético despidió el 2026 con buen ambiente en la sesión de trabajo en Majadahonda. Hancko trabajó con todos, el delantero noruego también y el nigeriano hizo una parte del entrenamiento junto al…",
+   "enlace": "https://as.com/futbol/simeone-acaba-el-ano-sonriendo-sorloth-y-lookman-con-el-grupo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T12:25:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKI3H2VODZBS7LQ6GHELSB5RI4.jpg?auth=dfe8ea5fc835a434ec25c233183f8017b3e072de56103d62a69ba0877aa4e574",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Hasta que quiera Stephen Curry",
+   "resumen": "Los Warriors se mueven para ofrecer al jugador más importante de su historia una última oportunidad. Muy difíicil y que exige optimismo... pero oportunidad.",
+   "enlace": "https://as.com/baloncesto/nba/hasta-que-quiera-stephen-curry-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T12:24:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Sevilla cerca a Gorosabel",
+   "resumen": "Luis García Plaza tuvo en el Alavés al lateral derecho, que no ha jugado un solo minuto con el Espanyol y apunta a cortar su cesión desde el Athletic. Llegaría a Nervión estos días.",
+   "enlace": "https://as.com/futbol/primera/el-sevilla-cerca-a-gorosabel-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T12:13:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ELABGSLERRDCHC3ZMZABSUYDMM.jpg?auth=729b0b33238527c938889dcc1dc839e15afadced2a87295ed1d09972ed945f90",
+   "calor": 7
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Towns lidera triunfo con 20 puntos, 14 rebotes y ocho asistencias",
+   "resumen": "El entrenador de los Knicks, Mike Brown, fue expulsado en el tercer cuarto después de discutir con un árbitro por una falta no sancionada mientras el Jazz reaccionaba.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/towns-lidera-triunfo-20-puntos-14-rebotes-ocho-asistencias_935646.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T12:05:09.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
+   "calor": 11,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "38 fichajes para enero",
+   "resumen": "Los clubes de LaLiga buscan apuntalar sus defensas con 14 incorporaciones y reforzar el ataque para el mercado invernal, que abrirá hasta el 1 de febrero.",
+   "enlace": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:59:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDGV7IQMBGEBAT35SVTTEAO2U.jpg?auth=686c3eff7227369f5d069f3c892c60459a1e54a7e16cd809b8220f7db0ed4223",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine ya tiene historia en Cornellà",
+   "resumen": "El ‘10’ del Barça, que regresa después de un mes parado, cantó el alirón de la Liga número 28 del Barça con un golazo, sacó de quicio a Cabrera y se fue sin hacer ruido. En marzo, fue testigo durante…",
+   "enlace": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:57:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEIYOYSJTFDJ5HJJERA44FA2ZA.jpg?auth=4b5d0f577de48016ab2790cbc74a762014883b648073cb75221696c924e5190e",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El gafe físico frena a Zakaria, baja ante el Celta",
+   "resumen": "El delantero del Depor sufre una lesión muscular en el último entrenamiento y se queda fuera del duelo ante el Celta a tres días del derbi.",
+   "enlace": "https://as.com/futbol/primera/el-gafe-fisico-frena-a-zakaria-baja-ante-el-celta-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:55:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2VTYVE62TJF4RGJOQCSCMKB7FU.jpg?auth=3000b14d201a3dcaff3e1dd26dd8de08aa94a79d34b0c2b43bdca96792293813",
+   "calor": 6.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Warriors superan a Rockets 106-105 en la NBA, Lendeborg aporta 19 puntos",
+   "resumen": "Stephen Curry se perdió su segundo partido consecutivo por una contusión ósea en la rodilla derecha.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/warriors-superan-rockets-106-105-nba-lendeborg-aporta-19-puntos_935644.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T11:54:46.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3641d60983c.webp",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Es la peor manera de empezar en un equipo: el gazapo de Coudet en su rueda de presentación con el Elche",
+   "resumen": "El técnico argentino tuvo esta confusión en su presentación con el cojunto ilicitano. No ha tardado en hacerse viral.",
+   "enlace": "https://as.com/futbol/videos/es-la-peor-manera-de-empezar-en-un-equipo-el-gazapo-de-coudet-en-su-rueda-de-presentacion-con-el-elche-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:46:59.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YJLOPYE4CZD3VO4KNIF4X7SOEY.png?auth=9822e111765ce8e6ef9d868be739d2b7fd2c768b1cf2056801681a95b82601d4",
+   "calor": 10.8,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
+   "resumen": "El delantero, con serias opciones de dejar el club, dedica más de una hora a firmar autógrafos. La afición perica despide 2026 con la consigna de iniciar 2027 derrotando al Barcelona.",
+   "enlace": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:39:29.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2N3EI22XXBCQHBBDMDNOAR7NNE.jpeg?auth=f66b45c1ab40a529f5bd66ef1247e86a2d57d1ec264484abcda9e50f08fa962d",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lukaku, llegada inminente",
+   "resumen": "El delantero belga ultima su desvinculación del Fenerbahçe y tiene un acuerdo cerrado con el Celta.",
+   "enlace": "https://as.com/futbol/primera/lukaku-llegada-inminente-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:39:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/B7LKHLWLURAIHMVXI6QUE7U3KY.jfif?auth=c19b2cd979a4501a41759aa108529fc43cb429bfbe6c9a9cd73f0a8206b25a86",
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pablo: “Si un club quiere a un jugador nuestro, sabe lo que tiene que hacer: pagar la cláusula”",
+   "resumen": "El entrenador del Castellón compareció hoy pese al que el partido contra el Oviedo se disputa el domingo.",
+   "enlace": "https://as.com/futbol/pablo-si-un-club-quiere-a-un-jugador-nuestro-sabe-lo-que-tiene-que-hacer-pagar-la-clausula-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T11:33:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QI3V52OG55DRLFYYQHBQRFW5ZU.jpg?auth=da6477d989e04e7b880ba098b4a1126e507b6ddfe0e8e8836eaa321b091b284e",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -31,108 +164,28 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:24:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WSSHFI4X7ZBKNKLGD4CLXWZSJY.jpg?auth=0310ed8c5f496ad7594189a5742fb20929e9a1063e9043301ceea6705469004d",
-   "calor": 11.3,
+   "calor": 10.6,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Olmo, el jugador poliédrico",
-   "resumen": "Su recital como ‘8’ en los últimos partidos del Barça habla de un futbolista con un nivel de conocimiento altísimo del juego; y con gran capacidad de adaptación. Vive su mejor momento como azulgrana…",
-   "enlace": "https://as.com/futbol/primera/olmo-el-jugador-poliedrico-f202612-n/",
+   "titulo": "Fiesta en Valdebebas: “Cuando mis hijos ven esto por la tele se emocionan”",
+   "resumen": "Los jugadores de la plantilla estuvieron acompañados en el último entrenamiento de 2026.",
+   "enlace": "https://as.com/futbol/primera/fiesta-en-el-real-madrid-noto-que-me-quieren-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-31T09:55:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SDOJ2YSD7RJWXCRQCAXBCZBZWQ.jpg?auth=ffa8b787ecbcf4982e3949b3ee24fca41d5c8f3df477813a0358a7a0ebc4a05e",
-   "calor": 6.5
+   "fecha": "2026-12-31T11:19:17.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/375A4BB2VVJYPJREULR3GLVKZM.jpg?auth=01dbdd9ffb1e0edbb420a0f385c2827bd16d8a8132ad3a5484ed69805aed2644",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
-   "titulo": "Alarma con Courtois",
-   "resumen": "Preocupante lesión durante el entrenamiento con público. Un mal apoyo en los primeros 15′: es el tobillo derecho. Tuvo que ser ayudado a levantarse y se marchó con dolor al apoyar.",
-   "enlace": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/",
+   "titulo": "Éric Hély: “Konaté era centrocampista, pero le convencimos para ser un fabuloso central”",
+   "resumen": "“Era humilde, educado y trabajador, se implicaba en todo”, recuerda Éric Hély, director de la Academia del Sochaux, a donde llegó con 15 años. Fue un pilar en su madurez.",
+   "enlace": "https://as.com/futbol/primera/eric-hely-konate-era-centrocampista-pero-le-convencimos-para-ser-un-fabuloso-central-f202612-n/",
    "fuente": "AS",
-   "fecha": "2026-12-31T09:54:40.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254468_100305_still.0000001.jpg",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bryan Zaragoza, vitamina anti-Barça",
-   "resumen": "El extremo tiene como su rival predilecto a los azulgrana, a quienes marcó con Granada y Osasuna, y en AS ya avisó sobre este derbi: “Algo haremos, estamos preparándolo”.",
-   "enlace": "https://as.com/futbol/primera/bryan-zaragoza-vitamina-anti-barca-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:47:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ESWXWF6IRBBBDAE3KKYB32ZSWQ.png?auth=db56af87a70529d60e8ab09a660828ff1e96e3d48edc20f9873257bddcac6e5c",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La Real despide un año inolvidable con Soler de vuelta",
-   "resumen": "El conjunto txuri-urdin cierra un 2026 marcado por la Copa del Rey con la recuperación del centrocampista valenciano antes de recibir este sábado a Osasuna.",
-   "enlace": "https://as.com/futbol/primera/la-real-despide-un-ano-inolvidable-con-soler-de-vuelta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:29:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BRSIBBAU4FGYNNPXGVGSGDDAFE.jpg?auth=96236ed661c1d1942af93149ee58c4fcdc89980b45a8925007ecdaa684f6b997",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Adiós al año de nuestras vidas",
-   "resumen": "El Rayo se despide de este 2026 único, en el que consiguió jugar la primera final europea de su historia. Más de 11.000 aficionados le acompañaron hasta Leipzig.",
-   "enlace": "https://as.com/futbol/primera/adios-al-ano-de-nuestras-vidas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:28:49.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GBM3KASUAVCQNJSW5EWH3J6MKY.jpg?auth=acc1ba0541421ec98a8bf06250bb8121c17025db1afd4580fcd2bf92028c31cc",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los propósitos del Getafe en 2027",
-   "resumen": "El conjunto azulón espera un año cargado de retos deportivos e institucionales. Europa, la mayor ilusión.",
-   "enlace": "https://as.com/futbol/primera/los-propositos-del-getafe-en-2027-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:23:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PFUIK4J6WNME5GCOE23CTUWFTE.jpg?auth=559258147536a573e89a14f511a14b6c72875cecb2b09d2f71fab6e55976cc0c",
+   "fecha": "2026-12-31T10:29:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MF67JPMCSZA2PFBTEFYGDVNG3M.png?auth=c958f20fa64e0fde97a1ef76d35c9a84b7071aef3262609ee10319aa8a8928fe",
    "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fofana, loco por el Sevilla",
-   "resumen": "El centrocampista francés, que ha renacido futbolísticamente, declara en las redes su amor por el club de Nervión: “Fue la mejor decisión, estoy contento de estar aquí”.",
-   "enlace": "https://as.com/futbol/primera/fofana-loco-por-el-sevilla-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:19:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6TBDQCFDRZHO7GOGIN65UXD7WA.jpg?auth=d97aba50f6f678ec2ae997d9c89cd57a14e36df6d1612051a7193bfd64b2413b",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los ‘mirlos blancos’ del mercado",
-   "resumen": "Voracidad por los jóvenes entre los gigantes europeos. Unos nombres que se comprarán a golpe de talonario.",
-   "enlace": "https://as.com/futbol/internacional/los-mirlos-blancos-del-mercado-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T09:17:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NO25GZCVJRIH5HPFNTNRRGNI6U.jpg?auth=99609234ff132fede63e52ee0e594b4ba50eb63ce737acf8e8b3518e290925eb",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pesquer y el tapón del lateral izquierdo",
-   "resumen": "El Barça intenta renovar el contrato al lateral izquierdo de Llinars, pero tiene que resolver el stock de una posición en la que este curso han jugado Espart, Cancelo, Balde y Gerard Martín. Varios…",
-   "enlace": "https://as.com/futbol/primera/pesquer-y-el-tapon-del-lateral-izquierdo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T08:53:47.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JQAGTUZWBND3LDMZZPJBLFTJ6M.webp?auth=1b9b234840fb2c0242428e68d4fe98baa5d2c4b101db62410b5c0738656a7ca3",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Canós hace sitio a Dovbyk",
-   "resumen": "El extremo llega a un acuerdo para la rescisión de su contrato, libera espacio y deja una ficha libre.",
-   "enlace": "https://as.com/futbol/canos-hace-sitio-a-dovbyk-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T08:42:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCSVLTDUA5H4XOLKKXOQDY7UFM.jpeg?auth=7ed1793133c1fe4ca23e6f4f44a098ac05e5d6c7580616cff12bc7aac0f08220",
-   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -142,27 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rubí Blanc: “Es más difícil el fútbol que perseguir el narcotráfico”",
-   "resumen": "El que fuera administrador judicial del Atlético explica las complejidades de luchar contra el blanqueo de capitales en el fútbol.",
-   "enlace": "https://as.com/futbol/primera/rubi-blanc-es-mas-dificil-el-futbol-que-perseguir-el-narcotrafico-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T08:04:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2AIHTO32MNPXZLTCX3YGJ4LD6M.jpg?auth=e804d0861cbdc1d498663302436a05ff36f0cd82c1ee0ebd36be5288142a822e",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Esperando a Asensio",
-   "resumen": "El español apura su proceso de recuperación para volver en 2027 como un tiro. El Fenerbahçe le espera.",
-   "enlace": "https://as.com/futbol/internacional/esperando-a-asensio-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T08:01:15.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261011/1224224_075054_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -172,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 4.8
+   "calor": 4.1
   },
   {
    "deporte": "beisbol",
@@ -182,7 +215,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b35d8a41dc09.jpeg",
-   "calor": 5.8
+   "calor": 9.1,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -192,7 +226,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 9.5,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -203,7 +237,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.1
+   "calor": 6.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +248,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -223,7 +258,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 8.9,
+   "calor": 8.2,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Estrellas vienen de atrás para vencer a los Tigres",
+   "resumen": "Las Estrellas Orientales derrotaron 6-5 a los Tigres del Licey con una remontada de cuatro carreras en la novena entrada , en un partido correspondiente al Round Robin del torneo de béisbol…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/31/lidom-estrellas-vienen-de-atras-para-vencer-a-los-tigres/3762951",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-31T02:32:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom--estrellas-vienen-de-atras-para-vencer-a-los-tigres-18ec0f5c-focus-0.02-0.57-400-300.jpg",
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -234,7 +280,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 4.7
+   "calor": 4.1
   },
   {
    "deporte": "boxeo",
@@ -244,7 +290,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "beisbol",
@@ -254,7 +300,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": 8.1,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -265,7 +311,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -368,26 +414,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Bilbao ya se ve en la Copa",
-   "resumen": "Los ‘hombres de negro’ siguen siendo una roca en casa y remontan tras una mala primera parte ante el Lleida.",
-   "enlace": "https://as.com/baloncesto/bilbao-ya-se-ve-en-la-copa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T19:30:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Sekulic se quema en el Bósforo",
-   "resumen": "En una actuación humillante para su afición, los azulgrana, con su entrenador al borde de la destitución, cierran el año arrastrándose contra el Efes de Laso: 101-75. Las próximas horas podrían traer…",
-   "enlace": "https://as.com/baloncesto/euroliga/sekulic-se-quema-en-el-bosforo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T19:29:09.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Luis Peña, de las Águilas, gana el premio Novato del Año de LIDOM 2026-2027",
    "resumen": "Se llevó la distinción con una convincente votación de 146 puntos, producto de 22 sufragios de primer lugar, 11 de segundo y tres de tercero, para un total de 36 votos recibidos.",
@@ -428,17 +454,6 @@ window.DATOS = {
    "fecha": "2026-12-30T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
    "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Un Real Madrid en horas muy bajas",
-   "resumen": "El equipo de Pedro Martínez dio una gran sensación de impotencia contra el Dubai BC, ve lejos el factor cancha en cuartos y marcha en su peor ritmo en una fase regular.",
-   "enlace": "https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T14:23:51.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 5.5,
    "medios": 2
   },
   {
@@ -490,17 +505,6 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T03:27:47.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347a230bde4.r_d.839-463-0.jpeg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Smeltzer y Moore guían a las Águilas, vencen al Escogido y empatan en la cima",
-   "resumen": "En su presentación más sólida de la temporada, el zurdo Smeltzer lanzó cinco entradas en blanco, limitando a la ofensiva rival a apenas un hit, un boleto y cinco ponches .",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261229/smeltzer-moore-guian-aguilas-vencen-escogido-empatan-cima_935514.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-30T03:09:25.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34758859b1c.r_d.620-370-0.jpeg",
    "calor": 1.5,
    "medios": 2
   },

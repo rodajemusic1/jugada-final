@@ -1,7 +1,27 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T14:09:53.148Z",
+ "actualizado": "2026-12-31T15:01:44.855Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barcelona ya negocia con Paolo Galbiati",
+   "resumen": "Después de una reunión de emergencia tras dos debacles seguida, en el Clásico de Liga y en Estambul en Euroliga, el destino de Sekulic ha quedado sellado.",
+   "enlace": "https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T14:51:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T14:21:00.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mbappé, rey indiscutible",
@@ -10,7 +30,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T13:57:19.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4XIJMZFIBCGVE2XKBEGZJHRF4.jpg?auth=97526f799169d2fa9f90ffdb9fcc972219021c7bc9e2a9c325c3f768768c54bc",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -20,18 +40,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b365ec1e515e.jpeg",
-   "calor": 13.4,
+   "calor": 13,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T13:48:15.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -41,7 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T13:45:39.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6LXSLQIIHJE6HLCJAO4ERWGC5M.jpg?auth=727e78cd7d105fe110acd2d5ede3e2bd360c7ed2de4fb91b72cda773e43e5921&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -51,7 +61,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T13:42:30.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HUKGO7ZQNVDZBAPZHN5FCZSIR4.jpeg?auth=520e06746e40549ce17dad09e92dd1a462a337f0ad31cde4bab004baf72881d4",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -61,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T13:30:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMATSXLONJHV3AW7HEE7F5JRBE.jpg?auth=ab20ada8e2f4d0de2731620b30834284d8a2cd506309e4fb624cb24e6573cb11",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -71,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T13:19:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VBCRYA4E45AK7AXMVLF5K7TUHU.png?auth=0ae6b4d18080feecbae8e0340439f9a31d3c59000da6e2d75ce5dd92d63dd572",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -81,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:55:42.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254468_100305_still.0000001.jpg",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -91,7 +101,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 14.7,
+   "calor": 14.3,
    "medios": 3
   },
   {
@@ -102,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:25:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKI3H2VODZBS7LQ6GHELSB5RI4.jpg?auth=dfe8ea5fc835a434ec25c233183f8017b3e072de56103d62a69ba0877aa4e574",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -112,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -123,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:13:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ELABGSLERRDCHC3ZMZABSUYDMM.jpg?auth=729b0b33238527c938889dcc1dc839e15afadced2a87295ed1d09972ed945f90",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -133,7 +143,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 14.5,
+   "calor": 14,
    "medios": 3
   },
   {
@@ -144,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:59:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDGV7IQMBGEBAT35SVTTEAO2U.jpg?auth=686c3eff7227369f5d069f3c892c60459a1e54a7e16cd809b8220f7db0ed4223",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -154,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:57:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEIYOYSJTFDJ5HJJERA44FA2ZA.jpg?auth=4b5d0f577de48016ab2790cbc74a762014883b648073cb75221696c924e5190e",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -164,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:55:33.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2VTYVE62TJF4RGJOQCSCMKB7FU.jpg?auth=3000b14d201a3dcaff3e1dd26dd8de08aa94a79d34b0c2b43bdca96792293813",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +184,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 10.4,
+   "calor": 9.9,
    "medios": 2
   },
   {
@@ -185,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:39:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2N3EI22XXBCQHBBDMDNOAR7NNE.jpeg?auth=f66b45c1ab40a529f5bd66ef1247e86a2d57d1ec264484abcda9e50f08fa962d",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -195,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T11:39:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/B7LKHLWLURAIHMVXI6QUE7U3KY.jfif?auth=c19b2cd979a4501a41759aa108529fc43cb429bfbe6c9a9cd73f0a8206b25a86",
-   "calor": 6.2
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
@@ -205,7 +215,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T09:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon-196e32fa-focus-0.08-0.33-400-300.jpg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -216,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 3.6
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -236,7 +246,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35d8a41dc09.r_d.414-292-0.jpeg",
-   "calor": 8.6,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -247,7 +257,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 8.3,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -258,7 +268,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -269,7 +279,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T02:55:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.51-400-300.jpg",
-   "calor": 9.9,
+   "calor": 9.5,
    "medios": 3
   },
   {
@@ -280,7 +290,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 7.8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -291,7 +301,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T02:40:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-0.04-0.27-400-300.jpg",
-   "calor": 11.8,
+   "calor": 11.5,
    "medios": 3
   },
   {
@@ -302,7 +312,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -313,7 +323,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T02:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom--estrellas-vienen-de-atras-para-vencer-a-los-tigres-18ec0f5c-focus-0.02-0.57-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -324,7 +334,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 3.6
+   "calor": 3.5
   },
   {
    "deporte": "boxeo",
@@ -408,16 +418,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El suplicio de Karim López",
-   "resumen": "El alero mexicano de los Grizzlies será operado por una lesión “de alto grado” en los isquiotibiales. El tiempo de recuperación dependerá de su evolución.",
-   "enlace": "https://mexico.as.com/masdeporte/el-suplicio-de-karim-lopez-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T20:33:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4MAYF5BFVNBNN735F5GBALFJY.jpg?auth=f840cb6086ca7f764d974824713037f4582d529bd2259809f6e40b751530151b",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Luis Peña, de las Águilas, gana el premio Novato del Año de LIDOM 2026-2027",
    "resumen": "Se llevó la distinción con una convincente votación de 146 puntos, producto de 22 sufragios de primer lugar, 11 de segundo y tres de tercero, para un total de 36 votos recibidos.",
@@ -488,7 +488,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T08:15:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -530,16 +530,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-29T11:48:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Jake Paul: “Tengo que decidir si sigo peleando o no”",
-   "resumen": "En declaraciones en el World Sports Summit el boxeador deja entrever su retirada tras su derrota ante Doumbé y asegura que, si vuelve a competir, lo haría ante KSI.",
-   "enlace": "https://as.com/masdeporte/polideportivo/jake-paul-tengo-que-decidir-si-sigo-peleando-o-no-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T07:26:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DRM5NYBYDFNR5ONKSPSPBIHEYI.jpg?auth=c6e424c573bb86288167a9f8074bd9e1fc61324c9882391b658e0cf2a94833b7",
    "calor": -4.5
   },
   {
@@ -6621,15 +6611,15 @@ window.DATOS = {
      [
       "Josh Giddey",
       "Bulls",
-      30,
-      28.733334,
-      10.533334,
-      6.8,
-      8.966666,
-      0.46666667,
-      0.5,
-      42,
-      1.1333333
+      31,
+      28.483871,
+      10.451612,
+      6.7419353,
+      8.870968,
+      0.4516129,
+      0.516129,
+      41.290000915527344,
+      1.1290323
      ],
      [
       "Davion Mitchell",
@@ -6699,28 +6689,28 @@ window.DATOS = {
      [
       "Collin Murray-Boyles",
       "Raptors",
-      26,
-      24.846153,
-      11.5,
-      5.9615383,
-      2.1153846,
-      1.8461539,
-      1.3076923,
-      49.090999603271484,
-      0.53846157
+      27,
+      25.074074,
+      11.666667,
+      6,
+      2.2222223,
+      1.7777778,
+      1.2962962,
+      49.130001068115234,
+      0.5555556
      ],
      [
       "VJ Edgecombe",
       "76ers",
-      32,
-      34.0625,
-      13.46875,
-      5.53125,
-      4.46875,
-      1.71875,
-      0.5,
-      44.891998291015625,
-      1.625
+      33,
+      33.909092,
+      13.30303,
+      5.4848485,
+      4.3939395,
+      1.6969697,
+      0.5151515,
+      44.946998596191406,
+      1.5757576
      ],
      [
       "Aday Mara",
@@ -6738,15 +6728,15 @@ window.DATOS = {
      [
       "Alex Sarr",
       "Wizards",
-      32,
-      26.75,
-      10.71875,
-      6.125,
-      1.5625,
-      0.75,
-      1.5625,
-      48.70800018310547,
-      1.40625
+      33,
+      26.90909,
+      11.121212,
+      6.060606,
+      1.5454545,
+      0.72727275,
+      1.5757576,
+      50,
+      1.4242424
      ],
      [
       "Daniel Gafford",
@@ -7521,14 +7511,14 @@ window.DATOS = {
       9.058824
      ],
      [
-      "Josh Giddey",
-      "Bulls",
-      8.966666
-     ],
-     [
       "Nikola Jokic",
       "Nuggets",
       8.935484
+     ],
+     [
+      "Josh Giddey",
+      "Bulls",
+      8.870968
      ]
     ]
    },

@@ -1,7 +1,29 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T04:04:18.672Z",
+ "actualizado": "2026-12-31T05:08:06.227Z",
  "noticias": [
+  {
+   "deporte": "beisbol",
+   "titulo": "Estrellas, con un racimo de 4 carreras en el noveno, vencen al Licey",
+   "resumen": "Las Estrellas Orientales fabricaron un dramático rally de cuatro carreras en la novena entrada para vencer 6-5 a los Tigres del Licey en el",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261231/estrellas-racimo-4-carreras-noveno-vencen-licey_935639.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T04:25:32.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b35d8a41dc09.jpeg",
+   "calor": 13.1,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Aderlin decide el triunfo de las Águilas sobre el Escogido en la entrada 11",
+   "resumen": "Aderlin Rodríguez conectó un sencillo productor con las bases llenas en la parte baja de la undécima entrada y las Águilas Cibaeñas dejaron",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/aderlin-decide-triunfo-aguilas-sobre-escogido-entrada-11_935638.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T03:48:43.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
+   "calor": 12.8,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Las perlitas de las vacaciones de Lionel Messi: tres horas de pádel, anécdotas y el detalle que causó furor",
@@ -10,7 +32,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T03:36:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OQGQSAIGSREGFKMXHNRISHEP6M.jpg?auth=84f98a2d4f235ee4e345eca5f6107cef7ffa7f47f96139bdc4a3e222587cf044&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T03:13:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3HQJMPRN2BAQRCOTZCEGC4LGYU.jpg?auth=d35f7e4c97d0e2e3e9e013772f5b10487c62cbdbd7d400eb9858f335cd8bae32",
-   "calor": 7.1
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -30,7 +52,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +62,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 8.8
+   "calor": 8.3
   },
   {
    "deporte": "beisbol",
@@ -50,7 +72,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 12.8,
+   "calor": 12.2,
    "medios": 2
   },
   {
@@ -61,7 +83,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 8.6
+   "calor": 8.1
   },
   {
    "deporte": "boxeo",
@@ -71,7 +93,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 8.2
+   "calor": 7.7
   },
   {
    "deporte": "beisbol",
@@ -81,7 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -91,8 +113,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T23:59:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WG26EMB2MRECXNUI7JJ47H2BG4.png?auth=a9b6c630e6b284f93604f649ca5a43694f17639ff3545c70c6fe0fd982d55dc7&smart=true&width=2752&height=1536",
-   "calor": 13.5,
+   "calor": 12.9,
    "medios": 3
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lidom: Deyvison de los Santos aprende a dominar las emociones",
+   "resumen": "A Deyvison de los Santos , la liga dominicana le ha dejado algo más que buenos números. En un torneo donde cada partido se vive con intensidad, el inicialista asegura que su mayor aprendizaje ha sido…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/30/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones/3762700",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-30T23:59:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones-9b86e0c1-focus-min0.08-0.37-400-300.jpg",
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -102,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T23:16:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254405_231454_still.0000001.jpg",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -112,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TBQPICYA5VOPVBMNXZKOWPRTVI.jpg?auth=b4cccfcfb2486ea0182b896dabdb4aab894d8e620e426a3a0c5cfd8920eaaae7",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -122,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CEWWFUM2CZHW5LSYDCWUMYYG3E.jpg?auth=c90b55f1136db6ff913d5d6719f1bc7f8cf63720ed7d55f3cb2536ce706ea46e",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -132,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:41:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNPWQYKZJVYYOX7MDO5DV3UZFQ.jpg?auth=d55ef81222e9a9b88a7854c7f92192210d990644619fceb59fdec63b4177e349",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -142,7 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:38:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -152,7 +184,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:31:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -162,7 +194,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -172,7 +204,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:28:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -182,7 +214,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:19:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OH35CSXJ7FNUPLSLK3ZGZAHKVY.jpg?auth=cc031891e887c42a64e09780bce008c85925eceaf9839a5c17ce9be741bcb1d7",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -192,7 +224,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIXRXQ6MVNJIROMFGFSF42WSSU.jpg?auth=ab439d864b4c381c17b626008410c5c682eb2f33ea55e44c4d932f8dfc157fa3",
-   "calor": 4.5
+   "calor": 4
   },
   {
    "deporte": "futbol",
@@ -202,7 +234,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T21:45:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
-   "calor": 12.3,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -213,7 +245,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:34:20.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254402_230655_still.0000001.jpg",
-   "calor": 4.3
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -223,7 +255,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:27:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254401_230610_still.0000001.jpg",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -233,7 +265,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:22:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDRXAJVUOYDG4EVZXXISDCGVNI.jpg?auth=8286a2de0442c61a8a03314e829e6719c61194496027e41729498c9e9bd5f259",
-   "calor": 4.2
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +275,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:04:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +285,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T20:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.05-0.5-400-300.jpg",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +295,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:30:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +305,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:10:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 3.6
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -283,7 +315,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:03:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -293,7 +325,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
-   "calor": 3.4
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -303,7 +335,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:38:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +345,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:30:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -323,7 +355,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:29:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "beisbol",
@@ -333,7 +365,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -344,7 +376,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "beisbol",
@@ -354,7 +386,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -463,39 +495,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Estrellas disparan 14 hits en el triunfo sobre Licey 8-2",
-   "resumen": "Las Estrellas Orientales combinaron una ofensiva de 14 indiscutibles , lideradas por Ronny Simón , además de un pitcheo efectivo en situaciones comprometidas para derrotar 8-2 a los Tigres del Licey…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/estrellas-disparan-14-hits-en-el-triunfo-sobre-licey-8-2/3761798",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-29T23:38:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/30/estrellas-disparan-14-hits-en-el-triunfo-sobre-licey-8-2-649dc43d-focus-min0.04-0.58-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Erik González repite como Caballero del Año de Lidom",
-   "resumen": "El respeto y la admiración que Erik González se ha ganado a lo largo de su carrera entre compañeros y adversarios volvieron a quedar de mani",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261229/erik-gonzalez-repite-caballero-ano-lidom_935451.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-29T23:37:35.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b3433211f327.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Águilas vencen a los Leones en el Quisqueya",
-   "resumen": "Las Águilas Cibaeñas derrotaron 3-2 a los Leones del Escogido este martes en el estadio Quisqueya Juan Marichal , resultado que dejó a ambos equipos empatados en el primer lugar del Round Robin de…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-aguilas-vencen-a-los-leones-en-el-quisqueya/3761795",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-29T23:25:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom--aguilas-vencen-a-los-leones-en-el-quisqueya-bd39e597-focus-min0.02-0.28-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Noel Reyes, dominicano residente en Japón, gana dos títulos internacionales",
    "resumen": "El pugilista vegano, residente en Japón, Noel Reyes Cepeda (Zapatoki), ganó dos títulos internacionales al vencer por abandono en el primer",
@@ -537,6 +536,106 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910223",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T02:00Z",
+   "titulo": "Devin Booker anota 36 y los Suns vencen a los 76ers",
+   "entradilla": "Los Suns derrotaron 123-117 a los 76ers el miércoles 30 de diciembre en el Mortgage Matchup Center.",
+   "parrafos": [
+    "Por los Suns, Devin Booker fue el máximo anotador con 36 puntos y Khaman Maluach capturó 8 rebotes.",
+    "El último cuarto marcó la diferencia: los Suns lo ganaron 33-27.",
+    "En los 76ers, Jaylen Brown fue el máximo anotador con 36 puntos y 6 rebotes y Tyrese Maxey repartió 8 asistencias.",
+    "Los Suns quedan con récord de 17-16; los 76ers, con 22-12."
+   ],
+   "marcador": {
+    "visita": "76ers",
+    "vc": 117,
+    "local": "Suns",
+    "lc": 123
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "76ers",
+      33,
+      25,
+      32,
+      27,
+      117
+     ],
+     [
+      "Suns",
+      26,
+      29,
+      35,
+      33,
+      123
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910224",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T02:00Z",
+   "titulo": "Los Knicks remontan en el último cuarto y superan 115-111 a los Jazz",
+   "entradilla": "Los Knicks derrotaron 115-111 a los Jazz el miércoles 30 de diciembre en el Delta Center.",
+   "parrafos": [
+    "Por los Knicks, OG Anunoby fue el máximo anotador con 25 puntos y Karl-Anthony Towns capturó 13 rebotes.",
+    "El primer cuarto marcó la diferencia: los Knicks lo ganaron 44-29. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
+    "En los Jazz, Lauri Markkanen fue el máximo anotador con 24 puntos, Mo Bamba capturó 12 rebotes y Keyonte George repartió 11 asistencias.",
+    "Los Knicks quedan con récord de 17-16; los Jazz, con 9-25."
+   ],
+   "marcador": {
+    "visita": "Knicks",
+    "vc": 115,
+    "local": "Jazz",
+    "lc": 111
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Knicks",
+      44,
+      23,
+      17,
+      31,
+      115
+     ],
+     [
+      "Jazz",
+      29,
+      28,
+      32,
+      22,
+      111
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910222",
    "tipo": "cronica",
@@ -3346,13 +3445,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-31T03:00Z",
+   "local": "Warriors",
+   "visita": "Rockets",
+   "lc": 98,
+   "vc": 96,
+   "vivo": true,
+   "estado": "4:46 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-31T02:00Z",
    "local": "Suns",
    "visita": "76ers",
-   "lc": 106,
-   "vc": 93,
-   "vivo": true,
-   "estado": "8:10 - 4th"
+   "lc": 123,
+   "vc": 117,
+   "estado": "Final",
+   "cid": "c-nba-401910223"
   },
   {
    "deporte": "baloncesto",
@@ -3360,21 +3470,10 @@ window.DATOS = {
    "fecha": "2026-12-31T02:00Z",
    "local": "Jazz",
    "visita": "Knicks",
-   "lc": 87,
-   "vc": 80,
-   "vivo": true,
-   "estado": "1:55 - 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T03:00Z",
-   "local": "Warriors",
-   "visita": "Rockets",
-   "lc": 55,
-   "vc": 52,
-   "vivo": true,
-   "estado": "15.9 - 2nd"
+   "lc": 111,
+   "vc": 115,
+   "estado": "Final",
+   "cid": "c-nba-401910224"
   },
   {
    "deporte": "baloncesto",
@@ -3843,9 +3942,9 @@ window.DATOS = {
       [
        "Philadelphia 76ers",
        22,
-       11,
-       ".667",
-       "3"
+       12,
+       ".647",
+       "3.5"
       ],
       [
        "Miami Heat",
@@ -3877,10 +3976,10 @@ window.DATOS = {
       ],
       [
        "New York Knicks",
+       17,
        16,
-       16,
-       ".500",
-       "8.5"
+       ".515",
+       "8"
       ],
       [
        "Cleveland Cavaliers",
@@ -4008,10 +4107,10 @@ window.DATOS = {
       ],
       [
        "Phoenix Suns",
+       17,
        16,
-       16,
-       ".500",
-       "11.5"
+       ".515",
+       "11"
       ],
       [
        "Golden State Warriors",
@@ -4023,9 +4122,9 @@ window.DATOS = {
       [
        "Utah Jazz",
        9,
-       24,
-       ".273",
-       "19"
+       25,
+       ".265",
+       "19.5"
       ],
       [
        "New Orleans Pelicans",

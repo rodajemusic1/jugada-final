@@ -1,7 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T03:07:58.249Z",
+ "actualizado": "2026-12-31T04:04:18.672Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Las perlitas de las vacaciones de Lionel Messi: tres horas de pádel, anécdotas y el detalle que causó furor",
+   "resumen": "El astro disfruta de sus últimos días en Rosario, pero también se entrena con diversas actividades. Los detalles",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/las-perlitas-de-las-vacaciones-de-lionel-messi-tres-horas-de-padel-anecdotas-y-el-detalle-que-causo-furor/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T03:36:00.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OQGQSAIGSREGFKMXHNRISHEP6M.jpg?auth=84f98a2d4f235ee4e345eca5f6107cef7ffa7f47f96139bdc4a3e222587cf044&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Atlante cumple el deseo del ‘Piojo’ Herrera: ficha a dos delanteros para el Clausura 2027",
+   "resumen": "Atlante cumplió el primer deseo de Miguel Herrera para Año Nuevo. Ya la trajo dos delanteros al ‘Piojo’ de cara al Clausura 2027 que arranca en enero.",
+   "enlace": "https://mexico.as.com/futbol/atlante-cumple-el-deseo-del-piojo-herrera-ficha-a-dos-delanteros-para-el-clausura-2027-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T03:13:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3HQJMPRN2BAQRCOTZCEGC4LGYU.jpg?auth=d35f7e4c97d0e2e3e9e013772f5b10487c62cbdbd7d400eb9858f335cd8bae32",
+   "calor": 7.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Lo mejor del béisbol 2026",
+   "resumen": "Llegamos al último día del 2026, un año dominado por las guerras de las potencias internacionales (los abusos de los grandes contra los chiq",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/mejor-beisbol-2026_935636.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T03:03:45.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": 7
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Pueblo Arriba regresa de 0-3 y es el campeón en Santiago Rodríguez",
@@ -10,7 +40,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 9.3
+   "calor": 8.8
   },
   {
    "deporte": "beisbol",
@@ -20,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 13.2,
+   "calor": 12.8,
    "medios": 2
   },
   {
@@ -31,7 +61,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 9.1
+   "calor": 8.6
   },
   {
    "deporte": "boxeo",
@@ -41,7 +71,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 8.7
+   "calor": 8.2
   },
   {
    "deporte": "beisbol",
@@ -51,17 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ambiente festivo en Mareo para cerrar el año con la afición",
-   "resumen": "Los niños fueron protagonistas en el entrenamiento, mientras Nicolás Larcamón llegó a disfrutar viendo evolucionar sobre el césped su plantilla al completo.",
-   "enlace": "https://as.com/futbol/ambiente-festivo-en-mareo-para-cerrar-el-ano-con-la-aficion-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T00:25:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FCQ7WXS4LVBHDOEI3BVM2NXGWE.jpg?auth=37ad6e2d93f3439cb804d041531e23c957d47c36f699448a6c0a5812b238ac3d",
-   "calor": 6.1
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -71,7 +91,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T23:59:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WG26EMB2MRECXNUI7JJ47H2BG4.png?auth=a9b6c630e6b284f93604f649ca5a43694f17639ff3545c70c6fe0fd982d55dc7&smart=true&width=2752&height=1536",
-   "calor": 13.9,
+   "calor": 13.5,
    "medios": 3
   },
   {
@@ -82,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T23:16:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254405_231454_still.0000001.jpg",
-   "calor": 5.6
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -92,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TBQPICYA5VOPVBMNXZKOWPRTVI.jpg?auth=b4cccfcfb2486ea0182b896dabdb4aab894d8e620e426a3a0c5cfd8920eaaae7",
-   "calor": 5.3
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -102,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CEWWFUM2CZHW5LSYDCWUMYYG3E.jpg?auth=c90b55f1136db6ff913d5d6719f1bc7f8cf63720ed7d55f3cb2536ce706ea46e",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -112,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:41:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNPWQYKZJVYYOX7MDO5DV3UZFQ.jpg?auth=d55ef81222e9a9b88a7854c7f92192210d990644619fceb59fdec63b4177e349",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -122,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:38:35.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -132,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:31:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "baloncesto",
@@ -142,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -152,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:28:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -162,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:19:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OH35CSXJ7FNUPLSLK3ZGZAHKVY.jpg?auth=cc031891e887c42a64e09780bce008c85925eceaf9839a5c17ce9be741bcb1d7",
-   "calor": 5.1
+   "calor": 4.6
   },
   {
    "deporte": "futbol",
@@ -172,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:08:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIXRXQ6MVNJIROMFGFSF42WSSU.jpg?auth=ab439d864b4c381c17b626008410c5c682eb2f33ea55e44c4d932f8dfc157fa3",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "futbol",
@@ -182,7 +202,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T21:45:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
-   "calor": 12.8,
+   "calor": 12.3,
    "medios": 3
   },
   {
@@ -193,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:34:20.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254402_230655_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -203,7 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:27:31.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254401_230610_still.0000001.jpg",
-   "calor": 4.7
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -213,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:22:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDRXAJVUOYDG4EVZXXISDCGVNI.jpg?auth=8286a2de0442c61a8a03314e829e6719c61194496027e41729498c9e9bd5f259",
-   "calor": 4.6
+   "calor": 4.2
   },
   {
    "deporte": "baloncesto",
@@ -223,17 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:04:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
-   "calor": 4.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El blooper del Chacho Coudet durante su presentación como nuevo técnico del Elche que lo hizo viral",
-   "resumen": "El ex entrenador de River Plate regresó a la Liga de España y cometió un error que no pasó inadvertido en la conferencia de prensa",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/el-blooper-del-chacho-coudet-durante-su-presentacion-como-nuevo-tecnico-del-elche-que-lo-hizo-viral/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T20:37:28.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/R53U3I2N3ZHRLCOB2E4D3LBA54.jpg?auth=2b905712ed547af2dd8c5bd3f624b600dff8b072739b8757d53b58109d8b4454&smart=true&width=640&height=360",
-   "calor": 4.2
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +253,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T20:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.05-0.5-400-300.jpg",
-   "calor": 4.2
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -253,7 +263,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:30:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -263,7 +273,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:10:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 4
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -273,7 +283,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:03:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 4
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -283,7 +293,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
-   "calor": 3.8
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -293,7 +303,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:38:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 3.8
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -303,7 +313,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:30:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -313,7 +323,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:29:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 3.7
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -323,7 +333,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -334,7 +344,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "beisbol",
@@ -344,7 +354,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
-   "calor": 8.9,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -493,17 +503,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-29T21:19:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b34239943d96.jpeg",
-   "calor": 3.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Expulsan a Lázaro Alonso por publicar \"Viva Cuba libre\"",
-   "resumen": "El jugador cubano Lázaro Alonso fue expulsado de la liga nicaragüense de béisbol tras publicar en sus redes sociales \" Viva Cuba libre \", según un comunicado que se reseña este martes. Alonso , que…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/expulsan-a-lazaro-alonso-por-publicar-viva-cuba-libre/3761650",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-29T19:43:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/29/lazaro-alonso-hr-1200x675-9dca26ed-focus-0-0.76-400-300.jpg",
-   "calor": -4.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -537,6 +537,106 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910222",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T01:00Z",
+   "titulo": "Los Celtics se imponen 115-100 ante los Bulls",
+   "entradilla": "Los Celtics derrotaron 115-100 a los Bulls el miércoles 30 de diciembre en el United Center.",
+   "parrafos": [
+    "Por los Celtics, Payton Pritchard fue el máximo anotador con 27 puntos, Baylor Scheierman capturó 8 rebotes y Jayson Tatum repartió 10 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Celtics lo ganaron 38-32.",
+    "En los Bulls, Norman Powell fue el máximo anotador con 17 puntos, Nic Claxton capturó 12 rebotes y Josh Giddey repartió 6 asistencias.",
+    "Los Celtics quedan con récord de 25-8; los Bulls, con 13-20."
+   ],
+   "marcador": {
+    "visita": "Celtics",
+    "vc": 115,
+    "local": "Bulls",
+    "lc": 100
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Celtics",
+      28,
+      29,
+      38,
+      20,
+      115
+     ],
+     [
+      "Bulls",
+      26,
+      25,
+      32,
+      17,
+      100
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910221",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T00:30Z",
+   "titulo": "RJ Barrett anota 35 y los Raptors vencen a los Wizards",
+   "entradilla": "Los Raptors derrotaron 113-100 a los Wizards el miércoles 30 de diciembre en el Scotiabank Arena.",
+   "parrafos": [
+    "Por los Raptors, RJ Barrett fue el máximo anotador con 35 puntos, Jakob Poeltl capturó 9 rebotes y Jamal Shead repartió 10 asistencias.",
+    "El primer cuarto marcó la diferencia: los Raptors lo ganaron 36-26.",
+    "En los Wizards, Alex Sarr fue el máximo anotador con 24 puntos, AJ Dybantsa capturó 7 rebotes y Trae Young repartió 9 asistencias.",
+    "Los Raptors quedan con récord de 14-19; los Wizards, con 12-22."
+   ],
+   "marcador": {
+    "visita": "Wizards",
+    "vc": 100,
+    "local": "Raptors",
+    "lc": 113
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Wizards",
+      26,
+      32,
+      16,
+      26,
+      100
+     ],
+     [
+      "Raptors",
+      36,
+      28,
+      24,
+      25,
+      113
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910220",
    "tipo": "cronica",
@@ -586,6 +686,200 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
+  },
+  {
+   "id": "c-lidom-876315",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-30T23:30:00Z",
+   "titulo": "Las Águilas Cibaeñas dejan en el terreno a los Leones del Escogido en entradas extra",
+   "entradilla": "Las Águilas Cibaeñas derrotaron 4-3 a los Leones del Escogido el miércoles 30 de diciembre en el Estadio Cibao, en un juego que necesitó once entradas.",
+   "parrafos": [
+    "Aderlin Rodríguez se fue de 5-2 con un doble y dos impulsadas. También destacaron Adael Amador (5-2, una impulsada) y Steward Berroa (3-2). Las Águilas Cibaeñas conectaron once imparables por 7 de los Leones del Escogido.",
+    "La carrera del triunfo llegó en la parte baja de la undécima entrada, para delirio de la afición local.",
+    "Nathanael Heredia se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a dos bateadores. La derrota fue para Victor Santos (un tercio, una carrera limpia).",
+    "Por los Leones del Escogido, José Marmolejos se fue de 4-1 con un doble y una impulsada. Los Leones del Escogido cometieron un error a la defensiva.",
+    "Con este resultado, las Águilas Cibaeñas quedan con récord de 24-26, mientras que los Leones del Escogido caen a 27-23."
+   ],
+   "marcador": {
+    "visita": "Leones del Escogido",
+    "vc": 3,
+    "local": "Águilas Cibaeñas",
+    "lc": 4
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Leones del Escogido",
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      7,
+      1
+     ],
+     [
+      "Águilas Cibaeñas",
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      4,
+      11,
+      2
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "c-lidom-876316",
+   "tipo": "cronica",
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-30T23:30:00Z",
+   "titulo": "Jonrón de Fernando Tatis Jr. impulsa a las Estrellas Orientales sobre los Tigres del Licey",
+   "entradilla": "Las Estrellas Orientales derrotaron 6-5 a los Tigres del Licey el miércoles 30 de diciembre en el Estadio Quisqueya Juan Marichal.",
+   "parrafos": [
+    "Fernando Tatis Jr. se fue de 3-2 con un jonrón y una impulsada. También destacaron Marco Luciano (4-3, una impulsada) y Oscar Gonzalez (5-1, un doble, una impulsada). Las Estrellas Orientales conectaron 13 imparables por 9 de los Tigres del Licey.",
+    "Tras ir abajo en el marcador, el racimo decisivo llegó en la novena entrada, cuando las Estrellas Orientales fabricaron cuatro carreras.",
+    "Gregory Santos se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias y ponchó a un bateador. Geison Urbaez se apuntó el salvamento. La derrota fue para J.C. Mejía (un tercio, tres carreras limpias).",
+    "Por los Tigres del Licey, Cristhian Adames se fue de 4-2 con un doble y dos impulsadas. Los Tigres del Licey cometieron un error a la defensiva.",
+    "Con este resultado, las Estrellas Orientales quedan con récord de 30-20, mientras que los Tigres del Licey caen a 27-23."
+   ],
+   "marcador": {
+    "visita": "Estrellas Orientales",
+    "vc": 6,
+    "local": "Tigres del Licey",
+    "lc": 5
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "C",
+     "H",
+     "E"
+    ],
+    "filas": [
+     [
+      "Estrellas Orientales",
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      4,
+      6,
+      13,
+      0
+     ],
+     [
+      "Tigres del Licey",
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      2,
+      0,
+      0,
+      5,
+      9,
+      1
+     ]
+    ]
+   },
+   "datos": "MLB Stats API"
+  },
+  {
+   "id": "r-lidom-2026-12-30",
+   "tipo": "cronica",
+   "resumen": true,
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-30T23:30:00.000Z",
+   "titulo": "Resumen LIDOM: triunfos de Águilas y Estrellas el miércoles 30",
+   "entradilla": "Todos los resultados de la jornada, cómo quedó la tabla de posiciones y quién manda en las estadísticas.",
+   "parrafos": [
+    "La LIDOM tuvo 2 juegos el miércoles 30 de diciembre. Estos fueron los resultados: Leones del Escogido 3, Águilas Cibaeñas 4; Estrellas Orientales 6, Tigres del Licey 5.",
+    "Las Águilas Cibaeñas dejan en el terreno a los Leones del Escogido en entradas extra. Aderlin Rodríguez se fue de 5-2 con un doble y dos impulsadas. También destacaron Adael Amador (5-2, una impulsada) y Steward Berroa (3-2). Las Águilas Cibaeñas conectaron once imparables por 7 de los Leones del Escogido.",
+    "Jonrón de Fernando Tatis Jr. impulsa a las Estrellas Orientales sobre los Tigres del Licey. Fernando Tatis Jr. se fue de 3-2 con un jonrón y una impulsada. También destacaron Marco Luciano (4-3, una impulsada) y Oscar Gonzalez (5-1, un doble, una impulsada). Las Estrellas Orientales conectaron 13 imparables por 9 de los Tigres del Licey.",
+    "Así va la tabla: Estrellas Orientales (30-20) tiene el primer lugar. Les siguen Leones del Escogido (27-23, a 3.0 juegos), Tigres del Licey (27-23, a 3.0 juegos), Águilas Cibaeñas (24-26, a 6.0 juegos), Gigantes del Cibao (22-28, a 8.0 juegos), Toros del Este (20-30, a 10.0 juegos).",
+    "Entre los líderes individuales, Marcell Ozuna (Gigantes del Cibao) lidera en jonrones con 9; Ronny Simon (Toros del Este) en promedio de bateo con .358; J.C. Mejía (Tigres del Licey) en efectividad (mínimo 15 entradas) con 1.09."
+   ],
+   "tabla": {
+    "cabeceras": [
+     "Visitante",
+     "C",
+     "Local",
+     "C"
+    ],
+    "filas": [
+     [
+      "Leones del Escogido",
+      3,
+      "Águilas Cibaeñas",
+      4
+     ],
+     [
+      "Estrellas Orientales",
+      6,
+      "Tigres del Licey",
+      5
+     ]
+    ]
+   },
+   "cids": [
+    "c-lidom-876315",
+    "c-lidom-876316"
+   ],
+   "datos": "MLB Stats API"
   },
   {
    "id": "c-nba-401910219",
@@ -1049,8 +1343,7 @@ window.DATOS = {
     "Ronny Simon se fue de 5-4 con un jonrón y dos impulsadas. También destacaron Jorge Mateo (4-2, un doble, dos impulsadas) y Robinson Canó (4-2, un triple, una impulsada). Las Estrellas Orientales conectaron 14 imparables por 7 de los Tigres del Licey.",
     "El racimo decisivo llegó en la segunda entrada, cuando las Estrellas Orientales fabricaron cuatro carreras.",
     "Eddy Yean se llevó la victoria tras lanzar una entrada, en las que permitió cero carreras limpias. La derrota fue para Humberto Mejía (tres entradas, cinco carreras limpias).",
-    "Por los Tigres del Licey, Edward Olivares se fue de 4-2 con un jonrón y dos impulsadas. Los Tigres del Licey cometieron dos errores a la defensiva.",
-    "Con este resultado, las Estrellas Orientales quedan con récord de 30-20, mientras que los Tigres del Licey caen a 27-23."
+    "Por los Tigres del Licey, Edward Olivares se fue de 4-2 con un jonrón y dos impulsadas. Los Tigres del Licey cometieron dos errores a la defensiva."
    ],
    "marcador": {
     "visita": "Tigres del Licey",
@@ -1164,8 +1457,7 @@ window.DATOS = {
    "parrafos": [
     "Robert Moore se fue de 4-1 con un jonrón y una impulsada. También destacaron Santiago Espinal (4-2, un doble, una impulsada) y Webster Rivas (4-2). Las Águilas Cibaeñas conectaron nueve imparables por 6 de los Leones del Escogido.",
     "Devin Smeltzer se llevó la victoria tras lanzar cinco entradas, en las que permitió cero carreras limpias y ponchó a cinco bateadores. Raul Brito se apuntó el salvamento. La derrota fue para Sauryn Lao (cuatro entradas, dos carreras limpias).",
-    "Por los Leones del Escogido, Carlos Santana se fue de 4-1 con un jonrón y una impulsada.",
-    "Con este resultado, las Águilas Cibaeñas quedan con récord de 24-26, mientras que los Leones del Escogido caen a 27-23."
+    "Por los Leones del Escogido, Carlos Santana se fue de 4-1 con un jonrón y una impulsada."
    ],
    "marcador": {
     "visita": "Águilas Cibaeñas",
@@ -3048,80 +3340,52 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401910186",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-24T03:30Z",
-   "titulo": "Los Clippers se imponen 114-109 ante los Warriors",
-   "entradilla": "Los Clippers derrotaron 114-109 a los Warriors el miércoles 23 de diciembre en el Intuit Dome.",
-   "parrafos": [
-    "Por los Clippers, Aaron Gordon fue el máximo anotador con 19 puntos, Max Strus capturó 12 rebotes y Brandon Ingram repartió 6 asistencias.",
-    "El primer cuarto marcó la diferencia: los Clippers lo ganaron 30-22.",
-    "En los Warriors, Stephen Curry fue el máximo anotador con 32 puntos y 10 rebotes y Yaxel Lendeborg repartió 8 asistencias.",
-    "Los Clippers quedan con récord de 6-23; los Warriors, con 15-15."
-   ],
-   "marcador": {
-    "visita": "Warriors",
-    "vc": 109,
-    "local": "Clippers",
-    "lc": 114
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Warriors",
-      22,
-      24,
-      26,
-      37,
-      109
-     ],
-     [
-      "Clippers",
-      30,
-      28,
-      31,
-      25,
-      114
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-30T23:30:00Z",
-   "local": "Águilas Cibaeñas",
-   "visita": "Leones del Escogido",
-   "lc": 2,
-   "vc": 3,
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T02:00Z",
+   "local": "Suns",
+   "visita": "76ers",
+   "lc": 106,
+   "vc": 93,
    "vivo": true,
-   "estado": "Baja 11ª"
+   "estado": "8:10 - 4th"
   },
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-30T23:30:00Z",
-   "local": "Tigres del Licey",
-   "visita": "Estrellas Orientales",
-   "lc": 5,
-   "vc": 2,
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T02:00Z",
+   "local": "Jazz",
+   "visita": "Knicks",
+   "lc": 87,
+   "vc": 80,
    "vivo": true,
-   "estado": "Fin 8ª"
+   "estado": "1:55 - 3rd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T03:00Z",
+   "local": "Warriors",
+   "visita": "Rockets",
+   "lc": 55,
+   "vc": 52,
+   "vivo": true,
+   "estado": "15.9 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T01:00Z",
+   "local": "Bulls",
+   "visita": "Celtics",
+   "lc": 100,
+   "vc": 115,
+   "estado": "Final",
+   "cid": "c-nba-401910222"
   },
   {
    "deporte": "baloncesto",
@@ -3131,41 +3395,8 @@ window.DATOS = {
    "visita": "Wizards",
    "lc": 113,
    "vc": 100,
-   "vivo": true,
-   "estado": "29.6 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T01:00Z",
-   "local": "Bulls",
-   "visita": "Celtics",
-   "lc": 90,
-   "vc": 101,
-   "vivo": true,
-   "estado": "7:05 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T02:00Z",
-   "local": "Suns",
-   "visita": "76ers",
-   "lc": 55,
-   "vc": 58,
-   "vivo": true,
-   "estado": "Halftime"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T02:00Z",
-   "local": "Jazz",
-   "visita": "Knicks",
-   "lc": 49,
-   "vc": 61,
-   "vivo": true,
-   "estado": "3:22 - 2nd"
+   "estado": "Final",
+   "cid": "c-nba-401910221"
   },
   {
    "deporte": "baloncesto",
@@ -3179,103 +3410,26 @@ window.DATOS = {
    "cid": "c-nba-401910220"
   },
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T03:30Z",
-   "local": "Lakers",
-   "visita": "Rockets",
-   "lc": 131,
-   "vc": 113,
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-30T23:30:00Z",
+   "local": "Águilas Cibaeñas",
+   "visita": "Leones del Escogido",
+   "lc": 4,
+   "vc": 3,
    "estado": "Final",
-   "cid": "c-nba-401910219"
+   "cid": "c-lidom-876315"
   },
   {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T03:00Z",
-   "local": "Trail Blazers",
-   "visita": "Nets",
-   "lc": 132,
-   "vc": 118,
+   "deporte": "beisbol",
+   "liga": "LIDOM",
+   "fecha": "2026-12-30T23:30:00Z",
+   "local": "Tigres del Licey",
+   "visita": "Estrellas Orientales",
+   "lc": 5,
+   "vc": 6,
    "estado": "Final",
-   "cid": "c-nba-401910217"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T03:00Z",
-   "local": "Kings",
-   "visita": "76ers",
-   "lc": 85,
-   "vc": 128,
-   "estado": "Final",
-   "cid": "c-nba-401910218"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T01:00Z",
-   "local": "Mavericks",
-   "visita": "Heat",
-   "lc": 115,
-   "vc": 99,
-   "estado": "Final",
-   "cid": "c-nba-401910214"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T01:00Z",
-   "local": "Grizzlies",
-   "visita": "Spurs",
-   "lc": 104,
-   "vc": 123,
-   "estado": "Final",
-   "cid": "c-nba-401910215"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T01:00Z",
-   "local": "Thunder",
-   "visita": "Bucks",
-   "lc": 116,
-   "vc": 104,
-   "estado": "Final",
-   "cid": "c-nba-401910216"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T00:00Z",
-   "local": "Hawks",
-   "visita": "Bulls",
-   "lc": 112,
-   "vc": 111,
-   "estado": "Final",
-   "cid": "c-nba-401910211"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T00:00Z",
-   "local": "Hornets",
-   "visita": "Magic",
-   "lc": 102,
-   "vc": 79,
-   "estado": "Final",
-   "cid": "c-nba-401910212"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-30T00:00Z",
-   "local": "Pacers",
-   "visita": "Clippers",
-   "lc": 120,
-   "vc": 118,
-   "estado": "Final",
-   "cid": "c-nba-401910213"
+   "cid": "c-lidom-876316"
   },
   {
    "deporte": "beisbol",
@@ -3322,36 +3476,94 @@ window.DATOS = {
    "cid": "c-lidom-876320"
   },
   {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-27T21:00:00Z",
-   "local": "Estrellas Orientales",
-   "visita": "Águilas Cibaeñas",
-   "lc": 5,
-   "vc": 1,
-   "estado": "Final",
-   "cid": "c-lidom-876321"
-  },
-  {
-   "deporte": "beisbol",
-   "liga": "LIDOM",
-   "fecha": "2026-12-27T21:00:00Z",
-   "local": "Tigres del Licey",
-   "visita": "Leones del Escogido",
-   "lc": 4,
-   "vc": 7,
-   "estado": "Final",
-   "cid": "c-lidom-876312"
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T18:00Z",
+   "local": "Hornets",
+   "visita": "Spurs",
+   "lc": null,
+   "vc": null,
+   "estado": "2:00 p. m."
   },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-31T03:00Z",
-   "local": "Warriors",
-   "visita": "Rockets",
+   "fecha": "2026-12-31T20:00Z",
+   "local": "Hawks",
+   "visita": "Bucks",
    "lc": null,
    "vc": null,
-   "estado": "11:00 p. m."
+   "estado": "4:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T20:00Z",
+   "local": "Cavaliers",
+   "visita": "Clippers",
+   "lc": null,
+   "vc": null,
+   "estado": "4:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T20:00Z",
+   "local": "Pacers",
+   "visita": "Magic",
+   "lc": null,
+   "vc": null,
+   "estado": "4:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T21:00Z",
+   "local": "Timberwolves",
+   "visita": "Nuggets",
+   "lc": null,
+   "vc": null,
+   "estado": "5:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T23:00Z",
+   "local": "Kings",
+   "visita": "Nets",
+   "lc": null,
+   "vc": null,
+   "estado": "7:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-01T01:00Z",
+   "local": "Pelicans",
+   "visita": "Lakers",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-01T01:00Z",
+   "local": "Thunder",
+   "visita": "Heat",
+   "lc": null,
+   "vc": null,
+   "estado": "9:00 p. m."
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-01T02:00Z",
+   "local": "Suns",
+   "visita": "Knicks",
+   "lc": null,
+   "vc": null,
+   "estado": "10:00 p. m."
   }
  ],
  "posiciones": {
@@ -3623,9 +3835,9 @@ window.DATOS = {
      "filas": [
       [
        "Boston Celtics",
-       24,
+       25,
        8,
-       ".750",
+       ".758",
        "-"
       ],
       [
@@ -3633,98 +3845,98 @@ window.DATOS = {
        22,
        11,
        ".667",
-       "2.5"
+       "3"
       ],
       [
        "Miami Heat",
        20,
        13,
        ".606",
-       "4.5"
+       "5"
       ],
       [
        "Detroit Pistons",
        20,
        13,
        ".606",
-       "4.5"
+       "5"
       ],
       [
        "Atlanta Hawks",
        19,
        13,
        ".594",
-       "5"
+       "5.5"
       ],
       [
        "Orlando Magic",
        17,
        15,
        ".531",
-       "7"
+       "7.5"
       ],
       [
        "New York Knicks",
        16,
        16,
        ".500",
-       "8"
+       "8.5"
       ],
       [
        "Cleveland Cavaliers",
        15,
        18,
        ".455",
-       "9.5"
+       "10"
       ],
       [
        "Indiana Pacers",
        15,
        18,
        ".455",
-       "9.5"
+       "10"
       ],
       [
        "Charlotte Hornets",
        14,
        18,
        ".438",
-       "10"
+       "10.5"
       ],
       [
        "Toronto Raptors",
-       13,
+       14,
        19,
-       ".406",
+       ".424",
        "11"
       ],
       [
        "Chicago Bulls",
        13,
-       19,
-       ".406",
-       "11"
+       20,
+       ".394",
+       "12"
       ],
       [
        "Brooklyn Nets",
        12,
        21,
        ".364",
-       "12.5"
+       "13"
       ],
       [
        "Washington Wizards",
        12,
-       21,
-       ".364",
-       "12.5"
+       22,
+       ".353",
+       "13.5"
       ],
       [
        "Milwaukee Bucks",
        5,
        29,
        ".147",
-       "20"
+       "20.5"
       ]
      ]
     },

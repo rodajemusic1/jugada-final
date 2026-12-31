@@ -1,26 +1,160 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T15:58:09.475Z",
+ "actualizado": "2026-12-31T16:59:36.863Z",
  "noticias": [
   {
    "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T15:43:19.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "titulo": "El partido de Mbappé en la victoria de Francia ante Marruecos por el Mundial: del golazo al susto cuando pidió el cambio",
+   "resumen": "La figura francesa fue clave en el triunfo 2-0 que depositó a Les Blues en las semifinales. Además, Bono le atajó un penal",
+   "enlace": "https://www.infobae.com/deportes/2026/07/09/el-partido-de-mbappe-en-la-victoria-de-francia-ante-marruecos-por-el-mundial-del-golazo-al-susto-cuando-pidio-el-cambio/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:59:02.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/SQIGZ57CZZCZLPYNE627E6C7NM.JPG?auth=69de9d9d712a33334f745099f525b83d9b79750025348cfd0ffe9a1da20aff23&smart=true&width=2410&height=1355",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El show de goles de Ousmane Dembélé para el 4-1 de Francia sobre Noruega: Les Bleus podrían jugar ante Alemania en octavos de final",
+   "resumen": "El ganador del Balón de Oro anotó tres tantos en media hora para asegurar el liderazgo de los franceses. Désiré Doué cerró la cuenta con un cabezazo",
+   "enlace": "https://www.infobae.com/deportes/2026/06/26/el-show-de-goles-de-ousmane-dembele-para-el-4-1-de-francia-sobre-noruega-les-bleus-podrian-jugar-ante-alemania-en-octavos-de-final/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:56:58.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/XP33CIVONFF4VKMTVNA2ZSFRNQ.JPG?auth=d47b74937fd4c1be6c05ad39f0418805ba1c850b21b20549a1e1649b07fd8851&smart=true&width=2822&height=1587",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Con Mbappé y Alfaro como principales protagonistas, los mejores memes de la eliminación de Paraguay ante Francia en el Mundial",
+   "resumen": "Una catarata de imágenes y videos copó las redes tras el triunfo de los europeos en Filadelfia. Los usuarios pusieron el foco en el goleador francés, el entrenador argentino y la reacción de los…",
+   "enlace": "https://www.infobae.com/deportes/2026/07/05/con-mbappe-y-alfaro-como-principales-protagonistas-los-mejores-memes-de-la-eliminacion-de-paraguay-ante-francia-en-el-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:51:54.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/C3X3P4TB3RD4DGSKCQP6WAEZCQ.png?auth=6e07c441b9eb6087effe7346c7cf0da518b6dadc70d2a37678fd458ae6cd8616&smart=true&width=2752&height=1536",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mbappé reveló el diálogo con Facundo Tello antes del penal que le atajó Bono en Francia-Marruecos: por qué sintió que lo desconcentró",
+   "resumen": "El delantero francés tuvo un ida y vuelta con el árbitro argentino antes de ejecutar el tiro ante el elenco africano por los cuartos de final del Mundial",
+   "enlace": "https://www.infobae.com/deportes/2026/07/10/mbappe-revelo-el-dialogo-con-facundo-tello-antes-del-penal-que-le-atajo-bono-en-francia-marruecos-por-que-sintio-que-lo-desconcentro/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:41:49.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/UFOM2VYC3ZAZNBQR3JNIRFMKWU.jfif?auth=3307640ceb5e195605b1e6c1efaf093c7026453da0a5277dfe7bccd07be23cdd&smart=true&width=2315&height=1317",
    "calor": 7.4
   },
   {
    "deporte": "futbol",
-   "titulo": "Y volvió loco a los más de 5.000 presentes: la locura de Mbappé que querrán ver una y otra vez",
-   "resumen": "Se guardó un último truco el mago Mbappé para este año. En el entrenamiento abierto dejó este recurso maravilloso.",
-   "enlace": "https://as.com/futbol/videos/y-volvio-loco-a-los-mas-de-5000-presentes-la-locura-de-mbappe-que-querran-ver-una-y-otra-vez-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T15:35:27.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7YUQYWVZKNBQXNCKR6W6YFP62M.png?auth=e4eb278768b28168ed106d62f007ac8528d9086cbb2e1d18224f8b1f786027ad",
+   "titulo": "Luego de la clasificación de Francia, así está el cuadro de cuartos de final del Mundial 2026",
+   "resumen": "Los europeos eliminaron a los africanos y ya están entre los mejores cuatro de la Copa del Mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/07/09/luego-de-la-clasificacion-de-francia-asi-esta-el-cuadro-de-cuartos-de-final-del-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:40:39.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/3NZQ4QEVNZFBTO6LU3ZTJ6JXWY.JPG?auth=d39ea2e38856be4628716b6bb7e93b538bc58284390a089b42e76a9d11dda6bc&smart=true&width=3682&height=2071",
    "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Rodri, ‘the Boss’",
+   "resumen": "El madrileño, fichaje de rendimiento inmediato, se ha hecho el jefe en cuatro meses. Un líder innato que completa al grupo de capitanes del Barça. Laporta sueña con que sea la llave maestra que abra…",
+   "enlace": "https://as.com/futbol/rodri-the-boss-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T16:33:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LHH5D6XDBFPEPBRAY4GAYRP5MQ.jpg?auth=f46b0bf43b85293aa4d1949677b47e6ee73f29b1b5272fdac8e032cc0bdddbe3",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Alexis García ficha hasta 2029",
+   "resumen": "El Eldense paga la cláusula de rescisión al Sant Andreu y se hace con uno de los jugadores más determinantes de Primera RFEF.",
+   "enlace": "https://as.com/futbol/alexis-garcia-ficha-hasta-2029-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T16:32:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3FEUDYTWGBE4DBPEIELGLIETLE.jpg?auth=7c577b7c9d3754b913bc657e3dc56b12e40f7ef30bdd062a9c3ed92edb08111f",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La filosa autocrítica de Mbappé tras la eliminación de Francia en el Mundial: “Hubo demasiados errores”",
+   "resumen": "Desconcertado por la caída ante España, el capitán de la selección francesa reconoció que su equipo no logró imponer condiciones ni gestionar el ritmo durante la semifinal en Dallas y elogió al rival",
+   "enlace": "https://www.infobae.com/deportes/2026/07/14/la-fuerte-autocritica-de-mbappe-tras-la-eliminacion-de-francia-en-el-mundial-hubo-demasiados-errores/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:31:55.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RDLWQEVKUFDP7JPBBTJLOPXM6Q.jpg?auth=04e5bf0164198cf3349fcfcd5c18ca3f3e726c0b49e42106a6f933559c21fce8&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El sanedrín que decide lo que dice tu equipo",
+   "resumen": "Los departamentos de comunicación de Deportivo, Valencia y Sevilla analizan en AS el cambio de los mensajes de los clubes en redes sociales.",
+   "enlace": "https://as.com/futbol/primera/el-sanedrin-que-decide-lo-que-dice-tu-equipo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T16:31:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N7A52FZV44T6WJ4UO4RYWMKATA.jpg?auth=4e829b4108914d6f158fea47991d5f5af4819ba11ffbb1e36399638ac67ca1f9",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ansotegi: “Tenemos muchas ganas de competir”",
+   "resumen": "El entrenador de la Real Sociedad B espera un partido “complicado” contra el Eibar, en un campo “especial” para él y para el equipo txuri-urdin.",
+   "enlace": "https://as.com/futbol/segunda/ansotegi-tenemos-muchas-ganas-de-competir-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T16:29:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UYA6IFGWPZHRZLHRAVDPPH2V5A.jpeg?auth=1c68712a8b0470fb3924e157f15ecd1bae6367cc490cd19fcf9c449d7f731e0a",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fue figura de la serie El Marginal, representa al máximo goleador del fútbol argentino y quedó envuelto en una de las “novelas” del mercado de pases",
+   "resumen": "Abel Ayala es uno de los agentes de Cristian Tarragona, delantero que hoy termina su contrato con Unión de Santa Fe",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/fue-figura-de-la-serie-el-marginal-representa-al-maximo-goleador-del-futbol-argentino-y-quedo-envuelto-en-una-de-las-novelas-del-mercado-de-pases/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:28:21.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/YB3PJLUD3ZAYDNIAV5FJQMPTYI.jpg?auth=433865de30485d62dfaa5c59858fa5f9edbce6782c1fcd421a960f2af377c344&smart=true&width=1280&height=720",
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los mejores memes y reacciones de la actuación estelar de Messi ante Argelia en el debut de Argentina en el Mundial",
+   "resumen": "El capitán argentino convirtió un hat-trick en su presentación e igualó a Miroslav Klose como máximo goleador en la historia de las Copas del Mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/los-mejores-memes-y-reacciones-de-la-actuacion-estelar-de-messi-ante-argelia-en-el-debut-del-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:27:24.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/HYYHMCOVOVF6FAGRONQ6WPBWIE.jpg?auth=255fa159c0c353a4d2fd2146c79be233ad7bf101ca1997f1b4878422ce4b133b&smart=true&width=1920&height=1080",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La egocéntrica frase de Haaland tras sus goles a Brasil en el Mundial y la marca histórica que logró",
+   "resumen": "Erling Haaland sigue haciendo historia y este domingo escribió una página dorada en el Mundial 2026 . Con un doblete del delantero del Manchester City, Noruega venció 2-1 a Brasil y lo eliminó en los…",
+   "enlace": "https://www.infobae.com/deportes/2026/07/06/la-egocentrica-frase-de-haaland-tras-sus-goles-a-brasil-en-el-mundial-y-la-marca-historica-que-logro/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:26:12.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OWA7NJIDFRCHNHQ5J63XXGHQKI.JPG?auth=56e5dfc6913a12f28895e3c9f47d2b465f5c36174d793438ecbc03a60a7be95a&smart=true&width=2300&height=1294",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Con goles de Mbappé y Dembélé, Francia derrotó 2-0 a Marruecos y es el primer clasificado a semis del Mundial 2026",
+   "resumen": "Las dos estrellas le dieron la victoria a Les Bleus ante el conjunto africano en Boston y esperan por España o Bélgica en la próxima instancia",
+   "enlace": "https://www.infobae.com/deportes/2026/07/09/francia-marruecos-en-vivo-por-los-cuartos-de-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:20:06.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TYCGB7YHLZGONEEJT7XAKROJSE.JPG?auth=479a4c50c7beed4b1703b9d063458e94274c1540b6cd6131650149531ff407df&smart=true&width=4005&height=2253",
+   "calor": 15.2,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los mejores memes del triunfo de España sobre Francia en la semifinal del Mundial: de las burlas a Mbappé a la “venganza” de Paraguay",
+   "resumen": "El elenco ibérico se impuso por 2-0 frente a los galos y clasificó a la final de la Copa del Mundo",
+   "enlace": "https://www.infobae.com/deportes/2026/07/14/los-mejores-memes-del-triunfo-de-espana-sobre-francia-en-la-semifinal-del-mundial-de-las-burlas-a-mbappe-a-la-venganza-de-paraguay/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T16:14:14.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/3PZBJOZ3DNDVLCHUMTTPJO444U.png?auth=5c91769cbe08ffdf8af86e6e8c9b1790de320c743067957599c461b439232623&smart=true&width=1920&height=1080",
+   "calor": 11.1,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -30,7 +164,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 9.1
+   "calor": 8.6
   },
   {
    "deporte": "baloncesto",
@@ -40,17 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T14:51:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 6.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mbappé, rey indiscutible",
-   "resumen": "El delantero del Real Madrid ha sido elegido por los lectores de AS que han votado en la encuesta de los mejores de 2026 como el rey indiscutible. Repite como el mejor delantero, doblando en votos a…",
-   "enlace": "https://as.com/futbol/primera/mbappe-rey-indiscutible-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T13:57:19.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4XIJMZFIBCGVE2XKBEGZJHRF4.jpg?auth=97526f799169d2fa9f90ffdb9fcc972219021c7bc9e2a9c325c3f768768c54bc",
-   "calor": 6.5
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -60,48 +184,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b365ec1e515e.jpeg",
-   "calor": 16.5,
+   "calor": 16,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Parentiel”: el álbum de fotos de las vacaciones familiares que compartieron Paredes y Merentiel en Miami",
-   "resumen": "Los futbolistas de Boca pasearon por las playas de Florida antes de retomar las tareas en Boca",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/parentiel-el-album-de-fotos-de-las-vacaciones-familiares-que-compartieron-paredes-y-merentiel-en-miami/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T13:45:39.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/6LXSLQIIHJE6HLCJAO4ERWGC5M.jpg?auth=727e78cd7d105fe110acd2d5ede3e2bd360c7ed2de4fb91b72cda773e43e5921&smart=true&width=1920&height=1080",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Beñat San José: “El Atlético es un equipo muy versátil”",
-   "resumen": "El técnico del Rayo Vallecano afronta el primer partido del año ante los rojiblancos, de los que señala que tiene una de las mejores plantillas de Europa.",
-   "enlace": "https://as.com/futbol/benat-san-jose-el-atletico-es-un-equipo-muy-versatil-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T13:42:30.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HUKGO7ZQNVDZBAPZHN5FCZSIR4.jpeg?auth=520e06746e40549ce17dad09e92dd1a462a337f0ad31cde4bab004baf72881d4",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Bernardo Silva, galáctico terrenal",
-   "resumen": "Mourinho le definió como “la antiestrella” y el vestuario del Real Madrid le adora. En Mónaco no tenía lavavajillas, en Mánchester se movía en Smart... “Su educación es exquisita”, dicen en…",
-   "enlace": "https://as.com/futbol/bernardo-silva-galactico-terrenal-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T13:30:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NMATSXLONJHV3AW7HEE7F5JRBE.jpg?auth=ab20ada8e2f4d0de2731620b30834284d8a2cd506309e4fb624cb24e6573cb11",
-   "calor": 6.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Casi un mes sin Courtois",
-   "resumen": "Sufre un esguince de grado 2, sin afectación del peroné, en el tobillo derecho. Sucedió en una mala caída durante el entrenamiento con público. Entre tres y cuatro semanas de baja.",
-   "enlace": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T12:55:42.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254468_100305_still.0000001.jpg",
-   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -111,18 +195,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 17.8,
+   "calor": 17.3,
    "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Simeone acaba el año sonriendo: Sorloth y Lookman, con el grupo",
-   "resumen": "El Atlético despidió el 2026 con buen ambiente en la sesión de trabajo en Majadahonda. Hancko trabajó con todos, el delantero noruego también y el nigeriano hizo una parte del entrenamiento junto al…",
-   "enlace": "https://as.com/futbol/simeone-acaba-el-ano-sonriendo-sorloth-y-lookman-con-el-grupo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T12:25:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BKI3H2VODZBS7LQ6GHELSB5RI4.jpg?auth=dfe8ea5fc835a434ec25c233183f8017b3e072de56103d62a69ba0877aa4e574",
-   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -132,18 +206,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 9.7,
+   "calor": 9.2,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Sevilla cerca a Gorosabel",
-   "resumen": "Luis García Plaza tuvo en el Alavés al lateral derecho, que no ha jugado un solo minuto con el Espanyol y apunta a cortar su cesión desde el Athletic. Llegaría a Nervión estos días.",
-   "enlace": "https://as.com/futbol/primera/el-sevilla-cerca-a-gorosabel-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T12:13:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ELABGSLERRDCHC3ZMZABSUYDMM.jpg?auth=729b0b33238527c938889dcc1dc839e15afadced2a87295ed1d09972ed945f90",
-   "calor": 5.6
   },
   {
    "deporte": "baloncesto",
@@ -153,38 +217,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 13.6,
+   "calor": 13,
    "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "38 fichajes para enero",
-   "resumen": "Los clubes de LaLiga buscan apuntalar sus defensas con 14 incorporaciones y reforzar el ataque para el mercado invernal, que abrirá hasta el 1 de febrero.",
-   "enlace": "https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:59:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNDGV7IQMBGEBAT35SVTTEAO2U.jpg?auth=686c3eff7227369f5d069f3c892c60459a1e54a7e16cd809b8220f7db0ed4223",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lamine ya tiene historia en Cornellà",
-   "resumen": "El ‘10’ del Barça, que regresa después de un mes parado, cantó el alirón de la Liga número 28 del Barça con un golazo, sacó de quicio a Cabrera y se fue sin hacer ruido. En marzo, fue testigo durante…",
-   "enlace": "https://as.com/futbol/primera/lamine-ya-tiene-historia-en-cornella-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:57:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HEIYOYSJTFDJ5HJJERA44FA2ZA.jpg?auth=4b5d0f577de48016ab2790cbc74a762014883b648073cb75221696c924e5190e",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gafe físico frena a Zakaria, baja ante el Celta",
-   "resumen": "El delantero del Depor sufre una lesión muscular en el último entrenamiento y se queda fuera del duelo ante el Celta a tres días del derbi.",
-   "enlace": "https://as.com/futbol/primera/el-gafe-fisico-frena-a-zakaria-baja-ante-el-celta-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:55:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2VTYVE62TJF4RGJOQCSCMKB7FU.jpg?auth=3000b14d201a3dcaff3e1dd26dd8de08aa94a79d34b0c2b43bdca96792293813",
-   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -194,28 +228,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 9.5,
+   "calor": 9,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Baño de masas para Roberto y un Espanyol enganchado al derbi",
-   "resumen": "El delantero, con serias opciones de dejar el club, dedica más de una hora a firmar autógrafos. La afición perica despide 2026 con la consigna de iniciar 2027 derrotando al Barcelona.",
-   "enlace": "https://as.com/futbol/primera/bano-de-masas-para-roberto-y-un-espanyol-enganchado-al-derbi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:39:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2N3EI22XXBCQHBBDMDNOAR7NNE.jpeg?auth=f66b45c1ab40a529f5bd66ef1247e86a2d57d1ec264484abcda9e50f08fa962d",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lukaku, llegada inminente",
-   "resumen": "El delantero belga ultima su desvinculación del Fenerbahçe y tiene un acuerdo cerrado con el Celta.",
-   "enlace": "https://as.com/futbol/primera/lukaku-llegada-inminente-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T11:39:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/B7LKHLWLURAIHMVXI6QUE7U3KY.jfif?auth=c19b2cd979a4501a41759aa108529fc43cb429bfbe6c9a9cd73f0a8206b25a86",
-   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -225,7 +239,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T09:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon-196e32fa-focus-0.08-0.33-400-300.jpg",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -236,7 +250,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +260,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "beisbol",
@@ -256,7 +270,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35d8a41dc09.r_d.414-292-0.jpeg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -693,7 +707,7 @@ window.DATOS = {
    "parrafos": [
     "Por los Celtics, Payton Pritchard fue el máximo anotador con 27 puntos, Baylor Scheierman capturó 8 rebotes y Jayson Tatum repartió 10 asistencias.",
     "El tercer cuarto marcó la diferencia: los Celtics lo ganaron 38-32.",
-    "En los Bulls, Norman Powell fue el máximo anotador con 17 puntos, Nic Claxton capturó 12 rebotes y Josh Giddey repartió 6 asistencias.",
+    "En los Bulls, Norman Powell fue el máximo anotador con 17 puntos, Nic Claxton capturó 12 rebotes y Tre Jones repartió 6 asistencias.",
     "Los Celtics quedan con récord de 25-8; los Bulls, con 13-20."
    ],
    "marcador": {

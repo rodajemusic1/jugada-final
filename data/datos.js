@@ -1,7 +1,143 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T16:59:36.863Z",
+ "actualizado": "2026-12-31T17:55:30.872Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Predicciones alocadas para 2027, ¿habrá sorpresas?",
+   "resumen": "La NBA entra a la segunda mitad de su calendario y aún hay muchas sorpresas que se pueden dar en el camino por el título.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17685559/nba-predicciones-alocadas-2027-lakers-celtics-lebron",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:45:39.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los 10 trofeos que marcaron el futbol internacional en 2026",
+   "resumen": "Fue un año en el que convivieron las grandes potencias, las nuevas historias, los récords y las controversias fuera de la cancha.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17685229/futbol-internacional-diez-trofeos-marcaron-2026-psg",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:43:40.000Z",
+   "imagen": null,
+   "calor": 9.9,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Fuentes: Real Madrid y Man. United alcanzan acuerdo por JJ Gabriel",
+   "resumen": "La buena relación entre el United y el Real Madrid propició que el acuerdo se alcanzara de forma rápida y amistosa.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17690423/real-madrid-manchester-united-acuerdo-jj-gabriel",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:33:44.000Z",
+   "imagen": null,
+   "calor": 13.8,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Asistencia de lujo y definición ajustada: así fue el gol de Martinelli que le dio el triunfo a Brasil ante Japón en el Mundial",
+   "resumen": "El delantero convirtió en el final del encuentro y la Verdeamarela se clasificó a la siguiente ronda",
+   "enlace": "https://www.infobae.com/deportes/2026/06/29/asistencia-de-lujo-y-definicion-ajustada-asi-fue-el-gol-de-martinelli-que-le-dio-el-triunfo-a-brasil-ante-japon-en-el-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:27:46.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KUTWORTEPVD3FP6N2TJ7AYVVBY.JPG?auth=10ecd783ee475242004874e69287812500b79fc0bb183db9dfe02526eb419af9&smart=true&width=2624&height=1404",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El vídeo con el que JJ Gabriel celebra su fichaje por el Real Madrid: “Cumplo un sueño”",
+   "resumen": "La joven perla inglesa ha subido este vídeo a sus redes sociales tras anunciarse oficialmente su fichaje por el conjunto blanco.",
+   "enlace": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T17:26:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
+   "calor": 15.3,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El desaforado grito del Kun Agüero tras el golazo de Messi en el triunfo de Argentina ante Jordania en el Mundial",
+   "resumen": "El ex delantero celebró la obra de arte de su amigo que decoró el resultado en el tercer partido del Grupo J",
+   "enlace": "https://www.infobae.com/deportes/2026/06/28/la-reaccion-del-kun-aguero-tras-el-golazo-de-messi-en-el-triunfo-de-argentina-ante-jordania-en-el-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:24:27.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/S2NM37A6L5BEDKC5QOS7JHF3GE.jpg?auth=b0f455e42b16f31c4cbdad5e93dd9a65eec281c4c7c8ef0a2cc68a5782cb603c&smart=true&width=2752&height=1536",
+   "calor": 7.2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Nuestros partidos de béisbol favoritos de 2026: Playoffs MLB, Clásico Mundial de Béisbol y más",
+   "resumen": "Enfrentamientos épicos, logros individuales increíbles y mucho más. Estos son los momentos que recordaremos durante las próximas décadas.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17689321/juegos-mas-emocionantes-beisbol-playoffs-wbc-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:24:11.000Z",
+   "imagen": null,
+   "calor": 13.7,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La fulminante frase de Mbappé a sus críticos tras la victoria de Francia en el Mundial: qué dijo sobre su récord",
+   "resumen": "El delantero del Real Madrid marcó dos tantos ante Senegal y se convirtió en el goleador histórico de Les Bleus",
+   "enlace": "https://www.infobae.com/deportes/2026/06/17/la-fulminante-frase-de-mbappe-a-sus-criticos-tras-la-victoria-de-francia-en-el-mundial-que-dijo-sobre-su-record/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:23:00.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TKUJKSXT25EL3ALOIXNIEAGU6Q.JPG?auth=c753b81dabadbf4538e12096eb15806199f2bc7591cfb59181f8282b84ba5efd&smart=true&width=2073&height=1166",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-31/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T17:16:02.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 15.2,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mbappé convirtió dos goles en la victoria ante Irak, llegó a los 16 tantos y acecha a Messi como el máximo artillero de los Mundiales",
+   "resumen": "En su partido 100 con la camiseta de Francia, el delantero del Real Madrid fue la figura del triunfo que le dio la clasificación a la siguiente ronda al equipo de Deschamps",
+   "enlace": "https://www.infobae.com/deportes/2026/06/23/mbappe-convirtio-dos-goles-en-la-victoria-ante-irak-llego-a-los-16-tantos-y-acecha-a-messi-como-el-maximo-artillero-de-los-mundiales/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:11:19.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KYPRTFK5FNBPZN4RGYBGS557JI.png?auth=0b6a364e73b1aeb4b6e2df9e46218776fabda05b2cfefa00a7b3477547fc7784&smart=true&width=2752&height=1536",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los golazos de Vinicius Jr. y Saibari para el empate en Brasil-Marruecos que abrió el Grupo C del Mundial 2026",
+   "resumen": "En un partido muy atractivo, igualaron 1-1 con dos anotaciones que pelearán por ser de las más destacadas de esta edición del torneo",
+   "enlace": "https://www.infobae.com/deportes/2026/06/14/los-golazos-de-vinicius-jr-y-saibari-para-el-empate-en-brasil-marruecos-que-abrio-el-grupo-c-del-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:08:40.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OI2EN2QHF5HGFJYXG3BBMR2K4A.JPG?auth=d42495af54f44f956984919d1634984bac708dd30051e616ca5ebff673d2df8c&smart=true&width=2380&height=1310",
+   "calor": 15.1,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La salvaje “patada de fútbol” al rostro de un rival caído durante una pelea de MMA en Japón que desató un debate: “Me salió por costumbre”",
+   "resumen": "Ryotaro Ihara venció a Genji Umeno en RIZIN. En el segundo round, atacó a su rival con un brutal pisotón sobre la cara, un movimiento que es legal en la promotora asiática",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/la-salvaje-patada-de-futbol-al-rostro-de-un-rival-en-el-suelo-durante-una-pelea-de-mma-en-japon-que-desato-un-debate-me-salio-por-costumbre/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:04:24.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/W7SYJVETL5FXRKWN5H4NLNGN2A.png?auth=69df316cd617fc88ade998fb59b920fbabaeff01d1d6e687bb0d7893d9f4d795&smart=true&width=2752&height=1536",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La crítica de Deschamps al arbitraje argentino por el penal fallado por Mbappé: la inesperada coincidencia con Haaland",
+   "resumen": "El entrenador del seleccionado galo se quejó del parate que antecedió al remate desde los doce pasos contenido por Bono en el triunfo de Francia ante Marruecos por los cuartos de final del Mundial…",
+   "enlace": "https://www.infobae.com/deportes/2026/07/10/la-critica-de-deschamps-al-arbitraje-argentino-por-el-penal-fallado-por-mbappe-la-inesperada-coincidencia-con-haaland/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:00:22.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MCLVNXMHXVCOHKOKCRTHM3ZN5I.JPG?auth=1e5f9749e9aea33444ba601deacb3a9cf1289b1399c3ac8e3d2290bd77e8912a&smart=true&width=3748&height=2108",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "El partido de Mbappé en la victoria de Francia ante Marruecos por el Mundial: del golazo al susto cuando pidió el cambio",
@@ -10,129 +146,48 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T16:59:02.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/SQIGZ57CZZCZLPYNE627E6C7NM.JPG?auth=69de9d9d712a33334f745099f525b83d9b79750025348cfd0ffe9a1da20aff23&smart=true&width=2410&height=1355",
-   "calor": 7.5
+   "calor": 7
   },
   {
    "deporte": "futbol",
-   "titulo": "El show de goles de Ousmane Dembélé para el 4-1 de Francia sobre Noruega: Les Bleus podrían jugar ante Alemania en octavos de final",
-   "resumen": "El ganador del Balón de Oro anotó tres tantos en media hora para asegurar el liderazgo de los franceses. Désiré Doué cerró la cuenta con un cabezazo",
-   "enlace": "https://www.infobae.com/deportes/2026/06/26/el-show-de-goles-de-ousmane-dembele-para-el-4-1-de-francia-sobre-noruega-les-bleus-podrian-jugar-ante-alemania-en-octavos-de-final/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:56:58.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/XP33CIVONFF4VKMTVNA2ZSFRNQ.JPG?auth=d47b74937fd4c1be6c05ad39f0418805ba1c850b21b20549a1e1649b07fd8851&smart=true&width=2822&height=1587",
-   "calor": 7.5
+   "titulo": "Galaxy destituye al gerente general tras auditoría",
+   "resumen": "Galaxy dio a conocer los resultados de una auditoría de un tercero sobre sus operaciones futbolísticas y Will Kuntz deja de ser director general.",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17689408/galaxy-los-angeles-mls-auditoria-gerente-general",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T16:58:44.000Z",
+   "imagen": null,
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Con Mbappé y Alfaro como principales protagonistas, los mejores memes de la eliminación de Paraguay ante Francia en el Mundial",
-   "resumen": "Una catarata de imágenes y videos copó las redes tras el triunfo de los europeos en Filadelfia. Los usuarios pusieron el foco en el goleador francés, el entrenador argentino y la reacción de los…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/05/con-mbappe-y-alfaro-como-principales-protagonistas-los-mejores-memes-de-la-eliminacion-de-paraguay-ante-francia-en-el-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:51:54.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/C3X3P4TB3RD4DGSKCQP6WAEZCQ.png?auth=6e07c441b9eb6087effe7346c7cf0da518b6dadc70d2a37678fd458ae6cd8616&smart=true&width=2752&height=1536",
-   "calor": 11.4,
+   "titulo": "Chelsea prohíbe Fantasy a jugadores y personal",
+   "resumen": "El Chelsea prohibió a jugadores y personal participar en la Fantasy Premier League ante la preocupación por posibles filtraciones de información,",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17689475/chelsea-fantasy-premier-league-filtracion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T16:58:44.000Z",
+   "imagen": null,
+   "calor": 5.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Cooper Flagg se lesiona pero cierra un gran mes",
+   "resumen": "Cooper Flag cerró diciembre con 39 puntos, 11 rebotes y 10 asistencias, aunque se lesionó el brazo derecho en el juego del martes.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17689473/nba-mavericks-cooper-flag-lesion-brazo-cierra-gran-mes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T16:58:44.000Z",
+   "imagen": null,
+   "calor": 9.5,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Mbappé reveló el diálogo con Facundo Tello antes del penal que le atajó Bono en Francia-Marruecos: por qué sintió que lo desconcentró",
-   "resumen": "El delantero francés tuvo un ida y vuelta con el árbitro argentino antes de ejecutar el tiro ante el elenco africano por los cuartos de final del Mundial",
-   "enlace": "https://www.infobae.com/deportes/2026/07/10/mbappe-revelo-el-dialogo-con-facundo-tello-antes-del-penal-que-le-atajo-bono-en-francia-marruecos-por-que-sintio-que-lo-desconcentro/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:41:49.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/UFOM2VYC3ZAZNBQR3JNIRFMKWU.jfif?auth=3307640ceb5e195605b1e6c1efaf093c7026453da0a5277dfe7bccd07be23cdd&smart=true&width=2315&height=1317",
-   "calor": 7.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Luego de la clasificación de Francia, así está el cuadro de cuartos de final del Mundial 2026",
-   "resumen": "Los europeos eliminaron a los africanos y ya están entre los mejores cuatro de la Copa del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/07/09/luego-de-la-clasificacion-de-francia-asi-esta-el-cuadro-de-cuartos-de-final-del-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:40:39.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/3NZQ4QEVNZFBTO6LU3ZTJ6JXWY.JPG?auth=d39ea2e38856be4628716b6bb7e93b538bc58284390a089b42e76a9d11dda6bc&smart=true&width=3682&height=2071",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Rodri, ‘the Boss’",
-   "resumen": "El madrileño, fichaje de rendimiento inmediato, se ha hecho el jefe en cuatro meses. Un líder innato que completa al grupo de capitanes del Barça. Laporta sueña con que sea la llave maestra que abra…",
-   "enlace": "https://as.com/futbol/rodri-the-boss-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T16:33:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LHH5D6XDBFPEPBRAY4GAYRP5MQ.jpg?auth=f46b0bf43b85293aa4d1949677b47e6ee73f29b1b5272fdac8e032cc0bdddbe3",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Alexis García ficha hasta 2029",
-   "resumen": "El Eldense paga la cláusula de rescisión al Sant Andreu y se hace con uno de los jugadores más determinantes de Primera RFEF.",
-   "enlace": "https://as.com/futbol/alexis-garcia-ficha-hasta-2029-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T16:32:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3FEUDYTWGBE4DBPEIELGLIETLE.jpg?auth=7c577b7c9d3754b913bc657e3dc56b12e40f7ef30bdd062a9c3ed92edb08111f",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La filosa autocrítica de Mbappé tras la eliminación de Francia en el Mundial: “Hubo demasiados errores”",
-   "resumen": "Desconcertado por la caída ante España, el capitán de la selección francesa reconoció que su equipo no logró imponer condiciones ni gestionar el ritmo durante la semifinal en Dallas y elogió al rival",
-   "enlace": "https://www.infobae.com/deportes/2026/07/14/la-fuerte-autocritica-de-mbappe-tras-la-eliminacion-de-francia-en-el-mundial-hubo-demasiados-errores/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:31:55.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RDLWQEVKUFDP7JPBBTJLOPXM6Q.jpg?auth=04e5bf0164198cf3349fcfcd5c18ca3f3e726c0b49e42106a6f933559c21fce8&smart=true&width=1920&height=1080",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El sanedrín que decide lo que dice tu equipo",
-   "resumen": "Los departamentos de comunicación de Deportivo, Valencia y Sevilla analizan en AS el cambio de los mensajes de los clubes en redes sociales.",
-   "enlace": "https://as.com/futbol/primera/el-sanedrin-que-decide-lo-que-dice-tu-equipo-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T16:31:33.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/N7A52FZV44T6WJ4UO4RYWMKATA.jpg?auth=4e829b4108914d6f158fea47991d5f5af4819ba11ffbb1e36399638ac67ca1f9",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ansotegi: “Tenemos muchas ganas de competir”",
-   "resumen": "El entrenador de la Real Sociedad B espera un partido “complicado” contra el Eibar, en un campo “especial” para él y para el equipo txuri-urdin.",
-   "enlace": "https://as.com/futbol/segunda/ansotegi-tenemos-muchas-ganas-de-competir-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T16:29:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UYA6IFGWPZHRZLHRAVDPPH2V5A.jpeg?auth=1c68712a8b0470fb3924e157f15ecd1bae6367cc490cd19fcf9c449d7f731e0a",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Fue figura de la serie El Marginal, representa al máximo goleador del fútbol argentino y quedó envuelto en una de las “novelas” del mercado de pases",
-   "resumen": "Abel Ayala es uno de los agentes de Cristian Tarragona, delantero que hoy termina su contrato con Unión de Santa Fe",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/fue-figura-de-la-serie-el-marginal-representa-al-maximo-goleador-del-futbol-argentino-y-quedo-envuelto-en-una-de-las-novelas-del-mercado-de-pases/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:28:21.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YB3PJLUD3ZAYDNIAV5FJQMPTYI.jpg?auth=433865de30485d62dfaa5c59858fa5f9edbce6782c1fcd421a960f2af377c344&smart=true&width=1280&height=720",
-   "calor": 11.2,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los mejores memes y reacciones de la actuación estelar de Messi ante Argelia en el debut de Argentina en el Mundial",
-   "resumen": "El capitán argentino convirtió un hat-trick en su presentación e igualó a Miroslav Klose como máximo goleador en la historia de las Copas del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/06/17/los-mejores-memes-y-reacciones-de-la-actuacion-estelar-de-messi-ante-argelia-en-el-debut-del-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:27:24.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/HYYHMCOVOVF6FAGRONQ6WPBWIE.jpg?auth=255fa159c0c353a4d2fd2146c79be233ad7bf101ca1997f1b4878422ce4b133b&smart=true&width=1920&height=1080",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La egocéntrica frase de Haaland tras sus goles a Brasil en el Mundial y la marca histórica que logró",
-   "resumen": "Erling Haaland sigue haciendo historia y este domingo escribió una página dorada en el Mundial 2026 . Con un doblete del delantero del Manchester City, Noruega venció 2-1 a Brasil y lo eliminó en los…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/06/la-egocentrica-frase-de-haaland-tras-sus-goles-a-brasil-en-el-mundial-y-la-marca-historica-que-logro/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:26:12.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OWA7NJIDFRCHNHQ5J63XXGHQKI.JPG?auth=56e5dfc6913a12f28895e3c9f47d2b465f5c36174d793438ecbc03a60a7be95a&smart=true&width=2300&height=1294",
-   "calor": 7.2
+   "titulo": "Messi lo llamó y lo fichó para su equipo el Eldense",
+   "resumen": "La Pulga se comunicó directamente con Martín Pino, una de las figuras de Godoy Cruz en la pasada temporada, y concretó la negociación.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17687924/eldense-lionel-messi-goleador-primera-nacional-godoy-cruz-mercado-de-pases",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T16:58:44.000Z",
+   "imagen": null,
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -142,19 +197,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T16:20:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TYCGB7YHLZGONEEJT7XAKROJSE.JPG?auth=479a4c50c7beed4b1703b9d063458e94274c1540b6cd6131650149531ff407df&smart=true&width=4005&height=2253",
-   "calor": 15.2,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los mejores memes del triunfo de España sobre Francia en la semifinal del Mundial: de las burlas a Mbappé a la “venganza” de Paraguay",
-   "resumen": "El elenco ibérico se impuso por 2-0 frente a los galos y clasificó a la final de la Copa del Mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/07/14/los-mejores-memes-del-triunfo-de-espana-sobre-francia-en-la-semifinal-del-mundial-de-las-burlas-a-mbappe-a-la-venganza-de-paraguay/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T16:14:14.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/3PZBJOZ3DNDVLCHUMTTPJO444U.png?auth=5c91769cbe08ffdf8af86e6e8c9b1790de320c743067957599c461b439232623&smart=true&width=1920&height=1080",
-   "calor": 11.1,
-   "medios": 2
+   "calor": 18.7,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -164,7 +208,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.6
+   "calor": 8.1
   },
   {
    "deporte": "baloncesto",
@@ -174,7 +218,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T14:51:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "baloncesto",
@@ -184,8 +228,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b365ec1e515e.jpeg",
-   "calor": 16,
-   "medios": 3
+   "calor": 19.5,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -195,8 +239,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 17.3,
-   "medios": 4
+   "calor": 20.9,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +250,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 9.2,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -217,8 +261,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 13,
-   "medios": 3
+   "calor": 16.6,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -228,7 +272,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -239,7 +283,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T09:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon-196e32fa-focus-0.08-0.33-400-300.jpg",
-   "calor": 9.7,
+   "calor": 9.2,
    "medios": 2
   },
   {
@@ -250,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 3.2
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -260,7 +304,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T06:27:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/URGQRRTZDNOR3GNJJBLM3GGTIM.jpg?auth=03a79812c1ffb07c86ae83bf36933076754eee7286d5f4dd344c4111e8155263",
-   "calor": 2.2
+   "calor": 1.8
   },
   {
    "deporte": "beisbol",
@@ -292,8 +336,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -368,7 +412,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 3.5
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -378,8 +423,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -422,24 +467,14 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Una victoria con sabor de Copa",
-   "resumen": "El FIATC Girona se impuso al colista, el MoraBanc Andorra, y está muy cerca de certificar su clasificación para el torneo de Valencia.",
-   "enlace": "https://as.com/baloncesto/acb/una-victoria-con-sabor-de-copa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T21:04:15.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: más de 75 millones de espectadores en el primer mes",
-   "resumen": "Tras una semana inaugural de récords , la NBA ha seguido cautivando a las audiencias de todo el país. Más de 75 millones de personas en Estados Unidos sintonizaron los partidos de la NBA durante el…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/30/nba-mas-de-75-millones-de-espectadores-en-el-primer-mes/3762636",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T20:35:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.05-0.5-400-300.jpg",
-   "calor": 1.5
+   "deporte": "beisbol",
+   "titulo": "Paro patronal de MLB pone al béisbol invernal en el centro de las miradas",
+   "resumen": "El béisbol invernal asume el protagonismo beisbolero tras un paro patronal que amenaza la temporada 2027 de Grandes Ligas.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17687956/paro-patronal-mlb-beisbol-invernal-centro-atencion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T19:21:41.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -461,6 +496,16 @@ window.DATOS = {
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": 3.5
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "¿Cómo podemos evaluar el año de 'Canelo' Álvarez?",
+   "resumen": "El mexicano volvió a ser campeón de peso supermediano tras una larga espera, pero solo tuvo una pelea en el 2026.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17683486/canelo-alvarez-2026-como-evaluar-su-ano",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T18:06:35.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -492,27 +537,6 @@ window.DATOS = {
    "fecha": "2026-12-30T09:39:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IF2DQZUK6VDQ3MNL7MWUMJQHBY.jpg?auth=bd5f2db86cd09d410faf7bedd8d82508f3c8067eb0f2eda7cb3893ce13db56cd",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Round robin Lidom: Licey último en bateo, pitcheo y defensa",
-   "resumen": "Los Tigres del Licey tienen problemas por dondequiera que se les examine en este inicio de la serie semifinal del campeonato de béisbol otoño-invernal dominicano. Últimos en bateo , pitcheo y fildeo…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/30/round-robin-lidom-licey-ultimo-en-bateo-pitcheo-y-defensa/3761827",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T08:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "El histórico jonrón 50 de Ricardo Carty en Lidom",
-   "resumen": "\"Si la vida no te sonríe, hazle cosquillas.\" Anónimo “ La serie semifinal está mostrando las profundas debilidades de los equipos y, aunque quieran bailar hombro con hombro, se observa un desnivel en…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/30/el-historico-jonron-50-de-ricardo-carty-en-lidom/3761583",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T05:00:00.000Z",
-   "imagen": null,
-   "calor": -4
   },
   {
    "deporte": "boxeo",
@@ -5707,6 +5731,268 @@ window.DATOS = {
       "Mariano Díaz",
       "Alavés",
       17,
+      5
+     ]
+    ]
+   },
+   {
+    "nombre": "Equipos",
+    "equipos": true,
+    "titulo": "Estadísticas por equipo · LaLiga",
+    "columnas": [
+     [
+      "PJ",
+      "Partidos jugados"
+     ],
+     [
+      "GF",
+      "Goles a favor"
+     ],
+     [
+      "GC",
+      "Goles en contra",
+      0,
+      true
+     ],
+     [
+      "DG",
+      "Diferencia de goles"
+     ],
+     [
+      "GF/P",
+      "Goles a favor por partido",
+      2
+     ],
+     [
+      "GC/P",
+      "Goles en contra por partido",
+      2,
+      true
+     ],
+     [
+      "PTS",
+      "Puntos"
+     ]
+    ],
+    "filas": [
+     [
+      "Barcelona",
+      "",
+      18,
+      71,
+      18,
+      53,
+      3.9444444444444446,
+      1,
+      51
+     ],
+     [
+      "Real Madrid",
+      "",
+      18,
+      47,
+      14,
+      33,
+      2.611111111111111,
+      0.7777777777777778,
+      43
+     ],
+     [
+      "Atlético",
+      "",
+      18,
+      39,
+      22,
+      17,
+      2.1666666666666665,
+      1.2222222222222223,
+      38
+     ],
+     [
+      "Betis",
+      "",
+      17,
+      29,
+      25,
+      4,
+      1.7058823529411764,
+      1.4705882352941178,
+      31
+     ],
+     [
+      "Sevilla",
+      "",
+      17,
+      32,
+      23,
+      9,
+      1.8823529411764706,
+      1.3529411764705883,
+      29
+     ],
+     [
+      "Athletic",
+      "",
+      17,
+      28,
+      18,
+      10,
+      1.6470588235294117,
+      1.0588235294117647,
+      27
+     ],
+     [
+      "Villarreal",
+      "",
+      17,
+      29,
+      21,
+      8,
+      1.7058823529411764,
+      1.2352941176470589,
+      27
+     ],
+     [
+      "Real Sociedad",
+      "",
+      18,
+      28,
+      37,
+      -9,
+      1.5555555555555556,
+      2.0555555555555554,
+      25
+     ],
+     [
+      "Alavés",
+      "",
+      17,
+      27,
+      24,
+      3,
+      1.588235294117647,
+      1.411764705882353,
+      24
+     ],
+     [
+      "Espanyol",
+      "",
+      17,
+      19,
+      17,
+      2,
+      1.1176470588235294,
+      1,
+      21
+     ],
+     [
+      "Rayo",
+      "",
+      17,
+      21,
+      32,
+      -11,
+      1.2352941176470589,
+      1.8823529411764706,
+      21
+     ],
+     [
+      "Racing",
+      "",
+      17,
+      25,
+      40,
+      -15,
+      1.4705882352941178,
+      2.3529411764705883,
+      21
+     ],
+     [
+      "Deportivo",
+      "",
+      17,
+      20,
+      27,
+      -7,
+      1.1764705882352942,
+      1.588235294117647,
+      19
+     ],
+     [
+      "Osasuna",
+      "",
+      17,
+      17,
+      32,
+      -15,
+      1,
+      1.8823529411764706,
+      19
+     ],
+     [
+      "Valencia",
+      "",
+      17,
+      15,
+      25,
+      -10,
+      0.8823529411764706,
+      1.4705882352941178,
+      17
+     ],
+     [
+      "Getafe",
+      "",
+      17,
+      9,
+      26,
+      -17,
+      0.5294117647058824,
+      1.5294117647058822,
+      16
+     ],
+     [
+      "Celta Vigo",
+      "",
+      17,
+      14,
+      21,
+      -7,
+      0.8235294117647058,
+      1.2352941176470589,
+      14
+     ],
+     [
+      "Levante",
+      "",
+      17,
+      22,
+      31,
+      -9,
+      1.2941176470588236,
+      1.8235294117647058,
+      13
+     ],
+     [
+      "Elche",
+      "",
+      17,
+      17,
+      28,
+      -11,
+      1,
+      1.6470588235294117,
+      12
+     ],
+     [
+      "Málaga",
+      "",
+      17,
+      15,
+      43,
+      -28,
+      0.8823529411764706,
+      2.5294117647058822,
       5
      ]
     ]

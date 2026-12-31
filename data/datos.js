@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T22:49:21.693Z",
+ "actualizado": "2026-12-31T23:46:08.665Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Los tres refuerzos con los que uno de los equipos de Messi busca revolucionar su ataque: “Tira de la chequera”",
+   "resumen": "Endelse MessiEl Eldense, de la Segunda División de España, cerró la incorporación de tres delanteros: el argentino Martín Pino, el extremo Alexis García y el japonés Ryunosuke Sato. En el caso del ex…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/los-tres-refuerzos-con-los-que-uno-de-los-equipos-de-messi-busca-revolucionar-su-ataque-tira-de-la-chequera/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T23:07:32.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/2W34CPNK3NCL7CJUVSHNCQC2ZY.png?auth=c51371495ab448cfd87d8c13e50dd723d38d0a7c610e8a18d4f9bb2ab1000d12&smart=true&width=706&height=397",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Wembanyama anota 31 y los Spurs ganan séptimo partido consecutivo en la NBA",
+   "resumen": "Wembanyama encadenó su 19º partido consecutivo con al menos 25 puntos, rompiendo el récord de la franquicia que tenía George Gervin.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/wembanyama-anota-31-spurs-ganan-septimo-partido-consecutivo-nba_935745.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T22:57:17.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
+   "calor": 7.1
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Licey en bancarrota, Estrellas y Águilas arriba",
+   "resumen": "Primero, felicitar a los dominicanos y extranjeros seguidores del béisbol y de esta columna en el nuevo año, a ver qué nos regalan Donald Tr",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261231/licey-bancarrota-estrellas-aguilas_935744.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-31T22:44:24.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
+   "calor": 13,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Giro sorpresivo en el futuro de Franco Mastantuono: la lesión que podría abrirle la puerta del Real Madrid",
@@ -10,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 15.1,
+   "calor": 14.6,
    "medios": 3
   },
   {
@@ -21,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T19:32:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZO3BSX6ASZCGXCXDB64OZTAPFA.jpg?auth=2882d84bbfca0dfe349b19e52c174911b1a41ca358ded741da1cc8c286e8d88a",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -31,7 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T19:07:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -41,7 +72,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:51:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJKOES5RENG7ZN52SJR2UUHFQ4.jpg?auth=f893611880b479130d3f2b11eb33905dcb96fb0eabdd3edc0fc5d6fe00d4f03d",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -51,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:50:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CYHHNW3DDNNBLCHSHTVGIJ4BXY.jpg?auth=eb7bc0eb143abffcb51e9a388fb8fb4a8c376b38d685e065b0c81a7132197cc8",
-   "calor": 5.5
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -61,7 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:22:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/33ZRIDINBVB6DMXCND666VLJDE.jpg?auth=ca8fbb16e551633c6ecd0f190d4790e2ff26a990ef8ccc821a1c990d43ebb7df&smart=true&width=1920&height=1080",
-   "calor": 9.3,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -72,7 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:04:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BKSY3QXP4VA2TIP6X6JAIMVVWE.png?auth=0ae7e7aa7c35b442408781dfa481d03a1f5f9bee01371a8c45efce748874a637&smart=true&width=1920&height=1080",
-   "calor": 5.1
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -82,7 +113,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOWPKENLGZJVPHWE43FT3VMLGY.jpg?auth=31b0e93e4c58935988ac6937fc3910e95c5b1ae55ddf34edd822dbe551489d1e",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -92,7 +123,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:27:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KUTWORTEPVD3FP6N2TJ7AYVVBY.JPG?auth=10ecd783ee475242004874e69287812500b79fc0bb183db9dfe02526eb419af9&smart=true&width=2624&height=1404",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -102,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:26:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
-   "calor": 12.8,
+   "calor": 12.3,
    "medios": 3
   },
   {
@@ -113,7 +144,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:24:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S2NM37A6L5BEDKC5QOS7JHF3GE.jpg?auth=b0f455e42b16f31c4cbdad5e93dd9a65eec281c4c7c8ef0a2cc68a5782cb603c&smart=true&width=2752&height=1536",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -123,7 +154,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:23:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TKUJKSXT25EL3ALOIXNIEAGU6Q.JPG?auth=c753b81dabadbf4538e12096eb15806199f2bc7591cfb59181f8282b84ba5efd&smart=true&width=2073&height=1166",
-   "calor": 8.8,
+   "calor": 8.3,
    "medios": 2
   },
   {
@@ -134,7 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:21:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZEDBOCXU5BG5PL7PKOMXYMMVM4.jpeg?auth=f40a1207a4590cdddffac4fe4171f7ea50bb7a8f4c2c7b6157ae229bac117dca",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -144,18 +175,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:16:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Adiós al año de los 34 puntos, hola al derbi",
-   "resumen": "El Espanyol cierra un 2026 en que sería el penúltimo clasificado de Primera, aunque ha dado un salto con Sarabia y previamente, con Monchi. Esperan el Barça y el milagro de cumplir 127.",
-   "enlace": "https://as.com/futbol/primera/adios-al-ano-de-los-34-puntos-hola-al-derbi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T17:11:40.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/GLUSOTSTLJEUDCQB2VOUFEZJ7Y.jpg?auth=9e59f9c1894e02eb489641fba42c07e6e3442a89f1659c825440a841b8465280",
-   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -165,7 +186,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T16:20:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TYCGB7YHLZGONEEJT7XAKROJSE.JPG?auth=479a4c50c7beed4b1703b9d063458e94274c1540b6cd6131650149531ff407df&smart=true&width=4005&height=2253",
-   "calor": 16.3,
+   "calor": 15.8,
    "medios": 4
   },
   {
@@ -176,7 +197,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T15:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
-   "calor": 9.9,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -187,7 +208,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "baloncesto",
@@ -197,7 +218,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T14:51:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -207,7 +228,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 13.1,
+   "calor": 12.6,
    "medios": 3
   },
   {
@@ -218,7 +239,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 14.4,
+   "calor": 13.9,
    "medios": 4
   },
   {
@@ -229,7 +250,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 6.3,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -240,7 +261,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 10.1,
+   "calor": 9.7,
    "medios": 3
   },
   {
@@ -251,7 +272,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 6,
+   "calor": 5.6,
    "medios": 2
   },
   {
@@ -454,16 +475,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "NBA: más de 75 millones de espectadores en el primer mes",
-   "resumen": "Tras una semana inaugural de récords , la NBA ha seguido cautivando a las audiencias de todo el país. Más de 75 millones de personas en Estados Unidos sintonizaron los partidos de la NBA durante el…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/30/nba-mas-de-75-millones-de-espectadores-en-el-primer-mes/3762636",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T20:35:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.05-0.5-400-300.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Luis Peña, de las Águilas, gana el premio Novato del Año de LIDOM 2026-2027",
    "resumen": "Se llevó la distinción con una convincente votación de 146 puntos, producto de 22 sufragios de primer lugar, 11 de segundo y tres de tercero, para un total de 36 votos recibidos.",
@@ -516,17 +527,6 @@ window.DATOS = {
    "calor": -4.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Round robin Lidom: Licey último en bateo, pitcheo y defensa",
-   "resumen": "Los Tigres del Licey tienen problemas por dondequiera que se les examine en este inicio de la serie semifinal del campeonato de béisbol otoño-invernal dominicano. Últimos en bateo , pitcheo y fildeo…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/30/round-robin-lidom-licey-ultimo-en-bateo-pitcheo-y-defensa/3761827",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T08:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Noel Reyes, dominicano residente en Japón, gana dos títulos internacionales",
    "resumen": "El pugilista vegano, residente en Japón, Noel Reyes Cepeda (Zapatoki), ganó dos títulos internacionales al vencer por abandono en el primer",
@@ -558,6 +558,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910230",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T21:00Z",
+   "titulo": "Jamal Murray anota 32 y los Nuggets vencen a los Timberwolves",
+   "entradilla": "Los Nuggets derrotaron 123-114 a los Timberwolves el jueves 31 de diciembre en el Target Center.",
+   "parrafos": [
+    "Por los Nuggets, Jamal Murray fue el máximo anotador con 32 puntos y Nikola Jokic capturó 10 rebotes.",
+    "El tercer cuarto marcó la diferencia: los Nuggets lo ganaron 38-30.",
+    "En los Timberwolves, LaMelo Ball fue el máximo anotador con 23 puntos, Rudy Gobert capturó 16 rebotes y Cody Williams repartió 5 asistencias.",
+    "Los Nuggets quedan con récord de 19-13; los Timberwolves, con 22-13."
+   ],
+   "marcador": {
+    "visita": "Nuggets",
+    "vc": 123,
+    "local": "Timberwolves",
+    "lc": 114
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Nuggets",
+      32,
+      21,
+      38,
+      32,
+      123
+     ],
+     [
+      "Timberwolves",
+      25,
+      28,
+      30,
+      31,
+      114
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910227",
    "tipo": "cronica",
@@ -3717,13 +3767,24 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2026-12-31T23:00Z",
+   "local": "Kings",
+   "visita": "Nets",
+   "lc": 32,
+   "vc": 32,
+   "vivo": true,
+   "estado": "10:21 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2026-12-31T21:00Z",
    "local": "Timberwolves",
    "visita": "Nuggets",
-   "lc": 79,
-   "vc": 86,
-   "vivo": true,
-   "estado": "2:09 - 3rd"
+   "lc": 114,
+   "vc": 123,
+   "estado": "Final",
+   "cid": "c-nba-401910230"
   },
   {
    "deporte": "baloncesto",
@@ -3900,16 +3961,6 @@ window.DATOS = {
    "vc": 3,
    "estado": "Final",
    "cid": "c-lidom-876320"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-31T23:00Z",
-   "local": "Kings",
-   "visita": "Nets",
-   "lc": null,
-   "vc": null,
-   "estado": "7:00 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -4341,17 +4392,17 @@ window.DATOS = {
        "6.5"
       ],
       [
-       "Minnesota Timberwolves",
-       22,
-       12,
-       ".647",
-       "7"
-      ],
-      [
        "Dallas Mavericks",
        20,
        11,
        ".645",
+       "7.5"
+      ],
+      [
+       "Minnesota Timberwolves",
+       22,
+       13,
+       ".629",
        "7.5"
       ],
       [
@@ -4363,10 +4414,10 @@ window.DATOS = {
       ],
       [
        "Denver Nuggets",
-       18,
+       19,
        13,
-       ".581",
-       "9.5"
+       ".594",
+       "9"
       ],
       [
        "Oklahoma City Thunder",

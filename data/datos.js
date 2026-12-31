@@ -1,7 +1,78 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T05:08:06.227Z",
+ "actualizado": "2026-12-31T06:03:19.221Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Vinicius se prepara para todo",
+   "resumen": "El brasileño se llevó de vacaciones a su preparador, Thiago Lobo, con la intención de recuperar su estatus en el equipo... y por si hay movimientos en el mercado.",
+   "enlace": "https://as.com/futbol/vinicius-se-prepara-para-todo-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T06:01:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PYAFTKUJENFBFJPQYS3PQFU5CA.JPG?auth=732b3cde9b0e49b3fb83da3e73be3fdeb10e32e50c9c5e35ae7200788c377da8",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Galaxy destituye al gerente general tras auditoría",
+   "resumen": "Galaxy dio a conocer los resultados de una auditoría de un tercero sobre sus operaciones futbolísticas y Will Kuntz deja de ser director general.",
+   "enlace": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17689408/galaxy-los-angeles-mls-auditoria-gerente-general",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:39.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Chelsea prohíbe Fantasy a jugadores y personal",
+   "resumen": "El Chelsea prohibió a jugadores y personal participar en la Fantasy Premier League ante la preocupación por posibles filtraciones de información,",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17689475/chelsea-fantasy-premier-league-filtracion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:39.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Cooper Flagg se lesiona pero cierra un gran mes",
+   "resumen": "Cooper Flag cerró diciembre con 39 puntos, 11 rebotes y 10 asistencias, aunque se lesionó el brazo derecho en el juego del martes.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17689473/nba-mavericks-cooper-flag-lesion-brazo-cierra-gran-mes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:39.000Z",
+   "imagen": null,
+   "calor": 9.8,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi lo llamó y lo fichó para su equipo el Eldense",
+   "resumen": "La Pulga se comunicó directamente con Martín Pino, una de las figuras de Godoy Cruz en la pasada temporada, y concretó la negociación.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17687924/eldense-lionel-messi-goleador-primera-nacional-godoy-cruz-mercado-de-pases",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:39.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Cómo lucen los refuerzos de América, Chivas, Cruz Azul y Pumas?",
+   "resumen": "Así marchan los refuerzos y bajas de los cuatro equipos principales de la Liga MX para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17679212/america-chivas-pumas-cruz-azul-refuerzos-clausura-2027",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:32.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Liga MX: Futbol de Estufa rumbo al Clausura 2027",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T05:42:32.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
   {
    "deporte": "beisbol",
    "titulo": "Estrellas, con un racimo de 4 carreras en el noveno, vencen al Licey",
@@ -10,7 +81,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b35d8a41dc09.jpeg",
-   "calor": 13.1,
+   "calor": 12.7,
    "medios": 2
   },
   {
@@ -21,7 +92,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 12.8,
+   "calor": 12.4,
    "medios": 2
   },
   {
@@ -32,17 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T03:36:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OQGQSAIGSREGFKMXHNRISHEP6M.jpg?auth=84f98a2d4f235ee4e345eca5f6107cef7ffa7f47f96139bdc4a3e222587cf044&smart=true&width=1920&height=1080",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Atlante cumple el deseo del ‘Piojo’ Herrera: ficha a dos delanteros para el Clausura 2027",
-   "resumen": "Atlante cumplió el primer deseo de Miguel Herrera para Año Nuevo. Ya la trajo dos delanteros al ‘Piojo’ de cara al Clausura 2027 que arranca en enero.",
-   "enlace": "https://mexico.as.com/futbol/atlante-cumple-el-deseo-del-piojo-herrera-ficha-a-dos-delanteros-para-el-clausura-2027-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T03:13:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3HQJMPRN2BAQRCOTZCEGC4LGYU.jpg?auth=d35f7e4c97d0e2e3e9e013772f5b10487c62cbdbd7d400eb9858f335cd8bae32",
-   "calor": 6.5
+   "calor": 6.3
   },
   {
    "deporte": "beisbol",
@@ -52,7 +113,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 6.5
+   "calor": 10,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +124,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 8.3
+   "calor": 7.8
   },
   {
    "deporte": "beisbol",
@@ -72,7 +134,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 12.2,
+   "calor": 11.8,
    "medios": 2
   },
   {
@@ -83,7 +145,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 8.1
+   "calor": 7.6
   },
   {
    "deporte": "boxeo",
@@ -93,7 +155,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 7.7
+   "calor": 11.2,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Grandes momentos que iluminaron el deporte dominicano en 2026",
+   "resumen": "El título de Karl-Anthony Towns con sus Knicks en la NBA y Yaxel Lendeborg con Michigan en la NCAA , los récords de Marileidy Paulino y las clasificaciones olímpicas y mundial del béisbol y baloncesto…",
+   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/31/grandes-momentos-que-iluminaron-el-deporte-dominicano-en-2026/3762773",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-31T01:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
+   "calor": 15,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -103,7 +177,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 5.4
+   "calor": 4.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barcelona arrasó en los premios de LaLiga en los Globe Soccer Awards 2026",
+   "resumen": "El conjunto Culé se quedó con los dos galardones más importantes, incluído el mejor jugador para Lamine Yamal.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17682940/barcelona-premios-la-liga-globe-soccer-lamine-yamal",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T00:40:06.000Z",
+   "imagen": null,
+   "calor": 7.3,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -113,8 +198,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T23:59:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WG26EMB2MRECXNUI7JJ47H2BG4.png?auth=a9b6c630e6b284f93604f649ca5a43694f17639ff3545c70c6fe0fd982d55dc7&smart=true&width=2752&height=1536",
-   "calor": 12.9,
-   "medios": 3
+   "calor": 16.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -124,7 +209,28 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones-9b86e0c1-focus-min0.08-0.37-400-300.jpg",
-   "calor": 6.9
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Arsenal cierra el año con victoria y como líder de la Premier",
+   "resumen": "Con goles de Piero Hincapié y Christos Tzolis, los Gunners superaron al Fulham en la última fecha del 2026 en la Premier League.",
+   "enlace": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879191/arsenal-fulham",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T23:51:34.000Z",
+   "imagen": null,
+   "calor": 2.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Luto en el futbol mundial: murió Diógenes, arquero del Santos, tras accidente de lancha",
+   "resumen": "El futbolista de 25 años había sufrido un un accidente de lancha el martes en Búzios, Río de Janeiro.",
+   "enlace": "https://espndeportes.espn.com/futbol/brasil/nota/_/id/17686281/diogenes-murio-arquero-santos-lancha-rio-brasil",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T23:30:52.000Z",
+   "imagen": null,
+   "calor": 14.7,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -134,7 +240,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T23:16:53.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254405_231454_still.0000001.jpg",
-   "calor": 4.6
+   "calor": 8.1,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -144,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/TBQPICYA5VOPVBMNXZKOWPRTVI.jpg?auth=b4cccfcfb2486ea0182b896dabdb4aab894d8e620e426a3a0c5cfd8920eaaae7",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -154,7 +261,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:46:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CEWWFUM2CZHW5LSYDCWUMYYG3E.jpg?auth=c90b55f1136db6ff913d5d6719f1bc7f8cf63720ed7d55f3cb2536ce706ea46e",
-   "calor": 4.3
+   "calor": 3.9
   },
   {
    "deporte": "futbol",
@@ -164,17 +271,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:41:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GNPWQYKZJVYYOX7MDO5DV3UZFQ.jpg?auth=d55ef81222e9a9b88a7854c7f92192210d990644619fceb59fdec63b4177e349",
-   "calor": 4.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 29 de diciembre de 2026: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-30/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T22:38:35.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -184,7 +281,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:31:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": 4.2
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -194,37 +291,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Operación Remontada",
-   "resumen": "El staff de Mourinho está convencido de que el Madrid puede plantarle cara al Barcelona y pelear el título pese a los ocho puntos de desventaja con los de Flick.",
-   "enlace": "https://as.com/futbol/primera/operacion-remontada-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T22:28:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Iraola aplasta a Emery",
-   "resumen": "El Liverpool remontó un 2-0 del Villa tras la expulsión de Mings. Una segunda mitad de ensueño para anular la exhibición de los locales hasta quedar con uno menos.",
-   "enlace": "https://as.com/futbol/internacional/iraola-aplasta-a-emery-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T22:19:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OH35CSXJ7FNUPLSLK3ZGZAHKVY.jpg?auth=cc031891e887c42a64e09780bce008c85925eceaf9839a5c17ce9be741bcb1d7",
-   "calor": 4.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Del ‘otro Zidane’ a una ‘bomba’ de 140M€",
-   "resumen": "Goleada del Chelsea para despedir el año por todo lo alto. Caicedo, por partida doble, Morgan Rogers y João Pedro dan una alegría a Xabi.",
-   "enlace": "https://as.com/futbol/internacional/del-otro-zidane-a-una-bomba-de-140m-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T22:08:45.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SIXRXQ6MVNJIROMFGFSF42WSSU.jpg?auth=ab439d864b4c381c17b626008410c5c682eb2f33ea55e44c4d932f8dfc157fa3",
-   "calor": 4
+   "calor": 3.7
   },
   {
    "deporte": "futbol",
@@ -234,38 +301,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T21:45:25.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b357b0908116.jpeg",
-   "calor": 11.8,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Adiós 2026, ¿adiós Arbeloa?",
-   "resumen": "El Arsenal remonta en Craven Cottage y pone la puntilla al técnico español del Fulham. Los ‘cottagers’ empatan a 13 puntos con el colista y los ‘gunners’ sacan 6 al City.",
-   "enlace": "https://as.com/futbol/internacional/adios-2026-adios-arbeloa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T21:34:20.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254402_230655_still.0000001.jpg",
-   "calor": 3.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Otro Rashford, otro United",
-   "resumen": "El inglés volvió a marcar, y el Manchester United ganó su segundo partido consecutivo para dejar la zona de descenso a cuatro puntos. Rashford abrió la lata nada más empezar el partido, y Fernandes…",
-   "enlace": "https://as.com/futbol/internacional/otro-rashford-otro-united-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T21:27:31.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254401_230610_still.0000001.jpg",
-   "calor": 3.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Récord de lesiones en LaLiga",
-   "resumen": "Un informe de Howden afirma que los futbolistas sufrieron 1.221 percances físicos en la temporada 25-26. Le acabaron costando 203 millones de euros a los clubes.",
-   "enlace": "https://as.com/futbol/primera/record-de-lesiones-en-laliga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T21:22:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HDRXAJVUOYDG4EVZXXISDCGVNI.jpg?auth=8286a2de0442c61a8a03314e829e6719c61194496027e41729498c9e9bd5f259",
-   "calor": 3.6
+   "calor": 15.4,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -275,7 +312,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T21:04:15.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2F2WQQ3MARKVBCWV6FTZSINYAM.jpg?auth=f70aa2c21c14450a77f302bbeefd48114e41f6fd43b2cf729c548e382ef5b30a",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -285,7 +322,18 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T20:35:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/nba-karl-anthony-towns-logra-doble-doble-5678176d-focus-min0.05-0.5-400-300.jpg",
-   "calor": 3.2
+   "calor": 2.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El suplicio de Karim López",
+   "resumen": "El alero mexicano de los Grizzlies será operado por una lesión “de alto grado” en los isquiotibiales. El tiempo de recuperación dependerá de su evolución.",
+   "enlace": "https://mexico.as.com/masdeporte/el-suplicio-de-karim-lopez-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T20:33:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4MAYF5BFVNBNN735F5GBALFJY.jpg?auth=f840cb6086ca7f764d974824713037f4582d529bd2259809f6e40b751530151b",
+   "calor": 6.8,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -295,7 +343,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:30:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/I6KZV2ANJZMHPANGJCWDM6GWTE.jpg?auth=a353e3ea7bd361c4e654209b4891e91b7aff79450873a6497c6179642d0a5a50",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -305,7 +353,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:10:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KHJ3UR7NUBFLDNUUOV36SB5AJE.jpg?auth=4e6801674e91269d063b1101c4dbe5815b37ac7ab0fb9a21155092f34d2559e6",
-   "calor": 3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -315,7 +363,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T20:03:24.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "baloncesto",
@@ -325,17 +373,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:46:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42WOVHY6CNIGFPFMFAMT6CFOYY.jpg?auth=2eccbbc476555a22240ae914935ae7ad9bf3eb7e6f6865c106e0ed35966e3e6a",
-   "calor": 2.8
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Resumen del Efes - Barcelona: Euroliga de baloncesto 2026",
-   "resumen": "El Barça sigue su caída libre: 12 derrotas en los últimos 15 partidos. Sin ideas y con agujeros defensivos, volvió a mostrar su peor cara en Estambul.",
-   "enlace": "https://as.com/baloncesto/euroliga/efes-barcelona-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T19:38:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DYQBM6YQQVDGZPC2PP2J37HILI.jpg?auth=81e97e8a54d486809f92fd600a662540b8a83c7a4277b98941b400db8c0bdae3",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -345,7 +383,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:30:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4VCSOE43FBK2VJCIGRTWVAPIF4.jpg?auth=8284f02be3343c6ddfcd5a31ed3678ba638b0d79745a5080f459f30082c2da10",
-   "calor": 2.7
+   "calor": 2.2
   },
   {
    "deporte": "baloncesto",
@@ -355,7 +393,29 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T19:29:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254374_195655_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Paro patronal de MLB pone al béisbol invernal en el centro de las miradas",
+   "resumen": "El béisbol invernal asume el protagonismo beisbolero tras un paro patronal que amenaza la temporada 2027 de Grandes Ligas.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17687956/paro-patronal-mlb-beisbol-invernal-centro-atencion",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T19:21:41.000Z",
+   "imagen": null,
+   "calor": 4.7,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Mexicano Karim López será operado tras sufrir una lesión con los Grizzlies",
+   "resumen": "El jugador sufrió el problema físico el pasado 9 de diciembre durante encuentro entre Memphis Hustle y Austin Spurs, correspondiente a la NBA G League.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17688399/mexicano-karim-lopez-sera-operado-lesion-grizzlies",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T19:07:51.000Z",
+   "imagen": null,
+   "calor": 4.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -365,8 +425,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 8.3,
+   "calor": 7.8,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Cómo fue el accidente de una lancha en Búzios en el que murió Diógenes Vinicius da Silva, arquero brasileño del Santos",
+   "resumen": "El futbolista de 25 años realizaba una excursión con familia y amigos. Su madre, su hijo de 11 meses y la niñera también fallecieron",
+   "enlace": "https://www.infobae.com/deportes/2026/12/30/como-fue-el-accidente-de-una-lancha-en-buzios-en-el-que-murio-diogenes-vinicius-da-silva-arquero-brasileno-del-santos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-30T18:33:09.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/2LSDMROFK5DAHCH6EM46W7Z7TY.jpg?auth=d2e943bbb1dca08be464ae113d5a137712eba7bda68558352beca0b6ca590b84&smart=true&width=1920&height=1080",
+   "calor": 17.7,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -376,7 +447,17 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:28:48.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.2
+   "calor": 3.7
+  },
+  {
+   "deporte": "boxeo",
+   "titulo": "¿Cómo podemos evaluar el año de 'Canelo' Álvarez?",
+   "resumen": "El mexicano volvió a ser campeón de peso supermediano tras una larga espera, pero solo tuvo una pelea en el 2026.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17683486/canelo-alvarez-2026-como-evaluar-su-ano",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T18:06:35.000Z",
+   "imagen": null,
+   "calor": 0
   },
   {
    "deporte": "beisbol",
@@ -386,7 +467,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-30T17:58:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/30/lidom-luis-pena-es-escogido-novato-del-ano-ca88e6eb-focus-min0.1-0.57-400-300.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -397,8 +478,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T14:23:51.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "boxeo",
@@ -408,27 +489,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Triple-doble de LeBron en la víspera de sus 42 y Doncic regresa con 40 tras baja navideña",
-   "resumen": "LeBron solo tardó 22 minutos y 30 segundos en lograr un triple-doble de 16 puntos, 10 rebotes y 11 asistencias, además de tres robos.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261230/triple-doble-lebron-vispera-42-doncic-regresa-40-baja-navidena_935521.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-30T13:29:10.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b3506ad33375.webp",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Llull, muy crítico tras el desastre: “Si no preparas bien los partidos...”",
-   "resumen": "“Este es el nivel de la Euroliga, y si no estás preparado...” aseguró el menorquín para separar la victoria en el Clásico del domingo del desastre contra el Dubai BC.",
-   "enlace": "https://as.com/baloncesto/euroliga/llull-muy-critico-tras-el-desastre-si-no-preparas-bien-los-partidos-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T12:04:24.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261230/1254142_071538_still.0000001.jpg",
    "calor": 1.5
   },
   {
@@ -474,27 +534,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Smeltzer y Moore guían a las Águilas, vencen al Escogido y empatan en la cima",
-   "resumen": "En su presentación más sólida de la temporada, el zurdo Smeltzer lanzó cinco entradas en blanco, limitando a la ofensiva rival a apenas un hit, un boleto y cinco ponches .",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261229/smeltzer-moore-guian-aguilas-vencen-escogido-empatan-cima_935514.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-30T03:09:25.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34758859b1c.r_d.620-370-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Las calles de RD, cementerio de peloteros",
-   "resumen": "El país es una fábrica inagotable de talento élite para el béisbol . Así se ve desde fuera. Sin embargo, sus calles y carreteras son una trampa mortal : un cementerio de peloteros donde los sueños…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/30/las-calles-de-rd-cementerio-de-peloteros/3761718",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T00:15:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/30/las-calles-de-rd-cementerio-de-peloteros-a-todos-niveles-7bf14886-focus-min0.04-0.62-400-300.jpg",
-   "calor": 1.5
-  },
-  {
    "deporte": "boxeo",
    "titulo": "Noel Reyes, dominicano residente en Japón, gana dos títulos internacionales",
    "resumen": "El pugilista vegano, residente en Japón, Noel Reyes Cepeda (Zapatoki), ganó dos títulos internacionales al vencer por abandono en el primer",
@@ -536,6 +575,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910225",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T03:00Z",
+   "titulo": "Los Warriors remontan en el último cuarto y superan 106-105 a los Rockets",
+   "entradilla": "Los Warriors derrotaron 106-105 a los Rockets el miércoles 30 de diciembre en el Chase Center.",
+   "parrafos": [
+    "Por los Warriors, Brandin Podziemski fue el máximo anotador con 26 puntos, Charles Bassey capturó 11 rebotes y LJ Cryer repartió 4 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Warriors lo ganaron 27-24. Llegaron al último cuarto abajo en el marcador, pero lo cerraron con autoridad.",
+    "En los Rockets, Jabari Smith Jr. fue el máximo anotador con 28 puntos, Clint Capela capturó 11 rebotes y Alperen Sengun repartió 9 asistencias.",
+    "Los Warriors quedan con récord de 17-17; los Rockets, con 22-11."
+   ],
+   "marcador": {
+    "visita": "Rockets",
+    "vc": 105,
+    "local": "Warriors",
+    "lc": 106
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Rockets",
+      30,
+      24,
+      30,
+      21,
+      105
+     ],
+     [
+      "Warriors",
+      30,
+      27,
+      26,
+      23,
+      106
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910223",
    "tipo": "cronica",
@@ -3448,10 +3537,10 @@ window.DATOS = {
    "fecha": "2026-12-31T03:00Z",
    "local": "Warriors",
    "visita": "Rockets",
-   "lc": 98,
-   "vc": 96,
-   "vivo": true,
-   "estado": "4:46 - 4th"
+   "lc": 106,
+   "vc": 105,
+   "estado": "Final",
+   "cid": "c-nba-401910225"
   },
   {
    "deporte": "baloncesto",
@@ -4059,9 +4148,9 @@ window.DATOS = {
       [
        "Houston Rockets",
        22,
-       10,
-       ".688",
-       "5.5"
+       11,
+       ".667",
+       "6"
       ],
       [
        "Minnesota Timberwolves",
@@ -4114,10 +4203,10 @@ window.DATOS = {
       ],
       [
        "Golden State Warriors",
-       16,
        17,
-       ".485",
-       "12"
+       17,
+       ".500",
+       "11.5"
       ],
       [
        "Utah Jazz",

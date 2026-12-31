@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-31T18:58:38.158Z",
+ "actualizado": "2026-12-31T19:53:24.641Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "De la Fuente: “Les he dicho cosas que no les ha dicho ningún otro entrenador”",
+   "resumen": "Desde las entrañas del Palace, con el Premio AS del Deporte bajo el brazo, el seleccionador charló con este periódico sobre un año histórico. Aunque avisa, “lo mejor está por llegar”.",
+   "enlace": "https://as.com/futbol/seleccion/de-la-fuente-les-he-dicho-cosas-que-no-les-ha-dicho-ningun-otro-entrenador-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T19:32:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZO3BSX6ASZCGXCXDB64OZTAPFA.jpg?auth=2882d84bbfca0dfe349b19e52c174911b1a41ca358ded741da1cc8c286e8d88a",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El nuevo destino de Kishi Núñez tras haber puesto en pausa su carrera y la emotiva despedida de Boca Juniors",
+   "resumen": "La futbolista fue presentada como refuerzo del futsal de Barracas Central para la temporada 2027, después de atravesar meses difíciles en su vida",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/el-nuevo-destino-de-kishi-nunez-tras-haber-puesto-en-pausa-su-carrera-y-la-emotiva-despedida-de-boca-juniors/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T19:07:08.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Sevilla recupera a una de las revelaciones de LaLiga",
+   "resumen": "Casi tres meses después de sufrir una luxación de clavícula, Miguel Sierra tiene muchas papeletas de viajar con el Sevilla a Villarreal este domingo. Podría ser titular en Tenerife.",
+   "enlace": "https://as.com/futbol/primera/el-sevilla-recupera-a-una-de-las-revelaciones-de-laliga-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T18:51:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJKOES5RENG7ZN52SJR2UUHFQ4.jpg?auth=f893611880b479130d3f2b11eb33905dcb96fb0eabdd3edc0fc5d6fe00d4f03d",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Málaga de Paco López se aferra a un 15,63% de esperanza",
+   "resumen": "El Málaga tiene un 15,63% de probabilidades de permanencia, pese a cerrar el año como colista y sin victorias. Necesitaría alcanzar una media de 1,67 puntos por partido para llegar a los 40, un ritmo…",
+   "enlace": "https://as.com/futbol/el-malaga-de-paco-lopez-se-aferra-a-un-1563-de-esperanza-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T18:50:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CYHHNW3DDNNBLCHSHTVGIJ4BXY.jpg?auth=eb7bc0eb143abffcb51e9a388fb8fb4a8c376b38d685e065b0c81a7132197cc8",
+   "calor": 7
+  },
   {
    "deporte": "futbol",
    "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:22:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/33ZRIDINBVB6DMXCND666VLJDE.jpg?auth=ca8fbb16e551633c6ecd0f190d4790e2ff26a990ef8ccc821a1c990d43ebb7df&smart=true&width=1920&height=1080",
-   "calor": 11.2,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -21,7 +61,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:04:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BKSY3QXP4VA2TIP6X6JAIMVVWE.png?auth=0ae7e7aa7c35b442408781dfa481d03a1f5f9bee01371a8c45efce748874a637&smart=true&width=1920&height=1080",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -31,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOWPKENLGZJVPHWE43FT3VMLGY.jpg?auth=31b0e93e4c58935988ac6937fc3910e95c5b1ae55ddf34edd822dbe551489d1e",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -41,7 +81,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:27:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KUTWORTEPVD3FP6N2TJ7AYVVBY.JPG?auth=10ecd783ee475242004874e69287812500b79fc0bb183db9dfe02526eb419af9&smart=true&width=2624&height=1404",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -51,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:26:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
-   "calor": 10.7,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -62,7 +102,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:24:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S2NM37A6L5BEDKC5QOS7JHF3GE.jpg?auth=b0f455e42b16f31c4cbdad5e93dd9a65eec281c4c7c8ef0a2cc68a5782cb603c&smart=true&width=2752&height=1536",
-   "calor": 6.7
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -72,7 +112,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:23:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TKUJKSXT25EL3ALOIXNIEAGU6Q.JPG?auth=c753b81dabadbf4538e12096eb15806199f2bc7591cfb59181f8282b84ba5efd&smart=true&width=2073&height=1166",
-   "calor": 6.7
+   "calor": 10.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -82,7 +123,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:21:35.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZEDBOCXU5BG5PL7PKOMXYMMVM4.jpeg?auth=f40a1207a4590cdddffac4fe4171f7ea50bb7a8f4c2c7b6157ae229bac117dca",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -92,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:16:02.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -103,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:11:40.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/GLUSOTSTLJEUDCQB2VOUFEZJ7Y.jpg?auth=9e59f9c1894e02eb489641fba42c07e6e3442a89f1659c825440a841b8465280",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -113,49 +154,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:11:19.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KYPRTFK5FNBPZN4RGYBGS557JI.png?auth=0b6a364e73b1aeb4b6e2df9e46218776fabda05b2cfefa00a7b3477547fc7784&smart=true&width=2752&height=1536",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los golazos de Vinicius Jr. y Saibari para el empate en Brasil-Marruecos que abrió el Grupo C del Mundial 2026",
-   "resumen": "En un partido muy atractivo, igualaron 1-1 con dos anotaciones que pelearán por ser de las más destacadas de esta edición del torneo",
-   "enlace": "https://www.infobae.com/deportes/2026/06/14/los-golazos-de-vinicius-jr-y-saibari-para-el-empate-en-brasil-marruecos-que-abrio-el-grupo-c-del-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T17:08:40.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OI2EN2QHF5HGFJYXG3BBMR2K4A.JPG?auth=d42495af54f44f956984919d1634984bac708dd30051e616ca5ebff673d2df8c&smart=true&width=2380&height=1310",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oficial: JJ Gabriel, al Real Madrid",
-   "resumen": "Firma por tres temporadas, tras llegar el Real Madrid a un acuerdo económico con el Manchester United. Mediapunta, diestro y con 16 años. Su pasaporte irlandés le hace comunitario.",
-   "enlace": "https://as.com/futbol/primera-rfef/oficial-jj-gabriel-al-real-madrid-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T17:05:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ECEHMGAALRH6PH5DXMCWJOW4Q4.jpg?auth=85d6316fc41d0efe5879b988c652a91ef93c93af4fbce0ce0f7488544785012d",
-   "calor": 10.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La salvaje “patada de fútbol” al rostro de un rival caído durante una pelea de MMA en Japón que desató un debate: “Me salió por costumbre”",
-   "resumen": "Ryotaro Ihara venció a Genji Umeno en RIZIN. En el segundo round, atacó a su rival con un brutal pisotón sobre la cara, un movimiento que es legal en la promotora asiática",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/la-salvaje-patada-de-futbol-al-rostro-de-un-rival-en-el-suelo-durante-una-pelea-de-mma-en-japon-que-desato-un-debate-me-salio-por-costumbre/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T17:04:24.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/W7SYJVETL5FXRKWN5H4NLNGN2A.png?auth=69df316cd617fc88ade998fb59b920fbabaeff01d1d6e687bb0d7893d9f4d795&smart=true&width=2752&height=1536",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La crítica de Deschamps al arbitraje argentino por el penal fallado por Mbappé: la inesperada coincidencia con Haaland",
-   "resumen": "El entrenador del seleccionado galo se quejó del parate que antecedió al remate desde los doce pasos contenido por Bono en el triunfo de Francia ante Marruecos por los cuartos de final del Mundial…",
-   "enlace": "https://www.infobae.com/deportes/2026/07/10/la-critica-de-deschamps-al-arbitraje-argentino-por-el-penal-fallado-por-mbappe-la-inesperada-coincidencia-con-haaland/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T17:00:22.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MCLVNXMHXVCOHKOKCRTHM3ZN5I.JPG?auth=1e5f9749e9aea33444ba601deacb3a9cf1289b1399c3ac8e3d2290bd77e8912a&smart=true&width=3748&height=2108",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -165,8 +164,19 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T16:20:06.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TYCGB7YHLZGONEEJT7XAKROJSE.JPG?auth=479a4c50c7beed4b1703b9d063458e94274c1540b6cd6131650149531ff407df&smart=true&width=4005&height=2253",
-   "calor": 14.2,
-   "medios": 3
+   "calor": 17.7,
+   "medios": 4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Los 26 momentos del 2026: Caminero, Sánchez y récords del béisbol",
+   "resumen": "Un récord de 15 jonrones en el Clásico Mundial de Béisbol , una histórica medalla de plata en el Mundial Sub-15 y dos dominicanos que celebraron la primera conquista de una Serie Mundial por los…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol/3763226",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-31T15:37:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
+   "calor": 11.4,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -176,7 +186,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.6
+   "calor": 7.1
   },
   {
    "deporte": "baloncesto",
@@ -186,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T14:51:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 5.4
+   "calor": 5
   },
   {
    "deporte": "baloncesto",
@@ -196,7 +206,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 15,
+   "calor": 14.5,
    "medios": 3
   },
   {
@@ -207,7 +217,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T12:39:28.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 16.3,
+   "calor": 15.9,
    "medios": 4
   },
   {
@@ -218,7 +228,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 8.2,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -229,7 +239,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 12.1,
+   "calor": 11.6,
    "medios": 3
   },
   {
@@ -240,7 +250,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T11:54:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 8,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -251,7 +261,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T09:19:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon-196e32fa-focus-0.08-0.33-400-300.jpg",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -262,7 +272,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T08:29:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 2.3
+   "calor": 1.8
   },
   {
    "deporte": "baloncesto",
@@ -304,8 +314,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -493,7 +503,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-30T13:35:27.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "boxeo",
@@ -515,16 +525,6 @@ window.DATOS = {
    "imagen": "https://resources.diariolibre.com/images/2026/12/15/lidom-licey-anuncia-rotacion-abridora-para-los-proximo-cuatro-juegos-e768b6bf-focus-0-0-400-300.jpg",
    "calor": 1.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "El histórico jonrón 50 de Ricardo Carty en Lidom",
-   "resumen": "\"Si la vida no te sonríe, hazle cosquillas.\" Anónimo “ La serie semifinal está mostrando las profundas debilidades de los equipos y, aunque quieran bailar hombro con hombro, se observa un desnivel en…",
-   "enlace": "https://www.diariolibre.com/deportes/columnistas/2026/12/30/el-historico-jonron-50-de-ricardo-carty-en-lidom/3761583",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T05:00:00.000Z",
-   "imagen": null,
-   "calor": -4
   },
   {
    "deporte": "boxeo",
@@ -3520,10 +3520,10 @@ window.DATOS = {
    "fecha": "2026-12-31T18:00Z",
    "local": "Hornets",
    "visita": "Spurs",
-   "lc": 47,
-   "vc": 42,
+   "lc": 72,
+   "vc": 80,
    "vivo": true,
-   "estado": "5:16 - 2nd"
+   "estado": "17.4 - 3rd"
   },
   {
    "deporte": "baloncesto",

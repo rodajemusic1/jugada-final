@@ -1,7 +1,29 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T22:48:27.030Z",
+ "actualizado": "2027-01-01T23:45:13.491Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "El rival de Boca Juniors en Copa Argentina fichó a un futbolista de apellido Messi: su historia",
+   "resumen": "Fue capitán del equipo campeón de la Liga Regional de Río Cuarto y acaba de firmar en Atenas, que enfrentará al Xeneize en 32avos de final de la copa nacional",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/el-rival-de-boca-juniors-en-copa-argentina-ficho-a-un-futbolista-de-apellido-messi-su-historia/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T23:43:23.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/MTUXAFKYWNDLRCXL65ROZUR4IY.jpg?auth=10e69a68c5c47da7f5eb8614b17ce626b482cc45d12f99873e74cc03e2d527b8&smart=true&width=1170&height=658",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se conoció el primer refuerzo del 2027 en la Primera División del fútbol argentino",
+   "resumen": "El arquero César Rigamonti firmó con Instituto de Córdoba, que jugará Copa Sudamericana",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/se-conocio-el-primer-refuerzo-del-2027-en-la-primera-division-del-futbol-argentino/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T22:54:30.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/RFB5QGMYRRF4VL23BNRNYUAXTE.jpeg?auth=339436148ad778626f231ace8ba1e5b564898be25de2142dc7940a39d72a7df8&smart=true&width=1600&height=900",
+   "calor": 11.1,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Quique Álvarez: roscón de nata o carbón",
@@ -10,7 +32,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CV37CKSJDRH7XMUKDR2SJNEYZM.jpg?auth=5f8e925970403cd7a6bd1e408b5731b058a809e2016bd28ded65207222f0d0d6",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPEJ24VSQVJ7JIYSBSBUK5WH4U.jpg?auth=341b1bc406697a341ab90c72b12436e96a5e17d5ccdecfcbb18b3a3175c72ae9",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -30,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:27:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R43L5YX7BNCVZCILQG6FE7FMQI.jpg?auth=ac94f923d5f71ec4c642d52403c13f8af8886522decf8bc4e054b471124bbac0",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -40,7 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T22:13:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OSI7ZG4XPVAZZHKP6CEZBSBFEI.jpg?auth=a5e5ae89b4e0ea3975e7dbf7348861602123cfd366795972e3d9833bb8a5e0af&smart=true&width=1205&height=678",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -50,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T21:10:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TCRLAL7ISNANXJE67RQOGD27MU.jpeg?auth=1e3aafbba422fa626b85071b8ea92b6a3dd94c3f8d38b280a274458587bc5319&smart=true&width=1320&height=742",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -60,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:46:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -71,7 +93,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T20:44:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -82,7 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:42:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -92,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:21:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -102,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:10:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2UMG3CKF5PILDZLVUSCGTLEWQ.jpg?auth=fdb3d99ed691ff33f86cfa14fccfbb1c9c57cc5577369866dd5e9bcda6d4b897",
-   "calor": 10.2,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -113,7 +135,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T19:59:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -124,7 +146,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -135,7 +157,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:31:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254716_185250_still.0000001.jpg",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -145,27 +167,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:07:38.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254727_204752_still.0000001.jpg",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El camino de los Santiago: tú al Barça y yo al Espanyol",
-   "resumen": "Ale, el hermano mayor, milita en el primer equipo perico. Debutó este curso, con solo 19 años en Primera. Víctor, el pequeño, está en el Sub-16 azulgrana. Ambos se formaron en el Gavà.",
-   "enlace": "https://as.com/futbol/primera/el-camino-de-los-santiago-tu-al-barca-y-yo-al-espanyol-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T19:07:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VZQSRWYO5HQ7HIAOQ5YXE7WI4.jpg?auth=61887b7c75b8772004e44c1800edcef4b2bf32266a9254f200a56b4a21ba7938",
-   "calor": 7.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El desgarrador mensaje de la esposa del jugador brasileño que murió tras un accidente en una práctica: “El amor de mi vida se me fue”",
-   "resumen": "Eduarda Pagnoncelli, pareja de Arthur Sales, publicó un sentido comentario tras la confirmación del fallecimiento del futbolista que militaba en el Mamelodi Sundowns",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/el-desgarrador-mensaje-de-la-esposa-del-jugador-brasileno-que-murio-tras-un-accidente-en-una-practica-el-amor-de-mi-vida-se-me-fue/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T17:42:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/VSP3FXRAQFGCTIYHXSZBLUIZ4I.jpg?auth=8962272f74fc2bff30ffdff924cfd45f47e66edaccf0bbaf4c9a2bd45a96f377&smart=true&width=2528&height=1422",
-   "calor": 4.9
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -175,7 +177,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -186,7 +188,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 3.1
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -196,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 2.9
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +208,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 8.2,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -217,7 +219,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T11:45:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa-abc1e2f1-focus-0.46-min0.05-400-300.jpg",
-   "calor": 14,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -3814,10 +3816,10 @@ window.DATOS = {
    "fecha": "2027-01-01T22:00Z",
    "local": "Wizards",
    "visita": "Spurs",
-   "lc": 37,
-   "vc": 45,
+   "lc": 64,
+   "vc": 94,
    "vivo": true,
-   "estado": "7:12 - 2nd"
+   "estado": "2:20 - 3rd"
   },
   {
    "deporte": "baloncesto",

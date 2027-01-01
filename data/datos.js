@@ -1,7 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T21:47:39.987Z",
+ "actualizado": "2027-01-01T22:48:27.030Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Quique Álvarez: roscón de nata o carbón",
+   "resumen": "El entrenador del Girona, que logró comerse el turrón en Navidad, se juega el puesto este sábado contra el Sabadell. Lo hará sin Gazzaniga y ante un gerundense: Pere Pons.",
+   "enlace": "https://as.com/futbol/segunda/quique-alvarez-roscon-de-nata-o-carbon-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T22:31:55.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CV37CKSJDRH7XMUKDR2SJNEYZM.jpg?auth=5f8e925970403cd7a6bd1e408b5731b058a809e2016bd28ded65207222f0d0d6",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Se busca ‘9’ hasta debajo de las piedras",
+   "resumen": "La plataforma de empleo FutbolJobs ha publicado una oferta inédita: se requiere un delantero centro para la Primera División española.",
+   "enlace": "https://as.com/futbol/se-busca-9-hasta-debajo-de-las-piedras-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T22:31:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPEJ24VSQVJ7JIYSBSBUK5WH4U.jpg?auth=341b1bc406697a341ab90c72b12436e96a5e17d5ccdecfcbb18b3a3175c72ae9",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pacheta y Pimienta: duelo de estrategas por la Toma de Los Cármenes",
+   "resumen": "Sugestivo derbi andaluz para arrancar el año en el día en que se conmemora la Toma de Granada. Pacheta y Pimienta protagonizan un atractivo duelo de estrategas.",
+   "enlace": "https://as.com/futbol/pacheta-y-pimienta-duelo-de-estrategas-por-la-toma-de-los-carmenes-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T22:27:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R43L5YX7BNCVZCILQG6FE7FMQI.jpg?auth=ac94f923d5f71ec4c642d52403c13f8af8886522decf8bc4e054b471124bbac0",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Extraña situación en la Premier League: un futbolista dejó de entrenarse hace 13 días y el técnico confesó que no sabe dónde está",
+   "resumen": "La ausencia del delantero generó preocupación dentro del club inglés, que todavía no brindó detalles oficiales sobre la situación del jugador cedido por la Roma",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/extrana-situacion-en-la-premier-league-un-futbolista-dejo-de-entrenarse-hace-13-dias-y-el-tecnico-confeso-que-no-sabe-donde-esta/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T22:13:05.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OSI7ZG4XPVAZZHKP6CEZBSBFEI.jpg?auth=a5e5ae89b4e0ea3975e7dbf7348861602123cfd366795972e3d9833bb8a5e0af&smart=true&width=1205&height=678",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "Murió a los 77 años Ramón “Chango” Peña, ex futbolista de Boca Juniors que ganó tres títulos en el club",
@@ -10,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T21:10:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TCRLAL7ISNANXJE67RQOGD27MU.jpeg?auth=1e3aafbba422fa626b85071b8ea92b6a3dd94c3f8d38b280a274458587bc5319&smart=true&width=1320&height=742",
-   "calor": 7.2
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,7 +60,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:46:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -31,7 +71,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T20:44:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
-   "calor": 11,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -42,7 +82,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:42:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -52,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:21:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -62,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:10:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2UMG3CKF5PILDZLVUSCGTLEWQ.jpg?auth=fdb3d99ed691ff33f86cfa14fccfbb1c9c57cc5577369866dd5e9bcda6d4b897",
-   "calor": 10.7,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -73,7 +113,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T19:59:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -84,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -95,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:31:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254716_185250_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -105,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:07:38.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254727_204752_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -115,7 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:07:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VZQSRWYO5HQ7HIAOQ5YXE7WI4.jpg?auth=61887b7c75b8772004e44c1800edcef4b2bf32266a9254f200a56b4a21ba7938",
-   "calor": 8.2
+   "calor": 7.7
   },
   {
    "deporte": "futbol",
@@ -125,47 +165,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:42:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSP3FXRAQFGCTIYHXSZBLUIZ4I.jpg?auth=8962272f74fc2bff30ffdff924cfd45f47e66edaccf0bbaf4c9a2bd45a96f377&smart=true&width=2528&height=1422",
-   "calor": 5.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Locura en la Vila de Gràcia",
-   "resumen": "Nadie se quiere perder el partido del día 6 entre el Europa y el Real Madrid. Lucha por conseguir una entrada. El club catalán tiene más de 4.000 socios y al Nou Sardenya solo accederán 3.420 tras la…",
-   "enlace": "https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T17:34:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VPC7BB3ALVPYRIZWXJPX6RITHU.jpg?auth=fb58e712e894a55407663e7bffbf877dc35274b6f4e9f4d63f1c737683cc305b",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Simeone: “Si las llegadas favorecen al club y al equipo, bienvenidas sean”",
-   "resumen": "El entrenador del Atlético dijo que su objetivo es “terminar el contrato. ¿El año natural? Ya tendremos tiempo de hablar más adelante\".",
-   "enlace": "https://as.com/futbol/simeone-si-las-llegadas-favorecen-al-club-y-al-equipo-bienvenidas-sean-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T17:17:39.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254713_183656_still.0000001.jpg",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sin Trent ante el Getafe",
-   "resumen": "El inglés, con una sobrecarga en la pierna derecha, tiene escasísimas opciones de llegar al encuentro. Tampoco Huijsen, en recta final de su recuperación.",
-   "enlace": "https://as.com/futbol/primera/sin-trent-ante-el-getafe-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T17:11:45.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254706_180127_still.0000001.jpg",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“A ver qué dijo mi abuela en la tele”: la singular presentación del nuevo refuerzo de Newell’s",
-   "resumen": "Gonzalo Ríos se convirtió en nuevo futbolista de la Lepra. Su último club fue Independiente Rivadavia de Mendoza",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/a-ver-que-dijo-mi-abuela-en-la-tele-la-singular-presentacion-del-nuevo-refuerzo-de-newells/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T17:10:37.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RSMF3J6VINADBHFTDZVGKBN3UI.jpg?auth=267d6c53b507063082f09394733e645e99d2a738938718c466436c3694bb2f12&smart=true&width=640&height=360",
-   "calor": 5.2
+   "calor": 4.9
   },
   {
    "deporte": "beisbol",
@@ -175,7 +175,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -186,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 3.6
+   "calor": 3.1
   },
   {
    "deporte": "baloncesto",
@@ -196,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 3.4
+   "calor": 2.9
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +206,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 8.7,
+   "calor": 8.2,
    "medios": 2
   },
   {
@@ -217,7 +217,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T11:45:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa-abc1e2f1-focus-0.46-min0.05-400-300.jpg",
-   "calor": 14.5,
+   "calor": 14,
    "medios": 4
   },
   {
@@ -228,7 +228,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -3805,59 +3805,20 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401909099",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-25T22:00Z",
-   "titulo": "Los 76ers arrollan 126-104 a los Lakers",
-   "entradilla": "Los 76ers derrotaron 126-104 a los Lakers el viernes 25 de diciembre en el crypto.com Arena.",
-   "parrafos": [
-    "Por los 76ers, Tyrese Maxey fue el máximo anotador con 29 puntos y LeBron James capturó 12 rebotes.",
-    "El segundo cuarto marcó la diferencia: los 76ers lo ganaron 37-22.",
-    "En los Lakers, Austin Reaves fue el máximo anotador con 25 puntos y Walker Kessler capturó 15 rebotes.",
-    "Los 76ers quedan con récord de 20-11; los Lakers, con 23-8."
-   ],
-   "marcador": {
-    "visita": "76ers",
-    "vc": 126,
-    "local": "Lakers",
-    "lc": 104
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "76ers",
-      26,
-      37,
-      32,
-      31,
-      126
-     ],
-     [
-      "Lakers",
-      39,
-      22,
-      27,
-      16,
-      104
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-01T22:00Z",
+   "local": "Wizards",
+   "visita": "Spurs",
+   "lc": 37,
+   "vc": 45,
+   "vivo": true,
+   "estado": "7:12 - 2nd"
+  },
   {
    "deporte": "baloncesto",
    "liga": "NBA",
@@ -4000,16 +3961,6 @@ window.DATOS = {
    "vc": 3,
    "estado": "Final",
    "cid": "c-lidom-876318"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-01T22:00Z",
-   "local": "Wizards",
-   "visita": "Spurs",
-   "lc": null,
-   "vc": null,
-   "estado": "6:00 p. m."
   },
   {
    "deporte": "baloncesto",

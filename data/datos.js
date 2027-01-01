@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T17:45:46.388Z",
+ "actualizado": "2027-01-01T18:59:23.018Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T18:47:52.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Madrid ronda a Johnny Davis",
+   "resumen": "Según beIN Sports Turquía, el escolta estadounidense (24 años y 1,93 m) jugará en el equipo blanco tras disputar este viernes su último duelo con el Korfez.",
+   "enlace": "https://as.com/baloncesto/acb/el-madrid-ronda-a-johnny-davis-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T18:26:42.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La reflexión de Luis Enrique sobre lo que tiene que hacer la estrella de sus equipos",
+   "resumen": "El entrenador del PSG dejó esta interesante reflexión en una entrevista en Ozone PRS.",
+   "enlace": "https://as.com/futbol/videos/la-reflexion-de-luis-enrique-sobre-lo-que-tiene-que-hacer-la-estrella-de-sus-equipos-f202701-v/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T18:06:15.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254707_180409_still.0000001.jpg",
+   "calor": 7.1
+  },
   {
    "deporte": "futbol",
    "titulo": "El desgarrador mensaje de la esposa del jugador brasileño que murió tras un accidente en una práctica: “El amor de mi vida se me fue”",
@@ -10,7 +41,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:42:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSP3FXRAQFGCTIYHXSZBLUIZ4I.jpg?auth=8962272f74fc2bff30ffdff924cfd45f47e66edaccf0bbaf4c9a2bd45a96f377&smart=true&width=2528&height=1422",
-   "calor": 7.5
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -20,18 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:10:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RSMF3J6VINADBHFTDZVGKBN3UI.jpg?auth=267d6c53b507063082f09394733e645e99d2a738938718c466436c3694bb2f12&smart=true&width=640&height=360",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T17:09:32.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.2,
-   "medios": 2
+   "calor": 6.6
   },
   {
    "deporte": "beisbol",
@@ -41,7 +61,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 13.1,
+   "calor": 12.5,
    "medios": 2
   },
   {
@@ -52,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T16:57:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=3276&height=1843",
-   "calor": 11.1,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -63,7 +83,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T16:14:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EEW76RJBJZTFM7Z2YZ4VIOOEDA.jpg?auth=b3d3ec86d1e0752183b9318d9977e14ec7474f22ce4054d501de35f67fc77add",
-   "calor": 6.7
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -73,7 +93,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T16:14:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GH4KEG7DEZBSBEBQYYAIJWV3EA.JPG?auth=b324cb5db2bf56e89dec1dfddb241cd8b189dc88d4cee5e0b44b07c7b739724a&smart=true&width=3146&height=1770",
-   "calor": 10.7,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -84,7 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T15:56:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2BMWJ7Q6TVFEJI6RWCKHDS2M3A.jpg?auth=86e1c693edfde66c315ae8b0b7d21d28ea09ee7609fbea2688ea078d88cb95f8",
-   "calor": 6.6
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -94,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T15:35:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/FFDWVGTHE5CLXJDEEDN34LN764.jpeg?auth=fe26447849b8ac113f44108130c70c93191824d62899b1a3a7bd2c4c06ce2ff5",
-   "calor": 6.4
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -104,7 +124,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T14:48:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UGEKGAIQ65E67D5WI4WUOSFUOU.png?auth=319a83f28f5968204a33530a96181f0717b916b6649f3e3849e3c1f7820bb8e0&smart=true&width=2752&height=1536",
-   "calor": 6
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -114,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T14:14:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/THGWWN2IA5IURHJQNTIEWEEKDQ.jpg?auth=790bfaaa0f082a37115a6a41d37268f0ddb917a854957ba9aaa34ded718a7e0d",
-   "calor": 5.7
+   "calor": 5.1
   },
   {
    "deporte": "futbol",
@@ -124,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T14:07:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DGLNUDGYNPK5KEXI4VIXQPIJY.jpg?auth=0e05ee632aa607f7d7c049dfb4038e167c2f9ae1dcd875d3350cb606d1f0ae19",
-   "calor": 9.7,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -135,7 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 5.6
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -145,7 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:47:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/K7AMGA3YTZFF5IZR57X3TEGLMU.jpg?auth=dc5732c3bf5ae4e03448ec1328fc952d7f131c22c6f192164e2387287a68aba2",
-   "calor": 5.5
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -155,7 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 5.4
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -165,27 +185,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:24:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RD3J2HSQCRND3BDQEO5I732JSY.jpg?auth=c6dea5acb4958ad8eafc25bfb899109bd542b34e8e498731f70f39c04bb43a40",
-   "calor": 5.3
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
    "titulo": "Marcos Alonso: “Hala Celta y Arriba España”",
-   "resumen": "El central recibe el 2027 en Instagram con un lema vinculado al franquismo. Este domingo lucirá el brazalete de capitán con la bandera gallega en el derbi con el Deportivo.",
+   "resumen": "El central recibe el 2027 en Instagram con un lema vinculado al franquismo y después rectifica. Este domingo lucirá el brazalete de capitán con la bandera gallega en el derbi frente al Deportivo.",
    "enlace": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/",
    "fuente": "AS",
    "fecha": "2027-01-01T13:17:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
-   "calor": 5.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Bernabéu Infinito está cerca",
-   "resumen": "El proyecto de ofrecer partidos en el metaverso se agiliza tras la alianza con Apple. Se estima que será realidad antes de cinco años. Hacer las gafas accesibles es el gran reto.",
-   "enlace": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T13:12:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KBC6EYHKRG3ZAX3F4GDRGWHPQ.jpg?auth=5417f1fc27bbbf4dc9233c18e0cf7212c108da0c244abde988dbb541fb8827e8",
-   "calor": 5.2
+   "calor": 4.6
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +205,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 10.7,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -206,7 +216,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 3.9
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -216,7 +226,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 3.4
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +236,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 3
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -236,7 +246,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 2.6
+   "calor": 2
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +256,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 2.3
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -364,17 +374,6 @@ window.DATOS = {
    "medios": 3
   },
   {
-   "deporte": "futbol",
-   "titulo": "Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi",
-   "resumen": "El mediocampista del Xeneize se quedó con el galardón entregado por un medio uruguayo y se impuso en la pulseada sobre la Pulga",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/leandro-paredes-le-gano-a-lionel-messi-y-fue-elegido-como-el-mejor-jugador-de-america-en-2026-el-llamativo-registro-del-rosarino/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T12:39:28.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "baloncesto",
    "titulo": "Hasta que quiera Stephen Curry",
    "resumen": "Los Warriors se mueven para ofrecer al jugador más importante de su historia una última oportunidad. Muy difíicil y que exige optimismo... pero oportunidad.",
@@ -382,7 +381,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 5.5,
+   "calor": -0.5,
    "medios": 2
   },
   {
@@ -393,17 +392,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Warriors superan a Rockets 106-105 en la NBA, Lendeborg aporta 19 puntos",
-   "resumen": "Stephen Curry se perdió su segundo partido consecutivo por una contusión ósea en la rodilla derecha.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/warriors-superan-rockets-106-105-nba-lendeborg-aporta-19-puntos_935644.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T11:54:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",

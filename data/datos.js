@@ -1,7 +1,50 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T19:53:41.985Z",
+ "actualizado": "2027-01-01T20:51:53.334Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T20:46:39.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mal arranque de 2027 para Cristiano Ronaldo: no convirtió, perdió el clásico en Arabia Saudita y los hinchas rivales cantaron por Messi",
+   "resumen": "El portugués desperdició varias ocasiones claras, estrelló un remate en el travesaño y abandonó el campo a los 82 minutos, visiblemente frustrado",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/mal-arranque-de-2027-para-cristiano-ronaldo-no-convirtio-perdio-el-clasico-en-arabia-saudita-y-los-hinchas-rivales-cantaron-por-messi/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T20:44:56.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La aplaudida reacción de Cristiano tras ser sustituido con su equipo perdiendo",
+   "resumen": "Cristiano Ronaldo fue sustituido cuando su equipo iba perdiendo contra el Al Hilal y su reacción ha sido muy aplaudida en redes.",
+   "enlace": "https://as.com/futbol/videos/la-aplaudida-reaccion-de-cristiano-tras-ser-sustituido-con-su-equipo-perdiendo-f202701-v/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T20:21:19.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Los primeros goles oficiales de 2027: un provocador festejo en Nueva Zelanda y el jugador de la Selección que ya se estrenó en la red",
+   "resumen": "El australiano Harry Crawford abrió la cuenta en el fútbol profesional en el plano masculino, mientras que Taty Castellanos fue el primer albiceleste en convertir",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/los-primeros-goles-oficiales-de-2027-un-provocador-festejo-en-nueva-zelanda-y-el-jugador-de-la-seleccion-que-ya-se-estreno-en-la-red/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T19:59:20.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
+   "calor": 11.1,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Johnny Davis confirma su fichaje por el Madrid",
@@ -10,18 +53,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 11.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T19:42:12.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -32,7 +64,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:31:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254716_185250_still.0000001.jpg",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -42,7 +74,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:07:38.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7FTAWDAJNNBVXFT27DWHWFQIUU.jpg?auth=81fb1278ce010dc1c55c3cb6b9c38cf672ce030a4f06c91c8e470120e941f140",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -52,17 +84,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:07:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VZQSRWYO5HQ7HIAOQ5YXE7WI4.jpg?auth=61887b7c75b8772004e44c1800edcef4b2bf32266a9254f200a56b4a21ba7938",
-   "calor": 9.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La reflexión de Luis Enrique sobre lo que tiene que hacer la estrella de sus equipos",
-   "resumen": "El entrenador del PSG dejó esta interesante reflexión en una entrevista en Ozone PRS.",
-   "enlace": "https://as.com/futbol/videos/la-reflexion-de-luis-enrique-sobre-lo-que-tiene-que-hacer-la-estrella-de-sus-equipos-f202701-v/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T18:06:15.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254707_180409_still.0000001.jpg",
-   "calor": 6.6
+   "calor": 8.6
   },
   {
    "deporte": "futbol",
@@ -72,7 +94,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:42:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSP3FXRAQFGCTIYHXSZBLUIZ4I.jpg?auth=8962272f74fc2bff30ffdff924cfd45f47e66edaccf0bbaf4c9a2bd45a96f377&smart=true&width=2528&height=1422",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -82,7 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T17:34:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VPC7BB3ALVPYRIZWXJPX6RITHU.jpg?auth=fb58e712e894a55407663e7bffbf877dc35274b6f4e9f4d63f1c737683cc305b",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -92,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T17:17:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254713_183656_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -102,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T17:11:45.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254706_180127_still.0000001.jpg",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -112,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:10:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RSMF3J6VINADBHFTDZVGKBN3UI.jpg?auth=267d6c53b507063082f09394733e645e99d2a738938718c466436c3694bb2f12&smart=true&width=640&height=360",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -122,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T17:04:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JLYGOGFBSRHS3OUG52LTBYU2TI.jpg?auth=38afaab6e3913ad8eba1c1860b31a9e8905543ab199c1515af21b137e20f1079",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -132,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T16:58:31.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QX53U5WS6JHOBAX3A7VXS4TISQ.png?auth=daada9d00ea233568ce8bf360ae15cc8b6459b378ae6aa904b9e027e27cd1e1e",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "beisbol",
@@ -142,7 +164,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 12,
+   "calor": 11.6,
    "medios": 2
   },
   {
@@ -153,28 +175,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T16:57:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=3276&height=1843",
-   "calor": 10,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Gorosabel, Luis García, Guridi y Sevilla: un destino por escribir",
-   "resumen": "El lateral firmó su temporada más prolífica a las órdenes del técnico madrileño, que le calificó de “bendito”. En La Cartuja, como titular, levantó la Copa del Rey en la Real Sociedad.",
-   "enlace": "https://as.com/futbol/gorosabel-luis-garcia-guridi-y-sevilla-un-destino-por-escribir-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T16:14:23.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EEW76RJBJZTFM7Z2YZ4VIOOEDA.jpg?auth=b3d3ec86d1e0752183b9318d9977e14ec7474f22ce4054d501de35f67fc77add",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un medio británico eligió a Enzo Fernández como el “villano del año” por su festejo en el Mundial 2026",
-   "resumen": "El portal The Sun colocó al volante del Manchester City como el gran antagonista por su celebración en la remontada de la selección argentina contra Inglaterra",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/un-medio-britanico-eligio-a-enzo-fernandez-como-el-villano-del-ano-por-su-festejo-en-el-mundial-2026/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T16:14:03.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/GH4KEG7DEZBSBEBQYYAIJWV3EA.JPG?auth=b324cb5db2bf56e89dec1dfddb241cd8b189dc88d4cee5e0b44b07c7b739724a&smart=true&width=3146&height=1770",
-   "calor": 9.7,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -185,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 4.5
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -195,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 4.4
+   "calor": 3.9
   },
   {
    "deporte": "baloncesto",
@@ -205,7 +206,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 9.6,
+   "calor": 9.1,
    "medios": 2
   },
   {
@@ -216,7 +217,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T11:45:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa-abc1e2f1-focus-0.46-min0.05-400-300.jpg",
-   "calor": 15.4,
+   "calor": 14.9,
    "medios": 4
   },
   {
@@ -227,7 +228,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 2.8
+   "calor": 2.3
   },
   {
    "deporte": "baloncesto",
@@ -237,7 +238,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -247,7 +248,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -257,7 +258,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 1.6
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -371,7 +372,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T14:51:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "baloncesto",
@@ -381,7 +382,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {

@@ -1,7 +1,68 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T09:00:06.006Z",
+ "actualizado": "2027-01-01T09:58:52.582Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T09:45:15.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "12.500 millones por los Lakers",
+   "resumen": "Josh Kushner y Bob Iger firman la compra de los Lakers cuatro meses después de llegar a un acuerdo verbal con Mark Walter. La NBA tiene que aprobarlo.",
+   "enlace": "https://as.com/baloncesto/nba/12500-millones-por-los-lakers-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T09:35:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La paradoja del mercado ante la Champions: ser rápido puede penalizar",
+   "resumen": "Si el Atlético se mueve veloz en salidas y entradas (y probablemente en ese orden), no podrá contar con los fichajes para los decisivos partidos contra el Bodo y el Fenerbahçe.",
+   "enlace": "https://as.com/futbol/primera/la-paradoja-del-mercado-ante-la-champions-ser-rapido-puede-penalizar-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T08:59:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D27HF7WJRJGCDOKRQLUW4OS3A4.jpg?auth=1d3de59c28a9201ec7f517bd02ca16e6e8a617b7c483e33d633341cbf7f67d86",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Ferran zanja el debate",
+   "resumen": "El delantero cerró un 2026 histórico en lo personal y que le elevaron a una nueva dimensión. El de Foios busca afianzarse como titular en el PSG.",
+   "enlace": "https://as.com/futbol/internacional/ferran-zanja-el-debate-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T08:56:58.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250374_175440_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
+   "resumen": "El Real Madrid consideró que estaba ante una oportunidad que no podía “dejar pasar”. Al técnico se le avisó de que era un jugador “diferente”. Mou quiere verle trabajar.",
+   "enlace": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T08:54:50.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254586_172532_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Oficial: Adrián Marín ficha por el Girona",
+   "resumen": "El lateral izquierdo de 29 años es el primer fichaje del club rojiblanco en este mercado de invierno. Llega libre tras finalizar su contrato con el Orlando City de la MLS. Firma hasta final de…",
+   "enlace": "https://as.com/futbol/segunda/oficial-adrian-marin-ficha-por-el-girona-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T08:45:24.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OSV7EETWOFFGDMIQ6GV5GU2BVQ.jpg?auth=63988597b775265f183df8ef3fec295a97fcdd20805cdf56746f5f052d7e16ec",
+   "calor": 6.9
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Shai sentencia a Giannis con una canasta para enmarcar",
@@ -10,7 +71,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -20,7 +81,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 7
+   "calor": 6.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Montjuïc, en el horizonte",
+   "resumen": "El Barcelona no descarta, y teme, que la próxima temporada tenga que jugarla entera en el estadio Olímpico, Lluís Companys.",
+   "enlace": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T07:26:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5VA374VB65GUZMX4BLHSFYKXOE.jpg?auth=dd8324db71e81d61e94838eef392a8c4702e3bffb23dc2ba3eabb45e0004dab9",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -30,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:24:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IJETATXUAFMZ23VMGBUFBSI2PY.jpg?auth=60e7dd2f0f58096b4ba9c58a4d99750adc23839d711c27a097c9cdf3a0f1509d",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -40,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -50,7 +121,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:50:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S4WK653BXZBXHCKPX352GMXFAQ.jpg?auth=5466652226e8d6aff8c1bbdd1cee0cd151c4937f8ec7ce400649a74c7b2806ad&smart=true&width=1920&height=1080",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -60,7 +131,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:49:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5RH6W6YPK5GSZL7GYPLRXYYFQE.png?auth=53e55326a4fd8cbf90ee2125ac7edbb8e9de28eb445c7b2fee77d50847dd9e07&smart=true&width=2752&height=1536",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "futbol",
@@ -70,7 +141,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:48:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3LK3AR4PA5BT3EZP7FGEK2IGVE.JPG?auth=df032616b7281075d83fc5c066452e1eade28980cfcd4a0b54b19bf521aed2d7&smart=true&width=1957&height=1101",
-   "calor": 5.4
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -80,7 +151,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "beisbol",
@@ -90,7 +161,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -100,7 +171,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 15.2,
+   "calor": 14.8,
    "medios": 4
   },
   {
@@ -111,7 +182,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T00:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
-   "calor": 9,
+   "calor": 8.5,
    "medios": 2
   },
   {
@@ -122,7 +193,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T23:07:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2W34CPNK3NCL7CJUVSHNCQC2ZY.png?auth=c51371495ab448cfd87d8c13e50dd723d38d0a7c610e8a18d4f9bb2ab1000d12&smart=true&width=706&height=397",
-   "calor": 2.6
+   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -132,7 +203,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:57:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "beisbol",
@@ -142,7 +213,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:44:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 8.4,
+   "calor": 7.9,
    "medios": 2
   },
   {
@@ -153,7 +224,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 14,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -174,67 +245,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T19:07:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Sevilla recupera a una de las revelaciones de LaLiga",
-   "resumen": "Casi tres meses después de sufrir una luxación de clavícula, Miguel Sierra tiene muchas papeletas de viajar con el Sevilla a Villarreal este domingo. Podría ser titular en Tenerife.",
-   "enlace": "https://as.com/futbol/primera/el-sevilla-recupera-a-una-de-las-revelaciones-de-laliga-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T18:51:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJKOES5RENG7ZN52SJR2UUHFQ4.jpg?auth=f893611880b479130d3f2b11eb33905dcb96fb0eabdd3edc0fc5d6fe00d4f03d",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Málaga de Paco López se aferra a un 15,63% de esperanza",
-   "resumen": "El Málaga tiene un 15,63% de probabilidades de permanencia, pese a cerrar el año como colista y sin victorias. Necesitaría alcanzar una media de 1,67 puntos por partido para llegar a los 40, un ritmo…",
-   "enlace": "https://as.com/futbol/el-malaga-de-paco-lopez-se-aferra-a-un-1563-de-esperanza-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T18:50:06.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CYHHNW3DDNNBLCHSHTVGIJ4BXY.jpg?auth=eb7bc0eb143abffcb51e9a388fb8fb4a8c376b38d685e065b0c81a7132197cc8",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El emotivo balance de Julián Álvarez en 2026: del tesoro que guarda de Messi a cómo lo cambió ser padre",
-   "resumen": "La Araña reflexionó acerca de todo lo que sucedió en este año marcado por haber sido subcampeón del mundo con la selección argentina",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/el-emotivo-balance-de-julian-alvarez-en-2026-del-tesoro-que-guarda-de-messi-a-como-lo-cambio-ser-padre/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T18:22:47.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/33ZRIDINBVB6DMXCND666VLJDE.jpg?auth=ca8fbb16e551633c6ecd0f190d4790e2ff26a990ef8ccc821a1c990d43ebb7df&smart=true&width=1920&height=1080",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La historia de resiliencia detrás de Byanca Brasil, elegida como mejor futbolista de América: las ocho argentinas que recibieron votos",
-   "resumen": "La encuesta continental reconoció a varias representantes albicelestes, mientras la delantera de Cruzeiro alcanzó el reconocimiento tras atravesar problemas de salud mental y una temporada marcada por…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/la-historia-de-resiliencia-detras-de-byanca-brasil-elegida-como-mejor-futbolista-de-america-las-ocho-argentinas-que-recibieron-votos/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T18:04:15.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/BKSY3QXP4VA2TIP6X6JAIMVVWE.png?auth=0ae7e7aa7c35b442408781dfa481d03a1f5f9bee01371a8c45efce748874a637&smart=true&width=1920&height=1080",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Otro palo para Endrick: lesionado de tres a cinco meses",
-   "resumen": "Tras las pruebas realizadas, anuncia el Madrid que se le ha diagnosticado una fractura en la base del primer metatarso del pie izquierdo. Endrick será intervenido en los próximos días.",
-   "enlace": "https://as.com/futbol/primera/otro-palo-para-endrick-lesionado-de-tres-a-cinco-meses-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T17:35:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOWPKENLGZJVPHWE43FT3VMLGY.jpg?auth=31b0e93e4c58935988ac6937fc3910e95c5b1ae55ddf34edd822dbe551489d1e",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Asistencia de lujo y definición ajustada: así fue el gol de Martinelli que le dio el triunfo a Brasil ante Japón en el Mundial",
-   "resumen": "El delantero convirtió en el final del encuentro y la Verdeamarela se clasificó a la siguiente ronda",
-   "enlace": "https://www.infobae.com/deportes/2026/06/29/asistencia-de-lujo-y-definicion-ajustada-asi-fue-el-gol-de-martinelli-que-le-dio-el-triunfo-a-brasil-ante-japon-en-el-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T17:27:46.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/KUTWORTEPVD3FP6N2TJ7AYVVBY.JPG?auth=10ecd783ee475242004874e69287812500b79fc0bb183db9dfe02526eb419af9&smart=true&width=2624&height=1404",
    "calor": 1.5
   },
   {
@@ -373,7 +383,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:48:43.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35cfebf3419.jpeg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -383,7 +393,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 9.5,
+   "calor": 3.5,
    "medios": 3
   },
   {
@@ -395,17 +405,6 @@ window.DATOS = {
    "fecha": "2026-12-31T02:55:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.51-400-300.jpg",
    "calor": -0.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Pueblo Arriba regresa de 0-3 y es el campeón en Santiago Rodríguez",
-   "resumen": "Alberson Pimentel encabezó la ofensiva de los campeones con 58 puntos en 45 minutos, tras encestar 21 de 31 de campo con 11 rebotes (10 defensivos), seis asistencias y dos recuperaciones.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261230/pueblo-regresa-0-3-campeon-santiago-rodriguez_935635.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T02:40:50.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 1.5,
    "medios": 2
   },
   {

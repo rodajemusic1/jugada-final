@@ -1,27 +1,58 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T18:59:23.018Z",
+ "actualizado": "2027-01-01T19:53:41.985Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Johnny Davis confirma su fichaje por el Madrid",
+   "resumen": "El escolta estadounidense (24 años y 1,93 m) confirmó su fichaje tras disputar su último partido con el Korfez turco: “Es una oportunidad increíble”.",
+   "enlace": "https://as.com/baloncesto/acb/el-madrid-ronda-a-johnny-davis-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T19:45:45.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
+   "calor": 11.4,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-01T18:47:52.000Z",
+   "fecha": "2027-01-01T19:42:12.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
    "calor": 11.4,
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El Madrid ronda a Johnny Davis",
-   "resumen": "Según beIN Sports Turquía, el escolta estadounidense (24 años y 1,93 m) jugará en el equipo blanco tras disputar este viernes su último duelo con el Korfez.",
-   "enlace": "https://as.com/baloncesto/acb/el-madrid-ronda-a-johnny-davis-f202701-n/",
+   "deporte": "futbol",
+   "titulo": "Mal día para Cristiano",
+   "resumen": "El futbolista portugués no marcó ni terminó el partido contra Al Hilal (por decisión técnica). La derrota aleja a Al Nassr del título y le deja en 992 goles.",
+   "enlace": "https://as.com/futbol/internacional/cristiano-doble-ko-f202701-n/",
    "fuente": "AS",
-   "fecha": "2027-01-01T18:26:42.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 7.2
+   "fecha": "2027-01-01T19:31:19.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254716_185250_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Espanyol activa el derbi con los ‘valores’ del Barça, la mano de Messi y Negreira",
+   "resumen": "Recalca el club perico que “la historia pone a cada uno en su sitio y nosotros podemos mirarla de frente, porque nuestras páginas están limpias y todavía nos quedan muchas por escribir”.",
+   "enlace": "https://as.com/futbol/primera/el-espanyol-activa-el-derbi-con-los-valores-del-barca-la-mano-de-messi-y-negreira-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T19:07:38.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7FTAWDAJNNBVXFT27DWHWFQIUU.jpg?auth=81fb1278ce010dc1c55c3cb6b9c38cf672ce030a4f06c91c8e470120e941f140",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El camino de los Santiago: tú al Barça y yo al Espanyol",
+   "resumen": "Ale, el hermano mayor, milita en el primer equipo perico. Debutó este curso, con solo 19 años en Primera. Víctor, el pequeño, está en el Sub-16 azulgrana. Ambos se formaron en el Gavà.",
+   "enlace": "https://as.com/futbol/primera/el-camino-de-los-santiago-tu-al-barca-y-yo-al-espanyol-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T19:07:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VZQSRWYO5HQ7HIAOQ5YXE7WI4.jpg?auth=61887b7c75b8772004e44c1800edcef4b2bf32266a9254f200a56b4a21ba7938",
+   "calor": 9.1
   },
   {
    "deporte": "futbol",
@@ -31,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T18:06:15.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254707_180409_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -41,7 +72,37 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:42:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSP3FXRAQFGCTIYHXSZBLUIZ4I.jpg?auth=8962272f74fc2bff30ffdff924cfd45f47e66edaccf0bbaf4c9a2bd45a96f377&smart=true&width=2528&height=1422",
-   "calor": 6.9
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Locura en la Vila de Gràcia",
+   "resumen": "Nadie se quiere perder el partido del día 6 entre el Europa y el Real Madrid. Lucha por conseguir una entrada. El club catalán tiene más de 4.000 socios y al Nou Sardenya solo accederán 3.420 tras la…",
+   "enlace": "https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T17:34:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VPC7BB3ALVPYRIZWXJPX6RITHU.jpg?auth=fb58e712e894a55407663e7bffbf877dc35274b6f4e9f4d63f1c737683cc305b",
+   "calor": 6.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Simeone: “Si las llegadas favorecen al club y al equipo, bienvenidas sean”",
+   "resumen": "El entrenador del Atlético dijo que su objetivo es “terminar el contrato. ¿El año natural? Ya tendremos tiempo de hablar más adelante\".",
+   "enlace": "https://as.com/futbol/simeone-si-las-llegadas-favorecen-al-club-y-al-equipo-bienvenidas-sean-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T17:17:39.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254713_183656_still.0000001.jpg",
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sin Trent ante el Getafe",
+   "resumen": "El inglés, con una sobrecarga en la pierna derecha, tiene escasísimas opciones de llegar al encuentro. Tampoco Huijsen, en recta final de su recuperación.",
+   "enlace": "https://as.com/futbol/primera/sin-trent-ante-el-getafe-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T17:11:45.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254706_180127_still.0000001.jpg",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -51,7 +112,27 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:10:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RSMF3J6VINADBHFTDZVGKBN3UI.jpg?auth=267d6c53b507063082f09394733e645e99d2a738938718c466436c3694bb2f12&smart=true&width=640&height=360",
-   "calor": 6.6
+   "calor": 6.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "2027 empieza bien: Baena ya trabaja sobre el césped",
+   "resumen": "El campeón del mundo se lesionó el día 9 en el partido de Champions frente al PSV. Se ejercitó junto a uno de los recuperadores del Atlético y podría volver la próxima semana. Sorloth y Lookman…",
+   "enlace": "https://as.com/futbol/2027-empieza-bien-baena-ya-trabaja-sobre-el-cesped-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T17:04:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JLYGOGFBSRHS3OUG52LTBYU2TI.jpg?auth=38afaab6e3913ad8eba1c1860b31a9e8905543ab199c1515af21b137e20f1079",
+   "calor": 6.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Otra tragedia en Brasil: muere Arthur a los 24 años",
+   "resumen": "El delantero, que militaba en Mamelodi Sundowns sudafricano, falleció este viernes a los 12 días de sufrir un golpe en la cabeza en un entrenamiento.",
+   "enlace": "https://as.com/futbol/internacional/otra-tragedia-en-brasil-muere-arthur-a-los-24-anos-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T16:58:31.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QX53U5WS6JHOBAX3A7VXS4TISQ.png?auth=daada9d00ea233568ce8bf360ae15cc8b6459b378ae6aa904b9e027e27cd1e1e",
+   "calor": 6
   },
   {
    "deporte": "beisbol",
@@ -61,7 +142,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 12.5,
+   "calor": 12,
    "medios": 2
   },
   {
@@ -72,7 +153,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T16:57:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=3276&height=1843",
-   "calor": 10.5,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -83,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T16:14:23.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EEW76RJBJZTFM7Z2YZ4VIOOEDA.jpg?auth=b3d3ec86d1e0752183b9318d9977e14ec7474f22ce4054d501de35f67fc77add",
-   "calor": 6.1
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -93,58 +174,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T16:14:03.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/GH4KEG7DEZBSBEBQYYAIJWV3EA.JPG?auth=b324cb5db2bf56e89dec1dfddb241cd8b189dc88d4cee5e0b44b07c7b739724a&smart=true&width=3146&height=1770",
-   "calor": 10.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Donato: “Cristiano quería retirarse con 32-33 años y le dije que siguiera”",
-   "resumen": "Gurpegui y Donato analizan la decisión de colgar las botas y el duelo que viene después, mientras el psicólogo deportivo David Peris-Delcampo explica en AS cómo prepararse para una nueva vida.",
-   "enlace": "https://as.com/futbol/primera/donato-cristiano-queria-retirarse-con-32-33-anos-y-le-dije-que-siguiera-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T15:56:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2BMWJ7Q6TVFEJI6RWCKHDS2M3A.jpg?auth=86e1c693edfde66c315ae8b0b7d21d28ea09ee7609fbea2688ea078d88cb95f8",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Eder Sarabia: “Roberto quiere quedarse; es feliz y no tiene prisa”",
-   "resumen": "El entrenador del Espanyol habló en la previa del derbi de mañana, sábado, contra el Barça: “Queremos disfrutar de un día grande”.",
-   "enlace": "https://as.com/futbol/eder-sarabia-roberto-quiere-quedarse-es-feliz-y-no-tiene-prisa-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T15:35:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FFDWVGTHE5CLXJDEEDN34LN764.jpeg?auth=fe26447849b8ac113f44108130c70c93191824d62899b1a3a7bd2c4c06ce2ff5",
-   "calor": 5.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así recibieron el Año Nuevo los jugadores de la selección argentina: del elegante look de Julián a la cena que se quemó",
-   "resumen": "Los futbolistas del combinado nacional celebraron el inicio de 2027 y mostraron los festejos. El mensaje de Paredes a los hinchas de Boca y los compañeros que disfrutaron juntos",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/asi-recibieron-el-ano-nuevo-los-jugadores-de-la-seleccion-argentina-del-elegante-look-de-julian-a-la-cena-que-se-quemo/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T14:48:41.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/UGEKGAIQ65E67D5WI4WUOSFUOU.png?auth=319a83f28f5968204a33530a96181f0717b916b6649f3e3849e3c1f7820bb8e0&smart=true&width=2752&height=1536",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Flick ‘aburre’ aún más los derbis",
-   "resumen": "El técnico alemán ha saldado todos sus enfrentamientos contra el Espanyol con victoria, repitiendo además marcador en sus visitas a Cornellà (0-2).",
-   "enlace": "https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T14:14:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/THGWWN2IA5IURHJQNTIEWEEKDQ.jpg?auth=790bfaaa0f082a37115a6a41d37268f0ddb917a854957ba9aaa34ded718a7e0d",
-   "calor": 5.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Messi marca el camino",
-   "resumen": "El argentino le ha cambiado la cara a la MLS tanto desde el punto de vista deportivo como comercial y mediático. Tres trofeos de MVP consecutivos.",
-   "enlace": "https://as.com/futbol/internacional/messi-marca-el-camino-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T14:07:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DGLNUDGYNPK5KEXI4VIXQPIJY.jpg?auth=0e05ee632aa607f7d7c049dfb4038e167c2f9ae1dcd875d3350cb606d1f0ae19",
-   "calor": 9.1,
+   "calor": 9.7,
    "medios": 2
   },
   {
@@ -155,17 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así celebraron los deportistas la Nochevieja",
-   "resumen": "Hacemos un repaso de cómo los futbolistas y los deportistas han celebrado el último día del año. En familia, con fuegos artificiales...",
-   "enlace": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T13:47:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/K7AMGA3YTZFF5IZR57X3TEGLMU.jpg?auth=dc5732c3bf5ae4e03448ec1328fc952d7f131c22c6f192164e2387287a68aba2",
-   "calor": 4.9
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -175,27 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 4.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Flick: “Eric está disponible y Lamine podrá jugar, no sé si de inicio”",
-   "resumen": "El técnico alemán pidió un inicio de año con el mismo nivel de exigencia con el que el equipo acabó 2026. Confirmó que Joan García estará ante el Espanyol.",
-   "enlace": "https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T13:24:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RD3J2HSQCRND3BDQEO5I732JSY.jpg?auth=c6dea5acb4958ad8eafc25bfb899109bd542b34e8e498731f70f39c04bb43a40",
-   "calor": 4.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Marcos Alonso: “Hala Celta y Arriba España”",
-   "resumen": "El central recibe el 2027 en Instagram con un lema vinculado al franquismo y después rectifica. Este domingo lucirá el brazalete de capitán con la bandera gallega en el derbi frente al Deportivo.",
-   "enlace": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T13:17:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
-   "calor": 4.6
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -205,8 +205,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 10.1,
+   "calor": 9.6,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Real Madrid inicia el año ante un Tenerife que busca ir a la Copa",
+   "resumen": "El Real Madrid , líder e invicto en Liga Endesa , comenzará el año 2027 con el duelo de este sábado en el Movistar Arena (21:00 horas, 20.00 GMT) ante La Laguna Tenerife , que pretende certificar su…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa/3763558",
+   "fuente": "Diario Libre",
+   "fecha": "2027-01-01T11:45:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa-abc1e2f1-focus-0.46-min0.05-400-300.jpg",
+   "calor": 15.4,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -216,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 3.3
+   "calor": 2.8
   },
   {
    "deporte": "baloncesto",
@@ -226,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 2.8
+   "calor": 2.4
   },
   {
    "deporte": "baloncesto",
@@ -236,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 2.4
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -246,7 +257,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 2
+   "calor": 1.6
   },
   {
    "deporte": "baloncesto",
@@ -256,7 +267,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 1.7
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -370,8 +381,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 11.5,
-   "medios": 3
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -3849,56 +3860,6 @@ window.DATOS = {
       27,
       16,
       104
-     ]
-    ]
-   },
-   "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401909098",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-25T19:30Z",
-   "titulo": "Jayson Tatum anota 30 y los Celtics vencen a los Heat",
-   "entradilla": "Los Celtics derrotaron 131-85 a los Heat el viernes 25 de diciembre en el TD Garden.",
-   "parrafos": [
-    "Por los Celtics, Jayson Tatum fue el máximo anotador con 30 puntos y Neemias Queta capturó 9 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Celtics lo ganaron 33-18.",
-    "En los Heat, Giannis Antetokounmpo fue el máximo anotador con 21 puntos y 7 rebotes y Dru Smith repartió 4 asistencias.",
-    "Los Celtics quedan con récord de 23-8; los Heat, con 20-11."
-   ],
-   "marcador": {
-    "visita": "Heat",
-    "vc": 85,
-    "local": "Celtics",
-    "lc": 131
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Heat",
-      24,
-      17,
-      18,
-      26,
-      85
-     ],
-     [
-      "Celtics",
-      33,
-      27,
-      33,
-      38,
-      131
      ]
     ]
    },

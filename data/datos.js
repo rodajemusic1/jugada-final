@@ -1,7 +1,91 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T14:06:20.882Z",
+ "actualizado": "2027-01-01T14:59:24.854Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Siete preguntas que marcarán la temporada en 2027",
+   "resumen": "El ascenso de Wemby a la cima de la NBA está casi completo, pero Cooper Flagg viene pisando fuerte. ¿Y acaso los Celtics se interpondrán en su camino?",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17691345/nba-2027-preguntas-temporada-wemby-flagg-celtics-76ers",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T14:51:10.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así recibieron el Año Nuevo los jugadores de la selección argentina: del elegante look de Julián a la cena que se quemó",
+   "resumen": "Los futbolistas del combinado nacional celebraron el inicio de 2027 y mostraron los festejos. El mensaje de Paredes a los hinchas de Boca y los compañeros que disfrutaron juntos",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/asi-recibieron-el-ano-nuevo-los-jugadores-de-la-seleccion-argentina-del-elegante-look-de-julian-a-la-cena-que-se-quemo/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T14:48:41.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/UGEKGAIQ65E67D5WI4WUOSFUOU.png?auth=319a83f28f5968204a33530a96181f0717b916b6649f3e3849e3c1f7820bb8e0&smart=true&width=2752&height=1536",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T14:48:41.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 15.4,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Barça dejará al Madrid con las manos vacías, según apuestas",
+   "resumen": "Si se cumplen los pronósticos que dan las casas de apuestas, Barça dejará con las manos vacías al Real en las competencias en España.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17687782/barcelona-real-madrid-apuestas-campeon-laliga",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T14:26:29.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Madrid y Man. United acuerdan por JJ Gabriel",
+   "resumen": "Fuentes a ESPN han confirmado que la buena relación entre el United y el Real Madrid propició que el acuerdo se alcanzara de forma rápida y amistosa.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17690423/real-madrid-manchester-united-acuerdo-jj-gabriel",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T14:26:29.000Z",
+   "imagen": null,
+   "calor": 9.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Santi Gimenez, Top 100 en la historia de la Eredivisie",
+   "resumen": "La Liga de Países Bajos incluyó al delantero mexicano entre los mejores futbolistas en la historia del torneo, luego de su paso por Feyenoord.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17690947/santiago-gimenez-top-100-mejores-futbolistas-eredivisie",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T14:26:29.000Z",
+   "imagen": null,
+   "calor": 5.7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick confirma a Lamine en el XI y manda mensaje a Balde",
+   "resumen": "El entrenador del Barcelona ha asegurado que el '10' apunta a la titularidad ante el Espanyol.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17691394/barcelona-flick-lamine-yamal-titular-mensaje-balde",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T14:23:40.000Z",
+   "imagen": null,
+   "calor": 9.7,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Messi marca el camino",
+   "resumen": "El argentino le ha cambiado la cara a la MLS tanto desde el punto de vista deportivo como comercial y mediático. Tres trofeos de MVP consecutivos.",
+   "enlace": "https://as.com/futbol/internacional/messi-marca-el-camino-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T14:07:39.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DGLNUDGYNPK5KEXI4VIXQPIJY.jpg?auth=0e05ee632aa607f7d7c049dfb4038e167c2f9ae1dcd875d3350cb606d1f0ae19",
+   "calor": 11.1,
+   "medios": 2
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Porzingis, dispuesto a renunciar a una fortuna",
@@ -10,7 +94,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 7.4
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -20,18 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:47:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ONNRWBFIUVHSBOFYH5WQASU7YM.jpg?auth=78e6969fd538edb592c7db952d6386b477515da00c91e8c9c98a1f67598ee314",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T13:46:43.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.3,
-   "medios": 2
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 7.2
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -51,7 +124,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:24:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RD3J2HSQCRND3BDQEO5I732JSY.jpg?auth=c6dea5acb4958ad8eafc25bfb899109bd542b34e8e498731f70f39c04bb43a40",
-   "calor": 7.2
+   "calor": 10.7,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -61,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:17:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -71,17 +145,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:12:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KBC6EYHKRG3ZAX3F4GDRGWHPQ.jpg?auth=5417f1fc27bbbf4dc9233c18e0cf7212c108da0c244abde988dbb541fb8827e8",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
    "titulo": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
-   "resumen": "La leyenda blanca dejó esta confesión en su canal de Youtube y contó lo que le dijo Xavi de Lmine en 2023.",
+   "resumen": "La leyenda blanca dejó esta confesión en su canal de Youtube y contó lo que le dijo Xavi de Lamine en 2023.",
    "enlace": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v/",
    "fuente": "AS",
    "fecha": "2027-01-01T13:10:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254666_130921_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -91,7 +165,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T12:46:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4TUO3MAKINBILMEZ3LATVHTJYI.jpg?auth=85eb5b42e940a8551c205a7f2dc8b94c79ebc5d85dc1b30c8246726fa8d4c79c",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -101,7 +175,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T12:18:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MWR46VG5SFADTALZUDMX7Y4IKU.png?auth=73319d5b42c2b4adca2cfeb057cc5ba37c5e2adfa09d3c7e22584651117c3385",
-   "calor": 10.6,
+   "calor": 10.2,
    "medios": 2
   },
   {
@@ -112,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T12:15:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/KVMYX4MALVISBBSAFTULW54BKE.jpg?auth=ee09e6eaf132f9bc6244da5f32914549feafcd3152becc5d0a7ed3d563788094",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -122,68 +196,18 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 16.5,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El guiño de Dovbyk al Valencia: “Ciao 2026, Hola 2027″",
-   "resumen": "El delantero ucraniano despidió el año en italiano y le dio la bienvenida en español, en clara alusión al acuerdo para su llegada al club che.",
-   "enlace": "https://as.com/futbol/el-guino-de-dovbyk-al-valencia-ciao-2026-hola-2027-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T11:25:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L24DY4IFOFCPXNS72QYFZHQL6U.jpg?auth=9cecdd618c52eeeadaa9a9d6fad26071102ecf8679573002e889e9f2d8c33a8f",
-   "calor": 6.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Movimiento sorpresa de Kroos en Alemania",
-   "resumen": "El exmadridista abandona la Icon League, el proyecto de fútbol sala que impulsó en 2024.",
-   "enlace": "https://as.com/futbol/movimiento-sorpresa-de-kroos-en-alemania-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T11:20:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BL5DUZKLNJGRFIAXE64CZLSLKI.jpg?auth=08501405ead5becf2e80dc734cb232748cb978200fa296b44ce350b8416a09ae",
-   "calor": 6.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al futbolista le cambia la vida desde hoy",
-   "resumen": "El nuevo reglamento de traspasos de FIFA nace con la intención de mirar más hacia los jugadores. Clave García Silvero y la sentencia Lass Diarra.",
-   "enlace": "https://as.com/futbol/internacional/al-futbolista-le-cambia-la-vida-desde-hoy-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T11:01:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2EFWXLWMQNGPLNN6PRKAVLGWCI.jpg?auth=90ab305696ce0e1eeac0e3fa771e48b9bc4aef3957c155e07c291583f15f7b77",
-   "calor": 6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Pelé a Puado: el negocio detrás de la fiebre documental",
-   "resumen": "El capitán del Espanyol presentó un documental sobre su recuperación, algo que ha pasado de ser una anomalía reservada a los mitos a convertirse en rutina en la industria del fútbol.",
-   "enlace": "https://as.com/futbol/primera/de-pele-a-puado-el-negocio-detras-de-la-fiebre-documental-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T10:38:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y3XXW3BDJVBPVEL364VUW4HNZM.png?auth=cfecf6e97f3244230bb94ebb328ce5b4c4ebfdc8c171d247f3da3bd23e04245e",
-   "calor": 5.8
+   "calor": 12.1,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
    "titulo": "Galbiati, nuevo entrenador del Barça",
-   "resumen": "El devenir del equipo azulgrana provoca el adiós de Sekulic. El italiano ya es su sustituto de manera oficial.",
+   "resumen": "El devenir del equipo azulgrana provoca el adiós de Sekulic. El italiano es su sustituto y firma hasta 2029.",
    "enlace": "https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/",
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Consenso sobre García Plaza, el hombre que ‘esquivó’ a Sergio Ramos",
-   "resumen": "De haber comprado el Sevilla, el camero prefería otras opciones para el banquillo. En el club de Nervión quieren la continuidad del madrileño, que ha devuelto la ilusión deportiva.",
-   "enlace": "https://as.com/futbol/primera/consenso-sobre-garcia-plaza-el-hombre-que-esquivo-a-sergio-ramos-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T10:02:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ULWEFTNLSNLBFJK7VEONGLV4V4.jpg?auth=021e03be9fa468cafdc56c3c95f593350b565f39e4da7beec96385db8d1062f1",
-   "calor": 5.5
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -193,17 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El enero de todos los eneros",
-   "resumen": "El Betis inicia 2027 con un exigente calendario que le hará encadenar partidos contra el Arsenal, Real Madrid y Bayern de Munich a final de mes",
-   "enlace": "https://as.com/futbol/el-enero-de-todos-los-eneros-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T09:21:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/42OEX2XQOBIPTDA2MXQJ6KHCUQ.jpg?auth=b223d9d28fa65dfc17701c9810a192485f477f9576ddacba74821588e3377bc6",
-   "calor": 5.1
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +227,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 4.8
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -223,7 +237,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -233,7 +247,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 4.1
+   "calor": 3.7
   },
   {
    "deporte": "baloncesto",
@@ -263,8 +277,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -274,8 +288,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T00:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 3.5
   },
   {
    "deporte": "baloncesto",
@@ -299,6 +312,17 @@ window.DATOS = {
    "medios": 2
   },
   {
+   "deporte": "boxeo",
+   "titulo": "Las seis mejores peleas del boxeo femenino de 2026",
+   "resumen": "El 2026 no decepcionó en el mundo del boxeo femenino, en cuanto a talento dentro del ring. Estas fueron las seis mejores peleas del año.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17689318/boxeo-femenino-seis-mejores-peleas-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T22:38:03.000Z",
+   "imagen": null,
+   "calor": 8,
+   "medios": 3
+  },
+  {
    "deporte": "futbol",
    "titulo": "Giro sorpresivo en el futuro de Franco Mastantuono: la lesión que podría abrirle la puerta del Real Madrid",
    "resumen": "Endrick deberá operarse y podría no volver a jugar en lo que resta de la temporada; el club merengue estudia traer de vuelta al mediocampista argentino, cuyo agente ya recibió cuatro ofertas de cesión…",
@@ -306,7 +330,49 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 13.5,
+   "calor": 17.5,
+   "medios": 5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Mexicano Karim López será operado tras sufrir una lesión con los Grizzlies",
+   "resumen": "El jugador sufrió el problema físico el pasado 9 de diciembre durante encuentro entre Memphis Hustle y Austin Spurs, correspondiente a la NBA G League.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17688399/mexicano-karim-lopez-sera-operado-lesion-grizzlies",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T21:30:12.000Z",
+   "imagen": null,
+   "calor": 4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Wemby colabora a que San Antonio firme un cierre de año triunfal",
+   "resumen": "Spurs, uno de los mejores visitantes esta temporada, alcanzan su séptima victoria consecutiva con un Wemby que se apuntó 31 puntos y 13 rebotes.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica?juegoId=401910226",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T21:28:31.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Predicciones alocadas para 2027, ¿habrá sorpresas?",
+   "resumen": "La NBA entra a la segunda mitad de su calendario y aún hay muchas sorpresas que se pueden dar en el camino por el título.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17685559/nba-predicciones-alocadas-2027-lakers-celtics-lebron",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:45:39.000Z",
+   "imagen": null,
+   "calor": 0
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Nuestros partidos de béisbol favoritos de 2026: Playoffs MLB, Clásico Mundial de Béisbol y más",
+   "resumen": "Enfrentamientos épicos, logros individuales increíbles y mucho más. Estos son los momentos que recordaremos durante las próximas décadas.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17689321/juegos-mas-emocionantes-beisbol-playoffs-wbc-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:24:11.000Z",
+   "imagen": null,
+   "calor": 12,
    "medios": 4
   },
   {
@@ -317,8 +383,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T15:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -328,7 +394,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.5
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -341,48 +408,15 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El dominicano Chris Duarte es elegido mejor jugador de diciembre en la ACB",
-   "resumen": "Duarte, que está disputando su segunda campaña en la Liga Endesa -primera en su actual club- ha liderado al conjunto vitoriano al pleno de cinco triunfos entre las jornadas 10 y 14.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/dominicano-chris-duarte-elegido-mejor-jugador-diciembre-acb_935654.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T13:56:35.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 11.5,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Hasta que quiera Stephen Curry",
-   "resumen": "Los Warriors se mueven para ofrecer al jugador más importante de su historia una última oportunidad. Muy difíicil y que exige optimismo... pero oportunidad.",
-   "enlace": "https://as.com/baloncesto/nba/hasta-que-quiera-stephen-curry-f202612-n/",
+   "deporte": "futbol",
+   "titulo": "El último entrenamiento del año del Real Madrid, a puerta abierta",
+   "resumen": "El año se acaba y el Real Madrid ha querido abrir su último entrenamiento para sus seguidores. Buen ambiente entre los jugadores, aunque la nota negativa la puso la lesión de Courtois.",
+   "enlace": "https://as.com/futbol/fotorrelato/el-ultimo-entrenamiento-del-ano-del-real-madrid-a-puerta-abierta-f202612-f/",
    "fuente": "AS",
-   "fecha": "2026-12-31T12:24:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Towns lidera triunfo con 20 puntos, 14 rebotes y ocho asistencias",
-   "resumen": "El entrenador de los Knicks, Mike Brown, fue expulsado en el tercer cuarto después de discutir con un árbitro por una falta no sancionada mientras el Jazz reaccionaba.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/towns-lidera-triunfo-20-puntos-14-rebotes-ocho-asistencias_935646.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T12:05:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 5.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Warriors superan a Rockets 106-105 en la NBA, Lendeborg aporta 19 puntos",
-   "resumen": "Stephen Curry se perdió su segundo partido consecutivo por una contusión ósea en la rodilla derecha.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/warriors-superan-rockets-106-105-nba-lendeborg-aporta-19-puntos_935644.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T11:54:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b3641d60983c.r_d.721-359-0.webp",
-   "calor": 5.5,
-   "medios": 2
+   "fecha": "2026-12-31T11:24:19.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WSSHFI4X7ZBKNKLGD4CLXWZSJY.jpg?auth=0310ed8c5f496ad7594189a5742fb20929e9a1063e9043301ceea6705469004d",
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -413,8 +447,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.5,
-   "medios": 3
+   "calor": 7.5,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -456,7 +490,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -466,7 +501,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -489,15 +525,14 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "beisbol",
-   "titulo": "Luis Peña, de las Águilas, gana el premio Novato del Año de LIDOM 2026-2027",
-   "resumen": "Se llevó la distinción con una convincente votación de 146 puntos, producto de 22 sufragios de primer lugar, 11 de segundo y tres de tercero, para un total de 36 votos recibidos.",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/luis-pena-aguilas-gana-premio-novato-ano-lidom-2026-2027_935558.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-30T18:45:15.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": 1.5,
-   "medios": 2
+   "deporte": "boxeo",
+   "titulo": "¿Cómo podemos evaluar el año de 'Canelo' Álvarez?",
+   "resumen": "El mexicano volvió a ser campeón de peso supermediano tras una larga espera, pero solo tuvo una pelea en el 2026.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17683486/canelo-alvarez-2026-como-evaluar-su-ano",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-30T18:06:35.000Z",
+   "imagen": null,
+   "calor": -6
   },
   {
    "deporte": "boxeo",
@@ -6464,41 +6499,41 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      27,
-      35.925926,
-      36.148148,
-      6.4074073,
-      8,
-      1.7037038,
-      0.4814815,
-      45.98500061035156,
-      4.814815
+      26,
+      35.884617,
+      36.153847,
+      6.3461537,
+      7.8846154,
+      1.7307693,
+      0.5,
+      45.89699935913086,
+      4.8076925
      ],
      [
       "Victor Wembanyama",
       "Spurs",
-      32,
-      31.59375,
-      31.6875,
-      12.5625,
-      2.90625,
-      1.3125,
-      3.75,
-      52.23699951171875,
-      2.15625
+      31,
+      31.709677,
+      31.709677,
+      12.548388,
+      2.903226,
+      1.3225807,
+      3.7419355,
+      52.1609992980957,
+      2.1290324
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      32,
-      34.625,
-      31.3125,
-      4,
-      5.34375,
-      1.09375,
-      0.96875,
-      46.895999908447266,
-      2.1875
+      31,
+      34.548386,
+      31.032259,
+      4.064516,
+      5.290323,
+      1.0967742,
+      1,
+      47.18000030517578,
+      2.1935484
      ],
      [
       "Cooper Flagg",
@@ -6529,80 +6564,80 @@ window.DATOS = {
      [
       "Devin Booker",
       "Suns",
-      34,
-      35.35294,
-      27.382353,
-      3.0588236,
-      5.0588236,
-      1,
-      0.20588236,
-      46.35300064086914,
-      2.3823528
+      33,
+      35.303032,
+      27.09091,
+      2.969697,
+      4.939394,
+      1.030303,
+      0.21212122,
+      46.21500015258789,
+      2.3939395
      ],
      [
       "Giannis Antetokounmpo",
       "Heat",
+      31,
       32,
-      32.0625,
-      26.71875,
-      12.25,
-      5.15625,
-      0.96875,
-      1.28125,
-      58.31800079345704,
-      0.6875
+      26.709677,
+      12.225806,
+      5.064516,
+      1,
+      1.2903225,
+      58.779998779296875,
+      0.67741936
      ],
      [
       "Jamal Murray",
       "Nuggets",
-      31,
-      35.870968,
-      26.483871,
-      4.419355,
-      5.709677,
-      1.3548387,
-      0.9354839,
-      49.4640007019043,
-      3.2258065
-     ],
-     [
-      "Donovan Mitchell",
-      "Cavaliers",
-      33,
-      34.242424,
-      25.727272,
-      4.151515,
-      5.3333335,
-      1.6363636,
-      0.33333334,
-      49.279998779296875,
-      2.6666667
-     ],
-     [
-      "Austin Reaves",
-      "Lakers",
-      28,
-      35.892857,
-      25.714285,
-      3.9642856,
-      5.5,
-      0.96428573,
-      0.21428572,
-      47.95899963378906,
-      2.4642856
+      30,
+      35.833332,
+      26.3,
+      4.4333334,
+      5.633333,
+      1.3666667,
+      0.96666664,
+      49.62699890136719,
+      3.2333333
      ],
      [
       "Jalen Brunson",
       "Knicks",
-      33,
-      35.575756,
-      25.60606,
-      2.969697,
-      6.060606,
-      0.75757575,
-      0.27272728,
-      42.34600067138672,
-      2.2424242
+      32,
+      35.5625,
+      25.65625,
+      3,
+      6.0625,
+      0.78125,
+      0.25,
+      42.604000091552734,
+      2.28125
+     ],
+     [
+      "Austin Reaves",
+      "Lakers",
+      27,
+      35.851852,
+      25.444445,
+      4,
+      5.4074073,
+      0.9259259,
+      0.22222222,
+      47.78900146484375,
+      2.4074075
+     ],
+     [
+      "Donovan Mitchell",
+      "Cavaliers",
+      32,
+      34.21875,
+      25.21875,
+      4.1875,
+      5.21875,
+      1.625,
+      0.34375,
+      48.74800109863281,
+      2.65625
      ],
      [
       "Tyrese Maxey",
@@ -6618,17 +6653,30 @@ window.DATOS = {
       2.1515152
      ],
      [
+      "Franz Wagner",
+      "Magic",
+      23,
+      35.565216,
+      24.695652,
+      6.7826085,
+      7.695652,
+      1.0869565,
+      0.39130434,
+      47.63999938964844,
+      1.0869565
+     ],
+     [
       "Darius Acuff Jr.",
       "Kings",
-      32,
-      36.375,
-      24.65625,
-      3.4375,
-      7.0625,
-      0.75,
-      0.3125,
-      40.361000061035156,
-      2.875
+      31,
+      36.451614,
+      24.64516,
+      3.483871,
+      7.129032,
+      0.7741935,
+      0.32258064,
+      40.257999420166016,
+      2.935484
      ],
      [
       "Anthony Davis",
@@ -6646,15 +6694,15 @@ window.DATOS = {
      [
       "Nikola Jokic",
       "Nuggets",
-      32,
-      35.5625,
-      23.40625,
-      9.90625,
-      8.75,
-      1.5625,
-      0.71875,
-      52.77799987792968,
-      1.3125
+      31,
+      35.741936,
+      23.548388,
+      9.903226,
+      8.935484,
+      1.548387,
+      0.7419355,
+      52.652000427246094,
+      1.3548387
      ],
      [
       "Alperen Sengun",
@@ -6685,15 +6733,15 @@ window.DATOS = {
      [
       "Julius Randle",
       "Nets",
-      34,
-      33.85294,
-      22.470589,
-      6.617647,
-      4.2352943,
-      0.9411765,
-      0.11764706,
-      48.08700180053711,
-      1.7941177
+      33,
+      34.030304,
+      22.575758,
+      6.6666665,
+      4.212121,
+      0.969697,
+      0.09090909,
+      48.13399887084961,
+      1.8181819
      ],
      [
       "Zion Williamson",
@@ -6711,15 +6759,15 @@ window.DATOS = {
      [
       "Pascal Siakam",
       "Pacers",
-      32,
-      31.34375,
-      21.59375,
-      5.25,
-      3.4375,
-      0.75,
-      0.34375,
-      49.61399841308594,
-      1.78125
+      31,
+      31.548388,
+      22,
+      5.290323,
+      3.451613,
+      0.7419355,
+      0.3548387,
+      50.29600143432618,
+      1.8387097
      ],
      [
       "Kevin Durant",
@@ -6737,28 +6785,28 @@ window.DATOS = {
      [
       "Karl-Anthony Towns",
       "Knicks",
-      32,
-      33.25,
-      21.28125,
-      13.5625,
-      4.09375,
-      0.875,
-      0.84375,
-      56.07500076293945,
-      1.6875
+      31,
+      33.322582,
+      21.193548,
+      13.354838,
+      4.129032,
+      0.83870965,
+      0.8064516,
+      56.386001586914055,
+      1.7096775
      ],
      [
-      "Nickeil Alexander-Walker",
-      "Hawks",
-      33,
-      31.818182,
-      20.69697,
-      3.3939395,
-      3.1818182,
-      1.0909091,
-      0.57575756,
-      39.06800079345703,
-      3.1515152
+      "Tyler Herro",
+      "Bucks",
+      28,
+      31.714285,
+      20.642857,
+      4.25,
+      4.535714,
+      0.78571427,
+      0.21428572,
+      44.17599868774414,
+      3.0357144
      ],
      [
       "RJ Barrett",
@@ -6774,17 +6822,17 @@ window.DATOS = {
       1.4166666
      ],
      [
-      "Tyler Herro",
-      "Bucks",
-      29,
-      31.793104,
-      20.37931,
-      4.206897,
-      4.586207,
-      0.79310346,
-      0.20689656,
-      43.52399826049805,
-      2.9310346
+      "Nickeil Alexander-Walker",
+      "Hawks",
+      32,
+      31.71875,
+      20.34375,
+      3.34375,
+      3,
+      1.09375,
+      0.59375,
+      38.51900100708008,
+      3.0625
      ],
      [
       "Keyonte George",
@@ -6802,80 +6850,80 @@ window.DATOS = {
      [
       "Brandon Miller",
       "Hornets",
-      31,
-      31.935484,
-      19.709677,
-      4.806452,
-      3.1612904,
-      0.8064516,
-      0.58064514,
-      38.37799835205078,
-      2.580645
+      30,
+      31.766666,
+      19.9,
+      4.733333,
+      3.2,
+      0.8333333,
+      0.6,
+      38.70399856567383,
+      2.6333334
      ],
      [
       "James Harden",
       "Cavaliers",
-      32,
-      34.125,
-      19.6875,
-      4.46875,
-      6.625,
-      0.9375,
-      0.46875,
-      42.823001861572266,
-      2.90625
-     ],
-     [
-      "Zach LaVine",
-      "Kings",
-      25,
-      31.68,
-      19.56,
-      3.84,
-      2.4,
-      1.04,
-      0.48,
-      49.11199951171875,
-      2.64
-     ],
-     [
-      "Desmond Bane",
-      "Magic",
-      32,
-      33.59375,
-      19.34375,
-      3.375,
-      3.125,
-      0.9375,
-      0.4375,
-      44.689998626708984,
-      4.03125
+      31,
+      34.032257,
+      19.709677,
+      4.516129,
+      6.645161,
+      0.9354839,
+      0.48387095,
+      42.75199890136719,
+      2.903226
      ],
      [
       "Bam Adebayo",
       "Heat",
-      34,
-      33.264706,
-      19.32353,
-      8.441176,
-      3.4411764,
-      1.5588236,
-      0.61764705,
-      51.141998291015625,
-      1
+      33,
+      33.151516,
+      19.363636,
+      8.515152,
+      3.4545455,
+      1.6060606,
+      0.6363636,
+      51.54399871826172,
+      0.969697
      ],
      [
-      "Darius Garland",
-      "Clippers",
-      29,
-      31.241379,
-      19.034483,
-      2,
-      6.6896553,
-      0.7241379,
-      0.1724138,
-      47.058998107910156,
-      2.275862
+      "Desmond Bane",
+      "Magic",
+      31,
+      33.870968,
+      19.258064,
+      3.419355,
+      3.1290324,
+      0.9677419,
+      0.4516129,
+      44.26599884033203,
+      4.064516
+     ],
+     [
+      "Zach LaVine",
+      "Kings",
+      24,
+      31.5,
+      19.166666,
+      3.75,
+      2.4583333,
+      1.0416666,
+      0.5,
+      48.137001037597656,
+      2.625
+     ],
+     [
+      "Dylan Harper",
+      "Spurs",
+      28,
+      30.75,
+      19.071428,
+      4.928571,
+      4.821429,
+      0.8214286,
+      0.14285715,
+      50.957000732421875,
+      1.1785715
      ],
      [
       "Michael Porter Jr.",
@@ -6891,17 +6939,30 @@ window.DATOS = {
       3
      ],
      [
+      "Darius Garland",
+      "Clippers",
+      28,
+      31.357143,
+      18.892857,
+      2.0357144,
+      6.785714,
+      0.75,
+      0.17857143,
+      46.82899856567383,
+      2.25
+     ],
+     [
       "LaMelo Ball",
       "Timberwolves",
-      28,
-      29.642857,
-      18.964285,
-      4.321429,
-      6.321429,
-      1.4285715,
-      0.14285715,
-      41.3650016784668,
-      3.392857
+      27,
+      29.592592,
+      18.814816,
+      4.3703704,
+      6.4074073,
+      1.3703704,
+      0.14814815,
+      41.79800033569336,
+      3.3703704
      ],
      [
       "Paul George",
@@ -6915,19 +6976,6 @@ window.DATOS = {
       0.25925925,
       44.551998138427734,
       3.148148
-     ],
-     [
-      "Dylan Harper",
-      "Spurs",
-      29,
-      30.758621,
-      18.62069,
-      4.965517,
-      4.8965516,
-      0.79310346,
-      0.13793103,
-      50.117000579833984,
-      1.137931
      ],
      [
       "Yaxel Lendeborg",
@@ -6969,30 +7017,17 @@ window.DATOS = {
       2.4827585
      ],
      [
-      "Stephon Castle",
-      "Spurs",
-      35,
-      31.542856,
-      17.942858,
-      4.9714284,
-      7.0571427,
-      1.2571429,
-      0.42857143,
-      43.49599838256836,
-      2.4285715
-     ],
-     [
       "Domantas Sabonis",
       "Kings",
-      31,
-      30.419355,
-      14,
-      12.451612,
-      4.387097,
-      0.58064514,
-      0.22580644,
-      59.790000915527344,
-      0.22580644
+      30,
+      30.933332,
+      14.2,
+      12.633333,
+      4.4333334,
+      0.6,
+      0.2,
+      59.856998443603516,
+      0.23333333
      ],
      [
       "Walker Kessler",
@@ -7008,19 +7043,6 @@ window.DATOS = {
       0.03125
      ],
      [
-      "Rudy Gobert",
-      "Timberwolves",
-      33,
-      31.39394,
-      10.242424,
-      11.090909,
-      2.3939395,
-      0.57575756,
-      1.060606,
-      55.310001373291016,
-      0
-     ],
-     [
       "Donovan Clingan",
       "Trail Blazers",
       33,
@@ -7032,6 +7054,19 @@ window.DATOS = {
       2.121212,
       57.564998626708984,
       0.72727275
+     ],
+     [
+      "Rudy Gobert",
+      "Timberwolves",
+      32,
+      31.125,
+      9.9375,
+      10.9375,
+      2.34375,
+      0.59375,
+      0.96875,
+      54.459999084472656,
+      0
      ],
      [
       "Trae Young",
@@ -7062,67 +7097,67 @@ window.DATOS = {
      [
       "Davion Mitchell",
       "Heat",
-      33,
-      34.696968,
-      14.606061,
-      2.6060605,
-      8.545455,
-      1.060606,
-      0.4848485,
-      49.58700180053711,
-      1.8787879
+      32,
+      34.75,
+      14.6875,
+      2.59375,
+      8.59375,
+      1.0625,
+      0.4375,
+      49.29999923706055,
+      1.90625
      ],
      [
       "Andrew Nembhard",
       "Pacers",
-      30,
-      31.933332,
-      12.233334,
-      2.6333334,
-      7.5,
-      0.9,
-      0.13333334,
-      37.981998443603516,
-      1.6333333
+      29,
+      32.206898,
+      12.448276,
+      2.586207,
+      7.586207,
+      0.8965517,
+      0.13793103,
+      38.29800033569336,
+      1.6896552
      ],
      [
       "Dyson Daniels",
       "Hawks",
-      33,
-      32.515152,
-      9.848485,
-      8.666667,
-      5.7272725,
-      3.090909,
-      0.33333334,
-      49.314998626708984,
-      0.36363637
+      32,
+      32.375,
+      9.84375,
+      8.59375,
+      5.78125,
+      2.96875,
+      0.34375,
+      49.82099914550781,
+      0.375
      ],
      [
       "Matisse Thybulle",
       "Lakers",
-      33,
-      23.545454,
-      6.212121,
-      2.3333333,
-      1.060606,
-      2.4242425,
-      0.72727275,
-      42.689998626708984,
-      1.3333334
+      32,
+      23.59375,
+      6.3125,
+      2.375,
+      1.0625,
+      2.34375,
+      0.75,
+      43.11399841308594,
+      1.34375
      ],
      [
       "Kris Dunn",
       "Nuggets",
-      32,
-      23.90625,
-      5.875,
-      3.71875,
-      3.84375,
-      2,
-      0.4375,
-      43.97600173950195,
-      0.625
+      31,
+      23.548388,
+      5.935484,
+      3.7096775,
+      3.7419355,
+      1.967742,
+      0.38709676,
+      43.55799865722656,
+      0.6451613
      ],
      [
       "Collin Murray-Boyles",
@@ -7153,15 +7188,15 @@ window.DATOS = {
      [
       "Aday Mara",
       "Thunder",
-      29,
-      24.689655,
-      11.655172,
-      7.793103,
-      2.1724138,
-      0.37931034,
-      1.7241379,
-      61.70199966430664,
-      0.06896552
+      28,
+      24.642857,
+      11.857142,
+      7.821429,
+      2.2142856,
+      0.39285713,
+      1.7857143,
+      62.60900115966797,
+      0.071428575
      ],
      [
       "Alex Sarr",
@@ -7231,15 +7266,15 @@ window.DATOS = {
      [
       "Klay Thompson",
       "Heat",
-      33,
-      24.60606,
-      13.727273,
-      1.9090909,
-      2,
-      0.4848485,
-      0.8181818,
-      41.48400115966797,
-      3.4545455
+      32,
+      24.5625,
+      13.875,
+      1.9375,
+      2.03125,
+      0.5,
+      0.8125,
+      41.340999603271484,
+      3.46875
      ],
      [
       "Duncan Robinson",
@@ -7902,17 +7937,17 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      36.148148
+      36.153847
      ],
      [
       "Victor Wembanyama",
       "Spurs",
-      31.6875
+      31.709677
      ],
      [
       "Shai Gilgeous-Alexander",
       "Thunder",
-      31.3125
+      31.032259
      ]
     ]
    },
@@ -7924,17 +7959,17 @@ window.DATOS = {
      [
       "Karl-Anthony Towns",
       "Knicks",
-      13.5625
-     ],
-     [
-      "Victor Wembanyama",
-      "Spurs",
-      12.5625
+      13.354838
      ],
      [
       "Domantas Sabonis",
       "Kings",
-      12.451612
+      12.633333
+     ],
+     [
+      "Victor Wembanyama",
+      "Spurs",
+      12.548388
      ]
     ]
    },
@@ -7949,14 +7984,14 @@ window.DATOS = {
       9.058824
      ],
      [
+      "Nikola Jokic",
+      "Nuggets",
+      8.935484
+     ],
+     [
       "Josh Giddey",
       "Bulls",
       8.870968
-     ],
-     [
-      "Nikola Jokic",
-      "Nuggets",
-      8.75
      ]
     ]
    },
@@ -7968,12 +8003,12 @@ window.DATOS = {
      [
       "Dyson Daniels",
       "Hawks",
-      3.090909
+      2.96875
      ],
      [
       "Matisse Thybulle",
       "Lakers",
-      2.4242425
+      2.34375
      ],
      [
       "Cooper Flagg",
@@ -7990,7 +8025,7 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      3.75
+      3.7419355
      ],
      [
       "Walker Kessler",
@@ -8012,7 +8047,7 @@ window.DATOS = {
      [
       "Luka Doncic",
       "Lakers",
-      4.814815
+      4.8076925
      ],
      [
       "Stephen Curry",
@@ -8022,7 +8057,7 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      4.03125
+      4.064516
      ]
     ]
    }

@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T01:23:00.577Z",
+ "actualizado": "2027-01-01T02:59:52.070Z",
  "noticias": [
   {
    "deporte": "baloncesto",
@@ -10,7 +10,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 7.3
+   "calor": 6.5
   },
   {
    "deporte": "beisbol",
@@ -20,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 7.3
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -30,7 +30,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2027-01-01T00:41:07.000Z",
    "imagen": null,
-   "calor": 9.7,
+   "calor": 8.8,
    "medios": 2
   },
   {
@@ -41,7 +41,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2027-01-01T00:41:07.000Z",
    "imagen": null,
-   "calor": 5.7
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -51,7 +51,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 23.1,
+   "calor": 22.2,
    "medios": 5
   },
   {
@@ -62,7 +62,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T23:07:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2W34CPNK3NCL7CJUVSHNCQC2ZY.png?auth=c51371495ab448cfd87d8c13e50dd723d38d0a7c610e8a18d4f9bb2ab1000d12&smart=true&width=706&height=397",
-   "calor": 10.4,
+   "calor": 9.6,
    "medios": 2
   },
   {
@@ -73,7 +73,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:57:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": 6.3
+   "calor": 5.5
   },
   {
    "deporte": "beisbol",
@@ -83,7 +83,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:44:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 12.2,
+   "calor": 11.4,
    "medios": 2
   },
   {
@@ -94,7 +94,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T22:38:03.000Z",
    "imagen": null,
-   "calor": 16.6,
+   "calor": 15.8,
    "medios": 4
   },
   {
@@ -105,7 +105,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 21.8,
+   "calor": 21,
    "medios": 5
   },
   {
@@ -116,7 +116,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T21:30:12.000Z",
    "imagen": null,
-   "calor": 12.1,
+   "calor": 11.3,
    "medios": 3
   },
   {
@@ -127,7 +127,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T21:28:31.000Z",
    "imagen": null,
-   "calor": 4
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -137,7 +137,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T20:01:00.000Z",
    "imagen": null,
-   "calor": 7.3,
+   "calor": 6.5,
    "medios": 2
   },
   {
@@ -148,7 +148,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T19:32:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZO3BSX6ASZCGXCXDB64OZTAPFA.jpg?auth=2882d84bbfca0dfe349b19e52c174911b1a41ca358ded741da1cc8c286e8d88a",
-   "calor": 4.6
+   "calor": 3.8
   },
   {
    "deporte": "futbol",
@@ -158,7 +158,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T19:07:55.000Z",
    "imagen": null,
-   "calor": 10.9,
+   "calor": 10.1,
    "medios": 3
   },
   {
@@ -169,7 +169,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T19:07:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
-   "calor": 4.4
+   "calor": 3.6
   },
   {
    "deporte": "futbol",
@@ -179,7 +179,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:51:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJKOES5RENG7ZN52SJR2UUHFQ4.jpg?auth=f893611880b479130d3f2b11eb33905dcb96fb0eabdd3edc0fc5d6fe00d4f03d",
-   "calor": 4.2
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -189,7 +189,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:50:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CYHHNW3DDNNBLCHSHTVGIJ4BXY.jpg?auth=eb7bc0eb143abffcb51e9a388fb8fb4a8c376b38d685e065b0c81a7132197cc8",
-   "calor": 4.2
+   "calor": 3.4
   },
   {
    "deporte": "futbol",
@@ -199,7 +199,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:22:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/33ZRIDINBVB6DMXCND666VLJDE.jpg?auth=ca8fbb16e551633c6ecd0f190d4790e2ff26a990ef8ccc821a1c990d43ebb7df&smart=true&width=1920&height=1080",
-   "calor": 12,
+   "calor": 11.2,
    "medios": 3
   },
   {
@@ -210,8 +210,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:04:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BKSY3QXP4VA2TIP6X6JAIMVVWE.png?auth=0ae7e7aa7c35b442408781dfa481d03a1f5f9bee01371a8c45efce748874a637&smart=true&width=1920&height=1080",
-   "calor": 7.8,
-   "medios": 2
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -221,7 +220,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T17:51:24.000Z",
    "imagen": null,
-   "calor": 6.2,
+   "calor": 5.4,
    "medios": 2
   },
   {
@@ -232,7 +231,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T17:45:39.000Z",
    "imagen": null,
-   "calor": 2.2
+   "calor": 1.4
   },
   {
    "deporte": "futbol",
@@ -242,7 +241,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOWPKENLGZJVPHWE43FT3VMLGY.jpg?auth=31b0e93e4c58935988ac6937fc3910e95c5b1ae55ddf34edd822dbe551489d1e",
-   "calor": 3.6
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -252,7 +251,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:26:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
-   "calor": 19.5,
+   "calor": 18.7,
    "medios": 5
   },
   {
@@ -263,7 +262,7 @@ window.DATOS = {
    "fuente": "ESPN Deportes",
    "fecha": "2026-12-31T17:24:11.000Z",
    "imagen": null,
-   "calor": 14,
+   "calor": 13.2,
    "medios": 4
   },
   {
@@ -274,7 +273,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T15:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
-   "calor": 12.6,
+   "calor": 11.8,
    "medios": 3
   },
   {
@@ -285,7 +284,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 4.4
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -295,7 +294,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T14:51:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": 2.2
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -305,7 +304,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 15.8,
+   "calor": 15.5,
    "medios": 4
   },
   {
@@ -572,6 +571,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910231",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T23:00Z",
+   "titulo": "Los Nets arrollan 129-105 a los Kings",
+   "entradilla": "Los Nets derrotaron 129-105 a los Kings el jueves 31 de diciembre en el Golden 1 Center.",
+   "parrafos": [
+    "Por los Nets, Trey Murphy III fue el máximo anotador con 23 puntos, Day'Ron Sharpe capturó 9 rebotes y Julius Randle repartió 5 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Nets lo ganaron 41-21.",
+    "En los Kings, Zach LaVine fue el máximo anotador con 29 puntos, Dylan Cardwell capturó 8 rebotes y Darius Acuff Jr. repartió 5 asistencias.",
+    "Los Nets quedan con récord de 13-21; los Kings, con 4-28."
+   ],
+   "marcador": {
+    "visita": "Nets",
+    "vc": 129,
+    "local": "Kings",
+    "lc": 105
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Nets",
+      25,
+      41,
+      31,
+      32,
+      129
+     ],
+     [
+      "Kings",
+      31,
+      21,
+      24,
+      29,
+      105
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910230",
    "tipo": "cronica",
@@ -3781,24 +3830,13 @@ window.DATOS = {
   {
    "deporte": "baloncesto",
    "liga": "NBA",
-   "fecha": "2026-12-31T23:00Z",
-   "local": "Kings",
-   "visita": "Nets",
-   "lc": 105,
-   "vc": 129,
-   "vivo": true,
-   "estado": "13.2 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
    "fecha": "2027-01-01T01:00Z",
    "local": "Pelicans",
    "visita": "Lakers",
-   "lc": 10,
-   "vc": 23,
+   "lc": 81,
+   "vc": 94,
    "vivo": true,
-   "estado": "5:58 - 1st"
+   "estado": "9:58 - 4th"
   },
   {
    "deporte": "baloncesto",
@@ -3806,10 +3844,32 @@ window.DATOS = {
    "fecha": "2027-01-01T01:00Z",
    "local": "Thunder",
    "visita": "Heat",
-   "lc": 16,
-   "vc": 13,
+   "lc": 86,
+   "vc": 87,
    "vivo": true,
-   "estado": "5:50 - 1st"
+   "estado": "11:34 - 4th"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-01T02:00Z",
+   "local": "Suns",
+   "visita": "Knicks",
+   "lc": 50,
+   "vc": 39,
+   "vivo": true,
+   "estado": "4:36 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2026-12-31T23:00Z",
+   "local": "Kings",
+   "visita": "Nets",
+   "lc": 105,
+   "vc": 129,
+   "estado": "Final",
+   "cid": "c-nba-401910231"
   },
   {
    "deporte": "baloncesto",
@@ -3997,16 +4057,6 @@ window.DATOS = {
    "vc": 3,
    "estado": "Final",
    "cid": "c-lidom-876320"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-01T02:00Z",
-   "local": "Suns",
-   "visita": "Knicks",
-   "lc": null,
-   "vc": null,
-   "estado": "10:00 p. m."
   }
  ],
  "posiciones": {
@@ -4362,10 +4412,10 @@ window.DATOS = {
       ],
       [
        "Brooklyn Nets",
-       12,
+       13,
        21,
-       ".364",
-       "13"
+       ".382",
+       "12.5"
       ],
       [
        "Washington Wizards",
@@ -4487,9 +4537,9 @@ window.DATOS = {
       [
        "Sacramento Kings",
        4,
-       27,
-       ".129",
-       "23.5"
+       28,
+       ".125",
+       "24"
       ]
      ]
     }

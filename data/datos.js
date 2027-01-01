@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T06:10:11.135Z",
+ "actualizado": "2027-01-01T07:28:04.513Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Buenas señales para los Lakers",
+   "resumen": "Los angelinos ganan en Nueva Orleans con 36 de Doncic y 33 de Reaves y llegan a 26 triunfos antes de enero por primera vez desde 2019.",
+   "enlace": "https://as.com/baloncesto/nba/buenas-senales-para-los-lakers-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T07:23:13.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
+   "calor": 7.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Los 33 pases confirmados para la Liga Profesional 2027: el club que ya contrató a nueve futbolistas",
@@ -10,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:50:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S4WK653BXZBXHCKPX352GMXFAQ.jpg?auth=5466652226e8d6aff8c1bbdd1cee0cd151c4937f8ec7ce400649a74c7b2806ad&smart=true&width=1920&height=1080",
-   "calor": 6.8
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -20,8 +30,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:49:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5RH6W6YPK5GSZL7GYPLRXYYFQE.png?auth=53e55326a4fd8cbf90ee2125ac7edbb8e9de28eb445c7b2fee77d50847dd9e07&smart=true&width=2752&height=1536",
-   "calor": 10.8,
-   "medios": 2
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -31,28 +40,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:48:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3LK3AR4PA5BT3EZP7FGEK2IGVE.JPG?auth=df032616b7281075d83fc5c066452e1eade28980cfcd4a0b54b19bf521aed2d7&smart=true&width=1957&height=1101",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Madrid y Man. United acuerdan por JJ Gabriel",
-   "resumen": "Fuentes a ESPN han confirmado que la buena relación entre el United y el Real Madrid propició que el acuerdo se alcanzara de forma rápida y amistosa.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17690423/real-madrid-manchester-united-acuerdo-jj-gabriel",
-   "fuente": "ESPN Deportes",
-   "fecha": "2027-01-01T04:42:14.000Z",
-   "imagen": null,
-   "calor": 9.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Santi Gimenez, Top 100 en la historia de la Eredivisie",
-   "resumen": "La Liga de Países Bajos incluyó al delantero mexicano entre los mejores futbolistas en la historia del torneo, luego de su paso por Feyenoord.",
-   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17690947/santiago-gimenez-top-100-mejores-futbolistas-eredivisie",
-   "fuente": "ESPN Deportes",
-   "fecha": "2027-01-01T04:42:14.000Z",
-   "imagen": null,
-   "calor": 5.3
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +50,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 4.9
+   "calor": 4.3
   },
   {
    "deporte": "beisbol",
@@ -72,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 4.9
+   "calor": 4.2
   },
   {
    "deporte": "futbol",
@@ -82,8 +70,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 20.7,
-   "medios": 5
+   "calor": 16,
+   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -93,7 +81,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T00:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
-   "calor": 10.4,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -104,8 +92,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T23:07:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2W34CPNK3NCL7CJUVSHNCQC2ZY.png?auth=c51371495ab448cfd87d8c13e50dd723d38d0a7c610e8a18d4f9bb2ab1000d12&smart=true&width=706&height=397",
-   "calor": 8,
-   "medios": 2
+   "calor": 3.3
   },
   {
    "deporte": "baloncesto",
@@ -115,7 +102,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:57:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": 3.9
+   "calor": 3.2
   },
   {
    "deporte": "beisbol",
@@ -125,19 +112,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:44:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 9.8,
+   "calor": 9.1,
    "medios": 2
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "Las seis mejores peleas del boxeo femenino de 2026",
-   "resumen": "El 2026 no decepcionó en el mundo del boxeo femenino, en cuanto a talento dentro del ring. Estas fueron las seis mejores peleas del año.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17689318/boxeo-femenino-seis-mejores-peleas-2026",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-31T22:38:03.000Z",
-   "imagen": null,
-   "calor": 14.2,
-   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -147,40 +123,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 19.4,
-   "medios": 5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Mexicano Karim López será operado tras sufrir una lesión con los Grizzlies",
-   "resumen": "El jugador sufrió el problema físico el pasado 9 de diciembre durante encuentro entre Memphis Hustle y Austin Spurs, correspondiente a la NBA G League.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17688399/mexicano-karim-lopez-sera-operado-lesion-grizzlies",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-31T21:30:12.000Z",
-   "imagen": null,
-   "calor": 9.7,
-   "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Wemby colabora a que San Antonio firme un cierre de año triunfal",
-   "resumen": "Spurs, uno de los mejores visitantes esta temporada, alcanzan su séptima victoria consecutiva con un Wemby que se apuntó 31 puntos y 13 rebotes.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nba/cronica?juegoId=401910226",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-31T21:28:31.000Z",
-   "imagen": null,
-   "calor": 1.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Premier League: ¿Qué sigue para el Big Six?",
-   "resumen": "La Premier League está por llegar a la mitad de la temporada 2026-2027 y aquí te decimos cuál es el panorama de los seis grandes.",
-   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17690705/premier-league-que-sigue-big-six-city-united-arsenal",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-31T20:01:00.000Z",
-   "imagen": null,
-   "calor": 4.9,
-   "medios": 2
+   "calor": 14.8,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -190,18 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T19:32:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZO3BSX6ASZCGXCXDB64OZTAPFA.jpg?auth=2882d84bbfca0dfe349b19e52c174911b1a41ca358ded741da1cc8c286e8d88a",
-   "calor": 2.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Endrick sufre fractura en el pie izquierdo y será operado",
-   "resumen": "Esta situación es un contratiempo para Endrick, quien buscaba una salida del Real Madrid en el mercado de invierno.",
-   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17690591/real-madrid-endrick-fractura-pie-izquierdo-sera-operado",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-31T19:07:55.000Z",
-   "imagen": null,
-   "calor": 8.5,
-   "medios": 3
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -211,7 +144,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T19:07:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -221,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:51:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJKOES5RENG7ZN52SJR2UUHFQ4.jpg?auth=f893611880b479130d3f2b11eb33905dcb96fb0eabdd3edc0fc5d6fe00d4f03d",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -231,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:50:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CYHHNW3DDNNBLCHSHTVGIJ4BXY.jpg?auth=eb7bc0eb143abffcb51e9a388fb8fb4a8c376b38d685e065b0c81a7132197cc8",
-   "calor": 1.8
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -241,18 +174,38 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:22:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/33ZRIDINBVB6DMXCND666VLJDE.jpg?auth=ca8fbb16e551633c6ecd0f190d4790e2ff26a990ef8ccc821a1c990d43ebb7df&smart=true&width=1920&height=1080",
-   "calor": 5.6,
+   "calor": 5.5,
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Predicciones alocadas para 2027, ¿habrá sorpresas?",
-   "resumen": "La NBA entra a la segunda mitad de su calendario y aún hay muchas sorpresas que se pueden dar en el camino por el título.",
-   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17685559/nba-predicciones-alocadas-2027-lakers-celtics-lebron",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-31T17:45:39.000Z",
-   "imagen": null,
-   "calor": 0
+   "deporte": "futbol",
+   "titulo": "La historia de resiliencia detrás de Byanca Brasil, elegida como mejor futbolista de América: las ocho argentinas que recibieron votos",
+   "resumen": "La encuesta continental reconoció a varias representantes albicelestes, mientras la delantera de Cruzeiro alcanzó el reconocimiento tras atravesar problemas de salud mental y una temporada marcada por…",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/la-historia-de-resiliencia-detras-de-byanca-brasil-elegida-como-mejor-futbolista-de-america-las-ocho-argentinas-que-recibieron-votos/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T18:04:15.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/BKSY3QXP4VA2TIP6X6JAIMVVWE.png?auth=0ae7e7aa7c35b442408781dfa481d03a1f5f9bee01371a8c45efce748874a637&smart=true&width=1920&height=1080",
+   "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Otro palo para Endrick: lesionado de tres a cinco meses",
+   "resumen": "Tras las pruebas realizadas, anuncia el Madrid que se le ha diagnosticado una fractura en la base del primer metatarso del pie izquierdo. Endrick será intervenido en los próximos días.",
+   "enlace": "https://as.com/futbol/primera/otro-palo-para-endrick-lesionado-de-tres-a-cinco-meses-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-31T17:35:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOWPKENLGZJVPHWE43FT3VMLGY.jpg?auth=31b0e93e4c58935988ac6937fc3910e95c5b1ae55ddf34edd822dbe551489d1e",
+   "calor": 1.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Asistencia de lujo y definición ajustada: así fue el gol de Martinelli que le dio el triunfo a Brasil ante Japón en el Mundial",
+   "resumen": "El delantero convirtió en el final del encuentro y la Verdeamarela se clasificó a la siguiente ronda",
+   "enlace": "https://www.infobae.com/deportes/2026/06/29/asistencia-de-lujo-y-definicion-ajustada-asi-fue-el-gol-de-martinelli-que-le-dio-el-triunfo-a-brasil-ante-japon-en-el-mundial/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T17:27:46.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/KUTWORTEPVD3FP6N2TJ7AYVVBY.JPG?auth=10ecd783ee475242004874e69287812500b79fc0bb183db9dfe02526eb419af9&smart=true&width=2624&height=1404",
+   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -262,18 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:26:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
-   "calor": 17.5,
-   "medios": 5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Nuestros partidos de béisbol favoritos de 2026: Playoffs MLB, Clásico Mundial de Béisbol y más",
-   "resumen": "Enfrentamientos épicos, logros individuales increíbles y mucho más. Estos son los momentos que recordaremos durante las próximas décadas.",
-   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17689321/juegos-mas-emocionantes-beisbol-playoffs-wbc-2026",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-31T17:24:11.000Z",
-   "imagen": null,
-   "calor": 12,
+   "calor": 13.5,
    "medios": 4
   },
   {
@@ -284,8 +226,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T15:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
-   "calor": 11.5,
-   "medios": 3
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -315,8 +257,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 15.5,
-   "medios": 4
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -411,8 +353,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -435,6 +377,17 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
    "calor": 7.5,
    "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Yaxel Lendeborg brilla con 19 puntos en agónico triunfo",
+   "resumen": "El dominicano Yaxel Lendeborg aportó 19 puntos y siete rebotes para guiar a los Golden State Warriors a una emocionante victoria por 106-105 sobre los Houston Rockets la noche del miércoles, en un…",
+   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/nba-yaxel-lendeborg-brilla-con-19-puntos-en-agonico-triunfo/3762977",
+   "fuente": "Diario Libre",
+   "fecha": "2026-12-31T02:40:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-0.04-0.27-400-300.jpg",
+   "calor": 11.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -476,8 +429,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": 7.5,
-   "medios": 2
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -487,8 +439,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": 11.5,
-   "medios": 3
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -498,7 +450,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -511,14 +463,24 @@ window.DATOS = {
    "calor": -2.5
   },
   {
-   "deporte": "boxeo",
-   "titulo": "¿Cómo podemos evaluar el año de 'Canelo' Álvarez?",
-   "resumen": "El mexicano volvió a ser campeón de peso supermediano tras una larga espera, pero solo tuvo una pelea en el 2026.",
-   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17683486/canelo-alvarez-2026-como-evaluar-su-ano",
-   "fuente": "ESPN Deportes",
-   "fecha": "2026-12-30T18:06:35.000Z",
-   "imagen": null,
-   "calor": -6
+   "deporte": "baloncesto",
+   "titulo": "El UCAM Murcia se aferra a la Copa",
+   "resumen": "Dylan Ennis lideró el triunfo ante el Asisa Joventut con 24 puntos, una victoria que mantiene intactas sus opciones de estar en la Copa de Valencia.",
+   "enlace": "https://as.com/baloncesto/acb/el-ucam-murcia-se-aferra-a-la-copa-f202612-n/",
+   "fuente": "AS",
+   "fecha": "2026-12-30T22:31:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
+   "calor": -4.5
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Luis Peña, de las Águilas, gana el premio Novato del Año de LIDOM 2026-2027",
+   "resumen": "Se llevó la distinción con una convincente votación de 146 puntos, producto de 22 sufragios de primer lugar, 11 de segundo y tres de tercero, para un total de 36 votos recibidos.",
+   "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/luis-pena-aguilas-gana-premio-novato-ano-lidom-2026-2027_935558.html",
+   "fuente": "Listín Diario",
+   "fecha": "2026-12-30T18:45:15.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",

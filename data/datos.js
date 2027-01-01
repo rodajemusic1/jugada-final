@@ -1,16 +1,47 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T10:57:10.868Z",
+ "actualizado": "2027-01-01T11:52:27.174Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "España VS Marruecos: momento clave",
+   "resumen": "Con la llegada de 2027 se aceleran la decisiones respecto al Mundial 2030. En los próximos meses se sabrán el nuevo presidente de FIFA, las sedes definitivas del torneo y la de la final.",
+   "enlace": "https://as.com/futbol/internacional/espana-vs-marruecos-momento-clave-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T11:43:02.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/255ZJ2SGTFDF3DJSXC74ZLOLS4.jpg?auth=c0870036b023e015bba125cec996462a784754ae1e9d099fa77eb844b12bae8f",
+   "calor": 11.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Así celebraron los deportistas la Nochevieja",
+   "resumen": "Hacemos un repaso de cómo los futbolistas y los deportistas han celebrado el último día del año. En familia, con fuegos artificiales...",
+   "enlace": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T11:35:22.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OY77MA45L5EKJH7X5HORAI6NGE.png?auth=e353fa7e1983a0504e8b47adf317b352b3f6baaebdb3134336374ed5ecd6839e",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El guiño de Dovbyk al Valencia: “Ciao 2026, Hola 2027″",
+   "resumen": "El delantero ucraniano despidió el año en italiano y le dio la bienvenida en español, en clara alusión al acuerdo para su llegada al club che.",
+   "enlace": "https://as.com/futbol/el-guino-de-dovbyk-al-valencia-ciao-2026-hola-2027-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T11:25:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L24DY4IFOFCPXNS72QYFZHQL6U.jpg?auth=9cecdd618c52eeeadaa9a9d6fad26071102ecf8679573002e889e9f2d8c33a8f",
+   "calor": 7.3
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-01T10:56:09.000Z",
+   "fecha": "2027-01-01T11:22:28.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.5,
+   "calor": 11.3,
    "medios": 2
   },
   {
@@ -19,9 +50,29 @@ window.DATOS = {
    "resumen": "El exmadridista abandona la Icon League, el proyecto de fútbol sala que impulsó en 2024.",
    "enlace": "https://as.com/futbol/movimiento-sorpresa-de-kroos-en-alemania-f202701-n/",
    "fuente": "AS",
-   "fecha": "2027-01-01T10:53:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/47YLP654ZFJJDEGG5K6LFVBHMY.jpg?auth=d223d08ccff1af6905e0e3cae4d6949b0786c04fd72ff5592467048a0cce4f1f",
-   "calor": 7.5
+   "fecha": "2027-01-01T11:20:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BL5DUZKLNJGRFIAXE64CZLSLKI.jpg?auth=08501405ead5becf2e80dc734cb232748cb978200fa296b44ce350b8416a09ae",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
+   "resumen": "La estrella inglesa del Real Madrid fue preguntado por las redes sociales del club y dejó esta sorprendente respuesta.",
+   "enlace": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T11:02:22.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254657_105952_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Al futbolista le cambia la vida desde hoy",
+   "resumen": "El nuevo reglamento de traspasos de FIFA nace con la intención de mirar más hacia los jugadores. Clave García Silvero y la sentencia Lass Diarra.",
+   "enlace": "https://as.com/futbol/internacional/al-futbolista-le-cambia-la-vida-desde-hoy-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T11:01:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2EFWXLWMQNGPLNN6PRKAVLGWCI.jpg?auth=90ab305696ce0e1eeac0e3fa771e48b9bc4aef3957c155e07c291583f15f7b77",
+   "calor": 7.1
   },
   {
    "deporte": "futbol",
@@ -31,17 +82,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:38:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y3XXW3BDJVBPVEL364VUW4HNZM.png?auth=cfecf6e97f3244230bb94ebb328ce5b4c4ebfdc8c171d247f3da3bd23e04245e",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
    "titulo": "Galbiati será el nuevo entrenador del Barça",
-   "resumen": "El devenir del equipo azulgrana va a provocar el adiós de Sekulic. Fuentes de AS confirman al italiano como su sustituto.",
+   "resumen": "El devenir del equipo azulgrana provoca el adiós de Sekulic. Fuentes de AS confirman al italiano como su sustituto.",
    "enlace": "https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/",
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -51,7 +102,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:02:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ULWEFTNLSNLBFJK7VEONGLV4V4.jpg?auth=021e03be9fa468cafdc56c3c95f593350b565f39e4da7beec96385db8d1062f1",
-   "calor": 7
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -61,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -71,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:21:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42OEX2XQOBIPTDA2MXQJ6KHCUQ.jpg?auth=b223d9d28fa65dfc17701c9810a192485f477f9576ddacba74821588e3377bc6",
-   "calor": 6.7
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -81,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:59:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D27HF7WJRJGCDOKRQLUW4OS3A4.jpg?auth=1d3de59c28a9201ec7f517bd02ca16e6e8a617b7c483e33d633341cbf7f67d86",
-   "calor": 6.5
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -91,7 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:56:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250374_175440_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -101,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:54:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254586_172532_still.0000001.jpg",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -111,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:45:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OSV7EETWOFFGDMIQ6GV5GU2BVQ.jpg?auth=63988597b775265f183df8ef3fec295a97fcdd20805cdf56746f5f052d7e16ec",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -121,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 6.4
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -131,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 6
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -141,17 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:26:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5VA374VB65GUZMX4BLHSFYKXOE.jpg?auth=dd8324db71e81d61e94838eef392a8c4702e3bffb23dc2ba3eabb45e0004dab9",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lo que no te puedes perder en 2027",
-   "resumen": "Año preolímpico es sinónimo de búsqueda de billetes para los Juegos de Los Ángeles. Además, la Selección femenina de fútbol defiende corona.",
-   "enlace": "https://as.com/masdeporte/polideportivo/lo-que-no-te-puede-perder-en-2027-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T07:24:57.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IJETATXUAFMZ23VMGBUFBSI2PY.jpg?auth=60e7dd2f0f58096b4ba9c58a4d99750adc23839d711c27a097c9cdf3a0f1509d",
-   "calor": 5.7
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -161,38 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los 33 pases confirmados para la Liga Profesional 2027: el club que ya contrató a nueve futbolistas",
-   "resumen": "El mercado de pases de la Primera División del fútbol argentino comenzó el año con 12 nuevos entrenadores y 11 clubes que ya confirmaron fichajes para el Torneo Apertura que iniciará a fin de mes",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/los-33-pases-confirmados-para-la-liga-profesional-2027-el-club-que-ya-contrato-a-nueve-futbolistas/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T04:50:41.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/S4WK653BXZBXHCKPX352GMXFAQ.jpg?auth=5466652226e8d6aff8c1bbdd1cee0cd151c4937f8ec7ce400649a74c7b2806ad&smart=true&width=1920&height=1080",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027",
-   "resumen": "La agenda tendrá a varios argentinos como protagonistas. Además de las Copas del Mundo en distintas disciplinas, se correrá el Rally Dakar, la Máxima, con Colapinto, y los Grand Slams",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/mundiales-de-futbol-femenino-rugby-handball-basquet-y-voley-la-formula-1-futbol-y-tenis-asi-sera-el-calendario-deportivo-del-2027/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T04:49:41.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/5RH6W6YPK5GSZL7GYPLRXYYFQE.png?auth=53e55326a4fd8cbf90ee2125ac7edbb8e9de28eb445c7b2fee77d50847dd9e07&smart=true&width=2752&height=1536",
-   "calor": 8.4,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Lionel Messi ganó su último Mundial: del amor que recibió de todo el planeta al sostén de la Selección en el momento más difícil de su vida",
-   "resumen": "En el 2026, decidió ponerle fin a su increíble camino con la Albiceleste. El astro rosarino fue el jugador que deslumbró a propios y extraños en la Copa del Mundo que se jugó en Norteamérica, mientras…",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/lionel-messi-gano-su-ultimo-mundial-del-amor-que-recibio-de-todo-el-planeta-al-sosten-de-la-seleccion-en-el-momento-mas-dificil-de-su-vida/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T04:48:30.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/3LK3AR4PA5BT3EZP7FGEK2IGVE.JPG?auth=df032616b7281075d83fc5c066452e1eade28980cfcd4a0b54b19bf521aed2d7&smart=true&width=1957&height=1101",
-   "calor": 4.4
+   "calor": 5.3
   },
   {
    "deporte": "baloncesto",
@@ -202,7 +212,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 2.5
+   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -212,7 +222,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 2.5
+   "calor": 2
   },
   {
    "deporte": "futbol",
@@ -222,7 +232,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 14.3,
+   "calor": 13.8,
    "medios": 4
   },
   {
@@ -233,7 +243,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T00:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
-   "calor": 8,
+   "calor": 7.6,
    "medios": 2
   },
   {
@@ -265,17 +275,6 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El vídeo con el que JJ Gabriel celebra su fichaje por el Real Madrid: “Cumplo un sueño”",
-   "resumen": "La joven perla inglesa ha subido este vídeo a sus redes sociales tras anunciarse oficialmente su fichaje por el conjunto blanco.",
-   "enlace": "https://as.com/futbol/videos/el-brutal-video-de-jj-gabriel-para-celebrar-su-fichaje-por-el-real-madrid-cumplo-un-sueno-f202612-v/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T17:26:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
    "calor": 13.5,
    "medios": 4
   },
@@ -320,6 +319,17 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
    "calor": 11.5,
    "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Leandro Paredes fue elegido como el mejor jugador de América en 2026: en qué posición quedó Lionel Messi",
+   "resumen": "El mediocampista del Xeneize se quedó con el galardón entregado por un medio uruguayo y se impuso en la pulseada sobre la Pulga",
+   "enlace": "https://www.infobae.com/deportes/2026/12/31/leandro-paredes-le-gano-a-lionel-messi-y-fue-elegido-como-el-mejor-jugador-de-america-en-2026-el-llamativo-registro-del-rosarino/",
+   "fuente": "Infobae",
+   "fecha": "2026-12-31T12:39:28.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/22TLQQ6PWVCFZHNF7RQVUK6WMY.jpg?auth=1df31da9d50416035faeb5909f39deab168223f97c97594ce9fb1c50761acf80&smart=true&width=5938&height=3340",
+   "calor": 13.5,
+   "medios": 4
   },
   {
    "deporte": "baloncesto",
@@ -498,7 +508,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-30T18:45:15.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "boxeo",

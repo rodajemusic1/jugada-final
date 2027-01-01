@@ -1,6 +1,6 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T09:58:52.582Z",
+ "actualizado": "2027-01-01T10:57:10.868Z",
  "noticias": [
   {
    "deporte": "futbol",
@@ -8,10 +8,50 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-01T09:45:15.000Z",
+   "fecha": "2027-01-01T10:56:09.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.4,
+   "calor": 11.5,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Movimiento sorpresa de Kroos en Alemania",
+   "resumen": "El exmadridista abandona la Icon League, el proyecto de fútbol sala que impulsó en 2024.",
+   "enlace": "https://as.com/futbol/movimiento-sorpresa-de-kroos-en-alemania-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T10:53:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/47YLP654ZFJJDEGG5K6LFVBHMY.jpg?auth=d223d08ccff1af6905e0e3cae4d6949b0786c04fd72ff5592467048a0cce4f1f",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "De Pelé a Puado: el negocio detrás de la fiebre documental",
+   "resumen": "El capitán del Espanyol presentó un documental sobre su recuperación, algo que ha pasado de ser una anomalía reservada a los mitos a convertirse en rutina en la industria del fútbol.",
+   "enlace": "https://as.com/futbol/primera/de-pele-a-puado-el-negocio-detras-de-la-fiebre-documental-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T10:38:43.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y3XXW3BDJVBPVEL364VUW4HNZM.png?auth=cfecf6e97f3244230bb94ebb328ce5b4c4ebfdc8c171d247f3da3bd23e04245e",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Galbiati será el nuevo entrenador del Barça",
+   "resumen": "El devenir del equipo azulgrana va a provocar el adiós de Sekulic. Fuentes de AS confirman al italiano como su sustituto.",
+   "enlace": "https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T10:32:11.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Consenso sobre García Plaza, el hombre que ‘esquivó’ a Sergio Ramos",
+   "resumen": "De haber comprado el Sevilla, el camero prefería otras opciones para el banquillo. En el club de Nervión quieren la continuidad del madrileño, que ha devuelto la ilusión deportiva.",
+   "enlace": "https://as.com/futbol/primera/consenso-sobre-garcia-plaza-el-hombre-que-esquivo-a-sergio-ramos-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T10:02:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ULWEFTNLSNLBFJK7VEONGLV4V4.jpg?auth=021e03be9fa468cafdc56c3c95f593350b565f39e4da7beec96385db8d1062f1",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -21,7 +61,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 7.3
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El enero de todos los eneros",
+   "resumen": "El Betis inicia 2027 con un exigente calendario que le hará encadenar partidos contra el Arsenal, Real Madrid y Bayern de Munich a final de mes",
+   "enlace": "https://as.com/futbol/el-enero-de-todos-los-eneros-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T09:21:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/42OEX2XQOBIPTDA2MXQJ6KHCUQ.jpg?auth=b223d9d28fa65dfc17701c9810a192485f477f9576ddacba74821588e3377bc6",
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -31,7 +81,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:59:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D27HF7WJRJGCDOKRQLUW4OS3A4.jpg?auth=1d3de59c28a9201ec7f517bd02ca16e6e8a617b7c483e33d633341cbf7f67d86",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -41,7 +91,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:56:58.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250374_175440_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -51,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:54:50.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254586_172532_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -61,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:45:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OSV7EETWOFFGDMIQ6GV5GU2BVQ.jpg?auth=63988597b775265f183df8ef3fec295a97fcdd20805cdf56746f5f052d7e16ec",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 6.9
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -91,7 +141,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:26:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/5VA374VB65GUZMX4BLHSFYKXOE.jpg?auth=dd8324db71e81d61e94838eef392a8c4702e3bffb23dc2ba3eabb45e0004dab9",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -101,7 +151,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:24:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/IJETATXUAFMZ23VMGBUFBSI2PY.jpg?auth=60e7dd2f0f58096b4ba9c58a4d99750adc23839d711c27a097c9cdf3a0f1509d",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -111,7 +161,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -121,7 +171,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:50:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S4WK653BXZBXHCKPX352GMXFAQ.jpg?auth=5466652226e8d6aff8c1bbdd1cee0cd151c4937f8ec7ce400649a74c7b2806ad&smart=true&width=1920&height=1080",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "futbol",
@@ -131,7 +181,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:49:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5RH6W6YPK5GSZL7GYPLRXYYFQE.png?auth=53e55326a4fd8cbf90ee2125ac7edbb8e9de28eb445c7b2fee77d50847dd9e07&smart=true&width=2752&height=1536",
-   "calor": 4.9
+   "calor": 8.4,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -141,7 +192,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:48:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3LK3AR4PA5BT3EZP7FGEK2IGVE.JPG?auth=df032616b7281075d83fc5c066452e1eade28980cfcd4a0b54b19bf521aed2d7&smart=true&width=1957&height=1101",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -151,7 +202,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -161,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -171,7 +222,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 14.8,
+   "calor": 14.3,
    "medios": 4
   },
   {
@@ -182,18 +233,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T00:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los tres refuerzos con los que uno de los equipos de Messi busca revolucionar su ataque: “Tira de la chequera”",
-   "resumen": "Endelse MessiEl Eldense, de la Segunda División de España, cerró la incorporación de tres delanteros: el argentino Martín Pino, el extremo Alexis García y el japonés Ryunosuke Sato. En el caso del ex…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/los-tres-refuerzos-con-los-que-uno-de-los-equipos-de-messi-busca-revolucionar-su-ataque-tira-de-la-chequera/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T23:07:32.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/2W34CPNK3NCL7CJUVSHNCQC2ZY.png?auth=c51371495ab448cfd87d8c13e50dd723d38d0a7c610e8a18d4f9bb2ab1000d12&smart=true&width=706&height=397",
-   "calor": 2.1
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +244,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:57:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -213,7 +254,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:44:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 7.9,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -226,26 +267,6 @@ window.DATOS = {
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
    "calor": 13.5,
    "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De la Fuente: “Les he dicho cosas que no les ha dicho ningún otro entrenador”",
-   "resumen": "Desde las entrañas del Palace, con el Premio AS del Deporte bajo el brazo, el seleccionador charló con este periódico sobre un año histórico. Aunque avisa, “lo mejor está por llegar”.",
-   "enlace": "https://as.com/futbol/seleccion/de-la-fuente-les-he-dicho-cosas-que-no-les-ha-dicho-ningun-otro-entrenador-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T19:32:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZO3BSX6ASZCGXCXDB64OZTAPFA.jpg?auth=2882d84bbfca0dfe349b19e52c174911b1a41ca358ded741da1cc8c286e8d88a",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El nuevo destino de Kishi Núñez tras haber puesto en pausa su carrera y la emotiva despedida de Boca Juniors",
-   "resumen": "La futbolista fue presentada como refuerzo del futsal de Barracas Central para la temporada 2027, después de atravesar meses difíciles en su vida",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/el-nuevo-destino-de-kishi-nunez-tras-haber-puesto-en-pausa-su-carrera-y-la-emotiva-despedida-de-boca-juniors/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T19:07:08.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
-   "calor": 1.5
   },
   {
    "deporte": "futbol",
@@ -319,8 +340,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T12:05:09.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": 9.5,
-   "medios": 3
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -372,7 +393,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35d8a41dc09.r_d.414-292-0.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -395,17 +416,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": 3.5,
    "medios": 3
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Towns roza el triple-doble en la remontada de los Knicks",
-   "resumen": "Karl-Anthony Towns aportó 20 puntos , 14 rebotes y ocho asistencias para ayudar a los New York Knicks a remontar y vencer 115-111 al Utah Jazz la noche del miércoles. El entrenador de los Knicks…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/nba-towns-roza-el-triple-doble-en-la-remontada-de-los-knicks/3762967",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-31T02:55:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.51-400-300.jpg",
-   "calor": -0.5,
-   "medios": 2
   },
   {
    "deporte": "beisbol",

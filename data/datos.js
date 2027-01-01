@@ -1,7 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T07:28:04.513Z",
+ "actualizado": "2027-01-01T09:00:06.006Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Shai sentencia a Giannis con una canasta para enmarcar",
+   "resumen": "El canadiense anota por encima del griego para dar el quinto triunfo seguido a los Thunder y agravar la crisis de Miami.",
+   "enlace": "https://as.com/baloncesto/nba/shai-sentencia-a-giannis-con-una-canasta-para-enmarcar-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T08:43:08.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
+   "calor": 7.4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Un campeón miserable",
+   "resumen": "Los Knicks, que parecían haber remontado el vuelo con dos victorias, caen en Phoenix sin apenas pelea y suman 11 derrotas en los últimos 16 duelos.",
+   "enlace": "https://as.com/baloncesto/nba/un-campeon-miserable-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T08:00:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lo que no te puedes perder en 2027",
+   "resumen": "Año preolímpico es sinónimo de búsqueda de billetes para los Juegos de Los Ángeles. Además, la Selección femenina de fútbol defiende corona.",
+   "enlace": "https://as.com/masdeporte/polideportivo/lo-que-no-te-puede-perder-en-2027-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T07:24:57.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/IJETATXUAFMZ23VMGBUFBSI2PY.jpg?auth=60e7dd2f0f58096b4ba9c58a4d99750adc23839d711c27a097c9cdf3a0f1509d",
+   "calor": 6.7
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Buenas señales para los Lakers",
@@ -10,7 +40,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 7.5
+   "calor": 6.7
   },
   {
    "deporte": "futbol",
@@ -20,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:50:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/S4WK653BXZBXHCKPX352GMXFAQ.jpg?auth=5466652226e8d6aff8c1bbdd1cee0cd151c4937f8ec7ce400649a74c7b2806ad&smart=true&width=1920&height=1080",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -30,7 +60,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:49:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5RH6W6YPK5GSZL7GYPLRXYYFQE.png?auth=53e55326a4fd8cbf90ee2125ac7edbb8e9de28eb445c7b2fee77d50847dd9e07&smart=true&width=2752&height=1536",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -40,7 +70,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T04:48:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/3LK3AR4PA5BT3EZP7FGEK2IGVE.JPG?auth=df032616b7281075d83fc5c066452e1eade28980cfcd4a0b54b19bf521aed2d7&smart=true&width=1957&height=1101",
-   "calor": 6.2
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -50,7 +80,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 4.3
+   "calor": 3.5
   },
   {
    "deporte": "beisbol",
@@ -60,7 +90,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 4.2
+   "calor": 3.5
   },
   {
    "deporte": "futbol",
@@ -70,7 +100,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 16,
+   "calor": 15.2,
    "medios": 4
   },
   {
@@ -81,7 +111,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T00:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
-   "calor": 9.8,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -92,7 +122,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T23:07:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2W34CPNK3NCL7CJUVSHNCQC2ZY.png?auth=c51371495ab448cfd87d8c13e50dd723d38d0a7c610e8a18d4f9bb2ab1000d12&smart=true&width=706&height=397",
-   "calor": 3.3
+   "calor": 2.6
   },
   {
    "deporte": "baloncesto",
@@ -102,7 +132,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:57:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": 3.2
+   "calor": 2.5
   },
   {
    "deporte": "beisbol",
@@ -112,7 +142,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:44:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 9.1,
+   "calor": 8.4,
    "medios": 2
   },
   {
@@ -123,7 +153,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 14.8,
+   "calor": 14,
    "medios": 4
   },
   {
@@ -364,7 +394,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T02:55:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/02/12/karl-towns-encesta-21-puntos-knicks-derrotan-a-los-76ers-3e0d88bf-focus-min0.01-0.51-400-300.jpg",
-   "calor": 5.5,
+   "calor": -0.5,
    "medios": 2
   },
   {
@@ -375,19 +405,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:40:50.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35c01d9ce00.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "NBA: Yaxel Lendeborg brilla con 19 puntos en agónico triunfo",
-   "resumen": "El dominicano Yaxel Lendeborg aportó 19 puntos y siete rebotes para guiar a los Golden State Warriors a una emocionante victoria por 106-105 sobre los Houston Rockets la noche del miércoles, en un…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/nba-yaxel-lendeborg-brilla-con-19-puntos-en-agonico-triunfo/3762977",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-31T02:40:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/14/yaxel-lendeborg-mi-mama-me-mata-si-no-juego-con-rd-a1454b44-focus-0.04-0.27-400-300.jpg",
-   "calor": 11.5,
-   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -397,7 +416,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -408,7 +427,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T02:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom--estrellas-vienen-de-atras-para-vencer-a-los-tigres-18ec0f5c-focus-0.02-0.57-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
   },
   {
@@ -419,7 +438,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:20:58.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35bb485ad13.r_d.93-300-0.jpeg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -461,16 +480,6 @@ window.DATOS = {
    "fecha": "2026-12-30T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones-9b86e0c1-focus-min0.08-0.37-400-300.jpg",
    "calor": -2.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El UCAM Murcia se aferra a la Copa",
-   "resumen": "Dylan Ennis lideró el triunfo ante el Asisa Joventut con 24 puntos, una victoria que mantiene intactas sus opciones de estar en la Copa de Valencia.",
-   "enlace": "https://as.com/baloncesto/acb/el-ucam-murcia-se-aferra-a-la-copa-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-30T22:31:12.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": -4.5
   },
   {
    "deporte": "beisbol",

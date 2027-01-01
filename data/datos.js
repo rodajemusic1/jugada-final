@@ -1,17 +1,69 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T15:57:50.531Z",
+ "actualizado": "2027-01-01T16:56:23.404Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Conmoción en el fútbol: murió el delantero brasileño que sufrió un accidente en una práctica tras la final Intercontinental contra PSG",
+   "resumen": "Mamelodi Sundowns confirmó el fallecimiento de Arthur Sales, de 24 años, quien había sido hospitalizado luego de una cirugía de urgencia por una lesión en la cabeza sufrida durante un entrenamiento",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/conmocion-en-el-futbol-murio-el-delantero-brasileno-que-sufrio-un-accidente-en-una-practica-tras-la-final-intercontinental-contra-psg/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T16:54:52.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=3276&height=1843",
+   "calor": 11.5,
+   "medios": 2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-01T15:55:54.000Z",
+   "fecha": "2027-01-01T16:39:03.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.5,
+   "calor": 11.4,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gorosabel, Luis García, Guridi y Sevilla: un destino por escribir",
+   "resumen": "El lateral firmó su temporada más prolífica a las órdenes del técnico madrileño, que le calificó de “bendito”. En La Cartuja, como titular, levantó la Copa del Rey en la Real Sociedad.",
+   "enlace": "https://as.com/futbol/gorosabel-luis-garcia-guridi-y-sevilla-un-destino-por-escribir-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T16:14:23.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EEW76RJBJZTFM7Z2YZ4VIOOEDA.jpg?auth=b3d3ec86d1e0752183b9318d9977e14ec7474f22ce4054d501de35f67fc77add",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Un medio británico eligió a Enzo Fernández como el “villano del año” por su festejo en el Mundial 2026",
+   "resumen": "El portal The Sun colocó al volante del Manchester City como el gran antagonista por su celebración en la remontada de la selección argentina contra Inglaterra",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/un-medio-britanico-eligio-a-enzo-fernandez-como-el-villano-del-ano-por-su-festejo-en-el-mundial-2026/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T16:14:03.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/GH4KEG7DEZBSBEBQYYAIJWV3EA.JPG?auth=b324cb5db2bf56e89dec1dfddb241cd8b189dc88d4cee5e0b44b07c7b739724a&smart=true&width=3146&height=1770",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Donato: “Cristiano quería retirarse con 32-33 años y le dije que siguiera”",
+   "resumen": "Gurpegui y Donato analizan la decisión de colgar las botas y el duelo que viene después, mientras el psicólogo deportivo David Peris-Delcampo explica en AS cómo prepararse para una nueva vida.",
+   "enlace": "https://as.com/futbol/primera/donato-cristiano-queria-retirarse-con-32-33-anos-y-le-dije-que-siguiera-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T15:56:12.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2BMWJ7Q6TVFEJI6RWCKHDS2M3A.jpg?auth=86e1c693edfde66c315ae8b0b7d21d28ea09ee7609fbea2688ea078d88cb95f8",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Eder Sarabia: “Roberto quiere quedarse; es feliz y no tiene prisa”",
+   "resumen": "El entrenador del Espanyol habló en la previa del derbi de mañana, sábado, contra el Barça: “Queremos disfrutar de un día grande”.",
+   "enlace": "https://as.com/futbol/eder-sarabia-roberto-quiere-quedarse-es-feliz-y-no-tiene-prisa-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T15:35:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/FFDWVGTHE5CLXJDEEDN34LN764.jpeg?auth=fe26447849b8ac113f44108130c70c93191824d62899b1a3a7bd2c4c06ce2ff5",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -21,7 +73,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T14:48:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/UGEKGAIQ65E67D5WI4WUOSFUOU.png?auth=319a83f28f5968204a33530a96181f0717b916b6649f3e3849e3c1f7820bb8e0&smart=true&width=2752&height=1536",
-   "calor": 6.9
+   "calor": 6.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick ‘aburre’ aún más los derbis",
+   "resumen": "El técnico alemán ha saldado todos sus enfrentamientos contra el Espanyol con victoria, repitiendo además marcador en sus visitas a Cornellà (0-2).",
+   "enlace": "https://as.com/futbol/flick-aburre-aun-mas-los-derbis-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T14:14:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/THGWWN2IA5IURHJQNTIEWEEKDQ.jpg?auth=790bfaaa0f082a37115a6a41d37268f0ddb917a854957ba9aaa34ded718a7e0d",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -31,7 +93,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T14:07:39.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7DGLNUDGYNPK5KEXI4VIXQPIJY.jpg?auth=0e05ee632aa607f7d7c049dfb4038e167c2f9ae1dcd875d3350cb606d1f0ae19",
-   "calor": 10.6,
+   "calor": 10.1,
    "medios": 2
   },
   {
@@ -42,7 +104,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 6.5
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -51,8 +113,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f/",
    "fuente": "AS",
    "fecha": "2027-01-01T13:47:37.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PNDBPO64SJEGLLO57S4W2UO4EE.jpg?auth=0f389e6bb0e16ecbfb8b2610d38f440b7160d795414deae7a0330054bb46b1cf",
-   "calor": 6.4
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/K7AMGA3YTZFF5IZR57X3TEGLMU.jpg?auth=dc5732c3bf5ae4e03448ec1328fc952d7f131c22c6f192164e2387287a68aba2",
+   "calor": 5.9
   },
   {
    "deporte": "baloncesto",
@@ -62,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "futbol",
@@ -72,7 +134,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:24:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RD3J2HSQCRND3BDQEO5I732JSY.jpg?auth=c6dea5acb4958ad8eafc25bfb899109bd542b34e8e498731f70f39c04bb43a40",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -82,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:17:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -92,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:12:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KBC6EYHKRG3ZAX3F4GDRGWHPQ.jpg?auth=5417f1fc27bbbf4dc9233c18e0cf7212c108da0c244abde988dbb541fb8827e8",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -102,7 +164,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:10:08.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254666_130921_still.0000001.jpg",
-   "calor": 6.1
+   "calor": 5.6
   },
   {
    "deporte": "futbol",
@@ -112,28 +174,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T12:46:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4TUO3MAKINBILMEZ3LATVHTJYI.jpg?auth=85eb5b42e940a8551c205a7f2dc8b94c79ebc5d85dc1b30c8246726fa8d4c79c",
-   "calor": 5.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "España o Marruecos: llega el gran momento",
-   "resumen": "Con la llegada de 2027 se aceleran las decisiones respecto al Mundial 2030. En los próximos meses se sabrán el nuevo presidente de FIFA, las sedes definitivas del torneo y la de la final.",
-   "enlace": "https://as.com/futbol/internacional/espana-vs-marruecos-momento-clave-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T12:18:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/MWR46VG5SFADTALZUDMX7Y4IKU.png?auth=73319d5b42c2b4adca2cfeb057cc5ba37c5e2adfa09d3c7e22584651117c3385",
-   "calor": 9.7,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Matarazzo: “Quiero ser mejor entrenador y para ello necesito mejorar a diario”",
-   "resumen": "El entrenador de la Real Sociedad ha analizado el partido de este sábado ante Osasuna, y ha señalado lo que espera de este 2027 en clave txuri-urdin.",
-   "enlace": "https://as.com/futbol/primera/matarazzo-quiero-ser-mejor-entrenador-y-para-ello-necesito-mejorar-a-diario-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T12:15:32.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KVMYX4MALVISBBSAFTULW54BKE.jpg?auth=ee09e6eaf132f9bc6244da5f32914549feafcd3152becc5d0a7ed3d563788094",
-   "calor": 5.6
+   "calor": 5.4
   },
   {
    "deporte": "baloncesto",
@@ -143,48 +184,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 11.6,
+   "calor": 11.1,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El guiño de Dovbyk al Valencia: “Ciao 2026, Hola 2027″",
-   "resumen": "El delantero ucraniano despidió el año en italiano y le dio la bienvenida en español, en clara alusión al acuerdo para su llegada al club che.",
-   "enlace": "https://as.com/futbol/el-guino-de-dovbyk-al-valencia-ciao-2026-hola-2027-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T11:25:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/L24DY4IFOFCPXNS72QYFZHQL6U.jpg?auth=9cecdd618c52eeeadaa9a9d6fad26071102ecf8679573002e889e9f2d8c33a8f",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Movimiento sorpresa de Kroos en Alemania",
-   "resumen": "El exmadridista abandona la Icon League, el proyecto de fútbol sala que impulsó en 2024.",
-   "enlace": "https://as.com/futbol/movimiento-sorpresa-de-kroos-en-alemania-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T11:20:48.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/BL5DUZKLNJGRFIAXE64CZLSLKI.jpg?auth=08501405ead5becf2e80dc734cb232748cb978200fa296b44ce350b8416a09ae",
-   "calor": 5.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Al futbolista le cambia la vida desde hoy",
-   "resumen": "El nuevo reglamento de traspasos de FIFA nace con la intención de mirar más hacia los jugadores. Clave García Silvero y la sentencia Lass Diarra.",
-   "enlace": "https://as.com/futbol/internacional/al-futbolista-le-cambia-la-vida-desde-hoy-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T11:01:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2EFWXLWMQNGPLNN6PRKAVLGWCI.jpg?auth=90ab305696ce0e1eeac0e3fa771e48b9bc4aef3957c155e07c291583f15f7b77",
-   "calor": 5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "De Pelé a Puado: el negocio detrás de la fiebre documental",
-   "resumen": "El capitán del Espanyol presentó un documental sobre su recuperación, algo que ha pasado de ser una anomalía reservada a los mitos a convertirse en rutina en la industria del fútbol.",
-   "enlace": "https://as.com/futbol/primera/de-pele-a-puado-el-negocio-detras-de-la-fiebre-documental-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T10:38:43.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y3XXW3BDJVBPVEL364VUW4HNZM.png?auth=cfecf6e97f3244230bb94ebb328ce5b4c4ebfdc8c171d247f3da3bd23e04245e",
-   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -194,7 +195,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 4.8
+   "calor": 4.3
   },
   {
    "deporte": "baloncesto",
@@ -204,7 +205,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 4.3
+   "calor": 3.8
   },
   {
    "deporte": "baloncesto",
@@ -214,7 +215,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -224,7 +225,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 3.5
+   "calor": 3
   },
   {
    "deporte": "baloncesto",
@@ -234,7 +235,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "baloncesto",
@@ -443,8 +444,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T02:32:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom--estrellas-vienen-de-atras-para-vencer-a-los-tigres-18ec0f5c-focus-0.02-0.57-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",

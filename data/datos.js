@@ -1,17 +1,16 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T13:08:40.506Z",
+ "actualizado": "2027-01-01T14:06:20.882Z",
  "noticias": [
   {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
+   "deporte": "baloncesto",
+   "titulo": "Porzingis, dispuesto a renunciar a una fortuna",
+   "resumen": "El letón está dispuesto a perdonar casi 20 millones para rescindir su contrato con los Wizards. No juega desde que anunció su parón por problemas de salud.",
+   "enlace": "https://as.com/baloncesto/nba/porzingis-dispuesto-a-renunciar-a-una-fortuna-f202701-n/",
    "fuente": "AS",
-   "fecha": "2027-01-01T13:00:08.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.4,
-   "medios": 2
+   "fecha": "2027-01-01T13:58:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -19,9 +18,80 @@ window.DATOS = {
    "resumen": "Hacemos un repaso de cómo los futbolistas y los deportistas han celebrado el último día del año. En familia, con fuegos artificiales...",
    "enlace": "https://as.com/futbol/fotorrelato/asi-celebraron-los-deportistas-la-nochevieja-f202701-f/",
    "fuente": "AS",
-   "fecha": "2027-01-01T12:29:28.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7ARIHKNMDJEMNOUXISP2Z6HXZ4.png?auth=bdf7d58efb1f72b3ebbae0bf1ce712a91646df8ab62a24e50cabaab926f8d261",
+   "fecha": "2027-01-01T13:47:37.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ONNRWBFIUVHSBOFYH5WQASU7YM.jpg?auth=78e6969fd538edb592c7db952d6386b477515da00c91e8c9c98a1f67598ee314",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T13:46:43.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.3,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El Barça es una silla caliente",
+   "resumen": "El reguero de entrenadores en el Barça no se ha terminado. Sekulic, el último que falla en la gestión del banquillo. Galbiati será el siguiente en probarlo.",
+   "enlace": "https://as.com/baloncesto/acb/el-barca-es-una-silla-caliente-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T13:36:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
    "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick: “Eric está disponible y Lamine podrá jugar, no sé si de inicio”",
+   "resumen": "El técnico alemán pidió un inicio de año con el mismo nivel de exigencia con el que el equipo acabó 2026. Confirmó que Joan García estará ante el Espanyol.",
+   "enlace": "https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T13:24:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RD3J2HSQCRND3BDQEO5I732JSY.jpg?auth=c6dea5acb4958ad8eafc25bfb899109bd542b34e8e498731f70f39c04bb43a40",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Marcos Alonso: “Hala Celta y Arriba España”",
+   "resumen": "El central recibe el 2027 en Instagram con un lema vinculado al franquismo. Este domingo lucirá el brazalete de capitán con la bandera gallega en el derbi con el Deportivo.",
+   "enlace": "https://as.com/futbol/primera/marcos-alonso-hala-celta-y-arriba-espana-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T13:17:09.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UNBHHQ23SVNPFDR4O7ZBDFEJRU.jpg?auth=ed4e18b44ff21fd949ff0e8e2a88eea2938025d9a17cea23008bd2fc8a65dd7d",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El Bernabéu Infinito está cerca",
+   "resumen": "El proyecto de ofrecer partidos en el metaverso se agiliza tras la alianza con Apple. Se estima que será realidad antes de cinco años. Hacer las gafas accesibles es el gran reto.",
+   "enlace": "https://as.com/futbol/primera/el-bernabeu-infinito-esta-cerca-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T13:12:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/6KBC6EYHKRG3ZAX3F4GDRGWHPQ.jpg?auth=5417f1fc27bbbf4dc9233c18e0cf7212c108da0c244abde988dbb541fb8827e8",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El aviso de Casillas que podría tambalear LaLiga: otro Lamine Yamal...",
+   "resumen": "La leyenda blanca dejó esta confesión en su canal de Youtube y contó lo que le dijo Xavi de Lmine en 2023.",
+   "enlace": "https://as.com/futbol/videos/el-aviso-de-casillas-que-podria-tambalear-laliga-otro-lamine-yamal-f202701-v/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T13:10:08.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254666_130921_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gonçalo Ramos, fiasco de 73M€",
+   "resumen": "El fichaje récord del Milan lleva tres goles en la Serie A y acumula más polémicas que tantos. Se le acaba el tiempo. San Siro dicta sentencia.",
+   "enlace": "https://as.com/futbol/internacional/goncalo-ramos-fiasco-de-73m-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T12:46:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4TUO3MAKINBILMEZ3LATVHTJYI.jpg?auth=85eb5b42e940a8551c205a7f2dc8b94c79ebc5d85dc1b30c8246726fa8d4c79c",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -31,8 +101,18 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T12:18:52.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/MWR46VG5SFADTALZUDMX7Y4IKU.png?auth=73319d5b42c2b4adca2cfeb057cc5ba37c5e2adfa09d3c7e22584651117c3385",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Matarazzo: “Quiero ser mejor entrenador y para ello necesito mejorar a diario”",
+   "resumen": "El entrenador de la Real Sociedad ha analizado el partido de este sábado ante Osasuna, y ha señalado lo que espera de este 2027 en clave txuri-urdin.",
+   "enlace": "https://as.com/futbol/primera/matarazzo-quiero-ser-mejor-entrenador-y-para-ello-necesito-mejorar-a-diario-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T12:15:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/KVMYX4MALVISBBSAFTULW54BKE.jpg?auth=ee09e6eaf132f9bc6244da5f32914549feafcd3152becc5d0a7ed3d563788094",
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -42,7 +122,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 17,
+   "calor": 16.5,
    "medios": 3
   },
   {
@@ -53,7 +133,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T11:25:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/L24DY4IFOFCPXNS72QYFZHQL6U.jpg?auth=9cecdd618c52eeeadaa9a9d6fad26071102ecf8679573002e889e9f2d8c33a8f",
-   "calor": 6.6
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -63,17 +143,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T11:20:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/BL5DUZKLNJGRFIAXE64CZLSLKI.jpg?auth=08501405ead5becf2e80dc734cb232748cb978200fa296b44ce350b8416a09ae",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El propósito de Bellingham para 2027 que ha sorprendido a propios y extraños",
-   "resumen": "La estrella inglesa del Real Madrid fue preguntado por las redes sociales del club y dejó esta sorprendente respuesta.",
-   "enlace": "https://as.com/futbol/videos/el-proposito-de-bellingham-para-2027-que-ha-sorprendido-a-propios-y-extranos-f202701-v/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T11:02:22.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254657_105952_still.0000001.jpg",
-   "calor": 6.4
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -83,7 +153,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T11:01:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2EFWXLWMQNGPLNN6PRKAVLGWCI.jpg?auth=90ab305696ce0e1eeac0e3fa771e48b9bc4aef3957c155e07c291583f15f7b77",
-   "calor": 6.4
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -93,17 +163,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:38:43.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/Y3XXW3BDJVBPVEL364VUW4HNZM.png?auth=cfecf6e97f3244230bb94ebb328ce5b4c4ebfdc8c171d247f3da3bd23e04245e",
-   "calor": 6.3
+   "calor": 5.8
   },
   {
    "deporte": "baloncesto",
-   "titulo": "Galbiati será el nuevo entrenador del Barça",
-   "resumen": "El devenir del equipo azulgrana provoca el adiós de Sekulic. Fuentes de AS confirman al italiano como su sustituto.",
+   "titulo": "Galbiati, nuevo entrenador del Barça",
+   "resumen": "El devenir del equipo azulgrana provoca el adiós de Sekulic. El italiano ya es su sustituto de manera oficial.",
    "enlace": "https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/",
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "futbol",
@@ -113,7 +183,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:02:37.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ULWEFTNLSNLBFJK7VEONGLV4V4.jpg?auth=021e03be9fa468cafdc56c3c95f593350b565f39e4da7beec96385db8d1062f1",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "baloncesto",
@@ -123,7 +193,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -133,47 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:21:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/42OEX2XQOBIPTDA2MXQJ6KHCUQ.jpg?auth=b223d9d28fa65dfc17701c9810a192485f477f9576ddacba74821588e3377bc6",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La paradoja del mercado ante la Champions: ser rápido puede penalizar",
-   "resumen": "Si el Atlético se mueve veloz en salidas y entradas (y probablemente en ese orden), no podrá contar con los fichajes para los decisivos partidos contra el Bodo y el Fenerbahçe.",
-   "enlace": "https://as.com/futbol/primera/la-paradoja-del-mercado-ante-la-champions-ser-rapido-puede-penalizar-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:59:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D27HF7WJRJGCDOKRQLUW4OS3A4.jpg?auth=1d3de59c28a9201ec7f517bd02ca16e6e8a617b7c483e33d633341cbf7f67d86",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Ferran zanja el debate",
-   "resumen": "El delantero cerró un 2026 histórico en lo personal y que le elevaron a una nueva dimensión. El de Foios busca afianzarse como titular en el PSG.",
-   "enlace": "https://as.com/futbol/internacional/ferran-zanja-el-debate-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:56:58.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250374_175440_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Así convencieron a Mourinho del fichaje de JJ Gabriel",
-   "resumen": "El Real Madrid consideró que estaba ante una oportunidad que no podía “dejar pasar”. Al técnico se le avisó de que era un jugador “diferente”. Mou quiere verle trabajar.",
-   "enlace": "https://as.com/futbol/primera/asi-convencieron-a-mourinho-del-fichaje-de-jj-gabriel-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:54:50.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261231/1254586_172532_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Oficial: Adrián Marín ficha por el Girona",
-   "resumen": "El lateral izquierdo de 29 años es el primer fichaje del club rojiblanco en este mercado de invierno. Llega libre tras finalizar su contrato con el Orlando City de la MLS. Firma hasta final de…",
-   "enlace": "https://as.com/futbol/segunda/oficial-adrian-marin-ficha-por-el-girona-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:45:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OSV7EETWOFFGDMIQ6GV5GU2BVQ.jpg?auth=63988597b775265f183df8ef3fec295a97fcdd20805cdf56746f5f052d7e16ec",
-   "calor": 5.3
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -183,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "baloncesto",
@@ -193,17 +223,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:00:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 4.9
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Montjuïc, en el horizonte",
-   "resumen": "El Barcelona no descarta, y teme, que la próxima temporada tenga que jugarla entera en el estadio Olímpico, Lluís Companys.",
-   "enlace": "https://as.com/futbol/primera/montjuic-en-el-horizonte-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T07:26:09.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/5VA374VB65GUZMX4BLHSFYKXOE.jpg?auth=dd8324db71e81d61e94838eef392a8c4702e3bffb23dc2ba3eabb45e0004dab9",
-   "calor": 4.6
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T07:23:13.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "baloncesto",
@@ -365,27 +385,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Abasaro: Pueblo Arriba consuma el milagro y se corona campeón",
-   "resumen": "Hay noches en las que el baloncesto deja de ser un juego para convertirse en liturgia, y el séptimo capítulo de la Gran Final del XXV Torneo de Baloncesto Superior de Santiago Rodríguez tuvo la firma…",
-   "enlace": "https://www.diariolibre.com/deportes/baloncesto/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon/3762983",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-31T09:19:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/31/abasaro-pueblo-arriba-consuma-el-milagro-y-se-corona-campeon-196e32fa-focus-0.08-0.33-400-300.jpg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El entorno de LeBron, sobre el final en los Lakers: “No volvía ni por todo el dinero”",
-   "resumen": "LeBron James, abucheado en su regreso a la cancha de los Lakers, habla sobre el desapego que sintió tras ocho años allí y las razones para irse a los Sixers.",
-   "enlace": "https://as.com/baloncesto/nba/el-entorno-de-lebron-sobre-el-final-en-los-lakers-no-volvia-ni-por-todo-el-dinero-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T08:29:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VRR772HJRVNWPCAOS4QJABGGEA.jpg?auth=88c237b6a6fde304926da794ed2044fe27456e5908f76fce7834f69780817370",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Estrellas, con un racimo de 4 carreras en el noveno, vencen al Licey",
    "resumen": "Las Estrellas Orientales fabricaron un dramático rally de cuatro carreras en la novena entrada para vencer 6-5 a los Tigres del Licey en el",
@@ -467,8 +466,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": 1.5,
-   "medios": 2
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",

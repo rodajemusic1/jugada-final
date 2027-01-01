@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T20:51:53.334Z",
+ "actualizado": "2027-01-01T21:47:39.987Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Murió a los 77 años Ramón “Chango” Peña, ex futbolista de Boca Juniors que ganó tres títulos en el club",
+   "resumen": "Falleció este 31 de diciembre por la noche. También jugó en San Lorenzo, Estudiantes de La Plata y el fútbol francés",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/murio-a-los-77-anos-ramon-chango-pena-ex-futbolista-de-boca-juniors-que-gano-tres-titulos-en-el-club/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T21:10:16.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/TCRLAL7ISNANXJE67RQOGD27MU.jpeg?auth=1e3aafbba422fa626b85071b8ea92b6a3dd94c3f8d38b280a274458587bc5319&smart=true&width=1320&height=742",
+   "calor": 7.2
+  },
   {
    "deporte": "futbol",
    "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
@@ -10,7 +20,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:46:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 11.5,
+   "calor": 11,
    "medios": 2
   },
   {
@@ -21,18 +31,39 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T20:44:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
-   "calor": 11.4,
+   "calor": 11,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "La aplaudida reacción de Cristiano tras ser sustituido con su equipo perdiendo",
+   "titulo": "Un enero de locura",
+   "resumen": "El 2027 arrancará con un carrusel de derbis. Solo dos días estarán libres de fútbol. Un mes clave para la pelea por LaLiga, la Copa y la Champions.",
+   "enlace": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T20:42:36.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El gesto de Cristiano al ser sustituido con su equipo perdiendo que aplauden las redes",
    "resumen": "Cristiano Ronaldo fue sustituido cuando su equipo iba perdiendo contra el Al Hilal y su reacción ha sido muy aplaudida en redes.",
    "enlace": "https://as.com/futbol/videos/la-aplaudida-reaccion-de-cristiano-tras-ser-sustituido-con-su-equipo-perdiendo-f202701-v/",
    "fuente": "AS",
    "fecha": "2027-01-01T20:21:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
-   "calor": 7.2
+   "calor": 6.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "En 2027, Julián vuelve a la convocatoria del Atlético",
+   "resumen": "El argentino ha sido baja en los últimos tres partidos de los rojiblancos por un traumatismo en el pie.",
+   "enlace": "https://as.com/futbol/en-2027-julian-vuelve-a-la-convocatoria-del-atletico-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-01T20:10:03.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2UMG3CKF5PILDZLVUSCGTLEWQ.jpg?auth=fdb3d99ed691ff33f86cfa14fccfbb1c9c57cc5577369866dd5e9bcda6d4b897",
+   "calor": 10.7,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -42,7 +73,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T19:59:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -53,7 +84,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 10.9,
+   "calor": 10.5,
    "medios": 2
   },
   {
@@ -64,7 +95,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:31:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254716_185250_still.0000001.jpg",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -73,8 +104,8 @@ window.DATOS = {
    "enlace": "https://as.com/futbol/primera/el-espanyol-activa-el-derbi-con-los-valores-del-barca-la-mano-de-messi-y-negreira-f202701-n/",
    "fuente": "AS",
    "fecha": "2027-01-01T19:07:38.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7FTAWDAJNNBVXFT27DWHWFQIUU.jpg?auth=81fb1278ce010dc1c55c3cb6b9c38cf672ce030a4f06c91c8e470120e941f140",
-   "calor": 6.6
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254727_204752_still.0000001.jpg",
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -84,7 +115,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:07:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VZQSRWYO5HQ7HIAOQ5YXE7WI4.jpg?auth=61887b7c75b8772004e44c1800edcef4b2bf32266a9254f200a56b4a21ba7938",
-   "calor": 8.6
+   "calor": 8.2
   },
   {
    "deporte": "futbol",
@@ -94,7 +125,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:42:00.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/VSP3FXRAQFGCTIYHXSZBLUIZ4I.jpg?auth=8962272f74fc2bff30ffdff924cfd45f47e66edaccf0bbaf4c9a2bd45a96f377&smart=true&width=2528&height=1422",
-   "calor": 5.9
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -104,7 +135,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T17:34:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VPC7BB3ALVPYRIZWXJPX6RITHU.jpg?auth=fb58e712e894a55407663e7bffbf877dc35274b6f4e9f4d63f1c737683cc305b",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -114,7 +145,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T17:17:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254713_183656_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -124,7 +155,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T17:11:45.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254706_180127_still.0000001.jpg",
-   "calor": 5.7
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -134,27 +165,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T17:10:37.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RSMF3J6VINADBHFTDZVGKBN3UI.jpg?auth=267d6c53b507063082f09394733e645e99d2a738938718c466436c3694bb2f12&smart=true&width=640&height=360",
-   "calor": 5.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "2027 empieza bien: Baena ya trabaja sobre el césped",
-   "resumen": "El campeón del mundo se lesionó el día 9 en el partido de Champions frente al PSV. Se ejercitó junto a uno de los recuperadores del Atlético y podría volver la próxima semana. Sorloth y Lookman…",
-   "enlace": "https://as.com/futbol/2027-empieza-bien-baena-ya-trabaja-sobre-el-cesped-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T17:04:04.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JLYGOGFBSRHS3OUG52LTBYU2TI.jpg?auth=38afaab6e3913ad8eba1c1860b31a9e8905543ab199c1515af21b137e20f1079",
-   "calor": 5.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Otra tragedia en Brasil: muere Arthur a los 24 años",
-   "resumen": "El delantero, que militaba en Mamelodi Sundowns sudafricano, falleció este viernes a los 12 días de sufrir un golpe en la cabeza en un entrenamiento.",
-   "enlace": "https://as.com/futbol/internacional/otra-tragedia-en-brasil-muere-arthur-a-los-24-anos-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T16:58:31.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QX53U5WS6JHOBAX3A7VXS4TISQ.png?auth=daada9d00ea233568ce8bf360ae15cc8b6459b378ae6aa904b9e027e27cd1e1e",
-   "calor": 5.6
+   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -164,18 +175,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 11.6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Conmoción en el fútbol: murió el delantero brasileño que sufrió un accidente en una práctica tras la final Intercontinental contra PSG",
-   "resumen": "Mamelodi Sundowns confirmó el fallecimiento de Arthur Sales, de 24 años, quien había sido hospitalizado luego de una cirugía de urgencia por una lesión en la cabeza sufrida durante un entrenamiento",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/conmocion-en-el-futbol-murio-el-delantero-brasileno-que-sufrio-un-accidente-en-una-practica-tras-la-final-intercontinental-contra-psg/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T16:57:08.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=3276&height=1843",
-   "calor": 9.5,
+   "calor": 11.1,
    "medios": 2
   },
   {
@@ -186,7 +186,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 4.1
+   "calor": 3.6
   },
   {
    "deporte": "baloncesto",
@@ -196,7 +196,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 3.9
+   "calor": 3.4
   },
   {
    "deporte": "baloncesto",
@@ -206,7 +206,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 9.1,
+   "calor": 8.7,
    "medios": 2
   },
   {
@@ -217,7 +217,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T11:45:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa-abc1e2f1-focus-0.46-min0.05-400-300.jpg",
-   "calor": 14.9,
+   "calor": 14.5,
    "medios": 4
   },
   {
@@ -228,7 +228,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T10:32:11.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 2.3
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -238,7 +238,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T09:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 1.9
+   "calor": 1.5
   },
   {
    "deporte": "baloncesto",
@@ -352,7 +352,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T15:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -362,7 +362,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.5
+   "calor": -2.5
   },
   {
    "deporte": "baloncesto",
@@ -509,16 +509,6 @@ window.DATOS = {
    "fecha": "2026-12-30T23:59:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones-9b86e0c1-focus-min0.08-0.37-400-300.jpg",
    "calor": -2.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "El rotundo cambio físico del Monstruo Naoya Inoue para subir de categoría por quinta vez en su carrera y hacer historia en el boxeo: “Fortaleceré mi cuerpo”",
-   "resumen": "El púgil japonés se enfrenta a un nuevo desafío al buscar un nuevo título en la división pluma. Enfrentará a Bruce Carrington el próximo 9 de marzo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/30/el-rotundo-cambio-fisico-del-monstruo-naoya-inoue-para-subir-de-categoria-por-quinta-vez-en-su-carrera-y-hacer-historia-en-el-boxeo-fortalecere-mi-cuerpo/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-30T13:35:27.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YO5U7ISS2FA7DHCZXWRCU3S5NE.jpg?auth=69dc1f3ceec8d2662ee780e63edc877138871e7cc94ff7854daf53c15124ff34&smart=true&width=1920&height=1080",
-   "calor": -4.5
   },
   {
    "deporte": "boxeo",

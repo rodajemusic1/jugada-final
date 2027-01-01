@@ -1,7 +1,37 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T04:06:50.124Z",
+ "actualizado": "2027-01-01T05:12:03.277Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Los 33 pases confirmados para la Liga Profesional 2027: el club que ya contrató a nueve futbolistas",
+   "resumen": "El mercado de pases de la Primera División del fútbol argentino comenzó el año con 12 nuevos entrenadores y 11 clubes que ya confirmaron fichajes para el Torneo Apertura que iniciará a fin de mes",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/los-33-pases-confirmados-para-la-liga-profesional-2027-el-club-que-ya-contrato-a-nueve-futbolistas/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T04:50:41.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/S4WK653BXZBXHCKPX352GMXFAQ.jpg?auth=5466652226e8d6aff8c1bbdd1cee0cd151c4937f8ec7ce400649a74c7b2806ad&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027",
+   "resumen": "La agenda tendrá a varios argentinos como protagonistas. Además de las Copas del Mundo en distintas disciplinas, se correrá el Rally Dakar, la Máxima, con Colapinto, y los Grand Slams",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/mundiales-de-futbol-femenino-rugby-handball-basquet-y-voley-la-formula-1-futbol-y-tenis-asi-sera-el-calendario-deportivo-del-2027/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T04:49:41.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/5RH6W6YPK5GSZL7GYPLRXYYFQE.png?auth=53e55326a4fd8cbf90ee2125ac7edbb8e9de28eb445c7b2fee77d50847dd9e07&smart=true&width=2752&height=1536",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lionel Messi ganó su último Mundial: del amor que recibió de todo el planeta al sostén de la Selección en el momento más difícil de su vida",
+   "resumen": "En el 2026, decidió ponerle fin a su increíble camino con la Albiceleste. El astro rosarino fue el jugador que deslumbró a propios y extraños en la Copa del Mundo que se jugó en Norteamérica, mientras…",
+   "enlace": "https://www.infobae.com/deportes/2027/01/01/lionel-messi-gano-su-ultimo-mundial-del-amor-que-recibio-de-todo-el-planeta-al-sosten-de-la-seleccion-en-el-momento-mas-dificil-de-su-vida/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-01T04:48:30.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/3LK3AR4PA5BT3EZP7FGEK2IGVE.JPG?auth=df032616b7281075d83fc5c066452e1eade28980cfcd4a0b54b19bf521aed2d7&smart=true&width=1957&height=1101",
+   "calor": 7.3
+  },
   {
    "deporte": "baloncesto",
    "titulo": "El cambio de Anthony Davis de Wizards a Warriors es aprobado por la NBA",
@@ -10,7 +40,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "beisbol",
@@ -20,7 +50,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 5.9
+   "calor": 5.4
   },
   {
    "deporte": "futbol",
@@ -30,8 +60,19 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T00:29:40.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 17.7,
+   "calor": 17.1,
    "medios": 4
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Un Licey urgido de victorias marca el regreso del round robin",
+   "resumen": "La acción en la pelota invernal dominicana regresa el sábado 2 de enero con las Estrellas Orientales y las Águilas Cibaeñas empatadas en primer lugar del round robin semifinal con récord de 3-1 y unos…",
+   "enlace": "https://www.diariolibre.com/deportes/beisbol/2027/01/01/un-licey-urgido-de-victorias-marca-el-regreso-del-round-robin/3763307",
+   "fuente": "Diario Libre",
+   "fecha": "2027-01-01T00:00:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
+   "calor": 10.9,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -41,7 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T23:07:32.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/2W34CPNK3NCL7CJUVSHNCQC2ZY.png?auth=c51371495ab448cfd87d8c13e50dd723d38d0a7c610e8a18d4f9bb2ab1000d12&smart=true&width=706&height=397",
-   "calor": 5
+   "calor": 4.5
   },
   {
    "deporte": "baloncesto",
@@ -51,7 +92,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:57:17.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": 4.9
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -61,7 +102,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T22:44:24.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 10.8,
+   "calor": 10.3,
    "medios": 2
   },
   {
@@ -72,7 +113,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T21:58:12.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 16.4,
+   "calor": 15.9,
    "medios": 4
   },
   {
@@ -83,7 +124,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T19:32:10.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZO3BSX6ASZCGXCXDB64OZTAPFA.jpg?auth=2882d84bbfca0dfe349b19e52c174911b1a41ca358ded741da1cc8c286e8d88a",
-   "calor": 3.2
+   "calor": 2.7
   },
   {
    "deporte": "futbol",
@@ -93,7 +134,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T19:07:08.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KWFKTV6PJJE6DFTCVRO3HMHRII.jpg?auth=e7029e2158013f27c543d797c9d5a995a80e9a4202e0c69badb2fc4d9c49f8ee&smart=true&width=1080&height=608",
-   "calor": 3
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -103,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:51:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XJKOES5RENG7ZN52SJR2UUHFQ4.jpg?auth=f893611880b479130d3f2b11eb33905dcb96fb0eabdd3edc0fc5d6fe00d4f03d",
-   "calor": 2.9
+   "calor": 2.3
   },
   {
    "deporte": "futbol",
@@ -113,7 +154,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T18:50:06.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CYHHNW3DDNNBLCHSHTVGIJ4BXY.jpg?auth=eb7bc0eb143abffcb51e9a388fb8fb4a8c376b38d685e065b0c81a7132197cc8",
-   "calor": 2.9
+   "calor": 2.3
   },
   {
    "deporte": "futbol",
@@ -123,7 +164,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:22:47.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/33ZRIDINBVB6DMXCND666VLJDE.jpg?auth=ca8fbb16e551633c6ecd0f190d4790e2ff26a990ef8ccc821a1c990d43ebb7df&smart=true&width=1920&height=1080",
-   "calor": 6.6,
+   "calor": 6.1,
    "medios": 2
   },
   {
@@ -134,7 +175,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T18:04:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/BKSY3QXP4VA2TIP6X6JAIMVVWE.png?auth=0ae7e7aa7c35b442408781dfa481d03a1f5f9bee01371a8c45efce748874a637&smart=true&width=1920&height=1080",
-   "calor": 2.5
+   "calor": 1.9
   },
   {
    "deporte": "futbol",
@@ -144,7 +185,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:35:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOWPKENLGZJVPHWE43FT3VMLGY.jpg?auth=31b0e93e4c58935988ac6937fc3910e95c5b1ae55ddf34edd822dbe551489d1e",
-   "calor": 2.2
+   "calor": 1.7
   },
   {
    "deporte": "futbol",
@@ -154,7 +195,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2026-12-31T17:27:46.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/KUTWORTEPVD3FP6N2TJ7AYVVBY.JPG?auth=10ecd783ee475242004874e69287812500b79fc0bb183db9dfe02526eb419af9&smart=true&width=2624&height=1404",
-   "calor": 2.2
+   "calor": 1.6
   },
   {
    "deporte": "futbol",
@@ -164,39 +205,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T17:26:24.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XVQO7PLXWZDWBI6EGKO7FAYNFQ.png?auth=5b932d881c3d14f072c48e6337a541ae5b41fe15175b2b5e0782c7faf83e2d51",
-   "calor": 14.2,
+   "calor": 13.6,
    "medios": 4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El desaforado grito del Kun Agüero tras el golazo de Messi en el triunfo de Argentina ante Jordania en el Mundial",
-   "resumen": "El ex delantero celebró la obra de arte de su amigo que decoró el resultado en el tercer partido del Grupo J",
-   "enlace": "https://www.infobae.com/deportes/2026/06/28/la-reaccion-del-kun-aguero-tras-el-golazo-de-messi-en-el-triunfo-de-argentina-ante-jordania-en-el-mundial/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T17:24:27.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/S2NM37A6L5BEDKC5QOS7JHF3GE.jpg?auth=b0f455e42b16f31c4cbdad5e93dd9a65eec281c4c7c8ef0a2cc68a5782cb603c&smart=true&width=2752&height=1536",
-   "calor": 2.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La fulminante frase de Mbappé a sus críticos tras la victoria de Francia en el Mundial: qué dijo sobre su récord",
-   "resumen": "El delantero del Real Madrid marcó dos tantos ante Senegal y se convirtió en el goleador histórico de Les Bleus",
-   "enlace": "https://www.infobae.com/deportes/2026/06/17/la-fulminante-frase-de-mbappe-a-sus-criticos-tras-la-victoria-de-francia-en-el-mundial-que-dijo-sobre-su-record/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T17:23:00.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/TKUJKSXT25EL3ALOIXNIEAGU6Q.JPG?auth=c753b81dabadbf4538e12096eb15806199f2bc7591cfb59181f8282b84ba5efd&smart=true&width=2073&height=1166",
-   "calor": 6.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Giráldez recupera piezas para el derbi",
-   "resumen": "Álvaro Núñez recibe el alta y Cáceres se entrena con el grupo, pero Aspas sigue ejercitándose al margen. El parte médico no informa sobre la evolución de Borja Iglesias.",
-   "enlace": "https://as.com/futbol/primera/giraldez-recupera-piezas-para-el-derbi-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T17:21:35.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZEDBOCXU5BG5PL7PKOMXYMMVM4.jpeg?auth=f40a1207a4590cdddffac4fe4171f7ea50bb7a8f4c2c7b6157ae229bac117dca",
-   "calor": 2.1
   },
   {
    "deporte": "beisbol",
@@ -378,7 +388,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T02:36:12.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b358000663ca.jpeg",
-   "calor": 3.5
+   "calor": 7.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -450,7 +461,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:31:12.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LMUDZOXVQJJ3PPSBWYNCKQD7UI.jpg?auth=f208bad0bc2b8dd29192ee4c0e91a3175aacdf699036829c3c381fe59d8ed565",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "baloncesto",
@@ -460,7 +471,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-30T22:30:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UMLNCAMVKBFJLHAKWVNCYJQTMI.jpg?auth=846d842d066fa7135415d862c5010d162d36be43eb6fa72241e4016a7a4c94dc",
-   "calor": 1.5
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -472,16 +483,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b35510928c17.r_d.519-306-0.jpeg",
    "calor": 1.5,
    "medios": 2
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Luciano, Noelvi y El Marciano: sacándole el jugo a la Lidom",
-   "resumen": "Siempre se ha dicho que nuestra liga ha sido una plataforma de proyección o relanzamiento para muchos, algo que se ha visto esta campaña co",
-   "enlace": "https://listindiario.com/el-deporte/beisbol/20261230/luciano-noelvi-marciano-sacandole-jugo-lidom_935557.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-30T18:28:48.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -535,6 +536,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910234",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-01T02:00Z",
+   "titulo": "Devin Booker anota 37 y los Suns vencen a los Knicks",
+   "entradilla": "Los Suns derrotaron 121-102 a los Knicks el jueves 31 de diciembre en el Mortgage Matchup Center.",
+   "parrafos": [
+    "Por los Suns, Devin Booker fue el máximo anotador con 37 puntos y Oso Ighodaro capturó 8 rebotes.",
+    "El segundo cuarto marcó la diferencia: los Suns lo ganaron 38-27.",
+    "En los Knicks, Karl-Anthony Towns fue el máximo anotador con 24 puntos y 20 rebotes y Jalen Brunson repartió 6 asistencias.",
+    "Los Suns quedan con récord de 18-16; los Knicks, con 17-17."
+   ],
+   "marcador": {
+    "visita": "Knicks",
+    "vc": 102,
+    "local": "Suns",
+    "lc": 121
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Knicks",
+      25,
+      27,
+      29,
+      21,
+      102
+     ],
+     [
+      "Suns",
+      33,
+      38,
+      23,
+      27,
+      121
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910232",
    "tipo": "cronica",
@@ -3897,10 +3948,10 @@ window.DATOS = {
    "fecha": "2027-01-01T02:00Z",
    "local": "Suns",
    "visita": "Knicks",
-   "lc": 96,
-   "vc": 81,
-   "vivo": true,
-   "estado": "11:26 - 4th"
+   "lc": 121,
+   "vc": 102,
+   "estado": "Final",
+   "cid": "c-nba-401910234"
   },
   {
    "deporte": "baloncesto",
@@ -4407,9 +4458,9 @@ window.DATOS = {
       [
        "New York Knicks",
        17,
-       16,
-       ".515",
-       "8"
+       17,
+       ".500",
+       "8.5"
       ],
       [
        "Cleveland Cavaliers",
@@ -4537,10 +4588,10 @@ window.DATOS = {
       ],
       [
        "Phoenix Suns",
-       17,
+       18,
        16,
-       ".515",
-       "11.5"
+       ".529",
+       "11"
       ],
       [
        "Golden State Warriors",

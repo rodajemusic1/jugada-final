@@ -1,26 +1,57 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-02T10:47:34.268Z",
+ "actualizado": "2027-01-02T11:44:16.548Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "Sigue en directo la retransmisión del encuentro entre Espanyol y Barcelona.",
-   "enlace": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T10:45:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/52QRWLPYUBONPNM2D6F3QDYXFM.jpg?auth=378741e51684e88a2c70cd3566605f293ecc457610f0648f23f99ebc2662c161",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "Rayo Vallecano - Atlético de Madrid, en directo: LaLiga EA Sports, hoy en vivo",
    "resumen": "Sigue en directo la retransmisión del encuentro entre Rayo Vallecano y Atlético de Madrid.",
    "enlace": "https://as.com/futbol/primera/rayo-vallecano-atletico-de-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-02T10:40:00.000Z",
+   "fecha": "2027-01-02T11:40:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WOV2D4I6KJJ6FB3MEKUL4EZ4QY.jpg?auth=aef6afd15f7221c5e7fe9cbcceb3a0833d237c31adfd2cee465e253359a9d0f2",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "Sigue en directo la retransmisión del encuentro entre Espanyol y Barcelona.",
+   "enlace": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:40:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/52QRWLPYUBONPNM2D6F3QDYXFM.jpg?auth=378741e51684e88a2c70cd3566605f293ecc457610f0648f23f99ebc2662c161",
+   "calor": 7.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brighton - Manchester United, en directo: Premier League, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/brighton-manchester-united-en-directo-premier-league-hoy-en-vivo-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:39:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YNNMN6D4RNMUVMTEFF2CSP7OEI.jpg?auth=0c6ff528229e52700204d66b6325577d1d502bcc55d8240eb7bf44d0fd323e0d",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Sorpresón en la Premier: ¡Benítez, al Ipswich!",
+   "resumen": "Los ‘tractor boys’ anuncian la contratación del técnico español, de 66 años, como sustituto de Gary O’Neil hasta 2029. Son colistas con 13 puntos. Se estrenará la próxima semana.",
+   "enlace": "https://as.com/futbol/internacional/sorpreson-en-la-premier-benitez-al-ipswich-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:36:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EPKWLWQABNASLE6SCCMDQUDBBU.jpg?auth=647d89a4d40447272f7776d899588c9a604e7c72dd8081b835ea6a9581b5b727",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Joan García: el fuego aún no ha apagado en Cornellà",
+   "resumen": "Morbo por la segunda visita del portero de Sallent un año después de cuajar un partidazo.",
+   "enlace": "https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:22:51.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOAPSWSFMFI7HJDETRR5MIO4L4.jpg?auth=711a998d28240915b62e3133ac6cfb3d73899aaff667fa89bb89494be8f6d6b3",
+   "calor": 7.3
   },
   {
    "deporte": "futbol",
@@ -28,9 +59,39 @@ window.DATOS = {
    "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 2 de enero de 2027: bajas, altas...",
    "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d-2/",
    "fuente": "AS",
-   "fecha": "2027-01-02T10:39:39.000Z",
+   "fecha": "2027-01-02T11:22:47.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.4
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El spot del Madrid por el 125 aniversario que va a derramar la lágrima de muchos madridistas",
+   "resumen": "Un abuelo y su hija protagonizan este clip de apenas 20 segundos muy emotivos. Se abre el tiempo de descuento en el Santiago Bernabéu y el Real Madrid no gana...",
+   "enlace": "https://as.com/futbol/videos/el-spot-del-madrid-por-el-125-aniversario-que-va-a-derramar-la-lagrima-de-muchos-madridistas-f202701-v/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:15:05.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270102/1254800_111225_still.0000001.jpg",
+   "calor": 9.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "¿Quién es Johnny Davis? Hijo de una leyenda de la ACB y 10 del draft",
+   "resumen": "A falta de hacerse oficial, el Real Madrid incorporará a su plantilla al escolta estadounidense, cuyo padre fue el primer MVP de la Copa del Rey.",
+   "enlace": "https://as.com/baloncesto/acb/quien-es-johnny-davis-hijo-de-una-leyenda-de-la-acb-y-10-del-draft-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:06:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UI7KUJBSFBFBXGMEDE4ZHVKNAU.jpg?auth=59def24a4faa7433839bbc785ac62f44513f90ba07ad49b8109cbdca9380acf3",
+   "calor": 7.2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "“Porzingis nos dejó completamente tirados”",
+   "resumen": "Mike Dunleavy, mánager general de Golde State Warriors, atacó al letón pocos días de su traspaso a Washington Wizards en la operación por Anthony Davis.",
+   "enlace": "https://as.com/baloncesto/porzingis-nos-dejo-completamente-tirados-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T10:48:14.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVY3BIGSUBNZ7LJVKWRNUT4O5E.jpg?auth=da261a176b1dd6173b5dfb3be60ed89b0fa42eb94ad62491316ec92bbce5a4e5",
+   "calor": 7
   },
   {
    "deporte": "futbol",
@@ -40,7 +101,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-02T10:35:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YWG5YVSPGNEULNZMXVIBPC56FY.jpg?auth=d4632f554ed16364661cc66dadd04545049e1114940d7683646a3c621aac09a9&smart=true&width=1920&height=1080",
-   "calor": 7.4
+   "calor": 6.9
   },
   {
    "deporte": "futbol",
@@ -50,7 +111,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:35:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HG4KCX6P2RDVTE3B4GN4LYI23I.jpg?auth=5962bef55aab0fc13c9804223be3440493963e2d2ae659e645d8cf123bacaab9",
-   "calor": 11.4,
+   "calor": 10.9,
    "medios": 2
   },
   {
@@ -61,7 +122,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:25:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/3VK2B67SGJBG7OF37W5ZRQM4MY.jpg?auth=4408120b4153828ac23559ec9739bd838285df456a958dee91de4de099d1d517",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -71,7 +132,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:22:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EGR5K5BFYJP5DGJG6A5YZ3NAUE.jpg?auth=5e8bddf3f22ce2ea9edee7075192e6e084d50073fd0c64224f38c6abf09c028a",
-   "calor": 7.3
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -81,17 +142,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:18:02.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/4CK7KCB7HVASTDQAYKANQMLQWI.JPG?auth=a6949aebbab2e8f957819ad3b6942d2c028811a61f5d479b973d094dc366ee1a",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "La gran ‘deuda’ del Espanyol en el derbi catalán",
-   "resumen": "Ya han pasado 18 años desde la última gran victoria de los pericos ante el club culé. 20 desde la última como local. La temporada pasada estuvieron cerca pero les faltó colmillo en los metros finales…",
-   "enlace": "https://as.com/futbol/videos/la-gran-deuda-del-espanyol-en-el-derbi-catalan-f202701-v/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T09:57:00.000Z",
-   "imagen": "https://www.youtube.com/watch?v=e-C69U8M48E",
-   "calor": 7.1
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -101,7 +152,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T09:55:29.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/OTGQMKOECRMURF3T6B66X2SZQM.jpg?auth=29b12d2b15885cc05bf57cf46e0ddf65eb24e363cd72cff1309c8520fce96fc4",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -111,7 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T09:54:53.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/US6DJDQOXZAK3C7SLZ5HFTPFQI.jpg?auth=c6a60d496184964bb604995a9a4b8ac3cb897833f2c41bb0c76e89f9993a4ca0",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -121,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T09:43:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/H5WIZID3W5PTZAY7J5JMQJACQY.jpg?auth=a9e2bb7c4ae34c1ee146a7f102b037cfef640a60a4eac3ead03eb59d5a81052d",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -131,47 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T09:13:56.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JYNRWCN2WBOMZDONXNLM2TGW34.jpg?auth=7d23d99b1f194e6bb206151e9f8a2a9dbe66b72455c6308adf43072f1fc57339",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Quiero ser una referente para las niñas como Alexia y Messi para mí”",
-   "resumen": "Claudia Pina recibe a AS en un hotel de Barcelona en plenas fechas navideñas después de un 2026 que ha sido especialmente bueno para la pichichi del Barça y de la Selección y que ya mira al Mundial de…",
-   "enlace": "https://as.com/futbol/femenino/quiero-ser-una-referente-para-las-ninas-como-alexia-para-mi-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T09:08:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2WPVA3WP7BHN5JWSIQHXKGWZL4.JPG?auth=217cd82b85a227db6820699227d79343d47a8a385aff012561b62c04982fd353",
-   "calor": 6.7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "“Endrick está tristísimo”",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/primera/rueda-de-prensa-de-mourinho-previa-al-real-madrid-getafe-en-directo-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T08:59:04.000Z",
-   "imagen": "https://www.youtube.com/watch?v=YDr_ZdTzv6U",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Eslovenia mira al derbi",
-   "resumen": "Mateo Acimovič juega para Las Palmas y Martín Pečar defiende al Tenerife. Por primera vez en la historia, esta pequeña nación de los Balcanes tendrá presencia en el clásico.",
-   "enlace": "https://as.com/futbol/segunda/eslovenia-mira-al-derbi-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T08:51:52.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PRK3IANOIBDQ7AHSOSA5NETHCY.JPG?auth=439d78969f35ac578303f82fcbb9251bf4bdc18c5943bd5a71bc48593208fd50",
-   "calor": 6.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "“Porzingis nos dejó completamente tirados”",
-   "resumen": "Mike Dunleavy, mánager general de Golde State Warriors, atacó al letón pocos días de su traspaso a Washington Wizards en la operación por Anthony Davis.",
-   "enlace": "https://as.com/baloncesto/porzingis-nos-dejo-completamente-tirados-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T07:36:10.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVY3BIGSUBNZ7LJVKWRNUT4O5E.jpg?auth=da261a176b1dd6173b5dfb3be60ed89b0fa42eb94ad62491316ec92bbce5a4e5",
-   "calor": 5.9
+   "calor": 6.2
   },
   {
    "deporte": "baloncesto",
@@ -181,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T07:02:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 13.6,
+   "calor": 13.1,
    "medios": 3
   },
   {
@@ -192,7 +203,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:52:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LRUC4FKV7BLIBBEKHWTAGMOJCU.jpg?auth=eb96bf21d82fb39974a6ac5534590f534b04d167997f4c8cc9dad921f7dcb71b",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "baloncesto",
@@ -202,7 +213,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:51:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VRDZAURZ5MURCC7DUC63WNQBM.jpg?auth=4f44cfd9a5c752ef96f1ef843c5e7859fae3053a1e5af6ee9ab73bee4d77b386",
-   "calor": 5.5
+   "calor": 5.1
   },
   {
    "deporte": "beisbol",
@@ -212,7 +223,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-02T00:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/02/estrellas-defienden-su-dominio-en-round-robin-ante-el-resurgir-de-ac-ae63c419-focus-0.11-0.25-400-300.jpg",
-   "calor": 8.1,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -223,7 +234,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T23:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/15/nba-wembanyama-y-spurs-dominan-encuesta-previa-a-temporada-6d9165ec-focus-0.3-0.47-400-300.jpg",
-   "calor": 6,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -234,7 +245,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T23:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/02/lebron-james-firma-a-los-42-anos-un-triple-doble-historico-en-la-nba-3c2bfff8-focus-0.29-0.21-400-300.jpg",
-   "calor": 5.9,
+   "calor": 5.5,
    "medios": 2
   },
   {
@@ -258,17 +269,6 @@ window.DATOS = {
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
    "calor": 7.5,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Conmoción en el fútbol: murió el delantero brasileño que sufrió un accidente en una práctica tras la final Intercontinental contra PSG",
-   "resumen": "Mamelodi Sundowns confirmó el fallecimiento de Arthur Sales, de 24 años, quien había sido hospitalizado luego de una cirugía de urgencia por una lesión en la cabeza sufrida durante un entrenamiento",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/conmocion-en-el-futbol-murio-el-delantero-brasileno-que-sufrio-un-accidente-en-una-practica-tras-la-final-intercontinental-contra-psg/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T16:57:08.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=3276&height=1843",
-   "calor": 9.5,
-   "medios": 3
   },
   {
    "deporte": "baloncesto",
@@ -329,16 +329,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T08:43:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Un campeón miserable",
-   "resumen": "Los Knicks, que parecían haber remontado el vuelo con dos victorias, caen en Phoenix sin apenas pelea y suman 11 derrotas en los últimos 16 duelos.",
-   "enlace": "https://as.com/baloncesto/nba/un-campeon-miserable-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:00:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
    "calor": 1.5
   },
   {

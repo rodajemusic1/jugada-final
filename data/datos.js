@@ -1,7 +1,38 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-02T05:53:08.510Z",
+ "actualizado": "2027-01-02T07:10:55.303Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "Real Madrid - La Laguna Tenerife: horario, TV y dónde ver la Liga Endesa 2026-27",
+   "resumen": "Conoce el horario y cómo ver el partido de la jornada 16 de la Liga Endesa 2026-27 entre Madrid y Tenerife. Este sábado, 2 de enero, a las 21:00 horas.",
+   "enlace": "https://as.com/baloncesto/acb/real-madrid-la-laguna-tenerife-horario-tv-y-donde-ver-la-liga-endesa-2026-27-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:02:00.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
+   "calor": 19.4,
+   "medios": 4
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Aldama desquicia a Durant",
+   "resumen": "Dallas Mavericks asalta Houston con cinco bajas importantes y el español como máximo anotador del partido con 23 puntos. El alero, muy enfadado.",
+   "enlace": "https://as.com/baloncesto/aldama-desquicia-a-durant-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T06:52:28.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LRUC4FKV7BLIBBEKHWTAGMOJCU.jpg?auth=eb96bf21d82fb39974a6ac5534590f534b04d167997f4c8cc9dad921f7dcb71b",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Los Celtics desatan el pánico",
+   "resumen": "Boston suma su 14ª victoria seguida (15ª con la final de la NBA Cup) tras doblegar en Utah a los Jazz. Hugo González, 7 puntos desde el banquillo.",
+   "enlace": "https://as.com/baloncesto/los-celtics-desatan-el-panico-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T06:51:26.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VRDZAURZ5MURCC7DUC63WNQBM.jpg?auth=4f44cfd9a5c752ef96f1ef843c5e7859fae3053a1e5af6ee9ab73bee4d77b386",
+   "calor": 7.3
+  },
   {
    "deporte": "baloncesto",
    "titulo": "El viejo Rey vuelve a hacer historia",
@@ -10,7 +41,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T05:24:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EGR5K5BFYJP5DGJG6A5YZ3NAUE.jpg?auth=5e8bddf3f22ce2ea9edee7075192e6e084d50073fd0c64224f38c6abf09c028a",
-   "calor": 7.3
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -20,7 +51,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-02T01:03:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WH5CXAZY55GVFCKCHVXEIFMJTA.jpg?auth=e52cce62e5bc36c9d2d6e2599b9098a7bf5e228f87b331464625a5afbec78246&smart=true&width=2635&height=1482",
-   "calor": 5.1
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -30,7 +61,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-02T00:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/02/estrellas-defienden-su-dominio-en-round-robin-ante-el-resurgir-de-ac-ae63c419-focus-0.11-0.25-400-300.jpg",
-   "calor": 10.6,
+   "calor": 10,
    "medios": 2
   },
   {
@@ -41,7 +72,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T23:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/15/nba-wembanyama-y-spurs-dominan-encuesta-previa-a-temporada-6d9165ec-focus-0.3-0.47-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -52,7 +83,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T23:43:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MTUXAFKYWNDLRCXL65ROZUR4IY.jpg?auth=10e69a68c5c47da7f5eb8614b17ce626b482cc45d12f99873e74cc03e2d527b8&smart=true&width=1170&height=658",
-   "calor": 8.4,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -63,7 +94,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T23:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/02/lebron-james-firma-a-los-42-anos-un-triple-doble-historico-en-la-nba-3c2bfff8-focus-0.29-0.21-400-300.jpg",
-   "calor": 8.4,
+   "calor": 7.7,
    "medios": 2
   },
   {
@@ -74,7 +105,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T22:54:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RFB5QGMYRRF4VL23BNRNYUAXTE.jpeg?auth=339436148ad778626f231ace8ba1e5b564898be25de2142dc7940a39d72a7df8&smart=true&width=1600&height=900",
-   "calor": 12,
+   "calor": 11.4,
    "medios": 3
   },
   {
@@ -85,7 +116,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CV37CKSJDRH7XMUKDR2SJNEYZM.jpg?auth=5f8e925970403cd7a6bd1e408b5731b058a809e2016bd28ded65207222f0d0d6",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -95,7 +126,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPEJ24VSQVJ7JIYSBSBUK5WH4U.jpg?auth=341b1bc406697a341ab90c72b12436e96a5e17d5ccdecfcbb18b3a3175c72ae9",
-   "calor": 3.8
+   "calor": 3.2
   },
   {
    "deporte": "futbol",
@@ -105,7 +136,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:27:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R43L5YX7BNCVZCILQG6FE7FMQI.jpg?auth=ac94f923d5f71ec4c642d52403c13f8af8886522decf8bc4e054b471124bbac0",
-   "calor": 3.8
+   "calor": 3.1
   },
   {
    "deporte": "futbol",
@@ -115,7 +146,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T22:13:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OSI7ZG4XPVAZZHKP6CEZBSBFEI.jpg?auth=a5e5ae89b4e0ea3975e7dbf7348861602123cfd366795972e3d9833bb8a5e0af&smart=true&width=1205&height=678",
-   "calor": 3.7
+   "calor": 3
   },
   {
    "deporte": "futbol",
@@ -125,7 +156,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T21:10:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TCRLAL7ISNANXJE67RQOGD27MU.jpeg?auth=1e3aafbba422fa626b85071b8ea92b6a3dd94c3f8d38b280a274458587bc5319&smart=true&width=1320&height=742",
-   "calor": 3.1
+   "calor": 2.5
   },
   {
    "deporte": "futbol",
@@ -135,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:46:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 2.9
+   "calor": 2.3
   },
   {
    "deporte": "futbol",
@@ -145,7 +176,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T20:44:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
-   "calor": 6.9,
+   "calor": 6.3,
    "medios": 2
   },
   {
@@ -156,7 +187,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:42:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 2.9
+   "calor": 2.3
   },
   {
    "deporte": "futbol",
@@ -166,7 +197,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:21:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
-   "calor": 2.7
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -176,7 +207,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T20:17:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/01/inundaciones-aplazan-el-rose-bowl-por-primera-vez-en-su-historia-cdc3c25f-focus-0-0-400-300.jpg",
-   "calor": 2.7
+   "calor": 2.1
   },
   {
    "deporte": "futbol",
@@ -186,7 +217,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:10:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2UMG3CKF5PILDZLVUSCGTLEWQ.jpg?auth=fdb3d99ed691ff33f86cfa14fccfbb1c9c57cc5577369866dd5e9bcda6d4b897",
-   "calor": 6.6,
+   "calor": 6,
    "medios": 2
   },
   {
@@ -197,7 +228,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T19:59:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
-   "calor": 6.6,
+   "calor": 5.9,
    "medios": 2
   },
   {
@@ -208,7 +239,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 6.4,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -315,16 +346,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "El cambio de Anthony Davis de Wizards a Warriors es aprobado por la NBA",
-   "resumen": "Draymond Green oficialmente ya no forma parte de Golden State tras ayudar a los Warriors a ganar cuatro campeonatos.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/cambio-anthony-davis-wizards-warriors-aprobado-nba_935752.html",
-   "fuente": "Listín Diario",
-   "fecha": "2027-01-01T01:00:46.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Norchad Omier, el primer nicaragüense que jugó un partido en la NBA",
    "resumen": "Antes de convertirse en una referencia para el baloncesto nicaragüense, Norchad Omier practicó beisbol, fútbol, voleibol, balonmano y atletismo en Bluefields. Diario La Prensa lo eligió como Personaje…",
@@ -332,18 +353,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
-   "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Real Madrid confirma que Endrick sufre fractura en un pie y será operado",
-   "resumen": "El delantero de 20 años sufrió la lesión durante una sesión de entrenamiento el miércoles, según reportes de prensa.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261231/real-madrid-confirma-endrick-sufre-fractura-pie-sera-operado_935749.html",
-   "fuente": "Listín Diario",
-   "fecha": "2027-01-01T00:29:40.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 13.5,
-   "medios": 4
+   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -353,18 +363,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T00:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
-   "calor": 7.5,
+   "calor": 1.5,
    "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Wembanyama anota 31 y los Spurs ganan séptimo partido consecutivo en la NBA",
-   "resumen": "Wembanyama encadenó su 19º partido consecutivo con al menos 25 puntos, rompiendo el récord de la franquicia que tenía George Gervin.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/wembanyama-anota-31-spurs-ganan-septimo-partido-consecutivo-nba_935745.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T22:57:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": -4.5
   },
   {
    "deporte": "beisbol",
@@ -396,16 +396,6 @@ window.DATOS = {
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
    "calor": -2.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Barcelona sentencia a Sekulic y negocia con Paolo Galbiati",
-   "resumen": "Después de una reunión de emergencia tras dos debacles seguida, en el Clásico de Liga y en Estambul en Euroliga, el destino de Sekulic ha quedado sellado.",
-   "enlace": "https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T14:51:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": -4.5
   },
   {
    "deporte": "beisbol",

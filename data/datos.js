@@ -1,7 +1,80 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-02T02:57:38.461Z",
+ "actualizado": "2027-01-02T03:58:20.967Z",
  "noticias": [
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: ¿Cuál es la racha de victorias más larga de cada franquicia?",
+   "resumen": "Los Celtics abren 2027 con una racha de 13 victorias. Consulta las rachas ganadoras más largas de cada equipo en la NBA.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/16005515/nba-equipos-rachas-de-victorias-mas-largas-cada-franquicia",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T03:42:41.000Z",
+   "imagen": null,
+   "calor": 5.9
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Karim López fue operado; pierde temporada",
+   "resumen": "Los Grizzlies descartaron al alero mexicano para el resto de la temporada regular y esperan que se recupere antes de la Liga de Verano de 2027",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17692576/karim-lopez-operado-exito-nba-grizzlies-temporada",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T03:40:11.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Torneos de futbol femenino a seguir en 2027",
+   "resumen": "Te contamos las principales actividades que el futbol femenino tiene preparadas para acompañar la Copa del Mundo Brasil 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17686126/futbol-femenino-competencias-2027-mundial-femenil",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T03:40:11.000Z",
+   "imagen": null,
+   "calor": 13.8,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Delantero de Hull City lleva 13 días sin reportarse",
+   "resumen": "Robinio Vaz, futbolista francés de 19 años que está cedido por la Roma, no se presentó a las últimas prácticas del equipo inglés.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17692347/hull-city-robinio-vaz-no-entreno-entrenador-no-sabe-donde-esta",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T03:40:11.000Z",
+   "imagen": null,
+   "calor": 5.8
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Muere jugador del Mamelodi, que perdió con PSG",
+   "resumen": "El futbolista brasileño de 24 años había sufrido una grave lesión de cabeza el 19 de diciembre.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17691732/luto-futbol-murio-arthur-sales-brasil-mamelodi-sundowns",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T03:40:11.000Z",
+   "imagen": null,
+   "calor": 9.8,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick confirma a Lamine en el XI y manda mensaje a Balde",
+   "resumen": "El entrenador del Barcelona ha asegurado que el '10' apunta a la titularidad ante el Espanyol.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17691394/barcelona-flick-lamine-yamal-titular-mensaje-balde",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T02:46:40.000Z",
+   "imagen": null,
+   "calor": 9.4,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Atlas cierra fichaje de mediocampista argentino",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T02:42:56.000Z",
+   "imagen": null,
+   "calor": 5.4
+  },
   {
    "deporte": "futbol",
    "titulo": "Murió un futbolista amateur de 24 años: fue la primera víctima de tránsito en La Plata",
@@ -10,7 +83,17 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-02T01:03:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WH5CXAZY55GVFCKCHVXEIFMJTA.jpg?auth=e52cce62e5bc36c9d2d6e2599b9098a7bf5e228f87b331464625a5afbec78246&smart=true&width=2635&height=1482",
-   "calor": 6.6
+   "calor": 6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Spurs arrolla a Wizards e hila su octavo triunfo",
+   "resumen": "San Antonio, líder de la NBA, 'desapareció' de la duela a Washington Wizards y alargó a ocho su racha de triunfos.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910235/spurs-wizards",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T00:40:02.000Z",
+   "imagen": null,
+   "calor": 4.3
   },
   {
    "deporte": "futbol",
@@ -20,7 +103,28 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T23:43:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MTUXAFKYWNDLRCXL65ROZUR4IY.jpg?auth=10e69a68c5c47da7f5eb8614b17ce626b482cc45d12f99873e74cc03e2d527b8&smart=true&width=1170&height=658",
-   "calor": 9.9,
+   "calor": 9.4,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Siete preguntas que marcarán la temporada en 2027",
+   "resumen": "El ascenso de Wemby a la cima de la NBA está casi completo, pero Cooper Flagg viene pisando fuerte. ¿Y acaso los Celtics se interpondrán en su camino?",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17691345/nba-2027-preguntas-temporada-wemby-flagg-celtics-76ers",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T23:36:53.000Z",
+   "imagen": null,
+   "calor": 3.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA probabilidades: Warriors mejoran tras adquirir a Davis",
+   "resumen": "Las probabilidades de que los Warriors ganen el campeonato de la NBA han aumentado tras el traspaso de Anthony Davis.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17476543/nba-finals-2026-27-apuestas-favoritos-campeonato-mvp",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T23:36:53.000Z",
+   "imagen": null,
+   "calor": 7.8,
    "medios": 2
   },
   {
@@ -31,8 +135,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T22:54:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RFB5QGMYRRF4VL23BNRNYUAXTE.jpeg?auth=339436148ad778626f231ace8ba1e5b564898be25de2142dc7940a39d72a7df8&smart=true&width=1600&height=900",
-   "calor": 13.5,
-   "medios": 3
+   "calor": 17,
+   "medios": 4
   },
   {
    "deporte": "futbol",
@@ -42,7 +146,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CV37CKSJDRH7XMUKDR2SJNEYZM.jpg?auth=5f8e925970403cd7a6bd1e408b5731b058a809e2016bd28ded65207222f0d0d6",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -52,7 +156,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPEJ24VSQVJ7JIYSBSBUK5WH4U.jpg?auth=341b1bc406697a341ab90c72b12436e96a5e17d5ccdecfcbb18b3a3175c72ae9",
-   "calor": 5.3
+   "calor": 4.8
   },
   {
    "deporte": "futbol",
@@ -62,7 +166,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:27:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R43L5YX7BNCVZCILQG6FE7FMQI.jpg?auth=ac94f923d5f71ec4c642d52403c13f8af8886522decf8bc4e054b471124bbac0",
-   "calor": 5.2
+   "calor": 4.7
   },
   {
    "deporte": "futbol",
@@ -72,7 +176,18 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T22:13:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OSI7ZG4XPVAZZHKP6CEZBSBFEI.jpg?auth=a5e5ae89b4e0ea3975e7dbf7348861602123cfd366795972e3d9833bb8a5e0af&smart=true&width=1205&height=678",
-   "calor": 5.1
+   "calor": 8.6,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jugadores que buscan recuperar protagonismo en la Liga MX",
+   "resumen": "Kevin Mier, Luis Ángel Malagón, Canelo Angulo, Hueso Reyes y Djuka Durdevic enfrentan decisiones sobre su continuidad rumbo al Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17649145/liga-mx-suplentes-cambios-equipo-clausura-2027-mier-malagon-durdevic",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T21:40:17.000Z",
+   "imagen": null,
+   "calor": 2.8
   },
   {
    "deporte": "futbol",
@@ -82,7 +197,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T21:10:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TCRLAL7ISNANXJE67RQOGD27MU.jpeg?auth=1e3aafbba422fa626b85071b8ea92b6a3dd94c3f8d38b280a274458587bc5319&smart=true&width=1320&height=742",
-   "calor": 4.6
+   "calor": 4.1
   },
   {
    "deporte": "futbol",
@@ -92,71 +207,30 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:46:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 8.4,
-   "medios": 2
+   "calor": 11.9,
+   "medios": 3
   },
   {
    "deporte": "futbol",
-   "titulo": "Mal arranque de 2027 para Cristiano Ronaldo: no convirtió, perdió el clásico en Arabia Saudita y los hinchas rivales cantaron por Messi",
-   "resumen": "El portugués desperdició varias ocasiones claras, estrelló un remate en el travesaño y abandonó el campo a los 82 minutos, visiblemente frustrado",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/mal-arranque-de-2027-para-cristiano-ronaldo-no-convirtio-perdio-el-clasico-en-arabia-saudita-y-los-hinchas-rivales-cantaron-por-messi/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T20:44:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
-   "calor": 8.4,
-   "medios": 2
+   "titulo": "Real Madrid y Man. United alcanzan acuerdo por JJ Gabriel",
+   "resumen": "Fuentes a ESPN han confirmado que la buena relación entre el United y el Real Madrid propició que el acuerdo se alcanzara de forma rápida y amistosa.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17690423/real-madrid-manchester-united-acuerdo-jj-gabriel",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T19:57:01.000Z",
+   "imagen": null,
+   "calor": 18,
+   "medios": 5
   },
   {
    "deporte": "futbol",
-   "titulo": "Un enero de locura",
-   "resumen": "El 2027 arrancará con un carrusel de derbis. Solo dos días estarán libres de fútbol. Un mes clave para la pelea por LaLiga, la Copa y la Champions.",
-   "enlace": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T20:42:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 4.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gesto de Cristiano al ser sustituido con su equipo perdiendo que aplauden las redes",
-   "resumen": "Cristiano Ronaldo fue sustituido cuando su equipo iba perdiendo contra el Al Hilal y su reacción ha sido muy aplaudida en redes.",
-   "enlace": "https://as.com/futbol/videos/la-aplaudida-reaccion-de-cristiano-tras-ser-sustituido-con-su-equipo-perdiendo-f202701-v/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T20:21:19.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Inundaciones aplazan el Rose Bowl por primera vez en su historia",
-   "resumen": "El Rose Bowl entre Texas y Wake Forest , partido de cuartos de final de las eliminatorias por el título del fútbol americano universitario, fue aplazado este viernes al sábado 2 de enero por las…",
-   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2027/01/01/inundaciones-aplazan-el-rose-bowl-por-primera-vez-en-su-historia/3763826",
-   "fuente": "Diario Libre",
-   "fecha": "2027-01-01T20:17:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2027/01/01/inundaciones-aplazan-el-rose-bowl-por-primera-vez-en-su-historia-cdc3c25f-focus-0-0-400-300.jpg",
-   "calor": 4.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En 2027, Julián vuelve a la convocatoria del Atlético",
-   "resumen": "El argentino ha sido baja en los últimos tres partidos de los rojiblancos por un traumatismo en el pie.",
-   "enlace": "https://as.com/futbol/en-2027-julian-vuelve-a-la-convocatoria-del-atletico-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T20:10:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2UMG3CKF5PILDZLVUSCGTLEWQ.jpg?auth=fdb3d99ed691ff33f86cfa14fccfbb1c9c57cc5577369866dd5e9bcda6d4b897",
-   "calor": 8.1,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los primeros goles oficiales de 2027: un provocador festejo en Nueva Zelanda y el jugador de la Selección que ya se estrenó en la red",
-   "resumen": "El australiano Harry Crawford abrió la cuenta en el fútbol profesional en el plano masculino, mientras que Taty Castellanos fue el primer albiceleste en convertir",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/los-primeros-goles-oficiales-de-2027-un-provocador-festejo-en-nueva-zelanda-y-el-jugador-de-la-seleccion-que-ya-se-estreno-en-la-red/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T19:59:20.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
-   "calor": 8,
-   "medios": 2
+   "titulo": "Por qué el Real Madrid quería al joven prodigio de 16 años, JJ Gabriel",
+   "resumen": "¿Qué hay que saber sobre un jugador que aún no ha debutado en un primer equipo, y por qué está tan bien valorado?",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17273691/jj-gabriel-real-madrid-barcelona-quien-es-manchester-united",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T19:56:44.000Z",
+   "imagen": null,
+   "calor": 18,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -166,8 +240,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 7.9,
-   "medios": 2
+   "calor": 11.4,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -177,7 +251,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 8.5,
+   "calor": 8,
    "medios": 2
   },
   {
@@ -219,8 +293,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T11:45:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa-abc1e2f1-focus-0.46-min0.05-400-300.jpg",
-   "calor": 13.5,
-   "medios": 4
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -280,7 +354,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T01:00:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36fa2c2b023.r_d.477-239-0.webp",
-   "calor": 1.5
+   "calor": 5.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -291,17 +366,6 @@ window.DATOS = {
    "fecha": "2027-01-01T00:54:55.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/W7VJG2OEJ5AWJHGRJJSMMRKDUM.png?auth=5fdf9457f3ef0e18edca38d7e6d424d1d7fb722d61833328b3d67d3dab5b4fa2&smart=true&width=713&height=542",
    "calor": 1.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Real Madrid confirma que Endrick sufre fractura en un pie y será operado",
-   "resumen": "El delantero de 20 años sufrió la lesión durante una sesión de entrenamiento el miércoles, según reportes de prensa.",
-   "enlace": "https://listindiario.com/el-deporte/futbol/20261231/real-madrid-confirma-endrick-sufre-fractura-pie-sera-operado_935749.html",
-   "fuente": "Listín Diario",
-   "fecha": "2027-01-01T00:29:40.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b36f3450da87.webp",
-   "calor": 13.5,
-   "medios": 4
   },
   {
    "deporte": "beisbol",
@@ -315,16 +379,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Wembanyama anota 31 y los Spurs ganan séptimo partido consecutivo en la NBA",
-   "resumen": "Wembanyama encadenó su 19º partido consecutivo con al menos 25 puntos, rompiendo el récord de la franquicia que tenía George Gervin.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/wembanyama-anota-31-spurs-ganan-septimo-partido-consecutivo-nba_935745.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T22:57:17.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36dd990012b.r_d.470-160-0.webp",
-   "calor": 1.5
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Licey en bancarrota, Estrellas y Águilas arriba",
    "resumen": "Primero, felicitar a los dominicanos y extranjeros seguidores del béisbol y de esta columna en el nuevo año, a ver qué nos regalan Donald Tr",
@@ -336,6 +390,28 @@ window.DATOS = {
    "medios": 2
   },
   {
+   "deporte": "boxeo",
+   "titulo": "Las seis mejores peleas del boxeo femenino de 2026",
+   "resumen": "El 2026 no decepcionó en el mundo del boxeo femenino, en cuanto a talento dentro del ring. Estas fueron las seis mejores peleas del año.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17689318/boxeo-femenino-seis-mejores-peleas-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T22:38:03.000Z",
+   "imagen": null,
+   "calor": 4,
+   "medios": 2
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Nuestros partidos de béisbol favoritos de 2026: Playoffs MLB, Clásico Mundial de Béisbol y más",
+   "resumen": "Enfrentamientos épicos, logros individuales increíbles y mucho más. Estos son los momentos que recordaremos durante las próximas décadas.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17689321/juegos-mas-emocionantes-beisbol-playoffs-wbc-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:24:11.000Z",
+   "imagen": null,
+   "calor": -2,
+   "medios": 2
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Los 26 momentos del 2026: Caminero, Sánchez y récords del béisbol",
    "resumen": "Un récord de 15 jonrones en el Clásico Mundial de Béisbol , una histórica medalla de plata en el Mundial Sub-15 y dos dominicanos que celebraron la primera conquista de una Serie Mundial por los…",
@@ -343,7 +419,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T15:37:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol-524e3eb3-focus-0.01-0.45-400-300.jpg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -353,47 +430,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El Barcelona sentencia a Sekulic y negocia con Paolo Galbiati",
-   "resumen": "Después de una reunión de emergencia tras dos debacles seguida, en el Clásico de Liga y en Estambul en Euroliga, el destino de Sekulic ha quedado sellado.",
-   "enlace": "https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T14:51:39.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/EB4VONL6KZK7NAFWVQTNX7IRGQ.jpg?auth=190d579356c2d88506dbadc60eff0a72527be26fd53bf48243236667631a13a5",
-   "calor": -4.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "El dominicano Chris Duarte es elegido mejor jugador de diciembre en la ACB",
-   "resumen": "Duarte, que está disputando su segunda campaña en la Liga Endesa -primera en su actual club- ha liderado al conjunto vitoriano al pleno de cinco triunfos entre las jornadas 10 y 14.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/dominicano-chris-duarte-elegido-mejor-jugador-diciembre-acb_935654.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T13:56:35.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": -2.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Hasta que quiera Stephen Curry",
-   "resumen": "Los Warriors se mueven para ofrecer al jugador más importante de su historia una última oportunidad. Muy difíicil y que exige optimismo... pero oportunidad.",
-   "enlace": "https://as.com/baloncesto/nba/hasta-que-quiera-stephen-curry-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-31T12:24:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": -4.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Towns lidera triunfo con 20 puntos, 14 rebotes y ocho asistencias",
-   "resumen": "El entrenador de los Knicks, Mike Brown, fue expulsado en el tercer cuarto después de discutir con un árbitro por una falta no sancionada mientras el Jazz reaccionaba.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20261231/towns-lidera-triunfo-20-puntos-14-rebotes-ocho-asistencias_935646.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-31T12:05:09.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/31/6b3644c83bc2e.webp",
-   "calor": -4.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -467,7 +505,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -477,7 +516,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -488,16 +528,6 @@ window.DATOS = {
    "fecha": "2026-12-31T00:55:26.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
    "calor": -4.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "Lidom: Deyvison de los Santos aprende a dominar las emociones",
-   "resumen": "A Deyvison de los Santos , la liga dominicana le ha dejado algo más que buenos números. En un torneo donde cada partido se vive con intensidad, el inicialista asegura que su mayor aprendizaje ha sido…",
-   "enlace": "https://www.diariolibre.com/deportes/beisbol/2026/12/30/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones/3762700",
-   "fuente": "Diario Libre",
-   "fecha": "2026-12-30T23:59:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2026/12/31/lidom-deyvison-de-los-santos-aprende-a-dominar-las-emociones-9b86e0c1-focus-min0.08-0.37-400-300.jpg",
-   "calor": -2.5
   },
   {
    "deporte": "boxeo",
@@ -518,19 +548,209 @@ window.DATOS = {
    "fecha": "2026-12-29T21:19:27.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/29/6b34239943d96.jpeg",
    "calor": -2.5
-  },
-  {
-   "deporte": "boxeo",
-   "titulo": "El “Canelo” ya no está en la élite del boxeo",
-   "resumen": "A pesar de haber conquistado un campeonato mundial, este año quedó fuera del top 10 de la clasificación de The Ring.",
-   "enlace": "https://listindiario.com/el-deporte/20261228/canelo-esta-elite-boxeo_935371.html",
-   "fuente": "Listín Diario",
-   "fecha": "2026-12-29T03:42:43.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/28/6b332a8354b9b.jpeg",
-   "calor": -4.5
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910239",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T01:30Z",
+   "titulo": "Los Mavericks vencen 114-104 a los Rockets",
+   "entradilla": "Los Mavericks derrotaron 114-104 a los Rockets el viernes 1 de enero en el Toyota Center (Houston).",
+   "parrafos": [
+    "Por los Mavericks, Santi Aldama fue el máximo anotador con 23 puntos, Moussa Cisse capturó 12 rebotes y Walter Clayton Jr. repartió 8 asistencias.",
+    "El segundo cuarto marcó la diferencia: los Mavericks lo ganaron 38-27.",
+    "En los Rockets, Alperen Sengun fue el máximo anotador con 21 puntos y Amen Thompson capturó 8 rebotes.",
+    "Los Mavericks quedan con récord de 21-11; los Rockets, con 22-12."
+   ],
+   "marcador": {
+    "visita": "Mavericks",
+    "vc": 114,
+    "local": "Rockets",
+    "lc": 104
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Mavericks",
+      26,
+      38,
+      26,
+      24,
+      114
+     ],
+     [
+      "Rockets",
+      20,
+      27,
+      31,
+      26,
+      104
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910238",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T01:00Z",
+   "titulo": "Jaylen Brown anota 30 y los 76ers vencen a los Bucks",
+   "entradilla": "Los 76ers derrotaron 113-101 a los Bucks el viernes 1 de enero en el Fiserv Forum.",
+   "parrafos": [
+    "Por los 76ers, Jaylen Brown fue el máximo anotador con 30 puntos y LeBron James capturó 11 rebotes.",
+    "El primer cuarto marcó la diferencia: los 76ers lo ganaron 29-19.",
+    "En los Bucks, Tyler Herro fue el máximo anotador con 35 puntos, Kel'el Ware capturó 11 rebotes y AJ Green repartió 4 asistencias.",
+    "Los 76ers quedan con récord de 23-12; los Bucks, con 5-31."
+   ],
+   "marcador": {
+    "visita": "76ers",
+    "vc": 113,
+    "local": "Bucks",
+    "lc": 101
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "76ers",
+      29,
+      24,
+      30,
+      30,
+      113
+     ],
+     [
+      "Bucks",
+      19,
+      32,
+      29,
+      21,
+      101
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910236",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T00:30Z",
+   "titulo": "Los Pistons vencen 119-104 a los Magic",
+   "entradilla": "Los Pistons derrotaron 119-104 a los Magic el viernes 1 de enero en el Little Caesars Arena.",
+   "parrafos": [
+    "Por los Pistons, Daniss Jenkins fue el máximo anotador con 25 puntos y Ausar Thompson capturó 10 rebotes.",
+    "El primer cuarto marcó la diferencia: los Pistons lo ganaron 34-23.",
+    "En los Magic, Desmond Bane fue el máximo anotador con 20 puntos y 7 rebotes y Jalen Suggs repartió 6 asistencias.",
+    "Los Pistons quedan con récord de 21-13; los Magic, con 18-16."
+   ],
+   "marcador": {
+    "visita": "Magic",
+    "vc": 104,
+    "local": "Pistons",
+    "lc": 119
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Magic",
+      23,
+      31,
+      32,
+      18,
+      104
+     ],
+     [
+      "Pistons",
+      34,
+      31,
+      32,
+      22,
+      119
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
+  {
+   "id": "c-nba-401910237",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T00:30Z",
+   "titulo": "Los Raptors arrollan 130-95 a los Clippers",
+   "entradilla": "Los Raptors derrotaron 130-95 a los Clippers el viernes 1 de enero en el Scotiabank Arena.",
+   "parrafos": [
+    "Por los Raptors, Collin Murray-Boyles fue el máximo anotador con 28 puntos, Allen Graves capturó 14 rebotes y Immanuel Quickley repartió 8 asistencias.",
+    "El último cuarto marcó la diferencia: los Raptors lo ganaron 42-23.",
+    "En los Clippers, Keaton Wagler fue el máximo anotador con 27 puntos, Aaron Gordon capturó 9 rebotes y Brook Lopez repartió 5 asistencias.",
+    "Los Raptors quedan con récord de 15-19; los Clippers, con 6-28."
+   ],
+   "marcador": {
+    "visita": "Clippers",
+    "vc": 95,
+    "local": "Raptors",
+    "lc": 130
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Clippers",
+      29,
+      18,
+      25,
+      23,
+      95
+     ],
+     [
+      "Raptors",
+      33,
+      27,
+      28,
+      42,
+      130
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910235",
    "tipo": "cronica",
@@ -3734,69 +3954,52 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401909101",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-26T03:30Z",
-   "titulo": "Los Nuggets superan 116-108 a los Warriors",
-   "entradilla": "Los Nuggets derrotaron 116-108 a los Warriors el viernes 25 de diciembre en el Chase Center.",
-   "parrafos": [
-    "Por los Nuggets, Jamal Murray fue el máximo anotador con 27 puntos y Nikola Jokic capturó 14 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Nuggets lo ganaron 37-25.",
-    "En los Warriors, Stephen Curry fue el máximo anotador con 23 puntos y Yaxel Lendeborg capturó 7 rebotes.",
-    "Los Nuggets quedan con récord de 17-12; los Warriors, con 15-16."
-   ],
-   "marcador": {
-    "visita": "Nuggets",
-    "vc": 116,
-    "local": "Warriors",
-    "lc": 108
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Nuggets",
-      24,
-      31,
-      37,
-      24,
-      116
-     ],
-     [
-      "Warriors",
-      30,
-      29,
-      25,
-      24,
-      108
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2027-01-02T02:30Z",
+   "local": "Jazz",
+   "visita": "Celtics",
+   "lc": 67,
+   "vc": 76,
+   "vivo": true,
+   "estado": "11:00 - 3rd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T01:30Z",
+   "local": "Rockets",
+   "visita": "Mavericks",
+   "lc": 104,
+   "vc": 114,
+   "estado": "Final",
+   "cid": "c-nba-401910239"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T01:00Z",
+   "local": "Bucks",
+   "visita": "76ers",
+   "lc": 101,
+   "vc": 113,
+   "estado": "Final",
+   "cid": "c-nba-401910238"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2027-01-02T00:30Z",
    "local": "Pistons",
    "visita": "Magic",
-   "lc": 112,
-   "vc": 100,
-   "vivo": true,
-   "estado": "2:36 - 4th"
+   "lc": 119,
+   "vc": 104,
+   "estado": "Final",
+   "cid": "c-nba-401910236"
   },
   {
    "deporte": "baloncesto",
@@ -3805,42 +4008,9 @@ window.DATOS = {
    "local": "Raptors",
    "visita": "Clippers",
    "lc": 130,
-   "vc": 92,
-   "vivo": true,
-   "estado": "1:13 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-02T01:00Z",
-   "local": "Bucks",
-   "visita": "76ers",
-   "lc": 83,
-   "vc": 89,
-   "vivo": true,
-   "estado": "8:36 - 4th"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-02T01:30Z",
-   "local": "Rockets",
-   "visita": "Mavericks",
-   "lc": 51,
-   "vc": 66,
-   "vivo": true,
-   "estado": "10:27 - 3rd"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-02T02:30Z",
-   "local": "Jazz",
-   "visita": "Celtics",
-   "lc": 22,
-   "vc": 22,
-   "vivo": true,
-   "estado": "3:15 - 1st"
+   "vc": 95,
+   "estado": "Final",
+   "cid": "c-nba-401910237"
   },
   {
    "deporte": "baloncesto",
@@ -4273,20 +4443,20 @@ window.DATOS = {
       ],
       [
        "Philadelphia 76ers",
-       22,
+       23,
        12,
-       ".647",
-       "3.5"
-      ],
-      [
-       "Atlanta Hawks",
-       20,
-       13,
-       ".606",
-       "5"
+       ".657",
+       "3"
       ],
       [
        "Detroit Pistons",
+       21,
+       13,
+       ".618",
+       "4.5"
+      ],
+      [
+       "Atlanta Hawks",
        20,
        13,
        ".606",
@@ -4302,9 +4472,9 @@ window.DATOS = {
       [
        "Orlando Magic",
        18,
-       15,
-       ".545",
-       "7"
+       16,
+       ".529",
+       "7.5"
       ],
       [
        "New York Knicks",
@@ -4321,6 +4491,13 @@ window.DATOS = {
        "9.5"
       ],
       [
+       "Toronto Raptors",
+       15,
+       19,
+       ".441",
+       "10.5"
+      ],
+      [
        "Indiana Pacers",
        15,
        19,
@@ -4329,13 +4506,6 @@ window.DATOS = {
       ],
       [
        "Charlotte Hornets",
-       14,
-       19,
-       ".424",
-       "11"
-      ],
-      [
-       "Toronto Raptors",
        14,
        19,
        ".424",
@@ -4365,9 +4535,9 @@ window.DATOS = {
       [
        "Milwaukee Bucks",
        5,
-       30,
-       ".143",
-       "21"
+       31,
+       ".139",
+       "21.5"
       ]
      ]
     },
@@ -4389,18 +4559,18 @@ window.DATOS = {
        "3.5"
       ],
       [
-       "Houston Rockets",
-       22,
+       "Dallas Mavericks",
+       21,
        11,
-       ".667",
-       "7"
+       ".656",
+       "7.5"
       ],
       [
-       "Dallas Mavericks",
-       20,
-       11,
-       ".645",
-       "8"
+       "Houston Rockets",
+       22,
+       12,
+       ".647",
+       "7.5"
       ],
       [
        "Minnesota Timberwolves",
@@ -4468,9 +4638,9 @@ window.DATOS = {
       [
        "LA Clippers",
        6,
-       27,
-       ".182",
-       "23"
+       28,
+       ".176",
+       "23.5"
       ],
       [
        "Sacramento Kings",

@@ -1,37 +1,26 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-02T12:59:34.214Z",
+ "actualizado": "2027-01-02T13:54:30.066Z",
  "noticias": [
-  {
-   "deporte": "futbol",
-   "titulo": "Eibar - Real Sociedad B, en directo: LaLiga Hypermotion, hoy en vivo",
-   "resumen": "Sigue en directo el Eibar - Real Sociedad B, partido correspondiente a la 20ª jornada de LaLiga Hypermotion que se juega hoy en Ipurua.",
-   "enlace": "https://as.com/futbol/segunda/eibar-real-sociedad-b-en-directo-laliga-hypermotion-hoy-en-vivo-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T12:56:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WE4YXDVHNRFH5CQH623EBQSXSU.jpg?auth=4137df0b28de05a587a801b7de05b1369f25eefc63c868319df749768be5adb6",
-   "calor": 7.5
-  },
   {
    "deporte": "futbol",
    "titulo": "Rayo Vallecano - Atlético de Madrid, en directo: LaLiga EA Sports, hoy en vivo",
    "resumen": "Sigue en directo la retransmisión del encuentro entre Rayo Vallecano y Atlético de Madrid.",
    "enlace": "https://as.com/futbol/primera/rayo-vallecano-atletico-de-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-02T12:56:00.000Z",
+   "fecha": "2027-01-02T13:51:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WOV2D4I6KJJ6FB3MEKUL4EZ4QY.jpg?auth=aef6afd15f7221c5e7fe9cbcceb3a0833d237c31adfd2cee465e253359a9d0f2",
    "calor": 7.5
   },
   {
    "deporte": "futbol",
-   "titulo": "Brighton - Manchester United, en directo: Premier League, hoy en vivo",
-   "resumen": "",
-   "enlace": "https://as.com/futbol/internacional/brighton-manchester-united-en-directo-premier-league-hoy-en-vivo-f202701-d/",
+   "titulo": "Chema Andrés, ¡qué jugador descomunal! Vean su maniobra en el 1-0 para desnudar al Manchester United",
+   "resumen": "El joven pivote español, de la cantera del Real Madrid, robó en la frontal del área y asistió a De Cuyper para adelantar al Brighton ante los Red Devils.",
+   "enlace": "https://as.com/futbol/videos/chema-andres-que-jugador-descomunal-vean-su-maniobra-en-el-1-0-para-desnudar-al-manchester-united-f202701-v/",
    "fuente": "AS",
-   "fecha": "2027-01-02T12:54:50.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFWOA7GNCBFQ3FZ4C4GSKMCZ6M.JPG?auth=8aa54fb9dc4d9e07dfe8b8145e490809219cb37e22ed6b5b663f4a1a80698f69",
-   "calor": 11.5,
-   "medios": 2
+   "fecha": "2027-01-02T13:47:08.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270102/1254829_134402_still.0000001.jpg",
+   "calor": 7.4
   },
   {
    "deporte": "futbol",
@@ -39,9 +28,40 @@ window.DATOS = {
    "resumen": "Sigue en directo la retransmisión del encuentro entre Espanyol y Barcelona.",
    "enlace": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-02T12:45:01.000Z",
+   "fecha": "2027-01-02T13:45:01.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/52QRWLPYUBONPNM2D6F3QDYXFM.jpg?auth=378741e51684e88a2c70cd3566605f293ecc457610f0648f23f99ebc2662c161",
    "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 2 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d-2/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T13:30:27.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Las polémicas de la jornada 18 de LaLiga EA Sports: penaltis, expulsiones y jugadas controvertidas",
+   "resumen": "Iturralde González, analista arbitral de AS y la SER, evalúa las acciones más controvertidas.",
+   "enlace": "https://as.com/futbol/primera/las-polemicas-de-la-jornada-18-de-laliga-ea-sports-penaltis-expulsiones-y-jugadas-controvertidas-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T13:22:11.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261220/1251654_203656_still.0000001.jpg",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Brighton - Manchester United, en directo: Premier League, hoy en vivo",
+   "resumen": "",
+   "enlace": "https://as.com/futbol/internacional/brighton-manchester-united-en-directo-premier-league-hoy-en-vivo-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T13:17:33.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HOSYJYN4ZFIF5O6TFH2F7BI6ME.jpg?auth=e55b0d43e2b51b9512721e7ae237ad08438788b56072b348f9dfc6111280abe2",
+   "calor": 11.2,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -49,9 +69,19 @@ window.DATOS = {
    "resumen": "Los buzos hallaron muerto al futbolista de 25 años a 15 metros de profundidad, atrapado en redes de pesca en el fondo del mar",
    "enlace": "https://www.infobae.com/deportes/2027/01/02/la-estremecedora-revelacion-de-los-rescatistas-que-encontraron-el-cuerpo-del-arquero-del-santos-diogenes-en-buzios/",
    "fuente": "Infobae",
-   "fecha": "2027-01-02T12:41:03.000Z",
+   "fecha": "2027-01-02T13:13:15.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/6I73MTX6HZHHFIIMDKELEZQGCU.jpg?auth=759b6c0249053f53fde4975b2e66e961dddfa50d6f52101d395fe5b21057a04c&smart=true&width=1920&height=1080",
-   "calor": 7.3
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Lamine, Eric y Joan García, OK para el derbi",
+   "resumen": "Yamal apunta al once, mientras que Eric podría empezar en el banquillo tras sufrir esta semana un proceso gripal. Joan García estrenará su máscara.",
+   "enlace": "https://as.com/futbol/primera/lamine-eric-y-joan-garcia-ok-para-el-derbi-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:54:21.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DAO3CQC6G5LZVCWDILU5HST364.jpg?auth=795bd864918916002f3bb837105e662a105f9c0986c20cda9141b9c3e306bebf",
+   "calor": 7
   },
   {
    "deporte": "baloncesto",
@@ -61,17 +91,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-02T12:17:49.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/02/6b38ea75e4c8b.webp",
-   "calor": 7.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 2 de enero de 2027: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d-2/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T12:16:13.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.1
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +101,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T12:10:34.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/2KLNGTALFFHWTNI4OOSQHNAFRM.jpg?auth=e1453a3b736d4db17911759ebd6b124594a3e23770fcf8e6eac0a1bb71edff37",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -91,7 +111,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-02T12:08:59.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OQEK5PDGL5FCTFOC66DJAUZ2S4.JPG?auth=99629c5c97566e1333ba135b378898a7faf5dbdcd8fece0b5ca317a1f3ffc35d&smart=true&width=6000&height=4000",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -101,7 +121,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T12:08:46.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/E3VLXXK2WZHONMGGZAHVU4WTTQ.jpg?auth=6d08751a50e7068059a10c5c9e488fef220f79cbe2330fb8b841f29e0620c2b3",
-   "calor": 7.1
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -111,7 +131,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T12:06:48.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/NRVLCGUVGZIKBNKFQ7A7D7OLUU.jpg?auth=c85781687071e9abc7ddf74d2eb13fb0f68db7c56247ca716ee3bfe1f74fc2cf",
-   "calor": 11.1,
+   "calor": 10.6,
    "medios": 2
   },
   {
@@ -122,7 +142,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T12:01:05.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHSZTHGS5BIEVBRYJ5KBVNIMKA.jpg?auth=2f2e445d083982c6828ee46c793d0c2b9c7fb20be18b8602c7714855c22219b2",
-   "calor": 7
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Eibar - Real Sociedad B, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "Sigue en directo el Eibar - Real Sociedad B, partido correspondiente a la 20ª jornada de LaLiga Hypermotion que se juega hoy en Ipurua.",
+   "enlace": "https://as.com/futbol/segunda/eibar-real-sociedad-b-en-directo-laliga-hypermotion-hoy-en-vivo-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:00:35.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WVZVEKJUY5BOXCVODCGSG323VY.jpeg?auth=2ed98cd5f9537dd5bd29ee71940ce788e39f753d4e68f8934a0e7dd7ed6655a7",
+   "calor": 6.6
   },
   {
    "deporte": "futbol",
@@ -132,17 +162,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:59:04.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CA5GFD3LQBGUTJTGTXJTMGJRP4.jpg?auth=853d498becddee1f28253ef4f76d1233d9d879d0a82339b00c9aa2c56f3a0d92",
-   "calor": 7
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El ambiente en el Madrid es tremendo: vean esto de Güler y Brahim que les hará estallar a carcajadas",
-   "resumen": "El Real Madrid volvió a los entrenamientos y volvieron a demostrar ante las cámaras el buen rollo que hay esta temporada entre todos los futbolistas de la plantilla, algo instaurado bajo el mando de…",
-   "enlace": "https://as.com/futbol/videos/el-ambiente-en-el-madrid-es-tremendo-vean-esto-de-guler-y-brahim-que-les-hara-estallar-a-carcajadas-f202701-v/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T11:56:47.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270102/1254805_115031_still.0000001.jpg",
-   "calor": 7
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -152,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:50:20.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/QY4QLLVS5BIJ5CROQNEYTW7UD4.jpg?auth=fd4fefd7844411c3f5343797029a9cc3125accb66d931a5e9a5ab74edd908459",
-   "calor": 6.9
+   "calor": 6.5
   },
   {
    "deporte": "futbol",
@@ -162,7 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:37:44.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/XM7QXLV2W5JPJC4LMMYJDED7RA.jpg?auth=4d2b2787c0f31eadfc34bba14a727e109f3c13f08482b25d2f276e442d94b4d3",
-   "calor": 6.8
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -172,17 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:36:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EPKWLWQABNASLE6SCCMDQUDBBU.jpg?auth=647d89a4d40447272f7776d899588c9a604e7c72dd8081b835ea6a9581b5b727",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Joan García: el fuego aún no ha apagado en Cornellà",
-   "resumen": "Morbo por la segunda visita del portero de Sallent un año después de cuajar un partidazo.",
-   "enlace": "https://as.com/futbol/primera/joan-garcia-el-fuego-aun-no-ha-apagado-en-cornella-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T11:22:51.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOAPSWSFMFI7HJDETRR5MIO4L4.jpg?auth=711a998d28240915b62e3133ac6cfb3d73899aaff667fa89bb89494be8f6d6b3",
-   "calor": 6.7
+   "calor": 6.4
   },
   {
    "deporte": "baloncesto",
@@ -192,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:06:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UI7KUJBSFBFBXGMEDE4ZHVKNAU.jpg?auth=59def24a4faa7433839bbc785ac62f44513f90ba07ad49b8109cbdca9380acf3",
-   "calor": 6.6
+   "calor": 6.1
   },
   {
    "deporte": "baloncesto",
@@ -202,17 +212,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:48:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVY3BIGSUBNZ7LJVKWRNUT4O5E.jpg?auth=da261a176b1dd6173b5dfb3be60ed89b0fa42eb94ad62491316ec92bbce5a4e5",
-   "calor": 6.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dolor en Ecuador: asesinaron a la esposa de un jugador de la selección en un ataque armado en Manta",
-   "resumen": "Georka Heilyn Martínez, madre dos hijos y pareja del futbolista Jordy Alcívar, recibió varios disparos mientras circulaba por San Mateo",
-   "enlace": "https://www.infobae.com/deportes/2027/01/02/dolor-en-ecuador-asesinaron-a-la-esposa-de-un-jugador-de-la-seleccion-en-un-ataque-armado-en-manta/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-02T10:35:07.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/YWG5YVSPGNEULNZMXVIBPC56FY.jpg?auth=d4632f554ed16364661cc66dadd04545049e1114940d7683646a3c621aac09a9&smart=true&width=1920&height=1080",
-   "calor": 6.3
+   "calor": 5.9
   },
   {
    "deporte": "futbol",
@@ -222,7 +222,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:35:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HG4KCX6P2RDVTE3B4GN4LYI23I.jpg?auth=5962bef55aab0fc13c9804223be3440493963e2d2ae659e645d8cf123bacaab9",
-   "calor": 10.3,
+   "calor": 9.8,
    "medios": 2
   },
   {
@@ -233,7 +233,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:22:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EGR5K5BFYJP5DGJG6A5YZ3NAUE.jpg?auth=5e8bddf3f22ce2ea9edee7075192e6e084d50073fd0c64224f38c6abf09c028a",
-   "calor": 6.2
+   "calor": 5.7
   },
   {
    "deporte": "baloncesto",
@@ -243,7 +243,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T07:02:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 8.5,
+   "calor": 8.1,
    "medios": 2
   },
   {
@@ -254,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:52:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LRUC4FKV7BLIBBEKHWTAGMOJCU.jpg?auth=eb96bf21d82fb39974a6ac5534590f534b04d167997f4c8cc9dad921f7dcb71b",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "baloncesto",
@@ -264,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:51:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VRDZAURZ5MURCC7DUC63WNQBM.jpg?auth=4f44cfd9a5c752ef96f1ef843c5e7859fae3053a1e5af6ee9ab73bee4d77b386",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -3964,6 +3964,17 @@ window.DATOS = {
  ],
  "partidos": [
   {
+   "deporte": "futbol",
+   "liga": "LaLiga",
+   "fecha": "2027-01-02T13:00Z",
+   "local": "Rayo",
+   "visita": "Atlético",
+   "lc": 1,
+   "vc": 1,
+   "vivo": true,
+   "estado": "45'+3'"
+  },
+  {
    "deporte": "baloncesto",
    "liga": "NBA",
    "fecha": "2027-01-02T02:30Z",
@@ -4050,16 +4061,6 @@ window.DATOS = {
    "vc": 6,
    "estado": "Final",
    "cid": "c-lidom-876316"
-  },
-  {
-   "deporte": "futbol",
-   "liga": "LaLiga",
-   "fecha": "2027-01-02T13:00Z",
-   "local": "Rayo",
-   "visita": "Atlético",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 a. m."
   },
   {
    "deporte": "futbol",

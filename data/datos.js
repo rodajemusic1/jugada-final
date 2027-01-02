@@ -1,7 +1,17 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-01T23:45:13.491Z",
+ "actualizado": "2027-01-02T01:13:48.581Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Murió un futbolista amateur de 24 años: fue la primera víctima de tránsito en La Plata",
+   "resumen": "Se trata de Facundo Poblete, jugador de San Lorenzo de Villa Castells",
+   "enlace": "https://www.infobae.com/deportes/2027/01/02/murio-un-futbolista-amateur-fue-la-primera-victima-de-transito-en-la-plata/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-02T01:03:41.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/WH5CXAZY55GVFCKCHVXEIFMJTA.jpg?auth=e52cce62e5bc36c9d2d6e2599b9098a7bf5e228f87b331464625a5afbec78246&smart=true&width=2635&height=1482",
+   "calor": 7.4
+  },
   {
    "deporte": "futbol",
    "titulo": "El rival de Boca Juniors en Copa Argentina fichó a un futbolista de apellido Messi: su historia",
@@ -10,7 +20,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T23:43:23.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/MTUXAFKYWNDLRCXL65ROZUR4IY.jpg?auth=10e69a68c5c47da7f5eb8614b17ce626b482cc45d12f99873e74cc03e2d527b8&smart=true&width=1170&height=658",
-   "calor": 11.5,
+   "calor": 10.7,
    "medios": 2
   },
   {
@@ -21,8 +31,8 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T22:54:30.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/RFB5QGMYRRF4VL23BNRNYUAXTE.jpeg?auth=339436148ad778626f231ace8ba1e5b564898be25de2142dc7940a39d72a7df8&smart=true&width=1600&height=900",
-   "calor": 11.1,
-   "medios": 2
+   "calor": 14.3,
+   "medios": 3
   },
   {
    "deporte": "futbol",
@@ -32,7 +42,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:55.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/CV37CKSJDRH7XMUKDR2SJNEYZM.jpg?auth=5f8e925970403cd7a6bd1e408b5731b058a809e2016bd28ded65207222f0d0d6",
-   "calor": 6.9
+   "calor": 6.2
   },
   {
    "deporte": "futbol",
@@ -42,7 +52,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:31:21.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPEJ24VSQVJ7JIYSBSBUK5WH4U.jpg?auth=341b1bc406697a341ab90c72b12436e96a5e17d5ccdecfcbb18b3a3175c72ae9",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -52,7 +62,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T22:27:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/R43L5YX7BNCVZCILQG6FE7FMQI.jpg?auth=ac94f923d5f71ec4c642d52403c13f8af8886522decf8bc4e054b471124bbac0",
-   "calor": 6.9
+   "calor": 6.1
   },
   {
    "deporte": "futbol",
@@ -62,7 +72,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T22:13:05.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/OSI7ZG4XPVAZZHKP6CEZBSBFEI.jpg?auth=a5e5ae89b4e0ea3975e7dbf7348861602123cfd366795972e3d9833bb8a5e0af&smart=true&width=1205&height=678",
-   "calor": 6.7
+   "calor": 6
   },
   {
    "deporte": "futbol",
@@ -72,7 +82,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T21:10:16.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/TCRLAL7ISNANXJE67RQOGD27MU.jpeg?auth=1e3aafbba422fa626b85071b8ea92b6a3dd94c3f8d38b280a274458587bc5319&smart=true&width=1320&height=742",
-   "calor": 6.2
+   "calor": 5.5
   },
   {
    "deporte": "futbol",
@@ -82,7 +92,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:46:39.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 10,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -93,7 +103,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T20:44:56.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
-   "calor": 10,
+   "calor": 9.3,
    "medios": 2
   },
   {
@@ -104,7 +114,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:42:36.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 6
+   "calor": 5.2
   },
   {
    "deporte": "futbol",
@@ -114,7 +124,17 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:21:19.000Z",
    "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
-   "calor": 5.8
+   "calor": 5.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Inundaciones aplazan el Rose Bowl por primera vez en su historia",
+   "resumen": "El Rose Bowl entre Texas y Wake Forest , partido de cuartos de final de las eliminatorias por el título del fútbol americano universitario, fue aplazado este viernes al sábado 2 de enero por las…",
+   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2027/01/01/inundaciones-aplazan-el-rose-bowl-por-primera-vez-en-su-historia/3763826",
+   "fuente": "Diario Libre",
+   "fecha": "2027-01-01T20:17:00.000Z",
+   "imagen": "https://resources.diariolibre.com/images/2027/01/01/inundaciones-aplazan-el-rose-bowl-por-primera-vez-en-su-historia-cdc3c25f-focus-0-0-400-300.jpg",
+   "calor": 5
   },
   {
    "deporte": "futbol",
@@ -124,7 +144,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T20:10:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2UMG3CKF5PILDZLVUSCGTLEWQ.jpg?auth=fdb3d99ed691ff33f86cfa14fccfbb1c9c57cc5577369866dd5e9bcda6d4b897",
-   "calor": 9.7,
+   "calor": 9,
    "medios": 2
   },
   {
@@ -135,7 +155,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-01T19:59:20.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
-   "calor": 9.6,
+   "calor": 8.9,
    "medios": 2
   },
   {
@@ -146,28 +166,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 9.5,
+   "calor": 8.8,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mal día para Cristiano",
-   "resumen": "El futbolista portugués no marcó ni terminó el partido contra Al Hilal (por decisión técnica). La derrota aleja a Al Nassr del título y le deja en 992 goles.",
-   "enlace": "https://as.com/futbol/internacional/cristiano-doble-ko-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T19:31:19.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254716_185250_still.0000001.jpg",
-   "calor": 5.4
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Espanyol activa el derbi con los ‘valores’ del Barça, la mano de Messi y Negreira",
-   "resumen": "Recalca el club perico que “la historia pone a cada uno en su sitio y nosotros podemos mirarla de frente, porque nuestras páginas están limpias y todavía nos quedan muchas por escribir”.",
-   "enlace": "https://as.com/futbol/primera/el-espanyol-activa-el-derbi-con-los-valores-del-barca-la-mano-de-messi-y-negreira-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T19:07:38.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254727_204752_still.0000001.jpg",
-   "calor": 5.2
   },
   {
    "deporte": "beisbol",
@@ -177,7 +177,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T16:58:22.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/01/6b37dabd9f3c3.jpeg",
-   "calor": 10.1,
+   "calor": 9.4,
    "medios": 2
   },
   {
@@ -188,7 +188,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:58:32.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/JH23IGYDF5EI5FZMCRKWKUQQFI.jpg?auth=daa9783d0007a9d4f6ba341f1e823d815fb23647110953cbbad509302cb083e0",
-   "calor": 2.6
+   "calor": 1.9
   },
   {
    "deporte": "baloncesto",
@@ -198,7 +198,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 2.4
+   "calor": 1.7
   },
   {
    "deporte": "baloncesto",
@@ -208,7 +208,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2027-01-01T12:07:21.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -336,17 +336,6 @@ window.DATOS = {
    "medios": 2
   },
   {
-   "deporte": "futbol",
-   "titulo": "Giro sorpresivo en el futuro de Franco Mastantuono: la lesión que podría abrirle la puerta del Real Madrid",
-   "resumen": "Endrick deberá operarse y podría no volver a jugar en lo que resta de la temporada; el club merengue estudia traer de vuelta al mediocampista argentino, cuyo agente ya recibió cuatro ofertas de cesión…",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/giro-sorpresivo-en-el-futuro-de-franco-mastantuono-la-lesion-que-podria-abrirle-la-puerta-del-real-madrid/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T21:58:12.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/5ZXRJUEE6JDGPN2NIFM7QVLXOA.jpg?auth=e54de73eb2e57fcd96092b46dd2642febde25334beae6b82f1a4459e683a7ffe&smart=true&width=3072&height=1910",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
    "deporte": "beisbol",
    "titulo": "Los 26 momentos del 2026: Caminero, Sánchez y récords del béisbol",
    "resumen": "Un récord de 15 jonrones en el Clásico Mundial de Béisbol , una histórica medalla de plata en el Mundial Sub-15 y dos dominicanos que celebraron la primera conquista de una Serie Mundial por los…",
@@ -384,8 +373,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T13:56:35.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b365ec1e515e.r_d.329-192-0.jpeg",
-   "calor": 1.5,
-   "medios": 2
+   "calor": -2.5
   },
   {
    "deporte": "baloncesto",
@@ -395,8 +383,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2026-12-31T12:24:08.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZDPQIWBWBZCEFAPKTGMMF7AFNI.jpg?auth=9eb69532e1d88032fc14933dacaa3f42d81fc2a999fbed8523c5590098c644ce",
-   "calor": -0.5,
-   "medios": 2
+   "calor": -4.5
   },
   {
    "deporte": "baloncesto",
@@ -437,8 +424,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T03:03:45.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": 3.5,
-   "medios": 3
+   "calor": -0.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -534,16 +521,6 @@ window.DATOS = {
   },
   {
    "deporte": "boxeo",
-   "titulo": "Paddy Pimblett: “¿Topuria? Mira lo enano que es para mi categoría\"",
-   "resumen": "El luchador británico volvió a la carga contra el hispano-georgiano en el World Sport Summit: “Volverá al peso pluma cuando le meta la espinilla en la mandíbula”.",
-   "enlace": "https://as.com/masdeporte/polideportivo/paddy-pimblett-topuria-mira-lo-enano-que-es-para-mi-categoria-f202612-n/",
-   "fuente": "AS",
-   "fecha": "2026-12-29T11:48:24.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/TYIE44PLYNGAH45UIIXZBLOVZM.jpg?auth=1607326fba4e4f29e594b4d675de96b753a74a321fe49cb1dc5eb991bb6dd6e7",
-   "calor": -4.5
-  },
-  {
-   "deporte": "boxeo",
    "titulo": "El “Canelo” ya no está en la élite del boxeo",
    "resumen": "A pesar de haber conquistado un campeonato mundial, este año quedó fuera del top 10 de la clasificación de The Ring.",
    "enlace": "https://listindiario.com/el-deporte/20261228/canelo-esta-elite-boxeo_935371.html",
@@ -554,6 +531,56 @@ window.DATOS = {
   }
  ],
  "cronicas": [
+  {
+   "id": "c-nba-401910235",
+   "tipo": "cronica",
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-01T22:00Z",
+   "titulo": "Los Spurs superan 120-101 a los Wizards",
+   "entradilla": "Los Spurs derrotaron 120-101 a los Wizards el viernes 1 de enero en el Capital One Arena.",
+   "parrafos": [
+    "Por los Spurs, Victor Wembanyama fue el máximo anotador con 24 puntos y 10 rebotes y Dylan Harper repartió 12 asistencias.",
+    "El tercer cuarto marcó la diferencia: los Spurs lo ganaron 37-20.",
+    "En los Wizards, AJ Dybantsa fue el máximo anotador con 23 puntos y 8 rebotes y Trae Young repartió 8 asistencias.",
+    "Los Spurs quedan con récord de 31-6; los Wizards, con 12-23."
+   ],
+   "marcador": {
+    "visita": "Spurs",
+    "vc": 120,
+    "local": "Wizards",
+    "lc": 101
+   },
+   "tabla": {
+    "cabeceras": [
+     "",
+     "1º",
+     "2º",
+     "3º",
+     "4º",
+     "Total"
+    ],
+    "filas": [
+     [
+      "Spurs",
+      38,
+      24,
+      37,
+      21,
+      120
+     ],
+     [
+      "Wizards",
+      31,
+      22,
+      20,
+      28,
+      101
+     ]
+    ]
+   },
+   "datos": "ESPN"
+  },
   {
    "id": "c-nba-401910234",
    "tipo": "cronica",
@@ -3757,69 +3784,52 @@ window.DATOS = {
     ]
    },
    "datos": "ESPN"
-  },
-  {
-   "id": "c-nba-401909100",
-   "tipo": "cronica",
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2026-12-26T01:00Z",
-   "titulo": "Shai Gilgeous-Alexander anota 38 y los Thunder vencen a los Timberwolves",
-   "entradilla": "Los Thunder derrotaron 114-107 a los Timberwolves el viernes 25 de diciembre en el Target Center.",
-   "parrafos": [
-    "Por los Thunder, Shai Gilgeous-Alexander fue el máximo anotador con 38 puntos y Aday Mara capturó 10 rebotes.",
-    "El tercer cuarto marcó la diferencia: los Thunder lo ganaron 28-22.",
-    "En los Timberwolves, Jaden McDaniels fue el máximo anotador con 22 puntos y Rudy Gobert capturó 13 rebotes.",
-    "Los Thunder quedan con récord de 17-14; los Timberwolves, con 21-11."
-   ],
-   "marcador": {
-    "visita": "Thunder",
-    "vc": 114,
-    "local": "Timberwolves",
-    "lc": 107
-   },
-   "tabla": {
-    "cabeceras": [
-     "",
-     "1º",
-     "2º",
-     "3º",
-     "4º",
-     "Total"
-    ],
-    "filas": [
-     [
-      "Thunder",
-      26,
-      26,
-      28,
-      34,
-      114
-     ],
-     [
-      "Timberwolves",
-      35,
-      21,
-      22,
-      29,
-      107
-     ]
-    ]
-   },
-   "datos": "ESPN"
   }
  ],
  "partidos": [
   {
    "deporte": "baloncesto",
    "liga": "NBA",
+   "fecha": "2027-01-02T00:30Z",
+   "local": "Pistons",
+   "visita": "Magic",
+   "lc": 42,
+   "vc": 26,
+   "vivo": true,
+   "estado": "10:23 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T00:30Z",
+   "local": "Raptors",
+   "visita": "Clippers",
+   "lc": 35,
+   "vc": 29,
+   "vivo": true,
+   "estado": "10:48 - 2nd"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
+   "fecha": "2027-01-02T01:00Z",
+   "local": "Bucks",
+   "visita": "76ers",
+   "lc": 5,
+   "vc": 2,
+   "vivo": true,
+   "estado": "10:01 - 1st"
+  },
+  {
+   "deporte": "baloncesto",
+   "liga": "NBA",
    "fecha": "2027-01-01T22:00Z",
    "local": "Wizards",
    "visita": "Spurs",
-   "lc": 64,
-   "vc": 94,
-   "vivo": true,
-   "estado": "2:20 - 3rd"
+   "lc": 101,
+   "vc": 120,
+   "estado": "Final",
+   "cid": "c-nba-401910235"
   },
   {
    "deporte": "baloncesto",
@@ -3963,36 +3973,6 @@ window.DATOS = {
    "vc": 3,
    "estado": "Final",
    "cid": "c-lidom-876318"
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-02T00:30Z",
-   "local": "Pistons",
-   "visita": "Magic",
-   "lc": null,
-   "vc": null,
-   "estado": "8:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-02T00:30Z",
-   "local": "Raptors",
-   "visita": "Clippers",
-   "lc": null,
-   "vc": null,
-   "estado": "8:30 p. m."
-  },
-  {
-   "deporte": "baloncesto",
-   "liga": "NBA",
-   "fecha": "2027-01-02T01:00Z",
-   "local": "Bucks",
-   "visita": "76ers",
-   "lc": null,
-   "vc": null,
-   "estado": "9:00 p. m."
   },
   {
    "deporte": "baloncesto",
@@ -4376,9 +4356,9 @@ window.DATOS = {
       [
        "Washington Wizards",
        12,
-       22,
-       ".353",
-       "13.5"
+       23,
+       ".343",
+       "14"
       ],
       [
        "Milwaukee Bucks",
@@ -4394,9 +4374,9 @@ window.DATOS = {
      "filas": [
       [
        "San Antonio Spurs",
-       30,
+       31,
        6,
-       ".833",
+       ".838",
        "-"
       ],
       [
@@ -4404,98 +4384,98 @@ window.DATOS = {
        26,
        8,
        ".765",
-       "3"
+       "3.5"
       ],
       [
        "Houston Rockets",
        22,
        11,
        ".667",
-       "6.5"
+       "7"
       ],
       [
        "Dallas Mavericks",
        20,
        11,
        ".645",
-       "7.5"
+       "8"
       ],
       [
        "Minnesota Timberwolves",
        22,
        13,
        ".629",
-       "7.5"
+       "8"
       ],
       [
        "Memphis Grizzlies",
        22,
        13,
        ".629",
-       "7.5"
+       "8"
       ],
       [
        "Denver Nuggets",
        19,
        13,
        ".594",
-       "9"
+       "9.5"
       ],
       [
        "Oklahoma City Thunder",
        20,
        14,
        ".588",
-       "9"
+       "9.5"
       ],
       [
        "Portland Trail Blazers",
        18,
        15,
        ".545",
-       "10.5"
+       "11"
       ],
       [
        "Phoenix Suns",
        18,
        16,
        ".529",
-       "11"
+       "11.5"
       ],
       [
        "Golden State Warriors",
        17,
        17,
        ".500",
-       "12"
+       "12.5"
       ],
       [
        "Utah Jazz",
        9,
        25,
        ".265",
-       "20"
+       "20.5"
       ],
       [
        "New Orleans Pelicans",
        8,
        28,
        ".222",
-       "22"
+       "22.5"
       ],
       [
        "LA Clippers",
        6,
        27,
        ".182",
-       "22.5"
+       "23"
       ],
       [
        "Sacramento Kings",
        4,
        28,
        ".125",
-       "24"
+       "24.5"
       ]
      ]
     }

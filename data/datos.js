@@ -1,25 +1,25 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-02T11:44:16.548Z",
+ "actualizado": "2027-01-02T12:59:34.214Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Eibar - Real Sociedad B, en directo: LaLiga Hypermotion, hoy en vivo",
+   "resumen": "Sigue en directo el Eibar - Real Sociedad B, partido correspondiente a la 20ª jornada de LaLiga Hypermotion que se juega hoy en Ipurua.",
+   "enlace": "https://as.com/futbol/segunda/eibar-real-sociedad-b-en-directo-laliga-hypermotion-hoy-en-vivo-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:56:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WE4YXDVHNRFH5CQH623EBQSXSU.jpg?auth=4137df0b28de05a587a801b7de05b1369f25eefc63c868319df749768be5adb6",
+   "calor": 7.5
+  },
   {
    "deporte": "futbol",
    "titulo": "Rayo Vallecano - Atlético de Madrid, en directo: LaLiga EA Sports, hoy en vivo",
    "resumen": "Sigue en directo la retransmisión del encuentro entre Rayo Vallecano y Atlético de Madrid.",
    "enlace": "https://as.com/futbol/primera/rayo-vallecano-atletico-de-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-02T11:40:00.000Z",
+   "fecha": "2027-01-02T12:56:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/WOV2D4I6KJJ6FB3MEKUL4EZ4QY.jpg?auth=aef6afd15f7221c5e7fe9cbcceb3a0833d237c31adfd2cee465e253359a9d0f2",
-   "calor": 7.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
-   "resumen": "Sigue en directo la retransmisión del encuentro entre Espanyol y Barcelona.",
-   "enlace": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T11:40:00.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/52QRWLPYUBONPNM2D6F3QDYXFM.jpg?auth=378741e51684e88a2c70cd3566605f293ecc457610f0648f23f99ebc2662c161",
    "calor": 7.5
   },
   {
@@ -28,10 +28,141 @@ window.DATOS = {
    "resumen": "",
    "enlace": "https://as.com/futbol/internacional/brighton-manchester-united-en-directo-premier-league-hoy-en-vivo-f202701-d/",
    "fuente": "AS",
-   "fecha": "2027-01-02T11:39:01.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/YNNMN6D4RNMUVMTEFF2CSP7OEI.jpg?auth=0c6ff528229e52700204d66b6325577d1d502bcc55d8240eb7bf44d0fd323e0d",
+   "fecha": "2027-01-02T12:54:50.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NFWOA7GNCBFQ3FZ4C4GSKMCZ6M.JPG?auth=8aa54fb9dc4d9e07dfe8b8145e490809219cb37e22ed6b5b663f4a1a80698f69",
    "calor": 11.5,
    "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Espanyol - Barcelona, en directo: LaLiga EA Sports, hoy en vivo",
+   "resumen": "Sigue en directo la retransmisión del encuentro entre Espanyol y Barcelona.",
+   "enlace": "https://as.com/futbol/primera/espanyol-barcelona-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:45:01.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/52QRWLPYUBONPNM2D6F3QDYXFM.jpg?auth=378741e51684e88a2c70cd3566605f293ecc457610f0648f23f99ebc2662c161",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "La estremecedora revelación de los rescatistas que encontraron el cuerpo del arquero del Santos Diógenes en Búzios",
+   "resumen": "Los buzos hallaron muerto al futbolista de 25 años a 15 metros de profundidad, atrapado en redes de pesca en el fondo del mar",
+   "enlace": "https://www.infobae.com/deportes/2027/01/02/la-estremecedora-revelacion-de-los-rescatistas-que-encontraron-el-cuerpo-del-arquero-del-santos-diogenes-en-buzios/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-02T12:41:03.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/6I73MTX6HZHHFIIMDKELEZQGCU.jpg?auth=759b6c0249053f53fde4975b2e66e961dddfa50d6f52101d395fe5b21057a04c&smart=true&width=1920&height=1080",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Wembanyama dominante, Lakers y Celtics en racha y sorpresas posibles en la NBA",
+   "resumen": "Wembanyama había anotado 25 puntos o más en 19 partidos consecutivos, superando el récord de los Spurs, de 18 seguidos, establecido por George Gervin.",
+   "enlace": "https://listindiario.com/el-deporte/baloncesto/20270102/wembanyama-dominante-lakers-celtics-racha-sorpresas-posibles-nba_935829.html",
+   "fuente": "Listín Diario",
+   "fecha": "2027-01-02T12:17:49.000Z",
+   "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2027/01/02/6b38ea75e4c8b.webp",
+   "calor": 7.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 2 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d-2/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:16:13.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Xevi Pujol y la crisis del Barça: “Sé que he tomado riesgos y no me arrepiento”",
+   "resumen": "El manager general de la sección azulgrana de baloncesto defiende su planificación, avala a Galbiati (“hablamos el mismo idioma”) y admite que algunos jugadores “están solos”. “Nos tenemos que romper…",
+   "enlace": "https://as.com/baloncesto/xavi-pujol-y-la-crisis-del-barca-se-que-he-tomado-riesgos-y-no-me-arrepiento-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:10:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2KLNGTALFFHWTNI4OOSQHNAFRM.jpg?auth=e1453a3b736d4db17911759ebd6b124594a3e23770fcf8e6eac0a1bb71edff37",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Gattuso aseguró que renunció como DT de Fiorentina tras apenas 23 días por el fichaje de un futbolista de la selección argentina",
+   "resumen": "El actual entrenador de Lazio, líder de la Serie A, confesó los motivos de su salida del conjunto viola",
+   "enlace": "https://www.infobae.com/deportes/2027/01/02/gattuso-aseguro-que-renuncio-como-dt-de-fiorentina-tras-apenas-23-dias-por-el-fichaje-de-un-futbolista-de-la-seleccion-argentina/",
+   "fuente": "Infobae",
+   "fecha": "2027-01-02T12:08:59.000Z",
+   "imagen": "https://www.infobae.com/resizer/v2/OQEK5PDGL5FCTFOC66DJAUZ2S4.JPG?auth=99629c5c97566e1333ba135b378898a7faf5dbdcd8fece0b5ca317a1f3ffc35d&smart=true&width=6000&height=4000",
+   "calor": 7.1
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Galbiati no debutará este domingo",
+   "resumen": "El italiano no ha podido ser inscrito por el cierre de la FEB el 31 de diciembre y el 1 de enero. Marc Estany dirigirá al equipo ante el Baskonia.",
+   "enlace": "https://as.com/baloncesto/acb/galbiati-no-debutara-este-domingo-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:08:46.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E3VLXXK2WZHONMGGZAHVU4WTTQ.jpg?auth=6d08751a50e7068059a10c5c9e488fef220f79cbe2330fb8b841f29e0620c2b3",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Bordalás: “El Real Madrid es un equipazo”",
+   "resumen": "El entrenador del Getafe compareció en la rueda de prensa anterior al encuentro ante el Real Madrid.",
+   "enlace": "https://as.com/futbol/primera/bordalas-el-real-madrid-es-un-equipazo-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:06:48.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NRVLCGUVGZIKBNKFQ7A7D7OLUU.jpg?auth=c85781687071e9abc7ddf74d2eb13fb0f68db7c56247ca716ee3bfe1f74fc2cf",
+   "calor": 11.1,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "El San Pablo Burgos despide a Fisac",
+   "resumen": "El conjunto castellano, antepenúltimo en la Liga Endesa con solo tres victorias, ha anunciado este sábado el adiós de su entrenador.",
+   "enlace": "https://as.com/baloncesto/acb/el-san-pablo-burgos-despide-a-fisac-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T12:01:05.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/PHSZTHGS5BIEVBRYJ5KBVNIMKA.jpg?auth=2f2e445d083982c6828ee46c793d0c2b9c7fb20be18b8602c7714855c22219b2",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Oro, incienso y Lunin",
+   "resumen": "La baja de Courtois dibuja un mes de oportunidad para el ucranio. Lleva 180 minutos este curso. Confianza plena de Mourinho en el héroe del Camp Nou. Mestre será su ‘dos’.",
+   "enlace": "https://as.com/futbol/primera/oro-incienso-y-lunin-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:59:04.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CA5GFD3LQBGUTJTGTXJTMGJRP4.jpg?auth=853d498becddee1f28253ef4f76d1233d9d879d0a82339b00c9aa2c56f3a0d92",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El ambiente en el Madrid es tremendo: vean esto de Güler y Brahim que les hará estallar a carcajadas",
+   "resumen": "El Real Madrid volvió a los entrenamientos y volvieron a demostrar ante las cámaras el buen rollo que hay esta temporada entre todos los futbolistas de la plantilla, algo instaurado bajo el mando de…",
+   "enlace": "https://as.com/futbol/videos/el-ambiente-en-el-madrid-es-tremendo-vean-esto-de-guler-y-brahim-que-les-hara-estallar-a-carcajadas-f202701-v/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:56:47.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270102/1254805_115031_still.0000001.jpg",
+   "calor": 7
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Pellegrini: “El futuro no lo decido yo”",
+   "resumen": "El técnico chileno es claro sobre su renovación: “La prioridad la tiene el Betis. Es extraño, no sé si jugamos con los resultados o con un proyecto futuro”.",
+   "enlace": "https://as.com/futbol/primera/pellegrini-el-futuro-no-lo-decido-yo-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:50:20.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/QY4QLLVS5BIJ5CROQNEYTW7UD4.jpg?auth=fd4fefd7844411c3f5343797029a9cc3125accb66d931a5e9a5ab74edd908459",
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "García Plaza: “¿Mi renovación? Si el Sevilla quiere sentarse ya, adelante”",
+   "resumen": "El entrenador madrileño valora su continuidad en Nervión y elogia al rival de este domingo: “El Villarreal es uno de los grandes de LaLiga y lo está demostrando”.",
+   "enlace": "https://as.com/futbol/primera/garcia-plaza-mi-renovacion-si-el-sevilla-quiere-sentarse-ya-adelante-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T11:37:44.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/XM7QXLV2W5JPJC4LMMYJDED7RA.jpg?auth=4d2b2787c0f31eadfc34bba14a727e109f3c13f08482b25d2f276e442d94b4d3",
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -41,7 +172,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:36:50.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EPKWLWQABNASLE6SCCMDQUDBBU.jpg?auth=647d89a4d40447272f7776d899588c9a604e7c72dd8081b835ea6a9581b5b727",
-   "calor": 7.4
+   "calor": 6.8
   },
   {
    "deporte": "futbol",
@@ -51,27 +182,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:22:51.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/ZOAPSWSFMFI7HJDETRR5MIO4L4.jpg?auth=711a998d28240915b62e3133ac6cfb3d73899aaff667fa89bb89494be8f6d6b3",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 2 de enero de 2027: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d-2/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T11:22:47.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 7.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El spot del Madrid por el 125 aniversario que va a derramar la lágrima de muchos madridistas",
-   "resumen": "Un abuelo y su hija protagonizan este clip de apenas 20 segundos muy emotivos. Se abre el tiempo de descuento en el Santiago Bernabéu y el Real Madrid no gana...",
-   "enlace": "https://as.com/futbol/videos/el-spot-del-madrid-por-el-125-aniversario-que-va-a-derramar-la-lagrima-de-muchos-madridistas-f202701-v/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T11:15:05.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270102/1254800_111225_still.0000001.jpg",
-   "calor": 9.3
+   "calor": 6.7
   },
   {
    "deporte": "baloncesto",
@@ -81,7 +192,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T11:06:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/UI7KUJBSFBFBXGMEDE4ZHVKNAU.jpg?auth=59def24a4faa7433839bbc785ac62f44513f90ba07ad49b8109cbdca9380acf3",
-   "calor": 7.2
+   "calor": 6.6
   },
   {
    "deporte": "baloncesto",
@@ -91,7 +202,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:48:14.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVY3BIGSUBNZ7LJVKWRNUT4O5E.jpg?auth=da261a176b1dd6173b5dfb3be60ed89b0fa42eb94ad62491316ec92bbce5a4e5",
-   "calor": 7
+   "calor": 6.4
   },
   {
    "deporte": "futbol",
@@ -101,7 +212,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-02T10:35:07.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/YWG5YVSPGNEULNZMXVIBPC56FY.jpg?auth=d4632f554ed16364661cc66dadd04545049e1114940d7683646a3c621aac09a9&smart=true&width=1920&height=1080",
-   "calor": 6.9
+   "calor": 6.3
   },
   {
    "deporte": "futbol",
@@ -111,18 +222,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:35:03.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/HG4KCX6P2RDVTE3B4GN4LYI23I.jpg?auth=5962bef55aab0fc13c9804223be3440493963e2d2ae659e645d8cf123bacaab9",
-   "calor": 10.9,
+   "calor": 10.3,
    "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El plan con JJ Gabriel",
-   "resumen": "El primer paso, formalizar la inscripción. Después, no se descarta que empiece a rodar con el Juvenil A o el Real Madrid C. Aunque su hábitat será el Castilla.",
-   "enlace": "https://as.com/futbol/primera/el-plan-con-jj-gabriel-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T10:25:14.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3VK2B67SGJBG7OF37W5ZRQM4MY.jpg?auth=4408120b4153828ac23559ec9739bd838285df456a958dee91de4de099d1d517",
-   "calor": 6.8
   },
   {
    "deporte": "baloncesto",
@@ -132,56 +233,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T10:22:57.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EGR5K5BFYJP5DGJG6A5YZ3NAUE.jpg?auth=5e8bddf3f22ce2ea9edee7075192e6e084d50073fd0c64224f38c6abf09c028a",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Sin Trent, ‘boost’ para Cestero",
-   "resumen": "Sin Thiago y con Trent lesionado durante unas tres semanas, el castillista será jugador del primer equipo a todos los efectos. Alternará partidos con el filial.",
-   "enlace": "https://as.com/futbol/primera/sin-trent-boost-para-cestero-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T10:18:02.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/4CK7KCB7HVASTDQAYKANQMLQWI.JPG?auth=a6949aebbab2e8f957819ad3b6942d2c028811a61f5d479b973d094dc366ee1a",
-   "calor": 6.8
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Abde, la llave de enero",
-   "resumen": "El Betis se adentra en el periodo de mercado sabiendo que su economía no permite caprichos. Solo una salida millonaria del marroquí cambiaría el contexto.",
-   "enlace": "https://as.com/futbol/primera/abde-la-llave-de-enero-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T09:55:29.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/OTGQMKOECRMURF3T6B66X2SZQM.jpg?auth=29b12d2b15885cc05bf57cf46e0ddf65eb24e363cd72cff1309c8520fce96fc4",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Dos capitanes sin renovar en el líder de Segunda",
-   "resumen": "Isra Suero y Jérémy Mellot son desde hoy libres para negociar con otros clubes. Pablo Hernández quiere que sigan y el Castellón trabaja en su renovación.",
-   "enlace": "https://as.com/futbol/segunda/dos-capitanes-sin-renovar-en-el-lider-de-segunda-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T09:54:53.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/US6DJDQOXZAK3C7SLZ5HFTPFQI.jpg?auth=c6a60d496184964bb604995a9a4b8ac3cb897833f2c41bb0c76e89f9993a4ca0",
-   "calor": 6.6
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El Rayo-Atleti regresa a Vallecas",
-   "resumen": "El último derbi se jugó en Butarque y la victoria de los franjirrojos (3-0) supuso un punto de inflexión. Otro Rayo-Atleti, con exceso de aforo, obligó a un exilio en Las Margaritas.",
-   "enlace": "https://as.com/futbol/primera/el-rayo-atleti-regresa-a-vallecas-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T09:43:44.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H5WIZID3W5PTZAY7J5JMQJACQY.jpg?auth=a9e2bb7c4ae34c1ee146a7f102b037cfef640a60a4eac3ead03eb59d5a81052d",
-   "calor": 6.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Akhomach jugará el derbi",
-   "resumen": "El nuevo fichaje del Valencia está inscrito en LaLiga y podrá ser utilizado esta tarde contra el Levante (16:15 horas).",
-   "enlace": "https://as.com/futbol/akhomach-jugara-el-derbi-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-02T09:13:56.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/JYNRWCN2WBOMZDONXNLM2TGW34.jpg?auth=7d23d99b1f194e6bb206151e9f8a2a9dbe66b72455c6308adf43072f1fc57339",
    "calor": 6.2
   },
   {
@@ -192,8 +243,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T07:02:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 13.1,
-   "medios": 3
+   "calor": 8.5,
+   "medios": 2
   },
   {
    "deporte": "baloncesto",
@@ -203,7 +254,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:52:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LRUC4FKV7BLIBBEKHWTAGMOJCU.jpg?auth=eb96bf21d82fb39974a6ac5534590f534b04d167997f4c8cc9dad921f7dcb71b",
-   "calor": 5.1
+   "calor": 4.4
   },
   {
    "deporte": "baloncesto",
@@ -213,7 +264,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:51:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VRDZAURZ5MURCC7DUC63WNQBM.jpg?auth=4f44cfd9a5c752ef96f1ef843c5e7859fae3053a1e5af6ee9ab73bee4d77b386",
-   "calor": 5.1
+   "calor": 4.4
   },
   {
    "deporte": "beisbol",
@@ -223,7 +274,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-02T00:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/02/estrellas-defienden-su-dominio-en-round-robin-ante-el-resurgir-de-ac-ae63c419-focus-0.11-0.25-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.5,
    "medios": 2
   },
   {
@@ -256,8 +307,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 5.5,
-   "medios": 2
+   "calor": 1.5
   },
   {
    "deporte": "beisbol",
@@ -288,47 +338,6 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T13:36:09.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/VTBA34FQYVP3JMIOACY2QNEFTE.jpg?auth=82fac3f0e9d10542bebe5e460ddc5ffb322b2ff6f4be3036f4127fa4bd45fa97",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Towns con 24-20 extiende racha de doble dobles en derrota de los Knicks",
-   "resumen": "El dominicano Karl Anthony-Towns logró su 32do. doble-doble consecutivo para iniciar la temporada y terminó con 24 puntos y 20 rebotes. Anotó sus 11 intentos de tiro libre.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20270101/towns-24-20-extiende-racha-doble-dobles-derrota-knicks_935753.html",
-   "fuente": "Listín Diario",
-   "fecha": "2027-01-01T12:07:21.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Galbiati, nuevo entrenador del Barça",
-   "resumen": "El devenir del equipo azulgrana provoca el adiós de Sekulic. El italiano es su sustituto y firma hasta 2029.",
-   "enlace": "https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T10:32:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "12.500 millones por los Lakers",
-   "resumen": "Josh Kushner y Bob Iger firman la compra de los Lakers cuatro meses después de llegar a un acuerdo verbal con Mark Walter. La NBA tiene que aprobarlo.",
-   "enlace": "https://as.com/baloncesto/nba/12500-millones-por-los-lakers-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T09:35:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Shai sentencia a Giannis con una canasta para enmarcar",
-   "resumen": "El canadiense anota por encima del griego para dar el quinto triunfo seguido a los Thunder y agravar la crisis de Miami.",
-   "enlace": "https://as.com/baloncesto/nba/shai-sentencia-a-giannis-con-una-canasta-para-enmarcar-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:43:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
    "calor": 1.5
   },
   {
@@ -391,8 +400,7 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T04:25:32.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b35d8a41dc09.r_d.414-292-0.jpeg",
-   "calor": 1.5,
-   "medios": 2
+   "calor": -2.5
   },
   {
    "deporte": "beisbol",
@@ -6520,15 +6528,15 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      32,
-      31.59375,
-      31.6875,
-      12.5625,
-      2.90625,
-      1.3125,
-      3.75,
-      52.23699951171875,
-      2.15625
+      33,
+      31.484848,
+      31.454546,
+      12.484848,
+      2.8484848,
+      1.3333334,
+      3.6969697,
+      52.106998443603516,
+      2.121212
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -6650,15 +6658,15 @@ window.DATOS = {
      [
       "Tyrese Maxey",
       "76ers",
-      33,
-      34.878788,
-      24.757576,
-      3.3939395,
-      5.3333335,
-      1.2424242,
-      0.6363636,
-      46.957000732421875,
-      2.1515152
+      34,
+      34.85294,
+      24.852942,
+      3.4117646,
+      5.3235292,
+      1.2647059,
+      0.64705884,
+      47.19900131225586,
+      2.1764705
      ],
      [
       "Darius Acuff Jr.",
@@ -6700,19 +6708,6 @@ window.DATOS = {
       1.3125
      ],
      [
-      "Alperen Sengun",
-      "Rockets",
-      30,
-      33.533333,
-      22.966667,
-      9.2,
-      7.266667,
-      0.9,
-      0.76666665,
-      55.319000244140625,
-      0.9
-     ],
-     [
       "Deni Avdija",
       "Trail Blazers",
       31,
@@ -6724,6 +6719,19 @@ window.DATOS = {
       0.516129,
       47.012001037597656,
       1.9354838
+     ],
+     [
+      "Alperen Sengun",
+      "Rockets",
+      31,
+      33.548386,
+      22.903225,
+      9.129032,
+      7.129032,
+      0.87096775,
+      0.7741935,
+      55.12300109863282,
+      0.87096775
      ],
      [
       "Julius Randle",
@@ -6765,19 +6773,6 @@ window.DATOS = {
       1.78125
      ],
      [
-      "Kevin Durant",
-      "Rockets",
-      32,
-      33.1875,
-      21.3125,
-      4.71875,
-      3.8125,
-      0.59375,
-      0.71875,
-      50.45000076293945,
-      1.53125
-     ],
-     [
       "Karl-Anthony Towns",
       "Knicks",
       32,
@@ -6789,6 +6784,45 @@ window.DATOS = {
       0.84375,
       56.07500076293945,
       1.6875
+     ],
+     [
+      "Kevin Durant",
+      "Rockets",
+      33,
+      33.242424,
+      21.212122,
+      4.6969695,
+      3.878788,
+      0.57575756,
+      0.72727275,
+      50.10900115966797,
+      1.5757576
+     ],
+     [
+      "Tyler Herro",
+      "Bucks",
+      30,
+      31.966667,
+      20.866667,
+      4.2,
+      4.4666667,
+      0.76666665,
+      0.2,
+      44.4900016784668,
+      3.0333333
+     ],
+     [
+      "RJ Barrett",
+      "Raptors",
+      25,
+      33.36,
+      20.8,
+      5.88,
+      4.28,
+      0.48,
+      0.32,
+      47.143001556396484,
+      1.4
      ],
      [
       "Nickeil Alexander-Walker",
@@ -6804,43 +6838,17 @@ window.DATOS = {
       3.1515152
      ],
      [
-      "RJ Barrett",
-      "Raptors",
-      24,
-      33.666668,
-      20.625,
-      5.9166665,
-      4.25,
-      0.5,
-      0.33333334,
-      46.78200149536133,
-      1.4166666
-     ],
-     [
-      "Tyler Herro",
-      "Bucks",
-      29,
-      31.793104,
-      20.37931,
-      4.206897,
-      4.586207,
-      0.79310346,
-      0.20689656,
-      43.52399826049805,
-      2.9310346
-     ],
-     [
       "Keyonte George",
       "Jazz",
-      33,
-      34.21212,
-      20.212122,
-      3.6969697,
-      7.3939395,
-      1.030303,
-      0.15151516,
-      43.400001525878906,
-      2.2121212
+      34,
+      34.02941,
+      20.029411,
+      3.6764705,
+      7.3235292,
+      1,
+      0.14705883,
+      43.16400146484375,
+      2.235294
      ],
      [
       "Brandon Miller",
@@ -6884,15 +6892,15 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      32,
-      33.59375,
-      19.34375,
-      3.375,
-      3.125,
-      0.9375,
-      0.4375,
-      44.689998626708984,
-      4.03125
+      33,
+      33.515152,
+      19.363636,
+      3.4848485,
+      3.121212,
+      0.90909094,
+      0.42424244,
+      44.444000244140625,
+      3.939394
      ],
      [
       "Bam Adebayo",
@@ -6906,6 +6914,19 @@ window.DATOS = {
       0.61764705,
       51.141998291015625,
       1
+     ],
+     [
+      "Paul George",
+      "Celtics",
+      28,
+      30.714285,
+      19.285715,
+      5,
+      3.6785715,
+      1.9642857,
+      0.25,
+      45.22100067138672,
+      3.1785715
      ],
      [
       "Darius Garland",
@@ -6947,30 +6968,17 @@ window.DATOS = {
       3.392857
      ],
      [
-      "Paul George",
-      "Celtics",
-      27,
-      30.555555,
-      18.777779,
-      4.888889,
-      3.6666667,
-      2,
-      0.25925925,
-      44.551998138427734,
-      3.148148
-     ],
-     [
       "Dylan Harper",
       "Spurs",
-      29,
-      30.758621,
-      18.62069,
-      4.965517,
-      4.8965516,
-      0.79310346,
-      0.13793103,
-      50.117000579833984,
-      1.137931
+      30,
+      30.833334,
+      18.7,
+      5.1,
+      5.133333,
+      0.8,
+      0.13333334,
+      50.34000015258789,
+      1.1666666
      ],
      [
       "Yaxel Lendeborg",
@@ -6986,30 +6994,30 @@ window.DATOS = {
       1.7058823
      ],
      [
-      "LeBron James",
-      "76ers",
-      25,
-      32.48,
-      18,
-      6.76,
-      6.68,
-      1.12,
-      0.52,
-      51.68199920654297,
-      1.88
-     ],
-     [
       "Immanuel Quickley",
       "Raptors",
-      29,
-      32.13793,
-      17.965517,
-      3.7931035,
-      7.1034484,
-      0.9310345,
-      0.03448276,
-      40.81100082397461,
-      2.4827585
+      30,
+      32.066666,
+      18,
+      3.7666667,
+      7.133333,
+      1,
+      0.033333335,
+      40.74100112915039,
+      2.5
+     ],
+     [
+      "LeBron James",
+      "76ers",
+      26,
+      32.615383,
+      17.961538,
+      6.923077,
+      6.8461537,
+      1.0769231,
+      0.5,
+      51.02000045776367,
+      1.8461539
      ],
      [
       "Stephon Castle",
@@ -7079,15 +7087,15 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      34,
-      34.058823,
-      17.382353,
-      2.735294,
-      9.058824,
-      1.1764706,
-      0.14705883,
-      39.20199966430664,
-      2.3529413
+      35,
+      34.028572,
+      17.285715,
+      2.7428572,
+      9.028571,
+      1.2,
+      0.14285715,
+      39.00199890136719,
+      2.3142858
      ],
      [
       "Josh Giddey",
@@ -7155,6 +7163,19 @@ window.DATOS = {
       1.3333334
      ],
      [
+      "Collin Murray-Boyles",
+      "Raptors",
+      28,
+      25.214285,
+      12.25,
+      5.964286,
+      2.2142856,
+      2.0357144,
+      1.25,
+      50.61199951171875,
+      0.60714287
+     ],
+     [
       "Kris Dunn",
       "Nuggets",
       32,
@@ -7166,19 +7187,6 @@ window.DATOS = {
       0.4375,
       43.97600173950195,
       0.625
-     ],
-     [
-      "Collin Murray-Boyles",
-      "Raptors",
-      27,
-      25.074074,
-      11.666667,
-      6,
-      2.2222223,
-      1.7777778,
-      1.2962962,
-      49.130001068115234,
-      0.5555556
      ],
      [
       "VJ Edgecombe",
@@ -7209,15 +7217,15 @@ window.DATOS = {
      [
       "Alex Sarr",
       "Wizards",
-      33,
-      26.90909,
-      11.121212,
-      6.060606,
-      1.5454545,
-      0.72727275,
-      1.5757576,
-      50,
-      1.4242424
+      34,
+      26.852942,
+      10.8529415,
+      6,
+      1.5294118,
+      0.7647059,
+      1.5588236,
+      49.65299987792969,
+      1.382353
      ],
      [
       "Daniel Gafford",
@@ -7261,15 +7269,15 @@ window.DATOS = {
      [
       "Lauri Markkanen",
       "Jazz",
-      18,
-      31.722221,
-      18.777779,
-      6.2222223,
-      1.7777778,
-      0.7777778,
-      0.6111111,
-      41.869998931884766,
-      3.6666667
+      19,
+      31.842106,
+      18.421053,
+      6,
+      1.7894737,
+      0.7894737,
+      0.57894737,
+      41.3129997253418,
+      3.631579
      ],
      [
       "Klay Thompson",
@@ -7287,15 +7295,15 @@ window.DATOS = {
      [
       "Duncan Robinson",
       "Pistons",
-      26,
-      29.76923,
-      15.076923,
-      2.0769231,
-      2.3076923,
-      1,
-      0.26923078,
-      42.75600051879883,
-      3.3461537
+      27,
+      29.74074,
+      14.888889,
+      2.148148,
+      2.3333333,
+      0.962963,
+      0.25925925,
+      42.22999954223633,
+      3.2962964
      ]
     ]
    },
@@ -7348,18 +7356,6 @@ window.DATOS = {
     ],
     "filas": [
      [
-      "Houston Rockets",
-      "",
-      117.181816,
-      44.81818,
-      28.30303,
-      7.909091,
-      5.3636365,
-      48.72200012207031,
-      36.88007295131683,
-      13.666667
-     ],
-     [
       "Los Angeles Lakers",
       "",
       116.911766,
@@ -7370,6 +7366,18 @@ window.DATOS = {
       47.900001525878906,
       36.21745705604553,
       15.323529
+     ],
+     [
+      "Houston Rockets",
+      "",
+      116.79412,
+      44.588234,
+      28.32353,
+      7.8235292,
+      5.3235292,
+      48.74100112915039,
+      36.64921522140503,
+      13.794118
      ],
      [
       "Miami Heat",
@@ -7410,14 +7418,26 @@ window.DATOS = {
      [
       "San Antonio Spurs",
       "",
-      115.583336,
-      47.13889,
-      27.833334,
-      8.472222,
-      6.4166665,
-      46.19200134277344,
-      34.33823585510254,
-      12.027778
+      115.702705,
+      47.10811,
+      27.918919,
+      8.540541,
+      6.3783784,
+      46.349998474121094,
+      34.36376750469208,
+      12
+     ],
+     [
+      "Boston Celtics",
+      "",
+      114.97059,
+      45.441177,
+      27.17647,
+      8.617647,
+      4.529412,
+      45.694000244140625,
+      37.64861226081848,
+      13.970589
      ],
      [
       "Chicago Bulls",
@@ -7456,28 +7476,16 @@ window.DATOS = {
       14.771428
      ],
      [
-      "Boston Celtics",
-      "",
-      114.78788,
-      45.424244,
-      27.151516,
-      8.727273,
-      4.5151515,
-      45.61800003051758,
-      37.789905071258545,
-      14.030303
-     ],
-     [
       "Dallas Mavericks",
       "",
-      114.451614,
-      43.258064,
-      26.935484,
-      9.5161295,
-      5.677419,
-      47.67399978637695,
-      34.61187183856964,
-      14.645162
+      114.4375,
+      43.3125,
+      26.875,
+      9.71875,
+      5.59375,
+      47.72700119018555,
+      34.37221646308899,
+      14.53125
      ],
      [
       "Atlanta Hawks",
@@ -7552,28 +7560,40 @@ window.DATOS = {
       15.764706
      ],
      [
-      "Utah Jazz",
-      "",
-      111.73529,
-      43.058823,
-      26.911764,
-      7.5588236,
-      4.9117646,
-      46.30099868774414,
-      35.40372550487518,
-      16.294117
-     ],
-     [
       "Philadelphia 76ers",
       "",
-      111.70588,
-      40.882355,
-      25.352942,
-      8.6470585,
-      4.8235292,
-      46.277000427246094,
-      34.60869491100311,
-      11.411765
+      111.74286,
+      40.74286,
+      25.342857,
+      8.542857,
+      4.714286,
+      46.4370002746582,
+      34.46519672870636,
+      11.342857
+     ],
+     [
+      "Utah Jazz",
+      "",
+      111.6,
+      42.914288,
+      26.971428,
+      7.6,
+      4.857143,
+      46.17399978637695,
+      35.40885150432587,
+      16.142857
+     ],
+     [
+      "Detroit Pistons",
+      "",
+      111.5,
+      40.558823,
+      28.205883,
+      9.3529415,
+      5.5588236,
+      46.51599884033203,
+      37.07592785358429,
+      13.058824
      ],
      [
       "New Orleans Pelicans",
@@ -7588,16 +7608,16 @@ window.DATOS = {
       14.638889
      ],
      [
-      "Detroit Pistons",
+      "Toronto Raptors",
       "",
-      111.27273,
-      40.454544,
-      28.030304,
-      9.484848,
-      5.5454545,
-      46.334999084472656,
-      36.942148208618164,
-      13.242424
+      111,
+      41.382355,
+      27.617647,
+      9.5,
+      4.3235292,
+      45.52399826049805,
+      33.07086527347565,
+      12.676471
      ],
      [
       "Brooklyn Nets",
@@ -7612,52 +7632,16 @@ window.DATOS = {
       15.823529
      ],
      [
-      "Toronto Raptors",
-      "",
-      110.42424,
-      41.18182,
-      27.424242,
-      9.30303,
-      4.2727275,
-      45.43299865722656,
-      32.87796080112457,
-      12.818182
-     ],
-     [
-      "LA Clippers",
-      "",
-      109.09091,
-      41.030304,
-      25.515152,
-      8.212121,
-      4.4242425,
-      44.91999816894531,
-      36.997538805007935,
-      15.393939
-     ],
-     [
       "Orlando Magic",
       "",
-      109.06061,
-      44.151516,
-      26.666666,
-      7.4848485,
-      4.2727275,
-      45.70500183105469,
-      36.06177568435669,
-      14.969697
-     ],
-     [
-      "Washington Wizards",
-      "",
       108.911766,
-      42,
-      24.764706,
-      7.470588,
-      6.0882354,
-      45.74700164794922,
-      35.39276123046875,
-      13.8529415
+      43.911766,
+      26.705883,
+      7.382353,
+      4.2647057,
+      45.70100021362305,
+      36.11111044883728,
+      14.8529415
      ],
      [
       "New York Knicks",
@@ -7672,16 +7656,40 @@ window.DATOS = {
       12.676471
      ],
      [
+      "Washington Wizards",
+      "",
+      108.685715,
+      41.914288,
+      24.77143,
+      7.457143,
+      6,
+      45.612998962402344,
+      35.11904776096344,
+      13.828571
+     ],
+     [
+      "LA Clippers",
+      "",
+      108.67647,
+      41.058823,
+      25.411764,
+      8.058824,
+      4.382353,
+      44.80400085449219,
+      36.87150776386261,
+      15.529411
+     ],
+     [
       "Milwaukee Bucks",
       "",
-      108.6,
-      43.514286,
-      25.514286,
-      7.1714287,
-      4.2,
-      44.00400161743164,
-      35.286104679107666,
-      14.971429
+      108.388885,
+      43.5,
+      25.277779,
+      7.111111,
+      4.138889,
+      43.959999084472656,
+      35.05291044712067,
+      14.861111
      ],
      [
       "Sacramento Kings",
@@ -7950,7 +7958,7 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      31.6875
+      31.454546
      ],
      [
       "Shai Gilgeous-Alexander",
@@ -7972,7 +7980,7 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      12.5625
+      12.484848
      ],
      [
       "Domantas Sabonis",
@@ -7989,7 +7997,7 @@ window.DATOS = {
      [
       "Trae Young",
       "Wizards",
-      9.058824
+      9.028571
      ],
      [
       "Josh Giddey",
@@ -8033,7 +8041,7 @@ window.DATOS = {
      [
       "Victor Wembanyama",
       "Spurs",
-      3.75
+      3.6969697
      ],
      [
       "Walker Kessler",
@@ -8065,7 +8073,7 @@ window.DATOS = {
      [
       "Desmond Bane",
       "Magic",
-      4.03125
+      3.939394
      ]
     ]
    }

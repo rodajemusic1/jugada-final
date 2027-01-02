@@ -1,7 +1,98 @@
 // Archivo generado por robot/actualizar.js — no editar a mano.
 window.DATOS = {
- "actualizado": "2027-01-02T07:10:55.303Z",
+ "actualizado": "2027-01-02T08:03:22.097Z",
  "noticias": [
+  {
+   "deporte": "futbol",
+   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 2 de enero de 2027: bajas, altas...",
+   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d-2/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T08:01:05.000Z",
+   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
+   "calor": 11.5,
+   "medios": 2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick, trece veces más ganador que Mourinho",
+   "resumen": "El técnico alemán se despidió del 2026 con un total de 48 victorias en 57 partidos, mientras que el luso cosechó 35 triunfos en 49 encuentros.",
+   "enlace": "https://as.com/futbol/primera/flick-trece-veces-mas-ganador-que-mourinho-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:54:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VEILZOUOMJGQNPX2CQ5SHKBOWY.jpg?auth=f22a4c1041c778d7995330d730978b89409a2e54fc81d2e7bc7f03ea02ad1e6e",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Quiero ser una referente para las niñas como Alexia y Messi para mí”",
+   "resumen": "Claudia Pina recibe a AS en un hotel de Barcelona en plenas fechas navideñas después de un 2026 que ha sido especialmente bueno para la pichichi del Barça y de la Selección y que ya mira al Mundial de…",
+   "enlace": "https://as.com/futbol/femenino/quiero-ser-una-referente-para-las-ninas-como-alexia-para-mi-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:53:56.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/2WPVA3WP7BHN5JWSIQHXKGWZL4.JPG?auth=217cd82b85a227db6820699227d79343d47a8a385aff012561b62c04982fd353",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Como me defraudes, te suspendo”: Mou, Manzano, Funes… del aula al banquillo",
+   "resumen": "El entrenador del Real Madrid dio clase de Educación Física antes de llegar a la élite. No es el único: Gregorio Manzano, profesor de Enrique Ponce, y Ginés Meléndez, que eligió a Luis de la Fuente…",
+   "enlace": "https://as.com/futbol/primera/como-me-defraudes-te-suspendo-mou-manzano-funes-del-aula-al-banquillo-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:51:40.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/NYRRSM52OVF7XEXX3WXFBIK34Q.jpg?auth=02d6ac82de9620f96a783e6495285460d2c9bc571d991d3b5b02884d6b2c0039",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Jacobo Ramón, ruta clara",
+   "resumen": "El central español, faro del Como de Cesc Fabregas, progresa a velocidad de vértigo. La Premier y el Madrid, pendientes.",
+   "enlace": "https://as.com/futbol/internacional/jacobo-ramon-ruta-clara-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:50:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/E7WU5POW5NDE7BZSYRS7YOA3MA.jpg?auth=38a9e8534c47b68b3684401dddf69f5b40d756e9882109045c182bb9f5089442",
+   "calor": 7.4
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "¿Dónde está Benzema?",
+   "resumen": "El francés, con 39 años recién cumplidos, lleva cuatro meses sin jugar un partido. Rescindió su contrato con Al Hilal en agosto y, desde entonces, está sin equipo. No ha anunciado su retirada.",
+   "enlace": "https://as.com/futbol/donde-esta-benzema-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:42:34.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/UDIK4AKLPBH2HP6EGQJYB5LNAE.jpg?auth=378c834a4908866d6bfdbafd570e0d168c0c3240cae6dd299ade8ed94823b6a0",
+   "calor": 7.3
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "“Porzingis nos dejó completamente tirados”",
+   "resumen": "Mike Dunleavy, mánager general de Golde State Warriors, atacó al letón pocos días de su traspaso a Washington Wizards en la operación por Anthony Davis.",
+   "enlace": "https://as.com/baloncesto/porzingis-nos-dejo-completamente-tirados-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:36:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/LVY3BIGSUBNZ7LJVKWRNUT4O5E.jpg?auth=da261a176b1dd6173b5dfb3be60ed89b0fa42eb94ad62491316ec92bbce5a4e5",
+   "calor": 7.3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "El mejor rival para Julián Alvarez",
+   "resumen": "El argentino ha marcado cuatro goles en cuatro enfrentamientos ligueros ante el Rayo Vallecano. Ante ningún otro rival el actual jugador del Atlético ha logrado más goles en LaLiga o Premier League.",
+   "enlace": "https://as.com/futbol/primera/el-mejor-rival-para-julian-alvarez-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:11:06.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/AFZBT23CBBIB3GMKJU77FQH2EM.jpg?auth=4645107d19e1084a7a44414ad32834e1ed28d3172b06846cb2f2ec54adb1f0a5",
+   "calor": 7.1
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Torres tiene a su niño de vuelta",
+   "resumen": "Sergio Esteban, ariete del Madrileño, ultima su regreso para ser el ‘fichaje’ de Fernando Torres en enero. Hizo 22 goles y fue campeón de la Euro con España en la 25-26.",
+   "enlace": "https://as.com/futbol/primera-rfef/torres-tiene-a-su-nino-de-vuelta-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T07:10:32.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/H4COWGLMKNHEXMSOA5YGJ7ADRY.jpg?auth=80ecd746a8008488d0490f2350313bb1430ee72fd4dd7b605a1a3ff2b8d368d9",
+   "calor": 7.1
+  },
   {
    "deporte": "baloncesto",
    "titulo": "Real Madrid - La Laguna Tenerife: horario, TV y dónde ver la Liga Endesa 2026-27",
@@ -10,8 +101,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T07:02:00.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/RRM67O4HONJFTHLEOWYEUCRTPM.jpg?auth=a53b7a9ffee9e5e2c0d64264595f5d254ad494444cdad1205ba800272bedebe5",
-   "calor": 19.4,
-   "medios": 4
+   "calor": 23,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -21,7 +112,7 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:52:28.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/LRUC4FKV7BLIBBEKHWTAGMOJCU.jpg?auth=eb96bf21d82fb39974a6ac5534590f534b04d167997f4c8cc9dad921f7dcb71b",
-   "calor": 7.3
+   "calor": 6.9
   },
   {
    "deporte": "baloncesto",
@@ -31,7 +122,48 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T06:51:26.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/7VRDZAURZ5MURCC7DUC63WNQBM.jpg?auth=4f44cfd9a5c752ef96f1ef843c5e7859fae3053a1e5af6ee9ab73bee4d77b386",
-   "calor": 7.3
+   "calor": 6.9
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "‘Cucu’ es un ‘coco’",
+   "resumen": "Tras sólo unos meses ya ha justificado su fichaje al suturar un punto débil del Real Madrid y está en el Top-3 de la Liga en las estadísticas defensivas relevantes...",
+   "enlace": "https://as.com/futbol/cucu-es-un-coco-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T06:15:53.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SBOV44F5FNDMZK7NJR5EYUFLDI.jpg?auth=6a4377cfab60ed14b0ce4723a99cf88ba2362616dc44481a1625260892b9aa89",
+   "calor": 6.6
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "“Roberto me recuerda a Santillana”",
+   "resumen": "Rafa Marañón, el máximo goleador en la historia del Espanyol y también ante el Barcelona, aborda en AS el derbi que viene, y nombres propios como Sarabia, Lamine o Fortuño.",
+   "enlace": "https://as.com/futbol/primera/roberto-me-recuerda-a-santillana-f202701-n/",
+   "fuente": "AS",
+   "fecha": "2027-01-02T06:15:10.000Z",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/F5TFIEIVUFE47MWUF6QVFLQLAU.jpeg?auth=5f081dde4f846128d9630eb6d2c56b8e7bd0a58df9ec3cfe2122f0dadb990161",
+   "calor": 6.6
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "Spurs arrolla a Wizards e hila su octavo triunfo",
+   "resumen": "San Antonio, líder de la NBA, 'desapareció' de la duela a Washington Wizards y alargó a ocho su racha de triunfos.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910235/spurs-wizards",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T05:51:42.000Z",
+   "imagen": null,
+   "calor": 8.9,
+   "medios": 2
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: ¿Cuál es la racha de victorias más larga de cada franquicia?",
+   "resumen": "Los Celtics abren 2027 alargando su racha de triunfos a 14 desde el pasado 30 de noviembre. Consulta las rachas ganadoras más largas de cada equipo en la NBA.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/16005515/nba-equipos-rachas-de-victorias-mas-largas-cada-franquicia",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T05:51:25.000Z",
+   "imagen": null,
+   "calor": 4.9
   },
   {
    "deporte": "baloncesto",
@@ -41,7 +173,59 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-02T05:24:17.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/EGR5K5BFYJP5DGJG6A5YZ3NAUE.jpg?auth=5e8bddf3f22ce2ea9edee7075192e6e084d50073fd0c64224f38c6abf09c028a",
-   "calor": 6.6
+   "calor": 6.2
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Atlas cierra fichaje de mediocampista argentino",
+   "resumen": "Te presentamos todos los movimientos, rumores y fichajes del futbol mexicano para el Clausura 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563084/liga-mx-futbol-estufa-clausura-2027-rumores-fichajes",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T05:03:11.000Z",
+   "imagen": null,
+   "calor": 4.5
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA: Karim López fue operado; pierde temporada",
+   "resumen": "Los Grizzlies descartaron al alero mexicano para el resto de la temporada regular y esperan que se recupere antes de la Liga de Verano de 2027",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17692576/karim-lopez-operado-exito-nba-grizzlies-temporada",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T05:00:42.000Z",
+   "imagen": null,
+   "calor": 4.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Torneos de futbol femenino a seguir en 2027",
+   "resumen": "Te contamos las principales actividades que el futbol femenino tiene preparadas para acompañar la Copa del Mundo Brasil 2027.",
+   "enlace": "https://espndeportes.espn.com/futbol/nota/_/id/17686126/futbol-femenino-competencias-2027-mundial-femenil",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T05:00:42.000Z",
+   "imagen": null,
+   "calor": 12.5,
+   "medios": 3
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Delantero de Hull City lleva 13 días sin reportarse",
+   "resumen": "Robinio Vaz, futbolista francés de 19 años que está cedido por la Roma, no se presentó a las últimas prácticas del equipo inglés.",
+   "enlace": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17692347/hull-city-robinio-vaz-no-entreno-entrenador-no-sabe-donde-esta",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T05:00:42.000Z",
+   "imagen": null,
+   "calor": 4.5
+  },
+  {
+   "deporte": "futbol",
+   "titulo": "Flick confirma a Lamine en el XI y manda mensaje a Balde",
+   "resumen": "El entrenador del Barcelona ha asegurado que el '10' apunta a la titularidad ante el Espanyol.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17691394/barcelona-flick-lamine-yamal-titular-mensaje-balde",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-02T02:46:40.000Z",
+   "imagen": null,
+   "calor": 7.4,
+   "medios": 2
   },
   {
    "deporte": "futbol",
@@ -51,7 +235,7 @@ window.DATOS = {
    "fuente": "Infobae",
    "fecha": "2027-01-02T01:03:41.000Z",
    "imagen": "https://www.infobae.com/resizer/v2/WH5CXAZY55GVFCKCHVXEIFMJTA.jpg?auth=e52cce62e5bc36c9d2d6e2599b9098a7bf5e228f87b331464625a5afbec78246&smart=true&width=2635&height=1482",
-   "calor": 4.4
+   "calor": 4
   },
   {
    "deporte": "beisbol",
@@ -61,7 +245,7 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-02T00:05:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/02/estrellas-defienden-su-dominio-en-round-robin-ante-el-resurgir-de-ac-ae63c419-focus-0.11-0.25-400-300.jpg",
-   "calor": 10,
+   "calor": 9.5,
    "medios": 2
   },
   {
@@ -72,18 +256,28 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T23:44:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/10/15/nba-wembanyama-y-spurs-dominan-encuesta-previa-a-temporada-6d9165ec-focus-0.3-0.47-400-300.jpg",
-   "calor": 7.8,
-   "medios": 2
+   "calor": 15.3,
+   "medios": 4
   },
   {
-   "deporte": "futbol",
-   "titulo": "El rival de Boca Juniors en Copa Argentina fichó a un futbolista de apellido Messi: su historia",
-   "resumen": "Fue capitán del equipo campeón de la Liga Regional de Río Cuarto y acaba de firmar en Atenas, que enfrentará al Xeneize en 32avos de final de la copa nacional",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/el-rival-de-boca-juniors-en-copa-argentina-ficho-a-un-futbolista-de-apellido-messi-su-historia/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T23:43:23.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/MTUXAFKYWNDLRCXL65ROZUR4IY.jpg?auth=10e69a68c5c47da7f5eb8614b17ce626b482cc45d12f99873e74cc03e2d527b8&smart=true&width=1170&height=658",
-   "calor": 7.8,
+   "deporte": "baloncesto",
+   "titulo": "Siete preguntas que marcarán la temporada en 2027",
+   "resumen": "El ascenso de Wemby a la cima de la NBA está casi completo, pero Cooper Flagg viene pisando fuerte. ¿Y acaso los Celtics se interpondrán en su camino?",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17691345/nba-2027-preguntas-temporada-wemby-flagg-celtics-76ers",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T23:36:53.000Z",
+   "imagen": null,
+   "calor": 1.8
+  },
+  {
+   "deporte": "baloncesto",
+   "titulo": "NBA probabilidades: Warriors mejoran tras adquirir a Davis",
+   "resumen": "Las probabilidades de que los Warriors ganen el campeonato de la NBA han aumentado tras el traspaso de Anthony Davis.",
+   "enlace": "https://espndeportes.espn.com/basquetbol/nota/_/id/17476543/nba-finals-2026-27-apuestas-favoritos-campeonato-mvp",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T23:36:53.000Z",
+   "imagen": null,
+   "calor": 5.8,
    "medios": 2
   },
   {
@@ -94,142 +288,19 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T23:36:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/02/lebron-james-firma-a-los-42-anos-un-triple-doble-historico-en-la-nba-3c2bfff8-focus-0.29-0.21-400-300.jpg",
-   "calor": 7.7,
+   "calor": 7.3,
    "medios": 2
   },
   {
    "deporte": "futbol",
-   "titulo": "Se conoció el primer refuerzo del 2027 en la Primera División del fútbol argentino",
-   "resumen": "El arquero César Rigamonti firmó con Instituto de Córdoba, que jugará Copa Sudamericana",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/se-conocio-el-primer-refuerzo-del-2027-en-la-primera-division-del-futbol-argentino/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T22:54:30.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/RFB5QGMYRRF4VL23BNRNYUAXTE.jpeg?auth=339436148ad778626f231ace8ba1e5b564898be25de2142dc7940a39d72a7df8&smart=true&width=1600&height=900",
-   "calor": 11.4,
-   "medios": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Quique Álvarez: roscón de nata o carbón",
-   "resumen": "El entrenador del Girona, que logró comerse el turrón en Navidad, se juega el puesto este sábado contra el Sabadell. Lo hará sin Gazzaniga y ante un gerundense: Pere Pons.",
-   "enlace": "https://as.com/futbol/segunda/quique-alvarez-roscon-de-nata-o-carbon-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T22:31:55.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/CV37CKSJDRH7XMUKDR2SJNEYZM.jpg?auth=5f8e925970403cd7a6bd1e408b5731b058a809e2016bd28ded65207222f0d0d6",
-   "calor": 3.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Se busca ‘9’ hasta debajo de las piedras",
-   "resumen": "La plataforma de empleo FutbolJobs ha publicado una oferta inédita: se requiere un delantero centro para la Primera División española.",
-   "enlace": "https://as.com/futbol/se-busca-9-hasta-debajo-de-las-piedras-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T22:31:21.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/HPEJ24VSQVJ7JIYSBSBUK5WH4U.jpg?auth=341b1bc406697a341ab90c72b12436e96a5e17d5ccdecfcbb18b3a3175c72ae9",
-   "calor": 3.2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Pacheta y Pimienta: duelo de estrategas por la Toma de Los Cármenes",
-   "resumen": "Sugestivo derbi andaluz para arrancar el año en el día en que se conmemora la Toma de Granada. Pacheta y Pimienta protagonizan un atractivo duelo de estrategas.",
-   "enlace": "https://as.com/futbol/pacheta-y-pimienta-duelo-de-estrategas-por-la-toma-de-los-carmenes-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T22:27:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/R43L5YX7BNCVZCILQG6FE7FMQI.jpg?auth=ac94f923d5f71ec4c642d52403c13f8af8886522decf8bc4e054b471124bbac0",
-   "calor": 3.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Extraña situación en la Premier League: un futbolista dejó de entrenarse hace 13 días y el técnico confesó que no sabe dónde está",
-   "resumen": "La ausencia del delantero generó preocupación dentro del club inglés, que todavía no brindó detalles oficiales sobre la situación del jugador cedido por la Roma",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/extrana-situacion-en-la-premier-league-un-futbolista-dejo-de-entrenarse-hace-13-dias-y-el-tecnico-confeso-que-no-sabe-donde-esta/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T22:13:05.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/OSI7ZG4XPVAZZHKP6CEZBSBFEI.jpg?auth=a5e5ae89b4e0ea3975e7dbf7348861602123cfd366795972e3d9833bb8a5e0af&smart=true&width=1205&height=678",
-   "calor": 3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Murió a los 77 años Ramón “Chango” Peña, ex futbolista de Boca Juniors que ganó tres títulos en el club",
-   "resumen": "Falleció este 31 de diciembre por la noche. También jugó en San Lorenzo, Estudiantes de La Plata y el fútbol francés",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/murio-a-los-77-anos-ramon-chango-pena-ex-futbolista-de-boca-juniors-que-gano-tres-titulos-en-el-club/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T21:10:16.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/TCRLAL7ISNANXJE67RQOGD27MU.jpeg?auth=1e3aafbba422fa626b85071b8ea92b6a3dd94c3f8d38b280a274458587bc5319&smart=true&width=1320&height=742",
-   "calor": 2.5
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-   "resumen": "Sigue en directo las últimas noticias sobre el mercado de fichajes del 1 de enero de 2027: bajas, altas...",
-   "enlace": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202701-d/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T20:46:39.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261223/1252610_114819_still.0000001.jpg",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Mal arranque de 2027 para Cristiano Ronaldo: no convirtió, perdió el clásico en Arabia Saudita y los hinchas rivales cantaron por Messi",
-   "resumen": "El portugués desperdició varias ocasiones claras, estrelló un remate en el travesaño y abandonó el campo a los 82 minutos, visiblemente frustrado",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/mal-arranque-de-2027-para-cristiano-ronaldo-no-convirtio-perdio-el-clasico-en-arabia-saudita-y-los-hinchas-rivales-cantaron-por-messi/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T20:44:56.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/J7P5TYMCTVE6FPCXUR6RXTESQM.JPG?auth=ab0869da71328864f4b86a98c8c970ccefe73555c9531e721a0df89d14705325&smart=true&width=2226&height=1252",
-   "calor": 6.3,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Un enero de locura",
-   "resumen": "El 2027 arrancará con un carrusel de derbis. Solo dos días estarán libres de fútbol. Un mes clave para la pelea por LaLiga, la Copa y la Champions.",
-   "enlace": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T20:42:36.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
-   "calor": 2.3
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "El gesto de Cristiano al ser sustituido con su equipo perdiendo que aplauden las redes",
-   "resumen": "Cristiano Ronaldo fue sustituido cuando su equipo iba perdiendo contra el Al Hilal y su reacción ha sido muy aplaudida en redes.",
-   "enlace": "https://as.com/futbol/videos/la-aplaudida-reaccion-de-cristiano-tras-ser-sustituido-con-su-equipo-perdiendo-f202701-v/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T20:21:19.000Z",
-   "imagen": "https://vdmedia.as.com/mcv/diarioas/multimedia/20270101/1254724_202913_still.0000001.jpg",
-   "calor": 2.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Inundaciones aplazan el Rose Bowl por primera vez en su historia",
-   "resumen": "El Rose Bowl entre Texas y Wake Forest , partido de cuartos de final de las eliminatorias por el título del fútbol americano universitario, fue aplazado este viernes al sábado 2 de enero por las…",
-   "enlace": "https://www.diariolibre.com/deportes/mas-deportes/2027/01/01/inundaciones-aplazan-el-rose-bowl-por-primera-vez-en-su-historia/3763826",
-   "fuente": "Diario Libre",
-   "fecha": "2027-01-01T20:17:00.000Z",
-   "imagen": "https://resources.diariolibre.com/images/2027/01/01/inundaciones-aplazan-el-rose-bowl-por-primera-vez-en-su-historia-cdc3c25f-focus-0-0-400-300.jpg",
-   "calor": 2.1
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "En 2027, Julián vuelve a la convocatoria del Atlético",
-   "resumen": "El argentino ha sido baja en los últimos tres partidos de los rojiblancos por un traumatismo en el pie.",
-   "enlace": "https://as.com/futbol/en-2027-julian-vuelve-a-la-convocatoria-del-atletico-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T20:10:03.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/M2UMG3CKF5PILDZLVUSCGTLEWQ.jpg?auth=fdb3d99ed691ff33f86cfa14fccfbb1c9c57cc5577369866dd5e9bcda6d4b897",
-   "calor": 6,
-   "medios": 2
-  },
-  {
-   "deporte": "futbol",
-   "titulo": "Los primeros goles oficiales de 2027: un provocador festejo en Nueva Zelanda y el jugador de la Selección que ya se estrenó en la red",
-   "resumen": "El australiano Harry Crawford abrió la cuenta en el fútbol profesional en el plano masculino, mientras que Taty Castellanos fue el primer albiceleste en convertir",
-   "enlace": "https://www.infobae.com/deportes/2027/01/01/los-primeros-goles-oficiales-de-2027-un-provocador-festejo-en-nueva-zelanda-y-el-jugador-de-la-seleccion-que-ya-se-estreno-en-la-red/",
-   "fuente": "Infobae",
-   "fecha": "2027-01-01T19:59:20.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/JHPOZ3SGCJE27APEZXSLDKJPPU.png?auth=c18c93dd1924807bb93c8eb80e2cc58d4b7739a3374a376ca27b7d5022cc8ddf&smart=true&width=2752&height=1536",
-   "calor": 5.9,
-   "medios": 2
+   "titulo": "Real Madrid y Man. United alcanzan acuerdo por JJ Gabriel",
+   "resumen": "Fuentes a ESPN han confirmado que la buena relación entre el United y el Real Madrid propició que el acuerdo se alcanzara de forma rápida y amistosa.",
+   "enlace": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17690423/real-madrid-manchester-united-acuerdo-jj-gabriel",
+   "fuente": "ESPN Deportes",
+   "fecha": "2027-01-01T19:57:01.000Z",
+   "imagen": null,
+   "calor": 16,
+   "medios": 5
   },
   {
    "deporte": "baloncesto",
@@ -239,8 +310,8 @@ window.DATOS = {
    "fuente": "AS",
    "fecha": "2027-01-01T19:45:45.000Z",
    "imagen": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
-   "calor": 5.8,
-   "medios": 2
+   "calor": 9.5,
+   "medios": 3
   },
   {
    "deporte": "beisbol",
@@ -274,17 +345,6 @@ window.DATOS = {
    "calor": 1.5
   },
   {
-   "deporte": "baloncesto",
-   "titulo": "Towns con 24-20 extiende racha de doble dobles en derrota de los Knicks",
-   "resumen": "El dominicano Karl Anthony-Towns logró su 32do. doble-doble consecutivo para iniciar la temporada y terminó con 24 puntos y 20 rebotes. Anotó sus 11 intentos de tiro libre.",
-   "enlace": "https://listindiario.com/el-deporte/baloncesto/20270101/towns-24-20-extiende-racha-doble-dobles-derrota-knicks_935753.html",
-   "fuente": "Listín Diario",
-   "fecha": "2027-01-01T12:07:21.000Z",
-   "imagen": "https://listindiario.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b37965de7144.r_d.1489-893-0.jpeg",
-   "calor": 7.5,
-   "medios": 2
-  },
-  {
    "deporte": "futbol",
    "titulo": "Real Madrid inicia el año ante un Tenerife que busca ir a la Copa",
    "resumen": "El Real Madrid , líder e invicto en Liga Endesa , comenzará el año 2027 con el duelo de este sábado en el Movistar Arena (21:00 horas, 20.00 GMT) ante La Laguna Tenerife , que pretende certificar su…",
@@ -292,58 +352,8 @@ window.DATOS = {
    "fuente": "Diario Libre",
    "fecha": "2027-01-01T11:45:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2027/01/01/real-madrid-inicia-el-ano-ante-un-tenerife-que-busca-ir-a-la-copa-abc1e2f1-focus-0.46-min0.05-400-300.jpg",
-   "calor": 13.5,
-   "medios": 4
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Galbiati, nuevo entrenador del Barça",
-   "resumen": "El devenir del equipo azulgrana provoca el adiós de Sekulic. El italiano es su sustituto y firma hasta 2029.",
-   "enlace": "https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T10:32:11.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/D7HFUL42ZVO7LOZEHS4Y47TPXQ.jpg?auth=1387c4d5715396f041317924053863b41b1a91a62d8d99b5bdbae5de1b9913d2",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "12.500 millones por los Lakers",
-   "resumen": "Josh Kushner y Bob Iger firman la compra de los Lakers cuatro meses después de llegar a un acuerdo verbal con Mark Walter. La NBA tiene que aprobarlo.",
-   "enlace": "https://as.com/baloncesto/nba/12500-millones-por-los-lakers-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T09:35:46.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/3SZOFTIXOVIPRMW7DQMBQCVCGM.jpg?auth=6caca53785c73073a089ec507655013abb1dda3eb992d9aaf2bf23b519064b17",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Shai sentencia a Giannis con una canasta para enmarcar",
-   "resumen": "El canadiense anota por encima del griego para dar el quinto triunfo seguido a los Thunder y agravar la crisis de Miami.",
-   "enlace": "https://as.com/baloncesto/nba/shai-sentencia-a-giannis-con-una-canasta-para-enmarcar-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:43:08.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/RLD3PKEAVRKQDBS3CUD6RLDDBA.jpg?auth=cde5b8a30f0085a4f4ee0eb4bb7aa5b4a1c741069019c76200345429e1a2d2c4",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Un campeón miserable",
-   "resumen": "Los Knicks, que parecían haber remontado el vuelo con dos victorias, caen en Phoenix sin apenas pelea y suman 11 derrotas en los últimos 16 duelos.",
-   "enlace": "https://as.com/baloncesto/nba/un-campeon-miserable-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T08:00:20.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/VVK5FK4HVZP5NL3BS23F633E6U.jpg?auth=d4bf936679cb3cadac3aedc8b7eaaeae935998c48810b186c1ded2f5fc888076",
-   "calor": 1.5
-  },
-  {
-   "deporte": "baloncesto",
-   "titulo": "Buenas señales para los Lakers",
-   "resumen": "Los angelinos ganan en Nueva Orleans con 36 de Doncic y 33 de Reaves y llegan a 26 triunfos antes de enero por primera vez desde 2019.",
-   "enlace": "https://as.com/baloncesto/nba/buenas-senales-para-los-lakers-f202701-n/",
-   "fuente": "AS",
-   "fecha": "2027-01-01T07:23:13.000Z",
-   "imagen": "https://img.asmedia.epimg.net/resizer/v2/SZZJ3O7N3FJZHICWSR6V3LES3E.jpg?auth=269338b4600925456202abe81746c9df1e0b6f822488774204f943968ba0d493",
-   "calor": 1.5
+   "calor": 17.5,
+   "medios": 5
   },
   {
    "deporte": "beisbol",
@@ -378,6 +388,27 @@ window.DATOS = {
    "medios": 2
   },
   {
+   "deporte": "boxeo",
+   "titulo": "Las seis mejores peleas del boxeo femenino de 2026",
+   "resumen": "El 2026 no decepcionó en el mundo del boxeo femenino, en cuanto a talento dentro del ring. Estas fueron las seis mejores peleas del año.",
+   "enlace": "https://espndeportes.espn.com/boxeo/nota/_/id/17689318/boxeo-femenino-seis-mejores-peleas-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T22:38:03.000Z",
+   "imagen": null,
+   "calor": -6
+  },
+  {
+   "deporte": "beisbol",
+   "titulo": "Nuestros partidos de béisbol favoritos de 2026: Playoffs MLB, Clásico Mundial de Béisbol y más",
+   "resumen": "Enfrentamientos épicos, logros individuales increíbles y mucho más. Estos son los momentos que recordaremos durante las próximas décadas.",
+   "enlace": "https://espndeportes.espn.com/beisbol/nota/_/id/17689321/juegos-mas-emocionantes-beisbol-playoffs-wbc-2026",
+   "fuente": "ESPN Deportes",
+   "fecha": "2026-12-31T17:24:11.000Z",
+   "imagen": null,
+   "calor": 2,
+   "medios": 3
+  },
+  {
    "deporte": "beisbol",
    "titulo": "Los 26 momentos del 2026: Caminero, Sánchez y récords del béisbol",
    "resumen": "Un récord de 15 jonrones en el Clásico Mundial de Béisbol , una histórica medalla de plata en el Mundial Sub-15 y dos dominicanos que celebraron la primera conquista de una Serie Mundial por los…",
@@ -395,7 +426,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T15:08:29.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/images/default.jpg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -468,7 +500,8 @@ window.DATOS = {
    "fuente": "Listín Diario",
    "fecha": "2026-12-31T01:27:46.000Z",
    "imagen": "https://listindiario.com/files/og_thumbnail/uploads/2026/12/30/6b35ae7c3c4ff.jpeg",
-   "calor": -2.5
+   "calor": 1.5,
+   "medios": 2
   },
   {
    "deporte": "beisbol",
@@ -479,16 +512,6 @@ window.DATOS = {
    "fecha": "2026-12-31T01:00:00.000Z",
    "imagen": "https://resources.diariolibre.com/images/2026/06/18/afp202606182281587095v1highresnewyorkknickschampionshipparadeceremony-f59efded-focus-0-0-400-300.jpg",
    "calor": -2.5
-  },
-  {
-   "deporte": "beisbol",
-   "titulo": "La joya del automovilismo argentino que tiene a los managers de Colapinto y descartó correr en el TC para competir en Europa",
-   "resumen": "Bautista Damiani, de 21 años, logró dos títulos y tenía el pase a la popular categoría, pero correrá en uno de los campeonatos de Gran Turismo más importantes del mundo",
-   "enlace": "https://www.infobae.com/deportes/2026/12/31/la-joya-del-automovilismo-argentino-que-tiene-a-los-managers-de-colapinto-y-descarto-correr-en-el-tc-para-competir-en-europa/",
-   "fuente": "Infobae",
-   "fecha": "2026-12-31T00:55:26.000Z",
-   "imagen": "https://www.infobae.com/resizer/v2/ACL5S6P4T5GZBDW4S6AGIPLUMQ.jpg?auth=3000e6b2eb52b91018f0b89871af59fa63476952b8d6f57ea8f022ab4cd31e8f&smart=true&width=6048&height=3547",
-   "calor": -4.5
   },
   {
    "deporte": "boxeo",
